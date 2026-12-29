@@ -7,6 +7,11 @@
   "3. Hard Times (Zor Zamanlar)",
   "4. What a Life (Ne Hayat Ama)",
   "5. Back to the Past (Geçmişe Dönüş)",
+  "6. Open Your Heart (Kalbini Aç)",
+  "7. Facts About Turkey (Türkiye Hakkında)",
+  "8. Sports (Spor)",
+  "9. My Friends (Arkadaşlarım)",
+  "10. Values and Norms (Değerler ve Kurallar)",
   "B1 · Dilbilgisi",
   "B1 · Kelime"
  ],
@@ -1111,6 +1116,556 @@
    ],
    "correct": 1,
    "explanation": "Kişi gelmemiştir. Konuşan bunun için üzgündür."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "“You ____ done your homework. Now you have to do it at lunch.” Which one is correct?",
+   "options": [
+    "should have",
+    "must have",
+    "might have",
+    "may have"
+   ],
+   "explanation": "“Should have + V3” geçmişte yapılmayan bir iş için eleştiri ya da pişmanlık bildirir."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "“The lights are off and nobody answers. They ____ gone out.” Which one shows a strong guess?",
+   "options": [
+    "must have",
+    "should have",
+    "needn’t have",
+    "can’t have"
+   ],
+   "explanation": "“Must have + V3” geçmişle ilgili güçlü bir tahmin bildirir."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "“I’m not sure where Ece was. She ____ gone to the library.” Which one is best?",
+   "options": [
+    "might have",
+    "must have",
+    "shouldn’t have",
+    "can’t have"
+   ],
+   "explanation": "“I’m not sure” dendiği için zayıf olasılık bildiren “might have” uygundur."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "“I could have studied more for the exam.” What does the speaker mean?",
+   "options": [
+    "I had the chance, but I didn’t do it.",
+    "I studied as much as possible.",
+    "I am going to study tomorrow.",
+    "I wasn’t allowed to study."
+   ],
+   "explanation": "“Could have + V3” geçmişte mümkün olan ama gerçekleşmeyen bir işi anlatır."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "“Ali ____ stolen the bike. He was abroad with us that day.” Which one is correct?",
+   "options": [
+    "can’t have",
+    "must have",
+    "should have",
+    "might have"
+   ],
+   "explanation": "“Can’t have + V3” geçmişte bir şeyin imkânsız olduğunu düşündüğümüzde kullanılır."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "Your friend shouted at his brother and feels sorry. What do you say?",
+   "options": [
+    "You should have been more patient.",
+    "You must have been at school.",
+    "You might have been hungry tomorrow.",
+    "You can’t have a brother."
+   ],
+   "explanation": "Geçmişteki davranışa yönelik bir eleştiri ve öğüt söylenir."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "prompt": "“She must have ____ the letter to the wrong address.” Which form is correct?",
+   "options": [
+    "sent",
+    "send",
+    "sending",
+    "sends"
+   ],
+   "explanation": "“Must have” ifadesinden sonra fiilin üçüncü hâli (V3) gelir: send-sent-sent."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "type": "tf",
+   "prompt": "“You shouldn’t have told my secret” means you told it and I am upset.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Shouldn’t have + V3” yapılmış ama yapılmaması gereken bir işi anlatır."
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "type": "tf",
+   "prompt": "“He should had called me” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Should” sonrasında her zaman “have + V3” kullanılır: “He should have called me.”"
+  },
+  {
+   "theme": "6. Open Your Heart (Kalbini Aç)",
+   "type": "tf",
+   "prompt": "“They could’ve been nicer” is the short form of “They could have been nicer.”",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Konuşmada “could have” kısaca “could’ve” olur. “Could of” yazmak yanlıştır."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "“Süleymaniye Mosque was designed ____ Mimar Sinan.” Which word is correct?",
+   "options": [
+    "by",
+    "from",
+    "with",
+    "of"
+   ],
+   "explanation": "Edilgen (passive) cümlede işi yapan kişi “by” ile belirtilir."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "“Ephesus ____ in ancient times.” Which one is correct?",
+   "options": [
+    "was founded",
+    "founded",
+    "is founding",
+    "has founded"
+   ],
+   "explanation": "Şehir kurmaz, kurulur. Bu yüzden edilgen yapı kullanılır: was/were + V3."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "Where is Anıtkabir located?",
+   "options": [
+    "In Ankara",
+    "In Antalya",
+    "In Çanakkale",
+    "In Trabzon"
+   ],
+   "explanation": "Anıtkabir Atatürk’ün anıt mezarıdır ve başkent Ankara’dadır."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "“Pamukkale is one of the most popular ____ in Türkiye.” Which word is correct?",
+   "options": [
+    "destinations",
+    "destination",
+    "destiny",
+    "destines"
+   ],
+   "explanation": "“One of the” kalıbından sonra çoğul isim gelir. “Destination” gidilecek yer demektir."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "“Gelibolu is worth ____.” Which form is correct?",
+   "options": [
+    "seeing",
+    "see",
+    "to see",
+    "seen"
+   ],
+   "explanation": "“Worth” sözcüğünden sonra fiil -ing alır: görmeye değer."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "What does “a must-see attraction” mean?",
+   "options": [
+    "A place that you should definitely visit",
+    "A place that is closed to visitors",
+    "A place that nobody knows",
+    "A place that you must not enter"
+   ],
+   "explanation": "“Must-see” mutlaka görülmesi gereken demektir."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "prompt": "You are a tourist and want more detailed information. Which question is best?",
+   "options": [
+    "Could you tell me more about its history?",
+    "Could you lend me your new shoes, please?",
+    "How old is your sister?",
+    "Why are you late today?"
+   ],
+   "explanation": "Kibarca ayrıntılı bilgi istemek için “Could you tell me more about …?” kullanılır."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "type": "tf",
+   "prompt": "“Several castles in Anatolia was built by the Romans” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Castles” çoğul olduğu için “were built” kullanılır."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "type": "tf",
+   "prompt": "Cappadocia is famous for its fairy chimneys.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Fairy chimneys” peribacalarıdır. Kapadokya Nevşehir çevresindedir."
+  },
+  {
+   "theme": "7. Facts About Turkey (Türkiye Hakkında)",
+   "type": "tf",
+   "prompt": "A “monument” is a kind of traditional food.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Monument” anıt demektir."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "Hamza: “I like team sports.” → “Hamza says that he ____ team sports.” Which one is correct?",
+   "options": [
+    "likes",
+    "like",
+    "liking",
+    "to like"
+   ],
+   "explanation": "“Says” geniş zamanda olduğu için cümlenin zamanı değişmez. “He” için fiil -s alır."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "Selin: “My team won.” → “Selin says that ____ team won.” Which word is correct?",
+   "options": [
+    "her",
+    "my",
+    "your",
+    "she"
+   ],
+   "explanation": "Aktarırken zamir konuşan kişiye göre değişir: my → her."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "In which sport do people dive into water from high rocks?",
+   "options": [
+    "Cliff diving",
+    "Wingsuit flying",
+    "Wrestling",
+    "Archery"
+   ],
+   "explanation": "“Cliff” uçurum, “dive” dalmak demektir. “Archery” okçuluktur."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "What equipment does a skydiver need to land safely?",
+   "options": [
+    "A parachute",
+    "A racket",
+    "A helmet light",
+    "A pair of skates"
+   ],
+   "explanation": "“Parachute” paraşüttür."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "The Paralympic Games are for ____.",
+   "options": [
+    "athletes with disabilities",
+    "children under ten",
+    "retired coaches",
+    "only football players"
+   ],
+   "explanation": "Paralimpik Oyunları’nda engelli sporcular yarışır."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "You are interviewing a champion. Which question is the most suitable?",
+   "options": [
+    "How did you start this sport?",
+    "How much is this ticket?",
+    "Can you open the window?",
+    "Where is the bus stop?"
+   ],
+   "explanation": "Röportajda kişinin deneyimiyle ilgili açık uçlu sorular sorulur."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "prompt": "“The coach has announced that the match ____ on Sunday.” Which one is best?",
+   "options": [
+    "will be",
+    "being",
+    "be",
+    "to be"
+   ],
+   "explanation": "“On Sunday” gelecekteki planı anlatır. “That” cümleciğinde çekimli fiil gerekir."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "type": "tf",
+   "prompt": "An “agile” sportsperson can move quickly and easily.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Agile” çevik demektir."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "type": "tf",
+   "prompt": "“He says me that he is tired” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Say” doğrudan kişi almaz: “He tells me that …” ya da “He says that …” denir."
+  },
+  {
+   "theme": "8. Sports (Spor)",
+   "type": "tf",
+   "prompt": "Doing sports in a team can help teenagers make friends.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Takım sporları iş birliğini ve arkadaşlığı geliştirir."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "“The girl ____ sits next to me is my best friend.” Which word is correct?",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "explanation": "İnsanları tanımlayan cümleciklerde “who” kullanılır."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "“This is the park ____ we had a picnic last week.” Which word is correct?",
+   "options": [
+    "where",
+    "who",
+    "which",
+    "whose"
+   ],
+   "explanation": "Yer bildiren cümlecikte “where” kullanılır: orada piknik yaptık."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "“I have a friend ____ father is a pilot.” Which word is correct?",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "that"
+   ],
+   "explanation": "“Whose” sahiplik bildirir: babası pilot olan arkadaş."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "Someone who is relaxed and doesn’t get angry easily is ____.",
+   "options": [
+    "easygoing",
+    "bossy",
+    "selfish",
+    "stubborn"
+   ],
+   "explanation": "“Bossy” buyurgan, “selfish” bencil, “stubborn” inatçı demektir."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "“Mr. Demir, ____ teaches physics, is very funny.” Which word is correct?",
+   "options": [
+    "who",
+    "that",
+    "which",
+    "where"
+   ],
+   "explanation": "Virgüllerle ayrılan ek bilgi cümleciğinde “that” kullanılmaz."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "You didn’t understand your friend. How do you ask for clarification?",
+   "options": [
+    "What do you mean by that?",
+    "What do you do on Sundays?",
+    "What time is it now?",
+    "What a beautiful day!"
+   ],
+   "explanation": "“What do you mean?” “Ne demek istiyorsun?” demektir."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "prompt": "In which sentence can we leave out the word “who”?",
+   "options": [
+    "The man who you saw is my uncle.",
+    "The man who lives here is my uncle.",
+    "The man who called is my uncle.",
+    "The man who helped us is my uncle."
+   ],
+   "explanation": "İlgi zamiri nesne ise (you saw the man) atılabilir. Özne ise atılamaz."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "type": "tf",
+   "prompt": "A “true companion” keeps promises and shows respect.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Companion” yol arkadaşı, dost demektir."
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "type": "tf",
+   "prompt": "“The book who I read was great” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Book” nesnedir, “which” ya da “that” gerekir. Zamir hiç kullanılmayabilir de: “The book I read …”"
+  },
+  {
+   "theme": "9. My Friends (Arkadaşlarım)",
+   "type": "tf",
+   "prompt": "A “reliable” friend is someone you can never trust.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Reliable” güvenilir demektir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "“Turkish people are not only hospitable ____ also generous.” Which word is correct?",
+   "options": [
+    "but",
+    "and",
+    "or",
+    "so"
+   ],
+   "explanation": "Kalıp “not only … but also …” biçimindedir: yalnızca … değil, aynı zamanda …"
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "“____ men nor women deserve inequality.” Which word completes the sentence?",
+   "options": [
+    "Neither",
+    "Either",
+    "Both",
+    "Not only"
+   ],
+   "explanation": "“Neither … nor …” ne … ne de … demektir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "“Good friends support ____ peace and respect.” Which word is correct?",
+   "options": [
+    "both",
+    "either",
+    "neither",
+    "nor"
+   ],
+   "explanation": "“Both … and …” hem … hem de … demektir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "What is “discrimination”?",
+   "options": [
+    "Treating people unfairly for being different",
+    "Sharing your food with your neighbours",
+    "Listening to older people carefully",
+    "Helping someone cross the street"
+   ],
+   "explanation": "“Discrimination” ayrımcılık demektir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "Which sentence expresses an opinion?",
+   "options": [
+    "I believe honesty is the most important value.",
+    "The meeting starts at ten o’clock.",
+    "There are thirty students in the class.",
+    "The shop is next to the bank."
+   ],
+   "explanation": "“I believe / I think / In my opinion” görüş bildirir. Öbürleri bilgi verir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "“You can have ____ tea or coffee, not the two together.” Which word is correct?",
+   "options": [
+    "either",
+    "both",
+    "neither",
+    "not only"
+   ],
+   "explanation": "“Either … or …” ya … ya da … demektir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "prompt": "A person who welcomes guests warmly is ____.",
+   "options": [
+    "hospitable",
+    "rude",
+    "greedy",
+    "careless"
+   ],
+   "explanation": "“Hospitable” konuksever demektir. “Hospital” ile karıştırılmamalıdır."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "type": "tf",
+   "prompt": "“Neither Ali nor Can didn’t come” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Neither … nor …” zaten olumsuzdur. Doğrusu: “Neither Ali nor Can came.”"
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "type": "tf",
+   "prompt": "Nasreddin Hodja is known for stories that are both funny and wise.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Humorist” güldürü ustası, “wise” bilge demektir."
+  },
+  {
+   "theme": "10. Values and Norms (Değerler ve Kurallar)",
+   "type": "tf",
+   "prompt": "“Tolerance” means refusing to accept people with different ideas.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Tolerance” hoşgörüdür: farklı düşünce ve inançlara saygı göstermektir."
   }
  ]
 }

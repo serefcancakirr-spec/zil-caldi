@@ -646,6 +646,342 @@
    ],
    "correct": 0,
    "explanation": "Kazaskerlik I. Murad döneminde kuruldu. Kazaskerler Divan’da adalet ve eğitim işlerinden sorumluydu."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Osmanlı’da fethedilen yerlerde Hristiyan ailelerin çocuklarının devlet hizmeti için yetiştirilmesine ne ad verilir?",
+   "options": [
+    "Devşirme",
+    "İltizam",
+    "Müsadere",
+    "İkta"
+   ],
+   "explanation": "Devşirilen çocuklar Yeniçeri Ocağı’na ya da yeteneklerine göre saraydaki Enderun’a alınırdı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Osmanlı’nın iskân politikasında göçebelere yerleştikleri yerde vergi kolaylığı tanımasının amacı nedir?",
+   "options": [
+    "Yeni topraklarda kalıcı olmak",
+    "Göçebeleri ordudan uzaklaştırmak",
+    "Köylerin nüfusunu azaltmak",
+    "Yerli halkı göçe zorlamak"
+   ],
+   "explanation": "Yerleşenler toprağı işledi, yolları korudu ve fethedilen yerlerde Osmanlı düzenini güçlendirdi."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Sefer sırasında ele geçirilen toprakların nüfus ve gelirinin yazıldığı defterler hangileridir?",
+   "options": [
+    "Tahrir defterleri",
+    "Mühimme defterleri",
+    "Şer’iyye sicilleri",
+    "Ruznamçeler"
+   ],
+   "explanation": "Tahrirle vergi kaynakları belirlenir, tımarlar dağıtılırdı. Mühimme defterlerinde ise Divan kararları yer alır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "type": "tf",
+   "prompt": "İstimalet politikası, fethedilen yerlerdeki halkı zorla din değiştirmeye dayanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İstimalet gönül kazanma demektir. Halkın inancına, diline ve mülküne dokunulmamış, vergide kolaylık sağlanmıştır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "prompt": "Osman Gazi’nin kayınpederi ve hocası olarak bilinen Ahi büyüğü kimdir?",
+   "options": [
+    "Şeyh Edebali",
+    "Akşemseddin",
+    "Molla Fenari",
+    "Hacı Bayram-ı Veli"
+   ],
+   "explanation": "Şeyh Edebali’nin öğütleri, devlet adamının adaletli ve sabırlı olması gerektiğini vurgular."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "prompt": "İznik Medresesi’nin ilk müderrisi olarak kabul edilen âlim kimdir?",
+   "options": [
+    "Davud-ı Kayserî",
+    "Ali Kuşçu",
+    "Ebussuud Efendi",
+    "Kâtip Çelebi"
+   ],
+   "explanation": "Orhan Bey onu Kayseri’den davet etmiştir. Ali Kuşçu, Fatih döneminde İstanbul’a gelmiştir."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "prompt": "Osmanlı’da ilk şeyhülislam kabul edilen âlim kimdir?",
+   "options": [
+    "Molla Fenari",
+    "Molla Gürani",
+    "Zembilli Ali Efendi",
+    "Kemalpaşazade"
+   ],
+   "explanation": "II. Murad döneminde bu göreve getirilmiştir. Bursa’da kadılık ve müderrislik de yapmıştır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "type": "tf",
+   "prompt": "Ahi teşkilatı, esnafın dayanışmasını ve ahlaki eğitimini sağlayarak Osmanlı şehir hayatının gelişmesine katkı yapmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ahilik, çırak-kalfa-usta düzeniyle meslek eğitimini ve ticaret ahlakını birlikte yürütmüştür."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "1514 Çaldıran Savaşı’nda Osmanlı ordusu hangi devleti yenmiştir?",
+   "options": [
+    "Safeviler",
+    "Memlükler",
+    "Akkoyunlular",
+    "Karamanoğulları"
+   ],
+   "explanation": "Yavuz Sultan Selim, Şah İsmail’i yenerek Doğu Anadolu’da Osmanlı egemenliğini güçlendirdi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "1526’da Macar ordusunun yaklaşık iki saatte yenildiği savaş hangisidir?",
+   "options": [
+    "Mohaç",
+    "Zigetvar",
+    "Varna",
+    "Haçova"
+   ],
+   "explanation": "Kanuni Sultan Süleyman’ın zaferinden sonra Macaristan Osmanlı etkisine girdi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "Fatih’in 1461’de Trabzon’u alması hangi sonucu doğurmuştur?",
+   "options": [
+    "Karadeniz ticaretinde Osmanlı üstünlüğünün artması",
+    "Akdeniz’in tamamen Osmanlı gölü olması",
+    "Safevi Devleti’nin yıkılması",
+    "Hint Deniz Seferleri’nin başlaması"
+   ],
+   "explanation": "Trabzon Rum İmparatorluğu sona erdi. 1475’te Kırım’ın bağlanmasıyla Karadeniz’deki üstünlük pekişti."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "type": "tf",
+   "prompt": "1639 Kasr-ı Şirin Antlaşması, bugünkü Türkiye-İran sınırının temelini oluşturmuştur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Antlaşma IV. Murad döneminde Safevilerle imzalanmıştır. Sınır zamanla küçük değişikliklerle korunmuştur."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "Osmanlı’da toprağın gelirini alan ve karşılığında atlı asker (cebelü) yetiştiren görevliye ne ad verilir?",
+   "options": [
+    "Tımarlı sipahi",
+    "Yeniçeri",
+    "Mültezim",
+    "Kapıkulu süvarisi"
+   ],
+   "explanation": "Tımarlı sipahiler maaş almaz, bölgelerinin vergisini toplar ve sefere atlı askerleriyle katılırdı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "Fatih Kanunnamesi’ndeki kardeş katline izin veren hükmün gerekçesi nedir?",
+   "options": [
+    "Devletin bölünmesini önlemek",
+    "Hazine gelirini artırmak",
+    "Yeniçeri sayısını azaltmak",
+    "Sancağa çıkmayı yaygınlaştırmak"
+   ],
+   "explanation": "Taht kavgalarının devleti Fetret Devri’ndeki gibi sarsması istenmemiştir."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "17. yüzyılda tımar sisteminin bozulup iltizamın yaygınlaşmasının nedenlerinden biri nedir?",
+   "options": [
+    "Devletin nakit para ihtiyacının artması",
+    "Vergi verenlerin tamamen kalmaması",
+    "Tarımın bütünüyle terk edilmesi",
+    "Kapıkulu askerinin kaldırılması"
+   ],
+   "explanation": "İltizamda vergi toplama hakkı peşin parayla mültezimlere verilirdi. Uzun savaşlar nakit ihtiyacını artırdı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "type": "tf",
+   "prompt": "Divan-ı Hümayun’a Fatih Sultan Mehmed’den sonra genellikle padişahlar başkanlık etmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Fatih döneminden itibaren Divan’a çoğunlukla sadrazam başkanlık etmiştir. Padişah toplantıyı kafes arkasından izleyebilirdi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Hindistan’a deniz yoluyla giden Avrupalı denizci kimdir?",
+   "options": [
+    "Vasco da Gama",
+    "Kristof Kolomb",
+    "Macellan",
+    "Amerigo Vespucci"
+   ],
+   "explanation": "1498’de Ümit Burnu’nu dolaşarak Hindistan’a ulaşmıştır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Coğrafi Keşifler’in Osmanlı ekonomisine etkisi nedir?",
+   "options": [
+    "Akdeniz ticaret yollarının önem kaybetmesi",
+    "İpek Yolu gelirlerinin katlanarak artması",
+    "Osmanlı’nın Amerika’da sömürge kurması",
+    "Avrupa’dan gelen gümüşün tamamen kesilmesi"
+   ],
+   "explanation": "Ticaret okyanuslara kaydı. Avrupa’ya akan bol gümüş, Osmanlı’da da fiyatların yükselmesine yol açtı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Avrupa, Afrika ve Amerika arasındaki “üçgen ticaret”te Afrika’dan Amerika’ya ne götürülmüştür?",
+   "options": [
+    "Köleleştirilmiş insanlar",
+    "İşlenmiş pamuklu kumaş",
+    "Şeker, kahve ve tütün",
+    "Ateşli silahlar"
+   ],
+   "explanation": "Milyonlarca Afrikalı zorla Amerika’daki plantasyonlara götürülüp çalıştırıldı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "type": "tf",
+   "prompt": "Osmanlı donanması, Hint Deniz Seferleri ile Portekizlilerin Hint Okyanusu’ndaki etkisini kırmaya çalışmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Seferlere Hadım Süleyman Paşa, Piri Reis, Murat Reis ve Seydi Ali Reis komuta etmiştir."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "1511’de Anadolu’da çıkan ve Safevilerin desteklediği isyan hangisidir?",
+   "options": [
+    "Şahkulu İsyanı",
+    "Patrona Halil İsyanı",
+    "Kabakçı Mustafa İsyanı",
+    "Şeyh Bedreddin İsyanı"
+   ],
+   "explanation": "II. Bayezid döneminde çıkmış ve Yavuz’un tahta geçiş sürecini etkilemiştir."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "17. yüzyıldaki yeniçeri (İstanbul) isyanlarının başlıca nedenlerinden biri nedir?",
+   "options": [
+    "Maaşların değeri düşük parayla ödenmesi",
+    "Askerlerin sefere hiç çıkarılmaması",
+    "Ocağın kapatılıp dağıtılması",
+    "Yeniçerilere tımar verilmesi"
+   ],
+   "explanation": "Akçenin değerinin düşürülmesi askerlerin alım gücünü azaltmış ve isyanlara yol açmıştır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "1622’de yeniçerilerin isyanıyla tahttan indirilip öldürülen padişah kimdir?",
+   "options": [
+    "II. Osman",
+    "IV. Murad",
+    "III. Ahmed",
+    "I. Ahmed"
+   ],
+   "explanation": "Genç Osman, yeniçerilerin yerine yeni bir ordu kurmayı düşünüyordu."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "type": "tf",
+   "prompt": "Celali İsyanları, adını isyanları bastıran sadrazam Celal Paşa’dan almıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ad, 1519’da Tokat-Bozok çevresinde ayaklanan Bozoklu Celal’den gelir."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "1513’te çizdiği dünya haritasında Amerika kıyılarını da gösteren Osmanlı denizcisi kimdir?",
+   "options": [
+    "Piri Reis",
+    "Barbaros Hayreddin Paşa",
+    "Turgut Reis",
+    "Seydi Ali Reis"
+   ],
+   "explanation": "Piri Reis’in Kitab-ı Bahriye adlı eseri de Akdeniz limanlarını ayrıntılı anlatır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "Fatih’in daveti üzerine İstanbul’a gelerek medreselerde matematik ve astronomi dersleri veren bilgin kimdir?",
+   "options": [
+    "Ali Kuşçu",
+    "Matrakçı Nasuh",
+    "Takiyüddin",
+    "Kâtip Çelebi"
+   ],
+   "explanation": "Ali Kuşçu daha önce Semerkant’ta Uluğ Bey’in gözlemevinde çalışmıştır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "Gezdiği yerleri on ciltlik Seyahatname’sinde anlatan 17. yüzyıl yazarı kimdir?",
+   "options": [
+    "Evliya Çelebi",
+    "Kâtip Çelebi",
+    "Naima",
+    "Peçevi"
+   ],
+   "explanation": "Eser, dönemin şehirleri, yaşayışı ve dili hakkında önemli bir kaynaktır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "type": "tf",
+   "prompt": "Süleymaniye Camii, Mimar Sinan’ın “çıraklık eserim” dediği yapıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sinan’ın çıraklık eseri Şehzade Camii, kalfalık eseri Süleymaniye, ustalık eseri Selimiye’dir."
   }
  ]
 }

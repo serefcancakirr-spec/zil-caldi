@@ -110,3 +110,115 @@ F Your great-grandmother is your mother’s sister.
 > “Great-grandmother” büyük büyükannedir. Annenin kız kardeşi “aunt”tur.
 F The past form of “eat” is “eated”.
 > “Eat” düzensiz bir fiildir, geçmiş zaman biçimi “ate”tir.
+# @ 5. Mahalle, Şehir ve Sosyal Hayat
+? “I ____ to school by bike when it started to rain.” Which one is correct?
+= was going | go | am going | have gone
+> Devam eden uzun eylem past progressive, onu kesen kısa eylem past simple ile anlatılır.
+? Choose the correct question tag: “You came to school on foot yesterday, ____?”
+= didn’t you | did you | weren’t you | don’t you
+> Cümle olumlu ve geçmiş zamanda olduğu için soru eki “didn’t you” olur.
+? Where do you go to buy medicine?
+= To a pharmacy | To a gym | To a ferry | To a cinema
+> “Pharmacy” (ya da “chemist’s”) eczane demektir.
+? Which means of transport travels on water?
+= A ferry | A tram | An underground | A lorry
+> “Ferry” feribottur. “Tram” tramvay, “underground” metro, “lorry” kamyondur.
+? “E-scooters don’t pollute the air.” Which adjective describes them best?
+= Eco-friendly | Expensive | Crowded | Unreliable
+> “Eco-friendly” çevre dostu demektir.
+? “What were you doing at 8 p.m. last night?” Choose the best answer.
+= I was watching a match. | I watch a match. | I’m watching a match. | I will watch a match.
+> Soru past progressive ile sorulduğu için cevap da “was/were + -ing” ile verilir.
+? “The doctor ____ my blood pressure while the nurse was writing the results.” Which one is best?
+= was checking | checks | is checking | has checked
+> “While” ile geçmişte aynı anda süren iki eylem anlatılır.
+T “Public transport” includes buses, trams and trains that everyone can use.
+> “Public transport” toplu taşımadır.
+F We use a bandage to surf the Net.
+> “Bandage” sargı bezidir. “Surf the Net” ise internette gezinmektir.
+F In “When the bus arrived, we were waiting”, the waiting started after the bus arrived.
+> Bekleme eylemi otobüs geldiğinde zaten sürüyordu.
+# @ 6. Dünya ve Kültür
+? “I have lived in Portugal ____ 2020.” Which word is correct?
+= since | for | already | just
+> “Since” başlangıç noktasını (2020), “for” süreyi (five years) belirtir.
+? A person from the Netherlands is ____.
+= Dutch | Danish | Polish | Swiss
+> Hollandalı “Dutch”tır. “Danish” Danimarkalı, “Polish” Polonyalı, “Swiss” İsviçrelidir.
+? “How ____ time do we have before the flight?” Which word is correct?
+= much | many | some | few
+> “Time” (zaman) sayılamayan bir isimdir, bu yüzden “how much” kullanılır.
+? “You ____ bring any food. We have already ordered everything.” Which one is best?
+= needn’t | must | need to | should
+> “Needn’t” gerek olmadığını anlatır.
+? Choose the correct question tag: “You’ve eaten sushi before, ____?”
+= haven’t you | have you | didn’t you | don’t you
+> “You’ve eaten” = “You have eaten”. Olumlu cümlenin soru eki “haven’t you” olur.
+? “Mum has ____ baked a cake. It’s still hot!” Which word is best?
+= just | since | for | yet
+> “Just” çok kısa süre önce olmuş eylemlerde kullanılır.
+? “After three lessons, she ____ to cook a traditional dish by herself.” Which one is correct?
+= was able | can | could be | is able of
+> “Was able to” geçmişte başarılan bir işi anlatır.
+T Egypt is a country in Africa.
+> Mısır Afrika kıtasındadır, bir bölümü (Sina) Asya’da yer alır.
+F “Can I have some informations, please?” is a correct sentence.
+> “Information” sayılamaz ve -s almaz: “some information”.
+T “I have been to Spain” means I visited Spain and came back.
+> “Have gone to” ise kişinin gittiğini ve hâlâ orada olduğunu anlatır.
+# @ 7. Doğa ve Küresel Sorunlar
+? “People ____ recycle help the environment.” Which word is correct?
+= who | which | where | whose
+> “Who” insanlar için, “which” hayvan ve nesneler için kullanılır.
+? Which one is a renewable energy source?
+= Solar energy | Coal | Natural gas | Petrol
+> “Renewable” yenilenebilir demektir. Öbürleri fosil yakıttır.
+? What does “deforestation” mean?
+= Cutting down large areas of trees | Planting new trees in a city | Protecting wild animals | Cleaning rivers and lakes
+> “Deforestation” ormansızlaşmadır.
+? “The river is polluted, ____ people can’t swim there.” Which word is best?
+= so | because | but | although
+> “So” sonuç bildirir: Nehir kirli, bu yüzden yüzülemiyor.
+? “We should ____ awareness about climate change.” Which verb is correct?
+= raise | rise | grow | lift
+> “Raise awareness” farkındalık oluşturmak demektir.
+? What is a “water shortage”?
+= A situation with not enough water | A very big wave in the sea | A machine that cleans water | A long river
+> “Shortage” kıtlık, eksiklik demektir.
+? “This is the project ____ won the environment prize.” Which word is correct?
+= that | who | where | whose
+> “That” nesneler için “which” yerine kullanılabilir.
+T Turning off the lights when you leave a room is a way to use energy efficiently.
+> “Efficiently” verimli biçimde demektir.
+F “To reuse” something means to throw it away after one use.
+> “Reuse” yeniden kullanmak demektir.
+F Carbon footprint is the mark that your shoes leave in the mud.
+> “Carbon footprint” karbon ayak izidir: Etkinliklerimizin yol açtığı sera gazı miktarını anlatır.
+# @ 8. Evren ve Gelecek
+? “If you heat ice, it ____.” Which one is correct?
+= melts | melted | would melt | is melting
+> Her zaman geçerli olaylarda zero conditional kullanılır: If + present simple, present simple.
+? “If we work hard, we ____ a space colony on Mars one day.” Which one is best?
+= will build | built | would build | have built
+> Gelecekteki olası durumlarda: If + present simple, will + fiil.
+? What does an astronaut use to travel into space?
+= A spacecraft | A telescope | A comet | A galaxy
+> “Spacecraft” uzay aracıdır. “Telescope” ile uzay gözlenir.
+? What do we call the path of a planet around a star?
+= An orbit | A rocket | A meteor | A creature
+> “Orbit” yörünge demektir.
+? “The rocket will ____ at 9 a.m. from the space centre.” Which phrasal verb is correct?
+= take off | take after | put off | turn off
+> “Take off” kalkmak, havalanmak demektir. “Put off” ertelemektir.
+? Which planet is the closest to the Sun?
+= Mercury | Venus | Mars | Neptune
+> Güneş’e en yakın gezegen Merkür’dür.
+? Which word means “very small”?
+= tiny | huge | weird | rare
+> “Tiny” minicik, “huge” kocaman, “weird” tuhaf, “rare” nadir demektir.
+T Astronauts wear special suits when they go on a spacewalk.
+> “Spacewalk” uzay yürüyüşüdür. Uzay giysisi oksijen ve koruma sağlar.
+F “If it will rain, we will stay at home” is a correct sentence.
+> “If” bölümünde “will” kullanılmaz: “If it rains, we will stay at home.”
+T The Milky Way is the galaxy that includes our solar system.
+> “Milky Way” Samanyolu Galaksisi’dir.

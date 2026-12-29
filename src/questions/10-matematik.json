@@ -909,6 +909,438 @@
    ],
    "correct": 0,
    "explanation": "Karekök fonksiyonu x ≥ 0 için artandır: f(4) = 2, f(9) = 3."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.4",
+   "prompt": "f(x) = 1/(x − 2) + 3 fonksiyonunun görüntü kümesi hangisidir?",
+   "options": [
+    "ℝ − {3}",
+    "ℝ − {2}",
+    "ℝ − {0}",
+    "ℝ"
+   ],
+   "explanation": "1/(x − 2) hiçbir zaman 0 olmaz, bu yüzden f(x) hiçbir zaman 3 olmaz. 2 ise tanım kümesinin dışında kalır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.4",
+   "prompt": "f(x) = 1/x fonksiyonunun grafiğini 5 birim sola, 1 birim aşağı kaydıran bir öğrenci hangi fonksiyonu elde eder?",
+   "options": [
+    "y = 1/(x + 5) − 1",
+    "y = 1/(x − 5) − 1",
+    "y = 1/(x + 5) + 1",
+    "y = 1/(x − 1) + 5"
+   ],
+   "explanation": "Sola öteleme paydada + ile, aşağı öteleme kesrin dışında − ile gösterilir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.4",
+   "prompt": "f(x) = 1/x fonksiyonunun grafiği koordinat düzleminin hangi bölgelerindedir?",
+   "options": [
+    "I ve III",
+    "I ve II",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "explanation": "x pozitifken f(x) de pozitif, x negatifken f(x) de negatiftir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.4",
+   "type": "tf",
+   "prompt": "f(x) = 1/x fonksiyonunun grafiği orijinden geçer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "x = 0 için fonksiyon tanımsızdır ve 1/x hiçbir zaman 0 olmaz. Grafik eksenleri kesmez."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.5",
+   "prompt": "f(x) = 3x − 6 fonksiyonunun tersi hangisidir?",
+   "options": [
+    "f⁻¹(x) = (x + 6)/3",
+    "f⁻¹(x) = (x − 6)/3",
+    "f⁻¹(x) = 3x + 6",
+    "f⁻¹(x) = x/3 + 6"
+   ],
+   "explanation": "y = 3x − 6 eşitliğinde x yalnız bırakılır: x = (y + 6)/3."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.5",
+   "prompt": "Bire bir ve örten bir f fonksiyonu için f(4) = 9 ise aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "f⁻¹(9) = 4",
+    "f⁻¹(4) = 9",
+    "f⁻¹(9) = 1/4",
+    "f⁻¹(4) = 1/9"
+   ],
+   "explanation": "Ters fonksiyon görüntüyü başlangıçtaki elemana geri götürür. f⁻¹, 1/f demek değildir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.5",
+   "prompt": "Tanım kümesi [0, ∞) olan f(x) = √x fonksiyonunun tersi hangisidir?",
+   "options": [
+    "f⁻¹(x) = x², x ≥ 0",
+    "f⁻¹(x) = 1/√x, x > 0",
+    "f⁻¹(x) = −√x, x ≥ 0",
+    "f⁻¹(x) = 2x, x ≥ 0"
+   ],
+   "explanation": "y = √x ise x = y²’dir. Karekökün değerleri negatif olmadığından tersin tanım kümesi x ≥ 0’dır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.5",
+   "type": "tf",
+   "prompt": "Bir fonksiyonun grafiği ile tersinin grafiği y = x doğrusuna göre simetriktir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Fonksiyonda (a, b) noktası varsa tersinde (b, a) noktası vardır. Bu iki nokta y = x doğrusuna göre simetriktir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.6",
+   "prompt": "√(x + 1) = 4 denkleminin çözümü kaçtır?",
+   "options": [
+    "15",
+    "3",
+    "17",
+    "7"
+   ],
+   "explanation": "Her iki tarafın karesi alınır: x + 1 = 16 ve x = 15."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.6",
+   "prompt": "Yukarı atılan bir topun yüksekliği h(t) = −5t² + 20t (metre) ile veriliyor. Top kaç saniye sonra yere düşer?",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "20"
+   ],
+   "explanation": "h(t) = 0 için −5t(t − 4) = 0, yani t = 0 ya da t = 4. Topun en yüksekte olduğu an 2. saniyedir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.6",
+   "prompt": "240 km’lik yol v km/h sabit hızla en çok 3 saatte alınmak isteniyor. v için hangisi doğrudur?",
+   "options": [
+    "v ≥ 80",
+    "v ≤ 80",
+    "v ≥ 72",
+    "v ≤ 720"
+   ],
+   "explanation": "Süre 240/v’dir. 240/v ≤ 3 olması için v en az 80 olmalıdır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.6",
+   "type": "tf",
+   "prompt": "x² > 9 eşitsizliğini sağlayan bütün gerçek sayılar 3’ten büyüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "−3’ten küçük sayılar da eşitsizliği sağlar. Örneğin (−4)² = 16 > 9."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.1",
+   "prompt": "1, 2, 3, 4 rakamlarıyla rakamları farklı kaç tane üç basamaklı sayı yazılabilir?",
+   "options": [
+    "24",
+    "64",
+    "12",
+    "4"
+   ],
+   "explanation": "4 · 3 · 2 = 24. Rakamlar tekrar edebilseydi 4 · 4 · 4 = 64 olurdu."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.1",
+   "prompt": "6 kişilik bir gruptan 2 temsilci kaç farklı şekilde seçilebilir?",
+   "options": [
+    "15",
+    "30",
+    "12",
+    "36"
+   ],
+   "explanation": "Seçimde sıra önemli değildir: 6 · 5 / 2 = 15. Sırayı da sayan 30 bulur."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.1",
+   "prompt": "Her basamağında 0-9 arası bir rakam bulunan 4 haneli bir telefon şifresi kaç farklı biçimde oluşturulabilir?",
+   "options": [
+    "10 000",
+    "5040",
+    "40",
+    "9000"
+   ],
+   "explanation": "Rakamlar tekrar edebilir ve şifre 0 ile başlayabilir: 10 · 10 · 10 · 10 = 10 000."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.1",
+   "type": "tf",
+   "prompt": "5 kişiden 2 kişi seçmenin yolu sayısı, 5 kişiden 3 kişi seçmenin yolu sayısına eşittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "2 kişiyi seçmek, geride kalan 3 kişiyi belirlemek demektir. İkisi de 10’dur."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.2",
+   "prompt": "Algoritma: “S = 0 al. k = 1’den 5’e kadar her k için S’ye k ekle. S’yi yaz.” Ekrana ne yazılır?",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "120"
+   ],
+   "explanation": "1 + 2 + 3 + 4 + 5 = 15. 120, bu sayıların çarpımıdır."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.2",
+   "prompt": "Algoritma: “x’i al. x < 0 ise −x yaz, değilse x yaz.” Bu algoritma neyi hesaplar?",
+   "options": [
+    "x’in mutlak değerini",
+    "x’in karesini",
+    "x’in tersini",
+    "x’in karekökünü"
+   ],
+   "explanation": "Negatif sayıların işareti değiştirilir, öbürleri aynen yazılır. Bu mutlak değerdir."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.2",
+   "prompt": "Algoritma: “a = 2 al. Şu işlemi 4 kez yap: a’yı 2 ile çarp. a’yı yaz.” Ekrana ne yazılır?",
+   "options": [
+    "32",
+    "16",
+    "8",
+    "10"
+   ],
+   "explanation": "a sırasıyla 4, 8, 16 ve 32 olur. İlk değer 2 olduğu için sonuç 2⁵’tir."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.2",
+   "type": "tf",
+   "prompt": "Bir algoritmada adımların sırası değiştirilse de sonuç hep aynı kalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“3 ekle, sonra 2 ile çarp” ile “2 ile çarp, sonra 3 ekle” farklı sonuç verir: 1 için 8 ve 5."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "prompt": "A(−2, 1) ve B(3, 13) noktaları arasındaki uzaklık kaç birimdir?",
+   "options": [
+    "13",
+    "17",
+    "12",
+    "5"
+   ],
+   "explanation": "√(5² + 12²) = √169 = 13 birim. 17, farkların toplamıdır."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "prompt": "A(1, 2) ve B(7, 5) olmak üzere [AB]’yi |AC| = 2|CB| olacak şekilde içten bölen C noktası hangisidir?",
+   "options": [
+    "(5, 4)",
+    "(3, 3)",
+    "(4, 7/2)",
+    "(6, 9/2)"
+   ],
+   "explanation": "A’dan B’ye yolun 2/3’ü gidilir: x = 1 + 4 = 5, y = 2 + 2 = 4."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "prompt": "Orta noktası M(2, −1) olan [AB]’nin bir ucu A(5, 3) ise B noktası hangisidir?",
+   "options": [
+    "(−1, −5)",
+    "(7, 2)",
+    "(3, 4)",
+    "(−1, 5)"
+   ],
+   "explanation": "x: 2 · 2 − 5 = −1, y: 2 · (−1) − 3 = −5."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "type": "tf",
+   "prompt": "(3, 4) noktasının orijine uzaklığı ile (−3, 4) noktasının orijine uzaklığı eşittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkisinin de orijine uzaklığı √(9 + 16) = 5 birimdir."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.2",
+   "prompt": "(1, 3) ve (4, 9) noktalarından geçen doğrunun eğimi kaçtır?",
+   "options": [
+    "2",
+    "1/2",
+    "3",
+    "6"
+   ],
+   "explanation": "Eğim = (9 − 3)/(4 − 1) = 6/3 = 2."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.2",
+   "prompt": "y = 3x + 2 doğrusuna dik olan doğrunun eğimi kaçtır?",
+   "options": [
+    "−1/3",
+    "3",
+    "−3",
+    "1/3"
+   ],
+   "explanation": "Dik doğruların eğimleri çarpımı −1’dir. Eğimi 3 olan doğrular ise birbirine paraleldir."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.2",
+   "prompt": "Eğimi 4 olan ve (0, −5) noktasından geçen doğrunun denklemi hangisidir?",
+   "options": [
+    "y = 4x − 5",
+    "y = −5x + 4",
+    "y = 4x + 5",
+    "y = 4x"
+   ],
+   "explanation": "(0, −5) noktası doğrunun y eksenini kestiği yerdir. y = mx + n’de m = 4, n = −5 yazılır."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.2",
+   "type": "tf",
+   "prompt": "x eksenine paralel bir doğrunun eğimi tanımsızdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "x eksenine paralel doğrunun eğimi 0’dır. Eğimi tanımsız olan, y eksenine paralel doğrudur."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.1",
+   "prompt": "Bir zar atılıyor ve gelen sayının çift olduğu biliniyor. Bu sayının 4’ten büyük olma olasılığı kaçtır?",
+   "options": [
+    "1/3",
+    "1/6",
+    "1/2",
+    "2/3"
+   ],
+   "explanation": "Çift sayılar 2, 4 ve 6’dır. Bunlardan yalnızca 6, 4’ten büyüktür."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.1",
+   "prompt": "Torbada 3 kırmızı, 2 mavi top var. Geri konmadan iki top çekiliyor. İlk topun kırmızı olduğu biliniyorsa ikincinin de kırmızı olma olasılığı kaçtır?",
+   "options": [
+    "1/2",
+    "3/5",
+    "2/5",
+    "3/10"
+   ],
+   "explanation": "Geriye 2’si kırmızı 4 top kalır: 2/4 = 1/2. 3/10, iki topun da kırmızı olma olasılığıdır."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.1",
+   "prompt": "P(A ∩ B) = 0,2 ve P(B) = 0,5 ise P(A | B) kaçtır?",
+   "options": [
+    "0,4",
+    "0,1",
+    "0,7",
+    "0,3"
+   ],
+   "explanation": "P(A | B) = P(A ∩ B) / P(B) = 0,2 / 0,5 = 0,4."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.1",
+   "type": "tf",
+   "prompt": "P(A | B) ile P(B | A) her zaman birbirine eşittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Paydaları farklıdır. Kedinin dört ayaklı olma olasılığı ile dört ayaklının kedi olma olasılığı aynı değildir."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.2",
+   "prompt": "Bir fabrikada A makinesi ürünlerin %60’ını, B makinesi %40’ını üretiyor. Hata oranları A’da %1, B’de %4’tür. Seçilen bir ürünün hatalı olma olasılığı kaçtır?",
+   "options": [
+    "%2,2",
+    "%5",
+    "%2,5",
+    "%1,6"
+   ],
+   "explanation": "0,60 · 0,01 + 0,40 · 0,04 = 0,006 + 0,016 = 0,022."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.2",
+   "prompt": "Yağmur yağma olasılığı %30’dur. Yağmurluysa maçın iptal olma olasılığı %50, yağmursuzsa %0’dır. Maçın iptal olma olasılığı kaçtır?",
+   "options": [
+    "%15",
+    "%50",
+    "%80",
+    "%20"
+   ],
+   "explanation": "0,30 · 0,50 + 0,70 · 0 = 0,15."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.2",
+   "prompt": "1000 e-postanın 200’ü istenmeyen postadır. “Ödül” kelimesi istenmeyenlerin 100’ünde, öbürlerinin 25’inde geçiyor. “Ödül” geçen bir e-postanın istenmeyen olma olasılığı kaçtır?",
+   "options": [
+    "4/5",
+    "1/2",
+    "1/5",
+    "1/8"
+   ],
+   "explanation": "“Ödül” geçen 125 e-posta vardır, 100’ü istenmeyendir: 100/125 = 4/5."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.2",
+   "type": "tf",
+   "prompt": "Nadir görülen bir hastalıkta testi pozitif çıkan bir kişinin hasta olma olasılığı, testin doğruluk oranından çok daha düşük olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hasta olmayanlar çok kalabalık olduğu için onlardaki az sayıda yanlış pozitif sonuç bile gerçek hastaların sayısını geçebilir."
   }
  ]
 }

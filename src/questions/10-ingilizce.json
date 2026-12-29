@@ -6,6 +6,10 @@
   "2. Sınıf Hayatı ve Öğrenme",
   "3. Kişisel Yaşam ve İyi Oluş",
   "4. Aile Hayatı ve Ev",
+  "5. Mahalle, Şehir ve Sosyal Hayat",
+  "6. Dünya ve Kültür",
+  "7. Doğa ve Küresel Sorunlar",
+  "8. Evren ve Gelecek",
   "B1 · Dilbilgisi",
   "B1 · Kelime"
  ],
@@ -1000,6 +1004,446 @@
    ],
    "correct": 1,
    "explanation": "“Eat” düzensiz bir fiildir, geçmiş zaman biçimi “ate”tir."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "“I ____ to school by bike when it started to rain.” Which one is correct?",
+   "options": [
+    "was going",
+    "go",
+    "am going",
+    "have gone"
+   ],
+   "explanation": "Devam eden uzun eylem past progressive, onu kesen kısa eylem past simple ile anlatılır."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "Choose the correct question tag: “You came to school on foot yesterday, ____?”",
+   "options": [
+    "didn’t you",
+    "did you",
+    "weren’t you",
+    "don’t you"
+   ],
+   "explanation": "Cümle olumlu ve geçmiş zamanda olduğu için soru eki “didn’t you” olur."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "Where do you go to buy medicine?",
+   "options": [
+    "To a pharmacy",
+    "To a gym",
+    "To a ferry",
+    "To a cinema"
+   ],
+   "explanation": "“Pharmacy” (ya da “chemist’s”) eczane demektir."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "Which means of transport travels on water?",
+   "options": [
+    "A ferry",
+    "A tram",
+    "An underground",
+    "A lorry"
+   ],
+   "explanation": "“Ferry” feribottur. “Tram” tramvay, “underground” metro, “lorry” kamyondur."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "“E-scooters don’t pollute the air.” Which adjective describes them best?",
+   "options": [
+    "Eco-friendly",
+    "Expensive",
+    "Crowded",
+    "Unreliable"
+   ],
+   "explanation": "“Eco-friendly” çevre dostu demektir."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "“What were you doing at 8 p.m. last night?” Choose the best answer.",
+   "options": [
+    "I was watching a match.",
+    "I watch a match.",
+    "I’m watching a match.",
+    "I will watch a match."
+   ],
+   "explanation": "Soru past progressive ile sorulduğu için cevap da “was/were + -ing” ile verilir."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "prompt": "“The doctor ____ my blood pressure while the nurse was writing the results.” Which one is best?",
+   "options": [
+    "was checking",
+    "checks",
+    "is checking",
+    "has checked"
+   ],
+   "explanation": "“While” ile geçmişte aynı anda süren iki eylem anlatılır."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "type": "tf",
+   "prompt": "“Public transport” includes buses, trams and trains that everyone can use.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Public transport” toplu taşımadır."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "type": "tf",
+   "prompt": "We use a bandage to surf the Net.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Bandage” sargı bezidir. “Surf the Net” ise internette gezinmektir."
+  },
+  {
+   "theme": "5. Mahalle, Şehir ve Sosyal Hayat",
+   "type": "tf",
+   "prompt": "In “When the bus arrived, we were waiting”, the waiting started after the bus arrived.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bekleme eylemi otobüs geldiğinde zaten sürüyordu."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "“I have lived in Portugal ____ 2020.” Which word is correct?",
+   "options": [
+    "since",
+    "for",
+    "already",
+    "just"
+   ],
+   "explanation": "“Since” başlangıç noktasını (2020), “for” süreyi (five years) belirtir."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "A person from the Netherlands is ____.",
+   "options": [
+    "Dutch",
+    "Danish",
+    "Polish",
+    "Swiss"
+   ],
+   "explanation": "Hollandalı “Dutch”tır. “Danish” Danimarkalı, “Polish” Polonyalı, “Swiss” İsviçrelidir."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "“How ____ time do we have before the flight?” Which word is correct?",
+   "options": [
+    "much",
+    "many",
+    "some",
+    "few"
+   ],
+   "explanation": "“Time” (zaman) sayılamayan bir isimdir, bu yüzden “how much” kullanılır."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "“You ____ bring any food. We have already ordered everything.” Which one is best?",
+   "options": [
+    "needn’t",
+    "must",
+    "need to",
+    "should"
+   ],
+   "explanation": "“Needn’t” gerek olmadığını anlatır."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "Choose the correct question tag: “You’ve eaten sushi before, ____?”",
+   "options": [
+    "haven’t you",
+    "have you",
+    "didn’t you",
+    "don’t you"
+   ],
+   "explanation": "“You’ve eaten” = “You have eaten”. Olumlu cümlenin soru eki “haven’t you” olur."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "“Mum has ____ baked a cake. It’s still hot!” Which word is best?",
+   "options": [
+    "just",
+    "since",
+    "for",
+    "yet"
+   ],
+   "explanation": "“Just” çok kısa süre önce olmuş eylemlerde kullanılır."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "prompt": "“After three lessons, she ____ to cook a traditional dish by herself.” Which one is correct?",
+   "options": [
+    "was able",
+    "can",
+    "could be",
+    "is able of"
+   ],
+   "explanation": "“Was able to” geçmişte başarılan bir işi anlatır."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "type": "tf",
+   "prompt": "Egypt is a country in Africa.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Mısır Afrika kıtasındadır, bir bölümü (Sina) Asya’da yer alır."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "type": "tf",
+   "prompt": "“Can I have some informations, please?” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Information” sayılamaz ve -s almaz: “some information”."
+  },
+  {
+   "theme": "6. Dünya ve Kültür",
+   "type": "tf",
+   "prompt": "“I have been to Spain” means I visited Spain and came back.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Have gone to” ise kişinin gittiğini ve hâlâ orada olduğunu anlatır."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "“People ____ recycle help the environment.” Which word is correct?",
+   "options": [
+    "who",
+    "which",
+    "where",
+    "whose"
+   ],
+   "explanation": "“Who” insanlar için, “which” hayvan ve nesneler için kullanılır."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "Which one is a renewable energy source?",
+   "options": [
+    "Solar energy",
+    "Coal",
+    "Natural gas",
+    "Petrol"
+   ],
+   "explanation": "“Renewable” yenilenebilir demektir. Öbürleri fosil yakıttır."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "What does “deforestation” mean?",
+   "options": [
+    "Cutting down large areas of trees",
+    "Planting new trees in a city",
+    "Protecting wild animals",
+    "Cleaning rivers and lakes"
+   ],
+   "explanation": "“Deforestation” ormansızlaşmadır."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "“The river is polluted, ____ people can’t swim there.” Which word is best?",
+   "options": [
+    "so",
+    "because",
+    "but",
+    "although"
+   ],
+   "explanation": "“So” sonuç bildirir: Nehir kirli, bu yüzden yüzülemiyor."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "“We should ____ awareness about climate change.” Which verb is correct?",
+   "options": [
+    "raise",
+    "rise",
+    "grow",
+    "lift"
+   ],
+   "explanation": "“Raise awareness” farkındalık oluşturmak demektir."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "What is a “water shortage”?",
+   "options": [
+    "A situation with not enough water",
+    "A very big wave in the sea",
+    "A machine that cleans water",
+    "A long river"
+   ],
+   "explanation": "“Shortage” kıtlık, eksiklik demektir."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "prompt": "“This is the project ____ won the environment prize.” Which word is correct?",
+   "options": [
+    "that",
+    "who",
+    "where",
+    "whose"
+   ],
+   "explanation": "“That” nesneler için “which” yerine kullanılabilir."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "type": "tf",
+   "prompt": "Turning off the lights when you leave a room is a way to use energy efficiently.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Efficiently” verimli biçimde demektir."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "type": "tf",
+   "prompt": "“To reuse” something means to throw it away after one use.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Reuse” yeniden kullanmak demektir."
+  },
+  {
+   "theme": "7. Doğa ve Küresel Sorunlar",
+   "type": "tf",
+   "prompt": "Carbon footprint is the mark that your shoes leave in the mud.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Carbon footprint” karbon ayak izidir: Etkinliklerimizin yol açtığı sera gazı miktarını anlatır."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "“If you heat ice, it ____.” Which one is correct?",
+   "options": [
+    "melts",
+    "melted",
+    "would melt",
+    "is melting"
+   ],
+   "explanation": "Her zaman geçerli olaylarda zero conditional kullanılır: If + present simple, present simple."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "“If we work hard, we ____ a space colony on Mars one day.” Which one is best?",
+   "options": [
+    "will build",
+    "built",
+    "would build",
+    "have built"
+   ],
+   "explanation": "Gelecekteki olası durumlarda: If + present simple, will + fiil."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "What does an astronaut use to travel into space?",
+   "options": [
+    "A spacecraft",
+    "A telescope",
+    "A comet",
+    "A galaxy"
+   ],
+   "explanation": "“Spacecraft” uzay aracıdır. “Telescope” ile uzay gözlenir."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "What do we call the path of a planet around a star?",
+   "options": [
+    "An orbit",
+    "A rocket",
+    "A meteor",
+    "A creature"
+   ],
+   "explanation": "“Orbit” yörünge demektir."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "“The rocket will ____ at 9 a.m. from the space centre.” Which phrasal verb is correct?",
+   "options": [
+    "take off",
+    "take after",
+    "put off",
+    "turn off"
+   ],
+   "explanation": "“Take off” kalkmak, havalanmak demektir. “Put off” ertelemektir."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "Which planet is the closest to the Sun?",
+   "options": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "explanation": "Güneş’e en yakın gezegen Merkür’dür."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "prompt": "Which word means “very small”?",
+   "options": [
+    "tiny",
+    "huge",
+    "weird",
+    "rare"
+   ],
+   "explanation": "“Tiny” minicik, “huge” kocaman, “weird” tuhaf, “rare” nadir demektir."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "type": "tf",
+   "prompt": "Astronauts wear special suits when they go on a spacewalk.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Spacewalk” uzay yürüyüşüdür. Uzay giysisi oksijen ve koruma sağlar."
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "type": "tf",
+   "prompt": "“If it will rain, we will stay at home” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“If” bölümünde “will” kullanılmaz: “If it rains, we will stay at home.”"
+  },
+  {
+   "theme": "8. Evren ve Gelecek",
+   "type": "tf",
+   "prompt": "The Milky Way is the galaxy that includes our solar system.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Milky Way” Samanyolu Galaksisi’dir."
   }
  ]
 }

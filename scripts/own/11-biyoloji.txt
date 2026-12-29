@@ -130,3 +130,135 @@ F Kasın gevşemesi sırasında ATP hiç kullanılmaz.
 > B lenfositleri plazma hücrelerine dönüşerek antikor üretir. Bir kısmı da hafıza hücresi olur.
 F Alerji, bağışıklık sisteminin zararlı bir mikrobu hiç tanıyamaması sonucu oluşur.
 > Alerji, bağışıklık sisteminin polen gibi aslında zararsız maddelere aşırı tepki vermesidir.
+# BİY.11.1.12
+? Alerjiye yol açan maddeye ne ad verilir?
+= Alerjen | Antikor | Hormon | Enzim
+> Polen, ev tozu akarı ve bazı besinler yaygın alerjenlerdir.
+? Alerjik tepkide mast hücrelerinden salınıp kaşıntı ve kızarıklığa yol açan madde hangisidir?
+= Histamin | İnsülin | Hemoglobin | Melatonin
+> Damarları genişletir ve geçirgenliklerini artırır. Antihistaminik ilaçlar bu etkiyi azaltır.
+? Arı sokmasından sonra solunum güçlüğü ve tansiyon düşmesiyle seyreden, acil müdahale gerektiren tepki hangisidir?
+= Anafilaksi | Bağışıklık kazanma | Aşılanma | Kas yorgunluğu
+> Hemen 112 aranmalıdır. Tedavide adrenalin kullanılır.
+F Bir kişi, alerjeni ilk kez aldığında mutlaka en şiddetli tepkiyi gösterir.
+> İlk karşılaşmada bağışıklık sistemi duyarlı hâle gelir. Belirtiler genellikle sonraki karşılaşmalarda görülür.
+# BİY.11.2.1
+? Homeostazi ne demektir?
+= İç ortamın dengede tutulması | Vücudun sürekli büyümesi | Dış ortamın sabit kalması | Hücrelerin hiç değişmemesi
+> Sıcaklık, pH, su ve kan şekeri dar sınırlar içinde tutulur.
+? Vücut sıcaklığının 42 °C’yi aşması neden tehlikelidir?
+= Enzimlerin yapısı bozulur. | Kemikler erimeye başlar. | Hücre sayısı iki katına çıkar. | Kan hücreleri fotosentez yapar.
+> Enzimler proteindir. Yapıları bozulunca yaşamsal tepkimeler aksar.
+? Sağlıklı insanda atardamar kanının pH’ı hangi aralıkta tutulur?
+= 7,35-7,45 | 5,00-5,50 | 6,00-6,50 | 8,50-9,00
+> Kan hafif baziktir. Tampon maddeler, akciğer ve böbrekler bu değeri korur.
+F Homeostazi, iç ortam değerlerinin hiç değişmeden tamamen sabit kalmasıdır.
+> Değerler belirli bir aralıkta sürekli küçük değişimler gösterir. Bu yüzden dinamik denge denir.
+# BİY.11.2.2
+? Bir homeostatik mekanizmada değişikliği algılayan yapıya ne ad verilir?
+= Reseptör (almaç) | Efektör (tepki organı) | Hormon | Kontrol merkezi
+> Sıra şöyledir: reseptör algılar, kontrol merkezi değerlendirir, efektör tepki verir.
+? Vücut sıcaklığının düzenlenmesinde kontrol merkezi hangisidir?
+= Hipotalamus | Omurilik soğanı | Beyincik | Böbrek
+> Hipotalamus su dengesi, açlık ve susuzluğu da düzenler.
+? Soğukta titremenin vücuda yararı nedir?
+= Kaslar ısı üretir. | Terleme artar. | Kan şekeri depolanır. | Damarlar yüzeyde genişler.
+> Kas kasılmasında harcanan enerjinin bir bölümü ısı olarak açığa çıkar.
+T Terleme sırasında deri yüzeyindeki su buharlaşırken vücuttan ısı alır.
+> Buharlaşma ısı alan bir olaydır. Nemli havada ter zor buharlaştığı için daha çok bunalırız.
+# BİY.11.2.3
+? Kandaki kalsiyum azalınca parathormon salgılanır, kalsiyum yükselince salgı azalır. Bu hangi mekanizmadır?
+= Negatif geri bildirim | Pozitif geri bildirim | Refleks | Difüzyon
+> Sonuç, kendisini başlatan uyarıyı azaltır.
+? Aşağıdakilerden hangisi pozitif geri bildirime örnektir?
+= Pıhtılaşmada tepkimelerin hızlanması | Kan şekerinin insülinle düşürülmesi | Vücut sıcaklığının terlemeyle düşürülmesi | Su azalınca idrarın azaltılması
+> Pozitif geri bildirim değişikliği büyütür ve belirli bir olay bitince durur.
+? Evdeki termostatlı kombi, oda ısınınca kapanıp soğuyunca açılır. Bu düzen neye benzer?
+= Negatif geri bildirime | Pozitif geri bildirime | Alerjik tepkiye | Aktif taşımaya
+> Değer hedeften uzaklaşınca sistem onu geri getirir.
+F Vücuttaki denge mekanizmalarının çoğu pozitif geri bildirimle çalışır.
+> Çoğunluğu negatif geri bildirimdir. Pozitif geri bildirim doğum ve pıhtılaşma gibi az sayıda olayda görülür.
+# BİY.11.2.4
+? Dinlenirken kalp atışını yavaşlatan sistem hangisidir?
+= Parasempatik | Sempatik | Somatik | Endokrin
+> Parasempatik sistem “dinlen ve sindir”, sempatik sistem “savaş ya da kaç” durumunda etkindir.
+? Solunum ve kalp atışının ritmini düzenleyen beyin bölümü hangisidir?
+= Omurilik soğanı | Beyincik | Uç beyin kabuğu | Epifiz bezi
+> Bu bölgenin zarar görmesi yaşamı tehdit eder. Beyincik ise denge ve kas uyumundan sorumludur.
+? Sempatik sinirler uyarıldığında göz bebeklerinde ne olur?
+= Büyür | Küçülür | Değişmez | Kapanır
+> Daha çok ışık girer ve tehlike daha iyi görülür. Sindirim ise yavaşlar.
+T Otonom sinir sistemi, iç organların çalışmasını istek dışı düzenler.
+> Kalp, mide ve bezler istemli olarak yönetilmez.
+# BİY.11.2.5
+? Kan şekerini yükselten pankreas hormonu hangisidir?
+= Glukagon | İnsülin | Tiroksin | Kalsitonin
+> Karaciğerdeki glikojenin glikoza dönüşmesini sağlar.
+? Metabolizma hızını düzenleyen ve yapısında iyot bulunan hormon hangisidir?
+= Tiroksin | Adrenalin | Oksitosin | Aldosteron
+> Tiroit bezinden salgılanır. İyot eksikliği guatra yol açabilir.
+? Hormonların hedef hücreleri tanımasını sağlayan nedir?
+= Hedef hücrenin reseptörleri | Hormonun rengi | Kanın akış yönü | Sinir uçlarının uzunluğu
+> Hormon kanla her yere gider ama yalnızca uygun reseptörü olan hücreyi etkiler.
+F Hormonlar, sinir uyarılarından daha hızlı ama daha kısa süreli etki eder.
+> Tam tersine hormonların etkisi genellikle daha yavaş başlar ve daha uzun sürer.
+# BİY.11.2.6
+? Kan ile doku hücreleri arasında madde alışverişi hangi damarlarda gerçekleşir?
+= Kılcal damarlar | Atardamarlar | Toplardamarlar | Aort
+> Duvarları tek sıra hücreden oluşur ve kan burada yavaş akar.
+? Oksijeni taşıyan kan proteini hangisidir?
+= Hemoglobin | Fibrinojen | Antikor | Albümin
+> Alyuvarlarda bulunur ve yapısında demir vardır. Demir eksikliği kansızlığa yol açabilir.
+? Soğuk havada deri damarlarının daralması neyi sağlar?
+= Isı kaybının azalmasını | Terlemenin artmasını | Kan şekerinin düşmesini | Solunumun durmasını
+> Derinin yüzeyine daha az kan gelir ve vücut ısısı içeride kalır.
+T Dolaşım sistemi, hormonları salgılandıkları yerden hedef organlara taşır.
+> Besin, oksijen ve atıkları da taşıyarak sistemleri birbirine bağlar.
+# BİY.11.2.7
+? Akciğerlerde gaz alışverişinin yapıldığı yapılar hangileridir?
+= Alveoller | Bronşlar | Soluk borusu | Diyafram
+> Alveollerin duvarı ince, yüzeyi geniştir ve çevresi kılcal damarlarla kaplıdır.
+? Solunum hızını düzenleyen en önemli uyarı hangisidir?
+= Kandaki CO₂ artışı | Kandaki azot miktarı | Midenin boş olması | Kemiklerin uzunluğu
+> CO₂ artınca kan pH’ı düşer. Omurilik soğanı solunumu hızlandırır.
+? Yüksek dağlarda uzun süre kalan kişide hangi uyum görülür?
+= Alyuvar sayısının artması | Alyuvar sayısının azalması | Solunumun tamamen durması | Akciğer sayısının artması
+> Oksijen azdır. Böbreklerden salgılanan eritropoietin alyuvar üretimini artırır.
+F Nefes uzun süre tutulursa kandaki CO₂ miktarı azalır.
+> CO₂ atılamadığı için birikir ve soluma isteği doğurur.
+# BİY.11.2.8
+? Böbreğin süzme ve geri emme yapan temel birimi hangisidir?
+= Nefron | Nöron | Alveol | Villus
+> Her böbrekte yaklaşık bir milyon nefron vardır.
+? ADH hormonu böbreklerde neyi artırır?
+= Suyun geri emilimini | Glikozun atılmasını | Suyun atılmasını | Proteinin süzülmesini
+> ADH artınca idrar az ve derişik olur.
+? İdrarda sürekli protein bulunması en çok neyi düşündürür?
+= Süzme yapısında bir hasar olabileceğini | Böbreklerin çok iyi çalıştığını | Kişinin çok su içtiğini | Kan şekerinin normal olduğunu
+> Büyük proteinler sağlıklı nefronda süzülmez. Böyle bir durumda doktora gidilmelidir.
+T Böbrekler, H⁺ iyonlarını atarak kanın pH dengesine katkı sağlar.
+> Akciğerler CO₂’yi, böbrekler H⁺ ve fazla tuzu atar.
+# BİY.11.2.9
+? Koşan bir sporcunun kaslarına daha çok oksijen gitmesi için hangi iki sistem birlikte hızlanır?
+= Solunum ve dolaşım | Sindirim ve boşaltım | Üreme ve sindirim | İskelet ve boşaltım
+> Akciğerler oksijeni alır, kalp kanı daha hızlı pompalar. Sinir sistemi bu uyumu düzenler.
+? Uzun süre aç kalan birinde kan şekerinin korunmasında hangi organ glikoz sağlar?
+= Karaciğer | Akciğer | Dalak | Mide
+> Karaciğer glikojeni parçalar, gerekirse amino asitlerden glikoz yapar.
+? Çok tuzlu yiyen birinde susama hissinin yararı nedir?
+= Kanın yoğunluğunu normale döndürmek | Kan şekerini yükseltmek | Vücut sıcaklığını artırmak | Kemik yapımını hızlandırmak
+> Hipotalamus derişimi algılar, su içilir ve böbrekler fazla tuzu atar.
+F Bir organ sistemindeki bozukluk öbür sistemleri etkilemez.
+> Sistemler bağlantılıdır. Örneğin böbrek yetmezliği tansiyonu ve alyuvar yapımını da etkiler.
+# BİY.11.2.10
+? Vücudun çok su ve tuz kaybetmesi sonucu tansiyon düşmesi ve halsizlik görülmesi hangi durumun belirtisidir?
+= Dehidrasyon | Guatr | Miyop | Raşitizm
+> Bol sıvı alınmalıdır. İshal ve kusmada su ile birlikte tuz kaybı da karşılanmalıdır.
+? Tip 2 diyabette hücrelerin insüline yeterince yanıt vermemesine ne ad verilir?
+= İnsülin direnci | Bağışıklık | Alerji | Kansızlık
+> Dengeli beslenme ve düzenli hareket riski azaltır.
+? “Böbrekler yeterince çalışmazsa kanda ... birikir.” cümlesi hangisiyle tamamlanırsa uygun bir hipotez olur?
+= üre | oksijen | hemoglobin | vitamin
+> Üre protein yıkımından oluşan bir atıktır. Böbrek yetmezliğinde diyalizle uzaklaştırılır.
+T Sıcak çarpmasında vücut sıcaklığı düzenlenemediği için kişi hemen serin bir yere alınmalıdır.
+> 112 aranmalı, kişi ıslak bezlerle serinletilmelidir. Bilinci kapalı kişiye su içirilmez.

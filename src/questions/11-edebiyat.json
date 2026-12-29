@@ -482,6 +482,246 @@
    ],
    "correct": 1,
    "explanation": "Eserin amacı Araplara Türkçe öğretmek ve Türkçenin zengin bir dil olduğunu göstermektir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.3",
+   "prompt": "Olayları bilen, kahramanların aklından geçenleri de anlatan anlatıcıya ne ad verilir?",
+   "options": [
+    "İlahi (hâkim) anlatıcı",
+    "Gözlemci anlatıcı",
+    "Kahraman anlatıcı",
+    "Tanık anlatıcı"
+   ],
+   "explanation": "Gözlemci anlatıcı yalnızca dışarıdan görüneni, kahraman anlatıcı yalnızca kendi yaşadığını anlatır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.3",
+   "prompt": "Anadolu sahasında yazılan ilk şair tezkiresi hangisidir?",
+   "options": [
+    "Heşt Behişt",
+    "Mecalisü’n-Nefais",
+    "Kitab-ı Bahriye",
+    "Seyahatname"
+   ],
+   "explanation": "Sehi Bey 16. yüzyılda yazmıştır. Mecalisü’n-Nefais ise Ali Şîr Nevâî’nin Çağatay Türkçesiyle yazdığı ilk Türkçe tezkiredir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.3",
+   "prompt": "Bir roman kahramanının değişmeyen, tek yönüyle öne çıkan bir insan türünü temsil etmesine ne ad verilir?",
+   "options": [
+    "Tip",
+    "Karakter",
+    "Dekor",
+    "Çatışma"
+   ],
+   "explanation": "Cimri ya da alafranga züppe birer tiptir. Karakterin ise birçok yönü vardır ve değişebilir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.3",
+   "prompt": "Radyo tiyatrosunda mekân ve olay dinleyiciye en çok nasıl duyurulur?",
+   "options": [
+    "Ses ve konuşmayla",
+    "Kostüm ve ışıkla",
+    "Sahne dekoruyla",
+    "Dipnotlarla"
+   ],
+   "explanation": "Dinleyici görmediği için kapı gıcırtısı, ayak sesi ve ses tonu önem kazanır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.3",
+   "prompt": "Kişinin kendi hayatını kendisinin anlattığı tür hangisidir?",
+   "options": [
+    "Otobiyografi",
+    "Biyografi",
+    "Tezkire",
+    "Mülakat"
+   ],
+   "explanation": "Biyografide başkasının hayatı anlatılır. Günümüzde kullanılan kısa öz geçmiş metnine CV de denir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“Saatine baktı, pencereye gitti, geri döndü, yine saatine baktı.” cümlesinden kişinin hangi durumu çıkarılabilir?",
+   "options": [
+    "Birini merakla beklediği",
+    "Çok yorgun olduğu",
+    "Başka bir eve taşınacağı",
+    "Saatini yolda kaybettiği"
+   ],
+   "explanation": "Yazar duyguyu söylemez, davranışlarla sezdirir (gösterme tekniği)."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "Romandaki bir karakterle mülakat hazırlanırken sorulacak en uygun soru hangisidir?",
+   "options": [
+    "“O gece evden ayrılmaya sizi iten neydi?”",
+    "“Kitabınız kaç sayfadan oluşuyor?”",
+    "“Kitabın kapağını kim çizdi?”",
+    "“Kitap hangi şehirde basıldı?”"
+   ],
+   "explanation": "Soru karakterin duygu ve kararlarını açığa çıkarmalıdır. Öbürleri kitabın basımıyla ilgilidir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Biyografide bilgiler belgelere ve tanıklara dayanmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yazar kişiyi övmek ya da yermek yerine nesnel olmaya çalışmalıdır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Romanda anlatılan her olay, yazarın gerçekten başından geçmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Roman kurmacadır. Yazar yaşadıklarından yararlanabilir ama anlatıcı ile yazar aynı kişi değildir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Tezkireler roman kahramanlarının hayatını anlatan eserlerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tezkireler, şairlerin ya da başka meslekten gerçek kişilerin hayatını kısaca anlatır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.3",
+   "prompt": "Seyircide korku ve acıma duygusu uyandırarak ruhu arındırmayı amaçlayan klasik tiyatro türü hangisidir?",
+   "options": [
+    "Tragedya",
+    "Komedya",
+    "Orta oyunu",
+    "Vodvil"
+   ],
+   "explanation": "Kahramanları soylulardan seçilir. Arınmaya “katarsis” denir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.3",
+   "prompt": "Modern tiyatroda oyuncunun, sahnede yalnızken duygu ve düşüncelerini uzun uzun söylemesine ne ad verilir?",
+   "options": [
+    "Monolog",
+    "Diyalog",
+    "Replik",
+    "Suflör"
+   ],
+   "explanation": "Diyalog karşılıklı konuşmadır. Replik ise oyuncuların birbirine söylediği sözlerin her biridir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.3",
+   "prompt": "Küçürek hikâyenin en belirgin özelliği hangisidir?",
+   "options": [
+    "Az sözle yoğun anlam aktarması",
+    "Çok sayıda kahraman içermesi",
+    "Uzun betimlemelere yer vermesi",
+    "Olayları yıllara yayması"
+   ],
+   "explanation": "Birkaç cümleyle bir an ya da durum verilir. Gerisini okur tamamlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.3",
+   "prompt": "Perde açılmadan önce ya da sahneler arasında oyunun geçtiği yeri göstermek için kullanılan eşya ve düzenlemeye ne ad verilir?",
+   "options": [
+    "Dekor",
+    "Kostüm",
+    "Makyaj",
+    "Kulis"
+   ],
+   "explanation": "Kostüm oyuncunun giysisi, kulis ise sahnenin seyircinin görmediği bölümüdür."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.3",
+   "prompt": "Geleneksel Türk tiyatrosunda Hacivat ile Karagöz’ün konuşturulduğu tür hangisidir?",
+   "options": [
+    "Gölge oyunu",
+    "Orta oyunu",
+    "Meddah",
+    "Köy seyirlik oyunu"
+   ],
+   "explanation": "Orta oyununun baş kişileri Kavuklu ile Pişekâr’dır. Meddah ise tek kişilik gösteridir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“Mektubu yıllarca açmadı. Açtığında adres de gönderen de yoktu artık.” küçürek hikâyesinin teması hangisidir?",
+   "options": [
+    "Geç kalmışlık",
+    "Kahramanlık",
+    "Doğa sevgisi",
+    "Yolculuk heyecanı"
+   ],
+   "explanation": "Ertelenen bir yüzleşmenin geri dönüşü olmayan sonucu sezdirilir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "Belgeseli kurmaca filmden ayıran temel özellik hangisidir?",
+   "options": [
+    "Gerçek olayları konu alması",
+    "Müzik kullanılması",
+    "Kamerayla çekilmesi",
+    "Seyirciye salonda gösterilmesi"
+   ],
+   "explanation": "Belgesel, belge, tanık ve gerçek görüntülerle bilgi verir. Öbür özellikler ikisinde de bulunur."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Tiyatro metninde olay, kişilerin konuşmaları ve hareketleriyle ilerler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Roman ve hikâyedeki gibi olayları sürekli anlatan bir anlatıcı genellikle bulunmaz."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Bir belgesel afişinde uzun paragraflarla bütün konu ayrıntılı anlatılmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Afişte kısa, çarpıcı söz ve görsel kullanılır. Amaç dikkat çekmek ve merak uyandırmaktır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Komedya, toplumun ve insanların aksayan yönlerini güldürerek gösterir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Molière’in Cimri adlı oyunu tanınmış bir örnektir. Güldürürken düşündürmek amaçlanır."
   }
  ]
 }

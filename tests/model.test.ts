@@ -88,37 +88,20 @@ test('question files: format, themes, and every outcome code belongs to its grad
   }
 });
 
-test('own questions for grades 10 and 11: 3 multiple choice + 1 true/false per first-term outcome, 10 per theme, short, no look-alikes', () => {
-  const range = (code: string, n: number) => Array.from({ length: n }, (_, i) => `${code}.${i + 1}`);
-  const TERM1: Record<string, string[]> = {
-    '10-matematik': [...range('MAT.10.1', 4), ...range('MAT.10.2', 2), ...range('MAT.10.3', 3), ...range('MAT.10.4', 3)],
-    '10-fizik': [...range('FİZ.10.1', 3), ...range('FİZ.10.2', 5), ...range('FİZ.10.3', 2)],
-    '10-kimya': [...range('KİM.10.1', 11), 'KİM.10.2.1'],
-    '10-biyoloji': range('BİY.10.1', 10),
-    '10-tarih': [...range('TAR.10.1', 4), ...range('TAR.10.2', 3)],
-    '10-cografya': ['COĞ.10.1.1', ...range('COĞ.10.2', 2), ...range('COĞ.10.3', 5), ...range('COĞ.10.4', 2)],
-    '10-felsefe': ['FEL.10.1.1', ...range('FEL.10.2', 2), 'FEL.10.3.1', 'FEL.10.4.1'],
-    '10-din': [...range('DKAB.10.1', 3), ...range('DKAB.10.2', 3), ...range('DKAB.10.3', 4)],
-    '11-matematik': [...range('MAT.11.1', 2), ...range('MAT.11.2', 5), 'MAT.11.3.1'],
-    '11-fizik': [...range('FİZ.11.1', 10), ...range('FİZ.11.2', 4)],
-    '11-kimya': [...range('KİM.11.1', 8), ...range('KİM.11.2', 5)],
-    '11-biyoloji': range('BİY.11.1', 11),
-    '11-tarih': [...range('TAR.11.1', 4), ...range('TAR.11.2', 2)],
-    '11-cografya': ['COĞ.11.1.1', 'COĞ.11.2.1', ...range('COĞ.11.3', 2), ...range('COĞ.11.4', 2), ...range('COĞ.11.5', 3)],
-    '11-felsefe': [...range('FEL.11.1', 2), ...range('FEL.11.2', 2), ...range('FEL.11.3', 2)],
-    '11-din': [...range('DKAB.11.1', 3), ...range('DKAB.11.2', 4), ...range('DKAB.11.3', 4)],
-  };
-  const PER_THEME: Record<string, number> = { '10-edebiyat': 2, '11-edebiyat': 2, '10-ingilizce': 4, '11-ingilizce': 5 };
+test('own questions for grades 10 and 11: 3 multiple choice + 1 true/false per outcome, 10 per theme, short, no look-alikes', () => {
+  const PER_OUTCOME = ['10', '11'].flatMap((g) => ['matematik', 'fizik', 'kimya', 'biyoloji', 'tarih', 'cografya', 'felsefe', 'din'].map((x) => `${g}-${x}`));
+  const PER_THEME: Record<string, number> = { '10-edebiyat': 4, '11-edebiyat': 4, '10-ingilizce': 8, '11-ingilizce': 10 };
   const words = (x: { prompt: string; options: string[]; type?: string }) =>
     new Set(`${x.prompt} ${x.type === 'tf' ? '' : x.options.join(' ')}`.toLocaleLowerCase('tr').match(/[\p{L}\p{N}]+/gu) ?? []);
   let total = 0;
-  for (const id of [...Object.keys(TERM1), ...Object.keys(PER_THEME)]) {
+  for (const id of [...PER_OUTCOME, ...Object.keys(PER_THEME)]) {
     const pool = pools.find((p) => p.id === id)!.pool;
     const own = parseOwn(readFileSync(new URL(`../scripts/own/${id}.txt`, import.meta.url), 'utf8'), (code) => pool.questions.find((q) => q.outcome === code)?.theme);
     total += own.length;
-    if (TERM1[id]) {
-      assert.deepEqual([...new Set(own.map((q) => q.outcome))], TERM1[id], id);
-      for (const code of TERM1[id]) {
+    if (!PER_THEME[id]) {
+      const codes = Object.keys(pool.outcomes);
+      assert.deepEqual([...new Set(own.map((q) => q.outcome))], codes, id);
+      for (const code of codes) {
         const mine = own.filter((q) => q.outcome === code);
         assert.deepEqual([mine.length, mine.filter((q) => q.type === 'tf').length], [4, 1], code);
       }
@@ -144,5 +127,5 @@ test('own questions for grades 10 and 11: 3 multiple choice + 1 true/false per f
       }
     }
   }
-  assert.equal(total, 746);
+  assert.equal(total, 1440);
 });

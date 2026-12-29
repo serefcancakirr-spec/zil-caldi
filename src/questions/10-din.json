@@ -747,6 +747,342 @@
    ],
    "correct": 1,
    "explanation": "Ayette insanlar arasında hükmedildiğinde adaletle hükmedilmesi emredilir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.1",
+   "prompt": "Kur’an’da insanın yeryüzündeki sorumluluğunu anlatan kavram hangisidir?",
+   "options": [
+    "Halife",
+    "Tüccar",
+    "Misafir",
+    "Seyyah"
+   ],
+   "explanation": "Bakara suresinin 30. ayetinde yeryüzünde bir halife yaratılacağı bildirilir. Bu, insana yeryüzünü koruma ve imar etme sorumluluğu yükler."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.1",
+   "prompt": "Hz. Peygamber “Kıyamet kopuyor olsa bile elinizdeki fidanı dikin.” anlamında bir öğüt vermiştir. Bu öğüt neyi vurgular?",
+   "options": [
+    "Çevre için her koşulda çaba göstermeyi",
+    "Yalnızca meyve ağacı dikmeyi",
+    "Tarımı bırakıp ibadete yönelmeyi",
+    "Kıyametin zamanını araştırmayı"
+   ],
+   "explanation": "Sonuç görülmese bile iyilik yapmanın değerli olduğu anlatılır."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.1",
+   "prompt": "İslam’da ihtiyaçtan fazlasını tüketmek ve kaynakları boşa harcamak hangi kavramla ifade edilir?",
+   "options": [
+    "İsraf",
+    "İnfak",
+    "İhsan",
+    "İktisat"
+   ],
+   "explanation": "Araf suresinin 31. ayetinde “Yiyin, için fakat israf etmeyin.” buyrulur."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.1",
+   "type": "tf",
+   "prompt": "İslam’a göre hayvanlara eziyet etmenin ahlaki bir sakıncası yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hz. Peygamber hayvanlara merhamet etmeyi öğütlemiş, onlara eziyet etmenin ve aç bırakmanın günah olduğunu bildirmiştir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.2",
+   "prompt": "Doğruluğunu araştırmadan bir iftirayı internette paylaşan kişi hangi ayetin uyarısını dikkate almamıştır?",
+   "options": [
+    "“Gelen haberin doğruluğunu araştırın.”",
+    "“Yiyin, için fakat israf etmeyin.”",
+    "“Namazı dosdoğru kılın.”",
+    "“Ölçüyü ve tartıyı tam yapın.”"
+   ],
+   "explanation": "Hucurat suresinin 6. ayeti, haber araştırılmazsa bilmeden birilerine zarar verilebileceğini bildirir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.2",
+   "prompt": "Bir kişinin arkasından, duyduğunda hoşlanmayacağı biçimde sanal ortamda konuşmak hangi kavramla ifade edilir?",
+   "options": [
+    "Gıybet",
+    "Hasbihâl",
+    "Nasihat",
+    "İstişare"
+   ],
+   "explanation": "Söylenen şey doğru bile olsa gıybettir. Doğru değilse iftira olur."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.2",
+   "prompt": "Başkasının hesabına izinsiz girip mesajlarını okumak İslam ahlakındaki hangi yasağa girer?",
+   "options": [
+    "Tecessüs",
+    "Tefekkür",
+    "Tevazu",
+    "Tesettür"
+   ],
+   "explanation": "Tecessüs, insanların gizli hâllerini araştırmaktır. Hucurat suresinin 12. ayetinde yasaklanmıştır."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.2",
+   "type": "tf",
+   "prompt": "Lisanslı bir programı ya da kitabı izinsiz kopyalamak kul hakkı açısından da değerlendirilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Üretenlerin emeğinin karşılığı verilmediği için bir hak ihlali söz konusudur."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.3",
+   "prompt": "Teknolojinin çevreye olumlu katkısına hangisi örnektir?",
+   "options": [
+    "Damla sulamayla su tasarrufu",
+    "Elektronik atıkların çoğalması",
+    "Fabrika atıklarının nehre verilmesi",
+    "Tek kullanımlık ürünlerin artması"
+   ],
+   "explanation": "Teknoloji doğru kullanıldığında kaynakların korunmasına yardım eder."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.3",
+   "prompt": "Çalışan telefonunu yalnızca yeni modeli çıktığı için değiştiren kişi hangi ilkeye aykırı davranmış olur?",
+   "options": [
+    "İsraftan kaçınma",
+    "Sılayırahim",
+    "Sabır",
+    "Tevekkül"
+   ],
+   "explanation": "Gereksiz tüketim hem paranın hem de telefonun üretiminde kullanılan madenlerin israfına yol açar."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.3",
+   "prompt": "İslam ahlakına göre teknoloji geliştirirken hangi ölçü gözetilmelidir?",
+   "options": [
+    "İnsana ve doğaya zarar vermemesi",
+    "Yalnızca kâr sağlaması",
+    "Yalnızca güçlülere yaraması",
+    "Olabildiğince çok tüketilmesi"
+   ],
+   "explanation": "“Zarar vermek de zarara zararla karşılık vermek de yoktur.” hadisi bu ölçünün dayanaklarındandır."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.3",
+   "type": "tf",
+   "prompt": "Teknolojik gelişme arttıkça çevre sorunları kendiliğinden ortadan kalkar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Teknoloji çözüm de sorun da üretebilir. Sonucu belirleyen, insanın onu sorumlulukla kullanıp kullanmamasıdır."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.4",
+   "prompt": "Rûm suresinin 41. ayetinde geçen “fesat” kavramı ne anlama gelir?",
+   "options": [
+    "Bozulma ve düzensizlik",
+    "Bolluk ve bereket",
+    "Barış ve esenlik",
+    "Yolculuk ve ticaret"
+   ],
+   "explanation": "Ayet, karada ve denizde ortaya çıkan bozulmanın insanların yaptıklarından kaynaklandığını bildirir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.4",
+   "prompt": "Rûm suresinin 41. ayetine göre insanların yaptıklarının bir kısmını tatmasının amacı nedir?",
+   "options": [
+    "Yanlıştan dönmelerini sağlamak",
+    "Yeryüzünü terk etmelerini sağlamak",
+    "Onları çalışmaktan alıkoymak",
+    "Aralarında yarış başlatmak"
+   ],
+   "explanation": "Ayet “Belki dönerler.” ifadesiyle insana hatasını düzeltme fırsatı verildiğini gösterir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.4",
+   "prompt": "Rûm suresinin 41. ayetinin mesajına aşağıdaki güncel olaylardan hangisi örnek gösterilebilir?",
+   "options": [
+    "Atıklar yüzünden denizde canlıların azalması",
+    "Ay’ın Dünya çevresinde dönmesi",
+    "Mevsimlerin birbirini izlemesi",
+    "Yağmurun toprağı canlandırması"
+   ],
+   "explanation": "İnsan eliyle ortaya çıkan kirlilik, ayette söz edilen bozulmanın bir örneğidir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.4",
+   "type": "tf",
+   "prompt": "Rûm suresinin 41. ayetinde hem karadaki hem denizdeki bozulmadan söz edilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ayet, insanın etkisinin bütün çevreye ulaştığını hatırlatır."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.1",
+   "prompt": "Dinî konularda ayet ve hadislerden hüküm çıkarmak için âlimin gösterdiği çabaya ne ad verilir?",
+   "options": [
+    "İçtihat",
+    "İtikaf",
+    "İnfak",
+    "İhram"
+   ],
+   "explanation": "İçtihat yapan âlime müçtehit denir. Farklı içtihatlar farklı yorumların doğmasına yol açmıştır."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.1",
+   "prompt": "Hz. Peygamber’in vefatından sonra Müslümanlar arasındaki ilk büyük görüş ayrılığı hangi konuda ortaya çıkmıştır?",
+   "options": [
+    "Yönetime kimin geçeceği",
+    "Kur’an’ın dili",
+    "Kıblenin yönü",
+    "Orucun hangi ayda tutulacağı"
+   ],
+   "explanation": "Halifelik tartışmaları, siyasi-itikadi yorumların ortaya çıkış sebeplerinden biridir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.1",
+   "prompt": "Dinî yorum farklılıklarının sebeplerinden hangisi insanın yapısıyla ilgilidir?",
+   "options": [
+    "İnsanların farklı düşünmesi",
+    "İslam’ın geniş bir coğrafyaya yayılması",
+    "Yeni siyasi olayların yaşanması",
+    "Farklı kültürlerle karşılaşılması"
+   ],
+   "explanation": "Öbür sebepler coğrafya, siyaset ve kültürle ilgilidir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.1",
+   "type": "tf",
+   "prompt": "Mezhepler ayrı birer dindir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mezhepler, İslam’ın içinde ortaya çıkmış yorumlardır. Tevhit, nübüvvet ve ahiret gibi temel inançlarda birleşirler."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.2",
+   "prompt": "Hanefi mezhebinin kurucusu sayılan âlim kimdir?",
+   "options": [
+    "Ebu Hanife",
+    "İmam Malik",
+    "İmam Şafii",
+    "Ahmed bin Hanbel"
+   ],
+   "explanation": "Asıl adı Numan bin Sabit’tir. İçtihatlarında akıl yürütmeye ve kıyasa önem vermiştir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.2",
+   "prompt": "Medine halkının uygulamalarını (amel-i ehl-i Medine) delil kabul eden fıkhi yorum hangisidir?",
+   "options": [
+    "Malikilik",
+    "Hanefilik",
+    "Şafiilik",
+    "Hanbelilik"
+   ],
+   "explanation": "İmam Malik Medine’de yaşamıştır. Bu uygulamaların Hz. Peygamber’e dayandığını düşünmüştür."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.2",
+   "prompt": "Büyük günah işleyenin durumunu “iki yer arasında bir yer” görüşüyle açıklayan ve akla büyük önem veren itikadi yorum hangisidir?",
+   "options": [
+    "Mutezile",
+    "Haricilik",
+    "Eş’arilik",
+    "Cebriye"
+   ],
+   "explanation": "Hariciler ise büyük günah işleyenin dinden çıktığını savunmuştur."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.2",
+   "type": "tf",
+   "prompt": "Caferilik, adını İmam Cafer-i Sadık’tan alan fıkhi bir yorumdur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Günümüzde özellikle İran’da ve Irak’ın bir bölümünde yaygındır, Türkiye’de de mensupları vardır."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.3",
+   "prompt": "Hucurat suresinin 13. ayetine göre Allah katında üstünlüğün ölçüsü nedir?",
+   "options": [
+    "Takva",
+    "Soy",
+    "Zenginlik",
+    "Makam"
+   ],
+   "explanation": "Takva, Allah’a karşı sorumluluk bilinciyle davranmaktır."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.3",
+   "prompt": "Hucurat suresinin 13. ayetindeki mesaja aykırı olan tutum hangisidir?",
+   "options": [
+    "Irkçılık",
+    "Misafirperverlik",
+    "Yardımseverlik",
+    "Hoşgörü"
+   ],
+   "explanation": "Ayet, farklı kavimlerin üstünlük için değil, tanışmak için var olduğunu bildirir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.3",
+   "prompt": "Hucurat suresinin 13. ayeti hangi hitapla başlar?",
+   "options": [
+    "“Ey insanlar!”",
+    "“Ey iman edenler!”",
+    "“Ey Peygamber!”",
+    "“Ey Mekkeliler!”"
+   ],
+   "explanation": "Hitabın bütün insanlara yönelik olması, mesajın evrensel olduğunu gösterir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.3",
+   "type": "tf",
+   "prompt": "Hucurat suresinin 13. ayeti, insanların farklı topluluklar hâlinde yaratılmasını bir ceza olarak anlatır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette farklılıkların amacı insanların birbirini tanıması olarak açıklanır."
   }
  ]
 }

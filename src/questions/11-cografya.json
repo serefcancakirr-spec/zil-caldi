@@ -739,6 +739,486 @@
    ],
    "correct": 1,
    "explanation": "Madeni işleyecek teknoloji, sermaye ve iyi bir planlama da gerekir. Ham satılan maden daha az gelir getirir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.4",
+   "prompt": "Aşağıdakilerden hangisi yenilenemez enerji kaynağıdır?",
+   "options": [
+    "Doğal gaz",
+    "Rüzgâr",
+    "Jeotermal",
+    "Biyokütle"
+   ],
+   "explanation": "Fosil yakıtların oluşması milyonlarca yıl sürer."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.4",
+   "prompt": "Türkiye’nin ilk nükleer güç santrali hangi ilde kurulmuştur?",
+   "options": [
+    "Mersin",
+    "Sinop",
+    "Çanakkale",
+    "Zonguldak"
+   ],
+   "explanation": "Akkuyu Nükleer Güç Santrali Mersin’in Gülnar ilçesindedir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.4",
+   "prompt": "Türkiye’de rüzgâr santrallerinin en yoğun olduğu bölgeler hangileridir?",
+   "options": [
+    "Ege ve Marmara",
+    "Doğu ve Güneydoğu Anadolu",
+    "Yalnızca Doğu Karadeniz",
+    "Yalnızca İç Anadolu"
+   ],
+   "explanation": "Bu kıyılarda sürekli ve güçlü rüzgâr eser. İzmir, Balıkesir ve Çanakkale öne çıkar."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.4",
+   "type": "tf",
+   "prompt": "Türkiye’deki jeotermal kaynakların çoğu Doğu Karadeniz’dedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "En çok Batı Anadolu’da, Büyük Menderes ve Gediz gibi grabenlerdeki faylar boyunca bulunur."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.5",
+   "prompt": "Demir-çelik fabrikasının Karadeniz Ereğli’de kurulmasında en etkili olan etken nedir?",
+   "options": [
+    "Kömüre ve limana yakınlık",
+    "Turizmin gelişmiş olması",
+    "İklimin kurak olması",
+    "Nüfusun az olması"
+   ],
+   "explanation": "Zonguldak havzasındaki taş kömürü yakındır. Demir cevheri ise deniz yoluyla kolayca getirilir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.5",
+   "prompt": "Sanayinin yoğunlaştığı bir şehirde aşağıdakilerden hangisi beklenmez?",
+   "options": [
+    "Tarım alanlarının genişlemesi",
+    "Hava kirliliğinin artması",
+    "Trafiğin yoğunlaşması",
+    "İş olanaklarının artması"
+   ],
+   "explanation": "Fabrikalar ve konutlar genellikle tarım alanlarının üzerine yayılır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.5",
+   "prompt": "Organize sanayi bölgelerinin kurulma amaçlarından biri nedir?",
+   "options": [
+    "Altyapıyı ve atık arıtmayı ortak yapmak",
+    "Fabrikaları konutların arasına dağıtmak",
+    "Üretimi tek bir fabrikayla sınırlamak",
+    "Tarım alanlarını sanayiye açmak"
+   ],
+   "explanation": "Tesislerin bir arada planlanması hem maliyeti hem çevreye zararı azaltır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.5",
+   "type": "tf",
+   "prompt": "Eski sanayi bölgeleri kültür ve sanat alanı olarak yeniden kullanılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Buna kentsel dönüşüm ve endüstri mirasının korunması denir. İstanbul’daki santralistanbul bir örnektir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.1",
+   "prompt": "Aşağıdakilerden hangisi “gezegen sınırları”ndan biridir?",
+   "options": [
+    "Biyoçeşitlilik kaybı",
+    "Dağların yükselmesi",
+    "Gelgit olayları",
+    "Yer’in dönmesi"
+   ],
+   "explanation": "İklim değişikliği, tatlı su kullanımı, azot-fosfor döngüsü ve ozon incelmesi de bu sınırlar arasındadır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.1",
+   "prompt": "Tarımda aşırı azotlu gübre kullanımı en çok hangi gezegen sınırını zorlar?",
+   "options": [
+    "Biyojeokimyasal akışlar",
+    "Ozon tabakası",
+    "Atmosferdeki parçacıklar",
+    "Okyanus akıntıları"
+   ],
+   "explanation": "Fazla azot ve fosfor su kaynaklarına karışır, algleri çoğaltır ve oksijeni azaltır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.1",
+   "prompt": "Limit Aşım Günü neyi gösterir?",
+   "options": [
+    "O yılın kaynağının tükendiği günü",
+    "Yılın en sıcak gününü",
+    "Nüfusun iki katına çıktığı günü",
+    "Buzulların tamamen eridiği günü"
+   ],
+   "explanation": "Doğanın bir yılda yenileyebildiği kaynak o gün tükenmiş sayılır. Günün her yıl daha erkene gelmesi tüketimin arttığını gösterir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.1",
+   "type": "tf",
+   "prompt": "Bir gezegen sınırının aşılması yalnızca aşıldığı ülkeyi etkiler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Dünya sistemi bir bütündür. İklim ve biyoçeşitlilikteki bozulma bütün gezegeni etkiler."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.2",
+   "prompt": "Aşağıdakilerden hangisi iklim değişikliğini “azaltma” stratejisidir?",
+   "options": [
+    "Fosil yakıt yerine güneş enerjisi kullanmak",
+    "Kıyıya yükselen denize karşı set yapmak",
+    "Kuraklığa dayanıklı ürün ekmek",
+    "Sıcak hava uyarı sistemi kurmak"
+   ],
+   "explanation": "Azaltma sera gazı salımını düşürür. Öbürleri değişen iklime uyum çalışmalarıdır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.2",
+   "prompt": "Küresel ısınmayı 1,5-2 °C ile sınırlamayı hedefleyen uluslararası anlaşma hangisidir?",
+   "options": [
+    "Paris Anlaşması",
+    "Montrö Sözleşmesi",
+    "Ramsar Sözleşmesi",
+    "Lozan Antlaşması"
+   ],
+   "explanation": "2015’te kabul edilmiştir. Ramsar Sözleşmesi ise sulak alanların korunmasıyla ilgilidir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.2",
+   "prompt": "“Net sıfır emisyon” hedefi ne demektir?",
+   "options": [
+    "Salınan sera gazı kadarının geri tutulması",
+    "Hiçbir ülkede enerji kullanılmaması",
+    "Yalnızca kömürle üretim yapılması",
+    "Ormanların tamamının kesilmesi"
+   ],
+   "explanation": "Önce salım azaltılır, kalan kısım ormanlar ve teknolojiyle dengelenir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.2",
+   "type": "tf",
+   "prompt": "Şehirlerde yeşil alanların artırılması sıcak hava dalgalarının etkisini azaltır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ağaçlar gölge ve terlemeyle serinlik sağlar. Böylece kentsel ısı adası etkisi zayıflar."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "prompt": "Türkiye’de su en çok hangi alanda kullanılır?",
+   "options": [
+    "Tarım (sulama)",
+    "Evler",
+    "Sanayi",
+    "Turizm"
+   ],
+   "explanation": "Suyun yaklaşık dörtte üçü sulamada kullanılır. Bu yüzden damla sulama büyük tasarruf sağlar."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "prompt": "Konya Ovası’nda obrukların artmasında insan etkisi nedir?",
+   "options": [
+    "Yer altı suyunun aşırı çekilmesi",
+    "Nadasın azaltılması",
+    "Ormanların genişletilmesi",
+    "Yağışların çoğaltılması"
+   ],
+   "explanation": "Yer altı suyu çekilince karstik boşlukların üstü desteksiz kalıp çöker."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "prompt": "Yağmur hasadı ne demektir?",
+   "options": [
+    "Yağmur suyunu toplayıp kullanmak",
+    "Yağmurlu havada ürün toplamak",
+    "Bulutları başka yere taşımak",
+    "Yağmur suyunu denize akıtmak"
+   ],
+   "explanation": "Çatılardan toplanan su bahçe sulama ve temizlikte kullanılabilir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "type": "tf",
+   "prompt": "Evlerde kullanılan gri suyun yeniden kullanılması mümkün değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Lavabo ve duştan gelen gri su arıtılıp tuvalet rezervuarında ve bahçe sulamada kullanılabilir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.1",
+   "prompt": "Türkiye’nin yurt dışında ortak tarihî mirası onaran ve kalkınma yardımı yapan kurumu hangisidir?",
+   "options": [
+    "TİKA",
+    "TÜİK",
+    "TÜBİTAK",
+    "TEMA"
+   ],
+   "explanation": "Türk İş Birliği ve Koordinasyon Ajansı birçok ülkede projeler yürütür."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.1",
+   "prompt": "Balkanlardaki Osmanlı köprüleri, camileri ve ortak yemekler neyi gösterir?",
+   "options": [
+    "Türkiye ile tarihî ve kültürel bağları",
+    "Bölgenin iklim benzerliğini",
+    "Bölgede hiç göç yaşanmadığını",
+    "Yalnızca ticaretin geliştiğini"
+   ],
+   "explanation": "Bosna Hersek, Kosova ve Kuzey Makedonya ile güçlü bağlar bugün de sürmektedir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.1",
+   "prompt": "Türk dizilerinin Balkanlarda ve Orta Asya’da izlenmesinin Türkiye’ye etkisi nedir?",
+   "options": [
+    "Kültürel etkileşimi ve turizmi artırması",
+    "Ülkenin yüz ölçümünü büyütmesi",
+    "Ülkenin iklimini değiştirmesi",
+    "Ülkenin nüfusunu azaltması"
+   ],
+   "explanation": "Diziler dile, mekânlara ve ürünlere ilgiyi artırır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.1",
+   "type": "tf",
+   "prompt": "Yunus Emre Enstitüsü, yurt dışında Türkçe öğreten ve Türk kültürünü tanıtan bir kurumdur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Pek çok ülkede kültür merkezleri vardır. Dil öğretimi kültürel bağları güçlendirir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.2",
+   "prompt": "Brezilya’nın dünyada kahve üretiminde öne çıkmasının başlıca coğrafi nedeni nedir?",
+   "options": [
+    "Sıcak, nemli ve geniş arazileri",
+    "Uzun ve soğuk kışları",
+    "Çöllerinin geniş yer kaplaması",
+    "Tarım alanının çok az olması"
+   ],
+   "explanation": "Ülke soya fasulyesi, şeker kamışı ve portakal üretiminde de öndedir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.2",
+   "prompt": "Çin ve Hindistan’ın güneyinde pirinç tarımının yaygın olmasını sağlayan iklim hangisidir?",
+   "options": [
+    "Muson",
+    "Akdeniz",
+    "Çöl",
+    "Tundra"
+   ],
+   "explanation": "Yazın bol yağış ve yüksek sıcaklık, su isteyen çeltik için uygundur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.2",
+   "prompt": "Yeni Zelanda’da hayvancılığın gelişmesinin en önemli nedeni nedir?",
+   "options": [
+    "Yıl boyu yağışla yeşil kalan çayırlar",
+    "Geniş kum çöllerinin bulunması",
+    "Nüfusun çok kalabalık olması",
+    "Tarım dışı kaynağın olmaması"
+   ],
+   "explanation": "Ilıman okyanusal iklim çayırları besler. Ülke süt ürünleri ve kuzu eti ihraç eder."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.2",
+   "type": "tf",
+   "prompt": "Bir ülkenin yüz ölçümü ne kadar büyükse tarımsal verimi de o kadar yüksektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Verim; iklim, toprak, sulama, tohum ve teknolojiye bağlıdır. Hollanda küçük ama verimi yüksek bir ülkedir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.3",
+   "prompt": "Sanayi Devrimi ilk olarak hangi ülkede başlamıştır?",
+   "options": [
+    "İngiltere",
+    "Almanya",
+    "Japonya",
+    "Rusya"
+   ],
+   "explanation": "Kömür ve demir yatakları, sermaye birikimi ve sömürgelerden gelen ham madde etkili olmuştur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.3",
+   "prompt": "Ham maddesi az olan Japonya’nın sanayileşmesinde en etkili olan etken nedir?",
+   "options": [
+    "Nitelikli iş gücü ve teknoloji",
+    "Zengin petrol ve kömür yatakları",
+    "Geniş ovaları",
+    "Kara sınırlarının uzunluğu"
+   ],
+   "explanation": "Japonya ham maddeyi dışarıdan alır, yüksek teknolojili ürün satar."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.3",
+   "prompt": "Almanya’nın Ruhr Bölgesi’nin sanayileşmesinde ilk etkili olan kaynak hangisidir?",
+   "options": [
+    "Taş kömürü",
+    "Petrol",
+    "Bor",
+    "Altın"
+   ],
+   "explanation": "Ren Nehri’nin sağladığı ulaşım da ağır sanayinin gelişmesini kolaylaştırmıştır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.3",
+   "type": "tf",
+   "prompt": "Çin’in kıyı şehirlerinde kurulan özel ekonomik bölgeler, yabancı yatırımı çekerek sanayileşmeyi hızlandırmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "1980’lerden sonra Şenzen gibi kentler limana yakınlık ve bol iş gücüyle hızla büyümüştür."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.4",
+   "prompt": "Bir ülkenin maden ihracatında bakırın payı %50, altının %20, öbür madenlerin %30 ise bu dağılım en iyi hangi grafikle gösterilir?",
+   "options": [
+    "Daire grafiği",
+    "Çizgi grafiği",
+    "İklim grafiği",
+    "Nüfus piramidi"
+   ],
+   "explanation": "Bir bütünün parçaları gösterilmektedir ve toplam %100’dür."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.4",
+   "prompt": "Dünyanın en çok bakır üreten ülkesi hangisidir?",
+   "options": [
+    "Şili",
+    "Türkiye",
+    "Norveç",
+    "Mısır"
+   ],
+   "explanation": "Atacama Çölü’ndeki Escondida, dünyanın en büyük bakır madenlerindendir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.4",
+   "prompt": "Grafikte bir madenin üretimi 2018’de 40, 2023’te 60 milyon tondur. Üretim yüzde kaç artmıştır?",
+   "options": [
+    "50",
+    "20",
+    "33",
+    "60"
+   ],
+   "explanation": "Artış 20 milyon tondur: 20/40 = %50."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.4",
+   "type": "tf",
+   "prompt": "Bir ülkede madenin bulunması, o madenin mutlaka işletileceği anlamına gelir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Rezerv miktarı, cevherin niteliği, ulaşım, maliyet ve çevresel etkiler işletmeyi belirler."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.5",
+   "prompt": "Fransa elektriğinin büyük bölümünü hangi kaynaktan elde eder?",
+   "options": [
+    "Nükleer enerji",
+    "Jeotermal enerji",
+    "Kömür",
+    "Petrol"
+   ],
+   "explanation": "Ülke, 1970’lerdeki petrol krizinden sonra nükleer santrallere yönelmiştir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.5",
+   "prompt": "İzlanda’da evlerin ısıtılmasında jeotermal enerjinin yaygın olmasının nedeni nedir?",
+   "options": [
+    "Levha sınırında volkanik bir ada olması",
+    "Çok geniş taş kömürü yataklarının olması",
+    "Güneşlenme süresinin çok uzun olması",
+    "Nüfusunun çok kalabalık olması"
+   ],
+   "explanation": "Atlas Okyanusu Ortası Sırtı üzerinde olduğundan yer altı sıcak suları yüzeye yakındır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.5",
+   "prompt": "Danimarka’nın rüzgâr enerjisinde öne çıkmasını sağlayan coğrafi özellik hangisidir?",
+   "options": [
+    "Sürekli rüzgâr alan alçak kıyıları",
+    "Rüzgârı kesen yüksek ve sıralı dağları",
+    "Yağış almayan çölleri",
+    "Gür akan büyük nehirleri"
+   ],
+   "explanation": "Ülke, denizde kurulan (offshore) rüzgâr türbinlerinin de öncüsüdür."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.5",
+   "type": "tf",
+   "prompt": "Enerji kaynakları kısıtlı olan ülkeler, enerjide dışa bağımlı hâle gelebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu bağımlılığı azaltmak için kaynak çeşitlendirme, tasarruf ve yenilenebilir enerji önemlidir."
   }
  ]
 }

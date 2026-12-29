@@ -70,3 +70,75 @@ F Aquinolu Thomas, akıl ile inancın tamamen birbirine düşman olduğunu savun
 > Bu kanıtta zincirin başında nedeni olmayan bir ilk neden olması gerektiği savunulur.
 T Bir inancı eleştirel biçimde sorgulamak, o inancı mutlaka reddetmek anlamına gelmez.
 > Felsefi sorgulama gerekçeleri inceler. Kişi sorguladıktan sonra inancını daha bilinçli biçimde sürdürebilir.
+# FEL.11.4.1
+? Bir romanın felsefi roman sayılmasını sağlayan temel özellik hangisidir?
+= Bir düşünceyi tartışması | Kahramanının filozof olması | Çok uzun olması | Gerçek olaylara dayanması
+> Kahraman filozof olmasa da eser özgürlük, ölüm ya da adalet gibi sorunları düşündürebilir.
+? Edebî bir metni felsefi bir makaleden ayıran özellik hangisidir?
+= İmge ve kurguya dayanması | Kavramları tanımlaması | Savını gerekçelendirmesi | Karşı görüşleri çürütmesi
+> Öbür özellikler felsefi metinlerde öne çıkar. Edebiyat okurun duygu ve hayal dünyasına da seslenir.
+? İbn Tufeyl’in, ıssız adada tek başına büyüyen bir insanın aklıyla gerçeğe ulaşmasını anlattığı eseri hangisidir?
+= Hay bin Yakzan | Siyasetname | Mesnevi | Kutadgu Bilig
+> Felsefi romanın ilk örneklerinden sayılır. Robinson Crusoe’yu etkilediği düşünülür.
+F Edebî eserlerde felsefi sorulara yer verilemez.
+> Romanlar, şiirler ve oyunlar varoluş, özgürlük ve adalet gibi soruları sıkça işler.
+# FEL.11.4.2
+? Yunus Emre’nin “Yaratılanı hoş gördük, Yaradan’dan ötürü.” anlayışı hangi felsefi düşünceyi dile getirir?
+= İnsan ve varlık sevgisini | Bilginin imkânsızlığını | Güçlünün haklı oluşunu | Hazzın en yüksek iyi oluşunu
+> Bütün varlıklara aynı kaynaktan geldikleri için değer verilir.
+? George Orwell’in 1984 adlı romanı en çok hangi felsefi sorunu düşündürür?
+= İktidarın bireyin özgürlüğünü sınırlaması | Güzelliğin göreceli olması | Evrenin ilk maddesinin ne olduğu | Sanatın taklit olup olmadığı
+> Sürekli gözetlenen bir toplum anlatılır. Bu tür karanlık gelecek kurgularına distopya denir.
+? Thomas More’un kusursuz bir toplum düzenini anlattığı eser hangisidir?
+= Ütopya | Dönüşüm | Suç ve Ceza | Yabancı
+> “Ütopya” sözcüğü bu eserle yaygınlaşmıştır ve var olmayan ideal ülke anlamında kullanılır.
+T Kafka’nın Dönüşüm adlı eseri, insanın çevresine yabancılaşması üzerine düşündürür.
+> Gregor Samsa bir sabah böceğe dönüşmüş olarak uyanır ve ailesi ondan yavaş yavaş uzaklaşır.
+# FEL.11.5.1
+? “Hayatın kendiliğinden hiçbir anlamı ve değeri yoktur.” görüşü hangi yaklaşıma aittir?
+= Nihilizm | Hümanizm | İdealizm | Faydacılık
+> Nihilizm (hiççilik) değerlerin temelsiz olduğunu savunur.
+? Aşağıdaki sorulardan hangisi hayatın anlamıyla ilgili felsefi bir sorudur?
+= Ölüm, yaşamı anlamsız kılar mı? | İnsan günde kaç saat uyumalıdır? | Kalp dakikada kaç kez atar? | Ortalama ömür kaç yıldır?
+> Öbür sorular ölçüm ve araştırmayla cevaplanır. Felsefi sorunun ise tek ve kesin bir cevabı yoktur.
+? Stoacılara göre huzurlu bir yaşamın yolu nedir?
+= Elimizde olmayanı kabullenip aklımıza uygun yaşamak | Bütün isteklerimizi hemen gerçekleştirmek | Toplumdan tümüyle kopup yalnız yaşamak | Başkalarının beğenisini kazanmak
+> Epiktetos, bizi olayların değil, olaylar hakkındaki yargılarımızın üzdüğünü söyler.
+F Hayatın anlamı sorusuna bütün filozoflar aynı cevabı vermiştir.
+> Mutluluk, erdem, ödev, inanç ya da kişinin kendi seçimleri gibi farklı cevaplar verilmiştir.
+# FEL.11.5.2
+? “Sorgulanmamış hayat yaşamaya değmez.” sözü hangi filozofa aittir?
+= Sokrates | Epikuros | Nietzsche | Hobbes
+> Platon’un Sokrates’in Savunması’nda geçer. Kişinin kendini ve değerlerini sorgulamasını öğütler.
+? Farabi’ye göre insanın en yüksek amacı nedir?
+= Mutluluğa (saadete) ulaşmak | Servet biriktirmek | Başkalarına üstün gelmek | Bedensel hazları çoğaltmak
+> Buna bilgi ve erdemle, iyi yönetilen bir toplumda (erdemli şehir) ulaşılır.
+? “Hayatım bana ait bir projedir, onu ben kurarım.” diyen biri hangi görüşe en yakındır?
+= Varoluşçuluk | Kadercilik | Nihilizm | Hedonizm
+> Varoluşçuluk insanın kendini seçimleriyle oluşturduğunu ve bundan sorumlu olduğunu savunur.
+T Bir kişi hayatının anlamını başkalarına yardım etmekte bulabilir ve bunu gerekçelendirebilir.
+> Felsefede önemli olan, görüşün tutarlı ve gerekçeli biçimde ortaya konmasıdır.
+# FEL.11.6.1
+? Hukuk kurallarını ahlak kurallarından ayıran temel özellik nedir?
+= Devlet gücüyle desteklenmesi | Toplumda yaşayanlarla ilgili olması | İyi ile kötüyü ayırması | Zamanla değişebilmesi
+> Ahlak kuralına uymayan kişi kınanır. Hukuk kuralına uymayan ise yasal yaptırımla karşılaşır.
+? “Adalet, herkese hak ettiğini vermektir; eşit olmayanlara eşit davranmak adil değildir.” düşüncesi hangi adalet türünü anlatır?
+= Dağıtıcı adalet | Denkleştirici adalet | Sosyal sözleşme | Doğa durumu
+> Aristoteles’in ayrımına göre denkleştirici adalet, alışveriş ve zararlarda eşitliği sağlar.
+? Hukuk felsefesinin temel sorularından biri hangisidir?
+= Bir yasa ne zaman adil sayılır? | Bu davanın duruşması ne zaman? | Trafik cezası kaç liradır? | Avukat sayısı kaçtır?
+> Hukuk felsefesi hukukun kaynağını, amacını ve adaletle ilişkisini sorgular.
+F Bir ülkede yasal olan her şey zorunlu olarak ahlakidir.
+> Tarihte kölelik yasaldı ama ahlaki değildi. Hukuk ile ahlak örtüşebilir de çatışabilir de.
+# FEL.11.6.2
+? Beccaria’ya göre cezanın amacı ne olmalıdır?
+= Yeni suçları önlemek | Suçludan öç almak | Suçluya acı çektirmek | Halkı eğlendirmek
+> Suçlar ve Cezalar adlı eserinde işkenceye ve ölüm cezasına karşı çıkar. Cezanın suçla orantılı olmasını ister.
+? John Rawls, adil kuralları seçerken kişinin toplumdaki yerini bilmediği bir durum düşünür. Buna ne ad verir?
+= Bilgisizlik peçesi | Mağara alegorisi | Doğa durumu | Genel irade
+> Zengin mi yoksul mu olacağını bilmeyen kişi, herkes için adil kuralları seçer.
+? “Suçu ispatlanana kadar herkes masumdur.” ilkesi en çok neyi korur?
+= Bireyin haksız yere cezalandırılmamasını | Davaların gizli tutulmasını | Suçun mutlaka cezasız kalmasını | Hâkimin istediği kararı vermesini
+> Masumiyet karinesi, adil yargılanma hakkının temel ögesidir.
+T Yapay zekânın verdiği zarardan kimin sorumlu olacağı güncel bir hukuk felsefesi sorunudur.
+> Sorumluluk için bilinç ve irade gerekip gerekmediği tartışılır.

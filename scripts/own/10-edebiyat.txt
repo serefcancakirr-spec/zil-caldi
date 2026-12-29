@@ -56,3 +56,61 @@ F Saf şiir anlayışına göre şiir, topluma ders vermek için yazılmalıdır
 > Saf şiirde öğreticilikten kaçınılır; ses, imge ve ahenk öne çıkar.
 T Gazelde şairin mahlası genellikle son beyitte yer alır.
 > Son beyte makta denir. Fuzuli ve Baki gibi şairler mahlaslarını bu beyitte kullanmıştır.
+# TDE2.3 @ Dünden Bugüne
+? Oğuz Kağan Destanı hangi Türk topluluğuna ait destanlar arasında sayılır?
+= Hunlar | Göktürkler | Kırgızlar | Uygurlar
+> Ergenekon ve Bozkurt Göktürklere, Manas Kırgızlara, Türeyiş ve Göç destanları Uygurlara aittir.
+? Mesnevinin uyak düzeni nasıldır?
+= Her beyit kendi arasında uyaklıdır: aa / bb / cc | Bütün beyitler birinciyle uyaklıdır: aa / ba / ca | Dörtlükler çapraz uyaklıdır: abab / cdcd | Dizeler arasında hiç uyak bulunmaz
+> Beyitlerin ayrı ayrı uyaklanması, uzun olayların anlatılmasını kolaylaştırır.
+? Halk hikâyelerinin anlatımıyla ilgili hangisi doğrudur?
+= Nazım ve nesir iç içedir. | Yalnızca aruzla yazılmıştır. | Yalnızca beyitlerden oluşur. | Tamamen belgelere dayanır.
+> Olaylar düzyazıyla, duygular ise türkü ve koşma gibi şiirlerle anlatılır. Kerem ile Aslı buna örnektir.
+? Aşağıdakilerden hangisi yapma (yapay) destandır?
+= Üç Şehitler Destanı | Manas Destanı | Ergenekon Destanı | Oğuz Kağan Destanı
+> Fazıl Hüsnü Dağlarca’nın eseridir. Yapma destanların yazarı bellidir, doğal destanlar ise anonimdir.
+? Türk edebiyatında mesnevi biçimiyle yazılan Leylâ vü Mecnûn’un en ünlü örneklerinden birinin şairi kimdir?
+= Fuzuli | Karacaoğlan | Yunus Emre | Köroğlu
+> Fuzuli bu mesneviyi 16. yüzyılda yazmıştır. Karacaoğlan ve Köroğlu halk şiirinin temsilcileridir.
+# TDE2.2 @ Dünden Bugüne
+? “Tembel ağustos böceği bütün yaz şarkı söyledi, kışın aç kaldı.” diye özetlenen fablın ana düşüncesi hangisidir?
+= Zamanında çalışan ileride rahat eder. | Şarkı söylemek her zaman zararlıdır. | Kış, yazdan daha güzel bir mevsimdir. | Böcekler birbirine yardım etmez.
+> Fabllar, sonunda bir ders verir. Burada geleceği düşünüp hazırlanmanın önemi anlatılır.
+? Türk edebiyatında fabl özelliği taşıyan “Harnâme” adlı mesnevinin şairi kimdir?
+= Şeyhî | Nedim | Nef’î | Bâkî
+> Harnâme, öküzlere özenen bir eşeğin hikâyesiyle toplumdaki haksızlıkları eleştiren bir hiciv eseridir.
+T Destanlarda kahramanlar olağanüstü özellikler taşır.
+> Oğuz Kağan’ın kırk günde büyümesi buna örnektir. Destanlar milletin ortak hafızasını yansıtır.
+F Mesnevide yalnızca aşk konusu işlenir.
+> Dinî, ahlaki, tarihî ve mizahi konularda da mesneviler yazılmıştır.
+F Fabllarda yalnızca insan kahramanlar bulunur.
+> Fabllarda çoğunlukla hayvanlar, bitkiler ya da cansız varlıklar konuşturulur (kişileştirme ve intak).
+# TDE2.3 @ Nesillerin Mirası
+? Dede Korkut Hikâyeleri hangi iki tür arasında geçiş özelliği gösterir?
+= Destan ve halk hikâyesi | Masal ve fabl | Roman ve tiyatro | Gazel ve kaside
+> Olağanüstü olaylar destanı, aşk ve aile gibi konular ile nazım-nesir karışık anlatım halk hikâyesini hatırlatır.
+? “Boğaç Han” hikâyesinde Dirse Han’ın oğlu bu adı nasıl kazanır?
+= Bir boğayı yenerek | Bir kaleyi tek başına alarak | Uzun bir yolculuktan dönerek | Babasının tahtına geçerek
+> Oğuz geleneğinde genç, bir yiğitlik gösterince ad alır. Adı Dede Korkut koyar.
+? Servetifünun Dönemi’nin önemli romanı “Aşk-ı Memnu”nun yazarı kimdir?
+= Halit Ziya Uşaklıgil | Ahmet Mithat Efendi | Ömer Seyfettin | Namık Kemal
+> Halit Ziya, Batılı anlamda başarılı ilk romanların yazarı kabul edilir. Mai ve Siyah da onun eseridir.
+? “Sanat şahsi ve muhteremdir.” ilkesini benimseyen topluluk hangisidir?
+= Fecriati | Tanzimat birinci dönem | Millî Edebiyat | Beş Hececiler
+> Topluluğun en tanınmış şairi Ahmet Haşim’dir. Tanzimat’ın ilk kuşağı ise toplum için sanat anlayışını savunur.
+? Tanzimat Dönemi sanatçısı Şinasi’nin Türk edebiyatına kazandırdığı yeniliklerden biri nedir?
+= İlk yerli tiyatro eserini yazmak | İlk köy romanını yazmak | İlk destan derlemesini yapmak | Hece ölçüsünü ilk kez kullanmak
+> Şinasi, Şair Evlenmesi’ni yazmış, Agâh Efendi’yle birlikte ilk özel gazete Tercüman-ı Ahval’i de çıkarmıştır. İlk köy romanı Karabibik ise Nabizade Nazım’ındır.
+# TDE2.2 @ Nesillerin Mirası
+? Ömer Seyfettin’in “Kaşağı” hikâyesinde asıl vurgulanan duygu hangisidir?
+= Yalan ve iftiranın yol açtığı pişmanlık | Yeni bir şehre taşınmanın sevinci | Savaşta kazanılan zaferin gururu | Uzun bir hastalıktan kurtulmanın mutluluğu
+> Anlatıcı kırdığı kaşağının suçunu kardeşi Hasan’a atar. Gerçeği söyleyemeden kardeşini kaybeder.
+? Dinlenen bir hikâye şiire dönüştürülürken aşağıdakilerden hangisi korunmalıdır?
+= Hikâyenin ana duygusu ve iletisi | Hikâyedeki cümle sayısı | Hikâyenin paragraf düzeni | Hikâyedeki bütün diyaloglar
+> Biçim değişir: dize, ahenk ve imge kullanılır. Metnin özündeki duygu ve ileti ise korunur.
+T Dede Korkut Hikâyeleri sözlü gelenekte doğmuş, sonradan yazıya geçirilmiştir.
+> Bilinen iki önemli yazması Dresden ve Vatikan’dadır.
+F Millî Edebiyat Dönemi yazarları eserlerinde ağır ve süslü bir Osmanlı Türkçesi kullanmayı savunmuştur.
+> “Yeni Lisan” anlayışıyla sade İstanbul Türkçesini savunmuşlardır.
+T Servetifünun sanatçıları “sanat için sanat” anlayışına yakındır.
+> Dönemin siyasi baskısı da etkili olmuş, sanatçılar daha çok bireysel konulara yönelmiştir.

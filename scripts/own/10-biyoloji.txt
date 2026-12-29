@@ -118,3 +118,111 @@ T Fermantasyonda bir glikozdan net 2 ATP kazanılır.
 > Kasılan kaslar ATP harcar, bu sırada açığa çıkan ısı vücut sıcaklığını korumaya yardım eder.
 F Harcadığından daha fazla enerji alan bir kişinin vücut yağı zamanla azalır.
 > Fazla enerji vücutta yağ olarak depolanır. Yağın azalması için harcanan enerji alınandan fazla olmalıdır.
+# BİY.10.2.1
+? Bir gölde yaşayan bütün aynalı sazan balıkları neyi oluşturur?
+= Popülasyon | Komünite | Ekosistem | Biyosfer
+> Popülasyon, belirli bir alanda yaşayan aynı tür bireylerin oluşturduğu topluluktur.
+? Ölü bitki ve hayvanları parçalayıp minerallere dönüştüren canlılar hangileridir?
+= Ayrıştırıcılar | Üreticiler | Birincil tüketiciler | Parazitler
+> Bakteri ve mantarların bir kısmı ayrıştırıcıdır. Maddelerin yeniden toprağa dönmesini sağlarlar.
+? Bir türün ekosistemdeki görevi, beslenmesi ve öbür canlılarla ilişkilerinin tümüne ne ad verilir?
+= Ekolojik niş | Habitat | Biyom | Ekoton
+> Habitat canlının yaşadığı yer (adresi), niş ise yaptığı iş (mesleği) olarak düşünülebilir.
+T Toprağın pH’ı bir alanda hangi bitkilerin yetişebileceğini etkiler.
+> pH cansız bir çevre etkenidir. Örneğin çay bitkisi asitli toprakları sever.
+# BİY.10.2.2
+? Köpeğin derisinde yaşayıp kanıyla beslenen kene ile köpek arasındaki ilişki hangisidir?
+= Parazitlik | Mutualizm | Kommensalizm | Rekabet
+> Kene yarar, köpek zarar görür.
+? Aynı besin için yarışan iki türden birinin ortamdan tamamen silinmesi hangi etkileşimin sonucudur?
+= Rekabet | Mutualizm | Kommensalizm | Süksesyon
+> Kaynaklar sınırlıysa daha başarılı olan tür öbürünü ortamdan uzaklaştırabilir.
+? Bir popülasyonun büyüklüğünü aşağıdakilerden hangisi azaltır?
+= Dışa göç | İçe göç | Doğum | Besinin artması
+> Doğum ve içe göç popülasyonu artırır, ölüm ve dışa göç azaltır.
+F Bir popülasyon, besin ve alan sınırlı olsa bile sürekli aynı hızla büyür.
+> Çevre direnci arttıkça büyüme yavaşlar. Popülasyon, taşıma kapasitesi çevresinde dengelenir.
+# BİY.10.2.3
+? Ot → çekirge → kurbağa → yılan besin zincirinde en az enerji hangi canlıya ulaşır?
+= Yılana | Kurbağaya | Çekirgeye | Ota
+> Her basamakta enerjinin büyük kısmı ısı olarak kaybolur ya da yaşamsal olaylarda harcanır.
+? Bu besin zincirinde tarım ilacı gibi vücuttan atılamayan bir zehir en çok hangi canlıda birikir: ot → çekirge → kurbağa → yılan?
+= Yılanda | Kurbağada | Çekirgede | Otta
+> Biyolojik birikim nedeniyle zehrin dokulardaki yoğunluğu üst basamaklara doğru artar.
+? Ekosistemlerde enerji akışı ile ilgili aşağıdakilerden hangisi doğrudur?
+= Enerji tek yönlü akar. | Enerji sürekli döner. | Enerji tüketiciden üreticiye akar. | Enerji ayrıştırıcıda üretilir.
+> Maddeler ekosistemde döngü yapar ama enerji her basamakta ısı olarak çevreye yayılır. Güneş’ten sürekli yeni enerji gelmelidir.
+T Etobur bir canlıya göre, bitkiyle doğrudan beslenen bir canlı aynı alandaki enerjiden daha çok yararlanır.
+> Her beslenme basamağında enerjinin yaklaşık %90’ı aktarılmaz. Zincir kısaldıkça kayıp azalır.
+# BİY.10.2.4
+? Topraktaki nitratı havadaki azot gazına çeviren olay hangisidir?
+= Denitrifikasyon | Nitrifikasyon | Azot bağlama | Fotosentez
+> Denitrifikasyon bakterileri azotun atmosfere dönmesini sağlar.
+? Atmosferdeki karbondioksiti azaltan olay hangisidir?
+= Fotosentez | Solunum | Yanma | Çürüme
+> Bitkiler, algler ve bazı bakteriler CO₂’yi organik besine dönüştürür. Öbür olaylar CO₂ açığa çıkarır.
+? Su döngüsünde bitkilerin yapraklarından buhar hâlinde su atmasına ne denir?
+= Terleme | Yoğuşma | Yağış | Süzülme
+> Ormanlar terlemeyle havaya çok miktarda su buharı verir ve yağış oluşumunu etkiler.
+F Fosfor döngüsünün en büyük deposu atmosferdir.
+> Fosfor en çok kayaçlarda ve toprakta bulunur, atmosferde önemli bir gaz hâli yoktur. Atmosfer azotun deposudur.
+# BİY.10.2.5
+? Bir orman kesilirken sürdürülebilirlik için hangi kural uygulanmalıdır?
+= Kesim hızı yenilenme hızını aşmamalı | Yalnızca genç ağaçlar kesilmeli | Ormanın tamamı bir yılda kesilmeli | Yerine tek tür ağaç dikilmeli
+> Kaynak, kendini yenileyebileceği hızda kullanılırsa gelecek kuşaklara kalır.
+? Tür çeşitliliği yüksek bir ekosistemin üstünlüğü nedir?
+= Değişimlere karşı daha dayanıklı olması | Hiç enerji kaybetmemesi | Ayrıştırıcıya ihtiyaç duymaması | Hiçbir türün azalmaması
+> Bir tür azaldığında görevini başka türler üstlenebilir. Böylece denge daha kolay korunur.
+? Aşırı avlanma bir balık türünü en çok nasıl etkiler?
+= Üreyecek birey kalmadığı için popülasyon çöker. | Balıkların besini azaldığı için boyları uzar. | Balıkların üreme hızı sınırsız artar. | Balıklar üretici canlıya dönüşür.
+> Avlanma, balıkların üreyip çoğalma hızını aşarsa popülasyon kendini yenileyemez.
+T Ormanlar, sulak alanlar ve arılar insana karşılığı ödenmeyen hizmetler sunar.
+> Suyun temizlenmesi, tozlaşma ve iklimin düzenlenmesi ekosistem hizmetleridir.
+# BİY.10.2.6
+? Tarlalardan göle karışan gübre, algleri aşırı çoğaltıyor. Bir süre sonra balıkların ölmesi beklenir. Bunun nedeni nedir?
+= Sudaki oksijenin azalması | Sudaki oksijenin artması | Gölün tuzlanması | Suyun soğuması
+> Ölen algler ayrıştırılırken çok oksijen harcanır. Bu olaya ötrofikasyon denir.
+? Bir bölgeye sonradan gelip hızla çoğalarak yerli türlere zarar veren türe ne ad verilir?
+= İstilacı tür | Endemik tür | Öncü tür | Gösterge tür
+> Kızıldeniz’den gelip Akdeniz’e yayılan aslan balığı istilacı türlere örnektir.
+? Bir yamaçtaki ormanın kesilmesinden sonra ilk yağışlarda en çok hangisi beklenir?
+= Erozyon ve sel | Toprağın verimlenmesi | Yer altı suyunun hızla artması | Biyoçeşitliliğin artması
+> Ağaç kökleri toprağı tutar, yapraklar yağmurun hızını keser. Bu koruma ortadan kalkınca toprak taşınır.
+F Gölde su sıcaklığının artması yalnızca su miktarını etkiler, canlıları etkilemez.
+> Sıcak suda daha az oksijen çözünür. Canlıların üremesi ve besin zinciri de etkilenir.
+# BİY.10.2.7
+? Ekolojik ayak izi hangi birimle ifade edilir?
+= Küresel hektar | Kilogram | Litre | Kilowatt-saat
+> Bir kişinin tükettiklerini üretmek ve atıklarını gidermek için gereken verimli alanı gösterir.
+? Bir ülkenin ekolojik ayak izi, biyolojik kapasitesinden büyükse ne söylenir?
+= Ekolojik açığı vardır. | Ekolojik fazlası vardır. | Hiç atık üretmemektedir. | Kaynaklarını tüketmemektedir.
+> Ülke, doğanın yenileyebildiğinden fazlasını tüketiyordur.
+? Bir ürünün üretiminden atılmasına kadar neden olduğu sera gazı miktarı neyle ifade edilir?
+= Karbon ayak izi | Su ayak izi | Biyolojik kapasite | Taşıma kapasitesi
+> Karbon ayak izi, ekolojik ayak izinin en büyük bölümlerinden biridir.
+T Yerel ve mevsiminde üretilmiş gıdaları tercih etmek ekolojik ayak izini küçültmeye yardım eder.
+> Uzun taşıma, sera ısıtması ve depolama için harcanan enerji azalır.
+# BİY.10.2.8
+? Yalnızca belirli bir bölgede doğal olarak yaşayan türlere ne ad verilir?
+= Endemik tür | İstilacı tür | Evcil tür | Göçmen tür
+> Türkiye endemik bitki bakımından zengindir. Alanları dar olduğu için yok olma riskleri yüksektir.
+? Tohum bankalarının kurulma amacı nedir?
+= Genetik çeşitliliği korumak | Tohumları ucuza satmak | Yabani türleri yok etmek | Tek tür tarımı yaygınlaştırmak
+> Tohumlar uygun soğukta uzun yıllar saklanır. Yok olan bir çeşit yeniden üretilebilir.
+? Kelaynakların Birecik’te korunması hangi koruma çalışmasına örnektir?
+= Nesli tehlikedeki türü üretip izleme | Türü başka bir türle melezleme | Türün avlanmasını serbest bırakma | Türü yaşam alanından uzaklaştırma
+> Birecik’teki üretme istasyonunda kelaynaklar üretilmiş, izlenmiş ve kontrollü olarak doğaya bırakılmıştır.
+F Bir tür hayvanat bahçesinde korunuyorsa doğadaki yaşam alanını korumaya gerek kalmaz.
+> Tür, doğal yaşam alanı ve ilişkileriyle birlikte korunmalıdır. Yoksa doğaya dönemez.
+# BİY.10.2.9
+? Meyve ve sebze atıklarının çürütülerek toprağı zenginleştiren bir ürüne dönüştürülmesine ne ad verilir?
+= Kompost yapma | Yakma | Düzenli depolama | Arıtma
+> Kompost hem çöpü azaltır hem de kimyasal gübre ihtiyacını düşürür.
+? “Sıfır atık” uygulamasında mavi kutuya hangi atık atılır?
+= Kâğıt-karton | Cam | Organik atık | Pil
+> Renkler: kâğıt mavi, plastik sarı, cam yeşil. Atıkların kaynağında ayrılması geri dönüşümü kolaylaştırır.
+? Bitkisel atık yağların lavaboya dökülmemesinin en önemli nedeni nedir?
+= Suyu kirletip arıtmayı zorlaştırması | Suyun sıcaklığını düşürmesi | Lavabonun rengini açması | Suyu asitli hâle getirmesi
+> Yağ su yüzeyini kaplayıp oksijen geçişini de engeller. Toplanan atık yağdan biyodizel üretilebilir.
+F Geri dönüşüm, atık oluşumunu baştan önlemekten daha önceliklidir.
+> Önce atığı önlemek ve azaltmak gerekir. Geri dönüşüm de enerji ve su harcar.

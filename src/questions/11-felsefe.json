@@ -575,6 +575,294 @@
    ],
    "correct": 0,
    "explanation": "Felsefi sorgulama gerekçeleri inceler. Kişi sorguladıktan sonra inancını daha bilinçli biçimde sürdürebilir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "Bir romanın felsefi roman sayılmasını sağlayan temel özellik hangisidir?",
+   "options": [
+    "Bir düşünceyi tartışması",
+    "Kahramanının filozof olması",
+    "Çok uzun olması",
+    "Gerçek olaylara dayanması"
+   ],
+   "explanation": "Kahraman filozof olmasa da eser özgürlük, ölüm ya da adalet gibi sorunları düşündürebilir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "Edebî bir metni felsefi bir makaleden ayıran özellik hangisidir?",
+   "options": [
+    "İmge ve kurguya dayanması",
+    "Kavramları tanımlaması",
+    "Savını gerekçelendirmesi",
+    "Karşı görüşleri çürütmesi"
+   ],
+   "explanation": "Öbür özellikler felsefi metinlerde öne çıkar. Edebiyat okurun duygu ve hayal dünyasına da seslenir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "İbn Tufeyl’in, ıssız adada tek başına büyüyen bir insanın aklıyla gerçeğe ulaşmasını anlattığı eseri hangisidir?",
+   "options": [
+    "Hay bin Yakzan",
+    "Siyasetname",
+    "Mesnevi",
+    "Kutadgu Bilig"
+   ],
+   "explanation": "Felsefi romanın ilk örneklerinden sayılır. Robinson Crusoe’yu etkilediği düşünülür."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "type": "tf",
+   "prompt": "Edebî eserlerde felsefi sorulara yer verilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Romanlar, şiirler ve oyunlar varoluş, özgürlük ve adalet gibi soruları sıkça işler."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "Yunus Emre’nin “Yaratılanı hoş gördük, Yaradan’dan ötürü.” anlayışı hangi felsefi düşünceyi dile getirir?",
+   "options": [
+    "İnsan ve varlık sevgisini",
+    "Bilginin imkânsızlığını",
+    "Güçlünün haklı oluşunu",
+    "Hazzın en yüksek iyi oluşunu"
+   ],
+   "explanation": "Bütün varlıklara aynı kaynaktan geldikleri için değer verilir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "George Orwell’in 1984 adlı romanı en çok hangi felsefi sorunu düşündürür?",
+   "options": [
+    "İktidarın bireyin özgürlüğünü sınırlaması",
+    "Güzelliğin göreceli olması",
+    "Evrenin ilk maddesinin ne olduğu",
+    "Sanatın taklit olup olmadığı"
+   ],
+   "explanation": "Sürekli gözetlenen bir toplum anlatılır. Bu tür karanlık gelecek kurgularına distopya denir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "Thomas More’un kusursuz bir toplum düzenini anlattığı eser hangisidir?",
+   "options": [
+    "Ütopya",
+    "Dönüşüm",
+    "Suç ve Ceza",
+    "Yabancı"
+   ],
+   "explanation": "“Ütopya” sözcüğü bu eserle yaygınlaşmıştır ve var olmayan ideal ülke anlamında kullanılır."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "type": "tf",
+   "prompt": "Kafka’nın Dönüşüm adlı eseri, insanın çevresine yabancılaşması üzerine düşündürür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Gregor Samsa bir sabah böceğe dönüşmüş olarak uyanır ve ailesi ondan yavaş yavaş uzaklaşır."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "“Hayatın kendiliğinden hiçbir anlamı ve değeri yoktur.” görüşü hangi yaklaşıma aittir?",
+   "options": [
+    "Nihilizm",
+    "Hümanizm",
+    "İdealizm",
+    "Faydacılık"
+   ],
+   "explanation": "Nihilizm (hiççilik) değerlerin temelsiz olduğunu savunur."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "Aşağıdaki sorulardan hangisi hayatın anlamıyla ilgili felsefi bir sorudur?",
+   "options": [
+    "Ölüm, yaşamı anlamsız kılar mı?",
+    "İnsan günde kaç saat uyumalıdır?",
+    "Kalp dakikada kaç kez atar?",
+    "Ortalama ömür kaç yıldır?"
+   ],
+   "explanation": "Öbür sorular ölçüm ve araştırmayla cevaplanır. Felsefi sorunun ise tek ve kesin bir cevabı yoktur."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "Stoacılara göre huzurlu bir yaşamın yolu nedir?",
+   "options": [
+    "Elimizde olmayanı kabullenip aklımıza uygun yaşamak",
+    "Bütün isteklerimizi hemen gerçekleştirmek",
+    "Toplumdan tümüyle kopup yalnız yaşamak",
+    "Başkalarının beğenisini kazanmak"
+   ],
+   "explanation": "Epiktetos, bizi olayların değil, olaylar hakkındaki yargılarımızın üzdüğünü söyler."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "type": "tf",
+   "prompt": "Hayatın anlamı sorusuna bütün filozoflar aynı cevabı vermiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mutluluk, erdem, ödev, inanç ya da kişinin kendi seçimleri gibi farklı cevaplar verilmiştir."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "prompt": "“Sorgulanmamış hayat yaşamaya değmez.” sözü hangi filozofa aittir?",
+   "options": [
+    "Sokrates",
+    "Epikuros",
+    "Nietzsche",
+    "Hobbes"
+   ],
+   "explanation": "Platon’un Sokrates’in Savunması’nda geçer. Kişinin kendini ve değerlerini sorgulamasını öğütler."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "prompt": "Farabi’ye göre insanın en yüksek amacı nedir?",
+   "options": [
+    "Mutluluğa (saadete) ulaşmak",
+    "Servet biriktirmek",
+    "Başkalarına üstün gelmek",
+    "Bedensel hazları çoğaltmak"
+   ],
+   "explanation": "Buna bilgi ve erdemle, iyi yönetilen bir toplumda (erdemli şehir) ulaşılır."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "prompt": "“Hayatım bana ait bir projedir, onu ben kurarım.” diyen biri hangi görüşe en yakındır?",
+   "options": [
+    "Varoluşçuluk",
+    "Kadercilik",
+    "Nihilizm",
+    "Hedonizm"
+   ],
+   "explanation": "Varoluşçuluk insanın kendini seçimleriyle oluşturduğunu ve bundan sorumlu olduğunu savunur."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "type": "tf",
+   "prompt": "Bir kişi hayatının anlamını başkalarına yardım etmekte bulabilir ve bunu gerekçelendirebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Felsefede önemli olan, görüşün tutarlı ve gerekçeli biçimde ortaya konmasıdır."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "Hukuk kurallarını ahlak kurallarından ayıran temel özellik nedir?",
+   "options": [
+    "Devlet gücüyle desteklenmesi",
+    "Toplumda yaşayanlarla ilgili olması",
+    "İyi ile kötüyü ayırması",
+    "Zamanla değişebilmesi"
+   ],
+   "explanation": "Ahlak kuralına uymayan kişi kınanır. Hukuk kuralına uymayan ise yasal yaptırımla karşılaşır."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "“Adalet, herkese hak ettiğini vermektir; eşit olmayanlara eşit davranmak adil değildir.” düşüncesi hangi adalet türünü anlatır?",
+   "options": [
+    "Dağıtıcı adalet",
+    "Denkleştirici adalet",
+    "Sosyal sözleşme",
+    "Doğa durumu"
+   ],
+   "explanation": "Aristoteles’in ayrımına göre denkleştirici adalet, alışveriş ve zararlarda eşitliği sağlar."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "Hukuk felsefesinin temel sorularından biri hangisidir?",
+   "options": [
+    "Bir yasa ne zaman adil sayılır?",
+    "Bu davanın duruşması ne zaman?",
+    "Trafik cezası kaç liradır?",
+    "Avukat sayısı kaçtır?"
+   ],
+   "explanation": "Hukuk felsefesi hukukun kaynağını, amacını ve adaletle ilişkisini sorgular."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "type": "tf",
+   "prompt": "Bir ülkede yasal olan her şey zorunlu olarak ahlakidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tarihte kölelik yasaldı ama ahlaki değildi. Hukuk ile ahlak örtüşebilir de çatışabilir de."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "prompt": "Beccaria’ya göre cezanın amacı ne olmalıdır?",
+   "options": [
+    "Yeni suçları önlemek",
+    "Suçludan öç almak",
+    "Suçluya acı çektirmek",
+    "Halkı eğlendirmek"
+   ],
+   "explanation": "Suçlar ve Cezalar adlı eserinde işkenceye ve ölüm cezasına karşı çıkar. Cezanın suçla orantılı olmasını ister."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "prompt": "John Rawls, adil kuralları seçerken kişinin toplumdaki yerini bilmediği bir durum düşünür. Buna ne ad verir?",
+   "options": [
+    "Bilgisizlik peçesi",
+    "Mağara alegorisi",
+    "Doğa durumu",
+    "Genel irade"
+   ],
+   "explanation": "Zengin mi yoksul mu olacağını bilmeyen kişi, herkes için adil kuralları seçer."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "prompt": "“Suçu ispatlanana kadar herkes masumdur.” ilkesi en çok neyi korur?",
+   "options": [
+    "Bireyin haksız yere cezalandırılmamasını",
+    "Davaların gizli tutulmasını",
+    "Suçun mutlaka cezasız kalmasını",
+    "Hâkimin istediği kararı vermesini"
+   ],
+   "explanation": "Masumiyet karinesi, adil yargılanma hakkının temel ögesidir."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "type": "tf",
+   "prompt": "Yapay zekânın verdiği zarardan kimin sorumlu olacağı güncel bir hukuk felsefesi sorunudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sorumluluk için bilinç ve irade gerekip gerekmediği tartışılır."
   }
  ]
 }

@@ -1169,6 +1169,918 @@
    ],
    "correct": 0,
    "explanation": "Mıknatıslardan biri daha güçlü olsa bile etki-tepki yasası geçerlidir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.5",
+   "prompt": "Düz bir telin oluşturduğu manyetik alanın yönünü bulmak için hangi kural kullanılır?",
+   "options": [
+    "Sağ el kuralı",
+    "Lenz kuralı",
+    "Snell kuralı",
+    "Ohm kuralı"
+   ],
+   "explanation": "Başparmak akım yönünü gösterirse kıvrılan dört parmak alan çizgilerinin yönünü verir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.5",
+   "prompt": "Üzerinden akım geçen düz telin çevresindeki manyetik alan çizgilerinin biçimi nasıldır?",
+   "options": [
+    "Tel merkezli çemberler",
+    "Tele paralel doğrular",
+    "Telden dışa çıkan ışınlar",
+    "Tel boyunca sarmallar"
+   ],
+   "explanation": "Çizgiler tele dik düzlemlerde iç içe çemberlerdir. Telden uzaklaştıkça seyrekleşir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.5",
+   "prompt": "Telden geçen akım 3 katına, ölçüm noktasının tele uzaklığı da 3 katına çıkarılırsa manyetik alan nasıl değişir?",
+   "options": [
+    "Değişmez",
+    "3 katına çıkar",
+    "9 katına çıkar",
+    "3’te birine iner"
+   ],
+   "explanation": "Alan akımla doğru, uzaklıkla ters orantılıdır. İki etki birbirini götürür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.5",
+   "type": "tf",
+   "prompt": "Telden geçen akımın yönü ters çevrilirse çevresindeki manyetik alanın yönü değişmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Akımın yönü ters çevrilince alan çizgilerinin yönü de ters döner."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.6",
+   "prompt": "Akım makarasının içindeki manyetik alanı artırmak için aşağıdakilerden hangisi yapılabilir?",
+   "options": [
+    "Akımı artırmak",
+    "Akımı azaltmak",
+    "Aynı sarımı daha uzun boruya yaymak",
+    "Demir çekirdeği çıkarmak"
+   ],
+   "explanation": "Alan, akımla ve birim uzunluktaki sarım sayısıyla doğru orantılıdır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.6",
+   "prompt": "Sarım sayısı ve akım sabit tutulup makaranın boyu yarıya indirilirse merkezdeki alan nasıl değişir?",
+   "options": [
+    "2 katına çıkar",
+    "Yarıya iner",
+    "Değişmez",
+    "4 katına çıkar"
+   ],
+   "explanation": "Birim uzunluktaki sarım sayısı 2 katına çıkar."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.6",
+   "prompt": "Akım makarasının içindeki manyetik alanın özelliği nedir?",
+   "options": [
+    "Yaklaşık olarak düzgündür.",
+    "Her noktada sıfırdır.",
+    "Yalnızca kenarlarda vardır.",
+    "Eksene dik ve sarmaldır."
+   ],
+   "explanation": "Uzun bir makaranın içinde alan çizgileri eksene paralel ve eşit aralıklıdır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.6",
+   "type": "tf",
+   "prompt": "Üzerinden akım geçen bir makara, çubuk mıknatıs gibi iki kutuplu davranır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bir ucu N, öbür ucu S kutbu olur. Akımın yönü değişirse kutuplar da yer değiştirir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.7",
+   "prompt": "Aşağıdakilerden hangisi elektromıknatısla çalışır?",
+   "options": [
+    "Kapı zili",
+    "Pusula iğnesi",
+    "Buzdolabı süs mıknatısı",
+    "Kurşun kalem"
+   ],
+   "explanation": "Zilde akım geçince elektromıknatıs tokmağı çeker. Pusula iğnesi ise kalıcı mıknatıstır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.7",
+   "prompt": "Maglev trenlerinin çok hızlı gitmesinin temel nedeni nedir?",
+   "options": [
+    "Manyetik kuvvetle havada tutulup sürtünmenin azalması",
+    "Tekerleklerinin çok büyük ve ağır yapılması",
+    "Rayların yokuş aşağı döşenmesi",
+    "Vagonların yerçekiminden etkilenmemesi"
+   ],
+   "explanation": "Güçlü elektromıknatıslar treni raydan kaldırır. Böylece ray sürtünmesi ortadan kalkar."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.7",
+   "prompt": "Hastanelerde güçlü manyetik alan kullanılarak vücut içi görüntülenen cihaz hangisidir?",
+   "options": [
+    "MR",
+    "Röntgen",
+    "Ultrason",
+    "EKG"
+   ],
+   "explanation": "MR (manyetik rezonans) cihazında güçlü mıknatıslar bulunur. Bu yüzden odaya metal eşyayla girilmez."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.7",
+   "type": "tf",
+   "prompt": "Elektromıknatısın çekim gücü ayarlanamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Akım ya da sarım sayısı değiştirilerek gücü ayarlanır, akım kesilince de sona erer."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.8",
+   "prompt": "Manyetik alana paralel duran bir telden akım geçerse tele etki eden manyetik kuvvet ne olur?",
+   "options": [
+    "Sıfır olur.",
+    "En büyük değerini alır.",
+    "Telin ağırlığına eşit olur.",
+    "Akımla ters orantılı olur."
+   ],
+   "explanation": "F = B·I·L·sinθ’da açı 0° olduğundan kuvvet sıfırdır. En büyük kuvvet 90°’de oluşur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.8",
+   "prompt": "Düzgün manyetik alana dik bir telde akım 2 katına, tel boyu 3 katına çıkarılırsa kuvvet kaç katına çıkar?",
+   "options": [
+    "6",
+    "5",
+    "3",
+    "9"
+   ],
+   "explanation": "F = B·I·L olduğundan 2 · 3 = 6 kat olur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.8",
+   "prompt": "Aynı yönde akım geçen paralel iki tel birbirine nasıl etki eder?",
+   "options": [
+    "Birbirini çeker.",
+    "Birbirini iter.",
+    "Etki etmez.",
+    "Birini döndürür."
+   ],
+   "explanation": "Akımlar aynı yönlüyse teller birbirini çeker, zıt yönlüyse iter."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.8",
+   "type": "tf",
+   "prompt": "Akım geçen tele etki eden manyetik kuvvet hem tele hem de manyetik alana diktir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kuvvetin yönü sağ el kuralıyla bulunur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.9",
+   "prompt": "Elektrik motoru hangi enerji dönüşümünü yapar?",
+   "options": [
+    "Elektrik → hareket",
+    "Hareket → elektrik",
+    "Isı → elektrik",
+    "Işık → hareket"
+   ],
+   "explanation": "Hareketi elektriğe çeviren aygıt ise jeneratördür (dinamo)."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.9",
+   "prompt": "Bir elektrik motorunda komütatörün görevi nedir?",
+   "options": [
+    "Akımın yönünü değiştirip dönmeyi sürdürmek",
+    "Mıknatısı ısıtarak alanı güçlendirmek",
+    "Motorun gövdesini toprağa bağlamak",
+    "Pilin gerilimini yükseltmek"
+   ],
+   "explanation": "Her yarım dönüşte akımın yönü değişir. Yoksa bobin ileri geri sallanıp dururdu."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.9",
+   "prompt": "Aşağıdaki aletlerden hangisinde elektrik motoru bulunur?",
+   "options": [
+    "Vantilatör",
+    "Ampul",
+    "Ütü",
+    "Tost makinesi"
+   ],
+   "explanation": "Vantilatörün pervanesini motor döndürür. Öbürleri elektriği ısıya ya da ışığa çevirir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.9",
+   "type": "tf",
+   "prompt": "Bir motorda akımı artırmak dönme etkisini azaltır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bobine etki eden kuvvet akımla doğru orantılıdır. Akım artınca dönme etkisi artar."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.10",
+   "prompt": "Alanı 0,2 m² olan bir halka, 0,5 T’lık düzgün manyetik alan çizgilerine dik duruyor. Halkadan geçen akı kaç Wb’dir?",
+   "options": [
+    "0,1",
+    "0,7",
+    "2,5",
+    "0,4"
+   ],
+   "explanation": "Φ = B · A = 0,5 · 0,2 = 0,1 Wb."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.10",
+   "prompt": "Manyetik akının SI birimi hangisidir?",
+   "options": [
+    "Weber",
+    "Tesla",
+    "Volt",
+    "Amper"
+   ],
+   "explanation": "Tesla manyetik alanın birimidir: 1 T = 1 Wb/m²."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.10",
+   "prompt": "Aşağıdakilerden hangisi bir halkadan geçen manyetik akıyı değiştirmez?",
+   "options": [
+    "Halkanın renginin değiştirilmesi",
+    "Halkanın alanının büyütülmesi",
+    "Manyetik alanın güçlendirilmesi",
+    "Halkanın alana göre döndürülmesi"
+   ],
+   "explanation": "Akı; manyetik alana, yüzey alanına ve aralarındaki açıya bağlıdır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.10",
+   "type": "tf",
+   "prompt": "Halkadan geçen manyetik alan çizgisi sayısı arttıkça manyetik akı da artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Akı, yüzeyden dik geçen alan çizgilerinin sayısıyla ilişkilidir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.11",
+   "prompt": "Bir bobinden geçen manyetik akı sabitse bobinde oluşan indüksiyon gerilimi için ne söylenir?",
+   "options": [
+    "Sıfırdır.",
+    "En büyük değerdedir.",
+    "Akıya eşittir.",
+    "Sürekli artar."
+   ],
+   "explanation": "İndüksiyon gerilimi akının değişmesiyle oluşur. Değişim yoksa gerilim yoktur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.11",
+   "prompt": "1 sarımlı bir halkada akı 0,2 saniyede 0,6 Wb değişiyor. Ortalama indüksiyon geriliminin büyüklüğü kaç volttur?",
+   "options": [
+    "3",
+    "0,12",
+    "0,8",
+    "1,2"
+   ],
+   "explanation": "ε = ΔΦ/Δt = 0,6/0,2 = 3 V."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.11",
+   "prompt": "İndüksiyon akımının, kendisini oluşturan akı değişimine karşı koyacak yönde olduğunu söyleyen yasa hangisidir?",
+   "options": [
+    "Lenz",
+    "Ohm",
+    "Coulomb",
+    "Snell"
+   ],
+   "explanation": "Bu yasa enerji korunumunun bir sonucudur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.11",
+   "type": "tf",
+   "prompt": "Bobinin sarım sayısı artırılırsa oluşan indüksiyon gerilimi azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Gerilim sarım sayısıyla doğru orantılıdır: ε = N·ΔΦ/Δt (büyüklük olarak)."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.12",
+   "prompt": "Türkiye’de şehir şebekesindeki alternatif akımın frekansı kaç Hz’dir?",
+   "options": [
+    "50",
+    "220",
+    "60",
+    "100"
+   ],
+   "explanation": "Akımın yönü saniyede 100 kez değişir, yani 50 tam devir yapar. 220 V etkin gerilimdir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.12",
+   "prompt": "Hidroelektrik santralde jeneratörü döndüren enerji nereden gelir?",
+   "options": [
+    "Yüksekten akan sudan",
+    "Yakılan kömürden",
+    "Sıcak yer altı buharından",
+    "Güneş ışığından"
+   ],
+   "explanation": "Suyun potansiyel enerjisi türbini döndürür, jeneratör de bunu elektriğe çevirir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.12",
+   "prompt": "Alternatif akımı doğru akımdan ayıran özellik nedir?",
+   "options": [
+    "Yönünün düzenli olarak değişmesi",
+    "Yalnızca pillerde oluşması",
+    "Isı üretmemesi",
+    "Büyüklüğünün hep aynı olması"
+   ],
+   "explanation": "Pil ve akü doğru akım verir. Telefon şarj aleti alternatif akımı doğru akıma çevirir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.12",
+   "type": "tf",
+   "prompt": "Bisiklet dinamosu elektromanyetik indüksiyon ilkesiyle çalışır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dönen mıknatıs bobindeki akıyı değiştirir. Böylece farı yakan bir akım oluşur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "prompt": "Elektrik enerjisi uzak mesafelere neden yüksek gerilimle taşınır?",
+   "options": [
+    "Akım küçülüp ısı kaybı azaldığı için",
+    "Kablolar daha ağır olduğu için",
+    "Akım büyüyüp ışık arttığı için",
+    "Frekans yükseldiği için"
+   ],
+   "explanation": "Aynı güç yüksek gerilimde daha küçük akımla taşınır. Tellerdeki kayıp I²·R ile azalır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "prompt": "Primer sargısı 100, sekonder sargısı 500 sarımlı transformatöre 20 V alternatif gerilim uygulanıyor. Çıkış gerilimi kaç volttur?",
+   "options": [
+    "100",
+    "4",
+    "520",
+    "20"
+   ],
+   "explanation": "Vₛ/20 = 500/100 olduğundan Vₛ = 100 V. Bu yükseltici bir transformatördür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "prompt": "İdeal bir transformatörde gerilim 4 katına çıkarılırsa akım nasıl değişir?",
+   "options": [
+    "4’te birine iner",
+    "4 katına çıkar",
+    "Değişmez",
+    "16 katına çıkar"
+   ],
+   "explanation": "İdeal transformatörde güç korunur: V₁·I₁ = V₂·I₂."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "type": "tf",
+   "prompt": "Transformatörün iki sargısı birbirine telle bağlıdır ve akım birinden öbürüne geçer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sargılar arasında elektriksel bağlantı yoktur. Enerji, demir çekirdekteki değişen manyetik akıyla aktarılır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.1",
+   "prompt": "Birim yüzeye düşen ışık akısına ne ad verilir?",
+   "options": [
+    "Aydınlanma",
+    "Işık şiddeti",
+    "Parlaklık süresi",
+    "Işık hızı"
+   ],
+   "explanation": "Birimi lükstür. Işık akısının birimi lümen, ışık şiddetininki kandeladır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.1",
+   "prompt": "200 lm’lik ışık akısı 4 m²’lik yüzeye eşit dağılıyor. Yüzeyin aydınlanması kaç lükstür?",
+   "options": [
+    "50",
+    "800",
+    "204",
+    "25"
+   ],
+   "explanation": "E = Φ/A = 200/4 = 50 lx."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.1",
+   "prompt": "Aynı uzaklıkta kaynağın ışık şiddeti 3 katına çıkarılırsa dik gelen ışıkta aydınlanma kaç katına çıkar?",
+   "options": [
+    "3",
+    "9",
+    "1/3",
+    "6"
+   ],
+   "explanation": "E = I/d² olduğundan aydınlanma ışık şiddetiyle doğru orantılıdır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.1",
+   "type": "tf",
+   "prompt": "Bir lambanın toplam ışık akısı, lambadan uzaklaştıkça azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Akı kaynağın bir özelliğidir. Uzaklaştıkça azalan, birim yüzeye düşen miktar yani aydınlanmadır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.2",
+   "prompt": "Düzlem aynada oluşan görüntü için hangisi doğrudur?",
+   "options": [
+    "Sanal ve cisimle aynı boyda",
+    "Gerçek ve cisimle aynı boyda",
+    "Sanal ve cisimden küçük",
+    "Gerçek ve cisimden büyük"
+   ],
+   "explanation": "Görüntü aynanın arkasında, cisimle eşit uzaklıkta oluşur."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.2",
+   "prompt": "Ambulansların önünde yazının ters yazılmasının nedeni nedir?",
+   "options": [
+    "Öndeki sürücünün aynadan düz okuması",
+    "Yayaların yazıyı uzaktan görmesi",
+    "Yazının geceleri parlaması",
+    "Yazının daha büyük görünmesi"
+   ],
+   "explanation": "Düzlem aynada sağ ve sol yer değiştirmiş görünür. Ters yazı aynada düz okunur."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.2",
+   "prompt": "Boyu 1,80 m olan bir kişinin kendini baştan ayağa görmesi için düşey düzlem ayna en az kaç metre olmalıdır?",
+   "options": [
+    "0,90",
+    "1,80",
+    "0,45",
+    "1,20"
+   ],
+   "explanation": "En kısa ayna boyu, kişinin boyunun yarısı kadardır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.2",
+   "type": "tf",
+   "prompt": "Işık düzlem aynaya dik gelirse geldiği yoldan geri döner.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Geliş açısı 0° olduğundan yansıma açısı da 0°’dir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.3",
+   "prompt": "Eğrilik yarıçapı 40 cm olan küresel aynanın odak uzaklığı kaç cm’dir?",
+   "options": [
+    "20",
+    "40",
+    "80",
+    "10"
+   ],
+   "explanation": "Odak uzaklığı eğrilik yarıçapının yarısıdır: f = R/2."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.3",
+   "prompt": "Araba farlarında ışığı paralel demet hâlinde yollamak için hangi ayna kullanılır?",
+   "options": [
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Düzlem ayna",
+    "Yarı saydam düz ayna"
+   ],
+   "explanation": "Çukur aynanın odağına konan kaynaktan çıkan ışınlar asal eksene paralel yansır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.3",
+   "prompt": "Tümsek aynada görüntü her zaman nasıldır?",
+   "options": [
+    "Düz, küçük, sanal",
+    "Ters, küçük, gerçek",
+    "Düz, büyük, sanal",
+    "Ters, büyük, gerçek"
+   ],
+   "explanation": "Cisim nerede olursa olsun görüntü aynanın arkasında, odak ile ayna arasında oluşur."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.3",
+   "type": "tf",
+   "prompt": "Çukur ayna, asal eksene paralel gelen ışınları dağıtır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çukur ayna bu ışınları odakta toplar. Dağıtan tümsek aynadır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.4",
+   "prompt": "Çukur aynada cisim eğrilik merkezine konuluyor. Görüntü nerede oluşur?",
+   "options": [
+    "Eğrilik merkezinde",
+    "Odakta",
+    "Aynanın arkasında",
+    "Sonsuzda"
+   ],
+   "explanation": "Görüntü cisimle aynı boyda, ters ve gerçektir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.4",
+   "prompt": "Çukur aynanın odağına konan cismin görüntüsü nerede oluşur?",
+   "options": [
+    "Sonsuzda",
+    "Odakta",
+    "Eğrilik merkezinde",
+    "Ayna yüzeyinde"
+   ],
+   "explanation": "Odaktan çıkan ışınlar birbirine paralel yansır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.4",
+   "prompt": "Bir deneyde çukur aynanın görüntüsü perdeye düşürülebiliyor. Görüntü için hangisi kesindir?",
+   "options": [
+    "Gerçektir.",
+    "Sanaldır.",
+    "Düzdür.",
+    "Cisimden büyüktür."
+   ],
+   "explanation": "Yalnızca gerçek görüntüler perdede görülür. Gerçek görüntü cisme göre terstir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.4",
+   "type": "tf",
+   "prompt": "Tümsek aynaya yaklaşan cismin görüntüsünün boyu artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Görüntü büyür ama hiçbir zaman cisimden büyük olmaz."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.5",
+   "prompt": "Kırılma indisi 1,5 olan camda ışığın hızı kaç m/s’dir? (c = 3 · 10⁸ m/s)",
+   "options": [
+    "2 · 10⁸",
+    "4,5 · 10⁸",
+    "1,5 · 10⁸",
+    "3 · 10⁸"
+   ],
+   "explanation": "v = c/n = 3 · 10⁸ / 1,5 = 2 · 10⁸ m/s."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.5",
+   "prompt": "Işık camdan havaya sınır açısından büyük bir açıyla gelirse ne olur?",
+   "options": [
+    "Tam yansır.",
+    "Normale yaklaşarak kırılır.",
+    "Hiç sapmadan geçer.",
+    "Hızı sıfır olur."
+   ],
+   "explanation": "Tam yansıma yalnızca çok kırıcı ortamdan az kırıcı ortama geçişte görülür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.5",
+   "prompt": "Işık bir ortamdan öbürüne dik olarak girerse hangisi gerçekleşir?",
+   "options": [
+    "Doğrultusu değişmez, hızı değişir.",
+    "Doğrultusu ve hızı değişmez.",
+    "Doğrultusu değişir, hızı değişmez.",
+    "Tamamı geri yansır."
+   ],
+   "explanation": "Geliş açısı 0° olduğundan ışın bükülmez ama yeni ortamdaki hızı farklıdır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.5",
+   "type": "tf",
+   "prompt": "Işık sudan havaya geçerken yavaşlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Havanın kırılma indisi daha küçüktür. Işık hızlanır ve normalden uzaklaşır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.6",
+   "prompt": "Havadan suya bakan biri dipteki parayı nasıl görür?",
+   "options": [
+    "Gerçekte olduğundan daha yakında",
+    "Gerçekte olduğundan daha derinde",
+    "Tam bulunduğu derinlikte",
+    "Su yüzeyinin üstünde"
+   ],
+   "explanation": "Sudan çıkan ışınlar normalden uzaklaşır. Göz bunların uzantısını daha yukarıda görür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.6",
+   "prompt": "Suyun içindeki balık, tam üstünde uçan kuşu nasıl görür?",
+   "options": [
+    "Olduğundan daha yukarıda",
+    "Olduğundan daha aşağıda",
+    "Gerçek yüksekliğinde",
+    "Kendi yanında"
+   ],
+   "explanation": "Az kırıcı ortamdaki cisme çok kırıcı ortamdan bakılınca cisim daha uzakta görünür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.6",
+   "prompt": "Kırılma indisi 1,5 olan camın altındaki yazıya havadan dik bakılıyor. Cam 6 cm kalınsa yazı kaç cm derinde görünür?",
+   "options": [
+    "4",
+    "9",
+    "6",
+    "7,5"
+   ],
+   "explanation": "Görünür derinlik = 6 · (1/1,5) = 4 cm."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.6",
+   "type": "tf",
+   "prompt": "Yarısı suda duran bir kalem, ışığın kırılması nedeniyle kırık görünür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Su içindeki bölümden gelen ışınlar havaya çıkarken doğrultu değiştirir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.7",
+   "prompt": "Fiber optik kablonun iç kısmı (öz) ile örtü katmanının kırılma indisleri nasıldır?",
+   "options": [
+    "Özünki daha büyüktür.",
+    "Örtününki daha büyüktür.",
+    "İkisi eşittir.",
+    "İkisi de sıfırdır."
+   ],
+   "explanation": "Tam yansıma için ışığın çok kırıcı ortamdan az kırıcı ortama gelmesi gerekir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.7",
+   "prompt": "Fiber optiğin tıptaki kullanımına hangisi örnektir?",
+   "options": [
+    "Endoskopi",
+    "Tansiyon ölçümü",
+    "Ateş ölçümü",
+    "Kan sayımı"
+   ],
+   "explanation": "Esnek fiberler ışığı vücudun içine taşır ve görüntüyü dışarı iletir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.7",
+   "prompt": "Fiber optik kablonun bakır kabloya üstünlüğü hangisidir?",
+   "options": [
+    "Daha çok veriyi daha az kayıpla taşıması",
+    "Elektrik akımını daha iyi iletmesi",
+    "Hiçbir zaman kırılmaması",
+    "Işığı boşluktakinden hızlı taşıması"
+   ],
+   "explanation": "Ayrıca elektromanyetik girişimden etkilenmez."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.7",
+   "type": "tf",
+   "prompt": "Fiber optik kabloda veri, elektronların hareketiyle taşınır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Veri ışık sinyalleriyle taşınır. Elektronlarla taşıma bakır kabloda olur."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.8",
+   "prompt": "Beyaz ışık prizmadan geçince en çok kırılan renk hangisidir?",
+   "options": [
+    "Mor",
+    "Kırmızı",
+    "Sarı",
+    "Turuncu"
+   ],
+   "explanation": "Camın kırılma indisi mor ışık için en büyük, kırmızı için en küçüktür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.8",
+   "prompt": "Tam yansımalı 45°-45°-90° prizmalar hangi aygıtta aynanın yerine kullanılır?",
+   "options": [
+    "Dürbün",
+    "Büyüteç",
+    "Güneş gözlüğü",
+    "Mum"
+   ],
+   "explanation": "Bu prizmalar ışığı 90° ya da 180° döndürür. Periskopta da kullanılabilir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.8",
+   "prompt": "Gökkuşağının oluşmasında ışığa prizma gibi etki eden nedir?",
+   "options": [
+    "Yağmur damlaları",
+    "Bulutun gölgesi",
+    "Toz taneleri",
+    "Rüzgâr"
+   ],
+   "explanation": "Damlada ışık kırılır, yansır ve renklerine ayrılır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.8",
+   "type": "tf",
+   "prompt": "Kırmızı ışık, aynı prizmadan geçen yeşil ışıktan daha az sapar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kırmızının dalga boyu daha büyük, camdaki kırılma indisi daha küçüktür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.9",
+   "prompt": "Miyop göz kusurunu düzeltmek için hangi mercek kullanılır?",
+   "options": [
+    "Kalın kenarlı (ıraksak)",
+    "İnce kenarlı (yakınsak)",
+    "Düzlem cam",
+    "Silindirik ayna"
+   ],
+   "explanation": "Miyopta görüntü ağ tabakanın önünde oluşur. Iraksak mercek onu geriye taşır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.9",
+   "prompt": "Odak uzaklığı 0,5 m olan yakınsak merceğin gücü (yakınsaması) kaç diyoptridir?",
+   "options": [
+    "+2",
+    "+0,5",
+    "−2",
+    "+5"
+   ],
+   "explanation": "D = 1/f = 1/0,5 = +2 diyoptri. Iraksak merceklerde değer negatiftir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.9",
+   "prompt": "Kalın kenarlı mercek, asal eksene paralel gelen ışınları nasıl kırar?",
+   "options": [
+    "Birbirinden uzaklaştırır.",
+    "Odakta toplar.",
+    "Geri yansıtır.",
+    "Yönlerini değiştirmez."
+   ],
+   "explanation": "Kırılan ışınların uzantıları merceğin ışığın geldiği tarafındaki odakta kesişir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.9",
+   "type": "tf",
+   "prompt": "Bir merceğin odak uzaklığı, içinde bulunduğu ortama bağlı değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Odak uzaklığı mercek ile ortamın kırılma indislerine bağlıdır. Cam mercek suda daha zayıf kırar."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.10",
+   "prompt": "Büyüteçle yazıyı büyük ve düz görmek için yazı nereye konmalıdır?",
+   "options": [
+    "Odak ile mercek arasına",
+    "Odağın 2 katı uzağa",
+    "Tam odak noktasına",
+    "Sonsuza"
+   ],
+   "explanation": "Bu durumda görüntü düz, büyük ve sanaldır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.10",
+   "prompt": "Kalın kenarlı merceğin gerçek cisim için görüntüsü nasıldır?",
+   "options": [
+    "Düz, küçük, sanal",
+    "Ters, küçük, gerçek",
+    "Düz, büyük, sanal",
+    "Ters, büyük, gerçek"
+   ],
+   "explanation": "Cismin yeri değişse de görüntünün bu özellikleri değişmez."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.10",
+   "prompt": "Odak uzaklığı 10 cm olan yakınsak merceğin 20 cm önündeki cismin görüntüsü merceğe kaç cm uzaktadır?",
+   "options": [
+    "20",
+    "10",
+    "40",
+    "30"
+   ],
+   "explanation": "1/10 = 1/20 + 1/d olduğundan d = 20 cm. Görüntü cisimle aynı boydadır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.10",
+   "type": "tf",
+   "prompt": "Gözümüzde ağ tabaka üzerinde oluşan görüntü ters ve gerçektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Göz merceği yakınsaktır. Beyin bu görüntüyü düz olarak yorumlar."
   }
  ]
 }

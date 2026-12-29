@@ -166,3 +166,231 @@ F Faraday kafesinin yalıtkan maddeden yapılması gerekir.
 > Çizgiler dışarıda N’den S’ye, mıknatısın içinde S’den N’ye doğrudur ve kapalı eğriler oluşturur.
 T İki mıknatısın birbirine uyguladığı manyetik kuvvetler eşit büyüklükte ve zıt yöndedir.
 > Mıknatıslardan biri daha güçlü olsa bile etki-tepki yasası geçerlidir.
+# FİZ.11.2.5
+? Düz bir telin oluşturduğu manyetik alanın yönünü bulmak için hangi kural kullanılır?
+= Sağ el kuralı | Lenz kuralı | Snell kuralı | Ohm kuralı
+> Başparmak akım yönünü gösterirse kıvrılan dört parmak alan çizgilerinin yönünü verir.
+? Üzerinden akım geçen düz telin çevresindeki manyetik alan çizgilerinin biçimi nasıldır?
+= Tel merkezli çemberler | Tele paralel doğrular | Telden dışa çıkan ışınlar | Tel boyunca sarmallar
+> Çizgiler tele dik düzlemlerde iç içe çemberlerdir. Telden uzaklaştıkça seyrekleşir.
+? Telden geçen akım 3 katına, ölçüm noktasının tele uzaklığı da 3 katına çıkarılırsa manyetik alan nasıl değişir?
+= Değişmez | 3 katına çıkar | 9 katına çıkar | 3’te birine iner
+> Alan akımla doğru, uzaklıkla ters orantılıdır. İki etki birbirini götürür.
+F Telden geçen akımın yönü ters çevrilirse çevresindeki manyetik alanın yönü değişmez.
+> Akımın yönü ters çevrilince alan çizgilerinin yönü de ters döner.
+# FİZ.11.2.6
+? Akım makarasının içindeki manyetik alanı artırmak için aşağıdakilerden hangisi yapılabilir?
+= Akımı artırmak | Akımı azaltmak | Aynı sarımı daha uzun boruya yaymak | Demir çekirdeği çıkarmak
+> Alan, akımla ve birim uzunluktaki sarım sayısıyla doğru orantılıdır.
+? Sarım sayısı ve akım sabit tutulup makaranın boyu yarıya indirilirse merkezdeki alan nasıl değişir?
+= 2 katına çıkar | Yarıya iner | Değişmez | 4 katına çıkar
+> Birim uzunluktaki sarım sayısı 2 katına çıkar.
+? Akım makarasının içindeki manyetik alanın özelliği nedir?
+= Yaklaşık olarak düzgündür. | Her noktada sıfırdır. | Yalnızca kenarlarda vardır. | Eksene dik ve sarmaldır.
+> Uzun bir makaranın içinde alan çizgileri eksene paralel ve eşit aralıklıdır.
+T Üzerinden akım geçen bir makara, çubuk mıknatıs gibi iki kutuplu davranır.
+> Bir ucu N, öbür ucu S kutbu olur. Akımın yönü değişirse kutuplar da yer değiştirir.
+# FİZ.11.2.7
+? Aşağıdakilerden hangisi elektromıknatısla çalışır?
+= Kapı zili | Pusula iğnesi | Buzdolabı süs mıknatısı | Kurşun kalem
+> Zilde akım geçince elektromıknatıs tokmağı çeker. Pusula iğnesi ise kalıcı mıknatıstır.
+? Maglev trenlerinin çok hızlı gitmesinin temel nedeni nedir?
+= Manyetik kuvvetle havada tutulup sürtünmenin azalması | Tekerleklerinin çok büyük ve ağır yapılması | Rayların yokuş aşağı döşenmesi | Vagonların yerçekiminden etkilenmemesi
+> Güçlü elektromıknatıslar treni raydan kaldırır. Böylece ray sürtünmesi ortadan kalkar.
+? Hastanelerde güçlü manyetik alan kullanılarak vücut içi görüntülenen cihaz hangisidir?
+= MR | Röntgen | Ultrason | EKG
+> MR (manyetik rezonans) cihazında güçlü mıknatıslar bulunur. Bu yüzden odaya metal eşyayla girilmez.
+F Elektromıknatısın çekim gücü ayarlanamaz.
+> Akım ya da sarım sayısı değiştirilerek gücü ayarlanır, akım kesilince de sona erer.
+# FİZ.11.2.8
+? Manyetik alana paralel duran bir telden akım geçerse tele etki eden manyetik kuvvet ne olur?
+= Sıfır olur. | En büyük değerini alır. | Telin ağırlığına eşit olur. | Akımla ters orantılı olur.
+> F = B·I·L·sinθ’da açı 0° olduğundan kuvvet sıfırdır. En büyük kuvvet 90°’de oluşur.
+? Düzgün manyetik alana dik bir telde akım 2 katına, tel boyu 3 katına çıkarılırsa kuvvet kaç katına çıkar?
+= 6 | 5 | 3 | 9
+> F = B·I·L olduğundan 2 · 3 = 6 kat olur.
+? Aynı yönde akım geçen paralel iki tel birbirine nasıl etki eder?
+= Birbirini çeker. | Birbirini iter. | Etki etmez. | Birini döndürür.
+> Akımlar aynı yönlüyse teller birbirini çeker, zıt yönlüyse iter.
+T Akım geçen tele etki eden manyetik kuvvet hem tele hem de manyetik alana diktir.
+> Kuvvetin yönü sağ el kuralıyla bulunur.
+# FİZ.11.2.9
+? Elektrik motoru hangi enerji dönüşümünü yapar?
+= Elektrik → hareket | Hareket → elektrik | Isı → elektrik | Işık → hareket
+> Hareketi elektriğe çeviren aygıt ise jeneratördür (dinamo).
+? Bir elektrik motorunda komütatörün görevi nedir?
+= Akımın yönünü değiştirip dönmeyi sürdürmek | Mıknatısı ısıtarak alanı güçlendirmek | Motorun gövdesini toprağa bağlamak | Pilin gerilimini yükseltmek
+> Her yarım dönüşte akımın yönü değişir. Yoksa bobin ileri geri sallanıp dururdu.
+? Aşağıdaki aletlerden hangisinde elektrik motoru bulunur?
+= Vantilatör | Ampul | Ütü | Tost makinesi
+> Vantilatörün pervanesini motor döndürür. Öbürleri elektriği ısıya ya da ışığa çevirir.
+F Bir motorda akımı artırmak dönme etkisini azaltır.
+> Bobine etki eden kuvvet akımla doğru orantılıdır. Akım artınca dönme etkisi artar.
+# FİZ.11.2.10
+? Alanı 0,2 m² olan bir halka, 0,5 T’lık düzgün manyetik alan çizgilerine dik duruyor. Halkadan geçen akı kaç Wb’dir?
+= 0,1 | 0,7 | 2,5 | 0,4
+> Φ = B · A = 0,5 · 0,2 = 0,1 Wb.
+? Manyetik akının SI birimi hangisidir?
+= Weber | Tesla | Volt | Amper
+> Tesla manyetik alanın birimidir: 1 T = 1 Wb/m².
+? Aşağıdakilerden hangisi bir halkadan geçen manyetik akıyı değiştirmez?
+= Halkanın renginin değiştirilmesi | Halkanın alanının büyütülmesi | Manyetik alanın güçlendirilmesi | Halkanın alana göre döndürülmesi
+> Akı; manyetik alana, yüzey alanına ve aralarındaki açıya bağlıdır.
+T Halkadan geçen manyetik alan çizgisi sayısı arttıkça manyetik akı da artar.
+> Akı, yüzeyden dik geçen alan çizgilerinin sayısıyla ilişkilidir.
+# FİZ.11.2.11
+? Bir bobinden geçen manyetik akı sabitse bobinde oluşan indüksiyon gerilimi için ne söylenir?
+= Sıfırdır. | En büyük değerdedir. | Akıya eşittir. | Sürekli artar.
+> İndüksiyon gerilimi akının değişmesiyle oluşur. Değişim yoksa gerilim yoktur.
+? 1 sarımlı bir halkada akı 0,2 saniyede 0,6 Wb değişiyor. Ortalama indüksiyon geriliminin büyüklüğü kaç volttur?
+= 3 | 0,12 | 0,8 | 1,2
+> ε = ΔΦ/Δt = 0,6/0,2 = 3 V.
+? İndüksiyon akımının, kendisini oluşturan akı değişimine karşı koyacak yönde olduğunu söyleyen yasa hangisidir?
+= Lenz | Ohm | Coulomb | Snell
+> Bu yasa enerji korunumunun bir sonucudur.
+F Bobinin sarım sayısı artırılırsa oluşan indüksiyon gerilimi azalır.
+> Gerilim sarım sayısıyla doğru orantılıdır: ε = N·ΔΦ/Δt (büyüklük olarak).
+# FİZ.11.2.12
+? Türkiye’de şehir şebekesindeki alternatif akımın frekansı kaç Hz’dir?
+= 50 | 220 | 60 | 100
+> Akımın yönü saniyede 100 kez değişir, yani 50 tam devir yapar. 220 V etkin gerilimdir.
+? Hidroelektrik santralde jeneratörü döndüren enerji nereden gelir?
+= Yüksekten akan sudan | Yakılan kömürden | Sıcak yer altı buharından | Güneş ışığından
+> Suyun potansiyel enerjisi türbini döndürür, jeneratör de bunu elektriğe çevirir.
+? Alternatif akımı doğru akımdan ayıran özellik nedir?
+= Yönünün düzenli olarak değişmesi | Yalnızca pillerde oluşması | Isı üretmemesi | Büyüklüğünün hep aynı olması
+> Pil ve akü doğru akım verir. Telefon şarj aleti alternatif akımı doğru akıma çevirir.
+T Bisiklet dinamosu elektromanyetik indüksiyon ilkesiyle çalışır.
+> Dönen mıknatıs bobindeki akıyı değiştirir. Böylece farı yakan bir akım oluşur.
+# FİZ.11.2.13
+? Elektrik enerjisi uzak mesafelere neden yüksek gerilimle taşınır?
+= Akım küçülüp ısı kaybı azaldığı için | Kablolar daha ağır olduğu için | Akım büyüyüp ışık arttığı için | Frekans yükseldiği için
+> Aynı güç yüksek gerilimde daha küçük akımla taşınır. Tellerdeki kayıp I²·R ile azalır.
+? Primer sargısı 100, sekonder sargısı 500 sarımlı transformatöre 20 V alternatif gerilim uygulanıyor. Çıkış gerilimi kaç volttur?
+= 100 | 4 | 520 | 20
+> Vₛ/20 = 500/100 olduğundan Vₛ = 100 V. Bu yükseltici bir transformatördür.
+? İdeal bir transformatörde gerilim 4 katına çıkarılırsa akım nasıl değişir?
+= 4’te birine iner | 4 katına çıkar | Değişmez | 16 katına çıkar
+> İdeal transformatörde güç korunur: V₁·I₁ = V₂·I₂.
+F Transformatörün iki sargısı birbirine telle bağlıdır ve akım birinden öbürüne geçer.
+> Sargılar arasında elektriksel bağlantı yoktur. Enerji, demir çekirdekteki değişen manyetik akıyla aktarılır.
+# FİZ.11.3.1
+? Birim yüzeye düşen ışık akısına ne ad verilir?
+= Aydınlanma | Işık şiddeti | Parlaklık süresi | Işık hızı
+> Birimi lükstür. Işık akısının birimi lümen, ışık şiddetininki kandeladır.
+? 200 lm’lik ışık akısı 4 m²’lik yüzeye eşit dağılıyor. Yüzeyin aydınlanması kaç lükstür?
+= 50 | 800 | 204 | 25
+> E = Φ/A = 200/4 = 50 lx.
+? Aynı uzaklıkta kaynağın ışık şiddeti 3 katına çıkarılırsa dik gelen ışıkta aydınlanma kaç katına çıkar?
+= 3 | 9 | 1/3 | 6
+> E = I/d² olduğundan aydınlanma ışık şiddetiyle doğru orantılıdır.
+F Bir lambanın toplam ışık akısı, lambadan uzaklaştıkça azalır.
+> Akı kaynağın bir özelliğidir. Uzaklaştıkça azalan, birim yüzeye düşen miktar yani aydınlanmadır.
+# FİZ.11.3.2
+? Düzlem aynada oluşan görüntü için hangisi doğrudur?
+= Sanal ve cisimle aynı boyda | Gerçek ve cisimle aynı boyda | Sanal ve cisimden küçük | Gerçek ve cisimden büyük
+> Görüntü aynanın arkasında, cisimle eşit uzaklıkta oluşur.
+? Ambulansların önünde yazının ters yazılmasının nedeni nedir?
+= Öndeki sürücünün aynadan düz okuması | Yayaların yazıyı uzaktan görmesi | Yazının geceleri parlaması | Yazının daha büyük görünmesi
+> Düzlem aynada sağ ve sol yer değiştirmiş görünür. Ters yazı aynada düz okunur.
+? Boyu 1,80 m olan bir kişinin kendini baştan ayağa görmesi için düşey düzlem ayna en az kaç metre olmalıdır?
+= 0,90 | 1,80 | 0,45 | 1,20
+> En kısa ayna boyu, kişinin boyunun yarısı kadardır.
+T Işık düzlem aynaya dik gelirse geldiği yoldan geri döner.
+> Geliş açısı 0° olduğundan yansıma açısı da 0°’dir.
+# FİZ.11.3.3
+? Eğrilik yarıçapı 40 cm olan küresel aynanın odak uzaklığı kaç cm’dir?
+= 20 | 40 | 80 | 10
+> Odak uzaklığı eğrilik yarıçapının yarısıdır: f = R/2.
+? Araba farlarında ışığı paralel demet hâlinde yollamak için hangi ayna kullanılır?
+= Çukur ayna | Tümsek ayna | Düzlem ayna | Yarı saydam düz ayna
+> Çukur aynanın odağına konan kaynaktan çıkan ışınlar asal eksene paralel yansır.
+? Tümsek aynada görüntü her zaman nasıldır?
+= Düz, küçük, sanal | Ters, küçük, gerçek | Düz, büyük, sanal | Ters, büyük, gerçek
+> Cisim nerede olursa olsun görüntü aynanın arkasında, odak ile ayna arasında oluşur.
+F Çukur ayna, asal eksene paralel gelen ışınları dağıtır.
+> Çukur ayna bu ışınları odakta toplar. Dağıtan tümsek aynadır.
+# FİZ.11.3.4
+? Çukur aynada cisim eğrilik merkezine konuluyor. Görüntü nerede oluşur?
+= Eğrilik merkezinde | Odakta | Aynanın arkasında | Sonsuzda
+> Görüntü cisimle aynı boyda, ters ve gerçektir.
+? Çukur aynanın odağına konan cismin görüntüsü nerede oluşur?
+= Sonsuzda | Odakta | Eğrilik merkezinde | Ayna yüzeyinde
+> Odaktan çıkan ışınlar birbirine paralel yansır.
+? Bir deneyde çukur aynanın görüntüsü perdeye düşürülebiliyor. Görüntü için hangisi kesindir?
+= Gerçektir. | Sanaldır. | Düzdür. | Cisimden büyüktür.
+> Yalnızca gerçek görüntüler perdede görülür. Gerçek görüntü cisme göre terstir.
+T Tümsek aynaya yaklaşan cismin görüntüsünün boyu artar.
+> Görüntü büyür ama hiçbir zaman cisimden büyük olmaz.
+# FİZ.11.3.5
+? Kırılma indisi 1,5 olan camda ışığın hızı kaç m/s’dir? (c = 3 · 10⁸ m/s)
+= 2 · 10⁸ | 4,5 · 10⁸ | 1,5 · 10⁸ | 3 · 10⁸
+> v = c/n = 3 · 10⁸ / 1,5 = 2 · 10⁸ m/s.
+? Işık camdan havaya sınır açısından büyük bir açıyla gelirse ne olur?
+= Tam yansır. | Normale yaklaşarak kırılır. | Hiç sapmadan geçer. | Hızı sıfır olur.
+> Tam yansıma yalnızca çok kırıcı ortamdan az kırıcı ortama geçişte görülür.
+? Işık bir ortamdan öbürüne dik olarak girerse hangisi gerçekleşir?
+= Doğrultusu değişmez, hızı değişir. | Doğrultusu ve hızı değişmez. | Doğrultusu değişir, hızı değişmez. | Tamamı geri yansır.
+> Geliş açısı 0° olduğundan ışın bükülmez ama yeni ortamdaki hızı farklıdır.
+F Işık sudan havaya geçerken yavaşlar.
+> Havanın kırılma indisi daha küçüktür. Işık hızlanır ve normalden uzaklaşır.
+# FİZ.11.3.6
+? Havadan suya bakan biri dipteki parayı nasıl görür?
+= Gerçekte olduğundan daha yakında | Gerçekte olduğundan daha derinde | Tam bulunduğu derinlikte | Su yüzeyinin üstünde
+> Sudan çıkan ışınlar normalden uzaklaşır. Göz bunların uzantısını daha yukarıda görür.
+? Suyun içindeki balık, tam üstünde uçan kuşu nasıl görür?
+= Olduğundan daha yukarıda | Olduğundan daha aşağıda | Gerçek yüksekliğinde | Kendi yanında
+> Az kırıcı ortamdaki cisme çok kırıcı ortamdan bakılınca cisim daha uzakta görünür.
+? Kırılma indisi 1,5 olan camın altındaki yazıya havadan dik bakılıyor. Cam 6 cm kalınsa yazı kaç cm derinde görünür?
+= 4 | 9 | 6 | 7,5
+> Görünür derinlik = 6 · (1/1,5) = 4 cm.
+T Yarısı suda duran bir kalem, ışığın kırılması nedeniyle kırık görünür.
+> Su içindeki bölümden gelen ışınlar havaya çıkarken doğrultu değiştirir.
+# FİZ.11.3.7
+? Fiber optik kablonun iç kısmı (öz) ile örtü katmanının kırılma indisleri nasıldır?
+= Özünki daha büyüktür. | Örtününki daha büyüktür. | İkisi eşittir. | İkisi de sıfırdır.
+> Tam yansıma için ışığın çok kırıcı ortamdan az kırıcı ortama gelmesi gerekir.
+? Fiber optiğin tıptaki kullanımına hangisi örnektir?
+= Endoskopi | Tansiyon ölçümü | Ateş ölçümü | Kan sayımı
+> Esnek fiberler ışığı vücudun içine taşır ve görüntüyü dışarı iletir.
+? Fiber optik kablonun bakır kabloya üstünlüğü hangisidir?
+= Daha çok veriyi daha az kayıpla taşıması | Elektrik akımını daha iyi iletmesi | Hiçbir zaman kırılmaması | Işığı boşluktakinden hızlı taşıması
+> Ayrıca elektromanyetik girişimden etkilenmez.
+F Fiber optik kabloda veri, elektronların hareketiyle taşınır.
+> Veri ışık sinyalleriyle taşınır. Elektronlarla taşıma bakır kabloda olur.
+# FİZ.11.3.8
+? Beyaz ışık prizmadan geçince en çok kırılan renk hangisidir?
+= Mor | Kırmızı | Sarı | Turuncu
+> Camın kırılma indisi mor ışık için en büyük, kırmızı için en küçüktür.
+? Tam yansımalı 45°-45°-90° prizmalar hangi aygıtta aynanın yerine kullanılır?
+= Dürbün | Büyüteç | Güneş gözlüğü | Mum
+> Bu prizmalar ışığı 90° ya da 180° döndürür. Periskopta da kullanılabilir.
+? Gökkuşağının oluşmasında ışığa prizma gibi etki eden nedir?
+= Yağmur damlaları | Bulutun gölgesi | Toz taneleri | Rüzgâr
+> Damlada ışık kırılır, yansır ve renklerine ayrılır.
+T Kırmızı ışık, aynı prizmadan geçen yeşil ışıktan daha az sapar.
+> Kırmızının dalga boyu daha büyük, camdaki kırılma indisi daha küçüktür.
+# FİZ.11.3.9
+? Miyop göz kusurunu düzeltmek için hangi mercek kullanılır?
+= Kalın kenarlı (ıraksak) | İnce kenarlı (yakınsak) | Düzlem cam | Silindirik ayna
+> Miyopta görüntü ağ tabakanın önünde oluşur. Iraksak mercek onu geriye taşır.
+? Odak uzaklığı 0,5 m olan yakınsak merceğin gücü (yakınsaması) kaç diyoptridir?
+= +2 | +0,5 | −2 | +5
+> D = 1/f = 1/0,5 = +2 diyoptri. Iraksak merceklerde değer negatiftir.
+? Kalın kenarlı mercek, asal eksene paralel gelen ışınları nasıl kırar?
+= Birbirinden uzaklaştırır. | Odakta toplar. | Geri yansıtır. | Yönlerini değiştirmez.
+> Kırılan ışınların uzantıları merceğin ışığın geldiği tarafındaki odakta kesişir.
+F Bir merceğin odak uzaklığı, içinde bulunduğu ortama bağlı değildir.
+> Odak uzaklığı mercek ile ortamın kırılma indislerine bağlıdır. Cam mercek suda daha zayıf kırar.
+# FİZ.11.3.10
+? Büyüteçle yazıyı büyük ve düz görmek için yazı nereye konmalıdır?
+= Odak ile mercek arasına | Odağın 2 katı uzağa | Tam odak noktasına | Sonsuza
+> Bu durumda görüntü düz, büyük ve sanaldır.
+? Kalın kenarlı merceğin gerçek cisim için görüntüsü nasıldır?
+= Düz, küçük, sanal | Ters, küçük, gerçek | Düz, büyük, sanal | Ters, büyük, gerçek
+> Cismin yeri değişse de görüntünün bu özellikleri değişmez.
+? Odak uzaklığı 10 cm olan yakınsak merceğin 20 cm önündeki cismin görüntüsü merceğe kaç cm uzaktadır?
+= 20 | 10 | 40 | 30
+> 1/10 = 1/20 + 1/d olduğundan d = 20 cm. Görüntü cisimle aynı boydadır.
+T Gözümüzde ağ tabaka üzerinde oluşan görüntü ters ve gerçektir.
+> Göz merceği yakınsaktır. Beyin bu görüntüyü düz olarak yorumlar.

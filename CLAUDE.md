@@ -36,7 +36,7 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 8 follows the earlier programs (units, no outcome codes). English 10–11 has only B1 grammar and vocabulary, not themes.
   Grade 12 is not included (the Maarif program has not reached it). Doğru/Yanlış questions: `scripts/true-false.ts`.
 - Questions written only for this app: `scripts/own/<grade>-<subject>.txt` (format in `scripts/own-questions.ts`), joined by the import. Grades 10
-  and 11, first term of the MEB 2026-2027 frame plans: 3 multiple choice + 1 Doğru/Yanlış per outcome, Edebiyat and İngilizce 10 per theme.
+  and 11, every outcome (first term first, then second term, order of the MEB 2026-2027 frame plans): 3 multiple choice + 1 Doğru/Yanlış per outcome, Edebiyat and İngilizce 10 per theme.
   Din Kültürü has no frame plan on the MEB page: units 1-3 are an estimate. Grade 11 İngilizce follows the plan's own themes (Future Jobs …).
   After a change: import again, run the tests. `node scripts/make-review.mjs <folder>` makes a PDF per subject for a teacher to check;
   codes such as KİM10-5 = the 5th question in the file. Never "MEB onaylı".
@@ -44,6 +44,8 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 ## Where we are
 - 1 sample screens: approved. 2A live game with 30 virtual students in the emulators: built and tested.
 - 2B Firebase project made by the teacher, app connected and published; the teacher signs in and opens the game screen.
-- First-term questions for grades 10 and 11 (746 new, samples approved): done, subject teachers' check still open (PDFs from make-review).
-- Next: 2C trial in class; second-term questions for grades 10 and 11; then own
+- Own questions for grades 10 and 11: first term (746) and second term (694) done, 1440 in all; tested by the teacher for the first term;
+  subject teachers' check still open (PDFs from make-review; with a git ref it prints only the questions added after it). New blocks go at the END
+  of a file so the review codes (e.g. KİM10-5) never change.
+- Next: 2C trial in class; then own
   questions, more question types, team mode and teacher reports. Each needs approval.

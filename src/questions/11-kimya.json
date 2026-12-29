@@ -1041,6 +1041,582 @@
    ],
    "correct": 0,
    "explanation": "Katalizör ileri ve geri tepkimeyi aynı oranda hızlandırır. Yalnızca dengeye daha çabuk ulaşılmasını sağlar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.6",
+   "prompt": "25 °C’de suyun iyonlaşma sabiti Kₛᵤ kaçtır?",
+   "options": [
+    "1 · 10⁻¹⁴",
+    "1 · 10⁻⁷",
+    "7",
+    "14"
+   ],
+   "explanation": "Kₛᵤ = [H⁺]·[OH⁻] = 10⁻⁷ · 10⁻⁷ = 10⁻¹⁴."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.6",
+   "prompt": "25 °C’de [H⁺] = 10⁻³ M olan bir çözeltide [OH⁻] kaç M’dir?",
+   "options": [
+    "10⁻¹¹",
+    "10⁻³",
+    "10⁻⁷",
+    "10⁻¹⁷"
+   ],
+   "explanation": "[OH⁻] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ M."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.6",
+   "prompt": "Suyun iyonlaşması endotermiktir. Sıcaklık artarsa saf suda ne olur?",
+   "options": [
+    "[H⁺] ve [OH⁻] eşit artar.",
+    "[H⁺] artar, [OH⁻] azalır.",
+    "İki derişim de azalır.",
+    "Su asidik hâle gelir."
+   ],
+   "explanation": "Denge ürünler yönüne kayar. İyonların derişimi eşit kaldığı için su yine nötrdür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.6",
+   "type": "tf",
+   "prompt": "Saf suda hiç iyon bulunmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çok az da olsa H₃O⁺ ve OH⁻ iyonları vardır. Bu yüzden saf su elektriği çok az iletir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.7",
+   "prompt": "Arrhenius’a göre baz nedir?",
+   "options": [
+    "Suda OH⁻ iyonu veren madde",
+    "Suda H⁺ iyonu veren madde",
+    "Elektron çifti alan madde",
+    "Suda çözünmeyen madde"
+   ],
+   "explanation": "NaOH suda Na⁺ ve OH⁻ iyonlarına ayrışır. Bu tanım yalnızca sulu çözeltiler için geçerlidir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.7",
+   "prompt": "HF + H₂O ⇌ F⁻ + H₃O⁺ tepkimesinde HF’nin konjuge (eşlenik) bazı hangisidir?",
+   "options": [
+    "F⁻",
+    "H₂O",
+    "H₃O⁺",
+    "OH⁻"
+   ],
+   "explanation": "Asit bir proton verince geriye konjuge bazı kalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.7",
+   "prompt": "Lewis’e göre asit nedir?",
+   "options": [
+    "Elektron çifti alan madde",
+    "Elektron çifti veren madde",
+    "Yalnızca H⁺ veren madde",
+    "Yalnızca OH⁻ veren madde"
+   ],
+   "explanation": "BF₃ gibi hidrojen içermeyen maddeler de bu tanımla asit sayılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.7",
+   "type": "tf",
+   "prompt": "Su, tepkimeye girdiği maddeye göre asit ya da baz gibi davranabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu özelliğe amfoterlik denir. Su NH₃’e karşı asit, HCl’ye karşı baz davranır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.8",
+   "prompt": "Aşağıdakilerden hangisi zayıf asittir?",
+   "options": [
+    "CH₃COOH",
+    "HNO₃",
+    "HCl",
+    "HBr"
+   ],
+   "explanation": "Asetik asit suda çok az iyonlaşır. Öbürleri suda tamamına yakın iyonlaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.8",
+   "prompt": "Asitlik sabiti (Kₐ) büyüdükçe asit için ne söylenir?",
+   "options": [
+    "Kuvveti artar.",
+    "Kuvveti azalır.",
+    "Suda çözünmez.",
+    "Baza dönüşür."
+   ],
+   "explanation": "Büyük Kₐ, asidin daha çok iyonlaştığını gösterir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.8",
+   "prompt": "Eşit derişimli HCl ve CH₃COOH çözeltilerine aynı magnezyum şeridi atılıyor. Ne gözlenir?",
+   "options": [
+    "HCl’de gaz çıkışı daha hızlıdır.",
+    "CH₃COOH’de gaz çıkışı daha hızlıdır.",
+    "İkisinde de hız aynıdır.",
+    "İkisinde de gaz çıkmaz."
+   ],
+   "explanation": "HCl’de H⁺ derişimi daha büyüktür. Çıkan gaz hidrojendir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.8",
+   "type": "tf",
+   "prompt": "Kuvvetli asit ile derişik asit aynı anlama gelir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kuvvet iyonlaşma oranını, derişim ise litredeki mol sayısını anlatır. Seyreltik bir kuvvetli asit de olabilir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "prompt": "0,1 M HCl çözeltisinin pH’ı kaçtır?",
+   "options": [
+    "1",
+    "0,1",
+    "13",
+    "7"
+   ],
+   "explanation": "HCl tamamen iyonlaşır: [H⁺] = 10⁻¹ M ve pH = 1."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "prompt": "25 °C’de 0,01 M NaOH çözeltisinin pH’ı kaçtır?",
+   "options": [
+    "12",
+    "2",
+    "10",
+    "14"
+   ],
+   "explanation": "pOH = 2 olduğundan pH = 14 − 2 = 12."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "prompt": "1 M zayıf HA asidinin Kₐ değeri 1 · 10⁻⁶’dır. Çözeltinin pH’ı yaklaşık kaçtır?",
+   "options": [
+    "3",
+    "6",
+    "1",
+    "11"
+   ],
+   "explanation": "[H⁺] ≈ √(Kₐ · C) = √10⁻⁶ = 10⁻³ M olduğundan pH ≈ 3."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "type": "tf",
+   "prompt": "pH’ı 3 olan çözeltinin H⁺ derişimi, pH’ı 5 olan çözeltininkinin 100 katıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "10⁻³ / 10⁻⁵ = 100. pH’taki her 1 birimlik fark 10 kat demektir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.10",
+   "prompt": "Nötralleşme tepkimelerinin net iyon denklemi hangisidir (kuvvetli asit-kuvvetli baz)?",
+   "options": [
+    "H⁺ + OH⁻ → H₂O",
+    "Na⁺ + Cl⁻ → NaCl",
+    "H₂ + O₂ → H₂O₂",
+    "H₂O → H⁺ + OH⁻"
+   ],
+   "explanation": "Na⁺ ve Cl⁻ gibi iyonlar tepkimeye girmez, seyirci iyondur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.10",
+   "prompt": "H₂SO₄ ile KOH tam nötralleşirse oluşan tuz hangisidir?",
+   "options": [
+    "K₂SO₄",
+    "KSO₄",
+    "KHO",
+    "K₂S"
+   ],
+   "explanation": "H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.10",
+   "prompt": "Asitli toprakların tarıma uygun hâle getirilmesi için toprağa ne eklenir?",
+   "options": [
+    "Sönmüş kireç",
+    "Limon suyu",
+    "Sirke",
+    "Sofra tuzu"
+   ],
+   "explanation": "Ca(OH)₂ bazdır ve topraktaki asidi nötralleştirir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.10",
+   "type": "tf",
+   "prompt": "Her asit-baz tepkimesinin sonunda çözeltinin pH’ı 7 olur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Zayıf asit ile kuvvetli bazdan oluşan tuzun çözeltisi baziktir. pH, asit ve bazın kuvvetine ve miktarına bağlıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.11",
+   "prompt": "Titrasyonda derişimi bilinen çözelti genellikle hangi cam malzemeye konur?",
+   "options": [
+    "Büret",
+    "Beher",
+    "Mezür",
+    "Huni"
+   ],
+   "explanation": "Büretin musluğu sayesinde çözelti damla damla eklenir ve harcanan hacim okunur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.11",
+   "prompt": "20 mL 0,3 M NaOH çözeltisini nötralleştirmek için 0,1 M HCl’den kaç mL gerekir?",
+   "options": [
+    "60",
+    "20",
+    "6",
+    "40"
+   ],
+   "explanation": "0,3 · 20 = 0,1 · V olduğundan V = 60 mL."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.11",
+   "prompt": "0,1 M 10 mL H₂SO₄’ü tam nötralleştirmek için 0,1 M NaOH’den kaç mL gerekir?",
+   "options": [
+    "20",
+    "10",
+    "5",
+    "40"
+   ],
+   "explanation": "1 mol H₂SO₄, 2 mol H⁺ verir. Bu yüzden 2 kat NaOH gerekir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.11",
+   "type": "tf",
+   "prompt": "Fenolftalein asidik ortamda renksiz, bazik ortamda pembedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Asidin bazla titrasyonunda ilk kalıcı açık pembe renk, titrasyonun bittiğini gösterir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.12",
+   "prompt": "Çaydanlıktaki kireci (CaCO₃) çözmek için en uygun ev ürünü hangisidir?",
+   "options": [
+    "Sirke",
+    "Sabunlu su",
+    "Çamaşır sodası",
+    "Sıvı yağ"
+   ],
+   "explanation": "Sirkedeki asetik asit kireçle tepkimeye girer ve CO₂ gazı çıkar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.12",
+   "prompt": "Lavabo açıcılarda bulunan ve yağ-kılı parçalayan kuvvetli baz hangisidir?",
+   "options": [
+    "NaOH",
+    "HCl",
+    "CH₃COOH",
+    "NaCl"
+   ],
+   "explanation": "Sodyum hidroksit (kostik) cildi yakar. Eldivenle ve talimata uygun kullanılmalıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.12",
+   "prompt": "Sağlıklı cildin pH’ı yaklaşık 5,5’tir. Günlük cilt temizliği için hangi ürün daha uygundur?",
+   "options": [
+    "pH’ı cilde yakın ürün",
+    "pH’ı 12 olan ürün",
+    "pH’ı 1 olan ürün",
+    "Lavabo açıcı"
+   ],
+   "explanation": "Çok bazik ya da çok asidik ürünler cildin koruyucu tabakasını bozar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.12",
+   "type": "tf",
+   "prompt": "Çamaşır suyu ile tuz ruhunu karıştırmak daha iyi ve güvenli bir temizlik sağlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Karışımdan zehirli klor gazı çıkar. Bu ürünler kesinlikle karıştırılmamalıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.13",
+   "prompt": "PbI₂(k) ⇌ Pb²⁺ + 2I⁻ dengesi için çözünürlük çarpımı hangisidir?",
+   "options": [
+    "[Pb²⁺] · [I⁻]²",
+    "[Pb²⁺] · [I⁻]",
+    "[Pb²⁺] · 2[I⁻]",
+    "[Pb²⁺] / [I⁻]²"
+   ],
+   "explanation": "Katsayılar üs olarak yazılır, katı madde denge ifadesinde yer almaz."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.13",
+   "prompt": "Kçç’si 4 · 10⁻¹² olan AB₂ türü bir tuzun saf sudaki çözünürlüğü kaç M’dir?",
+   "options": [
+    "1 · 10⁻⁴",
+    "2 · 10⁻⁶",
+    "4 · 10⁻⁴",
+    "1 · 10⁻⁶"
+   ],
+   "explanation": "Kçç = s · (2s)² = 4s³ olduğundan s³ = 10⁻¹² ve s = 10⁻⁴ M."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.13",
+   "prompt": "İyon derişimleri çarpımı (Q) Kçç’den büyükse ne olur?",
+   "options": [
+    "Çökelme olur.",
+    "Katı çözünmeye devam eder.",
+    "Hiç değişim olmaz.",
+    "Çözelti saf suya döner."
+   ],
+   "explanation": "Q = Kçç olana kadar fazla iyonlar katı hâlinde çöker."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.13",
+   "type": "tf",
+   "prompt": "Suda az çözünen bir tuzun doymuş çözeltisinde çözünme ve çökelme durmuştur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Denge dinamiktir. İki olay eşit hızda sürer, bu yüzden derişimler değişmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.14",
+   "prompt": "Çözünmesi endotermik olan bir tuzun çözünürlüğü sıcaklık artınca nasıl değişir?",
+   "options": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Sıfır olur"
+   ],
+   "explanation": "Denge ısı alan yöne, yani çözünme yönüne kayar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.14",
+   "prompt": "CaCO₃’ün çözünürlüğü aşağıdakilerden hangisi eklenince artar?",
+   "options": [
+    "HCl çözeltisi",
+    "Na₂CO₃ çözeltisi",
+    "CaCl₂ çözeltisi",
+    "CaCO₃ katısı"
+   ],
+   "explanation": "H⁺ iyonları CO₃²⁻ ile tepkimeye girip onu ortamdan uzaklaştırır. Na₂CO₃ ve CaCl₂ ise ortak iyon içerir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.14",
+   "prompt": "Doymuş AgCl çözeltisine aynı sıcaklıkta NaCl eklenince Kçç değeri nasıl değişir?",
+   "options": [
+    "Değişmez",
+    "Artar",
+    "Azalır",
+    "Sıfır olur"
+   ],
+   "explanation": "Kçç yalnızca sıcaklıkla değişir. Çözünürlük ise ortak iyon nedeniyle azalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.14",
+   "type": "tf",
+   "prompt": "Asit yağmurları, mermer heykellerin zamanla aşınmasına yol açar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Mermerdeki CaCO₃ asitle tepkimeye girip çözünür."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.1",
+   "prompt": "“Yeşil hidrojen” ifadesindeki “yeşil” neyi anlatır?",
+   "options": [
+    "Yenilenebilir kaynakla üretildiğini",
+    "Gazın renginin yeşil olduğunu",
+    "Kömürden elde edildiğini",
+    "Yalnızca bitkilerde bulunduğunu"
+   ],
+   "explanation": "Hidrojen renksiz bir gazdır. Adlandırma üretim yönteminin çevreye etkisine göredir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.1",
+   "prompt": "Hidrojen gazı yakıldığında temel ürün hangisidir?",
+   "options": [
+    "Su",
+    "Karbondioksit",
+    "Metan",
+    "Kükürt dioksit"
+   ],
+   "explanation": "2H₂ + O₂ → 2H₂O. Yanma sırasında CO₂ çıkmaz."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.1",
+   "prompt": "“Atık miktarı arttıkça oluşan H₂ hacmi artar.” hipotezini sınayan deneyde hangisi değiştirilmelidir?",
+   "options": [
+    "Atık miktarı",
+    "Sıcaklık",
+    "Bekletme süresi",
+    "Bakteri türü"
+   ],
+   "explanation": "Bağımsız değişken atık miktarıdır. Öbür etkenler sabit tutulmalıdır."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.1",
+   "type": "tf",
+   "prompt": "Fermantasyonla hidrojen üretiminde ortamda bol oksijen bulunması gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Karanlık fermantasyon oksijensiz (anaerobik) ortamda yürür."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.2",
+   "prompt": "Nano boyut hangi aralığı ifade eder?",
+   "options": [
+    "1-100 nanometre",
+    "1-100 milimetre",
+    "1-100 mikrometre",
+    "1-100 santimetre"
+   ],
+   "explanation": "1 nm = 10⁻⁹ m’dir. Bu, saç telinin kalınlığının on binlerce kat küçüğüdür."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.2",
+   "prompt": "Bir madde nano boyuta getirilince tepkimeye girme isteğinin artmasının başlıca nedeni nedir?",
+   "options": [
+    "Yüzey alanının artması",
+    "Atom numarasının artması",
+    "Kütlesinin yok olması",
+    "Element türünün değişmesi"
+   ],
+   "explanation": "Kütleye oranla yüzey büyür: daha çok atom yüzeyde yer alır ve tepkimeye katılabilir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.2",
+   "prompt": "Nano parçacık içeren bir güneş kremini seçerken en güvenilir bilgi kaynağı hangisidir?",
+   "options": [
+    "Bilimsel araştırmalar",
+    "Ürünün reklam filmi",
+    "Ambalajın rengi",
+    "Ünlü birinin paylaşımı"
+   ],
+   "explanation": "Reklam satışı amaçlar. Bilimsel araştırmalar yarar ve riskleri birlikte inceler."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.2",
+   "type": "tf",
+   "prompt": "Nanoteknolojik ürünlerin yararları kadar çevreye ve sağlığa olası riskleri de araştırılmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çok küçük parçacıklar suya, toprağa ve hücrelere geçebilir. Uzun dönem etkileri hâlâ incelenmektedir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.3",
+   "prompt": "Büyük plastiklerin güneş ve dalgalarla parçalanması sonucu oluşan mikroplastiklere ne ad verilir?",
+   "options": [
+    "İkincil mikroplastik",
+    "Birincil mikroplastik",
+    "Biyoplastik",
+    "Nanotüp"
+   ],
+   "explanation": "Birincil mikroplastikler ise baştan küçük üretilir. Kozmetikteki mikro boncuklar buna örnektir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.3",
+   "prompt": "Aşağıdakilerden hangisi mikroplastik kirliliğini azaltır?",
+   "options": [
+    "Pamuklu ve dayanıklı giysi tercih etmek",
+    "Tek kullanımlık bardak kullanmak",
+    "Plastik poşetleri denize bırakmak",
+    "Polyester giysiyi sık yıkamak"
+   ],
+   "explanation": "Sentetik giysiler her yıkamada lif bırakır."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.3",
+   "prompt": "Nanoplastiklerin mikroplastiklerden daha kaygı verici bulunmasının nedeni nedir?",
+   "options": [
+    "Hücrelere daha kolay geçebilmeleri",
+    "Daha kolay gözle görülebilmeleri",
+    "Suda tamamen çözünmeleri",
+    "Doğada bir günde yok olmaları"
+   ],
+   "explanation": "Çok küçük oldukları için ölçülmeleri ve sudan ayrılmaları da daha zordur."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.3",
+   "type": "tf",
+   "prompt": "Mikroplastikler yalnızca denizlerde bulunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Toprakta, havada, içme suyunda ve besinlerde de bulunmuştur."
   }
  ]
 }

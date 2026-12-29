@@ -138,3 +138,143 @@ F “If I would have known, I had called you” is a correct sentence.
 > Doğrusu: “If I had known, I would have called you.”
 F “I wish you had come” means that you came.
 > Kişi gelmemiştir. Konuşan bunun için üzgündür.
+# @ 6. Open Your Heart (Kalbini Aç)
+? “You ____ done your homework. Now you have to do it at lunch.” Which one is correct?
+= should have | must have | might have | may have
+> “Should have + V3” geçmişte yapılmayan bir iş için eleştiri ya da pişmanlık bildirir.
+? “The lights are off and nobody answers. They ____ gone out.” Which one shows a strong guess?
+= must have | should have | needn’t have | can’t have
+> “Must have + V3” geçmişle ilgili güçlü bir tahmin bildirir.
+? “I’m not sure where Ece was. She ____ gone to the library.” Which one is best?
+= might have | must have | shouldn’t have | can’t have
+> “I’m not sure” dendiği için zayıf olasılık bildiren “might have” uygundur.
+? “I could have studied more for the exam.” What does the speaker mean?
+= I had the chance, but I didn’t do it. | I studied as much as possible. | I am going to study tomorrow. | I wasn’t allowed to study.
+> “Could have + V3” geçmişte mümkün olan ama gerçekleşmeyen bir işi anlatır.
+? “Ali ____ stolen the bike. He was abroad with us that day.” Which one is correct?
+= can’t have | must have | should have | might have
+> “Can’t have + V3” geçmişte bir şeyin imkânsız olduğunu düşündüğümüzde kullanılır.
+? Your friend shouted at his brother and feels sorry. What do you say?
+= You should have been more patient. | You must have been at school. | You might have been hungry tomorrow. | You can’t have a brother.
+> Geçmişteki davranışa yönelik bir eleştiri ve öğüt söylenir.
+? “She must have ____ the letter to the wrong address.” Which form is correct?
+= sent | send | sending | sends
+> “Must have” ifadesinden sonra fiilin üçüncü hâli (V3) gelir: send-sent-sent.
+T “You shouldn’t have told my secret” means you told it and I am upset.
+> “Shouldn’t have + V3” yapılmış ama yapılmaması gereken bir işi anlatır.
+F “He should had called me” is a correct sentence.
+> “Should” sonrasında her zaman “have + V3” kullanılır: “He should have called me.”
+T “They could’ve been nicer” is the short form of “They could have been nicer.”
+> Konuşmada “could have” kısaca “could’ve” olur. “Could of” yazmak yanlıştır.
+# @ 7. Facts About Turkey (Türkiye Hakkında)
+? “Süleymaniye Mosque was designed ____ Mimar Sinan.” Which word is correct?
+= by | from | with | of
+> Edilgen (passive) cümlede işi yapan kişi “by” ile belirtilir.
+? “Ephesus ____ in ancient times.” Which one is correct?
+= was founded | founded | is founding | has founded
+> Şehir kurmaz, kurulur. Bu yüzden edilgen yapı kullanılır: was/were + V3.
+? Where is Anıtkabir located?
+= In Ankara | In Antalya | In Çanakkale | In Trabzon
+> Anıtkabir Atatürk’ün anıt mezarıdır ve başkent Ankara’dadır.
+? “Pamukkale is one of the most popular ____ in Türkiye.” Which word is correct?
+= destinations | destination | destiny | destines
+> “One of the” kalıbından sonra çoğul isim gelir. “Destination” gidilecek yer demektir.
+? “Gelibolu is worth ____.” Which form is correct?
+= seeing | see | to see | seen
+> “Worth” sözcüğünden sonra fiil -ing alır: görmeye değer.
+? What does “a must-see attraction” mean?
+= A place that you should definitely visit | A place that is closed to visitors | A place that nobody knows | A place that you must not enter
+> “Must-see” mutlaka görülmesi gereken demektir.
+? You are a tourist and want more detailed information. Which question is best?
+= Could you tell me more about its history? | Could you lend me your new shoes, please? | How old is your sister? | Why are you late today?
+> Kibarca ayrıntılı bilgi istemek için “Could you tell me more about …?” kullanılır.
+F “Several castles in Anatolia was built by the Romans” is a correct sentence.
+> “Castles” çoğul olduğu için “were built” kullanılır.
+T Cappadocia is famous for its fairy chimneys.
+> “Fairy chimneys” peribacalarıdır. Kapadokya Nevşehir çevresindedir.
+F A “monument” is a kind of traditional food.
+> “Monument” anıt demektir.
+# @ 8. Sports (Spor)
+? Hamza: “I like team sports.” → “Hamza says that he ____ team sports.” Which one is correct?
+= likes | like | liking | to like
+> “Says” geniş zamanda olduğu için cümlenin zamanı değişmez. “He” için fiil -s alır.
+? Selin: “My team won.” → “Selin says that ____ team won.” Which word is correct?
+= her | my | your | she
+> Aktarırken zamir konuşan kişiye göre değişir: my → her.
+? In which sport do people dive into water from high rocks?
+= Cliff diving | Wingsuit flying | Wrestling | Archery
+> “Cliff” uçurum, “dive” dalmak demektir. “Archery” okçuluktur.
+? What equipment does a skydiver need to land safely?
+= A parachute | A racket | A helmet light | A pair of skates
+> “Parachute” paraşüttür.
+? The Paralympic Games are for ____.
+= athletes with disabilities | children under ten | retired coaches | only football players
+> Paralimpik Oyunları’nda engelli sporcular yarışır.
+? You are interviewing a champion. Which question is the most suitable?
+= How did you start this sport? | How much is this ticket? | Can you open the window? | Where is the bus stop?
+> Röportajda kişinin deneyimiyle ilgili açık uçlu sorular sorulur.
+? “The coach has announced that the match ____ on Sunday.” Which one is best?
+= will be | being | be | to be
+> “On Sunday” gelecekteki planı anlatır. “That” cümleciğinde çekimli fiil gerekir.
+T An “agile” sportsperson can move quickly and easily.
+> “Agile” çevik demektir.
+F “He says me that he is tired” is a correct sentence.
+> “Say” doğrudan kişi almaz: “He tells me that …” ya da “He says that …” denir.
+T Doing sports in a team can help teenagers make friends.
+> Takım sporları iş birliğini ve arkadaşlığı geliştirir.
+# @ 9. My Friends (Arkadaşlarım)
+? “The girl ____ sits next to me is my best friend.” Which word is correct?
+= who | which | where | whose
+> İnsanları tanımlayan cümleciklerde “who” kullanılır.
+? “This is the park ____ we had a picnic last week.” Which word is correct?
+= where | who | which | whose
+> Yer bildiren cümlecikte “where” kullanılır: orada piknik yaptık.
+? “I have a friend ____ father is a pilot.” Which word is correct?
+= whose | who | which | that
+> “Whose” sahiplik bildirir: babası pilot olan arkadaş.
+? Someone who is relaxed and doesn’t get angry easily is ____.
+= easygoing | bossy | selfish | stubborn
+> “Bossy” buyurgan, “selfish” bencil, “stubborn” inatçı demektir.
+? “Mr. Demir, ____ teaches physics, is very funny.” Which word is correct?
+= who | that | which | where
+> Virgüllerle ayrılan ek bilgi cümleciğinde “that” kullanılmaz.
+? You didn’t understand your friend. How do you ask for clarification?
+= What do you mean by that? | What do you do on Sundays? | What time is it now? | What a beautiful day!
+> “What do you mean?” “Ne demek istiyorsun?” demektir.
+? In which sentence can we leave out the word “who”?
+= The man who you saw is my uncle. | The man who lives here is my uncle. | The man who called is my uncle. | The man who helped us is my uncle.
+> İlgi zamiri nesne ise (you saw the man) atılabilir. Özne ise atılamaz.
+T A “true companion” keeps promises and shows respect.
+> “Companion” yol arkadaşı, dost demektir.
+F “The book who I read was great” is a correct sentence.
+> “Book” nesnedir, “which” ya da “that” gerekir. Zamir hiç kullanılmayabilir de: “The book I read …”
+F A “reliable” friend is someone you can never trust.
+> “Reliable” güvenilir demektir.
+# @ 10. Values and Norms (Değerler ve Kurallar)
+? “Turkish people are not only hospitable ____ also generous.” Which word is correct?
+= but | and | or | so
+> Kalıp “not only … but also …” biçimindedir: yalnızca … değil, aynı zamanda …
+? “____ men nor women deserve inequality.” Which word completes the sentence?
+= Neither | Either | Both | Not only
+> “Neither … nor …” ne … ne de … demektir.
+? “Good friends support ____ peace and respect.” Which word is correct?
+= both | either | neither | nor
+> “Both … and …” hem … hem de … demektir.
+? What is “discrimination”?
+= Treating people unfairly for being different | Sharing your food with your neighbours | Listening to older people carefully | Helping someone cross the street
+> “Discrimination” ayrımcılık demektir.
+? Which sentence expresses an opinion?
+= I believe honesty is the most important value. | The meeting starts at ten o’clock. | There are thirty students in the class. | The shop is next to the bank.
+> “I believe / I think / In my opinion” görüş bildirir. Öbürleri bilgi verir.
+? “You can have ____ tea or coffee, not the two together.” Which word is correct?
+= either | both | neither | not only
+> “Either … or …” ya … ya da … demektir.
+? A person who welcomes guests warmly is ____.
+= hospitable | rude | greedy | careless
+> “Hospitable” konuksever demektir. “Hospital” ile karıştırılmamalıdır.
+F “Neither Ali nor Can didn’t come” is a correct sentence.
+> “Neither … nor …” zaten olumsuzdur. Doğrusu: “Neither Ali nor Can came.”
+T Nasreddin Hodja is known for stories that are both funny and wise.
+> “Humorist” güldürü ustası, “wise” bilge demektir.
+F “Tolerance” means refusing to accept people with different ideas.
+> “Tolerance” hoşgörüdür: farklı düşünce ve inançlara saygı göstermektir.

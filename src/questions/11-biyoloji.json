@@ -869,6 +869,534 @@
    ],
    "correct": 1,
    "explanation": "Alerji, bağışıklık sisteminin polen gibi aslında zararsız maddelere aşırı tepki vermesidir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.12",
+   "prompt": "Alerjiye yol açan maddeye ne ad verilir?",
+   "options": [
+    "Alerjen",
+    "Antikor",
+    "Hormon",
+    "Enzim"
+   ],
+   "explanation": "Polen, ev tozu akarı ve bazı besinler yaygın alerjenlerdir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.12",
+   "prompt": "Alerjik tepkide mast hücrelerinden salınıp kaşıntı ve kızarıklığa yol açan madde hangisidir?",
+   "options": [
+    "Histamin",
+    "İnsülin",
+    "Hemoglobin",
+    "Melatonin"
+   ],
+   "explanation": "Damarları genişletir ve geçirgenliklerini artırır. Antihistaminik ilaçlar bu etkiyi azaltır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.12",
+   "prompt": "Arı sokmasından sonra solunum güçlüğü ve tansiyon düşmesiyle seyreden, acil müdahale gerektiren tepki hangisidir?",
+   "options": [
+    "Anafilaksi",
+    "Bağışıklık kazanma",
+    "Aşılanma",
+    "Kas yorgunluğu"
+   ],
+   "explanation": "Hemen 112 aranmalıdır. Tedavide adrenalin kullanılır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.12",
+   "type": "tf",
+   "prompt": "Bir kişi, alerjeni ilk kez aldığında mutlaka en şiddetli tepkiyi gösterir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İlk karşılaşmada bağışıklık sistemi duyarlı hâle gelir. Belirtiler genellikle sonraki karşılaşmalarda görülür."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.1",
+   "prompt": "Homeostazi ne demektir?",
+   "options": [
+    "İç ortamın dengede tutulması",
+    "Vücudun sürekli büyümesi",
+    "Dış ortamın sabit kalması",
+    "Hücrelerin hiç değişmemesi"
+   ],
+   "explanation": "Sıcaklık, pH, su ve kan şekeri dar sınırlar içinde tutulur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.1",
+   "prompt": "Vücut sıcaklığının 42 °C’yi aşması neden tehlikelidir?",
+   "options": [
+    "Enzimlerin yapısı bozulur.",
+    "Kemikler erimeye başlar.",
+    "Hücre sayısı iki katına çıkar.",
+    "Kan hücreleri fotosentez yapar."
+   ],
+   "explanation": "Enzimler proteindir. Yapıları bozulunca yaşamsal tepkimeler aksar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.1",
+   "prompt": "Sağlıklı insanda atardamar kanının pH’ı hangi aralıkta tutulur?",
+   "options": [
+    "7,35-7,45",
+    "5,00-5,50",
+    "6,00-6,50",
+    "8,50-9,00"
+   ],
+   "explanation": "Kan hafif baziktir. Tampon maddeler, akciğer ve böbrekler bu değeri korur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.1",
+   "type": "tf",
+   "prompt": "Homeostazi, iç ortam değerlerinin hiç değişmeden tamamen sabit kalmasıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Değerler belirli bir aralıkta sürekli küçük değişimler gösterir. Bu yüzden dinamik denge denir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.2",
+   "prompt": "Bir homeostatik mekanizmada değişikliği algılayan yapıya ne ad verilir?",
+   "options": [
+    "Reseptör (almaç)",
+    "Efektör (tepki organı)",
+    "Hormon",
+    "Kontrol merkezi"
+   ],
+   "explanation": "Sıra şöyledir: reseptör algılar, kontrol merkezi değerlendirir, efektör tepki verir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.2",
+   "prompt": "Vücut sıcaklığının düzenlenmesinde kontrol merkezi hangisidir?",
+   "options": [
+    "Hipotalamus",
+    "Omurilik soğanı",
+    "Beyincik",
+    "Böbrek"
+   ],
+   "explanation": "Hipotalamus su dengesi, açlık ve susuzluğu da düzenler."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.2",
+   "prompt": "Soğukta titremenin vücuda yararı nedir?",
+   "options": [
+    "Kaslar ısı üretir.",
+    "Terleme artar.",
+    "Kan şekeri depolanır.",
+    "Damarlar yüzeyde genişler."
+   ],
+   "explanation": "Kas kasılmasında harcanan enerjinin bir bölümü ısı olarak açığa çıkar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.2",
+   "type": "tf",
+   "prompt": "Terleme sırasında deri yüzeyindeki su buharlaşırken vücuttan ısı alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Buharlaşma ısı alan bir olaydır. Nemli havada ter zor buharlaştığı için daha çok bunalırız."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.3",
+   "prompt": "Kandaki kalsiyum azalınca parathormon salgılanır, kalsiyum yükselince salgı azalır. Bu hangi mekanizmadır?",
+   "options": [
+    "Negatif geri bildirim",
+    "Pozitif geri bildirim",
+    "Refleks",
+    "Difüzyon"
+   ],
+   "explanation": "Sonuç, kendisini başlatan uyarıyı azaltır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.3",
+   "prompt": "Aşağıdakilerden hangisi pozitif geri bildirime örnektir?",
+   "options": [
+    "Pıhtılaşmada tepkimelerin hızlanması",
+    "Kan şekerinin insülinle düşürülmesi",
+    "Vücut sıcaklığının terlemeyle düşürülmesi",
+    "Su azalınca idrarın azaltılması"
+   ],
+   "explanation": "Pozitif geri bildirim değişikliği büyütür ve belirli bir olay bitince durur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.3",
+   "prompt": "Evdeki termostatlı kombi, oda ısınınca kapanıp soğuyunca açılır. Bu düzen neye benzer?",
+   "options": [
+    "Negatif geri bildirime",
+    "Pozitif geri bildirime",
+    "Alerjik tepkiye",
+    "Aktif taşımaya"
+   ],
+   "explanation": "Değer hedeften uzaklaşınca sistem onu geri getirir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.3",
+   "type": "tf",
+   "prompt": "Vücuttaki denge mekanizmalarının çoğu pozitif geri bildirimle çalışır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çoğunluğu negatif geri bildirimdir. Pozitif geri bildirim doğum ve pıhtılaşma gibi az sayıda olayda görülür."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.4",
+   "prompt": "Dinlenirken kalp atışını yavaşlatan sistem hangisidir?",
+   "options": [
+    "Parasempatik",
+    "Sempatik",
+    "Somatik",
+    "Endokrin"
+   ],
+   "explanation": "Parasempatik sistem “dinlen ve sindir”, sempatik sistem “savaş ya da kaç” durumunda etkindir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.4",
+   "prompt": "Solunum ve kalp atışının ritmini düzenleyen beyin bölümü hangisidir?",
+   "options": [
+    "Omurilik soğanı",
+    "Beyincik",
+    "Uç beyin kabuğu",
+    "Epifiz bezi"
+   ],
+   "explanation": "Bu bölgenin zarar görmesi yaşamı tehdit eder. Beyincik ise denge ve kas uyumundan sorumludur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.4",
+   "prompt": "Sempatik sinirler uyarıldığında göz bebeklerinde ne olur?",
+   "options": [
+    "Büyür",
+    "Küçülür",
+    "Değişmez",
+    "Kapanır"
+   ],
+   "explanation": "Daha çok ışık girer ve tehlike daha iyi görülür. Sindirim ise yavaşlar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.4",
+   "type": "tf",
+   "prompt": "Otonom sinir sistemi, iç organların çalışmasını istek dışı düzenler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kalp, mide ve bezler istemli olarak yönetilmez."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.5",
+   "prompt": "Kan şekerini yükselten pankreas hormonu hangisidir?",
+   "options": [
+    "Glukagon",
+    "İnsülin",
+    "Tiroksin",
+    "Kalsitonin"
+   ],
+   "explanation": "Karaciğerdeki glikojenin glikoza dönüşmesini sağlar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.5",
+   "prompt": "Metabolizma hızını düzenleyen ve yapısında iyot bulunan hormon hangisidir?",
+   "options": [
+    "Tiroksin",
+    "Adrenalin",
+    "Oksitosin",
+    "Aldosteron"
+   ],
+   "explanation": "Tiroit bezinden salgılanır. İyot eksikliği guatra yol açabilir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.5",
+   "prompt": "Hormonların hedef hücreleri tanımasını sağlayan nedir?",
+   "options": [
+    "Hedef hücrenin reseptörleri",
+    "Hormonun rengi",
+    "Kanın akış yönü",
+    "Sinir uçlarının uzunluğu"
+   ],
+   "explanation": "Hormon kanla her yere gider ama yalnızca uygun reseptörü olan hücreyi etkiler."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.5",
+   "type": "tf",
+   "prompt": "Hormonlar, sinir uyarılarından daha hızlı ama daha kısa süreli etki eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tam tersine hormonların etkisi genellikle daha yavaş başlar ve daha uzun sürer."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.6",
+   "prompt": "Kan ile doku hücreleri arasında madde alışverişi hangi damarlarda gerçekleşir?",
+   "options": [
+    "Kılcal damarlar",
+    "Atardamarlar",
+    "Toplardamarlar",
+    "Aort"
+   ],
+   "explanation": "Duvarları tek sıra hücreden oluşur ve kan burada yavaş akar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.6",
+   "prompt": "Oksijeni taşıyan kan proteini hangisidir?",
+   "options": [
+    "Hemoglobin",
+    "Fibrinojen",
+    "Antikor",
+    "Albümin"
+   ],
+   "explanation": "Alyuvarlarda bulunur ve yapısında demir vardır. Demir eksikliği kansızlığa yol açabilir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.6",
+   "prompt": "Soğuk havada deri damarlarının daralması neyi sağlar?",
+   "options": [
+    "Isı kaybının azalmasını",
+    "Terlemenin artmasını",
+    "Kan şekerinin düşmesini",
+    "Solunumun durmasını"
+   ],
+   "explanation": "Derinin yüzeyine daha az kan gelir ve vücut ısısı içeride kalır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.6",
+   "type": "tf",
+   "prompt": "Dolaşım sistemi, hormonları salgılandıkları yerden hedef organlara taşır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Besin, oksijen ve atıkları da taşıyarak sistemleri birbirine bağlar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.7",
+   "prompt": "Akciğerlerde gaz alışverişinin yapıldığı yapılar hangileridir?",
+   "options": [
+    "Alveoller",
+    "Bronşlar",
+    "Soluk borusu",
+    "Diyafram"
+   ],
+   "explanation": "Alveollerin duvarı ince, yüzeyi geniştir ve çevresi kılcal damarlarla kaplıdır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.7",
+   "prompt": "Solunum hızını düzenleyen en önemli uyarı hangisidir?",
+   "options": [
+    "Kandaki CO₂ artışı",
+    "Kandaki azot miktarı",
+    "Midenin boş olması",
+    "Kemiklerin uzunluğu"
+   ],
+   "explanation": "CO₂ artınca kan pH’ı düşer. Omurilik soğanı solunumu hızlandırır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.7",
+   "prompt": "Yüksek dağlarda uzun süre kalan kişide hangi uyum görülür?",
+   "options": [
+    "Alyuvar sayısının artması",
+    "Alyuvar sayısının azalması",
+    "Solunumun tamamen durması",
+    "Akciğer sayısının artması"
+   ],
+   "explanation": "Oksijen azdır. Böbreklerden salgılanan eritropoietin alyuvar üretimini artırır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.7",
+   "type": "tf",
+   "prompt": "Nefes uzun süre tutulursa kandaki CO₂ miktarı azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "CO₂ atılamadığı için birikir ve soluma isteği doğurur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.8",
+   "prompt": "Böbreğin süzme ve geri emme yapan temel birimi hangisidir?",
+   "options": [
+    "Nefron",
+    "Nöron",
+    "Alveol",
+    "Villus"
+   ],
+   "explanation": "Her böbrekte yaklaşık bir milyon nefron vardır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.8",
+   "prompt": "ADH hormonu böbreklerde neyi artırır?",
+   "options": [
+    "Suyun geri emilimini",
+    "Glikozun atılmasını",
+    "Suyun atılmasını",
+    "Proteinin süzülmesini"
+   ],
+   "explanation": "ADH artınca idrar az ve derişik olur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.8",
+   "prompt": "İdrarda sürekli protein bulunması en çok neyi düşündürür?",
+   "options": [
+    "Süzme yapısında bir hasar olabileceğini",
+    "Böbreklerin çok iyi çalıştığını",
+    "Kişinin çok su içtiğini",
+    "Kan şekerinin normal olduğunu"
+   ],
+   "explanation": "Büyük proteinler sağlıklı nefronda süzülmez. Böyle bir durumda doktora gidilmelidir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.8",
+   "type": "tf",
+   "prompt": "Böbrekler, H⁺ iyonlarını atarak kanın pH dengesine katkı sağlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Akciğerler CO₂’yi, böbrekler H⁺ ve fazla tuzu atar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.9",
+   "prompt": "Koşan bir sporcunun kaslarına daha çok oksijen gitmesi için hangi iki sistem birlikte hızlanır?",
+   "options": [
+    "Solunum ve dolaşım",
+    "Sindirim ve boşaltım",
+    "Üreme ve sindirim",
+    "İskelet ve boşaltım"
+   ],
+   "explanation": "Akciğerler oksijeni alır, kalp kanı daha hızlı pompalar. Sinir sistemi bu uyumu düzenler."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.9",
+   "prompt": "Uzun süre aç kalan birinde kan şekerinin korunmasında hangi organ glikoz sağlar?",
+   "options": [
+    "Karaciğer",
+    "Akciğer",
+    "Dalak",
+    "Mide"
+   ],
+   "explanation": "Karaciğer glikojeni parçalar, gerekirse amino asitlerden glikoz yapar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.9",
+   "prompt": "Çok tuzlu yiyen birinde susama hissinin yararı nedir?",
+   "options": [
+    "Kanın yoğunluğunu normale döndürmek",
+    "Kan şekerini yükseltmek",
+    "Vücut sıcaklığını artırmak",
+    "Kemik yapımını hızlandırmak"
+   ],
+   "explanation": "Hipotalamus derişimi algılar, su içilir ve böbrekler fazla tuzu atar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.9",
+   "type": "tf",
+   "prompt": "Bir organ sistemindeki bozukluk öbür sistemleri etkilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sistemler bağlantılıdır. Örneğin böbrek yetmezliği tansiyonu ve alyuvar yapımını da etkiler."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.10",
+   "prompt": "Vücudun çok su ve tuz kaybetmesi sonucu tansiyon düşmesi ve halsizlik görülmesi hangi durumun belirtisidir?",
+   "options": [
+    "Dehidrasyon",
+    "Guatr",
+    "Miyop",
+    "Raşitizm"
+   ],
+   "explanation": "Bol sıvı alınmalıdır. İshal ve kusmada su ile birlikte tuz kaybı da karşılanmalıdır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.10",
+   "prompt": "Tip 2 diyabette hücrelerin insüline yeterince yanıt vermemesine ne ad verilir?",
+   "options": [
+    "İnsülin direnci",
+    "Bağışıklık",
+    "Alerji",
+    "Kansızlık"
+   ],
+   "explanation": "Dengeli beslenme ve düzenli hareket riski azaltır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.10",
+   "prompt": "“Böbrekler yeterince çalışmazsa kanda ... birikir.” cümlesi hangisiyle tamamlanırsa uygun bir hipotez olur?",
+   "options": [
+    "üre",
+    "oksijen",
+    "hemoglobin",
+    "vitamin"
+   ],
+   "explanation": "Üre protein yıkımından oluşan bir atıktır. Böbrek yetmezliğinde diyalizle uzaklaştırılır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.10",
+   "type": "tf",
+   "prompt": "Sıcak çarpmasında vücut sıcaklığı düzenlenemediği için kişi hemen serin bir yere alınmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "112 aranmalı, kişi ıslak bezlerle serinletilmelidir. Bilinci kapalı kişiye su içirilmez."
   }
  ]
 }

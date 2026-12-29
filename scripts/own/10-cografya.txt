@@ -118,3 +118,99 @@ F Yerleşmelerin gelişiminde yalnızca doğal faktörler etkilidir.
 > Başkent olması kamu kurumlarını, memurları ve hizmetleri şehre çekti.
 T Bir şehir aynı anda birden fazla fonksiyona sahip olabilir.
 > İstanbul ticaret, sanayi, turizm, kültür ve liman fonksiyonlarını bir arada taşır.
+# COĞ.10.5.1
+? Aşağıdakilerden hangisi birincil ekonomik faaliyettir?
+= Balıkçılık | Otelcilik | Tekstil üretimi | Yazılım geliştirme
+> Birincil faaliyetlerde ürün doğrudan doğadan elde edilir: tarım, hayvancılık, ormancılık, balıkçılık ve madencilik.
+? Bilgi üretimine dayanan AR-GE ve yazılım çalışmaları hangi faaliyet grubundadır?
+= Dördüncül | Birincil | İkincil | Tarımsal
+> Dördüncül faaliyetler bilgi ve teknoloji üretimini kapsar. Üst düzey yöneticilik ise beşincil sayılır.
+? Çilek tarlası, reçel fabrikası ve market sırasıyla hangi faaliyetlere örnektir?
+= Birincil, ikincil, üçüncül | İkincil, birincil, üçüncül | Üçüncül, ikincil, birincil | Birincil, üçüncül, ikincil
+> Tarım birincil, ürünün işlenmesi ikincil, satışı ise üçüncül (hizmet) faaliyettir.
+F Turizm, ikincil (sanayi) ekonomik faaliyetler arasında yer alır.
+> Turizm bir hizmettir ve üçüncül faaliyetler arasındadır.
+# COĞ.10.5.2
+? A ülkesinde çalışanların %2’si tarımda, %20’si sanayide, %78’i hizmette yer alıyor. Bu ülke için en uygun yorum hangisidir?
+= Gelişmişlik düzeyi yüksektir. | Ekonomisi tarıma dayalıdır. | Sanayisi hiç gelişmemiştir. | Nüfusunun çoğu köylerde yaşar.
+> Gelişmiş ülkelerde tarımda çalışanların oranı düşük, hizmette çalışanların oranı yüksektir.
+? Çalışanların %70’i tarımda olmasına rağmen tarımın millî gelirdeki payı %25 olan bir ülke için ne söylenir?
+= Tarımda verim düşüktür. | Tarımda makineleşme çok ileridir. | Tarımda çalışan sayısı yetersizdir. | Hizmet sektörü hiç yoktur.
+> Çok sayıda kişi görece az gelir üretmektedir. Bu durum ilkel yöntemlerin yaygın olduğunu düşündürür.
+? Ülkelerin gelişmişliğini karşılaştırırken sektör dağılımının yanında hangi gösterge de kullanılır?
+= Kişi başına düşen millî gelir | Ülkenin bayrak rengi | Ülkenin komşu sayısı | Ülkenin en yüksek dağı
+> Okuryazarlık, beklenen yaşam süresi ve İnsani Gelişme Endeksi de kullanılan göstergelerdir.
+T Bir ülke geliştikçe tarımda çalışanların toplam çalışanlar içindeki payı genellikle azalır.
+> Makineleşme iş gücü ihtiyacını azaltır. Nüfus sanayi ve hizmet sektörlerine yönelir.
+# COĞ.10.5.3
+? Günümüzde Türkiye’de en çok kişinin çalıştığı sektör hangisidir?
+= Hizmet | Tarım | Sanayi | Madencilik
+> Çalışanların yarısından fazlası ticaret, ulaşım, eğitim, sağlık ve turizm gibi hizmet alanlarındadır.
+? 1950’den bugüne Türkiye’de tarımda çalışanların oranının değişimini göstermek için hangi grafik en uygundur?
+= Çizgi grafiği | Daire grafiği | Nüfus piramidi | Toprak profili
+> Çizgi grafiği zaman içindeki değişimi göstermek için uygundur. Daire grafiği tek bir yıldaki payları gösterir.
+? Türkiye’de sanayi tesislerinin en yoğun olduğu bölge hangisidir?
+= Marmara | Doğu Anadolu | Karadeniz | Güneydoğu Anadolu
+> Ulaşım kolaylığı, liman, iş gücü ve pazara yakınlık Marmara’yı öne çıkarır.
+F Türkiye’de tarımın millî gelir içindeki payı 1950’li yıllardan bugüne artmıştır.
+> Tarımsal üretim artsa da sanayi ve hizmetler daha hızlı büyümüş, tarımın payı azalmıştır.
+# COĞ.10.6.1
+? Hollanda’nın deniz taşkınlarına karşı yaptığı uygulama hangisidir?
+= Setler ve hareketli deniz bariyerleri | Yangın kuleleri ve şeritleri | Çığ tünelleri | Kum fırtınası perdeleri
+> Ülke topraklarının önemli bir bölümü deniz seviyesinin altındadır. Delta Projesi bunun ünlü örneğidir.
+? Afet yönetiminde “risk azaltma” hangi aşamada yapılır?
+= Afet olmadan önce | Afet sırasında | Kurtarma çalışmalarında | Enkaz kaldırılırken
+> Binaların güçlendirilmesi, planlama ve eğitim afet öncesi çalışmalardır.
+? Sel erken uyarı sistemlerinin başarısı en çok neye bağlıdır?
+= Uyarının halka zamanında ulaşmasına | Uyarının yalnızca kâğıtta tutulmasına | Uyarının selden sonra yapılmasına | Uyarının tek kişiye verilmesine
+> Uyarı alan insanlar güvenli yere gitmek için zaman kazanır.
+T Türkiye’de afet ve acil durum çalışmalarını eşgüdümle yürüten kurum AFAD’dır.
+> AFAD, Afet ve Acil Durum Yönetimi Başkanlığının kısaltmasıdır.
+# COĞ.10.6.2
+? Deprem sırasında sarsıntıyı en çok büyüten zemin hangisidir?
+= Gevşek alüvyon | Sert granit kaya | Sıkı kireç taşı | Bazalt kayaç
+> Suya doygun gevşek zeminde deprem dalgaları büyür ve sıvılaşma görülebilir.
+? Heyelan riskini artıran insan etkinliği hangisidir?
+= Yol yapımında yamacın eteğinin kazılması | Yamaca ağaç dikilmesi | Yamaçtaki suyun kanallarla boşaltılması | Yamaca istinat duvarı yapılması
+> Etek kazılınca yamacın desteği ortadan kalkar. Öbür uygulamalar riski azaltır.
+? Afete dirençli bir şehirde aşağıdakilerden hangisi bulunmalıdır?
+= Ulaşımı kolay toplanma alanları | Dere yatağında konutlar | Tek çıkışlı dar sokaklar | Denetimsiz kaçak katlar
+> Toplanma alanları açık, güvenli ve herkesin yürüyerek ulaşabileceği yerlerde olmalıdır.
+F Dere yatağı uzun yıllardır kuruysa oraya ev yapmak güvenlidir.
+> Kuru dereler ani ve şiddetli yağışta kısa sürede taşabilir.
+# COĞ.10.6.3
+? Deprem anında sınıfta bulunan bir öğrenci ne yapmalıdır?
+= Çök-kapan-tutun | Merdivene koşmak | Balkona çıkmak | Asansöre binmek
+> Sağlam bir sıranın yanında ya da altında baş ve ense korunur. Sarsıntı bitince bina düzenle boşaltılır.
+? Deniz kıyısında güçlü bir deprem hisseden kişi, tsunami tehlikesine karşı ne yapmalıdır?
+= Hemen yüksek bir yere gitmek | Suyun çekilmesini izlemek | Teknesine binip kıyıda beklemek | Kumsalda uzanmak
+> Resmî uyarı beklemeden kıyıdan uzaklaşmak gerekir. Suyun aniden çekilmesi de tsunami belirtisidir.
+? Orman yangını sırasında ormanda kalan bir kişi hangi yöne gitmelidir?
+= Rüzgârın geldiği yöne, yangının yanından | Rüzgârın estiği yöne, yokuş yukarı | Dumanın yoğun olduğu yöne | Sık çalılıkların içine
+> Yangın, rüzgârın estiği yönde ve yokuş yukarı daha hızlı ilerler.
+T Dik ve ağaçsız yamaçlarda yoğun kar yağışından sonra çığ riski artar.
+> Taze kar tabakası kolay kayar. Ağaçlar ise karı tutar. Risk uyarısı varsa bu yamaçlara girilmemelidir.
+# COĞ.10.6.4
+? Afet çantasında bulunması en gerekli olan nedir?
+= Su, el feneri ve ilk yardım malzemesi | Televizyon, bilgisayar ve hoparlör | Cam vazo ve tablo | Ağır kitaplar
+> Çanta ilk 72 saatin temel ihtiyaçlarını karşılamalı ve kolay ulaşılan bir yerde durmalıdır.
+? Aile afet planında aşağıdakilerden hangisi önceden kararlaştırılmalıdır?
+= Buluşma noktası | Tatil yeri | Evin duvar rengi | Akşam yemeği menüsü
+> Telefon hatları çalışmayabilir. Buluşma yeri belliyse aile bireyleri birbirini kolayca bulur.
+? Dolap ve kitaplıkların duvara sabitlenmesi hangi afette yaralanmaları azaltır?
+= Deprem | Kuraklık | Çığ | Don
+> Depremde birçok yaralanma, devrilen eşyalar nedeniyle olur.
+F Afet bilinci yalnızca arama kurtarma ekiplerinin sahip olması gereken bir özelliktir.
+> İlk dakikalarda insanlar kendilerine ve çevresindekilere yardım eder. Bu yüzden herkes bilinçli olmalıdır.
+# COĞ.10.7.1
+? Türk dünyasında ortak anlatılardan biri olan “Köroğlu” hangi türdendir?
+= Destan | Roman | Gazete yazısı | Tiyatro
+> Köroğlu anlatıları Türkiye, Azerbaycan, Türkmenistan ve Özbekistan’da farklı biçimlerde yaşar.
+? Aşağıdakilerden hangisi Türk Devletleri Teşkilatının üyesidir?
+= Kırgızistan | Tacikistan | Moğolistan | Ermenistan
+> Üyeler Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan’dır.
+? Orta Asya’daki “yurt” (keçe çadır) geleneği ortak kültürün hangi yönünü yansıtır?
+= Konargöçer yaşamı | Denizci yaşamı | Sanayi yaşamını | Yer altı şehirlerini
+> Kolay kurulup taşınan bu çadırlar, hayvancılık yapan toplulukların yaşamına uygundur.
+T At, Türk dünyasının oyunlarında ve destanlarında ortak bir kültür ögesidir.
+> Cirit ve kökbörü gibi atlı oyunlar bugün de oynanır. Destanlarda kahramanın atının adı bile önemlidir.

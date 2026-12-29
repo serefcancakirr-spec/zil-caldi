@@ -82,3 +82,87 @@ F Fetret Devri’ni sona erdirip Osmanlı birliğini yeniden kuran padişah II. 
 > Yayalar piyade, müsellemler atlı birliklerdi. Yeniçeri Ocağı I. Murad döneminde kuruldu.
 T Osmanlı’da kazaskerler, kadı ve müderrislerin atanmasıyla da ilgilenirdi.
 > Kazaskerlik I. Murad döneminde kuruldu. Kazaskerler Divan’da adalet ve eğitim işlerinden sorumluydu.
+# TAR.10.2.4
+? Osmanlı’da fethedilen yerlerde Hristiyan ailelerin çocuklarının devlet hizmeti için yetiştirilmesine ne ad verilir?
+= Devşirme | İltizam | Müsadere | İkta
+> Devşirilen çocuklar Yeniçeri Ocağı’na ya da yeteneklerine göre saraydaki Enderun’a alınırdı.
+? Osmanlı’nın iskân politikasında göçebelere yerleştikleri yerde vergi kolaylığı tanımasının amacı nedir?
+= Yeni topraklarda kalıcı olmak | Göçebeleri ordudan uzaklaştırmak | Köylerin nüfusunu azaltmak | Yerli halkı göçe zorlamak
+> Yerleşenler toprağı işledi, yolları korudu ve fethedilen yerlerde Osmanlı düzenini güçlendirdi.
+? Sefer sırasında ele geçirilen toprakların nüfus ve gelirinin yazıldığı defterler hangileridir?
+= Tahrir defterleri | Mühimme defterleri | Şer’iyye sicilleri | Ruznamçeler
+> Tahrirle vergi kaynakları belirlenir, tımarlar dağıtılırdı. Mühimme defterlerinde ise Divan kararları yer alır.
+F İstimalet politikası, fethedilen yerlerdeki halkı zorla din değiştirmeye dayanır.
+> İstimalet gönül kazanma demektir. Halkın inancına, diline ve mülküne dokunulmamış, vergide kolaylık sağlanmıştır.
+# TAR.10.2.5
+? Osman Gazi’nin kayınpederi ve hocası olarak bilinen Ahi büyüğü kimdir?
+= Şeyh Edebali | Akşemseddin | Molla Fenari | Hacı Bayram-ı Veli
+> Şeyh Edebali’nin öğütleri, devlet adamının adaletli ve sabırlı olması gerektiğini vurgular.
+? İznik Medresesi’nin ilk müderrisi olarak kabul edilen âlim kimdir?
+= Davud-ı Kayserî | Ali Kuşçu | Ebussuud Efendi | Kâtip Çelebi
+> Orhan Bey onu Kayseri’den davet etmiştir. Ali Kuşçu, Fatih döneminde İstanbul’a gelmiştir.
+? Osmanlı’da ilk şeyhülislam kabul edilen âlim kimdir?
+= Molla Fenari | Molla Gürani | Zembilli Ali Efendi | Kemalpaşazade
+> II. Murad döneminde bu göreve getirilmiştir. Bursa’da kadılık ve müderrislik de yapmıştır.
+T Ahi teşkilatı, esnafın dayanışmasını ve ahlaki eğitimini sağlayarak Osmanlı şehir hayatının gelişmesine katkı yapmıştır.
+> Ahilik, çırak-kalfa-usta düzeniyle meslek eğitimini ve ticaret ahlakını birlikte yürütmüştür.
+# TAR.10.3.1
+? 1514 Çaldıran Savaşı’nda Osmanlı ordusu hangi devleti yenmiştir?
+= Safeviler | Memlükler | Akkoyunlular | Karamanoğulları
+> Yavuz Sultan Selim, Şah İsmail’i yenerek Doğu Anadolu’da Osmanlı egemenliğini güçlendirdi.
+? 1526’da Macar ordusunun yaklaşık iki saatte yenildiği savaş hangisidir?
+= Mohaç | Zigetvar | Varna | Haçova
+> Kanuni Sultan Süleyman’ın zaferinden sonra Macaristan Osmanlı etkisine girdi.
+? Fatih’in 1461’de Trabzon’u alması hangi sonucu doğurmuştur?
+= Karadeniz ticaretinde Osmanlı üstünlüğünün artması | Akdeniz’in tamamen Osmanlı gölü olması | Safevi Devleti’nin yıkılması | Hint Deniz Seferleri’nin başlaması
+> Trabzon Rum İmparatorluğu sona erdi. 1475’te Kırım’ın bağlanmasıyla Karadeniz’deki üstünlük pekişti.
+T 1639 Kasr-ı Şirin Antlaşması, bugünkü Türkiye-İran sınırının temelini oluşturmuştur.
+> Antlaşma IV. Murad döneminde Safevilerle imzalanmıştır. Sınır zamanla küçük değişikliklerle korunmuştur.
+# TAR.10.3.2
+? Osmanlı’da toprağın gelirini alan ve karşılığında atlı asker (cebelü) yetiştiren görevliye ne ad verilir?
+= Tımarlı sipahi | Yeniçeri | Mültezim | Kapıkulu süvarisi
+> Tımarlı sipahiler maaş almaz, bölgelerinin vergisini toplar ve sefere atlı askerleriyle katılırdı.
+? Fatih Kanunnamesi’ndeki kardeş katline izin veren hükmün gerekçesi nedir?
+= Devletin bölünmesini önlemek | Hazine gelirini artırmak | Yeniçeri sayısını azaltmak | Sancağa çıkmayı yaygınlaştırmak
+> Taht kavgalarının devleti Fetret Devri’ndeki gibi sarsması istenmemiştir.
+? 17. yüzyılda tımar sisteminin bozulup iltizamın yaygınlaşmasının nedenlerinden biri nedir?
+= Devletin nakit para ihtiyacının artması | Vergi verenlerin tamamen kalmaması | Tarımın bütünüyle terk edilmesi | Kapıkulu askerinin kaldırılması
+> İltizamda vergi toplama hakkı peşin parayla mültezimlere verilirdi. Uzun savaşlar nakit ihtiyacını artırdı.
+F Divan-ı Hümayun’a Fatih Sultan Mehmed’den sonra genellikle padişahlar başkanlık etmiştir.
+> Fatih döneminden itibaren Divan’a çoğunlukla sadrazam başkanlık etmiştir. Padişah toplantıyı kafes arkasından izleyebilirdi.
+# TAR.10.3.3
+? Hindistan’a deniz yoluyla giden Avrupalı denizci kimdir?
+= Vasco da Gama | Kristof Kolomb | Macellan | Amerigo Vespucci
+> 1498’de Ümit Burnu’nu dolaşarak Hindistan’a ulaşmıştır.
+? Coğrafi Keşifler’in Osmanlı ekonomisine etkisi nedir?
+= Akdeniz ticaret yollarının önem kaybetmesi | İpek Yolu gelirlerinin katlanarak artması | Osmanlı’nın Amerika’da sömürge kurması | Avrupa’dan gelen gümüşün tamamen kesilmesi
+> Ticaret okyanuslara kaydı. Avrupa’ya akan bol gümüş, Osmanlı’da da fiyatların yükselmesine yol açtı.
+? Avrupa, Afrika ve Amerika arasındaki “üçgen ticaret”te Afrika’dan Amerika’ya ne götürülmüştür?
+= Köleleştirilmiş insanlar | İşlenmiş pamuklu kumaş | Şeker, kahve ve tütün | Ateşli silahlar
+> Milyonlarca Afrikalı zorla Amerika’daki plantasyonlara götürülüp çalıştırıldı.
+T Osmanlı donanması, Hint Deniz Seferleri ile Portekizlilerin Hint Okyanusu’ndaki etkisini kırmaya çalışmıştır.
+> Seferlere Hadım Süleyman Paşa, Piri Reis, Murat Reis ve Seydi Ali Reis komuta etmiştir.
+# TAR.10.3.4
+? 1511’de Anadolu’da çıkan ve Safevilerin desteklediği isyan hangisidir?
+= Şahkulu İsyanı | Patrona Halil İsyanı | Kabakçı Mustafa İsyanı | Şeyh Bedreddin İsyanı
+> II. Bayezid döneminde çıkmış ve Yavuz’un tahta geçiş sürecini etkilemiştir.
+? 17. yüzyıldaki yeniçeri (İstanbul) isyanlarının başlıca nedenlerinden biri nedir?
+= Maaşların değeri düşük parayla ödenmesi | Askerlerin sefere hiç çıkarılmaması | Ocağın kapatılıp dağıtılması | Yeniçerilere tımar verilmesi
+> Akçenin değerinin düşürülmesi askerlerin alım gücünü azaltmış ve isyanlara yol açmıştır.
+? 1622’de yeniçerilerin isyanıyla tahttan indirilip öldürülen padişah kimdir?
+= II. Osman | IV. Murad | III. Ahmed | I. Ahmed
+> Genç Osman, yeniçerilerin yerine yeni bir ordu kurmayı düşünüyordu.
+F Celali İsyanları, adını isyanları bastıran sadrazam Celal Paşa’dan almıştır.
+> Ad, 1519’da Tokat-Bozok çevresinde ayaklanan Bozoklu Celal’den gelir.
+# TAR.10.3.5
+? 1513’te çizdiği dünya haritasında Amerika kıyılarını da gösteren Osmanlı denizcisi kimdir?
+= Piri Reis | Barbaros Hayreddin Paşa | Turgut Reis | Seydi Ali Reis
+> Piri Reis’in Kitab-ı Bahriye adlı eseri de Akdeniz limanlarını ayrıntılı anlatır.
+? Fatih’in daveti üzerine İstanbul’a gelerek medreselerde matematik ve astronomi dersleri veren bilgin kimdir?
+= Ali Kuşçu | Matrakçı Nasuh | Takiyüddin | Kâtip Çelebi
+> Ali Kuşçu daha önce Semerkant’ta Uluğ Bey’in gözlemevinde çalışmıştır.
+? Gezdiği yerleri on ciltlik Seyahatname’sinde anlatan 17. yüzyıl yazarı kimdir?
+= Evliya Çelebi | Kâtip Çelebi | Naima | Peçevi
+> Eser, dönemin şehirleri, yaşayışı ve dili hakkında önemli bir kaynaktır.
+F Süleymaniye Camii, Mimar Sinan’ın “çıraklık eserim” dediği yapıdır.
+> Sinan’ın çıraklık eseri Şehzade Camii, kalfalık eseri Süleymaniye, ustalık eseri Selimiye’dir.

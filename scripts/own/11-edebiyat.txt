@@ -56,3 +56,61 @@ F Orhun Abideleri’ndeki yazı, Uygur alfabesiyle yazılmıştır.
 > Abideler Göktürk (Orhun) alfabesiyle yazılmıştır. Yazıyı 1893’te Vilhelm Thomsen çözmüştür.
 F Dîvânu Lugâti’t-Türk, Araplara Farsça öğretmek amacıyla yazılmıştır.
 > Eserin amacı Araplara Türkçe öğretmek ve Türkçenin zengin bir dil olduğunu göstermektir.
+# TDE2.3 @ Yaşamın İzinde
+? Olayları bilen, kahramanların aklından geçenleri de anlatan anlatıcıya ne ad verilir?
+= İlahi (hâkim) anlatıcı | Gözlemci anlatıcı | Kahraman anlatıcı | Tanık anlatıcı
+> Gözlemci anlatıcı yalnızca dışarıdan görüneni, kahraman anlatıcı yalnızca kendi yaşadığını anlatır.
+? Anadolu sahasında yazılan ilk şair tezkiresi hangisidir?
+= Heşt Behişt | Mecalisü’n-Nefais | Kitab-ı Bahriye | Seyahatname
+> Sehi Bey 16. yüzyılda yazmıştır. Mecalisü’n-Nefais ise Ali Şîr Nevâî’nin Çağatay Türkçesiyle yazdığı ilk Türkçe tezkiredir.
+? Bir roman kahramanının değişmeyen, tek yönüyle öne çıkan bir insan türünü temsil etmesine ne ad verilir?
+= Tip | Karakter | Dekor | Çatışma
+> Cimri ya da alafranga züppe birer tiptir. Karakterin ise birçok yönü vardır ve değişebilir.
+? Radyo tiyatrosunda mekân ve olay dinleyiciye en çok nasıl duyurulur?
+= Ses ve konuşmayla | Kostüm ve ışıkla | Sahne dekoruyla | Dipnotlarla
+> Dinleyici görmediği için kapı gıcırtısı, ayak sesi ve ses tonu önem kazanır.
+? Kişinin kendi hayatını kendisinin anlattığı tür hangisidir?
+= Otobiyografi | Biyografi | Tezkire | Mülakat
+> Biyografide başkasının hayatı anlatılır. Günümüzde kullanılan kısa öz geçmiş metnine CV de denir.
+# TDE2.2 @ Yaşamın İzinde
+? “Saatine baktı, pencereye gitti, geri döndü, yine saatine baktı.” cümlesinden kişinin hangi durumu çıkarılabilir?
+= Birini merakla beklediği | Çok yorgun olduğu | Başka bir eve taşınacağı | Saatini yolda kaybettiği
+> Yazar duyguyu söylemez, davranışlarla sezdirir (gösterme tekniği).
+? Romandaki bir karakterle mülakat hazırlanırken sorulacak en uygun soru hangisidir?
+= “O gece evden ayrılmaya sizi iten neydi?” | “Kitabınız kaç sayfadan oluşuyor?” | “Kitabın kapağını kim çizdi?” | “Kitap hangi şehirde basıldı?”
+> Soru karakterin duygu ve kararlarını açığa çıkarmalıdır. Öbürleri kitabın basımıyla ilgilidir.
+T Biyografide bilgiler belgelere ve tanıklara dayanmalıdır.
+> Yazar kişiyi övmek ya da yermek yerine nesnel olmaya çalışmalıdır.
+F Romanda anlatılan her olay, yazarın gerçekten başından geçmiştir.
+> Roman kurmacadır. Yazar yaşadıklarından yararlanabilir ama anlatıcı ile yazar aynı kişi değildir.
+F Tezkireler roman kahramanlarının hayatını anlatan eserlerdir.
+> Tezkireler, şairlerin ya da başka meslekten gerçek kişilerin hayatını kısaca anlatır.
+# TDE2.3 @ Hayatın Aynası
+? Seyircide korku ve acıma duygusu uyandırarak ruhu arındırmayı amaçlayan klasik tiyatro türü hangisidir?
+= Tragedya | Komedya | Orta oyunu | Vodvil
+> Kahramanları soylulardan seçilir. Arınmaya “katarsis” denir.
+? Modern tiyatroda oyuncunun, sahnede yalnızken duygu ve düşüncelerini uzun uzun söylemesine ne ad verilir?
+= Monolog | Diyalog | Replik | Suflör
+> Diyalog karşılıklı konuşmadır. Replik ise oyuncuların birbirine söylediği sözlerin her biridir.
+? Küçürek hikâyenin en belirgin özelliği hangisidir?
+= Az sözle yoğun anlam aktarması | Çok sayıda kahraman içermesi | Uzun betimlemelere yer vermesi | Olayları yıllara yayması
+> Birkaç cümleyle bir an ya da durum verilir. Gerisini okur tamamlar.
+? Perde açılmadan önce ya da sahneler arasında oyunun geçtiği yeri göstermek için kullanılan eşya ve düzenlemeye ne ad verilir?
+= Dekor | Kostüm | Makyaj | Kulis
+> Kostüm oyuncunun giysisi, kulis ise sahnenin seyircinin görmediği bölümüdür.
+? Geleneksel Türk tiyatrosunda Hacivat ile Karagöz’ün konuşturulduğu tür hangisidir?
+= Gölge oyunu | Orta oyunu | Meddah | Köy seyirlik oyunu
+> Orta oyununun baş kişileri Kavuklu ile Pişekâr’dır. Meddah ise tek kişilik gösteridir.
+# TDE2.2 @ Hayatın Aynası
+? “Mektubu yıllarca açmadı. Açtığında adres de gönderen de yoktu artık.” küçürek hikâyesinin teması hangisidir?
+= Geç kalmışlık | Kahramanlık | Doğa sevgisi | Yolculuk heyecanı
+> Ertelenen bir yüzleşmenin geri dönüşü olmayan sonucu sezdirilir.
+? Belgeseli kurmaca filmden ayıran temel özellik hangisidir?
+= Gerçek olayları konu alması | Müzik kullanılması | Kamerayla çekilmesi | Seyirciye salonda gösterilmesi
+> Belgesel, belge, tanık ve gerçek görüntülerle bilgi verir. Öbür özellikler ikisinde de bulunur.
+T Tiyatro metninde olay, kişilerin konuşmaları ve hareketleriyle ilerler.
+> Roman ve hikâyedeki gibi olayları sürekli anlatan bir anlatıcı genellikle bulunmaz.
+F Bir belgesel afişinde uzun paragraflarla bütün konu ayrıntılı anlatılmalıdır.
+> Afişte kısa, çarpıcı söz ve görsel kullanılır. Amaç dikkat çekmek ve merak uyandırmaktır.
+T Komedya, toplumun ve insanların aksayan yönlerini güldürerek gösterir.
+> Molière’in Cimri adlı oyunu tanınmış bir örnektir. Güldürürken düşündürmek amaçlanır.

@@ -492,6 +492,246 @@
    ],
    "correct": 1,
    "explanation": "Septikler doğru bilginin imkânından kuşku duyar. Pyrrhon bu görüşün önemli temsilcisidir."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "“İnsan özgür değildir; eylemleri önceki nedenlerle zorunlu olarak belirlenir.” görüşü hangisidir?",
+   "options": [
+    "Determinizm",
+    "İndeterminizm",
+    "Egoizm",
+    "Faydacılık"
+   ],
+   "explanation": "İndeterminizm insanın eylemlerinde özgür olduğunu savunur. Bu tartışma özgürlük-sorumluluk problemidir."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "Epikuros’a göre mutluluğun temelinde ne vardır?",
+   "options": [
+    "Acıdan uzak, dingin bir haz",
+    "Sınırsız para ve zenginlik",
+    "Koşulsuz ödev",
+    "Başkalarına egemen olma"
+   ],
+   "explanation": "Epikuros aşırı zevkleri değil, bedenin acısızlığını ve ruhun dinginliğini öne çıkarır (hedonizm)."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "Ahlak ile etik arasındaki fark nedir?",
+   "options": [
+    "Etik, ahlakı sorgulayan felsefe dalıdır.",
+    "Ahlak bir bilim, etik bir sanattır.",
+    "Ahlak yazılı yasalar, etik ise cezalardır.",
+    "Ahlak bireysel, etik ise dinî kurallardır."
+   ],
+   "explanation": "Etik, “İyi nedir?” ve “Neden böyle davranmalıyım?” gibi sorularla ahlakı inceler."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "type": "tf",
+   "prompt": "Sartre’a göre insan seçimlerinden sorumlu tutulamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sartre’a göre insan özgürlüğe mahkûmdur ve bütün seçimlerinden sorumludur."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Kant’a göre bir nesneyi güzel bulurken ondan pratik bir yarar beklemememiz hangi kavramla ifade edilir?",
+   "options": [
+    "Çıkarsız hoşlanma",
+    "Taklit",
+    "Katarsis",
+    "Yaratma"
+   ],
+   "explanation": "Estetik haz, nesneye sahip olma ya da ondan yararlanma isteğinden bağımsızdır."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Sanatı, sanatçının hayal gücüyle ortaya koyduğu yeni bir varlık olarak gören kuram hangisidir?",
+   "options": [
+    "Yaratma kuramı",
+    "Taklit kuramı",
+    "Oyun kuramı",
+    "Yansıtma kuramı"
+   ],
+   "explanation": "Bu görüşü savunanlardan Croce’ye göre sanat, sezginin ifadesidir."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Sanat eserini doğadaki güzel bir manzaradan ayıran temel özellik nedir?",
+   "options": [
+    "Bir insanın ürünü olması",
+    "Göze hoş görünmesi",
+    "Renkli olması",
+    "Zamanla değişmesi"
+   ],
+   "explanation": "Doğa güzelliği insan eliyle oluşmaz. Sanat eseri ise bir sanatçının ürünüdür."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "type": "tf",
+   "prompt": "Estetik, güzelin yanı sıra çirkin, yüce ve trajik gibi kavramları da inceler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sanat felsefesi sanatla sınırlıdır. Estetik ise bütün estetik değerleri ve doğa güzelliğini de kapsar."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "Yasama, yürütme ve yargı güçlerinin birbirinden ayrılmasını savunan düşünür kimdir?",
+   "options": [
+    "Montesquieu",
+    "Hobbes",
+    "Machiavelli",
+    "Platon"
+   ],
+   "explanation": "Kanunların Ruhu Üzerine adlı eserinde güçler ayrılığının özgürlüğü koruduğunu savunur."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "İnsanın doğuştan yaşama, özgürlük ve mülkiyet haklarına sahip olduğunu, devletin bunları korumak için kurulduğunu savunan filozof kimdir?",
+   "options": [
+    "John Locke",
+    "Thomas Hobbes",
+    "Karl Marx",
+    "Aristoteles"
+   ],
+   "explanation": "Locke’a göre devlet bu hakları koruyamazsa halk yönetimi değiştirebilir."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "Platon’un ideal devletinde yöneticiler kimlerden seçilmelidir?",
+   "options": [
+    "Filozoflardan",
+    "Tüccarlardan",
+    "Askerlerden",
+    "Çiftçilerden"
+   ],
+   "explanation": "Platon’a göre yönetim, doğruyu ve iyiyi bilenlerin işidir. Bu düşünce filozof kral anlayışıdır."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "type": "tf",
+   "prompt": "Rousseau’ya göre egemenlik yalnızca krala aittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Rousseau’ya göre egemenlik halka aittir ve genel iradeyle ortaya çıkar."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "prompt": "Tanrı’nın varlığı ya da yokluğu hakkında bilgi sahibi olunamayacağını savunan görüş hangisidir?",
+   "options": [
+    "Agnostisizm",
+    "Ateizm",
+    "Teizm",
+    "Panteizm"
+   ],
+   "explanation": "Ateizm Tanrı’nın var olmadığını, teizm ise var olduğunu ve evrene müdahale ettiğini savunur."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "prompt": "“Tanrı ile evren bir ve aynıdır.” görüşü hangisidir?",
+   "options": [
+    "Panteizm",
+    "Deizm",
+    "Ateizm",
+    "Agnostisizm"
+   ],
+   "explanation": "Spinoza’nın “Tanrı ya da Doğa” ifadesi bu görüşle ilişkilendirilir."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "prompt": "Din felsefesini teolojiden ayıran temel özellik nedir?",
+   "options": [
+    "Dini akılla ve eleştirel biçimde ele alması",
+    "Belirli bir dini savunmak zorunda olması",
+    "Yalnızca ibadetleri öğretmesi",
+    "Kutsal metinleri tartışmasız kabul etmesi"
+   ],
+   "explanation": "Teoloji belirli bir inancın içinden konuşur. Din felsefesi bütün dinlere aynı uzaklıktan bakmaya çalışır."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "type": "tf",
+   "prompt": "“Tanrı var mıdır?” ve “Ruh ölümsüz müdür?” soruları din felsefesinin konusudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Din felsefesi ayrıca vahyin imkânını ve evrenin yaratılışını da tartışır."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "prompt": "Bilimin, bilim insanları topluluğunun paylaştığı paradigmalar içinde ilerlediğini savunan düşünür kimdir?",
+   "options": [
+    "Thomas Kuhn",
+    "Karl Popper",
+    "Francis Bacon",
+    "Auguste Comte"
+   ],
+   "explanation": "Kuhn’a göre bunalım dönemlerinde paradigma değişir ve bilimsel devrim gerçekleşir."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "prompt": "“Gözlediğim bütün kuğular beyazdı, öyleyse bütün kuğular beyazdır.” Bu çıkarım hangi problemi gösterir?",
+   "options": [
+    "Tümevarım problemi",
+    "Kötülük problemi",
+    "Özgürlük problemi",
+    "Güzellik problemi"
+   ],
+   "explanation": "Tek bir siyah kuğu bu genellemeyi çürütür. Sınırlı gözlemden kesin genel sonuca ulaşılamaz."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "prompt": "Aşağıdakilerden hangisi bilimsel bilginin özelliklerindendir?",
+   "options": [
+    "Yeni kanıtlarla değişebilmesi",
+    "Her çağda mutlak ve değişmez olması",
+    "Kişisel beğeniye dayanması",
+    "Sınanamaması"
+   ],
+   "explanation": "Bilimsel bilgi gözlem ve deneyle sınanır, eleştiriye ve düzeltilmeye açıktır."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "type": "tf",
+   "prompt": "Bilim felsefesi laboratuvarda deney yaparak yeni doğa yasaları bulmaya çalışır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bilim felsefesi deney yapmaz. Bilimin ne olduğunu, yöntemini ve değerini sorgular."
   }
  ]
 }

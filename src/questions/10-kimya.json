@@ -893,6 +893,438 @@
    ],
    "correct": 1,
    "explanation": "Şeker moleküler olarak çözünür; moleküller bütün hâlde suya dağılır. Bu yüzden şekerli su elektriği iyi iletmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.2",
+   "prompt": "İyot (I₂) katısı su yerine heksanda daha iyi çözünür. Bunun nedeni nedir?",
+   "options": [
+    "İkisinin de apolar olması",
+    "İkisinin de polar olması",
+    "İyodun iyonik olması",
+    "Heksanın iyonik olması"
+   ],
+   "explanation": "Apolar maddeler apolar çözücülerde daha iyi çözünür. Su ise polardır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.2",
+   "prompt": "Su ile aşağıdakilerden hangisi karıştırılırsa iki ayrı sıvı tabakası oluşur?",
+   "options": [
+    "Benzin",
+    "Etil alkol",
+    "Asetik asit",
+    "Metil alkol"
+   ],
+   "explanation": "Benzin apolar hidrokarbonlardan oluşur. Öbürleri suyla hidrojen bağı kurup karışır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.2",
+   "prompt": "Oksijen gazının suda çok az çözünmesinin nedeni nedir?",
+   "options": [
+    "O₂ molekülünün apolar olması",
+    "O₂ molekülünün iyonik olması",
+    "Suyun apolar olması",
+    "O₂’nin suyla hidrojen bağı yapması"
+   ],
+   "explanation": "Apolar O₂ ile polar su arasında zayıf dipol-indüklenmiş dipol etkileşimi vardır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.2",
+   "type": "tf",
+   "prompt": "Sabun molekülünün bir ucu suyla, öbür ucu yağla etkileştiği için sabun yağ kirini temizler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Molekülün polar (hidrofil) ucu suya, apolar (hidrofob) ucu yağa yönelir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.3",
+   "prompt": "Aşağıdaki maddelerden hangisi suda iyonlarına ayrışarak çözünür?",
+   "options": [
+    "KNO₃",
+    "C₆H₁₂O₆ (glikoz)",
+    "C₂H₅OH (etil alkol)",
+    "O₂"
+   ],
+   "explanation": "Potasyum nitrat iyonik bir bileşiktir ve suda K⁺ ile NO₃⁻ iyonlarına ayrışır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.3",
+   "prompt": "Aşağıdaki sulu çözeltilerden hangisi elektriği iyi iletir?",
+   "options": [
+    "Tuzlu su",
+    "Şekerli su",
+    "Alkollü su",
+    "Glikozlu su"
+   ],
+   "explanation": "Tuz suda iyon oluşturur. Şeker, alkol ve glikoz moleküler çözünür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.3",
+   "prompt": "HCl gazı suda çözününce H₃O⁺ ve Cl⁻ iyonları oluşur. HCl’nin sulu çözeltisi için hangisi doğrudur?",
+   "options": [
+    "Elektrolittir.",
+    "Elektriği iletmez.",
+    "Yalnızca molekül içerir.",
+    "Apolar bir çözeltidir."
+   ],
+   "explanation": "HCl moleküler bir maddedir ama suda iyonlaşır. İyonlar elektrik akımını taşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.3",
+   "type": "tf",
+   "prompt": "Moleküler çözünmede maddenin molekülleri atomlarına parçalanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Moleküller bütün hâlde kalır, yalnızca birbirinden ayrılarak çözücü içinde dağılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.4",
+   "prompt": "20 °C’ta 100 g suda en çok 34 g KCl çözünüyor. Bu sıcaklıkta 200 g suda en çok kaç g KCl çözünür?",
+   "options": [
+    "68",
+    "34",
+    "17",
+    "134"
+   ],
+   "explanation": "Su miktarı 2 katına çıkınca çözünebilen madde miktarı da 2 katına çıkar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.4",
+   "prompt": "50 g suda en çok 15 g X katısı çözünüyor. X’in bu sıcaklıktaki çözünürlüğü kaç g/100 g sudur?",
+   "options": [
+    "30",
+    "15",
+    "7,5",
+    "65"
+   ],
+   "explanation": "50 g suda 15 g çözünüyorsa 100 g suda 30 g çözünür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.4",
+   "prompt": "“Çözünürlük” tanımında aşağıdakilerden hangisi mutlaka belirtilmelidir?",
+   "options": [
+    "Sıcaklık",
+    "Kabın biçimi",
+    "Karıştırma süresi",
+    "Çözeltinin rengi"
+   ],
+   "explanation": "Çözünürlük, belirli sıcaklık ve basınçta belirli miktar çözücüde çözünebilen en fazla madde miktarıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.4",
+   "type": "tf",
+   "prompt": "Bir katı suda daha hızlı karıştırılırsa çözünürlüğü artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Karıştırmak çözünme hızını artırır. Çözünebilen en fazla madde miktarını değiştirmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.5",
+   "prompt": "Balıkların yazın sıcak ve durgun sularda zorlanmasının kimyasal nedeni nedir?",
+   "options": [
+    "Oksijenin çözünürlüğünün azalması",
+    "Oksijenin çözünürlüğünün artması",
+    "Suyun kütlesinin azalması",
+    "Suyun apolar hâle gelmesi"
+   ],
+   "explanation": "Gazların sudaki çözünürlüğü sıcaklık arttıkça azalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.5",
+   "prompt": "Gazozun yüksek basınçla şişelenmesinin nedeni nedir?",
+   "options": [
+    "CO₂’nin çözünürlüğünü artırmak",
+    "CO₂’nin çözünürlüğünü azaltmak",
+    "Şekerin çözünmesini önlemek",
+    "Suyun kaynamasını sağlamak"
+   ],
+   "explanation": "Basınç arttıkça gazların sıvılardaki çözünürlüğü artar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.5",
+   "prompt": "Bir katının çözünürlüğü 20 °C’ta 30 g, 60 °C’ta 80 g/100 g sudur. 60 °C’taki 100 g suyla hazırlanan doymuş çözelti 20 °C’a soğutulursa kaç g katı çöker?",
+   "options": [
+    "50",
+    "30",
+    "80",
+    "110"
+   ],
+   "explanation": "20 °C’ta en çok 30 g çözünür: 80 − 30 = 50 g çöker."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.5",
+   "type": "tf",
+   "prompt": "Basınç değişimi, katıların sudaki çözünürlüğünü önemli ölçüde etkilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Katı ve sıvılar çok az sıkışır. Basınç özellikle gazların çözünürlüğünde etkilidir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.6",
+   "prompt": "Belirli bir sıcaklıkta çözebileceğinden daha az çözünen içeren çözeltiye ne ad verilir?",
+   "options": [
+    "Doymamış çözelti",
+    "Doymuş çözelti",
+    "Aşırı doymuş çözelti",
+    "Süspansiyon"
+   ],
+   "explanation": "Doymamış çözeltiye eklenen katı, doygunluğa ulaşana kadar çözünür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.6",
+   "prompt": "Pirinç alaşımı (bakır-çinko) hangi tür çözeltidir?",
+   "options": [
+    "Katı-katı",
+    "Katı-sıvı",
+    "Gaz-katı",
+    "Sıvı-sıvı"
+   ],
+   "explanation": "Alaşımlar homojen karışımlardır ve katı çözeltilere örnektir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.6",
+   "prompt": "Aynı miktar suya sırasıyla 5 g, 10 g ve 20 g tuz ekleniyor ve hepsi çözünüyor. En derişik çözelti hangisidir?",
+   "options": [
+    "20 g tuz içeren",
+    "10 g tuz içeren",
+    "5 g tuz içeren",
+    "Üçü eşittir"
+   ],
+   "explanation": "Aynı miktar çözücüde çözünen madde arttıkça çözelti derişikleşir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.6",
+   "type": "tf",
+   "prompt": "Doymuş her çözelti aynı zamanda derişik bir çözeltidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Az çözünen maddelerin doymuş çözeltileri bile çok seyreltiktir. Örneğin doymuş AgCl çözeltisinde çok az çözünen vardır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.7",
+   "prompt": "2 M 500 mL NaOH çözeltisinde kaç mol NaOH vardır?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "0,25"
+   ],
+   "explanation": "n = M · V = 2 · 0,5 L = 1 mol."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.7",
+   "prompt": "20 g NaOH ile 1 L çözelti hazırlanıyor. Çözeltinin derişimi kaç M’dir? (NaOH: 40 g/mol)",
+   "options": [
+    "0,5",
+    "2",
+    "20",
+    "0,05"
+   ],
+   "explanation": "n = 20/40 = 0,5 mol. M = 0,5/1 = 0,5 M."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.7",
+   "prompt": "2 M 100 mL çözeltiye su eklenerek hacmi 400 mL yapılıyor. Yeni derişim kaç M’dir?",
+   "options": [
+    "0,5",
+    "8",
+    "1",
+    "0,4"
+   ],
+   "explanation": "Çözünen mol sayısı değişmez: 2 · 100 = M · 400 olduğundan M = 0,5."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.7",
+   "type": "tf",
+   "prompt": "Bir çözeltiye su eklenirse çözünen maddenin mol sayısı azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mol sayısı değişmez. Hacim arttığı için derişim azalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.8",
+   "prompt": "Eşit miktarda suya eşit mol sayısında şeker ve NaCl ekleniyor. Hangi çözelti daha yüksek sıcaklıkta kaynar?",
+   "options": [
+    "NaCl çözeltisi",
+    "Şeker çözeltisi",
+    "İkisi aynı sıcaklıkta",
+    "İkisi de saf sudan önce"
+   ],
+   "explanation": "1 mol NaCl suda 2 mol iyon oluşturur, şeker ise 1 mol molekül olarak kalır. Tanecik sayısı arttıkça kaynama noktası yükselir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.8",
+   "prompt": "Otomobil radyatörüne antifriz (etilen glikol) eklenmesinin amacı nedir?",
+   "options": [
+    "Donma noktasını düşürmek",
+    "Donma noktasını yükseltmek",
+    "Kaynama noktasını düşürmek",
+    "Suyun kütlesini azaltmak"
+   ],
+   "explanation": "Aynı zamanda kaynama noktası da yükselir. Böylece su kışın donmaz, yazın daha geç kaynar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.8",
+   "prompt": "Bir çözeltinin kaynama noktasındaki yükselme neye bağlıdır?",
+   "options": [
+    "Çözünen taneciklerin sayısına",
+    "Çözünen taneciklerin rengine",
+    "Çözeltinin konduğu kaba",
+    "Çözünenin kokusuna"
+   ],
+   "explanation": "Bu tür özelliklere koligatif özellik denir. Çözünenin türüne değil, tanecik derişimine bağlıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.8",
+   "type": "tf",
+   "prompt": "Deniz suyu, saf suya göre daha düşük sıcaklıkta donar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çözünmüş tuzlar donma noktasını düşürür. Deniz suyu yaklaşık −2 °C’ta donmaya başlar."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.1",
+   "prompt": "Aşağıdakilerden hangisi mikro ölçekli deneylerin bir özelliği değildir?",
+   "options": [
+    "Daha fazla atık oluşturması",
+    "Az madde kullanılması",
+    "Kaza riskinin azalması",
+    "Maliyetin düşmesi"
+   ],
+   "explanation": "Az madde kullanıldığı için atık, maliyet ve kaza riski azalır."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.1",
+   "prompt": "Bir deneyin 100 mL yerine 1 mL çözeltiyle yapılması kimyasal kullanımını kaçta birine indirir?",
+   "options": [
+    "Yüzde birine",
+    "Onda birine",
+    "Yarısına",
+    "Binde birine"
+   ],
+   "explanation": "1/100 = %1. Bütün okullar düşünüldüğünde atıktaki azalma çok büyük olur."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.1",
+   "prompt": "Ağır metal içeren deney atıkları için en doğru davranış hangisidir?",
+   "options": [
+    "Etiketli atık kabında toplamak",
+    "Lavaboya bol suyla dökmek",
+    "Okul bahçesine gömmek",
+    "Çöp kutusuna boşaltmak"
+   ],
+   "explanation": "Ağır metaller suya ve toprağa karışıp canlılarda birikir. Atıklar lisanslı kuruluşlara verilmelidir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.1",
+   "type": "tf",
+   "prompt": "Atığı baştan önlemek, oluşan atığı arıtmaktan daha iyi bir yaklaşımdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu, yeşil kimyanın temel ilkelerinden biridir. Mikro ölçekli deneyler bu ilkeye uygundur."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.2",
+   "prompt": "Sera etkisini artırıp küresel ısınmaya en çok katkı yapan insan kaynaklı gaz hangisidir?",
+   "options": [
+    "Karbondioksit",
+    "Azot",
+    "Oksijen",
+    "Argon"
+   ],
+   "explanation": "CO₂ özellikle fosil yakıtların yanmasıyla artar. Metan ve diazot monoksit de sera gazıdır."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.2",
+   "prompt": "Asit yağmurlarının göllere etkisi nedir?",
+   "options": [
+    "Suyun pH’ını düşürüp canlılara zarar vermesi",
+    "Suyun pH’ını yükseltip balıkları çoğaltması",
+    "Suyu saf hâle getirmesi",
+    "Suyun tuzunu tamamen yok etmesi"
+   ],
+   "explanation": "pH düştükçe su asitleşir. Balık yumurtaları ve birçok canlı bundan zarar görür."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.2",
+   "prompt": "Atmosferdeki CO₂ artışının okyanuslara doğrudan kimyasal etkisi nedir?",
+   "options": [
+    "Asitleşme",
+    "Tuzsuzlaşma",
+    "Bazikleşme",
+    "Donma"
+   ],
+   "explanation": "CO₂ suda çözününce karbonik asit oluşturur. Bu durum mercanlara ve kabuklu canlılara zarar verir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.2",
+   "type": "tf",
+   "prompt": "Doğal sera etkisi olmasaydı Dünya’nın ortalama sıcaklığı bugünkünden yüksek olurdu.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tam tersine Dünya çok daha soğuk olurdu. Sorun, sera etkisinin insan etkinlikleriyle güçlenmesidir."
   }
  ]
 }

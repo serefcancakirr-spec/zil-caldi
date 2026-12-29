@@ -106,3 +106,123 @@ T İyi tarım uygulamalarında ürünün tarladan sofraya izlenebilir olması am
 > Neodimyum gibi elementler güçlü mıknatıslarda kullanılır. Üretimin birkaç ülkede toplanması tedarik riskini artırır.
 F Bir ülkede zengin maden yatağı bulunması, o ülkenin gelişmesi için tek başına yeterlidir.
 > Madeni işleyecek teknoloji, sermaye ve iyi bir planlama da gerekir. Ham satılan maden daha az gelir getirir.
+# COĞ.11.5.4
+? Aşağıdakilerden hangisi yenilenemez enerji kaynağıdır?
+= Doğal gaz | Rüzgâr | Jeotermal | Biyokütle
+> Fosil yakıtların oluşması milyonlarca yıl sürer.
+? Türkiye’nin ilk nükleer güç santrali hangi ilde kurulmuştur?
+= Mersin | Sinop | Çanakkale | Zonguldak
+> Akkuyu Nükleer Güç Santrali Mersin’in Gülnar ilçesindedir.
+? Türkiye’de rüzgâr santrallerinin en yoğun olduğu bölgeler hangileridir?
+= Ege ve Marmara | Doğu ve Güneydoğu Anadolu | Yalnızca Doğu Karadeniz | Yalnızca İç Anadolu
+> Bu kıyılarda sürekli ve güçlü rüzgâr eser. İzmir, Balıkesir ve Çanakkale öne çıkar.
+F Türkiye’deki jeotermal kaynakların çoğu Doğu Karadeniz’dedir.
+> En çok Batı Anadolu’da, Büyük Menderes ve Gediz gibi grabenlerdeki faylar boyunca bulunur.
+# COĞ.11.5.5
+? Demir-çelik fabrikasının Karadeniz Ereğli’de kurulmasında en etkili olan etken nedir?
+= Kömüre ve limana yakınlık | Turizmin gelişmiş olması | İklimin kurak olması | Nüfusun az olması
+> Zonguldak havzasındaki taş kömürü yakındır. Demir cevheri ise deniz yoluyla kolayca getirilir.
+? Sanayinin yoğunlaştığı bir şehirde aşağıdakilerden hangisi beklenmez?
+= Tarım alanlarının genişlemesi | Hava kirliliğinin artması | Trafiğin yoğunlaşması | İş olanaklarının artması
+> Fabrikalar ve konutlar genellikle tarım alanlarının üzerine yayılır.
+? Organize sanayi bölgelerinin kurulma amaçlarından biri nedir?
+= Altyapıyı ve atık arıtmayı ortak yapmak | Fabrikaları konutların arasına dağıtmak | Üretimi tek bir fabrikayla sınırlamak | Tarım alanlarını sanayiye açmak
+> Tesislerin bir arada planlanması hem maliyeti hem çevreye zararı azaltır.
+T Eski sanayi bölgeleri kültür ve sanat alanı olarak yeniden kullanılabilir.
+> Buna kentsel dönüşüm ve endüstri mirasının korunması denir. İstanbul’daki santralistanbul bir örnektir.
+# COĞ.11.6.1
+? Aşağıdakilerden hangisi “gezegen sınırları”ndan biridir?
+= Biyoçeşitlilik kaybı | Dağların yükselmesi | Gelgit olayları | Yer’in dönmesi
+> İklim değişikliği, tatlı su kullanımı, azot-fosfor döngüsü ve ozon incelmesi de bu sınırlar arasındadır.
+? Tarımda aşırı azotlu gübre kullanımı en çok hangi gezegen sınırını zorlar?
+= Biyojeokimyasal akışlar | Ozon tabakası | Atmosferdeki parçacıklar | Okyanus akıntıları
+> Fazla azot ve fosfor su kaynaklarına karışır, algleri çoğaltır ve oksijeni azaltır.
+? Limit Aşım Günü neyi gösterir?
+= O yılın kaynağının tükendiği günü | Yılın en sıcak gününü | Nüfusun iki katına çıktığı günü | Buzulların tamamen eridiği günü
+> Doğanın bir yılda yenileyebildiği kaynak o gün tükenmiş sayılır. Günün her yıl daha erkene gelmesi tüketimin arttığını gösterir.
+F Bir gezegen sınırının aşılması yalnızca aşıldığı ülkeyi etkiler.
+> Dünya sistemi bir bütündür. İklim ve biyoçeşitlilikteki bozulma bütün gezegeni etkiler.
+# COĞ.11.6.2
+? Aşağıdakilerden hangisi iklim değişikliğini “azaltma” stratejisidir?
+= Fosil yakıt yerine güneş enerjisi kullanmak | Kıyıya yükselen denize karşı set yapmak | Kuraklığa dayanıklı ürün ekmek | Sıcak hava uyarı sistemi kurmak
+> Azaltma sera gazı salımını düşürür. Öbürleri değişen iklime uyum çalışmalarıdır.
+? Küresel ısınmayı 1,5-2 °C ile sınırlamayı hedefleyen uluslararası anlaşma hangisidir?
+= Paris Anlaşması | Montrö Sözleşmesi | Ramsar Sözleşmesi | Lozan Antlaşması
+> 2015’te kabul edilmiştir. Ramsar Sözleşmesi ise sulak alanların korunmasıyla ilgilidir.
+? “Net sıfır emisyon” hedefi ne demektir?
+= Salınan sera gazı kadarının geri tutulması | Hiçbir ülkede enerji kullanılmaması | Yalnızca kömürle üretim yapılması | Ormanların tamamının kesilmesi
+> Önce salım azaltılır, kalan kısım ormanlar ve teknolojiyle dengelenir.
+T Şehirlerde yeşil alanların artırılması sıcak hava dalgalarının etkisini azaltır.
+> Ağaçlar gölge ve terlemeyle serinlik sağlar. Böylece kentsel ısı adası etkisi zayıflar.
+# COĞ.11.6.3
+? Türkiye’de su en çok hangi alanda kullanılır?
+= Tarım (sulama) | Evler | Sanayi | Turizm
+> Suyun yaklaşık dörtte üçü sulamada kullanılır. Bu yüzden damla sulama büyük tasarruf sağlar.
+? Konya Ovası’nda obrukların artmasında insan etkisi nedir?
+= Yer altı suyunun aşırı çekilmesi | Nadasın azaltılması | Ormanların genişletilmesi | Yağışların çoğaltılması
+> Yer altı suyu çekilince karstik boşlukların üstü desteksiz kalıp çöker.
+? Yağmur hasadı ne demektir?
+= Yağmur suyunu toplayıp kullanmak | Yağmurlu havada ürün toplamak | Bulutları başka yere taşımak | Yağmur suyunu denize akıtmak
+> Çatılardan toplanan su bahçe sulama ve temizlikte kullanılabilir.
+F Evlerde kullanılan gri suyun yeniden kullanılması mümkün değildir.
+> Lavabo ve duştan gelen gri su arıtılıp tuvalet rezervuarında ve bahçe sulamada kullanılabilir.
+# COĞ.11.7.1
+? Türkiye’nin yurt dışında ortak tarihî mirası onaran ve kalkınma yardımı yapan kurumu hangisidir?
+= TİKA | TÜİK | TÜBİTAK | TEMA
+> Türk İş Birliği ve Koordinasyon Ajansı birçok ülkede projeler yürütür.
+? Balkanlardaki Osmanlı köprüleri, camileri ve ortak yemekler neyi gösterir?
+= Türkiye ile tarihî ve kültürel bağları | Bölgenin iklim benzerliğini | Bölgede hiç göç yaşanmadığını | Yalnızca ticaretin geliştiğini
+> Bosna Hersek, Kosova ve Kuzey Makedonya ile güçlü bağlar bugün de sürmektedir.
+? Türk dizilerinin Balkanlarda ve Orta Asya’da izlenmesinin Türkiye’ye etkisi nedir?
+= Kültürel etkileşimi ve turizmi artırması | Ülkenin yüz ölçümünü büyütmesi | Ülkenin iklimini değiştirmesi | Ülkenin nüfusunu azaltması
+> Diziler dile, mekânlara ve ürünlere ilgiyi artırır.
+T Yunus Emre Enstitüsü, yurt dışında Türkçe öğreten ve Türk kültürünü tanıtan bir kurumdur.
+> Pek çok ülkede kültür merkezleri vardır. Dil öğretimi kültürel bağları güçlendirir.
+# COĞ.11.7.2
+? Brezilya’nın dünyada kahve üretiminde öne çıkmasının başlıca coğrafi nedeni nedir?
+= Sıcak, nemli ve geniş arazileri | Uzun ve soğuk kışları | Çöllerinin geniş yer kaplaması | Tarım alanının çok az olması
+> Ülke soya fasulyesi, şeker kamışı ve portakal üretiminde de öndedir.
+? Çin ve Hindistan’ın güneyinde pirinç tarımının yaygın olmasını sağlayan iklim hangisidir?
+= Muson | Akdeniz | Çöl | Tundra
+> Yazın bol yağış ve yüksek sıcaklık, su isteyen çeltik için uygundur.
+? Yeni Zelanda’da hayvancılığın gelişmesinin en önemli nedeni nedir?
+= Yıl boyu yağışla yeşil kalan çayırlar | Geniş kum çöllerinin bulunması | Nüfusun çok kalabalık olması | Tarım dışı kaynağın olmaması
+> Ilıman okyanusal iklim çayırları besler. Ülke süt ürünleri ve kuzu eti ihraç eder.
+F Bir ülkenin yüz ölçümü ne kadar büyükse tarımsal verimi de o kadar yüksektir.
+> Verim; iklim, toprak, sulama, tohum ve teknolojiye bağlıdır. Hollanda küçük ama verimi yüksek bir ülkedir.
+# COĞ.11.7.3
+? Sanayi Devrimi ilk olarak hangi ülkede başlamıştır?
+= İngiltere | Almanya | Japonya | Rusya
+> Kömür ve demir yatakları, sermaye birikimi ve sömürgelerden gelen ham madde etkili olmuştur.
+? Ham maddesi az olan Japonya’nın sanayileşmesinde en etkili olan etken nedir?
+= Nitelikli iş gücü ve teknoloji | Zengin petrol ve kömür yatakları | Geniş ovaları | Kara sınırlarının uzunluğu
+> Japonya ham maddeyi dışarıdan alır, yüksek teknolojili ürün satar.
+? Almanya’nın Ruhr Bölgesi’nin sanayileşmesinde ilk etkili olan kaynak hangisidir?
+= Taş kömürü | Petrol | Bor | Altın
+> Ren Nehri’nin sağladığı ulaşım da ağır sanayinin gelişmesini kolaylaştırmıştır.
+T Çin’in kıyı şehirlerinde kurulan özel ekonomik bölgeler, yabancı yatırımı çekerek sanayileşmeyi hızlandırmıştır.
+> 1980’lerden sonra Şenzen gibi kentler limana yakınlık ve bol iş gücüyle hızla büyümüştür.
+# COĞ.11.7.4
+? Bir ülkenin maden ihracatında bakırın payı %50, altının %20, öbür madenlerin %30 ise bu dağılım en iyi hangi grafikle gösterilir?
+= Daire grafiği | Çizgi grafiği | İklim grafiği | Nüfus piramidi
+> Bir bütünün parçaları gösterilmektedir ve toplam %100’dür.
+? Dünyanın en çok bakır üreten ülkesi hangisidir?
+= Şili | Türkiye | Norveç | Mısır
+> Atacama Çölü’ndeki Escondida, dünyanın en büyük bakır madenlerindendir.
+? Grafikte bir madenin üretimi 2018’de 40, 2023’te 60 milyon tondur. Üretim yüzde kaç artmıştır?
+= 50 | 20 | 33 | 60
+> Artış 20 milyon tondur: 20/40 = %50.
+F Bir ülkede madenin bulunması, o madenin mutlaka işletileceği anlamına gelir.
+> Rezerv miktarı, cevherin niteliği, ulaşım, maliyet ve çevresel etkiler işletmeyi belirler.
+# COĞ.11.7.5
+? Fransa elektriğinin büyük bölümünü hangi kaynaktan elde eder?
+= Nükleer enerji | Jeotermal enerji | Kömür | Petrol
+> Ülke, 1970’lerdeki petrol krizinden sonra nükleer santrallere yönelmiştir.
+? İzlanda’da evlerin ısıtılmasında jeotermal enerjinin yaygın olmasının nedeni nedir?
+= Levha sınırında volkanik bir ada olması | Çok geniş taş kömürü yataklarının olması | Güneşlenme süresinin çok uzun olması | Nüfusunun çok kalabalık olması
+> Atlas Okyanusu Ortası Sırtı üzerinde olduğundan yer altı sıcak suları yüzeye yakındır.
+? Danimarka’nın rüzgâr enerjisinde öne çıkmasını sağlayan coğrafi özellik hangisidir?
+= Sürekli rüzgâr alan alçak kıyıları | Rüzgârı kesen yüksek ve sıralı dağları | Yağış almayan çölleri | Gür akan büyük nehirleri
+> Ülke, denizde kurulan (offshore) rüzgâr türbinlerinin de öncüsüdür.
+T Enerji kaynakları kısıtlı olan ülkeler, enerjide dışa bağımlı hâle gelebilir.
+> Bu bağımlılığı azaltmak için kaynak çeşitlendirme, tasarruf ve yenilenebilir enerji önemlidir.

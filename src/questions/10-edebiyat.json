@@ -494,6 +494,246 @@
    ],
    "correct": 0,
    "explanation": "Son beyte makta denir. Fuzuli ve Baki gibi şairler mahlaslarını bu beyitte kullanmıştır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "Oğuz Kağan Destanı hangi Türk topluluğuna ait destanlar arasında sayılır?",
+   "options": [
+    "Hunlar",
+    "Göktürkler",
+    "Kırgızlar",
+    "Uygurlar"
+   ],
+   "explanation": "Ergenekon ve Bozkurt Göktürklere, Manas Kırgızlara, Türeyiş ve Göç destanları Uygurlara aittir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "Mesnevinin uyak düzeni nasıldır?",
+   "options": [
+    "Her beyit kendi arasında uyaklıdır: aa / bb / cc",
+    "Bütün beyitler birinciyle uyaklıdır: aa / ba / ca",
+    "Dörtlükler çapraz uyaklıdır: abab / cdcd",
+    "Dizeler arasında hiç uyak bulunmaz"
+   ],
+   "explanation": "Beyitlerin ayrı ayrı uyaklanması, uzun olayların anlatılmasını kolaylaştırır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "Halk hikâyelerinin anlatımıyla ilgili hangisi doğrudur?",
+   "options": [
+    "Nazım ve nesir iç içedir.",
+    "Yalnızca aruzla yazılmıştır.",
+    "Yalnızca beyitlerden oluşur.",
+    "Tamamen belgelere dayanır."
+   ],
+   "explanation": "Olaylar düzyazıyla, duygular ise türkü ve koşma gibi şiirlerle anlatılır. Kerem ile Aslı buna örnektir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "Aşağıdakilerden hangisi yapma (yapay) destandır?",
+   "options": [
+    "Üç Şehitler Destanı",
+    "Manas Destanı",
+    "Ergenekon Destanı",
+    "Oğuz Kağan Destanı"
+   ],
+   "explanation": "Fazıl Hüsnü Dağlarca’nın eseridir. Yapma destanların yazarı bellidir, doğal destanlar ise anonimdir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "Türk edebiyatında mesnevi biçimiyle yazılan Leylâ vü Mecnûn’un en ünlü örneklerinden birinin şairi kimdir?",
+   "options": [
+    "Fuzuli",
+    "Karacaoğlan",
+    "Yunus Emre",
+    "Köroğlu"
+   ],
+   "explanation": "Fuzuli bu mesneviyi 16. yüzyılda yazmıştır. Karacaoğlan ve Köroğlu halk şiirinin temsilcileridir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Tembel ağustos böceği bütün yaz şarkı söyledi, kışın aç kaldı.” diye özetlenen fablın ana düşüncesi hangisidir?",
+   "options": [
+    "Zamanında çalışan ileride rahat eder.",
+    "Şarkı söylemek her zaman zararlıdır.",
+    "Kış, yazdan daha güzel bir mevsimdir.",
+    "Böcekler birbirine yardım etmez."
+   ],
+   "explanation": "Fabllar, sonunda bir ders verir. Burada geleceği düşünüp hazırlanmanın önemi anlatılır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "Türk edebiyatında fabl özelliği taşıyan “Harnâme” adlı mesnevinin şairi kimdir?",
+   "options": [
+    "Şeyhî",
+    "Nedim",
+    "Nef’î",
+    "Bâkî"
+   ],
+   "explanation": "Harnâme, öküzlere özenen bir eşeğin hikâyesiyle toplumdaki haksızlıkları eleştiren bir hiciv eseridir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Destanlarda kahramanlar olağanüstü özellikler taşır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Oğuz Kağan’ın kırk günde büyümesi buna örnektir. Destanlar milletin ortak hafızasını yansıtır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Mesnevide yalnızca aşk konusu işlenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Dinî, ahlaki, tarihî ve mizahi konularda da mesneviler yazılmıştır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Fabllarda yalnızca insan kahramanlar bulunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Fabllarda çoğunlukla hayvanlar, bitkiler ya da cansız varlıklar konuşturulur (kişileştirme ve intak)."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "Dede Korkut Hikâyeleri hangi iki tür arasında geçiş özelliği gösterir?",
+   "options": [
+    "Destan ve halk hikâyesi",
+    "Masal ve fabl",
+    "Roman ve tiyatro",
+    "Gazel ve kaside"
+   ],
+   "explanation": "Olağanüstü olaylar destanı, aşk ve aile gibi konular ile nazım-nesir karışık anlatım halk hikâyesini hatırlatır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "“Boğaç Han” hikâyesinde Dirse Han’ın oğlu bu adı nasıl kazanır?",
+   "options": [
+    "Bir boğayı yenerek",
+    "Bir kaleyi tek başına alarak",
+    "Uzun bir yolculuktan dönerek",
+    "Babasının tahtına geçerek"
+   ],
+   "explanation": "Oğuz geleneğinde genç, bir yiğitlik gösterince ad alır. Adı Dede Korkut koyar."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "Servetifünun Dönemi’nin önemli romanı “Aşk-ı Memnu”nun yazarı kimdir?",
+   "options": [
+    "Halit Ziya Uşaklıgil",
+    "Ahmet Mithat Efendi",
+    "Ömer Seyfettin",
+    "Namık Kemal"
+   ],
+   "explanation": "Halit Ziya, Batılı anlamda başarılı ilk romanların yazarı kabul edilir. Mai ve Siyah da onun eseridir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "“Sanat şahsi ve muhteremdir.” ilkesini benimseyen topluluk hangisidir?",
+   "options": [
+    "Fecriati",
+    "Tanzimat birinci dönem",
+    "Millî Edebiyat",
+    "Beş Hececiler"
+   ],
+   "explanation": "Topluluğun en tanınmış şairi Ahmet Haşim’dir. Tanzimat’ın ilk kuşağı ise toplum için sanat anlayışını savunur."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "Tanzimat Dönemi sanatçısı Şinasi’nin Türk edebiyatına kazandırdığı yeniliklerden biri nedir?",
+   "options": [
+    "İlk yerli tiyatro eserini yazmak",
+    "İlk köy romanını yazmak",
+    "İlk destan derlemesini yapmak",
+    "Hece ölçüsünü ilk kez kullanmak"
+   ],
+   "explanation": "Şinasi, Şair Evlenmesi’ni yazmış, Agâh Efendi’yle birlikte ilk özel gazete Tercüman-ı Ahval’i de çıkarmıştır. İlk köy romanı Karabibik ise Nabizade Nazım’ındır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "Ömer Seyfettin’in “Kaşağı” hikâyesinde asıl vurgulanan duygu hangisidir?",
+   "options": [
+    "Yalan ve iftiranın yol açtığı pişmanlık",
+    "Yeni bir şehre taşınmanın sevinci",
+    "Savaşta kazanılan zaferin gururu",
+    "Uzun bir hastalıktan kurtulmanın mutluluğu"
+   ],
+   "explanation": "Anlatıcı kırdığı kaşağının suçunu kardeşi Hasan’a atar. Gerçeği söyleyemeden kardeşini kaybeder."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "Dinlenen bir hikâye şiire dönüştürülürken aşağıdakilerden hangisi korunmalıdır?",
+   "options": [
+    "Hikâyenin ana duygusu ve iletisi",
+    "Hikâyedeki cümle sayısı",
+    "Hikâyenin paragraf düzeni",
+    "Hikâyedeki bütün diyaloglar"
+   ],
+   "explanation": "Biçim değişir: dize, ahenk ve imge kullanılır. Metnin özündeki duygu ve ileti ise korunur."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Dede Korkut Hikâyeleri sözlü gelenekte doğmuş, sonradan yazıya geçirilmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bilinen iki önemli yazması Dresden ve Vatikan’dadır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Millî Edebiyat Dönemi yazarları eserlerinde ağır ve süslü bir Osmanlı Türkçesi kullanmayı savunmuştur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Yeni Lisan” anlayışıyla sade İstanbul Türkçesini savunmuşlardır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Servetifünun sanatçıları “sanat için sanat” anlayışına yakındır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dönemin siyasi baskısı da etkili olmuş, sanatçılar daha çok bireysel konulara yönelmiştir."
   }
  ]
 }

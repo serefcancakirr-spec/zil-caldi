@@ -94,3 +94,87 @@ F Bir zemin, yalnızca eş düzgün beşgenlerle boşluksuz ve üst üste gelmed
 > sin x’in değerleri −1 ile 1 arasındadır. 2 eklenince değerler 1 ile 3 arasında olur.
 T tan x fonksiyonunun esas periyodu π’dir.
 > Tanjant değerleri her π radyanda bir tekrar eder. Sinüs ve kosinüsün periyodu ise 2π’dir.
+# MAT.11.3.2
+? cos x = 0 denkleminin [0, 2π) aralığındaki çözümleri hangisidir?
+= π/2 ve 3π/2 | 0 ve π | π/4 ve 3π/4 | yalnız π
+> Birim çemberde apsisin 0 olduğu noktalar y ekseni üzerindedir.
+? tan x = 1 denkleminin [0, 2π) aralığında kaç çözümü vardır?
+= 2 | 1 | 4 | 0
+> Tanjantın periyodu π’dir: x = π/4 ve x = 5π/4.
+? Bir dönme dolapta yükseklik h(t) = 20 − 18cos(πt/6) (m, t dakika) ile veriliyor. Kabin en yüksek noktaya ilk kez kaçıncı dakikada ulaşır?
+= 6 | 12 | 3 | 18
+> En büyük değer için cos(πt/6) = −1 olmalıdır: πt/6 = π ve t = 6. Yükseklik 38 m olur.
+F sin x = 2 denkleminin gerçek sayılarda sonsuz çözümü vardır.
+> Sinüs yalnızca −1 ile 1 arasında değer alır. Denklemin gerçek çözümü yoktur.
+# MAT.11.3.3
+? f(x) = (1/3)ˣ fonksiyonu için hangisi doğrudur?
+= Azalandır. | Artandır. | Sabittir. | Periyodiktir.
+> Taban 0 ile 1 arasındaysa üstel fonksiyon azalandır, 1’den büyükse artandır.
+? f(x) = 5ˣ fonksiyonunun grafiği y eksenini hangi noktada keser?
+= (0, 1) | (0, 5) | (1, 0) | (0, 0)
+> 5⁰ = 1’dir. Bütün aˣ biçimindeki fonksiyonlar (0, 1) noktasından geçer.
+? 80 mg ilaç vücutta her 4 saatte yarıya iniyor. 12 saat sonra vücutta kaç mg ilaç kalır?
+= 10 | 20 | 40 | 5
+> 12 saatte 3 kez yarılanır: 80 → 40 → 20 → 10.
+T f(x) = 2ˣ fonksiyonunun değeri hiçbir x için 0 ya da negatif olmaz.
+> x küçüldükçe değer 0’a yaklaşır ama 0’a ulaşmaz. Görüntü kümesi (0, ∞)’dur.
+# MAT.11.3.4
+? f(x) = 3ˣ fonksiyonunun tersi hangisidir?
+= f⁻¹(x) = log₃x | f⁻¹(x) = logₓ3 | f⁻¹(x) = 3/x | f⁻¹(x) = x³
+> y = 3ˣ ise x = log₃y’dir.
+? log₂32 kaçtır?
+= 5 | 16 | 6 | 64
+> 2⁵ = 32 olduğundan log₂32 = 5’tir.
+? log₅x = 2 ise x kaçtır?
+= 25 | 10 | 32 | 7
+> Logaritmanın tanımına göre x = 5² = 25.
+F Üstel fonksiyon ile ters fonksiyonu olan logaritmanın grafikleri x eksenine göre simetriktir.
+> Bir fonksiyonla tersinin grafikleri y = x doğrusuna göre simetriktir.
+# MAT.11.3.5
+? f(x) = log(5 − x) fonksiyonunun tanım kümesi hangisidir?
+= (−∞, 5) | (5, ∞) | (0, ∞) | (−∞, 5]
+> Logaritmanın içi pozitif olmalıdır: 5 − x > 0, yani x < 5.
+? log₆4 + log₆9 işleminin sonucu kaçtır?
+= 2 | log₆13 | 36 | 6
+> Toplam, çarpımın logaritmasıdır: log₆36 = 2.
+? log 2 = a ise log 8 neye eşittir?
+= 3a | a³ | a + 3 | 8a
+> log 8 = log 2³ = 3 · log 2 = 3a.
+F f(x) = log₂x fonksiyonu x = 0 için 1 değerini alır.
+> Logaritma yalnızca pozitif sayılarda tanımlıdır. x = 1 için değeri 0’dır.
+# MAT.11.3.6
+? 2ˣ⁺¹ = 16 denkleminin çözümü kaçtır?
+= 3 | 4 | 7 | 5
+> 16 = 2⁴ olduğundan x + 1 = 4 ve x = 3.
+? pH = −log[H⁺] formülüne göre [H⁺] = 10⁻⁵ M olan bir sıvının pH’ı kaçtır?
+= 5 | −5 | 9 | 50
+> −log 10⁻⁵ = −(−5) = 5.
+? log₂(x − 1) < 3 eşitsizliğinin çözüm kümesi hangisidir?
+= (1, 9) | (−∞, 9) | (1, 7) | (9, ∞)
+> x − 1 < 8’den x < 9 bulunur. Ayrıca x − 1 > 0 olmalıdır.
+T Deprem büyüklüğü logaritmik ölçektedir: büyüklük 1 artınca ölçülen dalga genliği 10 katına çıkar.
+> Ölçek 10 tabanındaki logaritmaya dayanır. Bu yüzden 7 büyüklüğündeki depremin genliği 5 büyüklüğündekinin 100 katıdır.
+# MAT.11.3.7
+? f(x) = x² ve g(x) = x − 4 ise (f ∘ g)(1) kaçtır?
+= 9 | −3 | 5 | −9
+> Önce g(1) = −3 bulunur, sonra f(−3) = 9.
+? f(x) = 2x + 1 ve (g ∘ f)(x) = 6x + 3 ise g(x) hangisidir?
+= 3x | 3x + 3 | 4x + 2 | 3x + 1
+> 6x + 3 = 3(2x + 1) = 3 · f(x) olduğundan g(x) = 3x.
+? f bire bir ve örten bir fonksiyon ise (f ∘ f⁻¹)(7) kaçtır?
+= 7 | 1 | 0 | 49
+> Bir fonksiyonla tersinin bileşkesi birim fonksiyondur ve sayıyı değiştirmez.
+F (f ∘ g)(x) bulunurken önce f, sonra g uygulanır.
+> (f ∘ g)(x) = f(g(x)) olduğundan önce içteki g uygulanır.
+# MAT.11.3.8
+? f(x) = 4x − 1 ve g(x) = x + 2 ise (f · g)(1) kaçtır?
+= 9 | 6 | 3 | 12
+> f(1) = 3 ve g(1) = 3 olduğundan çarpım 9’dur.
+? f(x) = x + 5 ve g(x) = x − 3 ise (f/g)(x) fonksiyonunun tanım kümesi hangisidir?
+= ℝ − {3} | ℝ − {−5} | ℝ | ℝ − {3, −5}
+> Payda 0 olamaz: g(x) = 0 için x = 3.
+? Tanım kümesi {1, 2, 3} olan f ile tanım kümesi {2, 3, 4} olan g’nin toplamının tanım kümesi hangisidir?
+= {2, 3} | {1, 2, 3, 4} | {1, 4} | {3, 5, 7}
+> f + g yalnızca iki fonksiyonun da tanımlı olduğu elemanlarda tanımlıdır.
+T (f − g)(x) fonksiyonunun sıfır olduğu yerler, f ile g’nin grafiklerinin kesiştiği noktaların apsisleridir.
+> f(x) − g(x) = 0 olması f(x) = g(x) olması demektir.

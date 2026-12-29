@@ -118,3 +118,147 @@ F Direnci sabit bir iletkenin uçları arasındaki potansiyel fark 2 katına ç�
 > Tuz suda Na⁺ ve Cl⁻ iyonlarına ayrılır. Akımı bu iyonların hareketi oluşturur.
 T Elektrik akımının yönü, metal telde elektronların hareket yönünün tersi kabul edilir.
 > Akım yönü, pozitif yüklerin hareket edeceği yön olarak tanımlanır: üretecin + kutbundan − kutbuna.
+# FİZ.10.3.3
+? Bir iletkenin uçlarına 6 V uygulanınca 2 A akım geçiyor. Aynı iletkene 15 V uygulanırsa kaç amper akım geçer?
+= 5 | 2,5 | 7,5 | 45
+> Direnç 6/2 = 3 Ω’dur. I = 15/3 = 5 A.
+? Sabit sıcaklıktaki bir direncin potansiyel fark-akım (V-I) grafiğinde eğim neyi verir?
+= Direnci | Gücü | Yükü | Enerjiyi
+> Düşey eksende V, yatay eksende I varsa eğim V/I = R olur.
+? Aynı maddeden yapılmış, kalınlıkları eşit iki telden biri öbürünün 2 katı uzunluktadır. Uzun telin direnci için hangisi doğrudur?
+= Kısa telin 2 katıdır | Kısa telin yarısıdır | Kısa telinkine eşittir | Kısa telin 4 katıdır
+> Telin direnci boyuyla doğru, kesit alanıyla ters orantılıdır.
+T Direnci küçük olan bir iletkenden, aynı potansiyel fark altında daha büyük akım geçer.
+> I = V/R olduğundan akım dirençle ters orantılıdır.
+# FİZ.10.3.4
+? 3 Ω ve 6 Ω’luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç ohm’dur?
+= 2 | 9 | 4,5 | 18
+> 1/R = 1/3 + 1/6 = 1/2 olduğundan R = 2 Ω. 9 Ω, seri bağlandıklarındaki değerdir.
+? 4 Ω ve 8 Ω’luk iki direnç seri bağlanıp 24 V’luk üretece takılıyor. Devreden kaç amper akım geçer?
+= 2 | 3 | 6 | 9
+> Eşdeğer direnç 4 + 8 = 12 Ω’dur. I = 24/12 = 2 A.
+? Seri bağlı iki dirençte aşağıdakilerden hangisi her zaman aynıdır?
+= Üzerlerinden geçen akım | Uçları arasındaki potansiyel fark | Harcadıkları güç | Yaydıkları ısı
+> Seri devrede akımın izleyeceği tek yol vardır. Paralel bağlı dirençlerde ise potansiyel farklar eşittir.
+F Bir devreye paralel yeni bir direnç eklenirse eşdeğer direnç artar.
+> Akım için yeni bir yol açıldığından eşdeğer direnç azalır. Üreteçten çekilen akım ise artar.
+# FİZ.10.3.5
+? 1,5 V’luk özdeş üç pil paralel bağlanırsa devreye kaç volt potansiyel fark sağlar?
+= 1,5 | 4,5 | 0,5 | 3
+> Özdeş pillerin paralel bağlanması gerilimi artırmaz ama pillerin daha uzun süre dayanmasını sağlar.
+? 9 V ve 1,5 V’luk iki pil birbirine ters yönde seri bağlanıyor. Toplam potansiyel fark kaç volttur?
+= 7,5 | 10,5 | 13,5 | 6
+> Ters bağlı pillerin gerilimleri çıkarılır: 9 − 1,5 = 7,5 V.
+? 6 V gerekli olan bir oyuncağa 1,5 V’luk pillerden en az kaç tane, nasıl takılmalıdır?
+= 4 tane, seri | 4 tane, paralel | 6 tane, seri | 2 tane, seri
+> Seri bağlı pillerin gerilimleri toplanır: 4 · 1,5 = 6 V.
+T Özdeş pillerin paralel bağlanması, her bir pilden çekilen akımı azaltır.
+> Devre akımı piller arasında paylaşılır. Bu yüzden piller daha uzun süre kullanılabilir.
+# FİZ.10.3.6
+? Evde birine elektrik çarptığını gören kişinin ilk yapması gereken nedir?
+= Ana şalterden elektriği kesmek | Kişiyi kolundan tutup çekmek | Kişinin üzerine su dökmek | Kişiye su içirmek
+> Akım kesilmeden kişiye dokunmak yardım edeni de çarpar. Ardından 112 aranır.
+? Evdeki sigortanın görevi nedir?
+= Akım aşırı artınca devreyi kesmek | Gerilimi iki katına çıkarmak | Elektrik faturasını azaltmak | Doğru akımı değişken akıma çevirmek
+> Kısa devre ya da aşırı yüklenmede artan akım kabloları ısıtır ve yangın çıkarabilir.
+? Çoklu bir prize aynı anda ısıtıcı, ütü ve fırın takılması neden tehlikelidir?
+= Kablodan geçen toplam akım çok artar. | Prizin gerilimi sıfıra düşer. | Cihazlar birbirini mıknatıslar. | Kablodaki direnç yok olur.
+> Cihazlar paralel bağlıdır ve akımları toplanır. Kablo aşırı ısınıp yangın çıkarabilir.
+F Yalıtımı bozulmuş bir kablo, fişe takılıyken bantlanabilir.
+> Önce fiş çekilmeli ya da sigorta kapatılmalıdır. Hasarlı kablo yenisiyle değiştirilmelidir.
+# FİZ.10.3.7
+? Topraklı bir fişi topraksız prizden ayıran özellik nedir?
+= Üçüncü bir iletken bağlantısının olması | Daha renkli bir gövdesinin olması | Yalnızca pille çalışması | Gerilimi yarıya indirmesi
+> Üçüncü iletken, cihazın metal gövdesini toprağa bağlar.
+? Yıldırımın binaya zarar vermesini önleyen paratoner nasıl çalışır?
+= Yükleri iletken yolla toprağa aktarır. | Bulutları binadan uzaklaştırır. | Yıldırımı yalıtkan ucuyla geri iter. | Yıldırımı şehir elektriğine çevirir.
+> Sivri uçlu metal çubuk, kalın bir iletkenle toprağa bağlıdır. Yük binaya zarar vermeden toprağa geçer.
+? Akaryakıt tankerlerinin arkasından yere değen zincir sarkıtılmasının amacı nedir?
+= Biriken elektrik yükünü toprağa aktarmak | Tankerin hızını düşürmek | Tankerin ağırlığını azaltmak | Yolun ıslak olup olmadığını ölçmek
+> Sürtünmeyle biriken yükler kıvılcım çıkarıp yakıtı tutuşturabilir. Zincir topraklama sağlar.
+T Dünya çok büyük olduğu için topraklamayla kendisine gelen yükleri kolayca alabilir.
+> Aktarılan yük Dünya’nın yük dengesini fark edilir biçimde değiştirmez.
+# FİZ.10.4.1
+? Frekansı 4 Hz olan bir titreşimin periyodu kaç saniyedir?
+= 0,25 | 4 | 0,4 | 2
+> T = 1/f = 1/4 = 0,25 s.
+? Aşağıdakilerden hangisi periyodik bir harekettir?
+= Duvar saatindeki sarkacın salınımı | Yokuş aşağı kayan kızağın hareketi | Yere düşen bir elmanın hareketi | Durağa yanaşan otobüsün yavaşlaması
+> Periyodik hareket eşit zaman aralıklarında kendini tekrar eder.
+? Bir kalp dakikada 90 kez atıyor. Kalp atışının frekansı kaç Hz’dir?
+= 1,5 | 90 | 0,67 | 15
+> Frekans saniyedeki tekrar sayısıdır: 90/60 = 1,5 Hz. 0,67 saniye ise periyottur.
+F Bir salıncağın frekansı artarsa periyodu da artar.
+> Periyot ve frekans birbirinin tersidir: f = 1/T. Frekans artarsa periyot azalır.
+# FİZ.10.4.2
+? Ardışık iki dalga tepesi arasındaki uzaklığa ne ad verilir?
+= Dalga boyu | Genlik | Frekans | Periyot
+> Dalga boyu λ ile gösterilir. Genlik, denge konumundan olan en büyük uzaklıktır.
+? Bir su dalgasının en yüksek noktası ile en alçak noktası arasındaki düşey uzaklık 8 cm’dir. Dalganın genliği kaç cm’dir?
+= 4 | 8 | 16 | 2
+> Genlik denge konumundan ölçülür: tepe ile çukur arasındaki düşey uzaklığın yarısıdır.
+? 340 m/s süratle yayılan bir sesin frekansı 170 Hz’dir. Dalga boyu kaç metredir?
+= 2 | 0,5 | 170 | 510
+> λ = v/f = 340/170 = 2 m.
+T Bir dalga ilerlerken enerji taşır ama ortamın maddesini kendisiyle birlikte sürüklemez.
+> Sudaki şamandıra dalga geçerken aşağı yukarı hareket eder, dalgayla birlikte kıyıya gitmez.
+# FİZ.10.4.3
+? Aşağıdaki dalgalardan hangisi boşlukta yayılabilir?
+= Radyo dalgası | Ses dalgası | Su dalgası | Deprem dalgası
+> Radyo dalgası elektromanyetik bir dalgadır. Mekanik dalgalar yayılmak için ortama ihtiyaç duyar.
+? Gergin bir ip yukarı aşağı sallanınca oluşan dalga hangi türdendir?
+= Enine dalga | Boyuna dalga | Elektromanyetik dalga | Durgun ses dalgası
+> Tanecikler dalganın yayılma doğrultusuna dik titreşir.
+? Elektromanyetik dalgalardan hangisi röntgen filmi çekiminde kullanılır?
+= X ışınları | Mikrodalgalar | Kızılötesi ışınlar | Radyo dalgaları
+> X ışınları yumuşak dokudan geçer, kemikte daha çok soğurulur.
+F Ses dalgaları boşlukta ışıktan daha hızlı yayılır.
+> Ses mekanik bir dalgadır ve boşlukta hiç yayılmaz.
+# FİZ.10.4.4
+? Aynı ip daha çok gerilirse üzerindeki dalganın sürati nasıl değişir?
+= Artar | Azalır | Değişmez | Sıfır olur
+> Yayda ve ipte dalga sürati gerilme kuvveti arttıkça artar.
+? Eşit gerilmiş ince ve kalın iki ipten hangisinde dalga daha hızlı yayılır?
+= İnce ipte | Kalın ipte | İkisinde aynı | Genliği büyük olanda
+> Birim uzunluğunun kütlesi küçük olan ipte dalga daha hızlı ilerler.
+? Ses aşağıdaki ortamların hangisinde en hızlı yayılır?
+= Çelik | Su | Hava | Boşluk
+> Ses genellikle katılarda en hızlı, gazlarda en yavaş yayılır. Boşlukta yayılmaz.
+T Hava sıcaklığı arttıkça sesin havadaki sürati artar.
+> Sıcak havadaki tanecikler daha hızlı hareket eder ve titreşimi birbirine daha çabuk iletir.
+# FİZ.10.4.5
+? Su dalgaları düz bir engele, normalle 40° açı yaparak geliyor. Yansıma açısı kaç derecedir?
+= 40 | 50 | 80 | 20
+> Yansıma açısı geliş açısına eşittir. Açılar engele dik çizilen normalden ölçülür.
+? Dalga leğeninde sığ bölgeden derin bölgeye geçen dalgaların hangi özelliği değişmez?
+= Frekansı | Sürati | Dalga boyu | Dalga tepeleri arasındaki uzaklık
+> Frekansı dalga kaynağı belirler. Derin bölgede sürat ve dalga boyu artar.
+? Denizde dalgaların kıyıya yaklaştıkça birbirine yakınlaşmasının nedeni nedir?
+= Su sığlaştıkça süratin azalması | Suyun kıyıda daha tuzlu olması | Rüzgârın kıyıda durması | Dalga frekansının artması
+> Sürat azalırken frekans değişmez. Bu yüzden dalga boyu kısalır.
+F Düz bir engelden yansıyan su dalgasının sürati yarıya iner.
+> Dalga aynı ortamda, aynı derinlikte kaldığı için sürati ve dalga boyu değişmez.
+# FİZ.10.4.6
+? Depremin açığa çıkardığı enerjiyle ilgili ölçü hangisidir?
+= Büyüklük | Şiddet | Genlik oranı | Periyot
+> Büyüklük aletlerle ölçülür. Şiddet ise depremin insanlar, yapılar ve çevre üzerindeki etkisini anlatır.
+? Salıncaktaki çocuğu hep doğru anda, aynı aralıklarla itince salınım gittikçe büyüyor. Bu olayın adı nedir?
+= Rezonans | Yansıma | Kırılma | Yalıtım
+> Dış etkinin frekansı salıncağın doğal frekansına eşitse enerji aktarımı artar ve genlik büyür.
+? Aşağıdakilerden hangisi binaların deprem hasarını azaltmak için kullanılır?
+= Sismik izolatör | Paratoner | Transformatör | Termostat
+> Temele konan izolatörler yer hareketinin binaya geçen kısmını azaltır.
+F Bir depremin şiddeti her yerde aynıdır.
+> Büyüklük tek bir değerdir. Şiddet ise uzaklığa, zemine ve yapıların sağlamlığına göre yerden yere değişir.
+# FİZ.10.4.7
+? Deprem dalgalarını kaydeden alet hangisidir?
+= Sismograf | Barometre | Anemometre | Ampermetre
+> Sismografın çizdiği kayda sismogram denir.
+? Bir istasyona P ve S dalgalarının geliş zamanları arasındaki fark büyüdükçe ne söylenir?
+= Deprem merkezi daha uzaktadır. | Deprem merkezi daha yakındadır. | Depremin büyüklüğü sıfırdır. | Deprem deniz altındadır.
+> P dalgası S’den hızlıdır. Yol uzadıkça aralarındaki zaman farkı artar.
+? S dalgaları Yer’in dış çekirdeğinden geçemez. Bu bilgi dış çekirdekle ilgili neyi gösterir?
+= Sıvı olduğunu | Boş olduğunu | Buzdan oluştuğunu | Yalıtkan olduğunu
+> S dalgaları enine dalgalardır ve sıvılarda yayılamaz.
+T Depremlerde en çok yıkıma yol açan dalgalar genellikle yüzey dalgalarıdır.
+> Yüzey dalgaları daha yavaştır ama genlikleri büyüktür ve yüzeydeki yapıları daha çok sarsar.

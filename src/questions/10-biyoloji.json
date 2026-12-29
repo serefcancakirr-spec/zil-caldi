@@ -818,6 +818,438 @@
    ],
    "correct": 1,
    "explanation": "Fazla enerji vücutta yağ olarak depolanır. Yağın azalması için harcanan enerji alınandan fazla olmalıdır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.1",
+   "prompt": "Bir gölde yaşayan bütün aynalı sazan balıkları neyi oluşturur?",
+   "options": [
+    "Popülasyon",
+    "Komünite",
+    "Ekosistem",
+    "Biyosfer"
+   ],
+   "explanation": "Popülasyon, belirli bir alanda yaşayan aynı tür bireylerin oluşturduğu topluluktur."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.1",
+   "prompt": "Ölü bitki ve hayvanları parçalayıp minerallere dönüştüren canlılar hangileridir?",
+   "options": [
+    "Ayrıştırıcılar",
+    "Üreticiler",
+    "Birincil tüketiciler",
+    "Parazitler"
+   ],
+   "explanation": "Bakteri ve mantarların bir kısmı ayrıştırıcıdır. Maddelerin yeniden toprağa dönmesini sağlarlar."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.1",
+   "prompt": "Bir türün ekosistemdeki görevi, beslenmesi ve öbür canlılarla ilişkilerinin tümüne ne ad verilir?",
+   "options": [
+    "Ekolojik niş",
+    "Habitat",
+    "Biyom",
+    "Ekoton"
+   ],
+   "explanation": "Habitat canlının yaşadığı yer (adresi), niş ise yaptığı iş (mesleği) olarak düşünülebilir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.1",
+   "type": "tf",
+   "prompt": "Toprağın pH’ı bir alanda hangi bitkilerin yetişebileceğini etkiler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "pH cansız bir çevre etkenidir. Örneğin çay bitkisi asitli toprakları sever."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.2",
+   "prompt": "Köpeğin derisinde yaşayıp kanıyla beslenen kene ile köpek arasındaki ilişki hangisidir?",
+   "options": [
+    "Parazitlik",
+    "Mutualizm",
+    "Kommensalizm",
+    "Rekabet"
+   ],
+   "explanation": "Kene yarar, köpek zarar görür."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.2",
+   "prompt": "Aynı besin için yarışan iki türden birinin ortamdan tamamen silinmesi hangi etkileşimin sonucudur?",
+   "options": [
+    "Rekabet",
+    "Mutualizm",
+    "Kommensalizm",
+    "Süksesyon"
+   ],
+   "explanation": "Kaynaklar sınırlıysa daha başarılı olan tür öbürünü ortamdan uzaklaştırabilir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.2",
+   "prompt": "Bir popülasyonun büyüklüğünü aşağıdakilerden hangisi azaltır?",
+   "options": [
+    "Dışa göç",
+    "İçe göç",
+    "Doğum",
+    "Besinin artması"
+   ],
+   "explanation": "Doğum ve içe göç popülasyonu artırır, ölüm ve dışa göç azaltır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.2",
+   "type": "tf",
+   "prompt": "Bir popülasyon, besin ve alan sınırlı olsa bile sürekli aynı hızla büyür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çevre direnci arttıkça büyüme yavaşlar. Popülasyon, taşıma kapasitesi çevresinde dengelenir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.3",
+   "prompt": "Ot → çekirge → kurbağa → yılan besin zincirinde en az enerji hangi canlıya ulaşır?",
+   "options": [
+    "Yılana",
+    "Kurbağaya",
+    "Çekirgeye",
+    "Ota"
+   ],
+   "explanation": "Her basamakta enerjinin büyük kısmı ısı olarak kaybolur ya da yaşamsal olaylarda harcanır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.3",
+   "prompt": "Bu besin zincirinde tarım ilacı gibi vücuttan atılamayan bir zehir en çok hangi canlıda birikir: ot → çekirge → kurbağa → yılan?",
+   "options": [
+    "Yılanda",
+    "Kurbağada",
+    "Çekirgede",
+    "Otta"
+   ],
+   "explanation": "Biyolojik birikim nedeniyle zehrin dokulardaki yoğunluğu üst basamaklara doğru artar."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.3",
+   "prompt": "Ekosistemlerde enerji akışı ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Enerji tek yönlü akar.",
+    "Enerji sürekli döner.",
+    "Enerji tüketiciden üreticiye akar.",
+    "Enerji ayrıştırıcıda üretilir."
+   ],
+   "explanation": "Maddeler ekosistemde döngü yapar ama enerji her basamakta ısı olarak çevreye yayılır. Güneş’ten sürekli yeni enerji gelmelidir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.3",
+   "type": "tf",
+   "prompt": "Etobur bir canlıya göre, bitkiyle doğrudan beslenen bir canlı aynı alandaki enerjiden daha çok yararlanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Her beslenme basamağında enerjinin yaklaşık %90’ı aktarılmaz. Zincir kısaldıkça kayıp azalır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.4",
+   "prompt": "Topraktaki nitratı havadaki azot gazına çeviren olay hangisidir?",
+   "options": [
+    "Denitrifikasyon",
+    "Nitrifikasyon",
+    "Azot bağlama",
+    "Fotosentez"
+   ],
+   "explanation": "Denitrifikasyon bakterileri azotun atmosfere dönmesini sağlar."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.4",
+   "prompt": "Atmosferdeki karbondioksiti azaltan olay hangisidir?",
+   "options": [
+    "Fotosentez",
+    "Solunum",
+    "Yanma",
+    "Çürüme"
+   ],
+   "explanation": "Bitkiler, algler ve bazı bakteriler CO₂’yi organik besine dönüştürür. Öbür olaylar CO₂ açığa çıkarır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.4",
+   "prompt": "Su döngüsünde bitkilerin yapraklarından buhar hâlinde su atmasına ne denir?",
+   "options": [
+    "Terleme",
+    "Yoğuşma",
+    "Yağış",
+    "Süzülme"
+   ],
+   "explanation": "Ormanlar terlemeyle havaya çok miktarda su buharı verir ve yağış oluşumunu etkiler."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.4",
+   "type": "tf",
+   "prompt": "Fosfor döngüsünün en büyük deposu atmosferdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Fosfor en çok kayaçlarda ve toprakta bulunur, atmosferde önemli bir gaz hâli yoktur. Atmosfer azotun deposudur."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.5",
+   "prompt": "Bir orman kesilirken sürdürülebilirlik için hangi kural uygulanmalıdır?",
+   "options": [
+    "Kesim hızı yenilenme hızını aşmamalı",
+    "Yalnızca genç ağaçlar kesilmeli",
+    "Ormanın tamamı bir yılda kesilmeli",
+    "Yerine tek tür ağaç dikilmeli"
+   ],
+   "explanation": "Kaynak, kendini yenileyebileceği hızda kullanılırsa gelecek kuşaklara kalır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.5",
+   "prompt": "Tür çeşitliliği yüksek bir ekosistemin üstünlüğü nedir?",
+   "options": [
+    "Değişimlere karşı daha dayanıklı olması",
+    "Hiç enerji kaybetmemesi",
+    "Ayrıştırıcıya ihtiyaç duymaması",
+    "Hiçbir türün azalmaması"
+   ],
+   "explanation": "Bir tür azaldığında görevini başka türler üstlenebilir. Böylece denge daha kolay korunur."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.5",
+   "prompt": "Aşırı avlanma bir balık türünü en çok nasıl etkiler?",
+   "options": [
+    "Üreyecek birey kalmadığı için popülasyon çöker.",
+    "Balıkların besini azaldığı için boyları uzar.",
+    "Balıkların üreme hızı sınırsız artar.",
+    "Balıklar üretici canlıya dönüşür."
+   ],
+   "explanation": "Avlanma, balıkların üreyip çoğalma hızını aşarsa popülasyon kendini yenileyemez."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.5",
+   "type": "tf",
+   "prompt": "Ormanlar, sulak alanlar ve arılar insana karşılığı ödenmeyen hizmetler sunar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Suyun temizlenmesi, tozlaşma ve iklimin düzenlenmesi ekosistem hizmetleridir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.6",
+   "prompt": "Tarlalardan göle karışan gübre, algleri aşırı çoğaltıyor. Bir süre sonra balıkların ölmesi beklenir. Bunun nedeni nedir?",
+   "options": [
+    "Sudaki oksijenin azalması",
+    "Sudaki oksijenin artması",
+    "Gölün tuzlanması",
+    "Suyun soğuması"
+   ],
+   "explanation": "Ölen algler ayrıştırılırken çok oksijen harcanır. Bu olaya ötrofikasyon denir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.6",
+   "prompt": "Bir bölgeye sonradan gelip hızla çoğalarak yerli türlere zarar veren türe ne ad verilir?",
+   "options": [
+    "İstilacı tür",
+    "Endemik tür",
+    "Öncü tür",
+    "Gösterge tür"
+   ],
+   "explanation": "Kızıldeniz’den gelip Akdeniz’e yayılan aslan balığı istilacı türlere örnektir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.6",
+   "prompt": "Bir yamaçtaki ormanın kesilmesinden sonra ilk yağışlarda en çok hangisi beklenir?",
+   "options": [
+    "Erozyon ve sel",
+    "Toprağın verimlenmesi",
+    "Yer altı suyunun hızla artması",
+    "Biyoçeşitliliğin artması"
+   ],
+   "explanation": "Ağaç kökleri toprağı tutar, yapraklar yağmurun hızını keser. Bu koruma ortadan kalkınca toprak taşınır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.6",
+   "type": "tf",
+   "prompt": "Gölde su sıcaklığının artması yalnızca su miktarını etkiler, canlıları etkilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sıcak suda daha az oksijen çözünür. Canlıların üremesi ve besin zinciri de etkilenir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.7",
+   "prompt": "Ekolojik ayak izi hangi birimle ifade edilir?",
+   "options": [
+    "Küresel hektar",
+    "Kilogram",
+    "Litre",
+    "Kilowatt-saat"
+   ],
+   "explanation": "Bir kişinin tükettiklerini üretmek ve atıklarını gidermek için gereken verimli alanı gösterir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.7",
+   "prompt": "Bir ülkenin ekolojik ayak izi, biyolojik kapasitesinden büyükse ne söylenir?",
+   "options": [
+    "Ekolojik açığı vardır.",
+    "Ekolojik fazlası vardır.",
+    "Hiç atık üretmemektedir.",
+    "Kaynaklarını tüketmemektedir."
+   ],
+   "explanation": "Ülke, doğanın yenileyebildiğinden fazlasını tüketiyordur."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.7",
+   "prompt": "Bir ürünün üretiminden atılmasına kadar neden olduğu sera gazı miktarı neyle ifade edilir?",
+   "options": [
+    "Karbon ayak izi",
+    "Su ayak izi",
+    "Biyolojik kapasite",
+    "Taşıma kapasitesi"
+   ],
+   "explanation": "Karbon ayak izi, ekolojik ayak izinin en büyük bölümlerinden biridir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.7",
+   "type": "tf",
+   "prompt": "Yerel ve mevsiminde üretilmiş gıdaları tercih etmek ekolojik ayak izini küçültmeye yardım eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Uzun taşıma, sera ısıtması ve depolama için harcanan enerji azalır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.8",
+   "prompt": "Yalnızca belirli bir bölgede doğal olarak yaşayan türlere ne ad verilir?",
+   "options": [
+    "Endemik tür",
+    "İstilacı tür",
+    "Evcil tür",
+    "Göçmen tür"
+   ],
+   "explanation": "Türkiye endemik bitki bakımından zengindir. Alanları dar olduğu için yok olma riskleri yüksektir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.8",
+   "prompt": "Tohum bankalarının kurulma amacı nedir?",
+   "options": [
+    "Genetik çeşitliliği korumak",
+    "Tohumları ucuza satmak",
+    "Yabani türleri yok etmek",
+    "Tek tür tarımı yaygınlaştırmak"
+   ],
+   "explanation": "Tohumlar uygun soğukta uzun yıllar saklanır. Yok olan bir çeşit yeniden üretilebilir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.8",
+   "prompt": "Kelaynakların Birecik’te korunması hangi koruma çalışmasına örnektir?",
+   "options": [
+    "Nesli tehlikedeki türü üretip izleme",
+    "Türü başka bir türle melezleme",
+    "Türün avlanmasını serbest bırakma",
+    "Türü yaşam alanından uzaklaştırma"
+   ],
+   "explanation": "Birecik’teki üretme istasyonunda kelaynaklar üretilmiş, izlenmiş ve kontrollü olarak doğaya bırakılmıştır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.8",
+   "type": "tf",
+   "prompt": "Bir tür hayvanat bahçesinde korunuyorsa doğadaki yaşam alanını korumaya gerek kalmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tür, doğal yaşam alanı ve ilişkileriyle birlikte korunmalıdır. Yoksa doğaya dönemez."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.9",
+   "prompt": "Meyve ve sebze atıklarının çürütülerek toprağı zenginleştiren bir ürüne dönüştürülmesine ne ad verilir?",
+   "options": [
+    "Kompost yapma",
+    "Yakma",
+    "Düzenli depolama",
+    "Arıtma"
+   ],
+   "explanation": "Kompost hem çöpü azaltır hem de kimyasal gübre ihtiyacını düşürür."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.9",
+   "prompt": "“Sıfır atık” uygulamasında mavi kutuya hangi atık atılır?",
+   "options": [
+    "Kâğıt-karton",
+    "Cam",
+    "Organik atık",
+    "Pil"
+   ],
+   "explanation": "Renkler: kâğıt mavi, plastik sarı, cam yeşil. Atıkların kaynağında ayrılması geri dönüşümü kolaylaştırır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.9",
+   "prompt": "Bitkisel atık yağların lavaboya dökülmemesinin en önemli nedeni nedir?",
+   "options": [
+    "Suyu kirletip arıtmayı zorlaştırması",
+    "Suyun sıcaklığını düşürmesi",
+    "Lavabonun rengini açması",
+    "Suyu asitli hâle getirmesi"
+   ],
+   "explanation": "Yağ su yüzeyini kaplayıp oksijen geçişini de engeller. Toplanan atık yağdan biyodizel üretilebilir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.9",
+   "type": "tf",
+   "prompt": "Geri dönüşüm, atık oluşumunu baştan önlemekten daha önceliklidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Önce atığı önlemek ve azaltmak gerekir. Geri dönüşüm de enerji ve su harcar."
   }
  ]
 }

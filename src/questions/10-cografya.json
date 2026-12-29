@@ -786,6 +786,390 @@
    ],
    "correct": 0,
    "explanation": "İstanbul ticaret, sanayi, turizm, kültür ve liman fonksiyonlarını bir arada taşır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.1",
+   "prompt": "Aşağıdakilerden hangisi birincil ekonomik faaliyettir?",
+   "options": [
+    "Balıkçılık",
+    "Otelcilik",
+    "Tekstil üretimi",
+    "Yazılım geliştirme"
+   ],
+   "explanation": "Birincil faaliyetlerde ürün doğrudan doğadan elde edilir: tarım, hayvancılık, ormancılık, balıkçılık ve madencilik."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.1",
+   "prompt": "Bilgi üretimine dayanan AR-GE ve yazılım çalışmaları hangi faaliyet grubundadır?",
+   "options": [
+    "Dördüncül",
+    "Birincil",
+    "İkincil",
+    "Tarımsal"
+   ],
+   "explanation": "Dördüncül faaliyetler bilgi ve teknoloji üretimini kapsar. Üst düzey yöneticilik ise beşincil sayılır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.1",
+   "prompt": "Çilek tarlası, reçel fabrikası ve market sırasıyla hangi faaliyetlere örnektir?",
+   "options": [
+    "Birincil, ikincil, üçüncül",
+    "İkincil, birincil, üçüncül",
+    "Üçüncül, ikincil, birincil",
+    "Birincil, üçüncül, ikincil"
+   ],
+   "explanation": "Tarım birincil, ürünün işlenmesi ikincil, satışı ise üçüncül (hizmet) faaliyettir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.1",
+   "type": "tf",
+   "prompt": "Turizm, ikincil (sanayi) ekonomik faaliyetler arasında yer alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Turizm bir hizmettir ve üçüncül faaliyetler arasındadır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.2",
+   "prompt": "A ülkesinde çalışanların %2’si tarımda, %20’si sanayide, %78’i hizmette yer alıyor. Bu ülke için en uygun yorum hangisidir?",
+   "options": [
+    "Gelişmişlik düzeyi yüksektir.",
+    "Ekonomisi tarıma dayalıdır.",
+    "Sanayisi hiç gelişmemiştir.",
+    "Nüfusunun çoğu köylerde yaşar."
+   ],
+   "explanation": "Gelişmiş ülkelerde tarımda çalışanların oranı düşük, hizmette çalışanların oranı yüksektir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.2",
+   "prompt": "Çalışanların %70’i tarımda olmasına rağmen tarımın millî gelirdeki payı %25 olan bir ülke için ne söylenir?",
+   "options": [
+    "Tarımda verim düşüktür.",
+    "Tarımda makineleşme çok ileridir.",
+    "Tarımda çalışan sayısı yetersizdir.",
+    "Hizmet sektörü hiç yoktur."
+   ],
+   "explanation": "Çok sayıda kişi görece az gelir üretmektedir. Bu durum ilkel yöntemlerin yaygın olduğunu düşündürür."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.2",
+   "prompt": "Ülkelerin gelişmişliğini karşılaştırırken sektör dağılımının yanında hangi gösterge de kullanılır?",
+   "options": [
+    "Kişi başına düşen millî gelir",
+    "Ülkenin bayrak rengi",
+    "Ülkenin komşu sayısı",
+    "Ülkenin en yüksek dağı"
+   ],
+   "explanation": "Okuryazarlık, beklenen yaşam süresi ve İnsani Gelişme Endeksi de kullanılan göstergelerdir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.2",
+   "type": "tf",
+   "prompt": "Bir ülke geliştikçe tarımda çalışanların toplam çalışanlar içindeki payı genellikle azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Makineleşme iş gücü ihtiyacını azaltır. Nüfus sanayi ve hizmet sektörlerine yönelir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.3",
+   "prompt": "Günümüzde Türkiye’de en çok kişinin çalıştığı sektör hangisidir?",
+   "options": [
+    "Hizmet",
+    "Tarım",
+    "Sanayi",
+    "Madencilik"
+   ],
+   "explanation": "Çalışanların yarısından fazlası ticaret, ulaşım, eğitim, sağlık ve turizm gibi hizmet alanlarındadır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.3",
+   "prompt": "1950’den bugüne Türkiye’de tarımda çalışanların oranının değişimini göstermek için hangi grafik en uygundur?",
+   "options": [
+    "Çizgi grafiği",
+    "Daire grafiği",
+    "Nüfus piramidi",
+    "Toprak profili"
+   ],
+   "explanation": "Çizgi grafiği zaman içindeki değişimi göstermek için uygundur. Daire grafiği tek bir yıldaki payları gösterir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.3",
+   "prompt": "Türkiye’de sanayi tesislerinin en yoğun olduğu bölge hangisidir?",
+   "options": [
+    "Marmara",
+    "Doğu Anadolu",
+    "Karadeniz",
+    "Güneydoğu Anadolu"
+   ],
+   "explanation": "Ulaşım kolaylığı, liman, iş gücü ve pazara yakınlık Marmara’yı öne çıkarır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.3",
+   "type": "tf",
+   "prompt": "Türkiye’de tarımın millî gelir içindeki payı 1950’li yıllardan bugüne artmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tarımsal üretim artsa da sanayi ve hizmetler daha hızlı büyümüş, tarımın payı azalmıştır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.1",
+   "prompt": "Hollanda’nın deniz taşkınlarına karşı yaptığı uygulama hangisidir?",
+   "options": [
+    "Setler ve hareketli deniz bariyerleri",
+    "Yangın kuleleri ve şeritleri",
+    "Çığ tünelleri",
+    "Kum fırtınası perdeleri"
+   ],
+   "explanation": "Ülke topraklarının önemli bir bölümü deniz seviyesinin altındadır. Delta Projesi bunun ünlü örneğidir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.1",
+   "prompt": "Afet yönetiminde “risk azaltma” hangi aşamada yapılır?",
+   "options": [
+    "Afet olmadan önce",
+    "Afet sırasında",
+    "Kurtarma çalışmalarında",
+    "Enkaz kaldırılırken"
+   ],
+   "explanation": "Binaların güçlendirilmesi, planlama ve eğitim afet öncesi çalışmalardır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.1",
+   "prompt": "Sel erken uyarı sistemlerinin başarısı en çok neye bağlıdır?",
+   "options": [
+    "Uyarının halka zamanında ulaşmasına",
+    "Uyarının yalnızca kâğıtta tutulmasına",
+    "Uyarının selden sonra yapılmasına",
+    "Uyarının tek kişiye verilmesine"
+   ],
+   "explanation": "Uyarı alan insanlar güvenli yere gitmek için zaman kazanır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.1",
+   "type": "tf",
+   "prompt": "Türkiye’de afet ve acil durum çalışmalarını eşgüdümle yürüten kurum AFAD’dır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "AFAD, Afet ve Acil Durum Yönetimi Başkanlığının kısaltmasıdır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.2",
+   "prompt": "Deprem sırasında sarsıntıyı en çok büyüten zemin hangisidir?",
+   "options": [
+    "Gevşek alüvyon",
+    "Sert granit kaya",
+    "Sıkı kireç taşı",
+    "Bazalt kayaç"
+   ],
+   "explanation": "Suya doygun gevşek zeminde deprem dalgaları büyür ve sıvılaşma görülebilir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.2",
+   "prompt": "Heyelan riskini artıran insan etkinliği hangisidir?",
+   "options": [
+    "Yol yapımında yamacın eteğinin kazılması",
+    "Yamaca ağaç dikilmesi",
+    "Yamaçtaki suyun kanallarla boşaltılması",
+    "Yamaca istinat duvarı yapılması"
+   ],
+   "explanation": "Etek kazılınca yamacın desteği ortadan kalkar. Öbür uygulamalar riski azaltır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.2",
+   "prompt": "Afete dirençli bir şehirde aşağıdakilerden hangisi bulunmalıdır?",
+   "options": [
+    "Ulaşımı kolay toplanma alanları",
+    "Dere yatağında konutlar",
+    "Tek çıkışlı dar sokaklar",
+    "Denetimsiz kaçak katlar"
+   ],
+   "explanation": "Toplanma alanları açık, güvenli ve herkesin yürüyerek ulaşabileceği yerlerde olmalıdır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.2",
+   "type": "tf",
+   "prompt": "Dere yatağı uzun yıllardır kuruysa oraya ev yapmak güvenlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kuru dereler ani ve şiddetli yağışta kısa sürede taşabilir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.3",
+   "prompt": "Deprem anında sınıfta bulunan bir öğrenci ne yapmalıdır?",
+   "options": [
+    "Çök-kapan-tutun",
+    "Merdivene koşmak",
+    "Balkona çıkmak",
+    "Asansöre binmek"
+   ],
+   "explanation": "Sağlam bir sıranın yanında ya da altında baş ve ense korunur. Sarsıntı bitince bina düzenle boşaltılır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.3",
+   "prompt": "Deniz kıyısında güçlü bir deprem hisseden kişi, tsunami tehlikesine karşı ne yapmalıdır?",
+   "options": [
+    "Hemen yüksek bir yere gitmek",
+    "Suyun çekilmesini izlemek",
+    "Teknesine binip kıyıda beklemek",
+    "Kumsalda uzanmak"
+   ],
+   "explanation": "Resmî uyarı beklemeden kıyıdan uzaklaşmak gerekir. Suyun aniden çekilmesi de tsunami belirtisidir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.3",
+   "prompt": "Orman yangını sırasında ormanda kalan bir kişi hangi yöne gitmelidir?",
+   "options": [
+    "Rüzgârın geldiği yöne, yangının yanından",
+    "Rüzgârın estiği yöne, yokuş yukarı",
+    "Dumanın yoğun olduğu yöne",
+    "Sık çalılıkların içine"
+   ],
+   "explanation": "Yangın, rüzgârın estiği yönde ve yokuş yukarı daha hızlı ilerler."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.3",
+   "type": "tf",
+   "prompt": "Dik ve ağaçsız yamaçlarda yoğun kar yağışından sonra çığ riski artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Taze kar tabakası kolay kayar. Ağaçlar ise karı tutar. Risk uyarısı varsa bu yamaçlara girilmemelidir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.4",
+   "prompt": "Afet çantasında bulunması en gerekli olan nedir?",
+   "options": [
+    "Su, el feneri ve ilk yardım malzemesi",
+    "Televizyon, bilgisayar ve hoparlör",
+    "Cam vazo ve tablo",
+    "Ağır kitaplar"
+   ],
+   "explanation": "Çanta ilk 72 saatin temel ihtiyaçlarını karşılamalı ve kolay ulaşılan bir yerde durmalıdır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.4",
+   "prompt": "Aile afet planında aşağıdakilerden hangisi önceden kararlaştırılmalıdır?",
+   "options": [
+    "Buluşma noktası",
+    "Tatil yeri",
+    "Evin duvar rengi",
+    "Akşam yemeği menüsü"
+   ],
+   "explanation": "Telefon hatları çalışmayabilir. Buluşma yeri belliyse aile bireyleri birbirini kolayca bulur."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.4",
+   "prompt": "Dolap ve kitaplıkların duvara sabitlenmesi hangi afette yaralanmaları azaltır?",
+   "options": [
+    "Deprem",
+    "Kuraklık",
+    "Çığ",
+    "Don"
+   ],
+   "explanation": "Depremde birçok yaralanma, devrilen eşyalar nedeniyle olur."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.4",
+   "type": "tf",
+   "prompt": "Afet bilinci yalnızca arama kurtarma ekiplerinin sahip olması gereken bir özelliktir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İlk dakikalarda insanlar kendilerine ve çevresindekilere yardım eder. Bu yüzden herkes bilinçli olmalıdır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.10.7.1",
+   "prompt": "Türk dünyasında ortak anlatılardan biri olan “Köroğlu” hangi türdendir?",
+   "options": [
+    "Destan",
+    "Roman",
+    "Gazete yazısı",
+    "Tiyatro"
+   ],
+   "explanation": "Köroğlu anlatıları Türkiye, Azerbaycan, Türkmenistan ve Özbekistan’da farklı biçimlerde yaşar."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.10.7.1",
+   "prompt": "Aşağıdakilerden hangisi Türk Devletleri Teşkilatının üyesidir?",
+   "options": [
+    "Kırgızistan",
+    "Tacikistan",
+    "Moğolistan",
+    "Ermenistan"
+   ],
+   "explanation": "Üyeler Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan’dır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.10.7.1",
+   "prompt": "Orta Asya’daki “yurt” (keçe çadır) geleneği ortak kültürün hangi yönünü yansıtır?",
+   "options": [
+    "Konargöçer yaşamı",
+    "Denizci yaşamı",
+    "Sanayi yaşamını",
+    "Yer altı şehirlerini"
+   ],
+   "explanation": "Kolay kurulup taşınan bu çadırlar, hayvancılık yapan toplulukların yaşamına uygundur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.10.7.1",
+   "type": "tf",
+   "prompt": "At, Türk dünyasının oyunlarında ve destanlarında ortak bir kültür ögesidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Cirit ve kökbörü gibi atlı oyunlar bugün de oynanır. Destanlarda kahramanın atının adı bile önemlidir."
   }
  ]
 }

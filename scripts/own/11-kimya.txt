@@ -154,3 +154,147 @@ F Qc < Kc ise sistem dengededir.
 > Sistem, azalan ürünü yerine koyacak yönde ilerler.
 T Dengedeki bir tepkimeye katalizör eklenmesi, dengedeki madde miktarlarını değiştirmez.
 > Katalizör ileri ve geri tepkimeyi aynı oranda hızlandırır. Yalnızca dengeye daha çabuk ulaşılmasını sağlar.
+# KİM.11.2.6
+? 25 °C’de suyun iyonlaşma sabiti Kₛᵤ kaçtır?
+= 1 · 10⁻¹⁴ | 1 · 10⁻⁷ | 7 | 14
+> Kₛᵤ = [H⁺]·[OH⁻] = 10⁻⁷ · 10⁻⁷ = 10⁻¹⁴.
+? 25 °C’de [H⁺] = 10⁻³ M olan bir çözeltide [OH⁻] kaç M’dir?
+= 10⁻¹¹ | 10⁻³ | 10⁻⁷ | 10⁻¹⁷
+> [OH⁻] = 10⁻¹⁴ / 10⁻³ = 10⁻¹¹ M.
+? Suyun iyonlaşması endotermiktir. Sıcaklık artarsa saf suda ne olur?
+= [H⁺] ve [OH⁻] eşit artar. | [H⁺] artar, [OH⁻] azalır. | İki derişim de azalır. | Su asidik hâle gelir.
+> Denge ürünler yönüne kayar. İyonların derişimi eşit kaldığı için su yine nötrdür.
+F Saf suda hiç iyon bulunmaz.
+> Çok az da olsa H₃O⁺ ve OH⁻ iyonları vardır. Bu yüzden saf su elektriği çok az iletir.
+# KİM.11.2.7
+? Arrhenius’a göre baz nedir?
+= Suda OH⁻ iyonu veren madde | Suda H⁺ iyonu veren madde | Elektron çifti alan madde | Suda çözünmeyen madde
+> NaOH suda Na⁺ ve OH⁻ iyonlarına ayrışır. Bu tanım yalnızca sulu çözeltiler için geçerlidir.
+? HF + H₂O ⇌ F⁻ + H₃O⁺ tepkimesinde HF’nin konjuge (eşlenik) bazı hangisidir?
+= F⁻ | H₂O | H₃O⁺ | OH⁻
+> Asit bir proton verince geriye konjuge bazı kalır.
+? Lewis’e göre asit nedir?
+= Elektron çifti alan madde | Elektron çifti veren madde | Yalnızca H⁺ veren madde | Yalnızca OH⁻ veren madde
+> BF₃ gibi hidrojen içermeyen maddeler de bu tanımla asit sayılır.
+T Su, tepkimeye girdiği maddeye göre asit ya da baz gibi davranabilir.
+> Bu özelliğe amfoterlik denir. Su NH₃’e karşı asit, HCl’ye karşı baz davranır.
+# KİM.11.2.8
+? Aşağıdakilerden hangisi zayıf asittir?
+= CH₃COOH | HNO₃ | HCl | HBr
+> Asetik asit suda çok az iyonlaşır. Öbürleri suda tamamına yakın iyonlaşır.
+? Asitlik sabiti (Kₐ) büyüdükçe asit için ne söylenir?
+= Kuvveti artar. | Kuvveti azalır. | Suda çözünmez. | Baza dönüşür.
+> Büyük Kₐ, asidin daha çok iyonlaştığını gösterir.
+? Eşit derişimli HCl ve CH₃COOH çözeltilerine aynı magnezyum şeridi atılıyor. Ne gözlenir?
+= HCl’de gaz çıkışı daha hızlıdır. | CH₃COOH’de gaz çıkışı daha hızlıdır. | İkisinde de hız aynıdır. | İkisinde de gaz çıkmaz.
+> HCl’de H⁺ derişimi daha büyüktür. Çıkan gaz hidrojendir.
+F Kuvvetli asit ile derişik asit aynı anlama gelir.
+> Kuvvet iyonlaşma oranını, derişim ise litredeki mol sayısını anlatır. Seyreltik bir kuvvetli asit de olabilir.
+# KİM.11.2.9
+? 0,1 M HCl çözeltisinin pH’ı kaçtır?
+= 1 | 0,1 | 13 | 7
+> HCl tamamen iyonlaşır: [H⁺] = 10⁻¹ M ve pH = 1.
+? 25 °C’de 0,01 M NaOH çözeltisinin pH’ı kaçtır?
+= 12 | 2 | 10 | 14
+> pOH = 2 olduğundan pH = 14 − 2 = 12.
+? 1 M zayıf HA asidinin Kₐ değeri 1 · 10⁻⁶’dır. Çözeltinin pH’ı yaklaşık kaçtır?
+= 3 | 6 | 1 | 11
+> [H⁺] ≈ √(Kₐ · C) = √10⁻⁶ = 10⁻³ M olduğundan pH ≈ 3.
+T pH’ı 3 olan çözeltinin H⁺ derişimi, pH’ı 5 olan çözeltininkinin 100 katıdır.
+> 10⁻³ / 10⁻⁵ = 100. pH’taki her 1 birimlik fark 10 kat demektir.
+# KİM.11.2.10
+? Nötralleşme tepkimelerinin net iyon denklemi hangisidir (kuvvetli asit-kuvvetli baz)?
+= H⁺ + OH⁻ → H₂O | Na⁺ + Cl⁻ → NaCl | H₂ + O₂ → H₂O₂ | H₂O → H⁺ + OH⁻
+> Na⁺ ve Cl⁻ gibi iyonlar tepkimeye girmez, seyirci iyondur.
+? H₂SO₄ ile KOH tam nötralleşirse oluşan tuz hangisidir?
+= K₂SO₄ | KSO₄ | KHO | K₂S
+> H₂SO₄ + 2KOH → K₂SO₄ + 2H₂O.
+? Asitli toprakların tarıma uygun hâle getirilmesi için toprağa ne eklenir?
+= Sönmüş kireç | Limon suyu | Sirke | Sofra tuzu
+> Ca(OH)₂ bazdır ve topraktaki asidi nötralleştirir.
+F Her asit-baz tepkimesinin sonunda çözeltinin pH’ı 7 olur.
+> Zayıf asit ile kuvvetli bazdan oluşan tuzun çözeltisi baziktir. pH, asit ve bazın kuvvetine ve miktarına bağlıdır.
+# KİM.11.2.11
+? Titrasyonda derişimi bilinen çözelti genellikle hangi cam malzemeye konur?
+= Büret | Beher | Mezür | Huni
+> Büretin musluğu sayesinde çözelti damla damla eklenir ve harcanan hacim okunur.
+? 20 mL 0,3 M NaOH çözeltisini nötralleştirmek için 0,1 M HCl’den kaç mL gerekir?
+= 60 | 20 | 6 | 40
+> 0,3 · 20 = 0,1 · V olduğundan V = 60 mL.
+? 0,1 M 10 mL H₂SO₄’ü tam nötralleştirmek için 0,1 M NaOH’den kaç mL gerekir?
+= 20 | 10 | 5 | 40
+> 1 mol H₂SO₄, 2 mol H⁺ verir. Bu yüzden 2 kat NaOH gerekir.
+T Fenolftalein asidik ortamda renksiz, bazik ortamda pembedir.
+> Asidin bazla titrasyonunda ilk kalıcı açık pembe renk, titrasyonun bittiğini gösterir.
+# KİM.11.2.12
+? Çaydanlıktaki kireci (CaCO₃) çözmek için en uygun ev ürünü hangisidir?
+= Sirke | Sabunlu su | Çamaşır sodası | Sıvı yağ
+> Sirkedeki asetik asit kireçle tepkimeye girer ve CO₂ gazı çıkar.
+? Lavabo açıcılarda bulunan ve yağ-kılı parçalayan kuvvetli baz hangisidir?
+= NaOH | HCl | CH₃COOH | NaCl
+> Sodyum hidroksit (kostik) cildi yakar. Eldivenle ve talimata uygun kullanılmalıdır.
+? Sağlıklı cildin pH’ı yaklaşık 5,5’tir. Günlük cilt temizliği için hangi ürün daha uygundur?
+= pH’ı cilde yakın ürün | pH’ı 12 olan ürün | pH’ı 1 olan ürün | Lavabo açıcı
+> Çok bazik ya da çok asidik ürünler cildin koruyucu tabakasını bozar.
+F Çamaşır suyu ile tuz ruhunu karıştırmak daha iyi ve güvenli bir temizlik sağlar.
+> Karışımdan zehirli klor gazı çıkar. Bu ürünler kesinlikle karıştırılmamalıdır.
+# KİM.11.2.13
+? PbI₂(k) ⇌ Pb²⁺ + 2I⁻ dengesi için çözünürlük çarpımı hangisidir?
+= [Pb²⁺] · [I⁻]² | [Pb²⁺] · [I⁻] | [Pb²⁺] · 2[I⁻] | [Pb²⁺] / [I⁻]²
+> Katsayılar üs olarak yazılır, katı madde denge ifadesinde yer almaz.
+? Kçç’si 4 · 10⁻¹² olan AB₂ türü bir tuzun saf sudaki çözünürlüğü kaç M’dir?
+= 1 · 10⁻⁴ | 2 · 10⁻⁶ | 4 · 10⁻⁴ | 1 · 10⁻⁶
+> Kçç = s · (2s)² = 4s³ olduğundan s³ = 10⁻¹² ve s = 10⁻⁴ M.
+? İyon derişimleri çarpımı (Q) Kçç’den büyükse ne olur?
+= Çökelme olur. | Katı çözünmeye devam eder. | Hiç değişim olmaz. | Çözelti saf suya döner.
+> Q = Kçç olana kadar fazla iyonlar katı hâlinde çöker.
+F Suda az çözünen bir tuzun doymuş çözeltisinde çözünme ve çökelme durmuştur.
+> Denge dinamiktir. İki olay eşit hızda sürer, bu yüzden derişimler değişmez.
+# KİM.11.2.14
+? Çözünmesi endotermik olan bir tuzun çözünürlüğü sıcaklık artınca nasıl değişir?
+= Artar | Azalır | Değişmez | Sıfır olur
+> Denge ısı alan yöne, yani çözünme yönüne kayar.
+? CaCO₃’ün çözünürlüğü aşağıdakilerden hangisi eklenince artar?
+= HCl çözeltisi | Na₂CO₃ çözeltisi | CaCl₂ çözeltisi | CaCO₃ katısı
+> H⁺ iyonları CO₃²⁻ ile tepkimeye girip onu ortamdan uzaklaştırır. Na₂CO₃ ve CaCl₂ ise ortak iyon içerir.
+? Doymuş AgCl çözeltisine aynı sıcaklıkta NaCl eklenince Kçç değeri nasıl değişir?
+= Değişmez | Artar | Azalır | Sıfır olur
+> Kçç yalnızca sıcaklıkla değişir. Çözünürlük ise ortak iyon nedeniyle azalır.
+T Asit yağmurları, mermer heykellerin zamanla aşınmasına yol açar.
+> Mermerdeki CaCO₃ asitle tepkimeye girip çözünür.
+# KİM.11.3.1
+? “Yeşil hidrojen” ifadesindeki “yeşil” neyi anlatır?
+= Yenilenebilir kaynakla üretildiğini | Gazın renginin yeşil olduğunu | Kömürden elde edildiğini | Yalnızca bitkilerde bulunduğunu
+> Hidrojen renksiz bir gazdır. Adlandırma üretim yönteminin çevreye etkisine göredir.
+? Hidrojen gazı yakıldığında temel ürün hangisidir?
+= Su | Karbondioksit | Metan | Kükürt dioksit
+> 2H₂ + O₂ → 2H₂O. Yanma sırasında CO₂ çıkmaz.
+? “Atık miktarı arttıkça oluşan H₂ hacmi artar.” hipotezini sınayan deneyde hangisi değiştirilmelidir?
+= Atık miktarı | Sıcaklık | Bekletme süresi | Bakteri türü
+> Bağımsız değişken atık miktarıdır. Öbür etkenler sabit tutulmalıdır.
+F Fermantasyonla hidrojen üretiminde ortamda bol oksijen bulunması gerekir.
+> Karanlık fermantasyon oksijensiz (anaerobik) ortamda yürür.
+# KİM.11.3.2
+? Nano boyut hangi aralığı ifade eder?
+= 1-100 nanometre | 1-100 milimetre | 1-100 mikrometre | 1-100 santimetre
+> 1 nm = 10⁻⁹ m’dir. Bu, saç telinin kalınlığının on binlerce kat küçüğüdür.
+? Bir madde nano boyuta getirilince tepkimeye girme isteğinin artmasının başlıca nedeni nedir?
+= Yüzey alanının artması | Atom numarasının artması | Kütlesinin yok olması | Element türünün değişmesi
+> Kütleye oranla yüzey büyür: daha çok atom yüzeyde yer alır ve tepkimeye katılabilir.
+? Nano parçacık içeren bir güneş kremini seçerken en güvenilir bilgi kaynağı hangisidir?
+= Bilimsel araştırmalar | Ürünün reklam filmi | Ambalajın rengi | Ünlü birinin paylaşımı
+> Reklam satışı amaçlar. Bilimsel araştırmalar yarar ve riskleri birlikte inceler.
+T Nanoteknolojik ürünlerin yararları kadar çevreye ve sağlığa olası riskleri de araştırılmalıdır.
+> Çok küçük parçacıklar suya, toprağa ve hücrelere geçebilir. Uzun dönem etkileri hâlâ incelenmektedir.
+# KİM.11.3.3
+? Büyük plastiklerin güneş ve dalgalarla parçalanması sonucu oluşan mikroplastiklere ne ad verilir?
+= İkincil mikroplastik | Birincil mikroplastik | Biyoplastik | Nanotüp
+> Birincil mikroplastikler ise baştan küçük üretilir. Kozmetikteki mikro boncuklar buna örnektir.
+? Aşağıdakilerden hangisi mikroplastik kirliliğini azaltır?
+= Pamuklu ve dayanıklı giysi tercih etmek | Tek kullanımlık bardak kullanmak | Plastik poşetleri denize bırakmak | Polyester giysiyi sık yıkamak
+> Sentetik giysiler her yıkamada lif bırakır.
+? Nanoplastiklerin mikroplastiklerden daha kaygı verici bulunmasının nedeni nedir?
+= Hücrelere daha kolay geçebilmeleri | Daha kolay gözle görülebilmeleri | Suda tamamen çözünmeleri | Doğada bir günde yok olmaları
+> Çok küçük oldukları için ölçülmeleri ve sudan ayrılmaları da daha zordur.
+F Mikroplastikler yalnızca denizlerde bulunur.
+> Toprakta, havada, içme suyunda ve besinlerde de bulunmuştur.

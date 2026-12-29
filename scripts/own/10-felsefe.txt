@@ -58,3 +58,63 @@ T Descartes, varlığı madde ve ruh olarak iki ayrı temele dayandırır.
 > Uygunlukta bilginin nesnesiyle örtüşmesine, yararda ise işe yaramasına bakılır.
 F Septikler (kuşkucular), insanın kesin ve doğru bilgiye kolayca ulaşabileceğini savunur.
 > Septikler doğru bilginin imkânından kuşku duyar. Pyrrhon bu görüşün önemli temsilcisidir.
+# FEL.10.5.1
+? “İnsan özgür değildir; eylemleri önceki nedenlerle zorunlu olarak belirlenir.” görüşü hangisidir?
+= Determinizm | İndeterminizm | Egoizm | Faydacılık
+> İndeterminizm insanın eylemlerinde özgür olduğunu savunur. Bu tartışma özgürlük-sorumluluk problemidir.
+? Epikuros’a göre mutluluğun temelinde ne vardır?
+= Acıdan uzak, dingin bir haz | Sınırsız para ve zenginlik | Koşulsuz ödev | Başkalarına egemen olma
+> Epikuros aşırı zevkleri değil, bedenin acısızlığını ve ruhun dinginliğini öne çıkarır (hedonizm).
+? Ahlak ile etik arasındaki fark nedir?
+= Etik, ahlakı sorgulayan felsefe dalıdır. | Ahlak bir bilim, etik bir sanattır. | Ahlak yazılı yasalar, etik ise cezalardır. | Ahlak bireysel, etik ise dinî kurallardır.
+> Etik, “İyi nedir?” ve “Neden böyle davranmalıyım?” gibi sorularla ahlakı inceler.
+F Sartre’a göre insan seçimlerinden sorumlu tutulamaz.
+> Sartre’a göre insan özgürlüğe mahkûmdur ve bütün seçimlerinden sorumludur.
+# FEL.10.6.1
+? Kant’a göre bir nesneyi güzel bulurken ondan pratik bir yarar beklemememiz hangi kavramla ifade edilir?
+= Çıkarsız hoşlanma | Taklit | Katarsis | Yaratma
+> Estetik haz, nesneye sahip olma ya da ondan yararlanma isteğinden bağımsızdır.
+? Sanatı, sanatçının hayal gücüyle ortaya koyduğu yeni bir varlık olarak gören kuram hangisidir?
+= Yaratma kuramı | Taklit kuramı | Oyun kuramı | Yansıtma kuramı
+> Bu görüşü savunanlardan Croce’ye göre sanat, sezginin ifadesidir.
+? Sanat eserini doğadaki güzel bir manzaradan ayıran temel özellik nedir?
+= Bir insanın ürünü olması | Göze hoş görünmesi | Renkli olması | Zamanla değişmesi
+> Doğa güzelliği insan eliyle oluşmaz. Sanat eseri ise bir sanatçının ürünüdür.
+T Estetik, güzelin yanı sıra çirkin, yüce ve trajik gibi kavramları da inceler.
+> Sanat felsefesi sanatla sınırlıdır. Estetik ise bütün estetik değerleri ve doğa güzelliğini de kapsar.
+# FEL.10.7.1
+? Yasama, yürütme ve yargı güçlerinin birbirinden ayrılmasını savunan düşünür kimdir?
+= Montesquieu | Hobbes | Machiavelli | Platon
+> Kanunların Ruhu Üzerine adlı eserinde güçler ayrılığının özgürlüğü koruduğunu savunur.
+? İnsanın doğuştan yaşama, özgürlük ve mülkiyet haklarına sahip olduğunu, devletin bunları korumak için kurulduğunu savunan filozof kimdir?
+= John Locke | Thomas Hobbes | Karl Marx | Aristoteles
+> Locke’a göre devlet bu hakları koruyamazsa halk yönetimi değiştirebilir.
+? Platon’un ideal devletinde yöneticiler kimlerden seçilmelidir?
+= Filozoflardan | Tüccarlardan | Askerlerden | Çiftçilerden
+> Platon’a göre yönetim, doğruyu ve iyiyi bilenlerin işidir. Bu düşünce filozof kral anlayışıdır.
+F Rousseau’ya göre egemenlik yalnızca krala aittir.
+> Rousseau’ya göre egemenlik halka aittir ve genel iradeyle ortaya çıkar.
+# FEL.10.8.1
+? Tanrı’nın varlığı ya da yokluğu hakkında bilgi sahibi olunamayacağını savunan görüş hangisidir?
+= Agnostisizm | Ateizm | Teizm | Panteizm
+> Ateizm Tanrı’nın var olmadığını, teizm ise var olduğunu ve evrene müdahale ettiğini savunur.
+? “Tanrı ile evren bir ve aynıdır.” görüşü hangisidir?
+= Panteizm | Deizm | Ateizm | Agnostisizm
+> Spinoza’nın “Tanrı ya da Doğa” ifadesi bu görüşle ilişkilendirilir.
+? Din felsefesini teolojiden ayıran temel özellik nedir?
+= Dini akılla ve eleştirel biçimde ele alması | Belirli bir dini savunmak zorunda olması | Yalnızca ibadetleri öğretmesi | Kutsal metinleri tartışmasız kabul etmesi
+> Teoloji belirli bir inancın içinden konuşur. Din felsefesi bütün dinlere aynı uzaklıktan bakmaya çalışır.
+T “Tanrı var mıdır?” ve “Ruh ölümsüz müdür?” soruları din felsefesinin konusudur.
+> Din felsefesi ayrıca vahyin imkânını ve evrenin yaratılışını da tartışır.
+# FEL.10.9.1
+? Bilimin, bilim insanları topluluğunun paylaştığı paradigmalar içinde ilerlediğini savunan düşünür kimdir?
+= Thomas Kuhn | Karl Popper | Francis Bacon | Auguste Comte
+> Kuhn’a göre bunalım dönemlerinde paradigma değişir ve bilimsel devrim gerçekleşir.
+? “Gözlediğim bütün kuğular beyazdı, öyleyse bütün kuğular beyazdır.” Bu çıkarım hangi problemi gösterir?
+= Tümevarım problemi | Kötülük problemi | Özgürlük problemi | Güzellik problemi
+> Tek bir siyah kuğu bu genellemeyi çürütür. Sınırlı gözlemden kesin genel sonuca ulaşılamaz.
+? Aşağıdakilerden hangisi bilimsel bilginin özelliklerindendir?
+= Yeni kanıtlarla değişebilmesi | Her çağda mutlak ve değişmez olması | Kişisel beğeniye dayanması | Sınanamaması
+> Bilimsel bilgi gözlem ve deneyle sınanır, eleştiriye ve düzeltilmeye açıktır.
+F Bilim felsefesi laboratuvarda deney yaparak yeni doğa yasaları bulmaya çalışır.
+> Bilim felsefesi deney yapmaz. Bilimin ne olduğunu, yöntemini ve değerini sorgular.

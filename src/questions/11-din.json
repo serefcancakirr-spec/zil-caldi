@@ -794,6 +794,246 @@
    ],
    "correct": 1,
    "explanation": "Ayet, daha güçlü toplumların da peygamberlerini yalanladıkları için yok olduğunu hatırlatır."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.1",
+   "prompt": "Tanrı’nın varlığını reddeden görüş hangisidir?",
+   "options": [
+    "Ateizm",
+    "Deizm",
+    "Agnostisizm",
+    "Politeizm"
+   ],
+   "explanation": "Agnostisizm bu konuda bilgi sahibi olunamayacağını, politeizm birden çok tanrının var olduğunu savunur."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.1",
+   "prompt": "Deizmin İslam inancıyla çelişen yönü hangisidir?",
+   "options": [
+    "Vahyi ve peygamberliği kabul etmemesi",
+    "Evrenin yaratıldığını kabul etmesi",
+    "Yaratıcının varlığını kabul etmesi",
+    "Akla önem vermesi"
+   ],
+   "explanation": "İslam’a göre Allah insanı başıboş bırakmamış, peygamberler ve kitaplarla yol göstermiştir."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.1",
+   "prompt": "Yalnızca maddenin gerçek olduğunu, ruh ve ahiret gibi varlıkların bulunmadığını savunan görüş hangisidir?",
+   "options": [
+    "Materyalizm",
+    "Teizm",
+    "Monoteizm",
+    "Deizm"
+   ],
+   "explanation": "Teizm ve monoteizm Tanrı’nın varlığını kabul eder. Monoteizm tek Tanrı inancıdır."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.1",
+   "type": "tf",
+   "prompt": "Agnostisizm, birden çok tanrının varlığına inanmak demektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu inanç politeizmdir. Agnostisizm, Tanrı’nın varlığının bilinemeyeceğini savunur."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.2",
+   "prompt": "İnsanların özgür iradelerini yanlış kullanmasıyla ortaya çıkan savaş ve hırsızlık gibi kötülüklere ne ad verilir?",
+   "options": [
+    "Ahlaki kötülük",
+    "Doğal kötülük",
+    "Zorunlu iyilik",
+    "İlahi hikmet"
+   ],
+   "explanation": "Deprem ve hastalık gibi olaylar ise doğal (tabii) kötülük olarak adlandırılır."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.2",
+   "prompt": "İslam düşüncesinde kötülük problemini açıklamak için hangisi vurgulanır?",
+   "options": [
+    "İnsanın imtihan edildiği ve sorumlu olduğu",
+    "Kötülüklerin hesabının sorulmayacağı",
+    "Kötülüğe karşı çaba göstermenin gereksiz olduğu",
+    "Dünyada iyiliğin bulunmadığı"
+   ],
+   "explanation": "Ahirette adaletin tam olarak gerçekleşeceğine inanılır. İnsan da kötülüğü önlemekle sorumludur."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.2",
+   "prompt": "Bir felaketten sonra “Kaderimiz böyleymiş.” deyip önlem almayan kişinin tutumu için İslam açısından ne söylenir?",
+   "options": [
+    "Yanlış bir kader anlayışıdır.",
+    "Tevekkülün en doğru biçimidir.",
+    "Sabrın gereğidir.",
+    "Şükrün gereğidir."
+   ],
+   "explanation": "Tevekkül, elinden gelen bütün tedbirleri aldıktan sonra Allah’a güvenmektir."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.2",
+   "type": "tf",
+   "prompt": "Bakara suresinin 155. ayetinde insanların korku, açlık ve kayıplarla sınanacağı ve sabredenlerin müjdeleneceği bildirilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ayet, zorluklar karşısında umudu ve dayanıklılığı öğütler."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.3",
+   "prompt": "Din istismarına karşı en etkili korunma yolu hangisidir?",
+   "options": [
+    "Dini doğru kaynaklardan öğrenmek",
+    "Anlatılan her şeye inanmak",
+    "Soru sormaktan kaçınmak",
+    "Dinî konuları hiç konuşmamak"
+   ],
+   "explanation": "Bilgi sahibi ve sorgulayan kişi, duygularının kötüye kullanılmasını daha kolay fark eder."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.3",
+   "prompt": "Aşağıdakilerden hangisi istismarcı dinî gruplarda sık görülen bir özelliktir?",
+   "options": [
+    "Lidere sorgusuz itaat istenmesi",
+    "Mali kaynakların açıkça paylaşılması",
+    "Aileyle ilişkilerin desteklenmesi",
+    "Farklı görüşlerin rahatça konuşulması"
+   ],
+   "explanation": "Kişiyi ailesinden koparma, gizlilik ve para baskısı da uyarı işaretleridir."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.3",
+   "prompt": "İnsanların yeni dinî hareketlere yönelmesinde etkili olan toplumsal neden hangisidir?",
+   "options": [
+    "Yalnızlık ve anlam arayışı",
+    "İklimin değişmesi",
+    "Okuma yazma oranının artması",
+    "Ulaşımın kolaylaşması"
+   ],
+   "explanation": "Kriz, hızlı değişim ve aidiyet ihtiyacı insanları kolay cevap arayışına itebilir."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.3",
+   "type": "tf",
+   "prompt": "Maddi çıkar için dinî duyguları kullanmak İslam ahlakına uygundur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İslam, dini kazanç aracı yapmayı ve insanları aldatmayı yasaklar."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.4",
+   "prompt": "Hadid suresinin 3. ayetinde Allah’ın “el-Evvel” oluşu ne anlama gelir?",
+   "options": [
+    "Varlığının başlangıcının olmaması",
+    "Varlığının sonunun olmaması",
+    "Her şeyi işitmesi",
+    "Çok bağışlaması"
+   ],
+   "explanation": "Aynı ayetteki “el-Âhir” ise varlığının sonu olmadığını anlatır."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.4",
+   "prompt": "“Hadid” kelimesinin anlamı nedir?",
+   "options": [
+    "Demir",
+    "Toprak",
+    "Yıldız",
+    "Ateş"
+   ],
+   "explanation": "Sure adını 25. ayette geçen “demir” sözcüğünden alır."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.4",
+   "prompt": "Hadid suresinin ilk ayetindeki “tesbih” kavramı ne demektir?",
+   "options": [
+    "Allah’ı eksiklikten uzak tutup yüceltmek",
+    "Allah’tan dünyalık istemek",
+    "Kutsal yerleri ziyaret edip orada kalmak",
+    "Malının bir kısmını paylaşmak"
+   ],
+   "explanation": "Göklerde ve yerde bulunan her şeyin Allah’ı tesbih ettiği bildirilir."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.4",
+   "type": "tf",
+   "prompt": "Hadid suresinin ilk ayetlerine göre Allah yalnızca insanların açıkça yaptıklarını bilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayetlerde O’nun her şeyi, yere gireni ve ondan çıkanı bildiği belirtilir. O, gizli olanı da bilir."
+  },
+  {
+   "theme": "Yahudilik ve Hristiyanlık",
+   "outcome": "DKAB.11.5.1",
+   "prompt": "Hristiyanlıkta Baba, Oğul ve Kutsal Ruh’tan oluşan inanca ne ad verilir?",
+   "options": [
+    "Teslis",
+    "Tevhit",
+    "Vaftiz",
+    "Evharistiya"
+   ],
+   "explanation": "İslam’da ise Allah’ın bir ve tek olduğuna (tevhit) inanılır."
+  },
+  {
+   "theme": "Yahudilik ve Hristiyanlık",
+   "outcome": "DKAB.11.5.1",
+   "prompt": "Musa’nın Tevrat’ı aldığı yer olarak kabul edilen dağ hangisidir?",
+   "options": [
+    "Sina (Tur)",
+    "Uhud",
+    "Hira",
+    "Ağrı"
+   ],
+   "explanation": "On Emir’in burada verildiğine inanılır."
+  },
+  {
+   "theme": "Yahudilik ve Hristiyanlık",
+   "outcome": "DKAB.11.5.1",
+   "prompt": "1517’de Martin Luther’in öncülük ettiği hareketten doğan Hristiyan mezhebi hangisidir?",
+   "options": [
+    "Protestanlık",
+    "Ortodoksluk",
+    "Katoliklik",
+    "Süryanilik"
+   ],
+   "explanation": "Katoliklik ile Ortodoksluğun ayrılması ise 1054’te gerçekleşmiştir."
+  },
+  {
+   "theme": "Yahudilik ve Hristiyanlık",
+   "outcome": "DKAB.11.5.1",
+   "type": "tf",
+   "prompt": "Yahudilerin sinagoglarında dinî törenleri yöneten din görevlisine haham denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hristiyanlıkta ise papaz ve rahip gibi din görevlileri bulunur."
   }
  ]
 }
