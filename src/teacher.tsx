@@ -1,10 +1,11 @@
 import { onAuthStateChanged, signOut, type User } from 'firebase/auth';
+import { onValue, ref } from 'firebase/database';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { auth, signInTeacher } from './firebase.ts';
+import { auth, db, signInTeacher } from './firebase.ts';
 import { pickQuestions, showCode, targetOf, type Pool } from './game-model.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed } from './question-pools.ts';
-import { Brand, Message, Offline, TimeBar, useAwake, useTimeLeft, useValue } from './shared.tsx';
+import { Brand, Message, Offline, TimeBar, useAwake, useTimeLeft } from './shared.tsx';
 
 export function Teacher() {
   const [user, setUser] = useState<User | null | undefined>(undefined);
@@ -28,13 +29,39 @@ export function Teacher() {
 }
 
 function Allowed({ user }: { user: User }) {
-  const allowed = useValue<boolean>(`teachers/${user.uid}`);
+  const [allowed, setAllowed] = useState<unknown>(undefined);
+  const [refused, setRefused] = useState(false);
+  const [round, setRound] = useState(0);
+  // A refused read ends the listener for good (for example right after signing in): take a fresh sign-in ticket and ask again.
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const stop = onValue(
+      ref(db, `teachers/${user.uid}`),
+      (snap) => {
+        setRefused(false);
+        setAllowed(snap.val());
+      },
+      () => {
+        setRefused(true);
+        timer = setTimeout(() => void user.getIdToken(true).catch(() => undefined).then(() => setRound((n) => n + 1)), 2000);
+      },
+    );
+    return () => {
+      clearTimeout(timer);
+      stop();
+    };
+  }, [user, round]);
+  if (refused) return <Message title="Öğretmen listesi okunamadı">Yeniden deniyorum… Uzun sürerse sayfayı yenile.</Message>;
   if (allowed === undefined) return <Message title="Bağlanıyor…" />;
   if (allowed !== true)
     return (
       <Message title="Hesabın henüz öğretmen listesinde değil">
         <p className="lead">Listeye eklenecek kod:</p>
         <p className="card uid">{user.uid}</p>
+        <p className="small">Kodu listeye ekleyince bu sayfa kendiliğinden açılır.</p>
+        <button className="btn" onClick={() => location.reload()}>
+          Yeniden kontrol et
+        </button>
         <button className="btn light" onClick={() => void signOut(auth)}>
           Çıkış yap
         </button>
