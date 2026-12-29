@@ -1,0 +1,31 @@
+{
+  "name": "zil-caldi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "preview": "vite preview --port 4190 --strictPort",
+    "test": "bash tests/run-tests.sh"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^6.0.1",
+    "firebase": "12.19.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "firebase-tools": "15.40.0",
+    "jsqr": "^1.4.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

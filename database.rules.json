@@ -1,0 +1,67 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+
+    // Who may open games: { "<uid>": true }. Written only by hand in the Firebase console.
+    "teachers": {
+      "$uid": { ".read": "auth != null && auth.uid === $uid" }
+    },
+
+    // The code of the teacher's open game, so that a refreshed tablet finds it again.
+    "hosts": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid && root.child('teachers').child(auth.uid).val() === true",
+        ".validate": "newData.isString() && newData.val().matches(/^[0-9]{6}$/)"
+      }
+    },
+
+    "games": {
+      "$code": {
+        // The teacher who opened the game reads and writes all of it. A code in use cannot be taken over.
+        ".read": "auth != null && data.child('meta/hostUid').val() === auth.uid",
+        ".write": "auth != null && root.child('teachers').child(auth.uid).val() === true && (!data.exists() || data.child('meta/hostUid').val() === auth.uid) && (!newData.exists() || newData.child('meta/hostUid').val() === auth.uid)",
+        ".validate": "$code.matches(/^[0-9]{6}$/) && newData.hasChildren(['meta', 'state'])",
+
+        // What the board and the phones show. It never holds the right answer before the time is over.
+        "meta": { ".read": "auth != null" },
+        "state": { ".read": "auth != null" },
+        "lobby": { ".read": "auth != null" },
+        "live": { ".read": "auth != null" },
+
+        // A student adds only their own nickname, once.
+        "players": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid",
+            ".write": "auth != null && auth.uid === $uid && !data.exists() && newData.exists() && root.child('games').child($code).child('state/phase').exists() && root.child('games').child($code).child('state/phase').val() !== 'end' && !root.child('games').child($code).child('banned').child($uid).exists()",
+            ".validate": "newData.hasChildren(['name', 'at'])",
+            "name": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 16" },
+            "at": { ".validate": "newData.val() === now" },
+            "$other": { ".validate": false }
+          }
+        },
+
+        // One answer per student and question, only while the question is open (1.5 s for slow connections).
+        "answers": {
+          "$index": {
+            "$uid": {
+              ".read": "auth != null && auth.uid === $uid",
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && newData.exists() && root.child('games').child($code).child('players').child($uid).exists() && root.child('games').child($code).child('state/phase').val() === 'question' && root.child('games').child($code).child('state/index').val() + '' === $index && now <= root.child('games').child($code).child('state/startedAt').val() + root.child('games').child($code).child('state/durationMs').val() + 1500",
+              ".validate": "newData.hasChildren(['choice', 'at'])",
+              "choice": { ".validate": "newData.isNumber() && (newData.val() === 0 || newData.val() === 1 || newData.val() === 2 || newData.val() === 3)" },
+              "at": { ".validate": "newData.val() === now" },
+              "$other": { ".validate": false }
+            }
+          }
+        },
+
+        // Each student reads only their own points and rank.
+        "results": {
+          "$uid": { ".read": "auth != null && auth.uid === $uid" }
+        }
+        // "host" (questions with answers, points) and "banned" have no rule of their own: only the teacher reads them.
+      }
+    }
+  }
+}

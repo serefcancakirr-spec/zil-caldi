@@ -1,0 +1,388 @@
+{
+ "grade": "11",
+ "subject": "Matematik",
+ "themes": [
+  "İstatistiksel Araştırma Süreci",
+  "Geometrik Şekiller",
+  "Nicelikler ve Değişimler"
+ ],
+ "outcomes": {
+  "MAT.11.1.1": "İki nicel değişkenli veri ile çalışabilme ve iki nicel değişken arasındaki ilişkililiğe dayalı karar verebilme",
+  "MAT.11.1.2": "Başkaları tarafından oluşturulan iki nicel değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme",
+  "MAT.11.2.1": "Üçgenlerde açı, benzerlik ve alan özelliklerinden yola çıkarak dörtgenlerin açı, kenar, köşegen, simetri ve alan özelliklerine ilişkin muhakeme yapabilme",
+  "MAT.11.2.2": "Özel dörtgenlerin kenar, açı, köşegen ve simetri özelliklerinden hareketle aralarındaki ilişkileri yapılandırabilme",
+  "MAT.11.2.3": "Çokgenleri içbükey veya dışbükey olarak sınıflandırabilme",
+  "MAT.11.2.4": "Dışbükey çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerine dair çıkarım yapabilme",
+  "MAT.11.2.5": "Çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerini içeren problemler çözebilme",
+  "MAT.11.3.1": "f (x) = sinx (x ∈ ℝ), f (x) = cosx (x ∈ ℝ), f (x) = tanx (x ∈ ℝ, x ≠ π /2 + kπ, k ∈ ℤ ) ve f (x) = cotx (x ∈ ℝ, x ≠ kπ, k ∈ ℤ) şeklinde tanımlı trigonometrik referans fonksiyonların nitel özellikleri ile bu fonksiyonlardan türetilen [g(x) = k ∙ f (mx ± r) ± s (k, m, r, s ∈ ℝ, k ≠ 0, m ≠ 0)] trigonometrik fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+  "MAT.11.3.2": "Trigonometrik fonksiyonlarla ifade edilebilen denklemleri içeren problemleri çözebilme",
+  "MAT.11.3.3": "Gerçek sayılarda f(x) = a^X (a > 0, a ≠ 1) şeklinde tanımlı üstel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen [g(x) = k ∙ f (mx ± r) ± s (k, m, r, s ∈ ℝ, k ≠ 0, m ≠ 0)] üstel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+  "MAT.11.3.4": "Üstel fonksiyonların ters fonksiyonlarını inceleyerek logaritmik fonksiyona dair çıkarım yapabilme",
+  "MAT.11.3.5": "f (x) = loga x (a > 0, a ≠ 1, x > 0 ) şeklinde tanımlı logaritmik referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen [ g(x) = k ∙ f (mx ± r) ± s (k, m, r, s ∈ ℝ, k ≠ 0, m ≠ 0)] logaritmik fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+  "MAT.11.3.6": "Gerçek yaşam durumlarında üstel ve logaritmik fonksiyonlarla ifade edilen denklem ve eşitsizlikleri içeren problemler çözebilme",
+  "MAT.11.3.7": "Fonksiyonların bileşkelerine ilişkin muhakeme yapabilme",
+  "MAT.11.3.8": "Fonksiyonlarda dört işlem özelliklerini yorumlayabilme"
+ },
+ "questions": [
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "prompt": "Bir öğretmen 5 öğrencinin haftalık çalışma süresini (saat) ve deneme puanını kaydediyor: (1; 50), (2; 58), (3; 65), (4; 71), (5; 80). Bu iki nicel değişken arasındaki ilişki için hangisi doğrudur?",
+   "options": [
+    "Çalışma süresi arttıkça puan da artma eğilimindedir; ilişki pozitif yönlüdür.",
+    "Çalışma süresi arttıkça puan azalma eğilimindedir; ilişki negatif yönlüdür.",
+    "Puanlar farklı olduğu için iki değişken arasında hiçbir ilişki yoktur.",
+    "Bu veriler, çalışma süresinin her öğrencinin puanını kesin olarak artırdığını kanıtlar."
+   ],
+   "explanation": "Bir değişken artarken diğeri de artma eğilimindeyse ilişki pozitif yönlüdür. Beş öğrencilik bir veri ilişkiyi gösterir ama her öğrenci için kesin bir sonuç (nedensellik) kanıtlamaz."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "prompt": "Bir apartmanda aylık ortalama dış sıcaklık (°C) ile doğal gaz faturası (TL) arasındaki serpme diyagramında noktalar soldan sağa aşağı doğru inen bir doğru çevresinde toplanıyor. Bu verilere dayanarak verilebilecek en uygun karar hangisidir?",
+   "options": [
+    "Sıcaklığın düştüğü aylarda faturanın artması beklenir.",
+    "Sıcaklık düştükçe faturanın da azalması beklenir.",
+    "Noktalar dağınık olmadığı için iki değişken ilişkisizdir.",
+    "Faturayı düşürmek için dış sıcaklığın artırılması gerekir."
+   ],
+   "explanation": "Aşağı doğru inen eğilim negatif yönlü ilişkiyi gösterir: sıcaklık azaldıkça fatura artar. Dış sıcaklık bizim değiştirebileceğimiz bir değişken değildir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "prompt": "Bir haberde “Dondurma satışlarının arttığı aylarda denizde boğulma olayları da artıyor; boğulmaları önlemek için dondurma satışı yasaklanmalı.” deniyor. Bu yoruma yöneltilebilecek en uygun eleştiri hangisidir?",
+   "options": [
+    "İki değişken de sıcak havayla artıyor olabilir; ilişki nedensellik göstermez.",
+    "Dondurma ile boğulma arasında hiçbir ilişki bulunamaz.",
+    "Veriler aylık toplandığı için hiçbir yorum yapılamaz.",
+    "Haberde sayılar verildiği için sonuç kesinlikle doğrudur."
+   ],
+   "explanation": "Yaz aylarında hem dondurma satışı hem denize girenlerin sayısı artar. Üçüncü bir değişken (sıcaklık) iki değişkeni birlikte etkiliyor olabilir; ilişkililik nedensellik değildir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "prompt": "Bir öğrenci yalnızca 5 arkadaşının boy uzunluğu ve ayakkabı numarası verisine bakarak “Türkiye’de boy uzadıkça ayakkabı numarası kesinlikle büyür.” sonucuna varıyor. Bu yorumun en zayıf yanı hangisidir?",
+   "options": [
+    "Veri çok az kişiden ve tek bir gruptan toplanmıştır; sonuç genellenemez.",
+    "Boy uzunluğu ve ayakkabı numarası nicel değişkenler değildir.",
+    "Beş kişilik bir veride iki değişken arasında ilişki hiçbir zaman görülemez.",
+    "Ayakkabı numarası her zaman boydan önce ölçülmesi gereken bir değişkendir."
+   ],
+   "explanation": "Örneklem küçük ve tek bir arkadaş grubundan seçilmiştir, bu yüzden tüm ülke için genelleme yapılamaz. Ayrıca “kesinlikle” ifadesi istatistiksel bir eğilim için uygun değildir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "Paralelkenar biçimindeki bir bahçenin köşelerinden birindeki iç açı 70° olarak ölçülüyor. Bu köşeye komşu olan köşedeki iç açı kaç derecedir?",
+   "options": [
+    "110°",
+    "70°",
+    "20°",
+    "140°"
+   ],
+   "explanation": "Paralelkenarda komşu açılar bütünlerdir: 180° − 70° = 110°. 70°, karşı açının ölçüsüdür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "Yamuk biçimindeki bir tarlanın birbirine paralel kenarları 12 m ve 20 m, bu kenarlar arasındaki uzaklık (yükseklik) 8 m’dir. Tarlanın alanı kaç m²’dir?",
+   "options": [
+    "128 m²",
+    "256 m²",
+    "160 m²",
+    "96 m²"
+   ],
+   "explanation": "Yamuğun alanı = (taban toplamı / 2) · yükseklik = (12 + 20) / 2 · 8 = 128 m². 256 m², 2’ye bölmeyi unutunca bulunur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "Bir dörtgenin köşegenlerinin eşit uzunlukta olduğu ve birbirini dik olarak ortaladığı biliniyor. Bu dörtgen kesinlikle hangisidir?",
+   "options": [
+    "Kare",
+    "Kare olmayan bir dikdörtgen",
+    "Kare olmayan bir eşkenar dörtgen",
+    "İkizkenar yamuk"
+   ],
+   "explanation": "Dikdörtgende köşegenler eşittir, eşkenar dörtgende dik ortalar. İki özelliği birlikte taşıyan dörtgen karedir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "Sınıf panosu için özel dörtgenler arasındaki ilişkileri gösteren bir şema hazırlanıyor. Şemaya yazılacak ifadelerden hangisi doğrudur?",
+   "options": [
+    "Her dikdörtgen bir paralelkenardır.",
+    "Her paralelkenar bir dikdörtgendir.",
+    "Her eşkenar dörtgen bir karedir.",
+    "Her yamuk bir paralelkenardır."
+   ],
+   "explanation": "Dikdörtgenin karşılıklı kenarları paralel olduğu için her dikdörtgen bir paralelkenardır. Tersi doğru değildir: açıları 90° olmayan paralelkenarlar vardır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "prompt": "Bir mimar, bir köşesi içeri doğru girintili olan, iç açılarından biri 200° olan beşgen biçiminde bir teras çiziyor. Bu çokgen için hangisi doğrudur?",
+   "options": [
+    "İçbükey çokgendir.",
+    "Dışbükey çokgendir.",
+    "Düzgün çokgendir.",
+    "Bir dörtgendir."
+   ],
+   "explanation": "İç açılarından en az biri 180°’den büyük olan çokgen içbükeydir. Dışbükey çokgenlerde bütün iç açılar 180°’den küçüktür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "prompt": "Bir çokgenin içinden seçilen herhangi iki noktayı birleştiren doğru parçası her zaman çokgenin içinde kalıyor. Bu çokgen için hangisi kesinlikle söylenebilir?",
+   "options": [
+    "Dışbükey bir çokgendir.",
+    "İçbükey bir çokgendir.",
+    "Bütün kenarları eşit bir çokgendir.",
+    "Dört kenarlı bir çokgendir."
+   ],
+   "explanation": "Dışbükey çokgenin tanımı budur: içindeki iki noktayı birleştiren her doğru parçası çokgenin içinde kalır. Kenarların eşit olması gerekmez."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Bal peteğindeki hücreler düzgün altıgen biçimindedir. Düzgün bir altıgenin bir iç açısı kaç derecedir?",
+   "options": [
+    "120°",
+    "108°",
+    "135°",
+    "60°"
+   ],
+   "explanation": "İç açılar toplamı (6 − 2) · 180° = 720°’dir; düzgün altıgende 720° / 6 = 120°. 108° düzgün beşgenin, 135° düzgün sekizgenin iç açısıdır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Sekizgen biçimindeki bir masa örtüsünde her köşeden, komşu olmayan bütün köşelere birer ip gerilecek. Toplam kaç ip (köşegen) gerekir?",
+   "options": [
+    "20",
+    "40",
+    "28",
+    "5"
+   ],
+   "explanation": "n kenarlı çokgenin köşegen sayısı n(n − 3) / 2’dir: 8 · 5 / 2 = 20. 40, her ipi iki kez saymakla; 28, kenarları da saymakla bulunur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Bir dışbükey çokgenin bütün dış açıları 24°’dir. Bu çokgen kaç kenarlıdır?",
+   "options": [
+    "15",
+    "12",
+    "18",
+    "24"
+   ],
+   "explanation": "Dışbükey bir çokgenin dış açıları toplamı her zaman 360°’dir: 360° / 24° = 15 kenar."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "prompt": "Kenar uzunluğu 2 cm olan düzgün altıgen biçimli bir fayans, 6 eşkenar üçgene ayrılarak alanı hesaplanıyor. Fayansın alanı kaç cm²’dir?",
+   "options": [
+    "6√3 cm²",
+    "3√3 cm²",
+    "12 cm²",
+    "24 cm²"
+   ],
+   "explanation": "Kenarı 2 cm olan bir eşkenar üçgenin alanı (√3 / 4) · 2² = √3 cm²’dir. Altı üçgen: 6√3 cm²."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "prompt": "Bir park, bir iç açısı 140° olan düzgün çokgen biçiminde tasarlanıyor. Parkın kaç kenarı vardır?",
+   "options": [
+    "9",
+    "7",
+    "10",
+    "14"
+   ],
+   "explanation": "Bir dış açı 180° − 140° = 40°’dir. Dış açılar toplamı 360° olduğundan kenar sayısı 360° / 40° = 9’dur."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "Bir dönme dolaptaki kabinin yerden yüksekliği h(t) = 20 + 15 · sin t (metre) fonksiyonu ile modelleniyor. Kabinin ulaşabileceği en büyük yükseklik kaç metredir?",
+   "options": [
+    "35 m",
+    "20 m",
+    "15 m",
+    "300 m"
+   ],
+   "explanation": "sin t en fazla 1 olabilir. En büyük yükseklik 20 + 15 · 1 = 35 m, en küçük yükseklik 20 − 15 = 5 m’dir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "Bir ses dalgası f(x) = sin x fonksiyonu ile modelleniyor. Bu fonksiyonun grafiği kendini en az kaç radyanda bir tekrar eder (esas periyot)?",
+   "options": [
+    "2π",
+    "π",
+    "π/2",
+    "4π"
+   ],
+   "explanation": "sin(x + 2π) = sin x olduğundan sinüs fonksiyonunun esas periyodu 2π’dir. π, tanjant ve kotanjant fonksiyonlarının esas periyodudur."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "Bir eğim ölçer, bir rampanın yatayla yaptığı x açısının tanjantını gösteriyor. f(x) = tan x fonksiyonu aşağıdaki x değerlerinden hangisinde tanımsızdır?",
+   "options": [
+    "x = π/2",
+    "x = 0",
+    "x = π",
+    "x = π/4"
+   ],
+   "explanation": "tan x = sin x / cos x ve cos(π/2) = 0 olduğundan x = π/2 + kπ değerlerinde tanjant tanımsızdır. tan 0 = tan π = 0, tan(π/4) = 1’dir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.2",
+   "prompt": "Bir salıncağın hareketi incelenirken sin x = 1/2 denklemine ulaşılıyor. Bu denklemin [0, 2π) aralığındaki çözümleri hangisidir?",
+   "options": [
+    "π/6 ve 5π/6",
+    "Yalnızca π/6",
+    "π/6 ve 7π/6",
+    "π/3 ve 2π/3"
+   ],
+   "explanation": "Sinüs I. ve II. bölgede pozitiftir: x = π/6 ve x = π − π/6 = 5π/6. 7π/6’da sinüs −1/2, π/3’te ise √3/2’dir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.3",
+   "prompt": "Bir laboratuvarda 500 bakteri ile başlayan kültürde bakteri sayısı her saat 2 katına çıkıyor ve N(t) = 500 · 2ᵗ ile modelleniyor. 3 saat sonra kaç bakteri olur?",
+   "options": [
+    "4000",
+    "3000",
+    "1500",
+    "1000"
+   ],
+   "explanation": "N(3) = 500 · 2³ = 500 · 8 = 4000. 3000, sayının her saat 1000 arttığını (doğrusal artış) düşünmekle bulunur."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.3",
+   "prompt": "g(x) = 2ˣ + 3 fonksiyonu, f(x) = 2ˣ üstel fonksiyonunun grafiği 3 birim yukarı ötelenerek elde ediliyor. g fonksiyonunun görüntü kümesi hangisidir?",
+   "options": [
+    "(3, ∞)",
+    "[3, ∞)",
+    "(0, ∞)",
+    "ℝ"
+   ],
+   "explanation": "2ˣ her zaman pozitiftir ama 0 değerini almaz, bu yüzden 2ˣ + 3 > 3’tür. Görüntü kümesi (3, ∞) olur; 3 değeri hiçbir zaman alınmaz."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.4",
+   "prompt": "Bir uygulamada bir değer f(x) = 10ˣ fonksiyonu ile büyütülüyor; büyütülmüş değerden x’i geri bulmak için ters fonksiyon kullanılıyor. f fonksiyonunun tersi hangisidir?",
+   "options": [
+    "f⁻¹(x) = log x",
+    "f⁻¹(x) = 1 / 10ˣ",
+    "f⁻¹(x) = x / 10",
+    "f⁻¹(x) = 10⁻ˣ"
+   ],
+   "explanation": "y = 10ˣ ise x = log y’dir; bu yüzden üstel fonksiyonun tersi logaritma fonksiyonudur. 1 / 10ˣ, ters değil “bir bölü” işlemidir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.5",
+   "prompt": "Bir öğrenci farklı tabanlarda logaritma fonksiyonlarının grafiklerini çiziyor ve hepsinin ortak bir noktadan geçtiğini fark ediyor. f(x) = log₂ x fonksiyonunun grafiği hangi noktadan kesinlikle geçer?",
+   "options": [
+    "(1, 0)",
+    "(0, 1)",
+    "(0, 0)",
+    "(2, 0)"
+   ],
+   "explanation": "Her a tabanı için logₐ 1 = 0 olduğundan grafikler (1, 0) noktasından geçer. (0, 1), üstel fonksiyonların ortak noktasıdır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.5",
+   "prompt": "Bir modelde g(x) = log₃(x − 2) + 1 fonksiyonu kullanılıyor. Bu fonksiyonun tanım kümesi hangisidir?",
+   "options": [
+    "(2, ∞)",
+    "[2, ∞)",
+    "(−2, ∞)",
+    "(0, ∞)"
+   ],
+   "explanation": "Logaritmanın içi pozitif olmalıdır: x − 2 > 0, yani x > 2. x = 2’de log₃ 0 tanımsız olduğu için 2 kümeye dâhil değildir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.6",
+   "prompt": "Bir ilçenin nüfusu her yıl %10 artıyor ve P(t) = 100 000 · (1,1)ᵗ ile modelleniyor. Nüfusun 2 katına çıkması için geçmesi gereken t süresi hangisidir?",
+   "options": [
+    "t = log 2 / log 1,1 (yaklaşık 7,3 yıl)",
+    "t = 2 / 1,1 (yaklaşık 1,8 yıl)",
+    "t = 10 yıl, çünkü 10 · %10 = %100",
+    "t = log 1,1 / log 2 (yaklaşık 0,14 yıl)"
+   ],
+   "explanation": "(1,1)ᵗ = 2 denkleminde iki tarafın logaritması alınır: t · log 1,1 = log 2. Artış her yıl bir önceki nüfus üzerinden olduğu için 10 yıldan önce 2 katına ulaşılır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.6",
+   "prompt": "Ses düzeyi L = 10 · log(I / I₀) desibel ile hesaplanıyor (I ses şiddeti). Bir müzik sisteminin ses şiddeti 100 katına çıkarılırsa ses düzeyi nasıl değişir?",
+   "options": [
+    "20 dB artar.",
+    "100 dB artar.",
+    "2 dB artar.",
+    "100 katına çıkar."
+   ],
+   "explanation": "log(100 · I / I₀) = 2 + log(I / I₀) olduğundan L, 10 · 2 = 20 dB artar. Logaritmik ölçekte çarpma, toplamaya dönüşür."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.7",
+   "prompt": "Bir mağazada önce %20 indirim, sonra 50 TL’lik kupon uygulanıyor: f(x) = 0,8x ve g(x) = x − 50. Fiyatı 500 TL olan bir ürün için ödenecek tutar (g ∘ f)(500) kaç TL’dir?",
+   "options": [
+    "350 TL",
+    "360 TL",
+    "400 TL",
+    "300 TL"
+   ],
+   "explanation": "(g ∘ f)(500) = g(f(500)) = g(400) = 350 TL. 360 TL, önce kuponu sonra indirimi uygulayan (f ∘ g)(500) değeridir; sıra sonucu değiştirir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.7",
+   "prompt": "f(x) = 2x ve g(x) = x + 3 fonksiyonları veriliyor. Bir öğrenci “Bileşke işleminde sıra önemli değildir.” diyor. (f ∘ g)(1) ve (g ∘ f)(1) değerleri hangisidir?",
+   "options": [
+    "(f ∘ g)(1) = 8 ve (g ∘ f)(1) = 5",
+    "(f ∘ g)(1) = 8 ve (g ∘ f)(1) = 8",
+    "(f ∘ g)(1) = 5 ve (g ∘ f)(1) = 5",
+    "(f ∘ g)(1) = 5 ve (g ∘ f)(1) = 8"
+   ],
+   "explanation": "f(g(1)) = f(4) = 8, g(f(1)) = g(2) = 5. Sonuçlar farklı olduğu için öğrencinin iddiası yanlıştır: bileşke işlemi genellikle değişmeli değildir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.8",
+   "prompt": "Bir öğrenci kulübü tanesi 15 TL’ye kurabiye satıyor: gelir G(x) = 15x. Maliyet M(x) = 5x + 200’dür. Kâr fonksiyonu K(x) = G(x) − M(x) ise kulüp en az kaç kurabiye satınca zarar etmez?",
+   "options": [
+    "20",
+    "40",
+    "13",
+    "10"
+   ],
+   "explanation": "K(x) = 15x − (5x + 200) = 10x − 200. K(x) ≥ 0 için x ≥ 20 olmalıdır. 40, 200’ü 5’e; 13, 200’ü 15’e bölmekle bulunan hatalı sonuçlardır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.8",
+   "prompt": "f(x) = x² ve g(x) = 3x fonksiyonları ile yeni fonksiyonlar oluşturuluyor. (f + g)(2) ifadesinin değeri kaçtır?",
+   "options": [
+    "10",
+    "24",
+    "16",
+    "5"
+   ],
+   "explanation": "(f + g)(2) = f(2) + g(2) = 4 + 6 = 10. 24, iki değerin çarpımı olan (f · g)(2)’dir."
+  }
+ ]
+}

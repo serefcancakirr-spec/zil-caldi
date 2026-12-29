@@ -1,0 +1,502 @@
+{
+ "grade": "11",
+ "subject": "Fizik",
+ "themes": [
+  "Kuvvet ve Hareket",
+  "Elektrik ve Manyetizma",
+  "Optik"
+ ],
+ "outcomes": {
+  "FİZ.11.1.1": "Serbest düşme hareketi yapan cisimlerin ivmesine yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.11.1.2": "Serbest düşme hareketi ile ilgili kanıt kullanabilme",
+  "FİZ.11.1.3": "İki boyutta sabit ivmeli hareket ile ilgili tümevarımsal akıl yürütebilme",
+  "FİZ.11.1.4": "Newton'ın Hareket Yasaları ile ilgili tümevarımsal akıl yürütebilme",
+  "FİZ.11.1.5": "Newton'ın Hareket Yasalarını serbest cisim diyagramını kullanarak yorumlayabilme",
+  "FİZ.11.1.6": "Statik ve kinetik sürtünme kuvvetlerini karşılaştırabilme",
+  "FİZ.11.1.7": "Sürtünme kuvvetinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.11.1.8": "Limit hızı etkileyen değişkenler ile ilgili bilimsel çıkarım yapabilme",
+  "FİZ.11.1.9": "Düzgün çembersel hareket yapan cisimlerin yörüngeleri ve hız vektörleri hakkında anolojik akıl yürütebilme",
+  "FİZ.11.1.10": "Düzgün çembersel hareketin değişkenler arasındaki ilişkilerin matematiksel olarak modellemesine ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.1": "Elektrik yükleri arasındaki elektriksel kuvvetin matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.2": "Elektriksel alanın matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.3": "Faraday kafesi ve Faraday kafesinin kullanım alanları ile ilgili bilgi toplayabilme",
+  "FİZ.11.2.4": "Mıknatısların birbiriyle etkileşimine yönelik bilimsel gözlem yapabilme",
+  "FİZ.11.2.5": "Üzerinden akım geçen düz bir iletken telin oluşturduğu manyetik alana ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.6": "Akım makarasının merkez ekseninde oluşan manyetik alanın matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.7": "Elektromıknatısların kullanım alanlarına ilişkin bilgi toplayabilme",
+  "FİZ.11.2.8": "Manyetik alanda akım geçen düz bir tele etki eden kuvvete ilişkin matematiksel modele yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.9": "Manyetik alanda akım geçen düz bir tele etki eden kuvvet ile ilgili deneyimini elektrik motorlarının çalışma prensibine yansıtabilme",
+  "FİZ.11.2.10": "Manyetik akıya etki eden etmenleri çözümleyebilme",
+  "FİZ.11.2.11": "İndüksiyon geriliminin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.11.2.12": "İndüklenme sonucu oluşan alternatif (değişken) akım hakkında bilimsel çıkarım yapabilme",
+  "FİZ.11.2.13": "Transformatörün yapısı ve kullanım alanlarına yönelik bilimsel çıkarım yapabilme",
+  "FİZ.11.3.1": "Işık şiddeti, ışık akısı ve aydınlanma kavramlarına ilişkin bilimsel çıkarım yapabilme",
+  "FİZ.11.3.2": "Düzlem aynaları kullanarak bilimsel mode oluşturabilme",
+  "FİZ.11.3.3": "Küresel aynaların özelliklerine ilişkin karşılaştırma yapabilme",
+  "FİZ.11.3.4": "Küresel aynalarda görüntü oluşumu ile ilgili deney yapabilme",
+  "FİZ.11.3.5": "Işığın saydam ortamlardaki davranışını kullanarak deney yapabilme",
+  "FİZ.11.3.6": "Saydam ortamlarda görünür derinliğin, gerçek derinlik ve ortamların ışığı kırma indislerine bağlı olarak değiştiğine ilişkin bilimsel gözlem yapabilme",
+  "FİZ.11.3.7": "Fiber optik malzemelerin yapısı, çalışma prensibi ve kullanım alanlarına ilişkin bilgi toplayabilme",
+  "FİZ.11.3.8": "Prizmalar ve prizmalar ile kurulan birleşik sistemlerde ışığın izlediği yola ilişkin tümdengelimsel akıl yürütebilme",
+  "FİZ.11.3.9": "Merceklerin özelliklerine ilişkin karşılaştırma yapabilme",
+  "FİZ.11.3.10": "Merceklerde görüntü oluşumu ile ilgili deney yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.1",
+   "prompt": "Hava direncinin ihmal edildiği bir ortamda 1 kg ve 5 kg kütleli iki bilye aynı yükseklikten aynı anda serbest bırakılıyor. Hangisi doğrudur?",
+   "options": [
+    "İkisi de aynı ivmeyle düşer ve yere aynı anda ulaşır.",
+    "5 kg’lık bilye 5 kat büyük ivmeyle düşer.",
+    "1 kg’lık bilye daha hafif olduğu için daha hızlı düşer.",
+    "5 kg’lık bilye önce ulaşır ama ivmeleri aynıdır."
+   ],
+   "explanation": "Serbest düşmede ivme kütleden bağımsızdır ve g’ye eşittir. Ağır cisimlerin daha hızlı düştüğü düşüncesi yaygın bir kavram yanılgısıdır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.2",
+   "prompt": "Serbest bırakılan bir topun 0,1 s aralıklarla fotoğrafı çekiliyor. Ardışık görüntüler arasındaki uzaklıklar sırasıyla 5 cm, 15 cm, 25 cm ve 35 cm ölçülüyor. Bu veriler hangi iddiayı destekler?",
+   "options": [
+    "Top sabit ivmeyle hızlanan bir hareket yapmaktadır.",
+    "Top sabit hızla düşmektedir.",
+    "Topun ivmesi her aralıkta artmaktadır.",
+    "Topun hızı her aralıkta azalmaktadır."
+   ],
+   "explanation": "Eşit sürelerde alınan yollar artıyor, yani hız artıyor. Yollar arasındaki fark her seferinde aynı (10 cm) olduğundan ivme sabittir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "prompt": "Masanın kenarından yatay olarak fırlatılan bir bilye ile aynı anda aynı yükseklikten serbest bırakılan özdeş bir bilye var. Hava direnci ihmal edilirse hangisi doğrudur?",
+   "options": [
+    "İkisi yere aynı anda ulaşır.",
+    "Yatay fırlatılan bilye daha geç ulaşır.",
+    "Yatay fırlatılan bilye daha önce ulaşır.",
+    "Kütlesi daha büyük olan bilye yere önce ulaşır."
+   ],
+   "explanation": "Yatay ve düşey hareketler birbirinden bağımsızdır. İki bilyenin de düşey başlangıç hızı sıfır ve ivmesi g olduğu için düşme süreleri eşittir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "prompt": "Yerden 20 m yükseklikteki bir binanın çatısından 10 m/s hızla yatay olarak bir top atılıyor. Top, binanın dibinden kaç metre uzağa düşer? (g = 10 m/s², hava direnci yok)",
+   "options": [
+    "20 m",
+    "10 m",
+    "40 m",
+    "200 m"
+   ],
+   "explanation": "Düşme süresi: 20 = ½ · 10 · t² → t = 2 s. Yatay hız sabit kaldığı için yatay uzaklık 10 · 2 = 20 m’dir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.4",
+   "prompt": "Hareket hâlindeki bir otobüs aniden fren yaptığında ayakta duran yolcular öne doğru savrulur. Bunun en uygun açıklaması hangisidir?",
+   "options": [
+    "Yolcuların gövdesi hareket durumunu korumaya devam eder (eylemsizlik).",
+    "Otobüs, fren sırasında yolcuları öne doğru iten bir kuvvet uygular.",
+    "Fren yapıldığında yolcuların kütlesi kısa bir süre için artar.",
+    "Fren sırasında yolcuların ağırlık kuvveti öne doğru yön değiştirir."
+   ],
+   "explanation": "Newton’ın birinci yasasına göre cisimler hareket durumlarını korumak ister. Otobüs yavaşlarken yolcuların gövdesi aynı hızla ilerlemeye devam eder."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "prompt": "Yatay bir masanın üzerinde durgun duran bir kitap için serbest cisim diyagramı çiziliyor. Diyagramda hangi kuvvetler bulunmalıdır?",
+   "options": [
+    "Aşağı yönlü ağırlık ve ona eşit büyüklükte yukarı yönlü tepki kuvveti",
+    "Yalnızca aşağı yönlü ağırlık kuvveti",
+    "Aşağı yönlü ağırlık ve yatay yönde bir itme kuvveti",
+    "Ağırlıktan daha büyük, yukarı yönlü bir tepki kuvveti ve ağırlık"
+   ],
+   "explanation": "Kitap durgun olduğu için net kuvvet sıfırdır. Ağırlık ile masanın uyguladığı tepki kuvveti eşit büyüklükte ve zıt yönlüdür."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "prompt": "2 kg kütleli bir kutuya yatay doğrultuda 10 N’luk kuvvet uygulanıyor. Kutu ile zemin arasındaki sürtünme kuvveti 4 N’dur. Kutunun ivmesi kaç m/s²’dir?",
+   "options": [
+    "3 m/s²",
+    "5 m/s²",
+    "7 m/s²",
+    "2 m/s²"
+   ],
+   "explanation": "Net kuvvet 10 − 4 = 6 N’dur. F = m · a → 6 = 2 · a → a = 3 m/s². 5 m/s², sürtünmeyi hesaba katmamakla bulunur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.6",
+   "prompt": "Ağır bir dolabı yerinden oynatmak, kaymaya başladıktan sonra itmeye devam etmekten daha zordur. Bunun nedeni hangisidir?",
+   "options": [
+    "En büyük statik sürtünme kuvveti, kinetik sürtünme kuvvetinden büyüktür.",
+    "Kinetik sürtünme kuvveti, statik sürtünme kuvvetinden büyüktür.",
+    "Dolap kaymaya başlayınca ağırlığı azalır.",
+    "Hareket eden cisimlere hiçbir sürtünme kuvveti etki etmez."
+   ],
+   "explanation": "Cismi harekete geçirmek için en büyük statik sürtünme kuvvetini aşmak gerekir. Hareket başladıktan sonra daha küçük olan kinetik sürtünme etki eder."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.7",
+   "prompt": "Yatay bir yüzeyde kayan bir kutunun üzerine özdeş ikinci bir kutu konuyor. Yüzey aynı kaldığına göre kutulara etki eden kinetik sürtünme kuvveti nasıl değişir?",
+   "options": [
+    "2 katına çıkar.",
+    "Değişmez, çünkü yüzey aynıdır.",
+    "Yarıya iner.",
+    "4 katına çıkar."
+   ],
+   "explanation": "Sürtünme kuvveti f = k · N’dir. Yüzey aynı olduğu için k değişmez; dik tepki kuvveti N 2 katına çıktığı için sürtünme kuvveti de 2 katına çıkar."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.8",
+   "prompt": "Bir paraşütçü paraşütünü açtıktan bir süre sonra sabit hızla inmeye başlıyor. Bu sabit hıza (limit hız) ulaşılmasının nedeni hangisidir?",
+   "options": [
+    "Hava direnci ağırlığa eşitlenir ve net kuvvet sıfır olur.",
+    "Paraşütçünün ağırlığı sıfıra iner.",
+    "Yer çekimi ivmesi yere yaklaştıkça sıfırlanır.",
+    "Hava direnci ağırlıktan büyük kalmaya devam eder."
+   ],
+   "explanation": "Hız arttıkça hava direnci artar. Hava direnci ağırlığa eşit olduğunda net kuvvet, dolayısıyla ivme sıfır olur ve cisim sabit hızla iner."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.8",
+   "prompt": "Kütleleri eşit iki paraşütçüden birinin paraşütü diğerininkinden daha geniştir. Paraşütçülerin limit hızları için hangisi doğrudur?",
+   "options": [
+    "Geniş paraşütlü olanın limit hızı daha küçüktür.",
+    "Limit hızları eşittir, çünkü kütleleri aynıdır.",
+    "Geniş paraşütlü olanın limit hızı daha büyüktür.",
+    "Paraşütün genişliği limit hızı değil, yalnızca iniş yönünü etkiler."
+   ],
+   "explanation": "Kesit alanı büyüdükçe aynı hızda hava direnci artar. Hava direnci ağırlığa daha düşük bir hızda eşitlenir, bu yüzden limit hız küçük olur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.9",
+   "prompt": "Bir çekiç atıcısı, ipin ucundaki çekici çembersel bir yolda döndürürken ipi bırakıyor. Hava direnci ihmal edilirse çekiç hangi doğrultuda hareket etmeye başlar?",
+   "options": [
+    "Bırakıldığı noktada çembere teğet doğrultuda",
+    "Çemberin merkezine doğru, yarıçap doğrultusunda",
+    "Merkezden dışarıya doğru, yarıçap doğrultusunda",
+    "Bir süre daha aynı çembersel yolda dönerek"
+   ],
+   "explanation": "Düzgün çembersel harekette hız vektörü her an çembere teğettir. İp bırakılınca merkezcil kuvvet ortadan kalkar ve çekiç o andaki hız doğrultusunda gider."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.10",
+   "prompt": "Bir araba aynı yarıçaplı bir virajı önce 10 m/s, sonra 20 m/s sabit süratle dönüyor. Arabanın merkezcil ivmesi kaç katına çıkar?",
+   "options": [
+    "4 katına",
+    "2 katına",
+    "Değişmez",
+    "8 katına"
+   ],
+   "explanation": "Merkezcil ivme a = v² / r’dir. Hız 2 katına çıkınca ivme 2² = 4 katına çıkar. Bu yüzden virajlara yüksek hızla girmek tehlikelidir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.10",
+   "prompt": "Bir oyuncak tren, yarıçapı 2 m olan çembersel bir rayda 4 s’lik periyotla düzgün olarak dönüyor. Trenin çizgisel hızı kaç m/s’dir? (π = 3 alınız.)",
+   "options": [
+    "3 m/s",
+    "6 m/s",
+    "1,5 m/s",
+    "12 m/s"
+   ],
+   "explanation": "Çizgisel hız v = 2πr / T = 2 · 3 · 2 / 4 = 3 m/s. 12, çemberin çevresidir; periyoda bölmek gerekir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.1",
+   "prompt": "İki noktasal elektrik yükü arasındaki uzaklık 2 katına çıkarılıyor; yüklerin büyüklüğü değişmiyor. Yükler arasındaki elektriksel kuvvet nasıl değişir?",
+   "options": [
+    "Dörtte birine iner.",
+    "Yarıya iner.",
+    "2 katına çıkar.",
+    "Değişmez."
+   ],
+   "explanation": "Coulomb yasasına göre F = k · q₁ · q₂ / d²’dir. Uzaklık 2 katına çıkınca kuvvet 2² = 4’e bölünür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.2",
+   "prompt": "Noktasal bir yükün kendisinden d uzaklıkta oluşturduğu elektrik alanın büyüklüğü E’dir. Aynı yükün 3d uzaklıkta oluşturduğu elektrik alanın büyüklüğü nedir?",
+   "options": [
+    "E/9",
+    "E/3",
+    "3E",
+    "9E"
+   ],
+   "explanation": "Noktasal yükün elektrik alanı E = k · q / d²’dir. Uzaklık 3 katına çıkınca alan 3² = 9’a bölünür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.3",
+   "prompt": "Fırtınada bir otomobile yıldırım düştüğünde, içindeki yolcular genellikle zarar görmez. Bu durumun en uygun açıklaması hangisidir?",
+   "options": [
+    "Metal kasa Faraday kafesi gibi davranır; içte elektrik alan oluşmaz.",
+    "Lastik tekerlekler yıldırımın akımını tamamen yalıtarak yere ulaşmasını önler.",
+    "Araç içindeki hava elektrik yüklü olduğu için yıldırımı geri iter.",
+    "Yıldırım, hareketsiz duran metal araçlara hiçbir zaman düşmez."
+   ],
+   "explanation": "Yükler iletken kasanın dış yüzeyinde dağılır, kapalı iletkenin içinde elektrik alan sıfır olur. Lastiklerin koruduğu düşüncesi yaygın bir yanılgıdır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.4",
+   "prompt": "Bir öğrenci çubuk mıknatısı tam ortasından ikiye kesiyor ve parçaları demir tozlarına yaklaştırıyor. Hangi gözlemi yapması beklenir?",
+   "options": [
+    "Her parça yine N ve S kutbu olan bir mıknatıs olur.",
+    "Bir parça yalnızca N, diğeri yalnızca S kutbu olur.",
+    "Parçaların mıknatıslık özelliği tamamen kaybolur.",
+    "Parçalar demir tozlarını çekmez, yalnızca birbirini iter."
+   ],
+   "explanation": "Mıknatıs ne kadar küçük parçalara bölünürse bölünsün her parçanın N ve S kutbu olur. Tek kutuplu mıknatıs elde edilemez."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.5",
+   "prompt": "Üzerinden akım geçen düz bir telin yakınına konan pusulanın iğnesi sapıyor. Akım değişmeden pusula telden uzaklaştırılırsa ne gözlenir?",
+   "options": [
+    "Sapma azalır, çünkü manyetik alan uzaklıkla azalır.",
+    "Sapma artar, çünkü manyetik alan uzaklıkla artar.",
+    "Sapma değişmez, çünkü akım aynı kalmıştır.",
+    "İğne her durumda tele doğru döner, sapma değişmez."
+   ],
+   "explanation": "Düz telin oluşturduğu manyetik alan akımla doğru, uzaklıkla ters orantılıdır (B ∝ I / d). Uzaklaştıkça alan zayıflar."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.6",
+   "prompt": "Bir akım makarasının (bobin) uzunluğu ve üzerinden geçen akım aynı kalırken sarım sayısı 2 katına çıkarılıyor. Makaranın merkez eksenindeki manyetik alan nasıl değişir?",
+   "options": [
+    "2 katına çıkar.",
+    "Yarıya iner.",
+    "4 katına çıkar.",
+    "Değişmez."
+   ],
+   "explanation": "Akım makarasının merkezindeki manyetik alan B = μ₀ · N · I / L’dir. Sarım sayısı N 2 katına çıkınca alan da 2 katına çıkar."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.7",
+   "prompt": "Hurdalıklarda ağır demir parçaları kaldıran vinçlerde kalıcı mıknatıs yerine elektromıknatıs kullanılır. Bunun en önemli nedeni hangisidir?",
+   "options": [
+    "Akım kesilince mıknatıslık biter; yük istenen yere bırakılabilir.",
+    "Elektromıknatıslar çalışırken hiç elektrik enerjisi harcamaz.",
+    "Elektromıknatıslar demir dışındaki bütün metalleri de çeker.",
+    "Kalıcı mıknatıslar demir parçalarını hiçbir şekilde çekemez."
+   ],
+   "explanation": "Elektromıknatısın manyetik alanı akım geçtiği sürece vardır. Akım kesilince yük bırakılır; akım artırılarak çekim gücü de ayarlanabilir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.8",
+   "prompt": "Büyüklüğü 0,5 T olan düzgün bir manyetik alana dik olarak yerleştirilen 0,4 m uzunluğundaki telden 5 A akım geçiyor. Tele etki eden manyetik kuvvet kaç N’dur?",
+   "options": [
+    "1 N",
+    "10 N",
+    "0,1 N",
+    "4 N"
+   ],
+   "explanation": "F = B · I · L = 0,5 · 5 · 0,4 = 1 N. Tel alana dik olduğu için kuvvet en büyük değerindedir."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.9",
+   "prompt": "Bir öğrenci oyuncak arabanın küçük elektrik motorunu söküyor; içinde mıknatıslar ve tel sarılı bir bobin görüyor. Motorda bobinin dönmesini sağlayan temel etki hangisidir?",
+   "options": [
+    "Manyetik alanda akım taşıyan tellere etki eden kuvvet",
+    "Bobinin akımla ısınarak genleşmesi",
+    "Mıknatısın bobini elektrostatik olarak itmesi",
+    "Akımın bobinin kütlesini azaltması"
+   ],
+   "explanation": "Manyetik alandaki akım geçen tele kuvvet etki eder. Bobinin iki kenarına zıt yönlü kuvvetler etki ettiği için bobin döner; elektrik enerjisi hareket enerjisine dönüşür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.10",
+   "prompt": "Tel bir halkanın düzlemi başlangıçta düzgün bir manyetik alanın çizgilerine paraleldir. Halka, düzlemi alan çizgilerine dik olacak şekilde döndürülürse halkadan geçen manyetik akı nasıl değişir?",
+   "options": [
+    "Sıfırdan en büyük değerine çıkar.",
+    "En büyük değerinden sıfıra iner.",
+    "Değişmez, çünkü manyetik alan aynıdır.",
+    "Halkanın alanı küçüldüğü için yarıya iner."
+   ],
+   "explanation": "Manyetik akı Φ = B · A · cos θ’dır (θ, alan ile halka düzleminin normali arasındaki açı). Düzlem alana paralelken akı sıfır, dik olduğunda en büyüktür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.11",
+   "prompt": "Bir mıknatıs, uçları galvanometreye bağlı bir bobine önce yavaşça, sonra hızlıca yaklaştırılıyor. Hızlı yaklaştırmada galvanometre için hangisi gözlenir?",
+   "options": [
+    "Daha büyük sapma gösterir.",
+    "Daha küçük sapma gösterir.",
+    "Hiç sapma göstermez, çünkü mıknatıs aynıdır.",
+    "Yalnızca mıknatıs durduğunda sapma gösterir."
+   ],
+   "explanation": "İndüksiyon gerilimi manyetik akının değişim hızıyla orantılıdır (ε = −ΔΦ / Δt). Hızlı yaklaştırmada akı daha hızlı değişir, akım büyür. Mıknatıs durunca akım oluşmaz."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.12",
+   "prompt": "Bir jeneratörde bobin, düzgün bir manyetik alan içinde sabit hızla döndürülüyor. Bobinde oluşan akım için hangisi doğrudur?",
+   "options": [
+    "Yönü ve büyüklüğü periyodik olarak değişen alternatif akımdır.",
+    "Yönü hiç değişmeyen, büyüklüğü sabit doğru akımdır.",
+    "Bobin döndükçe büyüklüğü sürekli artan bir akımdır.",
+    "Akım yalnızca bobin durduğu anlarda oluşur."
+   ],
+   "explanation": "Bobin dönerken akı sürekli ve periyodik olarak değişir; her yarım turda akımın yönü değişir. Evlerdeki elektrik de bu şekilde üretilen alternatif akımdır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "prompt": "Bir transformatörün birinci (primer) sargısında 200, ikinci (sekonder) sargısında 20 sarım vardır. Primer sargıya 220 V alternatif gerilim uygulanırsa sekonder gerilimi kaç volttur?",
+   "options": [
+    "22 V",
+    "2200 V",
+    "220 V",
+    "11 V"
+   ],
+   "explanation": "Vₛ / Vₚ = Nₛ / Nₚ → Vₛ = 220 · 20 / 200 = 22 V. Sekonder sarım sayısı az olduğu için bu bir düşürücü transformatördür."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "prompt": "Bir öğrenci transformatörün primer sargısını pile (doğru akım) bağlıyor ve sekonder sargıda sürekli bir gerilim oluşmadığını görüyor. Bunun nedeni hangisidir?",
+   "options": [
+    "Doğru akım değişmeyen bir manyetik akı oluşturur; indüksiyon için akı değişmelidir.",
+    "Pilin gerilimi transformatörün çalışması için her zaman çok yüksektir.",
+    "Doğru akım, demir çekirdekte hiçbir manyetik alan oluşturmaz.",
+    "Sekonder sargının sarım sayısı primer sargıdan az olduğu için gerilim oluşmaz."
+   ],
+   "explanation": "Transformatör indüksiyonla çalışır. Doğru akım sabit bir manyetik alan oluşturur; akı değişmediği için sekonderde sürekli gerilim indüklenmez."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.1",
+   "prompt": "Bir masa lambası kitaptan 1 m uzaktayken kitabın aydınlanması E’dir. Lamba, ışığı kitaba yine dik gelecek şekilde 2 m uzağa taşınırsa aydınlanma ne olur?",
+   "options": [
+    "E/4",
+    "E/2",
+    "E",
+    "2E"
+   ],
+   "explanation": "Aydınlanma E = I / d²’dir. Uzaklık 2 katına çıkınca aydınlanma 2² = 4’e bölünür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.2",
+   "prompt": "Düz bir aynanın 2 m önünde duran bir öğrenci aynaya doğru 0,5 m yaklaşıyor. Öğrenci ile aynadaki görüntüsü arasındaki uzaklık kaç metre olur?",
+   "options": [
+    "3 m",
+    "1,5 m",
+    "3,5 m",
+    "4 m"
+   ],
+   "explanation": "Düz aynada görüntü aynanın arkasında, cisimle aynı uzaklıkta oluşur. Öğrenci aynaya 1,5 m uzakta olduğu için görüntüsüyle arasındaki uzaklık 1,5 + 1,5 = 3 m’dir."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.3",
+   "prompt": "Mağazalardaki güvenlik aynaları ve araçların yan aynaları genellikle tümsek aynadır. Bunun nedeni hangisidir?",
+   "options": [
+    "Tümsek ayna geniş bir görüş alanı sağlar; görüntü düz ve küçüktür.",
+    "Tümsek ayna cisimlerin görüntüsünü ters ve büyük oluşturur.",
+    "Tümsek ayna gerçek görüntü oluşturur, görüntü perdeye düşer.",
+    "Tümsek ayna gelen ışığı odakta toplayarak çevreyi aydınlatır."
+   ],
+   "explanation": "Tümsek aynada görüntü her zaman sanal, düz ve cisimden küçüktür; bu sayede daha geniş bir alan görülür. Işığı odakta toplayan çukur aynadır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.4",
+   "prompt": "Makyaj aynası olarak kullanılan çukur aynada yüz, aynaya odak uzaklığından daha yakın tutuluyor. Oluşan görüntü için hangisi doğrudur?",
+   "options": [
+    "Düz, cisimden büyük ve sanal",
+    "Ters, cisimden küçük ve gerçek",
+    "Ters, cisimle aynı boyda ve gerçek",
+    "Düz, cisimden küçük ve sanal"
+   ],
+   "explanation": "Çukur aynada cisim odak ile ayna arasındayken görüntü aynanın arkasında, düz, büyük ve sanal olur. Makyaj ve tıraş aynaları bu yüzden çukurdur."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.5",
+   "prompt": "Bir öğrenci lazer ışığını havadan suya eğik olarak gönderiyor. Işık suya geçerken hangisi gözlenir?",
+   "options": [
+    "Hızı azalır ve normale yaklaşarak kırılır.",
+    "Hızı artar ve normale yaklaşarak kırılır.",
+    "Hızı azalır ve normalden uzaklaşarak kırılır.",
+    "Hızı değişmez, yalnızca yönü değişir."
+   ],
+   "explanation": "Su, havadan daha yoğun bir ortamdır (kırılma indisi büyük). Işık yoğun ortama geçerken yavaşlar ve normale yaklaşır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.6",
+   "prompt": "Gerçek derinliği 2 m olan bir havuza havadan, yukarıdan dik olarak bakılıyor. Suyun kırılma indisi 4/3, havanınki 1 ise havuzun görünür derinliği kaç metredir?",
+   "options": [
+    "1,5 m",
+    "2 m",
+    "2,67 m",
+    "1 m"
+   ],
+   "explanation": "Dik bakışta görünür derinlik = gerçek derinlik · (n gözlemci / n cisim) = 2 · 1 / (4/3) = 1,5 m. Havuzlar bu yüzden olduğundan sığ görünür."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.7",
+   "prompt": "İnternet verisi, cam liflerden yapılmış fiber optik kablolarla ışık sinyali olarak çok uzak mesafelere taşınır. Işığın lif boyunca dışarı kaçmadan ilerlemesini sağlayan olay hangisidir?",
+   "options": [
+    "Tam yansıma",
+    "Işığın kırınımı",
+    "Işığın soğurulması",
+    "Işığın saçılması"
+   ],
+   "explanation": "Işık, lifin içinden dışına (kırılma indisi daha küçük ortama) sınır açısından büyük açıyla geldiği için tamamen geri yansır ve lif boyunca ilerler."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.8",
+   "prompt": "Beyaz ışık cam bir prizmadan geçtiğinde renklerine ayrılıyor. Bu durumun nedeni hangisidir?",
+   "options": [
+    "Camın kırılma indisi her renk için farklıdır, renkler farklı açılarla kırılır.",
+    "Prizma, beyaz ışığa kendi içindeki renkleri ekler.",
+    "Bütün renkler aynı açıyla kırılır ama farklı açılarla yansır.",
+    "Prizma yalnızca kırmızı ışığı geçirip diğer renkleri boyar."
+   ],
+   "explanation": "Beyaz ışık bütün renkleri içerir. Camın kırılma indisi renge göre değiştiği için her renk farklı miktarda kırılır; mor en çok, kırmızı en az kırılır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.9",
+   "prompt": "Bir öğrenci büyüteçle güneş ışığını bir noktada toplayarak kâğıdı ısıtıyor. Büyüteç ve kullanılan mercek türü için hangisi doğrudur?",
+   "options": [
+    "İnce kenarlı (yakınsak) mercektir; paralel ışınları odakta toplar.",
+    "Kalın kenarlı (ıraksak) mercektir; paralel ışınları odakta toplar.",
+    "Kalın kenarlı mercektir; ışınları dağıttığı için kâğıdı ısıtır.",
+    "İnce kenarlı mercektir; ışınları dağıtarak kâğıdı ısıtır."
+   ],
+   "explanation": "İnce kenarlı (yakınsak) mercekler paralel ışınları odak noktasında toplar. Kalın kenarlı (ıraksak) mercekler ışınları dağıtır."
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.10",
+   "prompt": "Bir öğrenci yakınsak merceğin önüne, merceğe odak uzaklığının iki katından daha uzak bir mesafeye mum koyuyor ve görüntüyü perdede elde ediyor. Görüntü için hangisi doğrudur?",
+   "options": [
+    "Ters, cisimden küçük ve gerçek",
+    "Düz, cisimden büyük ve sanal",
+    "Ters, cisimden büyük ve gerçek",
+    "Düz, cisimden küçük ve sanal"
+   ],
+   "explanation": "Cisim 2F’nin dışındayken görüntü merceğin arkasında F ile 2F arasında, ters, küçük ve gerçek oluşur. Fotoğraf makinesi bu ilkeyle çalışır."
+  }
+ ]
+}

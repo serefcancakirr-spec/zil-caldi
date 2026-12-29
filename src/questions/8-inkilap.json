@@ -1,0 +1,1501 @@
+{
+ "grade": "8",
+ "subject": "T.C. İnkılap Tarihi",
+ "themes": [
+  "Bir Kahraman Doğuyor",
+  "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+  "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+  "Atatürkçülük ve Çağdaşlaşan Türkiye",
+  "Demokratikleşme Çabaları",
+  "Atatürk Dönemi Türk Dış Politikası",
+  "Atatürk’ün Ölümü ve Sonrası"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’in çocukluğunu geçirdiği Selanik’te farklı dinlerden ve milletlerden insanlar bir arada yaşıyordu. Avrupa’dan gelen yeni fikirler, gazeteler ve dernekler aracılığıyla şehirde hızla yayılıyordu. Bu bilgiler, Selanik’in Mustafa Kemal’e en çok hangi katkıyı sağladığını gösterir?",
+   "options": [
+    "Farklı fikirlere açık ve yenilikçi bir düşünce yapısı kazanmasına",
+    "Askerlik mesleğini seçmesinde annesinin etkili olmasına",
+    "Matematik öğretmeninin ona “Kemal” adını vermesine",
+    "Askerî başarılarının temelini Selanik’te atmasına"
+   ],
+   "explanation": "Metin, farklı kültürlerin ve yeni fikirlerin bulunduğu bir ortamı anlatıyor; bu da açık fikirli ve yenilikçi bir düşünce yapısını destekler. Diğer seçeneklerdeki bilgilerin bir kısmı doğru olsa da metinden çıkarılamaz."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Mondros Ateşkes Antlaşması’nın 7. maddesi, İtilaf Devletleri’ne güvenliklerini tehdit eden bir durum olursa herhangi bir stratejik noktayı işgal etme hakkı veriyordu. Bu madde, İtilaf Devletleri’nin aşağıdakilerden hangisini amaçladığını gösterir?",
+   "options": [
+    "İstedikleri zaman ve istedikleri yeri işgal edebilmeyi",
+    "Osmanlı ordusunu güçlendirmeyi",
+    "Türk milletinin bağımsızlığını tanımayı",
+    "Savaşı yeniden başlatmayı"
+   ],
+   "explanation": "“Güvenliği tehdit eden durum” ifadesi belirsizdir; İtilaf Devletleri bu maddeyi bahane ederek istedikleri yeri işgal edebilecekti. Antlaşma Osmanlı ordusunu güçlendirmeyi değil, dağıtmayı amaçlıyordu."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Amasya Genelgesi’nde yer alan “Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.” ifadesi ilk kez neyin dile getirildiğini gösterir?",
+   "options": [
+    "Kurtuluşun millî irade ile sağlanacağının",
+    "Saltanatın kaldırıldığının",
+    "Cumhuriyetin ilan edildiğinin",
+    "Manda ve himayenin kabul edildiğinin"
+   ],
+   "explanation": "Bu ifadeyle kurtuluşun yöntemi, yani millî iradeye dayanma, ilk kez açıkça belirtilmiştir. Saltanatın kaldırılması (1922) ve cumhuriyetin ilanı (1923) daha sonradır; genelge manda ve himayeye karşıdır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "23 Nisan 1920’de Türkiye Büyük Millet Meclisinin açılması aşağıdakilerden hangisinin göstergesidir?",
+   "options": [
+    "Millî egemenliğe dayalı yeni bir yönetimin kurulmasının",
+    "Osmanlı Devleti’nin I. Dünya Savaşı’na girmesinin",
+    "Saltanatın güçlendirilmesinin",
+    "İtilaf Devletleri ile ittifak kurulmasının"
+   ],
+   "explanation": "TBMM, milletin seçtiği temsilcilerden oluşur ve yetkisini milletten alır; bu, millî egemenliğe dayalı yeni bir yönetimin başlangıcıdır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Kütahya-Eskişehir Savaşları’ndaki geri çekilmenin ardından TBMM, Başkomutanlık Kanunu ile Mustafa Kemal’e Meclisin yetkilerini üç ay süreyle kullanma yetkisi verdi. Bu kararın amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Ordunun ihtiyaçlarını hızla karşılamak ve orduyu tek elden yönetmek",
+    "Saltanatı kaldırmak",
+    "Hemen bir barış antlaşması imzalamak",
+    "Meclisi kapatmak"
+   ],
+   "explanation": "Zor bir dönemde kararların hızla alınması ve ordunun tek elden yönetilmesi gerekiyordu. Yetki süreli verildi; Meclis kapanmadı, saltanat ise 1922’de kaldırıldı."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "1 Kasım 1922’de saltanatın kaldırılmasıyla aşağıdakilerden hangisi gerçekleşmiştir?",
+   "options": [
+    "Osmanlı Devleti hukuken sona ermiştir.",
+    "Cumhuriyet ilan edilmiştir.",
+    "Halifelik kaldırılmıştır.",
+    "Kadınlara seçme ve seçilme hakkı verilmiştir."
+   ],
+   "explanation": "Saltanatın kaldırılmasıyla Osmanlı Devleti hukuken sona erdi. Cumhuriyet 29 Ekim 1923’te ilan edildi, halifelik 1924’te kaldırıldı, kadınlara milletvekili seçme ve seçilme hakkı 1934’te verildi."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "1928’de Latin harflerine dayalı yeni Türk alfabesinin kabul edilmesinin temel amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Okuma yazma öğrenmeyi kolaylaştırarak okuryazar oranını artırmak",
+    "Osmanlı Devleti’ni yeniden kurmak",
+    "Dış ticareti azaltmak",
+    "Eğitimi yalnızca şehirlerle sınırlamak"
+   ],
+   "explanation": "Yeni alfabe Türkçenin seslerine daha uygundu ve kolay öğreniliyordu. Millet Mektepleri ile halkın okuma yazma öğrenmesi hızlandırıldı."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Mustafa Kemal’in 1930’da Serbest Cumhuriyet Fırkası’nın kurulmasını desteklemesinin amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Çok partili demokratik hayata geçişi sağlamak",
+    "Tek parti yönetimini güçlendirmek",
+    "Meclisi kapatmak",
+    "Saltanatı geri getirmek"
+   ],
+   "explanation": "Muhalefet partisinin kurulmasına destek verilmesi, farklı görüşlerin Mecliste temsil edildiği çok partili bir demokrasiye geçme isteğini gösterir."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Atatürk’ün önemle takip ettiği Hatay sorunu, görüşmeler ve antlaşmalar yoluyla çözüldü ve Hatay 1939’da anavatana katıldı. Bu gelişme, Türk dış politikasında aşağıdakilerden hangisinin önemsendiğini gösterir?",
+   "options": [
+    "Sorunların barışçı yollarla ve diplomasiyle çözülmesinin",
+    "Savaş yoluyla toprak kazanılmasının",
+    "Uluslararası kuruluşlardan uzak durulmasının",
+    "Komşu ülkelerle tüm ilişkilerin kesilmesinin"
+   ],
+   "explanation": "Hatay sorunu savaşla değil, görüşmeler ve antlaşmalarla çözüldü. Bu, Atatürk’ün “Yurtta sulh, cihanda sulh” ilkesine uygun barışçı bir dış politikadır."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün ölümünün ardından 11 Kasım 1938’de TBMM tarafından cumhurbaşkanı seçilen kişi kimdir?",
+   "options": [
+    "İsmet İnönü",
+    "Celal Bayar",
+    "Fevzi Çakmak",
+    "Kâzım Karabekir"
+   ],
+   "explanation": "Atatürk 10 Kasım 1938’de vefat etti; ertesi gün TBMM İsmet İnönü’yü cumhurbaşkanı seçti."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’e “Kemal” adını veren kişi aşağıdakilerden hangisidir?",
+   "options": [
+    "Selanik Askerî Rüştiyesindeki matematik öğretmeni",
+    "Annesi Zübeyde Hanım",
+    "Babası Ali Rıza Efendi",
+    "Manastır’daki arkadaşı Ömer Naci"
+   ],
+   "explanation": "Mustafa, askerî rüştiyede matematik dersindeki başarısı nedeniyle öğretmeni tarafından “Kemal” (olgunluk, mükemmellik) adıyla anılmaya başlanmıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Fransız İhtilali’nin (1789) yaydığı fikirlerden hangisi, farklı milletleri bir arada barındıran Osmanlı Devleti’ni en çok etkilemiştir?",
+   "options": [
+    "Milliyetçilik",
+    "Merkantilizm",
+    "Feodalite",
+    "Mutlak krallık"
+   ],
+   "explanation": "Milliyetçilik fikri, Osmanlı’daki farklı milletlerin bağımsızlık isteklerini artırdı ve devletin dağılma sürecini hızlandırdı. Feodalite ve mutlak krallık, ihtilalin karşı çıktığı düzenlerdir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal 1881’de hangi şehirde doğmuştur?",
+   "options": [
+    "Selanik",
+    "Manastır",
+    "İstanbul",
+    "Sofya"
+   ],
+   "explanation": "Mustafa Kemal 1881’de Selanik’te doğdu. Manastır’da askerî idadide okudu, İstanbul’da Harp Okulunu bitirdi; Sofya’da ise ileride askerî ataşe olarak görev yaptı."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Sanayi İnkılabı’ndan sonra Avrupa devletlerinin ham madde ve yeni pazar arayışı aşağıdakilerden hangisine yol açmıştır?",
+   "options": [
+    "Sömürgeciliğin yaygınlaşmasına",
+    "Feodalitenin güçlenmesine",
+    "Matbaanın icat edilmesine",
+    "Coğrafi Keşiflerin başlamasına"
+   ],
+   "explanation": "Fabrikalarda üretim arttıkça ham madde ve mal satacak pazar ihtiyacı doğdu; Avrupa devletleri bunun için sömürgeler edinmeye yöneldi. Matbaa ve Coğrafi Keşifler, Sanayi İnkılabı’ndan önce gerçekleşmiştir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal, Manastır Askerî İdadisinde okurken Namık Kemal’in şiirlerini okumuş; vatan sevgisi ve hürriyet düşüncelerinden etkilenmiştir. Bu bilgi aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Okuduğu edebî eserlerin fikir hayatını şekillendirdiğini",
+    "Asker olmaktan vazgeçtiğini",
+    "Yalnızca matematik derslerine ilgi duyduğunu",
+    "Hiçbir şairin eserini okumadığını"
+   ],
+   "explanation": "Namık Kemal’in vatan ve hürriyet şiirleri, genç Mustafa Kemal’in düşünce dünyasında iz bırakmıştır. Bu bilgi okuduklarının fikir hayatını etkilediğini gösterir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Trablusgarp Savaşı’nda (1911–1912) Mustafa Kemal hangi bölgede İtalyanlara karşı başarı kazanmıştır?",
+   "options": [
+    "Tobruk",
+    "Çanakkale",
+    "Sakarya",
+    "Kafkasya"
+   ],
+   "explanation": "Mustafa Kemal, Trablusgarp Savaşı’nda gönüllü olarak Libya’ya gitti ve Tobruk’ta İtalyanlara karşı başarı kazandı. Çanakkale ve Kafkasya I. Dünya Savaşı’nın, Sakarya ise Millî Mücadele’nin cepheleridir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Balkan Savaşları sonunda Selanik’in Osmanlı Devleti’nin elinden çıkması Mustafa Kemal’i derinden üzmüştür. Bu olay Mustafa Kemal için aşağıdakilerden hangisini ifade eder?",
+   "options": [
+    "Doğduğu ve ailesinin yaşadığı şehrin kaybedilmesini",
+    "Askerlik mesleğine başlamasını",
+    "Trablusgarp’a gönüllü olarak gitmesini",
+    "Harp Okulundan mezun olmasını"
+   ],
+   "explanation": "Selanik, Mustafa Kemal’in doğduğu ve ailesinin yaşadığı şehirdi. Balkan Savaşları’nda bu şehrin kaybedilmesi onun için hem kişisel hem de millî bir acıydı."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Osmanlı Devleti’nde 19. yüzyılda ilan edilen Tanzimat ve Islahat fermanlarıyla Müslüman olmayan halka yeni haklar tanınmasının temel amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Azınlıkların ayrılma isteklerini önleyerek devleti dağılmaktan korumak",
+    "Padişahın yetkilerini artırmak",
+    "Avrupa devletlerine yeni topraklar vermek",
+    "Meclisi kapatmak"
+   ],
+   "explanation": "Milliyetçilik fikriyle ayaklanan topluluklar ve Avrupa devletlerinin baskısı karşısında Osmanlı, azınlıklara haklar tanıyarak onları devlete bağlı tutmayı ve dağılmayı önlemeyi amaçlamıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal, 1905’te kurmay yüzbaşı olarak Harp Akademisinden mezun oldu ve ilk görev yeri olan Şam’a gönderildi. Mustafa Kemal’in Şam’da arkadaşlarıyla birlikte kurduğu cemiyet aşağıdakilerden hangisidir?",
+   "options": [
+    "Vatan (ve Hürriyet) Cemiyeti",
+    "Müdafaa-i Hukuk Cemiyeti",
+    "Teâli-i İslam Cemiyeti",
+    "Redd-i İlhak Cemiyeti"
+   ],
+   "explanation": "Mustafa Kemal, 1906’da Şam’da arkadaşlarıyla Vatan Cemiyetini kurdu; cemiyet daha sonra Vatan ve Hürriyet adını aldı. Müdafaa-i Hukuk ve Redd-i İlhak cemiyetleri Mondros’tan sonra kurulmuştur."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Mustafa Kemal, Millî Mücadele’yi başlatmak için Samsun’a hangi tarihte çıkmıştır?",
+   "options": [
+    "19 Mayıs 1919",
+    "23 Nisan 1920",
+    "30 Ağustos 1922",
+    "29 Ekim 1923"
+   ],
+   "explanation": "Mustafa Kemal 19 Mayıs 1919’da Samsun’a çıktı ve Millî Mücadele başladı. 23 Nisan 1920 TBMM’nin açılışı, 30 Ağustos 1922 Başkomutan Meydan Muharebesi, 29 Ekim 1923 Cumhuriyet’in ilanıdır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Aşağıdakilerden hangisi Mustafa Kemal’in Çanakkale Cephesi’nde kazandığı başarılardan biridir?",
+   "options": [
+    "Anafartalar Muharebeleri",
+    "Sakarya Meydan Muharebesi",
+    "Dumlupınar (Başkomutan) Meydan Muharebesi",
+    "Tobruk Savaşı"
+   ],
+   "explanation": "Anafartalar, Conkbayırı ve Arıburnu Çanakkale Cephesi’ndeki muharebelerdir. Sakarya ve Dumlupınar Millî Mücadele’ye, Tobruk Trablusgarp Savaşı’na aittir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Aşağıdakilerden hangisi Mondros’tan sonra kurulan ve millî varlığa düşman (zararlı) cemiyetlerden biridir?",
+   "options": [
+    "Mavri Mira Cemiyeti",
+    "Redd-i İlhak Cemiyeti",
+    "Kilikyalılar Cemiyeti",
+    "Trakya Paşaeli Cemiyeti"
+   ],
+   "explanation": "Mavri Mira, Rumların bölgede Bizans’ı yeniden kurma amacıyla kurduğu zararlı bir cemiyettir. Redd-i İlhak, Kilikyalılar ve Trakya Paşaeli ise vatanı savunmak için kurulan millî (yararlı) cemiyetlerdir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Havza Genelgesi’nde halktan işgalleri protesto etmek için mitingler düzenlemesi istenmiştir. Bu genelgenin önemi aşağıdakilerden hangisidir?",
+   "options": [
+    "Halkın işgallere karşı millî bilincinin uyandırılması",
+    "Düzenli ordunun kurulması",
+    "TBMM’nin açılması",
+    "Saltanatın kaldırılması"
+   ],
+   "explanation": "Havza Genelgesi ile yurt genelinde mitingler düzenlendi; halk işgallere karşı birlikte ses yükseltti. Böylece millî bilinç uyanmaya başladı."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Son Osmanlı Mebusan Meclisi’nin 28 Ocak 1920’de kabul ettiği Misak-ı Millî kararlarının önemi aşağıdakilerden hangisidir?",
+   "options": [
+    "Türk milletinin vazgeçilmez sınırlarının ve bağımsızlık şartlarının belirlenmesi",
+    "Cumhuriyetin ilan edilmesi",
+    "Halifeliğin kaldırılması",
+    "Lozan Barış Antlaşması’nın imzalanması"
+   ],
+   "explanation": "Misak-ı Millî (Millî Ant), vatanın bölünmez sınırlarını ve tam bağımsızlık şartlarını belirledi; Millî Mücadele’nin hedefleri böylece ortaya kondu."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "İtilaf Devletleri’nin 16 Mart 1920’de İstanbul’u resmen işgal edip Mebusan Meclisini dağıtması aşağıdakilerden hangisine zemin hazırlamıştır?",
+   "options": [
+    "Ankara’da yeni bir meclisin (TBMM) açılmasına",
+    "Mondros Ateşkes Antlaşması’nın imzalanmasına",
+    "Amasya Genelgesi’nin yayımlanmasına",
+    "Sevr Antlaşması’nın TBMM tarafından onaylanmasına"
+   ],
+   "explanation": "Mebusan Meclisinin dağıtılmasıyla millet iradesini temsil eden bir meclis kalmadı; bunun üzerine 23 Nisan 1920’de Ankara’da TBMM açıldı. Mondros ve Amasya Genelgesi bu olaydan önce gerçekleşmiştir; TBMM Sevr’i hiç tanımamıştır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Ekim 1919’da yapılan Amasya Görüşmeleri’nde İstanbul Hükûmeti, Temsil Heyeti ile görüşmeyi kabul etmiştir. Bu durum aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "İstanbul Hükûmeti’nin Temsil Heyetini ve Millî Mücadele’yi resmen tanıdığını",
+    "Saltanatın kaldırıldığını",
+    "Millî Mücadele’nin sona erdiğini",
+    "İtilaf Devletleri’nin işgalden vazgeçtiğini"
+   ],
+   "explanation": "İstanbul Hükûmeti, Temsil Heyetini muhatap alarak onunla görüşmüştür. Bu, Millî Mücadele’nin İstanbul Hükûmeti tarafından resmen tanınması anlamına gelir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "I. Dünya Savaşı’nda Mustafa Kemal, Rus kuvvetlerinin elindeki Muş ve Bitlis’i geri almıştır. Bu başarı hangi cephede kazanılmıştır?",
+   "options": [
+    "Kafkas Cephesi",
+    "Kanal Cephesi",
+    "Irak Cephesi",
+    "Galiçya Cephesi"
+   ],
+   "explanation": "Muş ve Bitlis, Ruslarla savaşılan Kafkas Cephesi’ndedir. Kanal Cephesi’nde İngilizlere karşı Süveyş Kanalı’na saldırılmış; Irak ve Galiçya’da Mustafa Kemal bulunmamıştır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "İstiklal Marşı’nın şairi kimdir ve TBMM tarafından hangi yıl kabul edilmiştir?",
+   "options": [
+    "Mehmet Âkif Ersoy – 1921",
+    "Namık Kemal – 1921",
+    "Ziya Gökalp – 1923",
+    "Mehmet Âkif Ersoy – 1923"
+   ],
+   "explanation": "İstiklal Marşı’nı Mehmet Âkif Ersoy yazdı; TBMM marşı 12 Mart 1921’de kabul etti."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Büyük Taarruz’un son aşaması olan ve 30 Ağustos 1922’de kazanılan muharebe aşağıdakilerden hangisidir?",
+   "options": [
+    "Başkomutan Meydan Muharebesi",
+    "Sakarya Meydan Muharebesi",
+    "I. İnönü Muharebesi",
+    "Kütahya-Eskişehir Muharebeleri"
+   ],
+   "explanation": "30 Ağustos 1922’de kazanılan Başkomutan Meydan Muharebesi, Büyük Taarruz’un sonucunu belirledi. Sakarya 1921’de, I. İnönü ve Kütahya-Eskişehir ise daha önce yapılmıştır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Doğu Cephesi’nde Ermenilere karşı kazanılan başarıdan sonra imzalanan Gümrü Antlaşması’nın (1920) önemi aşağıdakilerden hangisidir?",
+   "options": [
+    "TBMM’nin uluslararası alanda imzaladığı ilk antlaşma olması",
+    "TBMM’nin imzaladığı son antlaşma olması",
+    "Saltanatın kaldırılmasını sağlaması",
+    "Musul sorununu çözmesi"
+   ],
+   "explanation": "Gümrü Antlaşması, TBMM’nin bir devletle imzaladığı ilk uluslararası antlaşmadır. Böylece TBMM, bir devlet tarafından ilk kez resmen tanınmış oldu."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "TBMM’nin 1921’de kabul ettiği ve “Egemenlik kayıtsız şartsız milletindir.” ilkesine yer veren ilk anayasa aşağıdakilerden hangisidir?",
+   "options": [
+    "Teşkilât-ı Esasiye Kanunu",
+    "Kanun-ı Esasi",
+    "Türk Medeni Kanunu",
+    "Takrir-i Sükûn Kanunu"
+   ],
+   "explanation": "1921 Teşkilât-ı Esasiye Kanunu, TBMM döneminin ilk anayasasıdır ve millet egemenliğini temel almıştır. Kanun-ı Esasi 1876’da ilan edilen Osmanlı anayasasıdır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Sakarya Meydan Muharebesi’nin kazanılmasından sonra TBMM, Mustafa Kemal’e hangi unvanı ve rütbeyi vermiştir?",
+   "options": [
+    "Gazi unvanı ve mareşal rütbesi",
+    "Başkomutanlık ve cumhurbaşkanlığı",
+    "Atatürk soyadı",
+    "Paşa unvanı ve yüzbaşı rütbesi"
+   ],
+   "explanation": "Sakarya zaferinden sonra TBMM, 19 Eylül 1921’de Mustafa Kemal’e “Gazi” unvanını ve mareşal rütbesini verdi. Başkomutanlık Sakarya’dan önce verilmiş, Atatürk soyadı ise 1934’te verilmiştir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Mudanya Ateşkes Antlaşması (1922) ile Doğu Trakya savaş yapılmadan geri alınmıştır. Bu durum aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Askerî başarının diplomatik bir kazanıma dönüştürüldüğünü",
+    "Sevr Antlaşması’nın yürürlüğe girdiğini",
+    "Osmanlı Devleti’nin savaşı kaybettiğini",
+    "Lozan görüşmelerinin başarısız olduğunu"
+   ],
+   "explanation": "Büyük Taarruz’daki zafer, masa başında da sonuç verdi: Doğu Trakya hiç savaşılmadan geri alındı. Bu, askerî başarının diplomasiyle tamamlandığını gösterir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Lozan Barış Antlaşması ile kapitülasyonların kaldırılması yeni Türk devleti için aşağıdakilerden hangisini ifade eder?",
+   "options": [
+    "Ekonomik ve hukuki bağımsızlığın sağlanmasını",
+    "Boğazların yönetiminin tamamen Türkiye’ye bırakılmasını",
+    "Musul’un Türkiye’ye katılmasını",
+    "Hatay’ın anavatana katılmasını"
+   ],
+   "explanation": "Kapitülasyonlar yabancılara ekonomik ve hukuki ayrıcalıklar veriyordu; Lozan’da kaldırılmaları tam bağımsızlığın önemli bir adımıdır. Boğazlar, Musul ve Hatay Lozan’da çözülemeyen ve sonradan çözülen konulardır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+   "options": [
+    "29 Ekim 1923",
+    "23 Nisan 1920",
+    "1 Kasım 1922",
+    "3 Mart 1924"
+   ],
+   "explanation": "Cumhuriyet 29 Ekim 1923’te ilan edildi. 23 Nisan 1920 TBMM’nin açılışı, 1 Kasım 1922 saltanatın kaldırılması, 3 Mart 1924 halifeliğin kaldırılmasıdır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Aşağıdakilerden hangisi Atatürk ilkelerinden biri değildir?",
+   "options": [
+    "Liberalizm",
+    "Cumhuriyetçilik",
+    "Laiklik",
+    "Halkçılık"
+   ],
+   "explanation": "Atatürk ilkeleri cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılıktır. Liberalizm bu ilkeler arasında yer almaz."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Tevhid-i Tedrisat Kanunu (1924) ile aşağıdakilerden hangisi gerçekleştirilmiştir?",
+   "options": [
+    "Bütün eğitim ve öğretim kurumları Maarif Vekâletine (Millî Eğitim Bakanlığına) bağlandı.",
+    "Latin harfleri kabul edildi.",
+    "Kadınlara milletvekili seçme ve seçilme hakkı tanındı.",
+    "Soyadı Kanunu çıkarıldı."
+   ],
+   "explanation": "Tevhid-i Tedrisat, “öğretimin birleştirilmesi” demektir: bütün okullar tek bir bakanlığa bağlandı ve eğitimde birlik sağlandı. Harf inkılabı 1928’de, soyadı 1934’te yapılmıştır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "1926’da çıkarılan Kabotaj Kanunu ile Türk karasularında gemi işletme ve ticaret yapma hakkı yalnızca Türk vatandaşlarına verilmiştir. Bu düzenleme en çok hangi ilkeyle ilgilidir?",
+   "options": [
+    "Milliyetçilik",
+    "Laiklik",
+    "Halkçılık",
+    "Cumhuriyetçilik"
+   ],
+   "explanation": "Kabotaj Kanunu, denizlerimizdeki ekonomik hakları yabancılardan alıp Türk vatandaşlarına vermiştir. Ekonomide tam bağımsızlığı amaçladığı için milliyetçilik ilkesiyle ilgilidir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "1925’te Şapka Kanunu’nun çıkarılması ve tekke, zaviye ve türbelerin kapatılması gibi düzenlemeler hangi alanda yapılan inkılaplardır?",
+   "options": [
+    "Toplumsal hayat",
+    "Ekonomi",
+    "Hukuk",
+    "Dış politika"
+   ],
+   "explanation": "Kılık kıyafetteki değişiklikler ve tekke, zaviyelerin kapatılması, insanların gündelik ve toplumsal hayatını düzenleyen inkılaplardır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Köylüden ürününün bir bölümü alınarak toplanan aşar vergisi 1925’te kaldırılmıştır. Bu düzenleme öncelikle kimi rahatlatmıştır ve hangi ilkeyle ilgilidir?",
+   "options": [
+    "Köylüyü – halkçılık",
+    "Tüccarları – laiklik",
+    "Memurları – cumhuriyetçilik",
+    "Sanayicileri – inkılapçılık"
+   ],
+   "explanation": "Aşar, köylünün ürününden alınan ağır bir vergiydi. Kaldırılması nüfusun çoğunu oluşturan köylünün yükünü hafifletti; halkın yararını gözettiği için halkçılık ilkesiyle ilgilidir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Türk Tarih Kurumu (1931) ve Türk Dil Kurumunun (1932) kurulmasının ortak amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Millî kültürü araştırarak millî bilinci güçlendirmek",
+    "Yabancı dillerin öğretimini yaygınlaştırmak",
+    "Ekonomiyi kalkındırmak",
+    "Dış politikada yeni ittifaklar kurmak"
+   ],
+   "explanation": "Bu kurumlar Türk tarihini ve Türk dilini bilimsel olarak araştırmak için kuruldu. Amaç, millî kültürü ortaya çıkararak millî bilinci güçlendirmekti."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Cumhuriyetin ilanıyla aşağıdaki sorunlardan hangisi çözülmüştür?",
+   "options": [
+    "Devletin rejiminin ve devlet başkanlığının belirlenmesi sorunu",
+    "Musul sorunu",
+    "Halifelik sorunu",
+    "Harf sorunu"
+   ],
+   "explanation": "Cumhuriyetin ilanıyla devletin yönetim biçimi belli oldu ve devlet başkanı olarak cumhurbaşkanı seçildi. Halifelik 1924’te kaldırıldı; Musul 1926’da, harf sorunu 1928’de ele alındı."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Cumhuriyet döneminde kurulan ilk muhalefet partisi aşağıdakilerden hangisidir?",
+   "options": [
+    "Terakkiperver Cumhuriyet Fırkası",
+    "Cumhuriyet Halk Fırkası",
+    "Serbest Cumhuriyet Fırkası",
+    "Demokrat Parti"
+   ],
+   "explanation": "Terakkiperver Cumhuriyet Fırkası 1924’te kurulan ilk muhalefet partisidir. Serbest Cumhuriyet Fırkası 1930’da kuruldu; Cumhuriyet Halk Fırkası ise iktidar partisiydi."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Şeyh Sait İsyanı (1925) çıkınca hükûmetin aldığı önlemlerden biri aşağıdakilerden hangisidir?",
+   "options": [
+    "Takrir-i Sükûn Kanunu’nun çıkarılması",
+    "Cumhuriyetin ilan edilmesi",
+    "Lozan Barış Antlaşması’nın imzalanması",
+    "Türk Medeni Kanunu’nun kabul edilmesi"
+   ],
+   "explanation": "İsyanın ardından hükûmete geniş yetkiler veren Takrir-i Sükûn Kanunu çıkarıldı. Cumhuriyetin ilanı ve Lozan isyandan önce, Medeni Kanun ise 1926’dadır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "1930’da Serbest Cumhuriyet Fırkasını kuran kişi aşağıdakilerden hangisidir?",
+   "options": [
+    "Ali Fethi (Okyar) Bey",
+    "Kâzım Karabekir Paşa",
+    "İsmet İnönü",
+    "Celal Bayar"
+   ],
+   "explanation": "Serbest Cumhuriyet Fırkasını Atatürk’ün isteğiyle Ali Fethi (Okyar) Bey kurdu. Kâzım Karabekir Paşa, Terakkiperver Cumhuriyet Fırkasının kurucularındandır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Terakkiperver Cumhuriyet Fırkasının 1925’te kapatılmasının nedeni aşağıdakilerden hangisidir?",
+   "options": [
+    "Bazı üyelerinin Şeyh Sait İsyanı ile ilişkili görülmesi",
+    "Kurucularının yurt dışına gitmesi",
+    "Seçimleri kazanıp iktidar olması",
+    "Lozan Antlaşması’na karşı çıkması"
+   ],
+   "explanation": "Şeyh Sait İsyanı’ndan sonra partinin bazı üyelerinin isyanla ilişkili görüldüğü ve partinin rejime karşı olanların toplandığı bir yer hâline geldiği düşünülerek parti kapatıldı."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "1930’daki Menemen Olayı’nda yedek subay öğretmen Kubilay’ın şehit edilmesi aşağıdakilerden hangisine yöneltilmiş bir saldırıdır?",
+   "options": [
+    "Cumhuriyete ve laiklik ilkesine",
+    "Kapitülasyonlara",
+    "Saltanata",
+    "Mondros Ateşkes Antlaşması’na"
+   ],
+   "explanation": "Menemen Olayı, cumhuriyet rejimine ve laikliğe karşı çıkan bir grubun ayaklanmasıdır. Kubilay’ın şehit edilmesi, inkılaplara yönelik bir saldırıydı."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "1926’da İzmir’de Atatürk’e karşı düzenlenen suikast girişiminin amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Atatürk’ü ortadan kaldırarak inkılapları durdurmak",
+    "Lozan Antlaşması’nı yeniden görüşmek",
+    "Hatay’ı Türkiye’ye katmak",
+    "Yeni bir anayasa hazırlamak"
+   ],
+   "explanation": "Suikast girişimi, inkılapların öncüsü Atatürk’ü ortadan kaldırarak yeni rejimi ve inkılapları durdurmayı amaçlıyordu. Girişim önceden fark edilerek önlendi."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Atatürk döneminde çok partili hayata iki kez geçilmek istenmiş ama iki deneme de kısa sürmüştür. Bu denemelerin kısa sürmesinin ortak nedeni aşağıdakilerden hangisidir?",
+   "options": [
+    "Muhalefet partilerinin, inkılaplara karşı olanların toplandığı bir yer hâline gelmesi",
+    "Halkın seçimlere hiç ilgi göstermemesi",
+    "Yabancı devletlerin baskı yapması",
+    "Anayasanın parti kurmayı yasaklaması"
+   ],
+   "explanation": "Hem Terakkiperver hem de Serbest Cumhuriyet Fırkası, kısa sürede rejime ve inkılaplara karşı olanların toplandığı yerler hâline geldi. Bu yüzden ikisi de kısa sürede kapandı."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Takrir-i Sükûn Kanunu’nun hükûmete verdiği yetki aşağıdakilerden hangisidir?",
+   "options": [
+    "Rejime karşı olan yayınları ve örgütleri kapatabilme yetkisi",
+    "Savaş ilan etme yetkisi",
+    "Meclisi kapatma yetkisi",
+    "Yeni vergiler koyma yetkisi"
+   ],
+   "explanation": "Takrir-i Sükûn (huzuru sağlama) Kanunu, hükûmete rejime karşı faaliyet gösteren yayın organlarını ve örgütleri kapatma yetkisi verdi."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Türkiye, Milletler Cemiyetine hangi yıl üye olmuştur?",
+   "options": [
+    "1932",
+    "1923",
+    "1939",
+    "1945"
+   ],
+   "explanation": "Türkiye 1932’de Milletler Cemiyetine üye oldu. 1923 Cumhuriyet’in ilanı ve Lozan, 1939 Hatay’ın katılması, 1945 Birleşmiş Milletlerin kuruluş yılıdır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Atatürk’ün “Yurtta sulh, cihanda sulh.” sözü, Türk dış politikasının hangi temel anlayışını yansıtır?",
+   "options": [
+    "Barışçı bir dış politika izlenmesini",
+    "Yeni topraklar kazanılmasını",
+    "Hiçbir devletle ilişki kurulmamasını",
+    "Sömürgeler edinilmesini"
+   ],
+   "explanation": "“Yurtta barış, dünyada barış” anlamına gelen bu söz, hem ülke içinde hem de dünyada barışın korunmasını hedefleyen dış politikayı özetler."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "1934’te Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanan antlaşma aşağıdakilerden hangisidir?",
+   "options": [
+    "Balkan Antantı",
+    "Sadabat Paktı",
+    "Montrö Boğazlar Sözleşmesi",
+    "Ankara Antlaşması"
+   ],
+   "explanation": "Balkan Antantı, Balkan ülkeleri arasında barışı korumak için 1934’te imzalandı. Sadabat Paktı ise Türkiye, İran, Irak ve Afganistan arasında imzalanmıştır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "1937’de Türkiye, İran, Irak ve Afganistan arasında imzalanan Sadabat Paktı’nın amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Orta Doğu’da barış ve güvenliği korumak",
+    "Balkanlarda ortak bir ordu kurmak",
+    "Boğazların yönetimini belirlemek",
+    "Hatay sorununu çözmek"
+   ],
+   "explanation": "Sadabat Paktı, imzalayan Orta Doğu ülkeleri arasında saldırmazlık ve iş birliğini sağlayarak bölgede barışı korumayı amaçlamıştır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Lozan’da çözülemeyen Musul sorunu Milletler Cemiyetine götürüldü ve 1926 Ankara Antlaşması’yla Musul, İngiliz mandasındaki Irak’a bırakıldı. Türkiye’nin bu sonucu kabul etmesinde etkili olan anlayış aşağıdakilerden hangisidir?",
+   "options": [
+    "Yeni bir savaşı göze almak yerine sorunu barışçı yollarla çözmeyi tercih etmesi",
+    "Musul’un hiçbir ekonomik değerinin olmaması",
+    "Musul’da hiç Türk yaşamaması",
+    "Türkiye’nin o yıl Milletler Cemiyetine üye olması"
+   ],
+   "explanation": "Yeni kurulan Türkiye, savaştan çıkmıştı ve sorunları barışçı yollarla çözmeyi tercih etti. Türkiye Milletler Cemiyetine ancak 1932’de üye olmuştur."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Lozan’da kararlaştırılan nüfus mübadelesiyle Türkiye ile hangi ülke arasında karşılıklı nüfus değişimi yapılmıştır?",
+   "options": [
+    "Yunanistan",
+    "İran",
+    "Bulgaristan",
+    "İtalya"
+   ],
+   "explanation": "Lozan’da Türkiye’deki Rumlar ile Yunanistan’daki Türklerin karşılıklı olarak yer değiştirmesi kararlaştırıldı (İstanbul Rumları ve Batı Trakya Türkleri hariç)."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Lozan’da Osmanlı Devleti’nin borçlarının paylaştırılması ve taksitlerle ödenmesi kararlaştırılmıştır. Türkiye son taksiti 1954’te ödemiştir. Bu durum aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Türkiye’nin uluslararası yükümlülüklerini yerine getirdiğini",
+    "Türkiye’nin borçları ödemeyi reddettiğini",
+    "Lozan Antlaşması’nın yürürlüğe girmediğini",
+    "Osmanlı borçlarının tamamen silindiğini"
+   ],
+   "explanation": "Türkiye, Lozan’da üstlendiği borç taksitlerini yıllar boyunca düzenli olarak ödedi. Bu, antlaşmalara bağlı ve sözünü tutan bir devlet olduğunu gösterir."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Hatay sorununun çözümü sırasında, Hatay anavatana katılmadan önce 1938’de nasıl bir yapı kurulmuştur?",
+   "options": [
+    "Bağımsız Hatay Devleti",
+    "Fransız sömürgesi",
+    "Milletler Cemiyetinin yönettiği bir serbest şehir",
+    "Suriye’ye bağlı bir il"
+   ],
+   "explanation": "Hatay 1938’de bağımsız bir devlet oldu; Hatay Meclisi 1939’da Türkiye’ye katılma kararı aldı. Sorun, savaş yapılmadan barışçı yollarla çözüldü."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Lozan’da Türkiye’deki yabancı okulların Türk kanunlarına uymaları kararlaştırılmıştır. Bu karar aşağıdakilerden hangisiyle ilgilidir?",
+   "options": [
+    "Eğitim alanında devletin egemenliğinin sağlanması",
+    "Ekonomik bağımsızlığın sağlanması",
+    "Boğazlar sorununun çözülmesi",
+    "Nüfus mübadelesinin yapılması"
+   ],
+   "explanation": "Yabancı okulların Türk kanunlarına bağlanması, eğitimde dış etkiyi sınırladı ve devletin kendi topraklarındaki okullar üzerindeki egemenliğini sağladı."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk hangi tarihte ve nerede hayatını kaybetmiştir?",
+   "options": [
+    "10 Kasım 1938 – İstanbul, Dolmabahçe Sarayı",
+    "10 Kasım 1938 – Ankara, Çankaya Köşkü",
+    "29 Ekim 1938 – İstanbul, Dolmabahçe Sarayı",
+    "19 Mayıs 1939 – Samsun"
+   ],
+   "explanation": "Atatürk, 10 Kasım 1938’de saat 09.05’te İstanbul’da Dolmabahçe Sarayı’nda hayatını kaybetti."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün naaşının 1953’te nakledildiği ve bugün yattığı anıt mezar aşağıdakilerden hangisidir?",
+   "options": [
+    "Anıtkabir",
+    "Etnografya Müzesi",
+    "Dolmabahçe Sarayı",
+    "Çankaya Köşkü"
+   ],
+   "explanation": "Atatürk’ün naaşı 1938’den 1953’e kadar Ankara Etnografya Müzesinde geçici olarak kaldı; 10 Kasım 1953’te Anıtkabir’e nakledildi."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk, “Benim naçiz vücudum elbet bir gün toprak olacaktır, fakat ---- ilelebet payidar kalacaktır.” demiştir. Boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+   "options": [
+    "Türkiye Cumhuriyeti",
+    "Ankara",
+    "Türk ordusu",
+    "Meclis"
+   ],
+   "explanation": "Atatürk, kendisi ölse bile Türkiye Cumhuriyeti’nin sonsuza kadar yaşayacağını söylemiştir: “… fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.”"
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ten sonra cumhurbaşkanı olan İsmet İnönü’ye verilen unvan aşağıdakilerden hangisidir?",
+   "options": [
+    "Millî Şef",
+    "Gazi",
+    "Ebedî Şef",
+    "Başkomutan"
+   ],
+   "explanation": "İsmet İnönü’ye “Millî Şef” unvanı verildi. “Ebedî Şef” Atatürk için kullanılan unvandır; “Gazi” unvanı Sakarya’dan sonra Mustafa Kemal’e verilmiştir."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "II. Dünya Savaşı sırasında Türkiye’nin izlediği temel politika aşağıdakilerden hangisidir?",
+   "options": [
+    "Savaşa girmemeye çalışarak tarafsızlığını korumak",
+    "Savaşın başından itibaren Almanya’nın yanında savaşmak",
+    "Balkanlarda yeni topraklar almak",
+    "Milletler Cemiyetinden ayrılmak"
+   ],
+   "explanation": "Türkiye, savaşın yıkımından korunmak için savaş boyunca savaşa fiilen girmemeye çalıştı ve tarafsızlığını korudu."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün Türk gençliğine seslendiği ve “Ey Türk gençliği! Birinci vazifen, Türk istiklalini, Türk Cumhuriyetini ilelebet muhafaza ve müdafaa etmektir.” sözüyle başlayan metin aşağıdakilerden hangisidir?",
+   "options": [
+    "Gençliğe Hitabe",
+    "Onuncu Yıl Nutku",
+    "Amasya Genelgesi",
+    "Misak-ı Millî"
+   ],
+   "explanation": "Gençliğe Hitabe, Nutuk’un sonunda yer alır ve Türk gençliğine Cumhuriyeti koruma görevini verir. Onuncu Yıl Nutku 1933’te Cumhuriyet’in 10. yılında okunmuştur."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Türkiye’nin Şubat 1945’te Almanya ve Japonya’ya savaş ilan etmesinin temel nedeni aşağıdakilerden hangisidir?",
+   "options": [
+    "Kurulacak Birleşmiş Milletlerin kurucu üyeleri arasında yer alabilmek",
+    "Savaşa fiilen katılıp toprak kazanmak",
+    "Almanya’nın Türkiye’ye saldırmış olması",
+    "Balkan Antantı’nın bunu zorunlu kılması"
+   ],
+   "explanation": "Savaşın sonunda, Birleşmiş Milletlerin kuruluş konferansına çağrılabilmek için belirli bir tarihe kadar Almanya ve Japonya’ya savaş ilan etmek gerekiyordu. Türkiye fiilen savaşa girmedi."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün ölümünden sonra onun için “Ebedî Şef” unvanının kullanılması aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Atatürk’ün ilke ve inkılaplarının yol gösterici olmaya devam edeceğini",
+    "Cumhurbaşkanlığının kaldırıldığını",
+    "Atatürk’ten sonra cumhurbaşkanı seçilmediğini",
+    "Saltanatın geri getirildiğini"
+   ],
+   "explanation": "“Ebedî Şef” (sonsuza dek önder) unvanı, Atatürk’ün fikirlerinin ve ilkelerinin ölümünden sonra da Türk milletine yol göstereceğini anlatır. Atatürk’ten sonra İsmet İnönü cumhurbaşkanı seçilmiştir."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk, vasiyetinde İş Bankasındaki hisselerinin gelirinden bir bölümünü Türk Tarih Kurumu ile Türk Dil Kurumuna bırakmıştır. Bu vasiyet aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Bilime ve millî kültüre verdiği önemi",
+    "Askerliğe verdiği önemi",
+    "Ekonomiye ilgisiz olduğunu",
+    "Yalnızca dış politikaya önem verdiğini"
+   ],
+   "explanation": "Atatürk, servetinin gelirini tarih ve dil araştırmalarına bırakarak ölümünden sonra da bilime ve millî kültüre destek olmayı istemiştir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’in annesinin adı aşağıdakilerden hangisidir?",
+   "options": [
+    "Zübeyde Hanım",
+    "Makbule Hanım",
+    "Latife Hanım",
+    "Ayşe Hanım"
+   ],
+   "explanation": "Mustafa Kemal’in annesi Zübeyde Hanım, babası Ali Rıza Efendi’dir. Makbule Hanım kız kardeşidir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’in Manastır Askerî İdadisinde okurken ilgi duyup kendini geliştirdiği alanlar hangileridir?",
+   "options": [
+    "Edebiyat ve hitabet (güzel konuşma)",
+    "Resim ve heykel",
+    "Müzik ve dans",
+    "Tıp ve eczacılık"
+   ],
+   "explanation": "Manastır’da edebiyata ve güzel konuşmaya ilgi duymuş, şiir ve yazı denemeleri yapmıştır. Bu yetenekleri ileride halkı etkileyen bir önder olmasına katkı sağlamıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’in Trablusgarp Savaşı’nda görev yaptığı ve İtalyanlara karşı başarı kazandığı yer neresidir?",
+   "options": [
+    "Tobruk ve Derne",
+    "Çanakkale",
+    "Sakarya",
+    "Halep"
+   ],
+   "explanation": "Mustafa Kemal, Trablusgarp Savaşı’nda (1911) Tobruk ve Derne’de yerel halkı örgütleyerek İtalyanlara karşı savaşmıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’in, babasının isteğiyle Şemsi Efendi Okulu’na gönderilmesi aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Ailesinin onun modern bir eğitim almasını istediğini",
+    "Ailesinin onun asker olmasını istediğini",
+    "O dönemde başka okul olmadığını",
+    "Mustafa Kemal’in Fransızca öğrendiğini"
+   ],
+   "explanation": "Annesi geleneksel mahalle mektebini, babası yeni yöntemlerle eğitim veren Şemsi Efendi Okulu’nu istemiştir. Babasının tercihi çağdaş eğitime verilen önemi gösterir."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Fransız İhtilali’nin (1789) yaydığı milliyetçilik fikri Osmanlı Devleti’ni en çok nasıl etkilemiştir?",
+   "options": [
+    "Farklı milletlerin bağımsızlık için ayaklanmasına yol açmıştır.",
+    "Osmanlı topraklarını genişletmiştir.",
+    "Osmanlı Devleti’nin nüfusunu artırmıştır.",
+    "Osmanlı padişahlarının yetkisini artırmıştır."
+   ],
+   "explanation": "Milliyetçilik fikri, çok uluslu Osmanlı Devleti’nde yaşayan milletlerin bağımsızlık istemesine yol açmış ve devletin dağılmasını hızlandırmıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Mustafa Kemal’e “Anafartalar Kahramanı” denmesinin nedeni hangi savaştaki başarısıdır?",
+   "options": [
+    "Çanakkale Savaşı",
+    "Sakarya Meydan Muharebesi",
+    "Balkan Savaşları",
+    "Trablusgarp Savaşı"
+   ],
+   "explanation": "Mustafa Kemal Çanakkale Savaşı’nda Anafartalar’da düşmanı durdurmuş ve bu başarıyla tanınmıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Birinci Dünya Savaşı’nda Osmanlı Devleti’nin Kafkas Cephesi’nde Ruslara karşı yenilmesinin sonuçlarından biri aşağıdakilerden hangisidir?",
+   "options": [
+    "Doğu Anadolu’nun bir bölümü Rus işgaline uğramıştır.",
+    "Osmanlı Devleti Mısır’ı geri almıştır.",
+    "Çanakkale Boğazı düşmana açılmıştır.",
+    "Osmanlı Devleti savaştan galip çıkmıştır."
+   ],
+   "explanation": "Sarıkamış yenilgisi ve sonraki çarpışmalarla Ruslar Doğu Anadolu’da ilerleyip Erzurum, Van, Bitlis, Muş gibi yerleri işgal etmiştir. Mustafa Kemal, Muş ve Bitlis’i geri almıştır."
+  },
+  {
+   "theme": "Bir Kahraman Doğuyor",
+   "prompt": "Birinci Dünya Savaşı’nda Osmanlı Devleti’nin Almanya’nın yanında savaşa girmesinin nedenleri arasında aşağıdakilerden hangisi yoktur?",
+   "options": [
+    "Almanya’nın Osmanlı topraklarını paylaşmak istemesi",
+    "Yalnızlıktan kurtulmak istemesi",
+    "Kaybedilen toprakları geri almak istemesi",
+    "Almanya’nın savaşı kazanacağına inanılması"
+   ],
+   "explanation": "Osmanlı yönetimi yalnız kalmamak, kayıp toprakları geri almak için ve Almanya’nın kazanacağına inandığı için savaşa girmiştir. Osmanlı topraklarını paylaşma planları ise İtilaf Devletleri’ne aittir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Osmanlı Devleti’nin Birinci Dünya Savaşı’ndan yenik çıktığını gösteren ateşkes antlaşması hangisidir?",
+   "options": [
+    "Mondros Ateşkes Antlaşması",
+    "Mudanya Ateşkes Antlaşması",
+    "Lozan Barış Antlaşması",
+    "Ankara Antlaşması"
+   ],
+   "explanation": "Mondros Ateşkes Antlaşması 30 Ekim 1918’de imzalanmış ve Osmanlı Devleti’nin savaştan yenik ayrıldığını göstermiştir. Mudanya ise Kurtuluş Savaşı’nın sonunda imzalanmıştır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Mustafa Kemal, Millî Mücadele’yi başlatmak için Samsun’a hangi gemiyle gitmiştir?",
+   "options": [
+    "Bandırma Vapuru",
+    "Nusret Mayın Gemisi",
+    "Yavuz Zırhlısı",
+    "Hamidiye Kruvazörü"
+   ],
+   "explanation": "Mustafa Kemal 16 Mayıs 1919’da İstanbul’dan Bandırma Vapuru ile yola çıkmış ve 19 Mayıs’ta Samsun’a varmıştır. Nusret, Çanakkale’de mayın döken gemidir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "“Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.” ifadesi hangi belgede yer alır?",
+   "options": [
+    "Amasya Genelgesi",
+    "Mondros Ateşkes Antlaşması",
+    "Sevr Antlaşması",
+    "Misakımillî"
+   ],
+   "explanation": "Amasya Genelgesi’nde (22 Haziran 1919) millî egemenliğe dayanan bu ifade ilk kez yer almıştır. Bu cümle, kurtuluşun ulusun gücüyle sağlanacağını anlatır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Mondros Ateşkes Antlaşması’nın 7. maddesi Osmanlı Devleti için neden çok tehlikelidir?",
+   "options": [
+    "İtilaf Devletleri’ne güvenliklerini tehdit eden her yeri işgal etme hakkı verdiği için",
+    "Osmanlı ordusunun sayısını artırdığı için",
+    "Boğazları Türklere bıraktığı için",
+    "İstanbul’u başkent olarak koruduğu için"
+   ],
+   "explanation": "7. madde “güvenliklerini tehdit eden bir durum” bahanesiyle İtilaf Devletleri’ne istedikleri yeri işgal etme hakkı tanımıştır. Bu madde Anadolu’nun işgal edilmesine kapı açmıştır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Erzurum Kongresi’nin “bölgesel toplanıp ulusal kararlar alması” aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Millî Mücadele’nin bütün yurdu kapsayan bir hareket olarak görüldüğünü",
+    "Kongrenin yalnızca Erzurum’la ilgilendiğini",
+    "Kongrenin İstanbul Hükûmeti tarafından toplandığını",
+    "Kongrede padişahın kaldırılmasına karar verildiğini"
+   ],
+   "explanation": "Erzurum Kongresi doğu illerinin temsilcileriyle toplanmış ama “Millî sınırlar içinde vatan bir bütündür, parçalanamaz.” gibi bütün yurdu ilgilendiren kararlar almıştır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Sivas Kongresi’nde manda ve himayenin reddedilmesi hangi ilkeye dayanır?",
+   "options": [
+    "Tam bağımsızlık",
+    "Laiklik",
+    "Halkçılık",
+    "Devletçilik"
+   ],
+   "explanation": "Manda ve himaye, başka bir devletin yönetimine ve korumasına girmektir. Bunun reddedilmesi tam bağımsızlık anlayışını gösterir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Son Osmanlı Mebusan Meclisi’nin Misakımillî’yi kabul etmesi üzerine İtilaf Devletleri’nin tepkisi ne olmuştur?",
+   "options": [
+    "İstanbul’u resmen işgal edip Meclis’i dağıtmışlardır.",
+    "Türk milletinin bağımsızlığını tanımışlardır.",
+    "Anadolu’dan çekilmişlerdir.",
+    "Mondros Ateşkes Antlaşması’nı iptal etmişlerdir."
+   ],
+   "explanation": "Misakımillî kararlarına tepki gösteren İtilaf Devletleri 16 Mart 1920’de İstanbul’u resmen işgal etmiş ve Mebusan Meclisi’ni dağıtmıştır. Bu gelişme TBMM’nin açılmasını hızlandırmıştır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Amasya Genelgesi’nde “Sivas’ta millî bir kongre toplanacaktır.” denmesi aşağıdakilerden hangisini amaçlar?",
+   "options": [
+    "Bütün yurttan temsilcilerin katılımıyla ortak bir irade oluşturmayı",
+    "Padişahın yetkilerini artırmayı",
+    "Yalnızca doğu illerini korumayı",
+    "İtilaf Devletleri ile işbirliği yapmayı"
+   ],
+   "explanation": "Sivas, düşman işgalinden uzak ve güvenli bir yer olarak seçilmiştir. Amaç, yurdun her yerinden gelecek temsilcilerle millî bir irade oluşturmaktır."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Mondros Ateşkes Antlaşması’ndan sonra kurulan cemiyetlerden Kuvayımilliye’yi destekleyen “yararlı cemiyetler” için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Yurdun işgal edilen bölgelerini korumayı ve bölgesel direniş göstermeyi amaçlamışlardır.",
+    "Manda ve himayeyi savunmuşlardır.",
+    "İtilaf Devletleri tarafından kurulmuşlardır.",
+    "Osmanlı Devleti’ni yıkıp yeni devletler kurmayı amaçlamışlardır."
+   ],
+   "explanation": "Müdafaa-i Hukuk gibi yararlı cemiyetler, bulundukları bölgeyi işgalden korumak için kurulmuştur. Manda ve himayeyi savunan Wilson Prensipleri Cemiyeti gibi dernekler ise farklı düşünceye sahiptir."
+  },
+  {
+   "theme": "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+   "prompt": "Misakımillî kararları ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Türk yurdunun sınırlarını ve tam bağımsızlık ilkesini belirleyen ilk belgedir.",
+    "Yalnızca Batı Anadolu’nun durumunu belirlemiştir.",
+    "TBMM tarafından kabul edilen ilk anayasadır.",
+    "İtilaf Devletleri tarafından hazırlanıp Osmanlı’ya kabul ettirilmiştir."
+   ],
+   "explanation": "Misakımillî, Son Osmanlı Mebusan Meclisi tarafından 28 Ocak 1920’de kabul edilmiş; millî sınırları ve bağımsızlık ilkelerini belirlemiştir. İlk anayasa ise 1921 Teşkilatıesasiye’dir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+   "options": [
+    "23 Nisan 1920",
+    "29 Ekim 1923",
+    "19 Mayıs 1919",
+    "30 Ağustos 1922"
+   ],
+   "explanation": "TBMM 23 Nisan 1920’de Ankara’da açılmıştır. 29 Ekim 1923 Cumhuriyet’in ilanı, 30 Ağustos 1922 Büyük Taarruz’un zaferle sonuçlandığı gündür."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Kurtuluş Savaşı’nda Doğu Cephesi’nde Ermenilere karşı savaşan komutan kimdir?",
+   "options": [
+    "Kâzım Karabekir",
+    "İsmet İnönü",
+    "Fevzi Çakmak",
+    "Ali Fuat Cebesoy"
+   ],
+   "explanation": "Doğu Cephesi komutanı Kâzım Karabekir’dir. Ermenilerle savaş Gümrü Antlaşması (1920) ile sona ermiştir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "İstiklal Marşı’nın TBMM’de kabul edildiği 12 Mart 1921’de ülkede hangi süreç yaşanmaktaydı?",
+   "options": [
+    "Kurtuluş Savaşı",
+    "Cumhuriyet’in ilk yılları",
+    "Birinci Dünya Savaşı’nın başlangıcı",
+    "İkinci Dünya Savaşı"
+   ],
+   "explanation": "1921 yılı Kurtuluş Savaşı’nın sürdüğü yıllardır. Marş, savaşan millete moral ve umut vermiştir. Cumhuriyet 1923’te ilan edilmiştir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Mustafa Kemal’in Sakarya Meydan Muharebesi sırasında söylediği “Hattı müdafaa yoktur, sathı müdafaa vardır.” sözü neyi anlatır?",
+   "options": [
+    "Savunmanın tek bir çizgide değil, bütün yurt toprağında yapılacağını",
+    "Savaşın yalnızca denizde yapılacağını",
+    "Ordunun saldırmayıp yalnızca bekleyeceğini",
+    "Savaşın kısa sürede biteceğini"
+   ],
+   "explanation": "Bu sözle bir hat düşse bile ordunun en yakın yerde yeniden direneceği ve bütün vatan toprağının savunulacağı anlatılmıştır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Mustafa Kemal’e Başkomutanlık yetkisi verilirken bu yetkinin üç ay ile sınırlandırılmasının nedeni nedir?",
+   "options": [
+    "Meclis’in üstünlüğünü ve millî egemenliği korumak",
+    "Mustafa Kemal’in hasta olması",
+    "Ordunun dağıtılacak olması",
+    "Savaşın üç ayda bitecek olması"
+   ],
+   "explanation": "Yetkinin süreli verilmesi, son kararın her zaman Meclis’te olduğunu gösterir. Böylece millî egemenlik ilkesi korunmuştur."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Tekâlifimilliye Emirleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Ordunun ihtiyaçlarını halkın katkısıyla karşılamak için çıkarılmıştır.",
+    "Cumhuriyet’in ilanı için çıkarılmıştır.",
+    "Saltanatı kaldırmak için çıkarılmıştır.",
+    "Yeni Türk harflerini kabul etmek için çıkarılmıştır."
+   ],
+   "explanation": "Sakarya öncesinde ordunun silah, yiyecek ve giyecek ihtiyacını karşılamak için halktan yardım istenmiştir. Bu durum savaşın bir “millet savaşı” olduğunu gösterir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "I. İnönü Muharebesi’nden sonra kabul edilen 1921 Anayasası (Teşkilatıesasiye) ile ilgili hangisi doğrudur?",
+   "options": [
+    "Egemenliğin kayıtsız şartsız millete ait olduğunu belirtmiştir.",
+    "Saltanatı kaldırmıştır.",
+    "Laikliği anayasaya eklemiştir.",
+    "Çok partili hayata geçişi sağlamıştır."
+   ],
+   "explanation": "1921 Anayasası “Hâkimiyet bilakayduşart milletindir.” ilkesini benimsemiştir. Saltanat 1922’de kaldırılmış, laiklik 1937’de anayasaya girmiştir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Mudanya Ateşkes Antlaşması’nın önemi aşağıdakilerden hangisidir?",
+   "options": [
+    "Doğu Trakya ve İstanbul’un savaş yapılmadan kurtarılmasını sağlamıştır.",
+    "Osmanlı Devleti’nin Birinci Dünya Savaşı’ndan çekildiğini göstermiştir.",
+    "Sevr Antlaşması’nı yürürlüğe koymuştur.",
+    "Musul’un Türkiye’ye katılmasını sağlamıştır."
+   ],
+   "explanation": "Mudanya ile Doğu Trakya savaşmadan geri alınmış, İstanbul ve Boğazlar TBMM yönetimine bırakılmıştır. Musul sorunu ise Lozan’da çözülememiştir."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Kurtuluş Savaşı’nda Güney Cephesi’nde düzenli ordu yerine Kuvayımilliye ve halkın direniş göstermesi aşağıdakilerden hangisini kanıtlar?",
+   "options": [
+    "Millî Mücadele’nin halkın topyekûn katılımıyla yürütüldüğünü",
+    "Güney Cephesi’nde düşman olmadığını",
+    "Halkın savaşa ilgisiz kaldığını",
+    "Savaşın yalnızca deniz üzerinde yapıldığını"
+   ],
+   "explanation": "Antep, Maraş ve Urfa’da halk Fransız işgaline karşı direnmiştir. Bu direnişler savaşın halkın katılımıyla yürütüldüğünü gösterir; şehirler bu nedenle Gazi, Kahraman ve Şanlı unvanlarını almıştır."
+  },
+  {
+   "theme": "Millî Bir Destan: Ya İstiklal Ya Ölüm!",
+   "prompt": "Büyük Taarruz’un ardından imzalanan Lozan Barış Antlaşması ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Yeni Türk devletinin bağımsızlığı uluslararası alanda tanınmıştır.",
+    "Musul sorunu Türkiye lehine kesin olarak çözülmüştür.",
+    "Hatay Türkiye’ye katılmıştır.",
+    "Boğazlar tamamen Türkiye’nin denetimine verilmiştir."
+   ],
+   "explanation": "Lozan (24 Temmuz 1923) ile Türkiye’nin bağımsızlığı tanınmıştır. Musul sonraya bırakılmış, Hatay 1939’da katılmış, Boğazlar ise 1936 Montrö ile tam denetime geçmiştir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Saltanatın kaldırılmasından kısa süre sonra son Osmanlı padişahı Vahdettin ne yapmıştır?",
+   "options": [
+    "Bir İngiliz gemisiyle yurt dışına gitmiştir.",
+    "TBMM Başkanı olmuştur.",
+    "Cumhurbaşkanı seçilmiştir.",
+    "Batı Cephesi’ne komutan olmuştur."
+   ],
+   "explanation": "Saltanat 1 Kasım 1922’de kaldırılmış, Vahdettin 17 Kasım 1922’de bir İngiliz gemisiyle İstanbul’dan ayrılmıştır. Böylece padişahlık tamamen sona ermiştir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Atatürk ilkelerinden hangisi, yönetim biçimi olarak egemenliğin halka ait olmasını esas alır?",
+   "options": [
+    "Cumhuriyetçilik",
+    "Devletçilik",
+    "Laiklik",
+    "İnkılapçılık"
+   ],
+   "explanation": "Cumhuriyetçilik, milletin kendi kendini seçtiği temsilcilerle yönetmesidir. Devletçilik ekonomiyle, laiklik din ve devlet işlerinin ayrılmasıyla ilgilidir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Türk Medenî Kanunu’nun (1926) kabulüyle aşağıdakilerden hangisi sağlanmıştır?",
+   "options": [
+    "Kadın ile erkeğin miras ve boşanma gibi konularda eşit haklar kazanması",
+    "Halifeliğin kaldırılması",
+    "Yeni Türk harflerinin kabul edilmesi",
+    "Aşar vergisinin kaldırılması"
+   ],
+   "explanation": "Medenî Kanun ile aile hayatında kadın ve erkeğe eşit haklar tanınmış, resmî nikâh zorunlu olmuştur. Diğer seçenekler farklı inkılaplardır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Tevhid-i Tedrisat Kanunu (1924) ile aşağıdakilerden hangisi amaçlanmıştır?",
+   "options": [
+    "Bütün eğitim kurumlarını Millî Eğitim Bakanlığına bağlayarak eğitimde birlik sağlamak",
+    "Okullarda yabancı dil öğretimini yasaklamak",
+    "Yeni Türk harflerini kabul etmek",
+    "Üniversiteleri kapatmak"
+   ],
+   "explanation": "Öğretimin birleştirilmesi kanunu ile medreseler kapatılmış, okullar tek çatı altında toplanmış ve eğitimde birlik sağlanmıştır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Soyadı Kanunu’nun (1934) çıkarılmasının temel amacı nedir?",
+   "options": [
+    "Toplumsal hayatta karışıklığı önlemek ve unvan ayrımını kaldırmak",
+    "Yabancı dil öğretimini artırmak",
+    "Ekonomiyi canlandırmak",
+    "Kadınlara seçme hakkı vermek"
+   ],
+   "explanation": "Soyadı Kanunu ile resmî işlerdeki karışıklık önlenmiş, “ağa, paşa, hacı” gibi unvanlar kaldırılarak eşitlik sağlanmıştır."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Halkçılık ilkesinin uygulamalarından biri aşağıdakilerden hangisidir?",
+   "options": [
+    "Aşar vergisinin kaldırılması",
+    "Halifeliğin kaldırılması",
+    "Ölçü ve tartı birimlerinin değiştirilmesi",
+    "Şapka Kanunu’nun çıkarılması"
+   ],
+   "explanation": "Halkçılık, toplumda sınıf ayrımı olmadan herkesin eşit olmasını ve devletin halk yararına çalışmasını savunur. Köylüyü zorlayan aşar vergisinin kaldırılması bu ilkeye uygundur."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Türk Tarih Kurumu (1931) ve Türk Dil Kurumu (1932) hangi ilkenin bir sonucu olarak kurulmuştur?",
+   "options": [
+    "Milliyetçilik",
+    "Devletçilik",
+    "Laiklik",
+    "Cumhuriyetçilik"
+   ],
+   "explanation": "Bu kurumlar Türk tarihini ve dilini araştırarak millî kültürü güçlendirmek için kurulmuştur; milliyetçilik ilkesiyle ilgilidir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Ölçü, tartı ve takvim alanındaki yenilikler (miladi takvim, metre ve kilogram) aşağıdakilerden hangisini kolaylaştırmıştır?",
+   "options": [
+    "Dünya ile ekonomik ve kültürel ilişkileri",
+    "Medreselerin yeniden açılmasını",
+    "Saltanatın geri getirilmesini",
+    "Çok partili hayata geçişi"
+   ],
+   "explanation": "Dünyada kullanılan takvim ve ölçü birimlerine geçilmesi, ticarette ve uluslararası ilişkilerde karışıklığı önlemiştir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "“Hayatta en hakiki mürşit ilimdir.” sözü Atatürk ilkelerinden en çok hangisiyle ilişkilidir?",
+   "options": [
+    "Laiklik ve akılcılık",
+    "Devletçilik",
+    "Halkçılık",
+    "Cumhuriyetçilik"
+   ],
+   "explanation": "Söz, yol göstericinin bilim olması gerektiğini anlatır. Bu düşünce, toplum hayatının akıl ve bilime göre düzenlenmesini savunan laiklik ve akılcılıkla ilgilidir."
+  },
+  {
+   "theme": "Atatürkçülük ve Çağdaşlaşan Türkiye",
+   "prompt": "Devletçilik ilkesinin 1930’lardan sonra uygulanmasının en önemli nedeni aşağıdakilerden hangisidir?",
+   "options": [
+    "1929 Dünya Ekonomik Bunalımı ve özel sektörün yetersiz kalması",
+    "Lozan Antlaşması’nın imzalanması",
+    "Saltanatın kaldırılması",
+    "Harf İnkılabı’nın yapılması"
+   ],
+   "explanation": "1929 bunalımı ve yeterli sermayesi olmayan özel girişimin yatırım yapamaması üzerine devlet, fabrikalar kurarak ekonomiye öncülük etmiştir."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Türkiye’de çok partili hayata geçişin ilk denemesi olan parti hangisidir?",
+   "options": [
+    "Terakkiperver Cumhuriyet Fırkası",
+    "Cumhuriyet Halk Fırkası",
+    "Demokrat Parti",
+    "Millî Kalkınma Partisi"
+   ],
+   "explanation": "1924’te kurulan Terakkiperver Cumhuriyet Fırkası çok partili hayata geçişin ilk denemesidir. Cumhuriyet Halk Fırkası ilk partidir; ama tek başına çok partili hayat sayılmaz."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "1930’da Atatürk’ün isteğiyle Fethi Okyar’ın kurduğu parti hangisidir?",
+   "options": [
+    "Serbest Cumhuriyet Fırkası",
+    "Terakkiperver Cumhuriyet Fırkası",
+    "Demokrat Parti",
+    "Halk Fırkası"
+   ],
+   "explanation": "Serbest Cumhuriyet Fırkası 1930’da Fethi Okyar tarafından kurulmuş, kısa sürede kendini kapatmıştır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Türkiye Büyük Millet Meclisinde kurulan ilk siyasi parti hangisidir?",
+   "options": [
+    "Halk Fırkası (Cumhuriyet Halk Fırkası)",
+    "Demokrat Parti",
+    "Serbest Cumhuriyet Fırkası",
+    "Terakkiperver Cumhuriyet Fırkası"
+   ],
+   "explanation": "Mustafa Kemal 1923’te Halk Fırkası’nı kurmuştur; parti 1924’te Cumhuriyet Halk Fırkası adını almıştır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Terakkiperver Cumhuriyet Fırkası’nın kapatılmasının nedeni aşağıdakilerden hangisidir?",
+   "options": [
+    "Şeyh Sait İsyanı’na karışan kişilerin partiyi kendi amaçları için kullanması",
+    "Partinin seçimleri kazanması",
+    "Partinin kurucularının yurt dışına gitmesi",
+    "Partinin Cumhuriyet’i ilan etmesi"
+   ],
+   "explanation": "1925’teki Şeyh Sait İsyanı’nda partinin “dinî inançlara saygılıyız” ilkesini istismar edenler olduğu görülmüş ve parti kapatılmıştır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Menemen Olayı (1930) ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Cumhuriyet’e ve inkılaplara karşı gericilerin çıkardığı bir isyandır.",
+    "Bir dış devletin Türkiye’ye savaş ilan etmesidir.",
+    "Kadınlara seçme hakkı veren yasadır.",
+    "Çok partili hayatın başladığı seçimdir."
+   ],
+   "explanation": "Menemen’de inkılaplara karşı çıkan bir grup ayaklanmış ve Asteğmen Kubilay’ı şehit etmiştir. Olay, inkılapları koruma kararlılığını artırmıştır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Atatürk’ün çok partili hayata geçiş denemelerini desteklemesinin temel nedeni nedir?",
+   "options": [
+    "Demokrasinin gelişmesi için farklı görüşlerin Meclis’te temsil edilmesini istemesi",
+    "Seçimleri kaldırmak istemesi",
+    "Saltanatı geri getirmek istemesi",
+    "Meclis’i kapatmak istemesi"
+   ],
+   "explanation": "Muhalefet olmadan iktidarın denetlenemeyeceğini düşünen Atatürk, farklı görüşlerin örgütlenmesini desteklemiştir."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Serbest Cumhuriyet Fırkası’nın kısa süre sonra kendini kapatmasının nedeni nedir?",
+   "options": [
+    "İnkılap karşıtlarının partinin çevresinde toplanması",
+    "Partinin seçimlerde tüm sandalyeleri kazanması",
+    "Partinin kurucusunun cumhurbaşkanı olması",
+    "Partinin yabancı devletlerce kurulması"
+   ],
+   "explanation": "Parti kısa sürede inkılaplara karşı olanların ilgi odağı hâline gelmiş; kurucusu Fethi Okyar, Atatürk’le karşı karşıya gelmek istemediği için partiyi kapatmıştır."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Çok partili hayata geçiş denemelerinin başarısız olması aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Toplumun bir kesiminin henüz inkılapları benimsemediğini",
+    "Halkın demokrasiye hiç ilgi duymadığını",
+    "Türkiye’nin dış savaşa girdiğini",
+    "Meclis’in kapatıldığını"
+   ],
+   "explanation": "Her iki denemede de partiler inkılap karşıtlarının toplandığı yer hâline gelmiştir. Bu durum inkılapların toplumda henüz tam benimsenmediğini gösterir."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Şeyh Sait İsyanı’ndan sonra çıkarılan Takrir-i Sükûn Kanunu’nun amacı nedir?",
+   "options": [
+    "Ülkede asayişi sağlamak ve isyanı bastırmak",
+    "Yeni bir anayasa yapmak",
+    "Kadınlara seçme hakkı vermek",
+    "Halifeliği kaldırmak"
+   ],
+   "explanation": "Takrir-i Sükûn (huzuru sağlama) Kanunu, isyanın yayılmasını önlemek ve kamu düzenini korumak için hükûmete olağanüstü yetkiler vermiştir."
+  },
+  {
+   "theme": "Demokratikleşme Çabaları",
+   "prompt": "Aşağıdakilerden hangisi demokratikleşme yolunda atılmış bir adım değildir?",
+   "options": [
+    "Aşar vergisinin kaldırılması",
+    "Çok partili hayata geçiş denemeleri",
+    "Kadınlara seçme ve seçilme hakkı verilmesi",
+    "Cumhuriyet’in ilan edilmesi"
+   ],
+   "explanation": "Aşar vergisinin kaldırılması ekonomik bir düzenlemedir; halkçılık ilkesiyle ilgilidir. Diğerleri halkın yönetime katılımını artıran demokratik adımlardır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Atatürk’ün dış politikadaki temel ilkesi aşağıdakilerden hangisidir?",
+   "options": [
+    "“Yurtta sulh, cihanda sulh”",
+    "“Ya istiklal ya ölüm”",
+    "“Hattı müdafaa yoktur, sathı müdafaa vardır”",
+    "“Egemenlik kayıtsız şartsız milletindir”"
+   ],
+   "explanation": "“Yurtta barış, dünyada barış” anlamına gelen bu söz Atatürk dönemi dış politikasının temelidir."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Lozan’da çözülemeyen ve 1926 Ankara Antlaşması ile İngiltere’ye bırakılan bölge hangisidir?",
+   "options": [
+    "Musul",
+    "Hatay",
+    "Kıbrıs",
+    "Batum"
+   ],
+   "explanation": "Musul sorunu Lozan’da çözülememiş, 1926’da imzalanan Ankara Antlaşması ile Musul Irak’a (İngiliz mandası) bırakılmıştır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Türkiye’nin Milletler Cemiyeti’ne üye olduğu yıl hangisidir?",
+   "options": [
+    "1932",
+    "1923",
+    "1938",
+    "1945"
+   ],
+   "explanation": "Türkiye, davet üzerine 1932’de Milletler Cemiyeti’ne üye olmuştur. Bu üyelik, barışçı dış politikanın bir sonucudur."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Montrö Boğazlar Sözleşmesi (1936) ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Boğazlar üzerinde Türk egemenliği tam olarak sağlanmıştır.",
+    "Boğazlar uluslararası bir komisyona bırakılmıştır.",
+    "Hatay Türkiye’ye katılmıştır.",
+    "Musul sorunu çözülmüştür."
+   ],
+   "explanation": "Lozan’da Boğazlar bir komisyona bırakılmıştı. Montrö ile komisyon kaldırılmış, Boğazlar Türk denetimine geçmiştir."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Balkan Antantı (1934) hangi amaçla kurulmuştur?",
+   "options": [
+    "Balkanlarda barışı korumak ve ortak tehlikelere karşı birlikte hareket etmek",
+    "Balkan devletlerini Osmanlı’ya katmak",
+    "Avrupa’ya savaş açmak",
+    "Musul sorununu çözmek"
+   ],
+   "explanation": "Türkiye, Yunanistan, Yugoslavya ve Romanya, İtalya’nın yayılmacı politikasına karşı bölgede barışı korumak için Balkan Antantı’nı kurmuştur."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Sadabat Paktı (1937) hangi devletler arasında imzalanmıştır?",
+   "options": [
+    "Türkiye, İran, Irak, Afganistan",
+    "Türkiye, Yunanistan, Yugoslavya, Romanya",
+    "Türkiye, İngiltere, Fransa",
+    "Türkiye, Sovyetler Birliği, Almanya"
+   ],
+   "explanation": "Sadabat Paktı Orta Doğu’daki dört devlet arasında imzalanmış, bölgede barış ve iş birliğini amaçlamıştır. Diğer dörtlü Balkan Antantı’dır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Hatay sorunu ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Hatay Devleti kurulduktan sonra 1939’da Türkiye’ye katılmıştır.",
+    "Hatay, Lozan Antlaşması ile Türkiye’ye verilmiştir.",
+    "Hatay, Ankara Antlaşması ile İngiltere’ye bırakılmıştır.",
+    "Hatay sorunu Atatürk’ün ölümünden önce tamamen çözülmüştür."
+   ],
+   "explanation": "Hatay 1938’de bağımsız bir devlet olmuş, 1939’da Türkiye’ye katılmıştır. Atatürk bu katılımı göremeden vefat etmiştir."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Atatürk dönemi dış politikasında sorunların savaş yerine antlaşmalarla çözülmesi aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Barışçı ve gerçekçi bir dış politika izlendiğini",
+    "Türkiye’nin ordusunun olmadığını",
+    "Türkiye’nin bütün dünyayla savaştığını",
+    "Dış politikanın hiç önemsenmediğini"
+   ],
+   "explanation": "Musul, Hatay, Boğazlar ve nüfus mübadelesi gibi sorunlar görüşmeler ve antlaşmalarla çözülmüştür. Bu, “Yurtta sulh, cihanda sulh” anlayışının uygulamasıdır."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Türkiye ile Yunanistan arasındaki nüfus mübadelesi sorunu hangi antlaşma ile çözümlenmiştir?",
+   "options": [
+    "1930 Ankara Antlaşması",
+    "1926 Ankara Antlaşması",
+    "Montrö Sözleşmesi",
+    "Sadabat Paktı"
+   ],
+   "explanation": "Yunanistan ile mübadele sorunu 1930 Ankara Antlaşması ile çözülmüş ve iki ülke arasında dostluk dönemi başlamıştır. 1926 Ankara Antlaşması Musul ile ilgilidir."
+  },
+  {
+   "theme": "Atatürk Dönemi Türk Dış Politikası",
+   "prompt": "Montrö Boğazlar Sözleşmesi’nin Türkiye’ye sağladığı en önemli kazanç aşağıdakilerden hangisidir?",
+   "options": [
+    "Boğazlara asker yerleştirme ve savaş zamanında geçişleri denetleme hakkı",
+    "Musul’un geri alınması",
+    "Kapitülasyonların yeniden başlaması",
+    "Milletler Cemiyeti’nden çıkma hakkı"
+   ],
+   "explanation": "Montrö ile Boğazlar bölgesi silahlandırılabilmiş, savaş zamanında savaş gemilerinin geçişi Türkiye’nin denetimine bırakılmıştır. Bu, Türkiye’nin güvenliğini güçlendirmiştir."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Her yıl 10 Kasım’da saat 09.05’te ülke genelinde ne yapılır?",
+   "options": [
+    "Atatürk anısına saygı duruşunda bulunulur.",
+    "Bayram kutlaması yapılır.",
+    "Cumhurbaşkanı seçimi yapılır.",
+    "Yeni yıl kutlanır."
+   ],
+   "explanation": "Atatürk 10 Kasım 1938’de saat 09.05’te vefat etmiştir. Her yıl bu saatte saygı duruşunda bulunularak anılır."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ten sonra cumhurbaşkanı seçilen İsmet İnönü, Kurtuluş Savaşı’nda hangi cephenin komutanıydı?",
+   "options": [
+    "Batı Cephesi",
+    "Doğu Cephesi",
+    "Güney Cephesi",
+    "Kafkas Cephesi"
+   ],
+   "explanation": "İsmet İnönü Kurtuluş Savaşı’nda Batı Cephesi komutanıydı; I. ve II. İnönü savaşlarını kazanmıştır. Doğu Cephesi’nin komutanı Kâzım Karabekir’dir."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün naaşı Anıtkabir’e taşınmadan önce 15 yıl boyunca nerede kaldı?",
+   "options": [
+    "Ankara Etnografya Müzesi",
+    "Dolmabahçe Sarayı",
+    "Çankaya Köşkü",
+    "Selanik’te doğduğu ev"
+   ],
+   "explanation": "Atatürk’ün naaşı 1938’de Ankara Etnografya Müzesi’ne geçici olarak konmuş, 1953’te Anıtkabir’e taşınmıştır."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "İkinci Dünya Savaşı yıllarında Türkiye’de karne ile ekmek dağıtılmasının nedeni nedir?",
+   "options": [
+    "Savaş nedeniyle ekonominin zorlanması ve yiyeceğin azalması",
+    "Ekmek üretiminin çok artması",
+    "Halkın ekmek yememesi",
+    "Fırınların kapatılması"
+   ],
+   "explanation": "Türkiye savaşa girmese de ordunun hazır tutulması ve üretimin azalması ekonomiyi zorlamıştır. Bu yüzden temel gıdalar karneyle dağıtılmıştır."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün vasiyetinde mal varlığının bir bölümünü bıraktığı kurumlar aşağıdakilerden hangisidir?",
+   "options": [
+    "Türk Tarih Kurumu ve Türk Dil Kurumu",
+    "Bankalar ve fabrikalar",
+    "Yabancı devletler",
+    "Askerî okullar"
+   ],
+   "explanation": "Atatürk vasiyetinde mal varlığının önemli bir kısmını Türk Tarih Kurumu ile Türk Dil Kurumu’na bırakmıştır. Bu, bilime ve kültüre verdiği önemi gösterir."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "İkinci Dünya Savaşı’ndan sonra Türkiye’de çok partili hayata kalıcı olarak geçilmesini sağlayan parti hangisidir?",
+   "options": [
+    "Demokrat Parti (1946)",
+    "Serbest Cumhuriyet Fırkası (1930)",
+    "Terakkiperver Cumhuriyet Fırkası (1924)",
+    "Halk Fırkası (1923)"
+   ],
+   "explanation": "Demokrat Parti 1946’da kurulmuş ve 1950 seçimlerini kazanarak iktidara gelmiştir. Böylece çok partili hayat kalıcı hâle gelmiştir."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "1946 seçimleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Türkiye’de ilk kez çok partili bir genel seçim yapılmıştır.",
+    "Türkiye’de ilk kez kadınlar oy kullanmıştır.",
+    "Saltanat bu seçimle kaldırılmıştır.",
+    "Bu seçimde yalnızca bir parti yarışmıştır."
+   ],
+   "explanation": "1946’da ilk çok partili genel seçim yapılmıştır; ancak açık oy, gizli sayım yöntemi uygulandığı için eleştirilmiştir. Kadınlar milletvekili seçimlerinde ilk kez 1935’te oy kullanmıştır."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Türkiye’nin İkinci Dünya Savaşı’ndan sonra NATO’ya katılmasının (1952) temel nedeni nedir?",
+   "options": [
+    "Sovyetler Birliği’nin Türkiye’den toprak ve Boğazlarda üs istemesi",
+    "Türkiye’nin Avrupa’yı işgal etmek istemesi",
+    "Türkiye’nin Milletler Cemiyeti’ni kapatmak istemesi",
+    "Türkiye’nin Balkan Antantı’ndan çıkmak istemesi"
+   ],
+   "explanation": "Sovyetler Birliği, Boğazlarda üs ve Doğu Anadolu’dan toprak istemiştir. Bu tehdide karşı Türkiye Batı bloğuna yaklaşmış ve 1952’de NATO’ya katılmıştır."
+  },
+  {
+   "theme": "Atatürk’ün Ölümü ve Sonrası",
+   "prompt": "Atatürk’ün “Benim naçiz vücudum elbet bir gün toprak olacaktır, ancak Türkiye Cumhuriyeti ilelebet payidar kalacaktır.” sözü aşağıdakilerden hangisini vurgular?",
+   "options": [
+    "Cumhuriyet’in kişilere değil millete dayandığını ve kalıcı olduğunu",
+    "Cumhuriyet’in yalnızca Atatürk yaşadıkça süreceğini",
+    "Atatürk’ün yeni bir saltanat kurmak istediğini",
+    "Cumhuriyet’in kısa süreli bir yönetim olduğunu"
+   ],
+   "explanation": "Söz, Cumhuriyet’in bir kişiye bağlı olmadığını, milletin sahip çıkmasıyla sonsuza kadar yaşayacağını anlatır."
+  }
+ ]
+}

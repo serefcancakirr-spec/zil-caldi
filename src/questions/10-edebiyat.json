@@ -1,0 +1,259 @@
+{
+ "grade": "10",
+ "subject": "Türk Dili ve Edebiyatı",
+ "themes": [
+  "Sözün Ezgisi",
+  "Kelimelerin Ritmi",
+  "Dünden Bugüne",
+  "Nesillerin Mirası"
+ ],
+ "outcomes": {
+  "TDE2.1": "Okuma: süreci yönetme",
+  "TDE2.2": "Okuma: anlam oluşturma",
+  "TDE2.3": "Okuma: metni çözümleme",
+  "TDE2.4": "Okuma: süreci değerlendirme",
+  "TDE4.3": "Yazma: kuralları uygulama"
+ },
+ "questions": [
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "İslamiyet öncesi Türk edebiyatında koşuklar, doğayı, aşkı ve yiğitliği anlatan şiirlerdir. Koşuklar genellikle hangi törenlerde söylenirdi?",
+   "options": [
+    "Sığır (av) törenlerinde",
+    "Yuğ (cenaze) törenlerinde",
+    "Divan meclislerinde",
+    "Tekke ve dergâhlarda"
+   ],
+   "explanation": "Koşuklar sığır adı verilen av törenlerinde söylenirdi. Yuğ (cenaze) törenlerinde söylenen ağıtlara ise sagu denir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "Aşağıdaki koşma dörtlüğünü okuyunuz: “Bahar geldi yine dağlar yeşerdi / Çiçekler açıldı yaylalarımda / Turnalar dizildi, göğe çekildi / Gönlüm kaldı o eski yollarımda” Bu dörtlüğün ölçüsüyle ilgili hangisi doğrudur?",
+   "options": [
+    "Her dize 11 heceli; hece ölçüsüyle yazılmış.",
+    "Her dize 8 heceli; hece ölçüsüyle yazılmış.",
+    "Aruz ölçüsüyle ve beyitler hâlinde yazılmış.",
+    "Serbest ölçüyle ve uyaksız yazılmış."
+   ],
+   "explanation": "Örneğin “Ba-har gel-di yi-ne dağ-lar ye-şer-di” 11 hecedir. Koşmalar âşık edebiyatında genellikle 11’li hece ölçüsüyle ve dörtlüklerle yazılır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "Türkülerin söyleyeni çoğunlukla bilinmez; türküler halk arasında ağızdan ağıza aktarılırken yöreden yöreye değişebilir. Bu özellik türkülerin hangi niteliğini gösterir?",
+   "options": [
+    "Anonim olma",
+    "Aruzla yazılma",
+    "Divan şiirine bağlılık",
+    "Yalnızca yazılı aktarılma"
+   ],
+   "explanation": "Söyleyeni bilinmeyen ve halkın ortak malı olan ürünler anonimdir. Türküler sözlü gelenekle yaşar ve aktarılırken değişebilir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci masal okurken “Evvel zaman içinde, kalbur saman içinde…” diye başlayan kalıplaşmış sözlerle karşılaşıyor. Masalların başında söylenen bu sözlere ne ad verilir?",
+   "options": [
+    "Tekerleme",
+    "Kavuştak",
+    "Beyit",
+    "Redif"
+   ],
+   "explanation": "Masalların başında dinleyiciyi masal dünyasına hazırlayan kalıplaşmış, ahenkli sözlere tekerleme (döşeme) denir. Kavuştak türkülerdeki nakarattır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE4.3",
+   "prompt": "Dinlediği masalı film şeridine dönüştüren bir öğrencinin yazdığı cümlelerden hangisinde yazım yanlışı yoktur?",
+   "options": [
+    "Padişah, “Bu kuşu sen mi buldun?” diye sordu.",
+    "Padişah, “Bu kuşu senmi buldun?” diye sordu.",
+    "Padişah, “Bu kuşu sen mı buldun?” diye sordu.",
+    "Padişah, “Bu kuşu sen-mi buldun?” diye sordu."
+   ],
+   "explanation": "Soru eki “mi” her zaman ayrı yazılır ve kendinden önceki kelimeye göre ünlü uyumuna uyar: “sen mi”."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Divan edebiyatında aşk, güzellik ve ayrılık gibi konuların işlendiği, genellikle 5-15 beyitten oluşan, uyak düzeni aa, ba, ca… biçiminde olan nazım şekli hangisidir?",
+   "options": [
+    "Gazel",
+    "Kaside",
+    "Koşma",
+    "Mani"
+   ],
+   "explanation": "Gazel divan şiirinin en sevilen nazım şeklidir; ilk beyti kendi arasında uyaklıdır. Koşma ve mani halk edebiyatına aittir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Divan edebiyatında bir devlet büyüğünü veya önemli bir kişiyi övmek amacıyla yazılan, genellikle 33-99 beyit arasında olan nazım şekli hangisidir?",
+   "options": [
+    "Kaside",
+    "Gazel",
+    "Türkü",
+    "Destan"
+   ],
+   "explanation": "Kasideler övgü amacıyla yazılır ve gazelden daha uzundur. Türkü halk edebiyatına, destan ise sözlü edebiyata aittir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "Divan şiirinde iki dizeden oluşan ve anlamca kendi içinde bütünlük taşıyan nazım birimine ne ad verilir?",
+   "options": [
+    "Beyit",
+    "Dörtlük",
+    "Bent",
+    "Hece"
+   ],
+   "explanation": "Divan şiirinin temel nazım birimi beyittir. Halk şiirinde ise genellikle dörtlük kullanılır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.4",
+   "prompt": "Bir öğrenci bir gazeli ilk okuyuşta anlamakta zorlandığını fark ediyor. Okuma sürecini değerlendirdikten sonra atabileceği en yararlı adım hangisidir?",
+   "options": [
+    "Bilmediği kelimelere sözlükten bakıp beyitleri yeniden okumak",
+    "Anlamadığı beyitleri atlayıp okumayı hemen bitirmek",
+    "Gazeli hiç okumadan yalnızca başlığını ezberlemek",
+    "Metni hızla bir kez daha okuyup bırakmak"
+   ],
+   "explanation": "Okuma sürecini değerlendiren okuyucu nerede zorlandığını belirler ve sözlük kullanma, yeniden okuma gibi stratejilerle anlamayı geliştirir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE4.3",
+   "prompt": "Bilgilendirici bir metni edebî metne dönüştüren bir öğrencinin cümlelerinden hangisinde kesme işareti doğru kullanılmıştır?",
+   "options": [
+    "Fuzuli’nin gazelleri bugün de okunuyor.",
+    "Fuzulinin gazelleri bugün de okunuyor.",
+    "Fuzuli’nin gazel’leri bugün de okunuyor.",
+    "Fuzuli’nin Gazelleri bugün de okunuyor."
+   ],
+   "explanation": "Özel adlara gelen ekler kesme işaretiyle ayrılır (Fuzuli’nin). Cins isimlere gelen ekler (gazelleri) ayrılmaz ve küçük harfle yazılır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "Ergenekon Destanı’nda Türklerin dağlarla çevrili bir yerden demir dağı eriterek çıkması ve bir bozkurdun onlara yol göstermesi anlatılır. Destanların bu örnekte de görülen ortak özelliği hangisidir?",
+   "options": [
+    "Bir milletin hayatını etkileyen olayları olağanüstü ögelerle anlatması",
+    "Yalnızca bir kişinin günlük yaşamını gerçekçi biçimde anlatması",
+    "Bilimsel bir konuyu kanıtlarla açıklaması",
+    "Bir sanatçının kendi hayatını anlatması"
+   ],
+   "explanation": "Destanlar bir milletin ortak hafızasını oluşturan büyük olayları (göç, kurtuluş, savaş) kahramanlar ve olağanüstü ögelerle anlatır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "Aşağıdaki fablı okuyunuz: “Bir saksağan, parlak bir boncuğu almak için yuvasını boş bıraktı. Uzun süre boncuğun peşinden uçtu. Döndüğünde yumurtalarının yağmurda ıslandığını gördü ve ‘Parlayan her şey değerli değilmiş.’ dedi.” Bu fablın vermek istediği ders hangisidir?",
+   "options": [
+    "Gösterişli şeyler uğruna asıl önemli olanı ihmal etmemek gerekir.",
+    "Saksağanlar parlak şeyleri her zaman yuvalarına götürür.",
+    "Yağmurlu havalarda kuşlar yuvalarından çıkmamalıdır.",
+    "Boncuklar yumurtalardan daha değerli eşyalardır."
+   ],
+   "explanation": "Fabllar bir ders vermek amacıyla yazılır. Saksağanın son sözü, parlak ama önemsiz şeylerin peşine düşüp asıl değerli olanı kaybetmemek gerektiğini anlatır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.3",
+   "prompt": "“Bir saksağan, parlak bir boncuğu almak için yuvasını boş bıraktı. Uzun süre boncuğun peşinden uçtu. Döndüğünde yumurtalarının yağmurda ıslandığını gördü ve ‘Parlayan her şey değerli değilmiş.’ dedi.” Bu metni fabl türünde kabul etmemizi sağlayan temel özellik hangisidir?",
+   "options": [
+    "Hayvanların konuşturularak ders verilmesi",
+    "Olayların gerçek tarihlerle anlatılması",
+    "Dizelerin uyaklı ve ölçülü olması",
+    "Yazarın kendi hayatını anlatması"
+   ],
+   "explanation": "Fabllarda genellikle hayvanlar insan gibi konuşturulur ve sonunda okura bir ders verilir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci olayları ve kişileri çok olan uzun bir halk hikâyesi okuyacak. Okurken olayları ve kişileri karıştırmamak için en uygun strateji hangisidir?",
+   "options": [
+    "Okurken kişi ve olay şeması çıkarmak",
+    "Hikâyenin yalnızca son sayfasını okumak",
+    "Bilmediği kelimeleri hiç önemsememek",
+    "Her paragrafı tek tek ezberlemeye çalışmak"
+   ],
+   "explanation": "Kişi ve olay şeması çıkarmak, uzun metinlerde olay örgüsünü ve kişiler arasındaki ilişkileri takip etmeyi kolaylaştırır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE4.3",
+   "prompt": "Kendi fablını yazan bir öğrencinin cümlelerinden hangisinde virgül doğru kullanılmıştır?",
+   "options": [
+    "Karınca, arı ve kumru ormanda dost oldular.",
+    "Karınca arı, ve kumru ormanda dost oldular.",
+    "Karınca, arı, ve kumru ormanda dost oldular.",
+    "Karınca arı ve, kumru ormanda dost oldular."
+   ],
+   "explanation": "Sıralanan eş görevli kelimeler virgülle ayrılır; ancak “ve” bağlacından önce virgül konmaz."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "Dede Korkut Hikâyeleri, Türklerin Anadolu’ya geldiği dönemlerin yaşayışını, inançlarını ve kahramanlıklarını yansıtır. Bu hikâyelerde en çok hangi Türk boyunun hayatı anlatılır?",
+   "options": [
+    "Oğuzlar",
+    "Hunlar",
+    "Göktürkler",
+    "Uygurlar"
+   ],
+   "explanation": "Dede Korkut Hikâyeleri, Oğuz boylarının yaşayışını, gelenek ve göreneklerini anlatan Türk edebiyatının en önemli eserlerinden biridir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.3",
+   "prompt": "Dede Korkut Hikâyeleri’nin sonunda ortaya çıkıp olayları değerlendiren, dua eden ve kahramanlara ad koyan bilge kişi kimdir?",
+   "options": [
+    "Dede Korkut",
+    "Deli Dumrul",
+    "Bamsı Beyrek",
+    "Salur Kazan"
+   ],
+   "explanation": "Dede Korkut, Oğuzların bilge kişisidir; hikâyelerin sonunda soylamalar söyler, dua eder ve çocuklara ad koyar. Diğerleri hikâyelerin kahramanlarıdır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "Namık Kemal’in şiirlerinde “vatan” ve “hürriyet” kavramları sıkça geçer. Bu durum Tanzimat Dönemi şiirinin hangi yönünü gösterir?",
+   "options": [
+    "Toplumsal konuların şiire girmesini",
+    "Şiirde yalnızca doğa güzelliklerinin anlatılmasını",
+    "Şiirin tamamen anonim hâle gelmesini",
+    "Şiirde yalnızca bireysel aşkın işlenmesini"
+   ],
+   "explanation": "Tanzimat şairleri vatan, millet, hürriyet, adalet gibi toplumsal konuları şiire taşımış; şiiri toplumu bilinçlendirmenin aracı olarak görmüştür."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.4",
+   "prompt": "Ömer Seyfettin gibi Millî Edebiyat Dönemi yazarlarının dil konusundaki ortak hedefi hangisidir?",
+   "options": [
+    "Konuşulan sade Türkçeyle yazmak",
+    "Arapça ve Farsça kelimeleri çoğaltmak",
+    "Eserlerini yalnızca Fransızca yazmak",
+    "Halkın anlamadığı ağır bir dil kullanmak"
+   ],
+   "explanation": "Millî Edebiyat Dönemi’nde “Yeni Lisan” anlayışıyla halkın konuştuğu sade Türkçe edebiyatın dili hâline getirilmek istenmiştir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE4.3",
+   "prompt": "Dinlediği hikâyeyi şiire dönüştüren bir öğrencinin yazdığı tanıtım cümlelerinden hangisinde büyük harflerin kullanımı doğrudur?",
+   "options": [
+    "Ömer Seyfettin, Millî Edebiyat Dönemi’nin önemli hikâyecilerindendir.",
+    "ömer seyfettin, millî edebiyat dönemi’nin önemli hikâyecilerindendir.",
+    "Ömer Seyfettin, Millî edebiyat dönemi’nin önemli hikâyecilerindendir.",
+    "Ömer Seyfettin, Millî Edebiyat Dönemi’nin Önemli Hikâyecilerindendir."
+   ],
+   "explanation": "Kişi adları ve edebî dönem adları (Millî Edebiyat Dönemi) büyük harfle başlar. Cümlenin içindeki diğer kelimeler küçük harfle yazılır."
+  }
+ ]
+}

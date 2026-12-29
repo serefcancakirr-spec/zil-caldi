@@ -1,0 +1,272 @@
+{
+ "grade": "10",
+ "subject": "Din Kültürü ve Ahlak Bilgisi",
+ "themes": [
+  "İslam’da Varlık ve Bilgi",
+  "Allah’ı Tanımak",
+  "İslam’ın Evrensel Mesajları",
+  "Din, Çevre ve Teknoloji",
+  "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar"
+ ],
+ "outcomes": {
+  "DKAB.10.1.1": "İslam’da bilginin yerini ve kaynaklarını çözümleyebilme",
+  "DKAB.10.1.2": "Allah-âlem ilişkisini müşahede edebilme",
+  "DKAB.10.1.3": "İsra suresinin 36 ve Mülk suresinin 23. ayetlerinin mesajlarını anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+  "DKAB.10.2.1": "Allah’ın (cc) varlığının delillerini müşahede edebilme",
+  "DKAB.10.2.2": "Allah’ı (cc) gereği gibi tanıyabilmek için O’nun isim ve sıfatlarını bağlamına uygun kullanabilme",
+  "DKAB.10.2.3": "Haşr suresinin 22-24. ayetlerindeki mesajları anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+  "DKAB.10.3.1": "İslam’ın evrensel mesajlarından biri olan tevhit ilkesi hakkında bilgi toplayabilme",
+  "DKAB.10.3.2": "İslam’da adalet ve eşitlik kavramlarını bağlamına uygun kullanabilme",
+  "DKAB.10.3.3": "İslam ve barış ilişkisini yorumlayabilme",
+  "DKAB.10.3.4": "Nahl suresinin 90, Nisa suresinin 58 ve Bakara suresinin 208. ayetlerinin mesajlarını anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+  "DKAB.10.4.1": "İnsan, çevre ve ahlak arasındaki ilişkiyi yorumlayabilme",
+  "DKAB.10.4.2": "Teknoloji ve ahlak ilişkisini çözümleyebilme",
+  "DKAB.10.4.3": "Çevre ve teknoloji ilişkisini özetleyebilme",
+  "DKAB.10.4.4": "Rum suresinin 41. ayetinin mesajlarını anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+  "DKAB.10.5.1": "Dinî yorum farklılıklarının ortaya çıkış sebeplerini sentezleyebilme",
+  "DKAB.10.5.2": "İslam düşüncesindeki itikadi-siyasi ve fıkhi yorumları irdeleyebilme",
+  "DKAB.10.5.3": "Hucurat suresinin 13. ayetinin mesajlarını anlamak için Kur’an-ı Kerim meallerine başvurabilme"
+ },
+ "questions": [
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.1",
+   "prompt": "İslam âlimleri bilginin kaynaklarını sağlam duyular, akıl ve doğru haber olarak üçe ayırır. Peygamberler aracılığıyla bildirilen vahiy, bu kaynaklardan hangisine girer?",
+   "options": [
+    "Doğru haber",
+    "Sağlam duyular",
+    "Akıl",
+    "Sezgi"
+   ],
+   "explanation": "Vahiy ve peygamberden kesin olarak gelen haberler “doğru haber” (haber-i sadık) kapsamındadır. Duyular ve akıl diğer iki bilgi kaynağıdır; sezgi ise bu üç kaynak arasında sayılmaz."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.1",
+   "prompt": "Kur’an-ı Kerim’in indirilen ilk ayetleri “Yaratan Rabbinin adıyla oku!” emriyle başlar. Bu durum İslam’da hangi değerin önemini gösterir?",
+   "options": [
+    "Okumanın ve bilginin",
+    "Ticaretin ve kazancın",
+    "Savaşın ve gücün",
+    "Eğlencenin ve oyunun"
+   ],
+   "explanation": "Alak suresinin ilk ayetleri “oku” emriyle başlar; bu, İslam’ın okumaya ve bilgiye verdiği önemi gösterir."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.2",
+   "prompt": "Güneşin her gün doğudan doğması, suyun belli bir sıcaklıkta kaynaması, mevsimlerin düzenli olarak birbirini izlemesi gibi evrendeki değişmeyen düzene İslam düşüncesinde “sünnetullah” (Allah’ın evrene koyduğu yasalar) denir. Bu kavram bize ne düşündürür?",
+   "options": [
+    "Evrenin Allah’ın koyduğu bir düzen ve yasalar içinde işlediğini",
+    "Evrenin rastgele ve düzensiz işlediğini",
+    "Doğa yasalarının her gün değiştiğini",
+    "İnsanın doğayı anlamaya çalışmasının gereksiz olduğunu"
+   ],
+   "explanation": "Sünnetullah, Allah’ın evrene koyduğu değişmeyen yasalardır. Bu düzen sayesinde insan doğayı inceleyip anlayabilir; bu da bilimsel çalışmayı mümkün kılar."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.3",
+   "prompt": "İsra suresinin 36. ayetinde “Hakkında bilgin olmayan şeyin ardına düşme. Çünkü kulak, göz ve kalp; bunların hepsi ondan sorumludur.” buyrulur. Bu ayetin mesajına en uygun davranış aşağıdakilerden hangisidir?",
+   "options": [
+    "Sosyal medyada gördüğü bir haberi doğruluğunu araştırmadan paylaşmamak",
+    "Duyduğu her söylentiyi araştırmadan hemen başkalarına anlatmak",
+    "Bilmediği bir konuda kesin yargılarla ve ısrarla konuşmak",
+    "Bir kişi hakkında görmeden ve duymadan kesin hüküm vermek"
+   ],
+   "explanation": "Ayet, bilgiye dayanmayan şeylerin peşinden gitmeyi yasaklar ve duyuların ve aklın sorumluluğunu hatırlatır. Doğrulamadan haber paylaşmamak bu mesaja uygundur."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.1",
+   "prompt": "Bir öğrenci saatin içindeki çarkların birbirine uyumla bağlandığını görünce “Bu kadar düzenli bir saat kendiliğinden oluşamaz, mutlaka bir yapanı vardır.” diyor ve aynı düşünceyi evrene uyguluyor. Öğrencinin kullandığı delil aşağıdakilerden hangisidir?",
+   "options": [
+    "Düzen (nizam) delili",
+    "Hareket (ilk hareket ettirici) delili",
+    "Ahlak (vicdan) delili",
+    "Peygamberlik (nübüvvet) delili"
+   ],
+   "explanation": "Evrendeki uyum ve düzenden hareketle bu düzeni kuran bir yaratıcının varlığına ulaşmaya düzen (nizam) delili denir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.1",
+   "prompt": "Bir delile göre evrendeki her şey sonradan var olmuştur; sonradan var olan her şeyin onu var eden bir sebebi bulunur. Bu sebepler sonsuza kadar geriye gidemeyeceğine göre, kendisi sonradan olmayan ilk bir yaratıcı vardır. Bu delil aşağıdakilerden hangisidir?",
+   "options": [
+    "Yaratılış (hudus) delili",
+    "Düzen (nizam) delili",
+    "Ahlak delili",
+    "Peygamberlik delili"
+   ],
+   "explanation": "Varlıkların sonradan olmasından (hudus) yola çıkarak onları var eden ilk yaratıcıya ulaşan delile yaratılış (hudus) delili denir. Düzen delili ise evrendeki uyuma dayanır."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.2",
+   "prompt": "Allah’ın sıfatlarından “Semi” her şeyi işitmesi, “Basar” her şeyi görmesi anlamına gelir. Bu sıfatları bilen bir öğrencinin davranışına hangisi yansır?",
+   "options": [
+    "Kimse duymasa ve görmese de söz ve davranışlarına dikkat etmesi",
+    "Yalnızca başkaları onu izlerken dürüst davranması",
+    "Sözlerinin hiçbir sonucu olmadığını düşünmesi",
+    "Yalnız kaldığında sorumluluklarını unutması"
+   ],
+   "explanation": "Allah’ın her şeyi işittiğini ve gördüğünü bilen kişi, kimse olmasa bile söz ve davranışlarına dikkat eder. Bu, inancın davranışa yansımasıdır."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.3",
+   "prompt": "Haşr suresinin 22-24. ayetlerinde Allah’ın görüneni ve görünmeyeni bilen, Rahman, Rahim, Melik, Kuddüs, Selam, Aziz, Halik ve Musavvir olduğu bildirilir ve “En güzel isimler O’nundur.” buyrulur. Bu ayetlerin temel amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Allah’ı isim ve sıfatlarıyla tanıtmak",
+    "Peygamberlerin hayatını anlatmak",
+    "İbadetlerin yapılış biçimini açıklamak",
+    "Geçmiş kavimlerin tarihini anlatmak"
+   ],
+   "explanation": "Bu ayetler Allah’ın “esmaü’l-hüsna” denen güzel isimlerinden birçoğunu sayarak O’nu insanlara tanıtır."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.1",
+   "prompt": "İhlas suresinde “De ki: O Allah birdir. Allah her şeyden müstağnidir, her şey O’na muhtaçtır. O doğurmamış ve doğurulmamıştır. Hiçbir şey O’na denk değildir.” buyrulur. Bu sure İslam’ın hangi temel ilkesini açıklar?",
+   "options": [
+    "Tevhit (Allah’ın birliği)",
+    "Zekât (mal ibadeti)",
+    "Hac (Kâbe’yi ziyaret)",
+    "Kurban (Allah’a yakınlaşma)"
+   ],
+   "explanation": "İhlas suresi, Allah’ın bir ve eşsiz olduğunu, hiçbir şeyin O’na denk olmadığını bildirir. Bu, İslam’ın temeli olan tevhit ilkesidir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.2",
+   "prompt": "Hz. Muhammed (sav), Veda Hutbesi’nde “Arap’ın Arap olmayana, Arap olmayanın Arap’a; beyazın siyaha, siyahın beyaza bir üstünlüğü yoktur. Üstünlük ancak takva iledir.” buyurmuştur. Bu söz İslam’ın hangi evrensel ilkesini vurgular?",
+   "options": [
+    "İnsanlar arasında eşitlik",
+    "Irk üstünlüğü",
+    "Zenginliğin üstünlüğü",
+    "Güçlülerin haklı olduğu"
+   ],
+   "explanation": "Söz, ırk ve renk farklılığının bir üstünlük sebebi olmadığını, insanların eşit olduğunu vurgular. Tek ölçü takvadır, yani Allah’a karşı sorumluluk bilincidir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.3",
+   "prompt": "Müslümanlar karşılaştıklarında birbirlerine “Esselamü aleyküm” (Allah’ın selamı, barışı ve esenliği üzerinize olsun) derler. Bu selamlaşma İslam’ın hangi değerine işaret eder?",
+   "options": [
+    "Barış ve esenlik",
+    "Rekabet ve üstünlük",
+    "Yalnızlık ve uzaklık",
+    "Güç ve egemenlik"
+   ],
+   "explanation": "“İslam” ve “selam” kelimeleri aynı kökten gelir ve barış, esenlik anlamı taşır. Selamlaşmak, insanlara barış ve esenlik dilemektir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.4",
+   "prompt": "Nahl suresinin 90. ayetinde “Allah adaleti, iyiliği, yakınlara yardım etmeyi emreder; hayâsızlığı, fenalığı ve azgınlığı yasaklar.”; Nisa suresinin 58. ayetinde ise “Allah size emanetleri ehline vermenizi ve insanlar arasında hükmettiğinizde adaletle hükmetmenizi emreder.” buyrulur. Bu iki ayette ortak olarak vurgulanan kavram aşağıdakilerden hangisidir?",
+   "options": [
+    "Adalet",
+    "Ticaret",
+    "Kurban",
+    "Hac"
+   ],
+   "explanation": "Her iki ayette de adalet açıkça emredilir. Nisa suresi 58. ayet ayrıca emaneti ehline vermeyi, Nahl suresi 90. ayet ise iyiliği ve yakınlara yardımı vurgular."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.1",
+   "prompt": "Hz. Muhammed (sav), akan bir nehirden abdest alırken bile suyu israf etmemeyi öğütlemiştir. Bu öğüt insan, çevre ve ahlak ilişkisi hakkında neyi gösterir?",
+   "options": [
+    "Doğal kaynaklar bol olsa bile ölçülü kullanılması gerektiğini",
+    "Suyun yalnızca kıt olduğu yerlerde korunması gerektiğini",
+    "Abdestin önemsiz bir ibadet olduğunu",
+    "Çevrenin korunmasının dinle ilgisi olmadığını"
+   ],
+   "explanation": "Akan bir nehirde bile israf edilmemesi, kaynaklar bol görünse de ölçülü kullanmanın ahlaki bir sorumluluk olduğunu gösterir."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.2",
+   "prompt": "Bir öğrenci, sınıf arkadaşının izni olmadan çektiği bir fotoğrafını alay eden bir yorumla sosyal medyada paylaşıyor. İslam ahlakı açısından bu davranışın en önemli sorunu aşağıdakilerden hangisidir?",
+   "options": [
+    "Bir insanın onurunu zedelemesi ve mahremiyetine saygısızlık etmesi",
+    "Çekilen fotoğrafın kalitesinin düşük olması",
+    "Paylaşımın yeterince çok kişiye ulaşmaması",
+    "Paylaşım yaparken telefonun pilinin harcanması"
+   ],
+   "explanation": "İzinsiz paylaşım ve alay etmek, kişinin onurunu ve mahremiyetini çiğner. İslam ahlakı, teknoloji kullanırken de insan onurunu korumayı ister."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.3",
+   "prompt": "Eskiyen telefonlar ve piller rastgele çöpe atıldığında içlerindeki zararlı maddeler toprağa ve suya karışır. Bu durumda bir öğrencinin yapabileceği en uygun davranış aşağıdakilerden hangisidir?",
+   "options": [
+    "Atık pilleri ve elektronik eşyaları toplama noktalarına götürmek",
+    "Eski pilleri bahçede toprağa gömerek saklamak",
+    "Kullanılmayan telefonları denize ya da dereye atmak",
+    "Bütün atıkları aynı çöp kutusuna karışık atmak"
+   ],
+   "explanation": "Elektronik atıkların doğru yerde toplanması, teknolojinin çevreye verdiği zararı azaltır. Bu, çevreyi bir emanet olarak koruma sorumluluğudur."
+  },
+  {
+   "theme": "Din, Çevre ve Teknoloji",
+   "outcome": "DKAB.10.4.4",
+   "prompt": "Rum suresinin 41. ayetinde “İnsanların kendi elleriyle yaptıkları yüzünden karada ve denizde bozulma ortaya çıktı. Belki dönerler diye Allah, yaptıklarının bir kısmını onlara tattıracaktır.” buyrulur. Bu ayetten çıkarılabilecek mesaj aşağıdakilerden hangisidir?",
+   "options": [
+    "Doğadaki bozulmalarda insanın sorumluluğu vardır ve insan bu davranışlarından dönmelidir.",
+    "Doğadaki bozulmaların insanların davranışlarıyla hiçbir ilgisi yoktur.",
+    "Denizlerin ve toprağın kirlenmesi hiçbir şekilde önlenemez.",
+    "İnsan, doğayı hiçbir sınır tanımadan istediği gibi kullanabilir."
+   ],
+   "explanation": "Ayet, karada ve denizdeki bozulmanın insanların kendi yaptıkları yüzünden olduğunu bildirir ve insanları bu yanlışlardan dönmeye çağırır."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.1",
+   "prompt": "Kur’an’daki bazı kelimeler birden fazla anlama gelebilir; Müslümanlar da farklı coğrafyalarda, farklı kültürlerde ve farklı sorunlarla karşılaşarak yaşamışlardır. Bu bilgiler aşağıdakilerden hangisinin sebepleri arasında gösterilebilir?",
+   "options": [
+    "Dinî yorum farklılıklarının ortaya çıkması",
+    "Kur’an’ın farklı nüshalarının bulunması",
+    "İman esaslarının sayısının değişmesi",
+    "İbadetlerin tamamen terk edilmesi"
+   ],
+   "explanation": "Dilin çok anlamlılığı, coğrafi ve kültürel farklılıklar ile yeni sorunlar, dinî yorum farklılıklarının başlıca sebepleridir. Kur’an’ın metni tektir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.2",
+   "prompt": "Bir öğrenci İslam düşüncesindeki yorumları bir tabloda sınıflandırıyor: Maturidilik ve Eş’arilik inanç konularında, Hanefilik ve Şafiilik ise ibadet ve gündelik hayatla ilgili hükümlerde ortaya çıkmış yorumlardır. Bu tabloya göre Hanefilik ve Şafiilik hangi tür yorumlardır?",
+   "options": [
+    "Fıkhi yorumlar",
+    "İtikadi yorumlar",
+    "Siyasi yorumlar",
+    "Tasavvufi yorumlar"
+   ],
+   "explanation": "Hanefilik, Malikilik, Şafiilik ve Hanbelilik ibadet ve gündelik hayatla ilgili hükümlerde ortaya çıkan fıkhi yorumlardır. Maturidilik ve Eş’arilik itikadi yorumlardır."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.2",
+   "prompt": "Türkiye’de yaşayan Müslümanların büyük çoğunluğu, inanç konularında Ebu Mansur el-Maturidi’nin görüşlerini benimser. Maturidiliğin dikkat çeken bir özelliği aşağıdakilerden hangisidir?",
+   "options": [
+    "İnanç konularını açıklarken akla da önem vermesi",
+    "Aklı tamamen reddetmesi",
+    "Yalnızca siyasi konularla ilgilenmesi",
+    "İbadetlerin yapılış biçimini belirleyen bir fıkıh mezhebi olması"
+   ],
+   "explanation": "Maturidilik, inanç esaslarını açıklarken nakil ile birlikte akla da önemli bir yer veren itikadi bir yorumdur. İbadet hükümleriyle ilgili mezhepler fıkhi mezheplerdir."
+  },
+  {
+   "theme": "İslam Düşüncesinde İtikadi-Siyasi ve Fıkhi Yorumlar",
+   "outcome": "DKAB.10.5.3",
+   "prompt": "Hucurat suresinin 13. ayetinde “Ey insanlar! Sizi bir erkek ile bir dişiden yarattık. Birbirinizle tanışmanız için sizi kavimlere ve kabilelere ayırdık. Allah katında en değerliniz, takvaca en ileri olanınızdır.” buyrulur. Bu ayete göre insanlar arasındaki farklılıkların amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "İnsanların birbirini tanıması",
+    "Bazı toplulukların diğerlerinden üstün olması",
+    "İnsanların birbirinden uzak durması",
+    "Toplumlar arasında çatışma çıkması"
+   ],
+   "explanation": "Ayet, kavim ve kabilelere ayrılmanın amacının birbirini tanımak olduğunu bildirir. Üstünlük ölçüsü soy ya da ırk değil, takvadır."
+  }
+ ]
+}

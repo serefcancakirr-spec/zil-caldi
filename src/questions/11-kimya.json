@@ -1,0 +1,422 @@
+{
+ "grade": "11",
+ "subject": "Kimya",
+ "themes": [
+  "Etkileşim",
+  "Çeşitlilik",
+  "Sürdürülebilirlik"
+ ],
+ "outcomes": {
+  "KİM.11.1.1": "Fiziksel ve kimyasal olaylardaki enerji değişimine ilişkin deney yapabilme",
+  "KİM.11.1.2": "Maddelerin enerji kaynağı olma potansiyeline ilişkin hipotezler oluşturabilme",
+  "KİM.11.1.3": "Bağ enerjileri temelinde tepkimelerin entalpi değişimine ilişkin tümevarımsal akıl yürütebilme",
+  "KİM.11.1.4": "Kimyasal tepkimelerin standart tepkime entalpilerini standart oluşum entalpi verilerini kullanarak tahmin edebilme",
+  "KİM.11.1.5": "Kimyasal tepkimelerin gerçekleşme şartlarını açıklamak için kanıt kullanabilme",
+  "KİM.11.1.6": "Tepkime hızının zamanla değişimini bilimsel veriye dayalı tahmin edebilme",
+  "KİM.11.1.7": "Tepkime hızına etki eden faktörleri bilimsel sorgulayabilme",
+  "KİM.11.1.8": "Kimyasal tepkimelerin hız denklemini bilimsel veriye dayalı tahmin edebilme",
+  "KİM.11.2.1": "Tepkimelerin tersinir olabileceğine ilişkin bilimsel gözlem yapabilme",
+  "KİM.11.2.2": "Tepkimelerdeki denge sürecine ilişkin bilimsel gözleme dayalı tahminde bulunabilme",
+  "KİM.11.2.3": "Denge sabiti ifadesinin oluşturulmasına ilişkin tümevarımsal akıl yürütebilme",
+  "KİM.11.2.4": "Tersinir tepkimelerin dengeye ulaşıp ulaşmadığını bilimsel veriye dayalı tahmin edebilme",
+  "KİM.11.2.5": "Dengeye etki eden faktörleri bilimsel sorgulayabilme",
+  "KİM.11.2.6": "Saf suyun otoiyonizasyonuna ilişkin bilimsel gözlem yapabilme",
+  "KİM.11.2.7": "Asit ve baz teorilerini karşılaştırabilme",
+  "KİM.11.2.8": "Asitlerin ve bazların kuvvetlerine ilişkin bilimsel sorgulama yapabilme",
+  "KİM.11.2.9": "Kuvvetli asit-zayıf asit ve kuvvetli baz-zayıf baz sulu çözeltilerindeki pH hesaplamalarını karşılaştırabilme",
+  "KİM.11.2.10": "Nötralleşme olayını operasyonel tanımlayabilme",
+  "KİM.11.2.11": "Kuvvetli asit ve kuvvetli baz çözeltilerinin derişimlerini titrasyon yöntemiyle belirlemeye yönelik deney yapabilme",
+  "KİM.11.2.12": "Asidik ya da bazik ürünlerin en uygun olanına karar verebilme",
+  "KİM.11.2.13": "Suda az çözünen tuzların çözünürlüğüne ilişkin bilimsel model oluşturabilme",
+  "KİM.11.2.14": "Suda az çözünen tuzların çözünürlüğüne etki eden faktörlere ilişkin bilimsel çıkarım yapabilme",
+  "KİM.11.3.1": "Evsel atıklardan fermantasyon yöntemi ile yeşil hidrojen enerjisi elde etme sürecine yönelik hipotez oluşturabilme",
+  "KİM.11.3.2": "Nanoteknolojik ürünlerin seçimine yönelik eleştirel düşünebilme",
+  "KİM.11.3.3": "Mikroplastik ve nanoplastiklerin etkilerini sorgulayabilme"
+ },
+ "questions": [
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "prompt": "Spor yaralanmalarında kullanılan soğuk kompres paketinin içindeki madde suda çözündüğünde paket soğuyor. Bu olay için hangisi doğrudur?",
+   "options": [
+    "Endotermiktir; çevreden ısı alır.",
+    "Ekzotermiktir; çevreye ısı verir.",
+    "Enerji değişimi olmayan bir olaydır.",
+    "Ekzotermiktir; çevreden ısı alır."
+   ],
+   "explanation": "Paket soğuyorsa çözünme olayı çevreden (elimizden) ısı alıyordur. Isı alan olaylar endotermiktir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "prompt": "Sıcak bir duştan sonra banyo aynasında su buharı yoğuşuyor. Bu olaydaki enerji değişimi için hangisi doğrudur?",
+   "options": [
+    "Yoğuşma ekzotermiktir; buhar çevreye ısı verir.",
+    "Yoğuşma endotermiktir; buhar çevreden ısı alır.",
+    "Fiziksel olaylarda hiçbir enerji değişimi olmaz.",
+    "Yoğuşmada enerji yalnızca ışık olarak verilir."
+   ],
+   "explanation": "Gaz sıvıya dönüşürken tanecikler arası çekim artar ve enerji açığa çıkar; yoğuşma ekzotermiktir. Fiziksel olaylarda da enerji değişimi olur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.2",
+   "prompt": "Bir öğrenci aynı kütledeki iki yakıtı yakıyor: A yakıtı 50 kJ/g, B yakıtı 30 kJ/g ısı veriyor. Bu veriye dayanarak kurulabilecek en uygun hipotez hangisidir?",
+   "options": [
+    "Aynı kütlede A yakıtı, B yakıtına göre daha fazla enerji sağlar.",
+    "Daha az ısı veren B yakıtı daha iyi bir enerji kaynağıdır.",
+    "Verilen ısı kütleye bağlı olmadığı için karşılaştırma yapılamaz.",
+    "İki yakıt da aynı miktarda kimyasal enerji depolar."
+   ],
+   "explanation": "Gram başına verilen ısı, maddenin enerji kaynağı olma potansiyelini gösterir. Bir yakıt seçilirken çevreye etkisi ve maliyeti de ayrıca değerlendirilir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.3",
+   "prompt": "H₂(g) + Cl₂(g) → 2HCl(g) tepkimesi için bağ enerjileri: H–H 436 kJ/mol, Cl–Cl 243 kJ/mol, H–Cl 432 kJ/mol. Tepkimenin entalpi değişimi (ΔH) kaç kJ’dir?",
+   "options": [
+    "−185 kJ",
+    "+185 kJ",
+    "−432 kJ",
+    "+1543 kJ"
+   ],
+   "explanation": "ΔH = kırılan bağlar − oluşan bağlar = (436 + 243) − (2 · 432) = 679 − 864 = −185 kJ. İşaret negatif olduğu için tepkime ekzotermiktir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.4",
+   "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O(s) tepkimesi için standart oluşum entalpileri: CH₄ −75, CO₂ −394, H₂O(s) −286 kJ/mol (O₂ için 0). Tepkimenin standart entalpi değişimi kaç kJ’dir?",
+   "options": [
+    "−891 kJ",
+    "−966 kJ",
+    "−605 kJ",
+    "+891 kJ"
+   ],
+   "explanation": "ΔH° = ürünler − girenler = [−394 + 2 · (−286)] − (−75) = −966 + 75 = −891 kJ. −966 kJ, girenleri çıkarmayı unutunca bulunur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.5",
+   "prompt": "Bir kibrit, kutusunda kendiliğinden yanmaz; ancak kutuya sürtülünce yanmaya başlar ve sonra kendi kendine yanmayı sürdürür. Bu gözlem hangi açıklamayı destekler?",
+   "options": [
+    "Tepkimenin başlaması için aktivasyon enerjisini aşan bir enerji gerekir.",
+    "Yanma endotermik bir tepkime olduğu için sürekli dışarıdan ısı ister.",
+    "Sürtünme, kibritin içindeki maddelerin kütlesini artırır.",
+    "Havadaki oksijen yalnızca sürtünme sırasında kibrite ulaşabilir."
+   ],
+   "explanation": "Taneciklerin etkin çarpışması için aktivasyon enerjisi aşılmalıdır. Sürtünme bu enerjiyi sağlar; yanma ekzotermik olduğu için açığa çıkan ısı tepkimeyi sürdürür."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "prompt": "A → B tepkimesinde A’nın derişimi başlangıçta 1,0 M, 10. dakikada 0,6 M olarak ölçülüyor. İlk 10 dakikadaki ortalama tepkime hızı kaç M/dk’dır?",
+   "options": [
+    "0,04 M/dk",
+    "0,06 M/dk",
+    "0,4 M/dk",
+    "0,1 M/dk"
+   ],
+   "explanation": "Ortalama hız = derişim değişimi / süre = (1,0 − 0,6) / 10 = 0,04 M/dk. 0,06, 10. dakikadaki derişimi (0,6) süreye bölmekle bulunur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "prompt": "Kapalı bir kapta gerçekleşen bir tepkimede tepkenlerin derişimi zamanla ölçülüyor. Tepkime ilerledikçe tepkime hızının nasıl değişmesi beklenir?",
+   "options": [
+    "Tepken derişimi azaldığı için hız azalır.",
+    "Ürünler arttığı için hız artar.",
+    "Tepkime boyunca hız hiç değişmez.",
+    "Hız önce sıfır olur, sonra artar."
+   ],
+   "explanation": "Tepken derişimi azaldıkça birim zamandaki etkin çarpışma sayısı azalır, bu yüzden hız zamanla düşer."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Aynı kütledeki odun talaşı, odun kütüğünden çok daha hızlı yanar. Bunun nedeni hangisidir?",
+   "options": [
+    "Temas yüzeyi büyük olduğu için etkin çarpışma sayısı artar.",
+    "Talaşın yanma tepkimesinin aktivasyon enerjisi sıfırdır.",
+    "Talaşın toplam kütlesi kütüğün kütlesinden daha büyüktür.",
+    "Talaş yanarken tepkimeyi hızlandıran bir katalizör oluşur."
+   ],
+   "explanation": "Katı ne kadar küçük parçalara bölünürse oksijenle temas eden yüzey o kadar büyür. Birim zamanda daha çok etkin çarpışma olur, tepkime hızlanır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Otomobillerdeki katalitik konvertörler zararlı egzoz gazlarının dönüşümünü hızlandırır. Bir katalizör tepkimeyi nasıl hızlandırır?",
+   "options": [
+    "Aktivasyon enerjisi daha düşük yeni bir tepkime yolu sağlar.",
+    "Tepkimenin entalpi değişimini (ΔH) küçülterek hızlandırır.",
+    "Tepkime sonunda oluşan ürün miktarını artırarak hızlandırır.",
+    "Tepkimede harcanır ve ürünlerin bir parçasına dönüşür."
+   ],
+   "explanation": "Katalizör aktivasyon enerjisini düşürür, ΔH’yi ve ürün miktarını değiştirmez. Tepkime sonunda harcanmadan geri kazanılır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.8",
+   "prompt": "Tek basamakta gerçekleşen 2NO(g) + O₂(g) → 2NO₂(g) tepkimesinde O₂ derişimi sabit tutulup NO derişimi 2 katına çıkarılıyor. Tepkime hızı nasıl değişir?",
+   "options": [
+    "4 katına çıkar.",
+    "2 katına çıkar.",
+    "8 katına çıkar.",
+    "Değişmez."
+   ],
+   "explanation": "Tek basamaklı tepkimede hız denklemi r = k · [NO]² · [O₂]’dir. [NO] 2 katına çıkınca hız 2² = 4 katına çıkar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.1",
+   "prompt": "Kapalı bir tüpte renksiz N₂O₄ gazı ile kahverengi NO₂ gazı bulunuyor. Tüp ısıtılınca renk koyulaşıyor, soğutulunca yeniden açılıyor. Bu gözlem neyi gösterir?",
+   "options": [
+    "Tepkime tersinirdir; iki yönde de gerçekleşebilir.",
+    "Tepkime tek yönlüdür ve tamamen bitmiştir.",
+    "Renk değişimi, tepkimenin tamamen durduğunu gösterir.",
+    "NO₂ gazı tüpten dışarıya kaçıp geri girmektedir."
+   ],
+   "explanation": "N₂O₄ ⇌ 2NO₂ tepkimesi koşullara göre iki yönde de ilerleyebilir. Rengin tekrar tekrar değişmesi tepkimenin tersinir olduğunu gösterir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.2",
+   "prompt": "Ağzı kapalı, sabit sıcaklıktaki bir şişede su ve su buharı uzun süredir bulunuyor; sıvı miktarı artık değişmiyor. Bu durum için hangisi doğrudur?",
+   "options": [
+    "Buharlaşma ve yoğuşma eşit hızla sürer; miktarlar değişmez.",
+    "Buharlaşma ve yoğuşma tamamen durmuştur.",
+    "Yalnızca buharlaşma sürmekte, yoğuşma durmuştur.",
+    "Sıvı miktarı yavaş ama sürekli olarak azalmaktadır."
+   ],
+   "explanation": "Denge dinamiktir: olaylar durmaz, ileri ve geri yöndeki hızlar eşitlenir. Bu yüzden gözlenebilir özellikler sabit kalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "prompt": "Amonyak üretiminde kullanılan N₂(g) + 3H₂(g) ⇌ 2NH₃(g) tepkimesi için derişimler cinsinden denge sabiti (Kc) ifadesi hangisidir?",
+   "options": [
+    "[NH₃]² / ([N₂] · [H₂]³)",
+    "[N₂] · [H₂]³ / [NH₃]²",
+    "2[NH₃] / ([N₂] · 3[H₂])",
+    "[NH₃] / ([N₂] · [H₂])"
+   ],
+   "explanation": "Kc = ürünlerin derişimleri / girenlerin derişimleri; her derişimin üssü denkleştirilmiş tepkimedeki katsayıdır. Katsayılar çarpan olarak değil üs olarak yazılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "prompt": "Kireç taşı ısıtıldığında kapalı kapta CaCO₃(k) ⇌ CaO(k) + CO₂(g) dengesi kuruluyor. Bu tepkimenin Kc ifadesi hangisidir?",
+   "options": [
+    "Kc = [CO₂]",
+    "Kc = [CaO] · [CO₂] / [CaCO₃]",
+    "Kc = [CaCO₃] / ([CaO] · [CO₂])",
+    "Kc = 1 / [CO₂]"
+   ],
+   "explanation": "Saf katıların ve sıvıların derişimi sabit kabul edildiği için denge sabiti ifadesine yazılmaz. Geriye yalnızca CO₂ gazının derişimi kalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.4",
+   "prompt": "Denge sabiti Kc = 4 olan bir tepkimenin bir anındaki derişimlerle tepkime oranı Qc = 1 hesaplanıyor. Bu an için hangisi doğrudur?",
+   "options": [
+    "Dengede değildir; tepkime ürünler yönüne ilerler.",
+    "Tepkime şu anda dengededir.",
+    "Dengede değildir; tepkime girenler yönüne ilerler.",
+    "Tepkime tamamen durmuştur."
+   ],
+   "explanation": "Qc < Kc ise ürünler dengedeki miktarından azdır; tepkime ürünler yönüne (ileri) ilerleyerek dengeye ulaşır. Qc > Kc olsaydı geri yöne ilerlerdi."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.5",
+   "prompt": "Amonyak üretiminde N₂ + 3H₂ ⇌ 2NH₃ tepkimesi ekzotermiktir. Dengedeki sistemde amonyak miktarını artırmak için hangisi yapılmalıdır?",
+   "options": [
+    "Kabın hacmi küçültülerek basınç artırılmalıdır.",
+    "Kabın hacmi büyütülerek basınç azaltılmalıdır.",
+    "Sistemin sıcaklığı artırılmalıdır.",
+    "Ortamdan bir miktar N₂ gazı çekilmelidir."
+   ],
+   "explanation": "Basınç artınca denge gaz mol sayısının az olduğu yöne (4 molden 2 mole, ürünlere) kayar. Tepkime ekzotermik olduğu için sıcaklık artışı dengeyi girenlere kaydırır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.6",
+   "prompt": "Saf su çok az da olsa iyonlaşır: H₂O ⇌ H⁺ + OH⁻. 25 °C’de saf suda [H⁺] = 1 · 10⁻⁷ M ise [OH⁻] kaç M’dir?",
+   "options": [
+    "1 · 10⁻⁷ M",
+    "1 · 10⁻¹⁴ M",
+    "0 M",
+    "1 · 10⁷ M"
+   ],
+   "explanation": "Saf suda her H⁺ iyonuyla birlikte bir OH⁻ iyonu oluşur, bu yüzden derişimleri eşittir. Ayrıca Ksu = [H⁺] · [OH⁻] = 1 · 10⁻¹⁴’tür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.7",
+   "prompt": "Amonyak suda çözündüğünde NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ tepkimesi gerçekleşir. Brønsted-Lowry asit-baz tanımına göre bu tepkimede NH₃ için hangisi doğrudur?",
+   "options": [
+    "Proton (H⁺) alan bir bazdır.",
+    "Proton (H⁺) veren bir asittir.",
+    "Yapısındaki OH⁻ iyonunu veren bir bazdır.",
+    "Ne asit ne de baz olarak davranır."
+   ],
+   "explanation": "Brønsted-Lowry tanımında proton veren asit, proton alan bazdır. NH₃ sudan bir H⁺ alarak NH₄⁺ olur. NH₃’ün yapısında OH⁻ yoktur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.8",
+   "prompt": "Aynı derişimdeki HCl ve CH₃COOH (asetik asit) çözeltilerinin elektrik iletkenliği ölçülüyor; HCl çözeltisinin elektriği çok daha iyi ilettiği görülüyor. Bu gözlem neyi gösterir?",
+   "options": [
+    "HCl suda tamamen iyonlaşan kuvvetli bir asittir.",
+    "CH₃COOH, HCl’den daha kuvvetli bir asittir.",
+    "HCl çözeltisinde daha az iyon bulunmaktadır.",
+    "Asitlerin kuvveti iletkenliği hiçbir şekilde etkilemez."
+   ],
+   "explanation": "Kuvvetli asitler suda tamamen iyonlaşır; çözeltide çok iyon olduğu için iletkenlik yüksektir. Zayıf asitler kısmen iyonlaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "prompt": "25 °C’de 0,01 M HCl çözeltisinin pH değeri 2’dir. Aynı sıcaklık ve derişimdeki asetik asit (zayıf asit) çözeltisinin pH değeri için hangisi doğrudur?",
+   "options": [
+    "2’den büyüktür, çünkü asetik asit az iyonlaşır.",
+    "2’dir, çünkü iki çözeltinin derişimi eşittir.",
+    "2’den küçüktür, çünkü zayıf asitler daha çok iyonlaşır.",
+    "7’dir, çünkü zayıf asitlerin çözeltileri nötrdür."
+   ],
+   "explanation": "Zayıf asit az iyonlaştığı için [H⁺] 0,01 M’den küçüktür, bu yüzden pH 2’den büyüktür. Yine de çözelti asidiktir (pH < 7)."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "prompt": "25 °C’de 0,001 M NaOH (kuvvetli baz) çözeltisi hazırlanıyor. Bu çözeltinin pH değeri kaçtır?",
+   "options": [
+    "11",
+    "3",
+    "10",
+    "14"
+   ],
+   "explanation": "NaOH tamamen iyonlaşır: [OH⁻] = 1 · 10⁻³ M, pOH = 3. pH = 14 − 3 = 11. 3, pOH ile pH’ı karıştırmakla bulunur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.10",
+   "prompt": "Mide ekşimesi yaşayan bir kişi magnezyum hidroksit içeren bir antiasit ilaç alıyor. Bu durum hangi olaya örnektir?",
+   "options": [
+    "Nötralleşme: asit ile baz tepkimeye girerek tuz ve su oluşturur.",
+    "Yanma: baz, mideye giren oksijenle tepkimeye girerek asidi yakar.",
+    "Elektroliz: mide asidi, vücuttaki elektrik akımıyla ayrışır.",
+    "Çökelme: mide asidi, ilacın etkisiyle katı hâle geçerek dibe çöker."
+   ],
+   "explanation": "Mide asidi (HCl) ile bazik ilaç (Mg(OH)₂) tepkimeye girer, tuz ve su oluşur. Asit-baz tepkimesine nötralleşme denir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.11",
+   "prompt": "Derişimi bilinmeyen 25 mL HCl çözeltisi, 0,1 M NaOH çözeltisi ile titre ediliyor. Dönüm noktasına 50 mL NaOH harcanınca ulaşılıyor. HCl çözeltisinin derişimi kaç M’dir?",
+   "options": [
+    "0,2 M",
+    "0,05 M",
+    "0,1 M",
+    "2 M"
+   ],
+   "explanation": "Harcanan NaOH: 0,1 · 0,050 = 0,005 mol. HCl ile 1 : 1 tepkimeye girdiği için HCl de 0,005 mol’dür; 0,005 / 0,025 L = 0,2 M."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.12",
+   "prompt": "Mermer bir mutfak tezgâhındaki leke temizlenecek. Mermerin ana bileşeni olan CaCO₃ asitlerle tepkimeye girerek aşınır. Hangi ürün en uygundur?",
+   "options": [
+    "Nötr ya da hafif bazik bir temizleyici",
+    "Sirke (asetik asit içerir)",
+    "Tuz ruhu (HCl içerir)",
+    "Limon suyu (sitrik asit içerir)"
+   ],
+   "explanation": "Asitler CaCO₃ ile tepkimeye girip CO₂ açığa çıkarır ve mermeri aşındırır. Bu yüzden mermerde asidik ürünler değil, nötr veya hafif bazik ürünler kullanılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.13",
+   "prompt": "Suda az çözünen gümüş klorür için çözünme dengesi AgCl(k) ⇌ Ag⁺(suda) + Cl⁻(suda) şeklindedir. Çözünürlük çarpımı (Kçç) ifadesi hangisidir?",
+   "options": [
+    "Kçç = [Ag⁺] · [Cl⁻]",
+    "Kçç = [Ag⁺] · [Cl⁻] / [AgCl]",
+    "Kçç = [AgCl]",
+    "Kçç = [Ag⁺] + [Cl⁻]"
+   ],
+   "explanation": "Katı AgCl’nin derişimi sabit kabul edildiği için ifadeye yazılmaz. Kçç, çözeltideki iyon derişimlerinin çarpımıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.13",
+   "prompt": "Belirli bir sıcaklıkta suda az çözünen bir tuzun (AgCl) çözünürlük çarpımı Kçç = 1 · 10⁻¹⁰’dur. Bu sıcaklıkta AgCl’nin sudaki çözünürlüğü kaç M’dir?",
+   "options": [
+    "1 · 10⁻⁵ M",
+    "1 · 10⁻¹⁰ M",
+    "5 · 10⁻¹¹ M",
+    "2 · 10⁻⁵ M"
+   ],
+   "explanation": "Çözünürlük s ise [Ag⁺] = [Cl⁻] = s ve Kçç = s² olur. s = √(1 · 10⁻¹⁰) = 1 · 10⁻⁵ M."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.14",
+   "prompt": "Suda az çözünen AgCl’nin çözünürlüğü, saf suda ve NaCl çözeltisinde ayrı ayrı ölçülüyor. NaCl çözeltisindeki çözünürlük için hangisi doğrudur?",
+   "options": [
+    "Azalır, çünkü ortamda ortak Cl⁻ iyonu vardır.",
+    "Artar, çünkü çözeltide daha çok iyon vardır.",
+    "Değişmez, çünkü Kçç değeri aynıdır.",
+    "Sıfır olur, AgCl hiç çözünmez."
+   ],
+   "explanation": "Ortak iyon etkisi: ortamdaki Cl⁻ iyonu dengeyi katı yönüne kaydırır ve çözünürlük azalır. Ama AgCl yine çok az da olsa çözünür."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.1",
+   "prompt": "Bir öğrenci grubu meyve-sebze atıklarını oksijensiz ortamda bakterilerle bekleterek (fermantasyon) hidrojen gazı elde etmeyi planlıyor. Aşağıdakilerden hangisi deneyle test edilebilir bir hipotezdir?",
+   "options": [
+    "Ortam sıcaklığı 35 °C’ye çıkarılırsa bir günde oluşan hidrojen miktarı artar.",
+    "Hidrojen gelecekte bütün yakıtların yerini alacak en iyi yakıttır.",
+    "Meyve ve sebze atıkları bekletildiğinde kötü koku yayar.",
+    "Fermantasyon doğal bir süreç olduğu için her zaman verimlidir."
+   ],
+   "explanation": "Test edilebilir bir hipotez bir değişkenin (sıcaklık) ölçülebilir bir sonucu (hidrojen miktarı) nasıl etkileyeceğini öne sürer. Diğerleri görüş ya da test edilemeyen genellemelerdir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.1",
+   "prompt": "Evsel atıklardan fermantasyonla elde edilen hidrojen sürdürülebilir bir enerji seçeneği olarak görülür. Bunun en önemli nedeni hangisidir?",
+   "options": [
+    "Fosil yakıt yerine yenilenebilir bir kaynaktan, atıktan üretilmesi",
+    "Hidrojen gazının yeşil renkli olması",
+    "Hidrojen yandığında karbondioksit oluşturması",
+    "Hidrojenin yalnızca bitkilerin içinde bulunması"
+   ],
+   "explanation": "Atıklar sürekli oluşan, yenilenebilir bir kaynaktır; böylece hem atık değerlendirilir hem fosil yakıt kullanımı azalır. Hidrojen yandığında yalnızca su oluşur."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.2",
+   "prompt": "Bir çorap reklamında “Nano gümüş parçacıkları sayesinde %100 kokusuz ve tamamen zararsız!” yazıyor. Eleştirel düşünen bir tüketicinin soracağı en uygun soru hangisidir?",
+   "options": [
+    "Bu iddiayı destekleyen bağımsız testler var mı, nano gümüş yıkamada suya karışıyor mu?",
+    "Reklamda tanınmış bir kişi oynuyor mu?",
+    "Ürünün adında “nano” kelimesi geçtiğine göre daha iyi değil mi?",
+    "Çorabın kaç farklı renk seçeneği var?"
+   ],
+   "explanation": "Nanoteknolojik ürünlerde faydalar kadar olası zararlar da sorgulanmalıdır: iddiaların kanıtı ve parçacıkların doğaya, suya karışıp karışmadığı önemlidir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.11.3.3",
+   "prompt": "Sentetik kumaşlar yıkandığında atık suya çok küçük plastik lifler karışır. Mikroplastiklerle ilgili hangisi doğrudur?",
+   "options": [
+    "5 mm’den küçük plastik parçalardır; besin zinciriyle canlılara ulaşabilir.",
+    "Doğada birkaç gün içinde tamamen parçalanıp yok olurlar.",
+    "Yalnızca okyanusların dibinde birikir, insana hiçbir zaman ulaşmazlar.",
+    "Plastik ürünler hiçbir koşulda mikroplastik oluşturmaz."
+   ],
+   "explanation": "Mikroplastikler doğada çok uzun süre kalır, sudan ve besinlerden canlıların vücuduna geçebilir. Daha küçük olanlarına nanoplastik denir."
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+import QRCode from 'qrcode';
+import { useEffect, useRef, useState } from 'react';
+import type { GameState, Live } from './game-data.ts';
+import { cleanCode, showCode, showPoints } from './game-model.ts';
+import { allowSound, ring } from './ring.ts';
+import { Bell, Brand, LETTERS, Message, Offline, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
+
+const siteAddress = () => location.href.split('#')[0].replace(/index\.html$/, '');
+const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
+
+/** Long texts get a smaller size so that everything stays on the screen. */
+const sizeOf = (length: number, steps: [number, string][]): string => steps.find(([max]) => length <= max)?.[1] ?? steps[steps.length - 1][1];
+
+export function Board({ code: given }: { code: string }) {
+  const { uid } = useUid();
+  const [code, setCode] = useState(given);
+  const [open, setOpen] = useState(false);
+  if (!open || code.length !== 6) {
+    return (
+      <main className="page narrow center">
+        <Bell size="8rem" />
+        <h1>Tahtayı aç</h1>
+        <form
+          className="card form"
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (code.length !== 6) return;
+            allowSound();
+            document.documentElement.requestFullscreen?.().catch(() => undefined);
+            history.replaceState(null, '', `#/tahta/${code}`);
+            setOpen(true);
+          }}
+        >
+          <label htmlFor="board-code">Öğretmenin tabletindeki kod</label>
+          <input id="board-code" className="code-input" inputMode="numeric" autoComplete="off" placeholder="000 000" value={code.length > 3 ? showCode(code) : code} onChange={(e) => setCode(cleanCode(e.target.value))} />
+          <button className="btn" disabled={code.length !== 6}>
+            Tahtayı aç
+          </button>
+        </form>
+      </main>
+    );
+  }
+  return uid ? <Shown code={code} back={() => setOpen(false)} /> : <Message title="Bağlanıyor…" />;
+}
+
+function Shown({ code, back }: { code: string; back: () => void }) {
+  useAwake();
+  const state = useValue<GameState>(`games/${code}/state`);
+  const live = useValue<Live>(`games/${code}/live`);
+  const names = useValue<string[]>(`games/${code}/lobby/names`);
+  const left = useTimeLeft(state?.phase === 'question' ? state.startedAt : undefined, state?.durationMs);
+  const rung = useRef(-1);
+  useEffect(() => {
+    if (state?.phase !== 'question' || rung.current === state.index) return;
+    rung.current = state.index;
+    ring();
+  }, [state?.phase, state?.index]);
+
+  if (state === undefined) return <Message title="Bağlanıyor…" />;
+  if (state === null)
+    return (
+      <Message title="Bu kodla açık oyun yok">
+        <button className="btn" onClick={back}>
+          Başka kod yaz
+        </button>
+      </Message>
+    );
+
+  const q = state.question;
+  const number = `Soru ${state.index + 1} / ${state.count}`;
+  let body;
+  if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} />;
+  else if ((state.phase === 'question' || state.phase === 'closed') && q) {
+    const longest = Math.max(...q.options.map((o) => o.length));
+    body = (
+      <>
+        <Brand right={number} />
+        <div className="card b-question">
+          <div className="b-question-text">
+            <p className="b-label">{q.label}</p>
+            <h1 style={{ fontSize: sizeOf(q.prompt.length, [[60, '3.6em'], [110, '2.9em'], [180, '2.3em'], [260, '1.9em'], [9999, '1.6em']]) }}>{q.prompt}</h1>
+          </div>
+          <div className="b-clock" role="timer">
+            <Bell size="10em" />
+            <span>{state.phase === 'closed' ? 0 : Math.ceil(left / 1000)}</span>
+          </div>
+        </div>
+        <div className="b-tiles" style={{ fontSize: sizeOf(longest, [[24, '2.3em'], [45, '1.7em'], [9999, '1.35em']]) }}>
+          {q.options.map((option, i) => (
+            <div key={option} className={`tile t${i}`}>
+              {q.type === 'mc' && <span className="letter">{LETTERS[i]}</span>}
+              <span>{option}</span>
+            </div>
+          ))}
+        </div>
+        <div className="b-foot">
+          <TimeBar left={state.phase === 'closed' ? 0 : left} of={state.durationMs ?? 0} />
+          <span>{state.phase === 'closed' ? 'Süre bitti' : `${live?.players ?? 0} kişiden ${live?.answered ?? 0} cevap geldi`}</span>
+        </div>
+      </>
+    );
+  } else if (state.phase === 'reveal' && q) {
+    const most = Math.max(1, ...(state.counts ?? []));
+    body = (
+      <>
+        <Brand right={number} />
+        <h1 style={{ fontSize: sizeOf(q.options[state.correct ?? 0].length, [[24, '3.2em'], [45, '2.3em'], [9999, '1.8em']]) }}>Doğru cevap: {q.options[state.correct ?? 0]}</h1>
+        <div className="card b-bars">
+          {q.options.map((option, i) => (
+            <div key={option} className={i === state.correct ? 'right' : ''}>
+              <span className="b-option">{q.type === 'mc' ? `${LETTERS[i]} · ${option}` : option}</span>
+              <span className="b-bar">
+                <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
+              </span>
+              <span className="b-count">{state.counts?.[i] ?? 0} kişi</span>
+            </div>
+          ))}
+        </div>
+        <p className="b-explain" style={{ fontSize: sizeOf(state.explanation?.length ?? 0, [[160, '1.7em'], [280, '1.4em'], [9999, '1.15em']]) }}>
+          {state.explanation}
+        </p>
+      </>
+    );
+  } else if (state.phase === 'ranking' || state.phase === 'end') {
+    const end = state.phase === 'end';
+    const leftOver = state.count - state.index - 1;
+    body = (
+      <>
+        <Brand right={end ? state.title : `${state.index + 1} soru bitti, ${leftOver} soru kaldı`} />
+        <div className="b-top">
+          <div className="b-top-title">
+            <Bell size="17em" />
+            <h1>{end ? 'Tebrikler!' : 'İlk beş'}</h1>
+          </div>
+          <ol>
+            {(state.top ?? []).map((row, i) => (
+              <li key={row.name} className={row.rank === 1 ? 'first' : ''} data-place={i + 1}>
+                <span>{row.rank}</span>
+                <span>{row.name}</span>
+                <span>{showPoints(row.total)}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <p className="b-explain">{end ? 'Hepinizin emeğine sağlık.' : 'Herkes kendi sırasını yalnızca kendi ekranında görür.'}</p>
+      </>
+    );
+  }
+  return (
+    <main className="board" data-phase={state.phase}>
+      {body}
+      <Offline />
+    </main>
+  );
+}
+
+function Lobby({ code, state, names }: { code: string; state: GameState; names: string[] }) {
+  const [qr, setQr] = useState('');
+  useEffect(() => {
+    QRCode.toDataURL(`${siteAddress()}#/oyna/${code}`, { margin: 1, width: 480, color: { dark: '#1A1A1A', light: '#ffffff' } }).then(setQr, () => undefined);
+  }, [code]);
+  return (
+    <>
+      <Brand right={`${state.title} · ${state.count} soru`} />
+      <div className="card b-code">
+        <div>
+          <h1>Karekodu okut ya da siteye girip kodu yaz</h1>
+          <p className="b-address">{shortAddress()}</p>
+          <p className="b-digits">{showCode(code)}</p>
+        </div>
+        {qr && <img src={qr} alt="Oyuna katılma karekodu" />}
+      </div>
+      <div className={`b-names ${names.length > 32 ? 'many' : ''}`}>
+        {names.map((name) => (
+          <span key={name}>{name}</span>
+        ))}
+      </div>
+      <p className="b-ready">{names.length === 0 ? 'İlk katılan sen ol!' : `${names.length} kişi hazır`}</p>
+    </>
+  );
+}

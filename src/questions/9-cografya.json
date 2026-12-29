@@ -1,0 +1,1104 @@
+{
+ "grade": "9",
+ "subject": "Coğrafya",
+ "themes": [
+  "Coğrafyanın Doğası",
+  "Mekânsal Bilgi Teknolojileri",
+  "Doğal Sistemler ve Süreçler",
+  "Beşerî Sistemler ve Süreçler",
+  "Ekonomik Faaliyetler ve Etkileri",
+  "Afetler ve Sürdürülebilir Çevre",
+  "Bölgeler, Ülkeler ve Küresel Bağlantılar"
+ ],
+ "outcomes": {
+  "COĞ.9.1.1": "Coğrafya biliminin konusu ve bölümlerini çözümleyebilme",
+  "COĞ.9.1.2": "Örnek olay, olgu veya konu üzerinden mekânsal düşünme ile coğrafya öğrenmenin önemini çözümleyebilme",
+  "COĞ.9.1.3": "Coğrafya biliminin gelişimi hakkında bilgi toplayabilme",
+  "COĞ.9.2.1": "Harita uygulamaları yapabilme",
+  "COĞ.9.2.2": "Türkiye’nin konum özelliklerini algılayabilme",
+  "COĞ.9.2.3": "Mekânsal bilgi teknolojilerini oluşturan bileşenleri çözümleyebilme",
+  "COĞ.9.3.1": "Hava olaylarının günlük hayata etkisini gözleme dayalı tahmin edebilme",
+  "COĞ.9.3.2": "İklim sisteminin bileşen ve değişkenlerini çözümleyebilme",
+  "COĞ.9.3.3": "Türkiye ve dünyadaki farklı iklim türlerine sahip yerlerin iklim verilerini kullanarak tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+  "COĞ.9.3.4": "İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme",
+  "COĞ.9.4.1": "Nüfusun zaman içerisindeki değişimini tablo ve grafikler aracılığı ile yorumlayabilme",
+  "COĞ.9.4.2": "Dünya ve Türkiye’deki nüfusun dağılışı ve hareketlerini etkileyen faktörler hakkında haritalar üzerinden çıkarımda bulunabilme",
+  "COĞ.9.4.3": "Türkiye ve farklı ülkelerin nüfus piramitlerinden yararlanarak demografik dönüşüm sürecini yorumlayabilme",
+  "COĞ.9.4.4": "Türkiye ve farklı ülkelerdeki nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgulayabilme",
+  "COĞ.9.5.1": "Doğal ve beşerî faktörlerin ekonomik faaliyetlere etkilerini sorgulayabilme",
+  "COĞ.9.6.1": "Tehlike, risk ve afet kavramlarını çözümleyebilme",
+  "COĞ.9.6.2": "Afetleri sınıflandırabilme",
+  "COĞ.9.6.3": "Bütüncül afet yönetimi uygulamalarını tablo, grafik, şekil ve/veya diyagramlar aracılığıyla yorumlayabilme",
+  "COĞ.9.7.1": "Bölgelerin belirlenmesinde kullanılan kriterlere göre bölge hakkında çıkarım yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.1",
+   "prompt": "Bir araştırmacı, bir ilçede nüfusun yıllar içinde hangi mahallelere yoğunlaştığını ve bunun nedenlerini inceliyor. Bu çalışma coğrafyanın hangi bölümüne girer?",
+   "options": [
+    "Beşerî coğrafya",
+    "Fiziki coğrafya",
+    "Jeomorfoloji",
+    "Klimatoloji"
+   ],
+   "explanation": "İnsan ve insan faaliyetlerini (nüfus, yerleşme, ekonomi) inceleyen bölüm beşerî coğrafyadır. Jeomorfoloji (yer şekilleri) ve klimatoloji (iklim) fiziki coğrafyanın alt dallarıdır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.2",
+   "prompt": "Bir şehirde yeni bir hastane için yer seçilirken ulaşım yolları, nüfus yoğunluğu ve deprem riski haritaları birlikte inceleniyor. Bu yaklaşım neyi gösterir?",
+   "options": [
+    "Mekânsal düşünmenin karar vermede kullanıldığını",
+    "Yer seçiminin rastgele yapıldığını",
+    "Haritaların yalnızca turizmde işe yaradığını",
+    "Coğrafyanın sadece ezber bilgilerden oluştuğunu"
+   ],
+   "explanation": "Mekânsal düşünme; bir yerin özelliklerini, başka yerlerle ilişkisini ve risklerini birlikte değerlendirmektir. Coğrafya bilgisi böylece günlük hayattaki kararlara katkı sağlar."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.3",
+   "prompt": "Antik Çağ’da, iki şehirde aynı gün gölgelerin farklı uzunlukta olmasından yararlanarak Dünya’nın çevresini yaklaşık olarak hesaplayan ve “coğrafya” kavramını ilk kullanan bilgin olarak bilinen kişi kimdir?",
+   "options": [
+    "Eratosthenes",
+    "Heredot",
+    "Piri Reis",
+    "Kâtip Çelebi"
+   ],
+   "explanation": "Eratosthenes, Dünya’nın çevresini şaşırtıcı bir yakınlıkla hesaplamış ve “coğrafya” terimini ilk kullanan kişi olarak kabul edilir. Piri Reis ve Kâtip Çelebi çok daha sonraki Osmanlı bilginleridir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Ölçeği 1/100 000 olan bir haritada iki köy arasındaki uzaklık 5 cm olarak ölçülüyor. Bu iki köy arasındaki gerçek uzaklık kaç kilometredir?",
+   "options": [
+    "5 km",
+    "50 km",
+    "500 km",
+    "0,5 km"
+   ],
+   "explanation": "Haritadaki 1 cm gerçekte 100 000 cm’dir. 5 · 100 000 = 500 000 cm = 5 000 m = 5 km."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Bir yürüyüş grubu topoğrafya haritasını inceliyor. Eş yükselti eğrilerinin (izohipslerin) birbirine çok yakın, sık geçtiği yerler için ne söylenebilir?",
+   "options": [
+    "Eğimin fazla olduğu yerlerdir.",
+    "Eğimin az olduğu düzlüklerdir.",
+    "Deniz seviyesinin altındaki yerlerdir.",
+    "Akarsuların denize döküldüğü yerlerdir."
+   ],
+   "explanation": "Eğriler sıklaştıkça kısa mesafede yükselti çok değişir, yani eğim artar. Eğrilerin seyrek olduğu yerler düz veya az eğimlidir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "Türkiye yaklaşık 36° ile 42° kuzey enlemleri arasında yer alır. Bu matematik konumun bir sonucu hangisidir?",
+   "options": [
+    "Güneş ışınları yıl boyunca hiçbir yere dik açıyla gelmez.",
+    "Yıl boyunca gece ve gündüz süreleri hep eşittir.",
+    "Kutup ışıkları her gece görülebilir.",
+    "Her yerde bütün yıl tropikal iklim görülür."
+   ],
+   "explanation": "Güneş ışınları yalnızca iki dönence (23°27′) arasındaki yerlere dik açıyla gelebilir. Türkiye Yengeç Dönencesi’nin kuzeyinde olduğu için ışınlar hiçbir zaman dik gelmez."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "Türkiye yaklaşık 26° ile 45° doğu boylamları arasında yer alır. Her boylam arasında 4 dakikalık yerel saat farkı olduğuna göre, Türkiye’nin en doğusu ile en batısı arasındaki yerel saat farkı yaklaşık kaç dakikadır?",
+   "options": [
+    "76 dakika",
+    "19 dakika",
+    "60 dakika",
+    "38 dakika"
+   ],
+   "explanation": "Boylam farkı 45 − 26 = 19°’dir. 19 · 4 = 76 dakika. Bu yüzden Güneş en doğuda (Iğdır, Kars) en batıdan (Çanakkale) yaklaşık 76 dakika önce doğar."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.3",
+   "prompt": "Coğrafi Bilgi Sistemleri (CBS); donanım, yazılım, veri, insan ve yöntem bileşenlerinden oluşur. Bir belediyenin CBS’ye yüklediği uydu görüntüleri ve nüfus sayım sonuçları hangi bileşendir?",
+   "options": [
+    "Veri",
+    "Donanım",
+    "Yazılım",
+    "Yöntem"
+   ],
+   "explanation": "Uydu görüntüleri, haritalar ve istatistikler CBS’nin veri bileşenidir. Donanım bilgisayar ve cihazlar, yazılım ise bu verileri işleyen programlardır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "prompt": "Aşağıdaki ifadelerden hangisi iklimle değil, hava durumuyla ilgilidir?",
+   "options": [
+    "Bugün öğleden sonra İstanbul’da sağanak yağış bekleniyor.",
+    "Akdeniz kıyılarında yazlar genellikle sıcak ve kurak geçer.",
+    "Karadeniz kıyıları yılın her mevsiminde yağış alır.",
+    "İç Anadolu’da kışlar uzun yıllardır soğuk ve karlı geçer."
+   ],
+   "explanation": "Hava durumu, kısa süreli (saatlik, günlük) atmosfer olaylarıdır. İklim ise bir yerin uzun yıllar boyunca görülen ortalama hava koşullarıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "prompt": "Bir şehirde sabah saatlerinde yoğun sis olacağı bildiriliyor. Bu hava olayının günlük hayata etkisi en çok hangisi olabilir?",
+   "options": [
+    "Havalimanında uçuşların ertelenmesi",
+    "Tarım ürünlerinin bir gecede olgunlaşması",
+    "Deniz suyunun kıyıdan tamamen çekilmesi",
+    "Şehrin elektrik tüketiminin sıfırlanması"
+   ],
+   "explanation": "Sis görüş mesafesini azaltır; bu da kara, deniz ve hava ulaşımını aksatır, uçuşlar ertelenebilir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.2",
+   "prompt": "Afrika’daki Kilimanjaro Dağı Ekvator’a çok yakındır; buna rağmen zirvesinde kar ve buzul görülür. Bunun temel nedeni nedir?",
+   "options": [
+    "Yükselti arttıkça sıcaklığın azalması",
+    "Ekvator’da Güneş ışınlarının çok eğik gelmesi",
+    "Dağın bir okyanusun tam kıyısında olması",
+    "Zirvenin Kuzey Kutbu’na çok yakın olması"
+   ],
+   "explanation": "Yükselti, iklimi etkileyen önemli bir değişkendir; ortalama her 200 m yükselişte sıcaklık yaklaşık 1 °C azalır. Ekvator’da ışınlar eğik değil, dike yakın gelir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bir öğrenci bir şehrin iklim grafiğini inceliyor: yazlar sıcak ve kurak, kışlar ılık ve yağışlı. Bu şehirde görülen iklim hangisidir?",
+   "options": [
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim",
+    "Ekvatoral iklim"
+   ],
+   "explanation": "Sıcak-kurak yaz ve ılık-yağışlı kış Akdeniz ikliminin özelliğidir. Karadeniz ikliminde her mevsim yağışlı, karasal iklimde kışlar soğuktur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bir şehrin iklim tablosunda en soğuk ayın ortalama sıcaklığı −10 °C, en sıcak ayın ortalama sıcaklığı 22 °C’dir; yağış en çok ilkbaharda düşmektedir. Bu şehrin yıllık sıcaklık farkı ve iklim tipi hangisidir?",
+   "options": [
+    "32 °C; karasal iklim",
+    "12 °C; karasal iklim",
+    "32 °C; Akdeniz iklimi",
+    "12 °C; Karadeniz iklimi"
+   ],
+   "explanation": "Yıllık sıcaklık farkı = 22 − (−10) = 32 °C. Bu kadar büyük fark ve soğuk kış karasal iklimi gösterir. İşareti gözden kaçırıp 22 − 10 yapmak 12 °C hatasına yol açar."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.4",
+   "prompt": "Son yüzyılda küresel ortalama sıcaklıkların artması iklim sisteminde değişikliklere yol açmaktadır. Bu artışın sonuçlarından biri hangisidir?",
+   "options": [
+    "Buzulların erimesi ve deniz seviyesinin yükselmesi",
+    "Kutuplardaki buzulların hızla genişlemesi",
+    "Deniz seviyesinin sürekli alçalması",
+    "Kuraklık olaylarının tamamen ortadan kalkması"
+   ],
+   "explanation": "Sıcaklık artışı buzulları eritir; eriyen su ve ısınan suyun genleşmesi deniz seviyesini yükseltir. Kuraklık ve aşırı hava olayları da artmaktadır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "prompt": "TÜİK verilerine göre Türkiye’nin nüfusu 1927 sayımında yaklaşık 13,6 milyon, 2023 yılında ise yaklaşık 85,4 milyon kişidir. Bu verilere göre nüfus yaklaşık kaç katına çıkmıştır?",
+   "options": [
+    "Yaklaşık 6 katına",
+    "Yaklaşık 2 katına",
+    "Yaklaşık 10 katına",
+    "Yaklaşık 72 katına"
+   ],
+   "explanation": "85,4 ÷ 13,6 ≈ 6,3. Nüfus yaklaşık 6 katına çıkmıştır. 72 milyon, iki sayı arasındaki farktır; “kaç katı” sorusu bölme ile bulunur."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "prompt": "Bir aile, köyde tarım arazisinin azalması üzerine iş bulmak için büyük bir şehre taşınıyor. Bu göçte şehri ÇEKİCİ hâle getiren faktör hangisidir?",
+   "options": [
+    "Şehirde iş olanaklarının fazla olması",
+    "Köyde tarım arazisinin azalması",
+    "Köyde nüfusun yaşlanması",
+    "Köyün ulaşım yollarına uzak olması"
+   ],
+   "explanation": "Göçte gidilen yerin olumlu özellikleri çekici faktör, ayrılan yerin olumsuz özellikleri itici faktördür. Arazinin azalması köyden iten bir faktördür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "Bir ülkenin nüfus piramidinin tabanı çok geniş, tepesi ise dardır. Bu piramide sahip bir ülke için ne söylenebilir?",
+   "options": [
+    "Doğum oranı yüksek, genç nüfus oranı fazladır.",
+    "Doğum oranı çok düşük, yaşlı nüfus oranı fazladır.",
+    "Nüfus her yaş grubunda tamamen eşittir.",
+    "Ortalama yaşam süresi çok uzundur."
+   ],
+   "explanation": "Piramidin tabanı 0–4 yaş grubunu gösterir. Geniş taban yüksek doğum oranını, dar tepe yaşlı nüfusun az olduğunu gösterir; bu, demografik dönüşümün erken aşamasıdır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.4",
+   "prompt": "Doğum oranı çok düşmüş ve yaşlı nüfus oranı hızla artan bir ülke, çalışma çağındaki nüfusun azalmasından endişe ediyor. Bu ülkenin izleyebileceği en uygun nüfus politikası hangisidir?",
+   "options": [
+    "Çocuklu ailelere destek vererek doğumu teşvik etmek",
+    "Ailelerin çocuk sayısını yasalarla sınırlamak",
+    "Okulların ve kreşlerin sayısını azaltmak",
+    "Emeklilik yaşını daha da düşürmek"
+   ],
+   "explanation": "Nüfusu yaşlanan ülkeler genellikle doğumu teşvik eden (çocuk yardımı, izin, kreş desteği gibi) politikalar uygular. Doğumu sınırlamak, hızlı nüfus artışı olan ülkelerin politikasıdır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Türkiye’de çay tarımı en çok Rize ve çevresinde yapılır. Bunun en önemli doğal nedeni hangisidir?",
+   "options": [
+    "Her mevsim yağışlı ve ılıman bir iklimin görülmesi",
+    "Yazların çok sıcak ve kurak geçmesi",
+    "Geniş ve düz ovaların bulunması",
+    "Yer altı kaynaklarının çok zengin olması"
+   ],
+   "explanation": "Çay bitkisi bol ve düzenli yağış ister. Doğu Karadeniz’in her mevsim yağışlı iklimi çay tarımına uygundur."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.1",
+   "prompt": "Bir şehir fay hattı üzerinde bulunuyor; ancak binaları depreme dayanıklı yapılmış, halkı da düzenli tatbikatlarla hazırlanmıştır. Bu şehir için hangisi söylenebilir?",
+   "options": [
+    "Deprem tehlikesi vardır, ancak afet riski azaltılmıştır.",
+    "Binalar sağlam olduğu için deprem tehlikesi yoktur.",
+    "Deprem olursa mutlaka büyük bir afete dönüşür.",
+    "Afet riski, tehlikeden bağımsız olarak artmıştır."
+   ],
+   "explanation": "Tehlike, zarar verme ihtimali olan doğa olayıdır (deprem). Risk, bu tehlikenin zarara yol açma olasılığıdır ve önlemlerle azaltılabilir. Bir olayın afete dönüşmesi hazırlık düzeyine bağlıdır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.2",
+   "prompt": "Aşağıdaki afetlerden hangisinin kaynağı yer kabuğundaki (jeolojik) hareketlerdir?",
+   "options": [
+    "Deprem",
+    "Kasırga",
+    "Kuraklık",
+    "Dolu"
+   ],
+   "explanation": "Deprem, yer kabuğundaki kırılmalar sonucu oluşan jeolojik bir afettir. Kasırga, kuraklık ve dolu atmosferden kaynaklanan (meteorolojik) afetlerdir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "prompt": "Bir okulda deprem olmadan önce tatbikat yapılıyor, toplanma alanları belirleniyor ve afet çantaları hazırlanıyor. Bu çalışmalar bütüncül afet yönetiminin hangi aşamasındadır?",
+   "options": [
+    "Hazırlık",
+    "Müdahale",
+    "İyileştirme",
+    "Hasar tespiti"
+   ],
+   "explanation": "Afet öncesinde yapılan zarar azaltma ve hazırlık çalışmaları risk yönetimidir. Müdahale ve iyileştirme ise afet olduktan sonraki (kriz yönetimi) aşamalardır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "1941 yılında Ankara’da toplanan Birinci Coğrafya Kongresi’nde Türkiye yedi coğrafi bölgeye ayrılmıştır. Bu ayırımda esas alınan kriterler hangileridir?",
+   "options": [
+    "İklim, yer şekilleri, bitki örtüsü ve ekonomik faaliyet benzerlikleri",
+    "Yalnızca illerin idari sınırları",
+    "Yalnızca şehirlerin nüfus büyüklükleri",
+    "Yalnızca denizlere kıyısı olup olmama durumu"
+   ],
+   "explanation": "Bölgeler, birbirine benzeyen özellikleriyle çevresinden ayrılan alanlardır. Coğrafi bölgeler belirlenirken iklim, yer şekilleri, bitki örtüsü ve ekonomik faaliyetler gibi birden çok kriter kullanılmıştır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.1",
+   "prompt": "Aşağıdaki konulardan hangisi fiziki coğrafyanın inceleme alanına girer?",
+   "options": [
+    "Akarsuların yeryüzünü aşındırması",
+    "Şehirlerdeki nüfus artışı",
+    "Bir ülkenin dış ticareti",
+    "Köyden kente göç"
+   ],
+   "explanation": "Fiziki coğrafya yer şekilleri, iklim, akarsular gibi doğal ortamı inceler. Nüfus, ticaret ve göç beşerî ve ekonomik coğrafyanın konularıdır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.3",
+   "prompt": "Dünya haritası çizen ve Orta Çağ’da coğrafya bilimine önemli katkılar yapan bilim insanı hangisidir?",
+   "options": [
+    "İdrisi",
+    "Harezmî",
+    "İbn Sina",
+    "Farabi"
+   ],
+   "explanation": "İdrisi, Sicilya’da hazırladığı dünya haritası ve coğrafya eseriyle tanınır. Harezmî matematik, İbn Sina tıp, Farabi felsefe alanında öne çıkar."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.2",
+   "prompt": "Bir kişinin yeni açılacak bir eczane için en uygun yeri seçerken nüfus yoğunluğuna, yollara ve diğer eczanelere bakması hangi beceriyi kullandığını gösterir?",
+   "options": [
+    "Mekânsal düşünme",
+    "Kronolojik düşünme",
+    "Ezberleme",
+    "Hesap yapma"
+   ],
+   "explanation": "Mekânsal düşünme, yerlerin konumunu ve aralarındaki ilişkileri dikkate alarak karar vermektir. Eczane yeri seçerken çevredeki unsurları değerlendirmek bunu gösterir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.1",
+   "prompt": "“Karadeniz kıyısında yağış fazla olduğu için çay tarımı yapılır.”\nBu cümle coğrafyanın hangi temel özelliğini gösterir?",
+   "options": [
+    "İnsan ile doğal ortam arasındaki etkileşimi inceleme",
+    "Yalnızca doğal olayları inceleme",
+    "Yalnızca tarihî olayları inceleme",
+    "Sayısal verilerden kaçınma"
+   ],
+   "explanation": "Coğrafya, doğal ortamın (yağış) insan faaliyetlerini (çay tarımı) nasıl etkilediğini, yani insan-doğa etkileşimini inceler."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.2",
+   "prompt": "Bir belediye yeni bir park için en uygun yeri ararken haritalar üzerinde nüfusun yoğun olduğu, yeşil alanın az olduğu ve ulaşımın kolay olduğu yerleri karşılaştırıyor.\nBu çalışmada coğrafyanın hangi yaklaşımı kullanılmıştır?",
+   "options": [
+    "Farklı mekânsal verileri bir arada değerlendirme",
+    "Yalnızca geçmiş olayları inceleme",
+    "Rastgele yer seçme",
+    "Yalnızca tek bir veriye dayanma"
+   ],
+   "explanation": "Uygun yer seçimi için nüfus, yeşil alan ve ulaşım gibi farklı mekânsal veriler birlikte değerlendirilmiştir. Bu, mekânsal düşünmenin ve coğrafi yaklaşımın bir örneğidir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.3",
+   "prompt": "Günümüzde coğrafya biliminin hızla gelişmesini sağlayan en önemli etken hangisidir?",
+   "options": [
+    "Uydu görüntüleri ve bilgisayar teknolojilerindeki gelişmeler",
+    "Haritaların yalnızca elle çizilmesi",
+    "Yolculukların azalması",
+    "Gözlemin bırakılması"
+   ],
+   "explanation": "Uydular, uzaktan algılama ve Coğrafi Bilgi Sistemleri (CBS) çok büyük alanlardaki verilerin hızla toplanmasını ve incelenmesini sağlamıştır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.1",
+   "prompt": "Aşağıdaki çalışmalardan hangisi beşerî ve ekonomik coğrafyanın konusudur?",
+   "options": [
+    "Bir ilçedeki sanayi tesislerinin dağılımının incelenmesi",
+    "Bir gölün oluşumunun incelenmesi",
+    "Bir dağın yükseltisinin ölçülmesi",
+    "Rüzgârın aşındırma şekillerinin incelenmesi"
+   ],
+   "explanation": "Sanayi tesislerinin dağılımı insan faaliyetidir; beşerî ve ekonomik coğrafyanın konusudur. Göl, dağ ve rüzgâr şekilleri fiziki coğrafyanın konusudur."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.3",
+   "prompt": "Kâtip Çelebi’nin “Cihannüma” adlı eseri ve Piri Reis’in haritası Osmanlı coğrafya çalışmaları için neyi gösterir?",
+   "options": [
+    "Osmanlı’da coğrafya ve haritacılığın önemli eserler verdiğini",
+    "Osmanlı’da hiç harita kullanılmadığını",
+    "Coğrafyanın yalnızca Avrupa’da geliştiğini",
+    "Bu eserlerin yalnızca edebî olduğunu"
+   ],
+   "explanation": "Cihannüma kapsamlı bir coğrafya eseri, Piri Reis’in haritası ise dönemin en ünlü dünya haritalarındandır. İkisi de Osmanlı’nın coğrafya alanındaki birikimini gösterir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.2",
+   "prompt": "Bir öğrenci, deprem riski yüksek bir ilde yeni bir hastane yeri seçerken aşağıdakilerden hangisini en son dikkate almalıdır?",
+   "options": [
+    "Bölgedeki kafe sayısını",
+    "Fay hatlarına uzaklığı",
+    "Zeminin sağlamlığını",
+    "Ulaşım yollarına yakınlığı"
+   ],
+   "explanation": "Hastane yeri seçiminde fay hattı, zemin ve ulaşım hayati önemdedir. Kafe sayısının hastanenin güvenliği ve ulaşılabilirliğiyle ilgisi yoktur."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.1",
+   "prompt": "Coğrafyanın hem doğa bilimleriyle (jeoloji, meteoroloji) hem de sosyal bilimlerle (ekonomi, sosyoloji) iş birliği yapması neyi gösterir?",
+   "options": [
+    "Coğrafyanın disiplinler arası bir bilim olduğunu",
+    "Coğrafyanın kendine ait bir konusu olmadığını",
+    "Coğrafyanın yalnızca doğa bilimi olduğunu",
+    "Coğrafyanın yalnızca sosyal bilim olduğunu"
+   ],
+   "explanation": "Coğrafya doğal ortam ile insan arasındaki ilişkiyi incelediği için hem doğa hem sosyal bilimlerden yararlanır; bu onu disiplinler arası bir bilim yapar."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "1 : 100 000 ölçekli bir haritada 1 cm, gerçekte kaç kilometredir?",
+   "options": [
+    "1",
+    "10",
+    "100",
+    "0,1"
+   ],
+   "explanation": "1 cm haritada 100 000 cm gerçeğe karşılık gelir; 100 000 cm = 1 000 m = 1 km."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "Türkiye’nin Kuzey Yarım Küre’de ve Ekvator’un kuzeyinde bulunması hangi konum türüyle ilgilidir?",
+   "options": [
+    "Matematik konum",
+    "Özel konum",
+    "Göreceli konum",
+    "Siyasi konum"
+   ],
+   "explanation": "Bir yerin enlem ve boylamlarla belirtilen yeri matematik konumdur. Kuzey Yarım Küre’de olmak enlemle ilgilidir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.3",
+   "prompt": "Bilgisayarda katmanlar hâlinde harita verilerini saklayan, inceleyen ve gösteren sisteme ne ad verilir?",
+   "options": [
+    "Coğrafi Bilgi Sistemleri (CBS)",
+    "Pusula",
+    "Barometre",
+    "Termometre"
+   ],
+   "explanation": "CBS, konumla ilgili verileri bilgisayarda katmanlar hâlinde toplayan, inceleyen ve haritaya döken sistemdir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "İki şehir arasındaki uzaklık 1 : 500 000 ölçekli haritada 8 cm’dir.\nGerçek uzaklık kaç kilometredir?",
+   "options": [
+    "40",
+    "400",
+    "4",
+    "80"
+   ],
+   "explanation": "8 · 500 000 = 4 000 000 cm = 40 000 m = 40 km. 400, birim çevirmede bir basamak hata yapan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Bir izohips (eş yükselti eğrisi) haritasında eğrilerin birbirine çok yaklaştığı bir yamaç için ne söylenebilir?",
+   "options": [
+    "Eğimi fazladır.",
+    "Eğimi azdır.",
+    "Düzlüktür.",
+    "Deniz seviyesinin altındadır."
+   ],
+   "explanation": "Eş yükselti eğrileri sıklaştıkça kısa yatay mesafede çok yükselti değişir; yamaç dik, yani eğim fazladır. Seyrek eğriler hafif eğimi gösterir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "Türkiye’nin Asya ile Avrupa arasında köprü konumunda olması hangi konum türüne örnektir ve hangi sonucu doğurur?",
+   "options": [
+    "Özel konum; ülkenin ticaret ve ulaşımda önem kazanmasına",
+    "Matematik konum; mevsimlerin oluşmasına",
+    "Matematik konum; yerel saat farklarına",
+    "Özel konum; gece-gündüz süresinin değişmesine"
+   ],
+   "explanation": "Bir yerin çevresindeki kara, deniz ve ülkelere göre yeri özel konumdur. Türkiye’nin iki kıta arasında olması ticaret, ulaşım ve siyaset açısından önemlidir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.3",
+   "prompt": "Bir belediye, sel riski olan alanları belirlemek için CBS’de yükselti, akarsu ve yağış katmanlarını üst üste koyuyor.\nBu çalışmada CBS’nin hangi özelliğinden yararlanılmıştır?",
+   "options": [
+    "Farklı veri katmanlarının birlikte incelenebilmesi",
+    "Yalnızca kâğıt harita çizebilmesi",
+    "Sıcaklığı ölçebilmesi",
+    "Hava durumunu değiştirebilmesi"
+   ],
+   "explanation": "CBS’de farklı veri katmanları üst üste konarak aralarındaki ilişkiler incelenebilir. Sel riski de yükselti, akarsu ve yağış birlikte değerlendirilerek bulunur."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "Türkiye’de doğudaki Iğdır ile batıdaki Çanakkale arasında güneşin doğuş saatleri arasında yaklaşık 76 dakika fark vardır.\nBu farkın nedeni Türkiye’nin hangi özelliğidir?",
+   "options": [
+    "Boylam farkının yaklaşık 19° olması",
+    "Enlem farkının çok büyük olması",
+    "Deniz seviyesinden yüksekliğinin farklı olması",
+    "Kuzey Yarım Küre’de bulunması"
+   ],
+   "explanation": "Her 1° boylam farkı 4 dakikalık yerel saat farkı oluşturur. 19 · 4 = 76 dakika. Güneş doğudaki yerlerde daha erken doğar."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Gerçekte 30 km olan bir uzaklık bir haritada 6 cm ile gösteriliyor.\nBu haritanın ölçeği hangisidir?",
+   "options": [
+    "1 : 500 000",
+    "1 : 5 000 000",
+    "1 : 50 000",
+    "1 : 180 000"
+   ],
+   "explanation": "30 km = 3 000 000 cm’dir. 3 000 000 ÷ 6 = 500 000; ölçek 1 : 500 000’dir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.3",
+   "prompt": "Bir orman yangınından sonra yanan alanın büyüklüğünü kısa sürede ve doğru biçimde belirlemenin en uygun yolu hangisidir?",
+   "options": [
+    "Uydu görüntülerinden uzaktan algılama ile ölçmek",
+    "Bölgeyi yürüyerek dolaşıp tahmin etmek",
+    "Eski bir haritaya bakmak",
+    "Yangını gören kişilere sormak"
+   ],
+   "explanation": "Uzaktan algılama, uydu görüntüleriyle geniş alanları kısa sürede ve doğru biçimde ölçmeyi sağlar. Yürüyerek tahmin yavaş, eski harita güncel değildir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "prompt": "“Yarın İzmir’de hava parçalı bulutlu, sıcaklık 18 °C olacak.” ifadesi neyle ilgilidir?",
+   "options": [
+    "Hava durumu",
+    "İklim",
+    "Yer şekilleri",
+    "Nüfus"
+   ],
+   "explanation": "Kısa süreli ve dar bir alandaki atmosfer koşulları hava durumudur. İklim, uzun yılların ortalamasıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.2",
+   "prompt": "İklim sisteminin bileşenlerinden “hidrosfer” neyi kapsar?",
+   "options": [
+    "Okyanuslar, denizler, göller ve akarsular gibi su kütlelerini",
+    "Yalnızca atmosferdeki gazları",
+    "Yalnızca kayaları",
+    "Yalnızca canlıları"
+   ],
+   "explanation": "Hidrosfer, yeryüzündeki suları (okyanus, deniz, göl, akarsu, yer altı suyu) kapsar. Atmosfer gaz, litosfer taş küre, biyosfer canlılar küresidir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.4",
+   "prompt": "Aşağıdakilerden hangisi küresel iklim değişikliğinin nedenlerinden biridir?",
+   "options": [
+    "Fosil yakıt kullanımıyla atmosferdeki karbondioksidin artması",
+    "Ağaçlandırma çalışmaları",
+    "Toplu taşımanın yaygınlaşması",
+    "Güneş enerjisinin kullanılması"
+   ],
+   "explanation": "Kömür, petrol ve doğal gaz yakıldığında açığa çıkan karbondioksit sera etkisini artırır. Diğer seçenekler iklim değişikliğini yavaşlatan uygulamalardır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bir şehirde yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır.\nBu şehirde hangi iklim tipi görülür?",
+   "options": [
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim",
+    "Tundra iklimi"
+   ],
+   "explanation": "Yazları sıcak-kurak, kışları ılık-yağışlı iklim Akdeniz iklimidir. Karadeniz ikliminde her mevsim yağışlı, karasal iklimde kışlar soğuk ve karlıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.2",
+   "prompt": "Antalya ile aynı enlemde bulunan Kayseri’de kışların daha soğuk geçmesinin en önemli nedeni hangisidir?",
+   "options": [
+    "Kayseri’nin denizden uzak ve yükseltisinin fazla olması",
+    "Kayseri’nin Ekvator’a daha yakın olması",
+    "Antalya’nın daha yüksekte olması",
+    "Kayseri’nin güneş ışınlarını dik alması"
+   ],
+   "explanation": "Denizler ılıtıcı etki yapar; Kayseri denizden uzaktır ve yükseltisi fazladır. Yükselti arttıkça sıcaklık azalır; bu yüzden kışlar daha soğuk geçer."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bir sıcaklık-yağış grafiğinde yağışın en çok yaz aylarında olduğu, sıcaklığın da yazın en yüksek değerde olduğu görülüyor.\nBu grafik hangi iklim için en uygundur?",
+   "options": [
+    "Muson iklimi",
+    "Akdeniz iklimi",
+    "Çöl iklimi",
+    "Kutup iklimi"
+   ],
+   "explanation": "Yağışın sıcak yaz aylarında yoğunlaştığı iklim muson iklimidir. Akdeniz ikliminde ise yazlar kuraktır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.4",
+   "prompt": "Küresel iklim değişikliğinin Türkiye’ye olası etkilerinden hangisi beklenir?",
+   "options": [
+    "Kuraklığın artması ve su kaynaklarının azalması",
+    "Bütün buzulların büyümesi",
+    "Yağışların her yerde düzenli artması",
+    "Deniz seviyesinin düşmesi"
+   ],
+   "explanation": "Sıcaklık artışıyla buharlaşma artar, yağış düzeni bozulur; Türkiye’de kuraklık ve su sıkıntısı riski artar. Buzullar erir ve deniz seviyesi yükselir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "prompt": "Bir çiftçi, ürününü ekeceği zamanı belirlemek için yarınki hava tahminine değil, yörenin uzun yıllar ortalamasına bakıyor.\nÇiftçinin bu tercihinin nedeni hangisidir?",
+   "options": [
+    "Ekim zamanı için iklim, yani uzun süreli ortalama koşullar belirleyicidir.",
+    "Hava tahminleri hiçbir zaman doğru değildir.",
+    "İklim günlük olarak değişir.",
+    "Hava durumu tarımı etkilemez."
+   ],
+   "explanation": "Hangi ürünün ne zaman ekileceğini yörenin iklimi belirler. Hava durumu ise günlük işleri (ilaçlama, hasat günü) planlamakta işe yarar."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bir yerin yıllık sıcaklık farkı çok büyük, yağışı az ve en çok ilkbaharda düşüyor; doğal bitki örtüsü bozkırdır.\nBu yer Türkiye’nin hangi bölgesinde olabilir?",
+   "options": [
+    "İç Anadolu",
+    "Doğu Karadeniz kıyısı",
+    "Akdeniz kıyısı",
+    "Marmara kıyısı"
+   ],
+   "explanation": "Büyük sıcaklık farkı, az yağış, ilkbahar yağışları ve bozkır karasal iklimin özellikleridir. Türkiye’de en tipik olarak İç Anadolu’da görülür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "prompt": "Bir ülkede doğumlar ölümlerden fazla ise nüfus nasıl değişir?",
+   "options": [
+    "Artar.",
+    "Azalır.",
+    "Değişmez.",
+    "Önce azalır sonra artar."
+   ],
+   "explanation": "Göç dikkate alınmazsa doğumların ölümlerden fazla olması nüfusun artması demektir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "prompt": "Türkiye’de nüfusun en yoğun olduğu bölge hangisidir?",
+   "options": [
+    "Marmara Bölgesi",
+    "Doğu Anadolu Bölgesi",
+    "İç Anadolu Bölgesi",
+    "Güneydoğu Anadolu Bölgesi"
+   ],
+   "explanation": "Sanayi, ticaret ve ulaşım olanaklarının fazla olması nedeniyle Türkiye’de nüfusun en yoğun olduğu bölge Marmara’dır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "Aşağıdakilerden hangisi gelişmiş ülkelerin nüfus özelliklerinden biridir?",
+   "options": [
+    "Ortalama yaşam süresinin uzun olması",
+    "Doğum oranının çok yüksek olması",
+    "Bebek ölüm oranının yüksek olması",
+    "Genç nüfus oranının çok yüksek olması"
+   ],
+   "explanation": "Gelişmiş ülkelerde sağlık hizmetleri iyi olduğu için yaşam süresi uzundur; doğum ve bebek ölüm oranları düşüktür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "prompt": "Doğu Anadolu’nun yüksek kesimlerinde nüfusun seyrek olmasının doğal nedenleri hangileridir?",
+   "options": [
+    "Yükseltinin fazla ve kışların uzun ve sert olması",
+    "Sanayinin çok gelişmiş olması",
+    "Denize kıyısının olması",
+    "Ulaşımın çok kolay olması"
+   ],
+   "explanation": "Yükselti, sert iklim ve engebeli yer şekilleri tarım ve yerleşmeyi zorlaştırır; bu doğal etkenler nüfusu seyrekleştirir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "prompt": "Türkiye’de nüfus artış hızının son yıllarda azalmasının nedenlerinden biri hangisidir?",
+   "options": [
+    "Kentleşme ve kadınların eğitim düzeyinin artması",
+    "Bebek ölümlerinin artması",
+    "Ortalama yaşam süresinin kısalması",
+    "Tarımda çalışanların artması"
+   ],
+   "explanation": "Kentleşme, eğitim ve kadının çalışma hayatına katılması ailelerin daha az çocuk sahibi olmasına yol açar; nüfus artış hızı azalır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.4",
+   "prompt": "Türkiye’de 1960’lardan sonra nüfus artışını yavaşlatan politikalar uygulanmasının nedeni hangisidir?",
+   "options": [
+    "Nüfusun ekonomik büyümeden daha hızlı artması",
+    "Nüfusun azalması",
+    "İş gücüne ihtiyaç duyulması",
+    "Savaşlarda nüfus kaybı yaşanması"
+   ],
+   "explanation": "1960’lardan sonra nüfus hızla artıyor, iş, konut ve eğitim ihtiyaçları karşılanamıyordu. Bu yüzden nüfus artışını yavaşlatan politikalara geçildi."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "prompt": "Kırsal kesimden büyük şehirlere olan iç göçün en önemli nedeni hangisidir?",
+   "options": [
+    "Şehirlerde iş, eğitim ve sağlık olanaklarının fazla olması",
+    "Şehirlerde hava kirliliğinin az olması",
+    "Köylerde iş olanaklarının çok fazla olması",
+    "Şehirlerde konutların ucuz olması"
+   ],
+   "explanation": "İnsanlar daha iyi iş, eğitim ve sağlık hizmetine ulaşmak için şehirlere göç eder. Şehirlerde konut genellikle pahalı, hava daha kirlidir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.4",
+   "prompt": "Bazı Avrupa ülkeleri, aile başına çocuk sayısını artırmak için ailelere maddi destek veriyor.\nBu politikanın en olası nedeni hangisidir?",
+   "options": [
+    "Nüfusun yaşlanması ve iş gücünün azalması",
+    "Nüfusun çok hızlı artması",
+    "Konut sayısının çok fazla olması",
+    "Genç nüfusun çok fazla olması"
+   ],
+   "explanation": "Doğum oranı düşen ve nüfusu yaşlanan ülkeler gelecekte iş gücü azalmasından endişe eder; bu yüzden doğumu teşvik eden politikalar uygular."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "prompt": "Bir ilin nüfusu bir yılda 1 000 000’dan 1 020 000’e çıkıyor. Aynı yıl ilde doğal nüfus artışı 5 000 kişidir.\nBu ilin aldığı net göç kaç kişidir?",
+   "options": [
+    "15 000",
+    "20 000",
+    "5 000",
+    "25 000"
+   ],
+   "explanation": "Toplam artış 20 000 kişidir. Bunun 5 000’i doğal artıştan (doğum − ölüm), kalan 20 000 − 5 000 = 15 000 kişi net göçten gelmiştir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Aşağıdakilerden hangisi birincil (temel) ekonomik faaliyettir?",
+   "options": [
+    "Balıkçılık",
+    "Bankacılık",
+    "Turizm",
+    "Otomobil üretimi"
+   ],
+   "explanation": "Birincil faaliyetler doğadan doğrudan yararlanır: tarım, hayvancılık, balıkçılık, madencilik. Otomobil üretimi ikincil, bankacılık ve turizm üçüncül faaliyettir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Hammaddeyi işleyerek yeni ürünler ortaya çıkaran sanayi faaliyetleri hangi gruptadır?",
+   "options": [
+    "İkincil ekonomik faaliyetler",
+    "Birincil ekonomik faaliyetler",
+    "Üçüncül ekonomik faaliyetler",
+    "Dördüncül ekonomik faaliyetler"
+   ],
+   "explanation": "Hammaddeyi işleyip ürüne dönüştüren sanayi ve imalat ikincil faaliyettir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Rize’de çay tarımının yaygın olmasını sağlayan en önemli doğal etken hangisidir?",
+   "options": [
+    "Her mevsim bol yağış alması",
+    "Kurak bir iklime sahip olması",
+    "Kışların çok soğuk geçmesi",
+    "Geniş düzlüklerin bulunması"
+   ],
+   "explanation": "Çay bitkisi bol ve düzenli yağış ister. Doğu Karadeniz’in her mevsim yağışlı iklimi çay tarımına uygundur."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Bir şeker fabrikasının şeker pancarı üretilen bir ovanın yakınına kurulmasının nedeni hangisidir?",
+   "options": [
+    "Hammaddeye yakın olarak taşıma maliyetini azaltmak",
+    "Denize yakın olmak",
+    "Turist çekmek",
+    "Hava kirliliğini artırmak"
+   ],
+   "explanation": "Şeker pancarı çabuk bozulan ve taşınması pahalı bir hammaddedir. Fabrikanın üretim alanına yakın kurulması taşıma maliyetini azaltır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Kapadokya’da turizmin gelişmesinde aşağıdaki etkenlerden hangisi en etkilidir?",
+   "options": [
+    "Peri bacaları gibi doğal güzellikler ve tarihî yerleşmeler",
+    "Geniş ovalarda tahıl tarımı yapılması",
+    "Bölgede maden çıkarılması",
+    "Bölgenin denize kıyısının olması"
+   ],
+   "explanation": "Peri bacaları, yer altı şehirleri ve kaya kiliseleri gibi doğal ve tarihî unsurlar Kapadokya’yı turizm merkezi yapmıştır. Bölgenin denize kıyısı yoktur."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Yazılım geliştirme, bilimsel araştırma ve danışmanlık gibi bilgiye dayalı faaliyetler hangi gruptadır?",
+   "options": [
+    "Dördüncül ekonomik faaliyetler",
+    "Birincil ekonomik faaliyetler",
+    "İkincil ekonomik faaliyetler",
+    "Hiçbir gruba girmez"
+   ],
+   "explanation": "Bilgi üretimi, araştırma ve yazılım gibi bilgiye dayalı yüksek nitelikli hizmetler dördüncül faaliyetler olarak gruplanır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Bir ülkede çalışanların çoğunun hizmet sektöründe, çok azının tarımda olması neyi gösterir?",
+   "options": [
+    "Ülkenin gelişmiş bir ekonomiye sahip olma ihtimalinin yüksek olduğunu",
+    "Ülkede hiç tarım yapılmadığını",
+    "Ülkenin sanayisinin hiç olmadığını",
+    "Ülkenin nüfusunun çok az olduğunu"
+   ],
+   "explanation": "Gelişmiş ülkelerde tarımda makineleşme sayesinde az kişi çalışır; çalışanların çoğu hizmet sektöründedir. Bu, ülkede tarım yapılmadığı anlamına gelmez."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Bir bölgede önce madencilik başlıyor, ardından madeni işleyen fabrikalar kuruluyor, sonra bu fabrikalar için bankalar, okullar ve hastaneler açılıyor.\nBu süreç neyi gösterir?",
+   "options": [
+    "Bir ekonomik faaliyetin diğer faaliyetlerin gelişmesine yol açtığını",
+    "Ekonomik faaliyetlerin birbirinden bağımsız olduğunu",
+    "Madenciliğin yalnızca birincil faaliyetleri etkilediğini",
+    "Hizmet sektörünün sanayiden önce geliştiğini"
+   ],
+   "explanation": "Madencilik (birincil) sanayinin (ikincil), sanayi de hizmetlerin (üçüncül) gelişmesine yol açmıştır. Ekonomik faaliyetler birbirine bağlıdır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Bir ovada aşırı sulama yapılması sonucunda toprakta tuzlanma görülüyor ve verim düşüyor.\nBu durum ekonomik faaliyetlerin hangi etkisine örnektir?",
+   "options": [
+    "Doğal ortama olumsuz etkisine",
+    "Doğal ortama olumlu etkisine",
+    "Nüfus artışına",
+    "Ulaşımın gelişmesine"
+   ],
+   "explanation": "Bilinçsiz tarım uygulamaları toprağı bozabilir. Aşırı sulama toprakta tuz birikmesine ve verimin düşmesine yol açar; bu, ekonomik faaliyetin çevreye olumsuz etkisidir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Türkiye’de demir-çelik fabrikalarından bazılarının Karabük ve Ereğli gibi Karadeniz’e yakın yerlerde kurulmasının en önemli nedeni hangisidir?",
+   "options": [
+    "Zonguldak kömür havzasına yakınlık ve deniz yoluyla taşıma kolaylığı",
+    "Turizmin gelişmiş olması",
+    "Bölgede pamuk tarımının yaygın olması",
+    "Bölgenin kurak olması"
+   ],
+   "explanation": "Demir-çelik üretiminde çok miktarda kömür gerekir. Zonguldak kömür havzasına yakınlık ve limanlar sayesinde demir cevherinin kolay taşınması bu yer seçimini etkilemiştir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.2",
+   "prompt": "Aşağıdakilerden hangisi insan kaynaklı bir afettir?",
+   "options": [
+    "Endüstriyel kaza sonucu kimyasal madde sızıntısı",
+    "Deprem",
+    "Volkan patlaması",
+    "Tsunami"
+   ],
+   "explanation": "Kimyasal sızıntı insan faaliyetinden kaynaklanır. Deprem, volkan patlaması ve tsunami doğal afetlerdir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "prompt": "Deprem öncesinde evdeki dolapları duvara sabitlemek afet yönetiminin hangi aşamasıdır?",
+   "options": [
+    "Zarar azaltma",
+    "Müdahale",
+    "İyileştirme",
+    "Yeniden yapılanma"
+   ],
+   "explanation": "Afet olmadan önce zararı azaltmak için yapılan çalışmalar zarar azaltma aşamasıdır. Müdahale afet sırasında ve hemen sonrasında, iyileştirme ise sonrasında yapılır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.2",
+   "prompt": "Aşağıdaki doğal afetlerden hangisi yavaş gelişen bir afettir?",
+   "options": [
+    "Kuraklık",
+    "Deprem",
+    "Çığ",
+    "Heyelan"
+   ],
+   "explanation": "Kuraklık aylar, hatta yıllar içinde gelişir. Deprem, çığ ve heyelan aniden meydana gelir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.1",
+   "prompt": "Bir fay hattı üzerinde bulunan ama binaların depreme dayanıklı olduğu bir şehir ile aynı fay üzerinde dayanıksız binaları olan bir şehir karşılaştırılıyor.\nHangisi doğrudur?",
+   "options": [
+    "Tehlike iki şehirde aynıdır; ancak dayanıksız binaları olan şehrin riski daha büyüktür.",
+    "İki şehrin riski aynıdır.",
+    "Dayanıklı binaları olan şehirde tehlike yoktur.",
+    "Risk yalnızca fay hattına bağlıdır."
+   ],
+   "explanation": "Tehlike, zarar verebilecek doğa olayının (deprem) kendisidir; iki şehir için aynıdır. Risk ise tehlike ile kırılganlığın birleşimidir; dayanıksız binalar riski artırır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.2",
+   "prompt": "Karadeniz Bölgesi’nde heyelanların sık görülmesinin nedenleri hangileridir?",
+   "options": [
+    "Eğimin fazla olması ve bol yağış",
+    "Yağışın az olması ve düz arazi",
+    "Bitki örtüsünün hiç olmaması ve kuraklık",
+    "Volkanik dağların çok olması"
+   ],
+   "explanation": "Dik yamaçlar ve bol yağışla suya doygun hâle gelen toprak, yamaç aşağı kayar. Karadeniz’in eğimli arazisi ve yağışlı iklimi heyelanları artırır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.1",
+   "prompt": "Sel riskini azaltmak için aşağıdakilerden hangisi yapılmalıdır?",
+   "options": [
+    "Dere yataklarına yapı yapılmaması",
+    "Dere yataklarının betonla daraltılması",
+    "Ormanların kesilmesi",
+    "Akarsu kenarlarına çöp dökülmesi"
+   ],
+   "explanation": "Dere yatakları taşkın sırasında suyun aktığı alanlardır; buralara yapı yapılması selin zararını artırır. Orman kesimi ve yatağın daraltılması da riski artırır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "prompt": "Bir depremden sonra yıkılan okulların yerine depreme dayanıklı yeni okullar yapılıyor.\nBu çalışma afet yönetiminin hangi aşamasıdır ve neden önemlidir?",
+   "options": [
+    "Yeniden yapılanma; gelecekteki afetlere karşı daha güvenli bir çevre oluşturur.",
+    "Müdahale; yaralılara ilk yardım yapılır.",
+    "Hazırlık; afet çantası hazırlanır.",
+    "Uyarı; halka deprem haberi verilir."
+   ],
+   "explanation": "Afet sonrasında yaşamın yeniden kurulması ve yapıların daha dayanıklı yapılması yeniden yapılanmadır. Böylece bir sonraki afette zarar azalır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.2",
+   "prompt": "Bir şehirde orman alanlarının yerleşime açılması ve yamaçlardaki ağaçların kesilmesinden sonra sel ve heyelanlar artıyor.\nBu durum için hangisi söylenebilir?",
+   "options": [
+    "İnsan faaliyetleri doğal afetlerin etkisini artırabilir.",
+    "Sel ve heyelan yalnızca doğal nedenlerle olur.",
+    "Ağaçların afetlerle ilgisi yoktur.",
+    "Yerleşim alanlarının genişlemesi afetleri azaltır."
+   ],
+   "explanation": "Ağaçlar toprağı tutar ve suyun akışını yavaşlatır. Kesilmeleri toprağın kaymasını ve selleri kolaylaştırır; insan faaliyetleri doğal afetlerin etkisini artırır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.1",
+   "prompt": "Bir köy, çığ tehlikesi olan bir yamacın eteğindedir. Köylüler yamaca ağaç dikiyor ve çığ bariyerleri kuruyor.\nBu çalışmalar neyi değiştirmiştir?",
+   "options": [
+    "Tehlikeyi değil, riski azaltmıştır.",
+    "Tehlikeyi tamamen ortadan kaldırmıştır.",
+    "Riski artırmıştır.",
+    "Hiçbir şeyi değiştirmemiştir."
+   ],
+   "explanation": "Kar yağışı ve dik yamaç nedeniyle çığ tehlikesi devam eder. Ağaç ve bariyerler çığın köye zarar verme olasılığını, yani riski azaltır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Benzer özellikler gösteren ve çevresinden bu özelliklerle ayrılan alanlara ne ad verilir?",
+   "options": [
+    "Bölge",
+    "Şehir",
+    "Ülke sınırı",
+    "Mahalle"
+   ],
+   "explanation": "Bölge, iklim, yer şekli, ekonomi gibi bir ya da birkaç ortak özelliği olan ve bu özelliklerle çevresinden ayrılan alandır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "“Akdeniz iklim bölgesi” hangi ölçüte göre belirlenmiş bir bölgedir?",
+   "options": [
+    "İklim",
+    "Nüfus",
+    "Sanayi",
+    "Siyasi sınır"
+   ],
+   "explanation": "Akdeniz iklim bölgesi, aynı iklim özelliklerini gösteren alanların birleştirilmesiyle belirlenmiştir; ölçütü iklimdir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Aşağıdakilerden hangisi ekonomik ölçüte göre belirlenmiş bir bölgedir?",
+   "options": [
+    "Çukurova pamuk tarım alanı",
+    "Ege iklim bölgesi",
+    "Kuzey Anadolu Dağları",
+    "Tundra bitki örtüsü bölgesi"
+   ],
+   "explanation": "Pamuk tarımının yapıldığı alan ekonomik faaliyete göre belirlenmiştir. İklim, dağ ve bitki örtüsü bölgeleri doğal ölçütlerle belirlenir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Bölge sınırlarının çoğu zaman kesin çizgilerle değil, geçiş alanlarıyla ayrılmasının nedeni hangisidir?",
+   "options": [
+    "Doğal ve beşerî özelliklerin yavaş yavaş değişmesi",
+    "Bölgelerin sürekli yer değiştirmesi",
+    "Haritaların yanlış çizilmesi",
+    "Bölgelerin hiçbir ortak özelliği olmaması"
+   ],
+   "explanation": "İklim, bitki örtüsü ya da ekonomik faaliyetler bir yerden diğerine aniden değil, yavaş yavaş değişir. Bu yüzden bölgeler arasında geçiş alanları bulunur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Bir otomobilin parçalarının farklı ülkelerde üretilip başka bir ülkede birleştirilmesi neyi gösterir?",
+   "options": [
+    "Ülkeler arasındaki küresel ekonomik bağlantıları",
+    "Ülkelerin birbirinden tamamen bağımsız olduğunu",
+    "Ticaretin azaldığını",
+    "Her ülkenin her şeyi kendisinin ürettiğini"
+   ],
+   "explanation": "Üretimin farklı ülkelere dağılması küreselleşmenin ve ülkeler arasındaki ekonomik bağların bir sonucudur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Türkiye’nin Avrupa, Asya ve Orta Doğu arasındaki enerji boru hatlarının geçtiği bir ülke olması hangi sonucu doğurur?",
+   "options": [
+    "Bölgeler arası bağlantılarda önemli bir yer edinmesini",
+    "Hiçbir ülkeyle ilişki kuramamasını",
+    "Enerji ihtiyacının hiç olmamasını",
+    "Ticaretin tamamen durmasını"
+   ],
+   "explanation": "Boru hatlarının Türkiye’den geçmesi ülkeyi enerji taşımacılığında köprü yapar ve bölgeler arası bağlantılarda önemini artırır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Bir ülkede yaşanan kuraklık nedeniyle buğday üretimi azalınca dünyada ekmeğin fiyatı artıyor.\nBu durum neyi gösterir?",
+   "options": [
+    "Küresel bağlantılar nedeniyle bir bölgedeki olayın başka bölgeleri de etkilediğini",
+    "Her ülkenin yalnızca kendi ürününü tükettiğini",
+    "İklimin ekonomiyi hiç etkilemediğini",
+    "Ticaretin yalnızca komşu ülkeler arasında yapıldığını"
+   ],
+   "explanation": "Ülkeler dünya ticaretiyle birbirine bağlıdır. Büyük bir üreticideki kuraklık dünya pazarında arzı azaltır ve fiyatları başka ülkelerde de artırır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Avrupa Birliği gibi ülke birliklerinin kurulmasının temel amaçlarından biri hangisidir?",
+   "options": [
+    "Üye ülkeler arasında ekonomik ve siyasi iş birliğini artırmak",
+    "Ülkelerin sınırlarını tamamen kaldırıp tek ülke olmak",
+    "Ülkeler arasındaki ticareti durdurmak",
+    "Üye ülkelerin dillerini yasaklamak"
+   ],
+   "explanation": "Ülke birlikleri ticareti kolaylaştırmak, ortak politikalar oluşturmak ve iş birliğini artırmak için kurulur. Üye ülkeler bağımsızlıklarını ve dillerini korur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.9.7.1",
+   "prompt": "Bir bölgenin “fonksiyonel bölge” olarak tanımlanması için o bölgedeki yerlerin bir merkezle güçlü bağlantılarının olması gerekir.\nAşağıdakilerden hangisi fonksiyonel bölgeye örnektir?",
+   "options": [
+    "İstanbul’a her gün işe gidip gelinen çevre ilçeler",
+    "Bozkır bitki örtüsünün görüldüğü alan",
+    "Akdeniz iklim bölgesi",
+    "Kuzey Anadolu fay hattı"
+   ],
+   "explanation": "Fonksiyonel bölge, bir merkez ve ona ulaşım, iş, ticaret gibi bağlarla bağlı çevredeki alanlardan oluşur. İstanbul ve her gün oraya işe gidilen ilçeler böyledir. Diğerleri doğal ölçütlerle belirlenmiş bölgelerdir."
+  }
+ ]
+}

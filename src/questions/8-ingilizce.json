@@ -1,0 +1,2219 @@
+{
+ "grade": "8",
+ "subject": "İngilizce",
+ "themes": [
+  "Arkadaşlık",
+  "Gençlik Hayatı",
+  "Mutfakta",
+  "Telefonda",
+  "İnternet",
+  "Maceralar",
+  "Turizm",
+  "Ev İşleri",
+  "Bilim",
+  "Doğa Olayları"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Mert: Would you like to come to my birthday party on Saturday?\nDeniz: ----. I have a piano lesson at that time.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "I’m sorry, but I can’t",
+    "Sure, I’d love to",
+    "Yes, see you there",
+    "Of course, what time is it?"
+   ],
+   "explanation": "Deniz o saatte piyano dersi olduğunu söylüyor, yani daveti reddediyor. Bu yüzden kibar bir ret olan “I’m sorry, but I can’t” doğrudur; diğerleri daveti kabul eder. (Ünite: Friendship)"
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Ece: How often do you play basketball?\nTom: ----. I really love it.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Every day after school",
+    "With my cousin",
+    "At the sports centre",
+    "Because it is fun"
+   ],
+   "explanation": "“How often” ne sıklıkla diye sorar; cevap bir sıklık bildirmelidir: “Every day after school”. Diğerleri kiminle, nerede ve neden sorularının cevabıdır. (Ünite: Teen Life)"
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "How to make a cheese sandwich: First, ---- two slices of bread. Then, put some cheese on one slice and cover it with the other slice.\nWhich of the following best completes the recipe?",
+   "options": [
+    "take",
+    "pour",
+    "boil",
+    "peel"
+   ],
+   "explanation": "Ekmek dilimleri “alınır” (take). “Pour” sıvılar için (dökmek), “boil” kaynatmak, “peel” soymak demektir; ekmekle kullanılmaz. (Ünite: In the Kitchen)"
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Receptionist: Good morning, Star Hotel. How can I help you?\nMr. Kaya: Hello, could I speak to Ms. Aydın, please?\nReceptionist: ----. I’ll put you through.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Hold on, please",
+    "Sorry, wrong number",
+    "She isn’t here, call back later",
+    "Goodbye, see you"
+   ],
+   "explanation": "Görevli “Sizi bağlıyorum” (I’ll put you through) diyor; bu yüzden “Lütfen bekleyin” (Hold on, please) uygundur. Diğer cevaplar bağlama sözüyle çelişir. (Ünite: On the Phone)"
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Zeynep wants to keep her social media account safe. Which of the following is the best advice for her?",
+   "options": [
+    "Don’t share your password with anyone.",
+    "Use your birthday as your password.",
+    "Accept friend requests from strangers.",
+    "Write your home address in your profile."
+   ],
+   "explanation": "Hesabı güvende tutmak için şifre kimseyle paylaşılmamalıdır. Doğum tarihi tahmin edilmesi kolay bir şifredir; yabancıları eklemek ve adres paylaşmak güvenliği azaltır. (Ünite: The Internet)"
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Kerem loves extreme sports. He says rafting is ---- and full of excitement.\nWhich of the following best completes the sentence?",
+   "options": [
+    "thrilling",
+    "boring",
+    "dull",
+    "sleepy"
+   ],
+   "explanation": "“Full of excitement” (heyecan dolu) ifadesiyle uyumlu olan “thrilling” (heyecan verici) sözcüğüdür. Boring ve dull sıkıcı, sleepy uykulu demektir. (Ünite: Adventures)"
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Tourist: Excuse me, ----?\nGuide: It’s about ten minutes on foot. Go straight and turn left at the museum.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "how can I get to the castle",
+    "how much is the ticket",
+    "what time does it open",
+    "who built the castle"
+   ],
+   "explanation": "Rehber yol tarifi veriyor (yürüyerek on dakika, düz git, sola dön). Bu yüzden soru “Kaleye nasıl gidebilirim?” olmalıdır. (Ünite: Tourism)"
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "My mom asked me to do the dishes, but I hate ---- them by hand, so I usually load the dishwasher.\nWhich of the following best completes the sentence?",
+   "options": [
+    "washing",
+    "wash",
+    "washed",
+    "to washed"
+   ],
+   "explanation": "“Hate” fiilinden sonra fiil -ing almış hâliyle gelir: “hate washing”. “Wash” ve “washed” bu yapıda kullanılmaz; “to washed” yanlıştır. (Ünite: Chores)"
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Marie Curie was a scientist who won the Nobel Prize twice. She ---- radioactivity together with her husband, Pierre Curie.\nWhich of the following best completes the sentence?",
+   "options": [
+    "studied",
+    "studies",
+    "is studying",
+    "will study"
+   ],
+   "explanation": "Marie Curie geçmişte yaşamış bir bilim insanıdır ve metin geçmiş zamanla anlatılıyor (was, won). Bu yüzden fiil de geçmiş zamanda olmalıdır: “studied”. (Ünite: Science)"
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Earthquakes cannot be predicted, but people can be prepared for them. Which of the following is a good way to prepare for an earthquake?",
+   "options": [
+    "Fix heavy furniture to the walls.",
+    "Stand next to the windows during the shaking.",
+    "Use the elevator to leave the building.",
+    "Put heavy objects on high shelves."
+   ],
+   "explanation": "Ağır eşyaları duvara sabitlemek deprem sırasında devrilmelerini önler. Pencere kenarında durmak, asansör kullanmak ve ağır eşyaları yüksek raflara koymak tehlikelidir. (Ünite: Natural Forces)"
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Ali: Can you come to the cinema with us tonight?\nBora: ----. Which film are we going to watch?\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Sounds great",
+    "Sorry, I’m busy",
+    "No, thanks",
+    "I’m afraid I can’t"
+   ],
+   "explanation": "Bora hangi filmi izleyeceklerini soruyor; yani daveti kabul ediyor. “Sounds great” (Harika olur) kabul bildirir; diğer üçü daveti reddeder."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "A true friend ----. He or she always keeps your secrets and supports you when you are sad.\nWhich of the following best completes the sentence?",
+   "options": [
+    "is reliable",
+    "is a backstabber",
+    "tells lies",
+    "makes fun of you"
+   ],
+   "explanation": "Sır tutan ve üzgünken destek olan bir arkadaş güvenilirdir (reliable). “Backstabber” arkadan vuran, “tells lies” yalan söyler, “makes fun of you” seninle dalga geçer demektir."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Cansu: I’m sorry, I forgot your birthday.\nMelis: ----. You can come to my party on Sunday.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Never mind",
+    "How dare you",
+    "Congratulations",
+    "Thank you very much"
+   ],
+   "explanation": "Melis özrü kabul ediyor ve Cansu’yu partiye çağırıyor. “Never mind” (Önemli değil) özre verilen bir cevaptır. Diğerleri kızgınlık, tebrik ve teşekkür bildirir."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Emre: I’m having a pizza party at my house on Friday evening. Would you like to join us?\nKaan: I’d love to, but ----.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "I have to look after my little sister that evening",
+    "I really like pizza",
+    "Friday is my favourite day",
+    "I can come at seven o’clock"
+   ],
+   "explanation": "“I’d love to, but …” kibar bir ret kalıbıdır; ardından gelemeyeceğinin nedeni söylenir: o akşam kız kardeşine bakması gerekiyor. Diğerleri bir neden bildirmez, hatta gelebileceğini gösterir."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Doruk: My best friend is Arda. We have known each other since kindergarten. He is very generous; he always shares his things with me. He is also funny, so I never get bored with him.\nAccording to Doruk, which of the following is NOT true about Arda?",
+   "options": [
+    "He is selfish.",
+    "He is a humorous person.",
+    "He is an old friend of Doruk.",
+    "He shares his things."
+   ],
+   "explanation": "Doruk, Arda’nın cömert (generous) olduğunu ve eşyalarını paylaştığını söylüyor. Bu yüzden “bencil” (selfish) demek metne aykırıdır. Komik olduğu, eski bir arkadaş olduğu ve paylaştığı metinde vardır."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Ece invites her classmates to a picnic. Which of the following is an invitation?",
+   "options": [
+    "Why don’t you join us at the picnic on Sunday?",
+    "I couldn’t go to the picnic last Sunday.",
+    "Picnics are fun because we eat outside.",
+    "Thank you for inviting me to the picnic."
+   ],
+   "explanation": "“Why don’t you join us …?” (Neden bize katılmıyorsun?) bir davet kalıbıdır. Diğerleri geçmişte gidemediğini söyler, piknik hakkında görüş bildirir ya da bir davete teşekkür eder."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Zehra: Thanks for the invitation, but I can’t come to your graduation party. My grandparents are visiting us this weekend.\nWhich of the following is TRUE about Zehra?",
+   "options": [
+    "She refuses the invitation and gives a reason.",
+    "She accepts the invitation happily.",
+    "She invites her friend to a party.",
+    "She apologizes for being late."
+   ],
+   "explanation": "Zehra davet için teşekkür ediyor ama gelemeyeceğini (can’t come) söylüyor ve nedenini açıklıyor: büyükanne ve büyükbabası gelecek. Yani daveti reddediyor ve bir neden veriyor."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Survey: What is the most important thing in a friend?\n• Honest: 12 students\n• Funny: 5 students\n• Supportive: 9 students\n• Rich: 1 student\nWhich of the following is CORRECT according to the survey?",
+   "options": [
+    "Most students think a good friend should be honest.",
+    "Funny is the least popular answer.",
+    "More students chose “funny” than “supportive”.",
+    "Nobody thinks money is important in a friend."
+   ],
+   "explanation": "En çok oyu “honest” (12) almıştır. En az oyu “rich” (1) almıştır; “funny” en az değildir. “Supportive” (9), “funny”den (5) fazladır. Bir öğrenci “rich” seçtiği için “kimse paranın önemli olduğunu düşünmüyor” yanlıştır."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Mina: Do you want to come over and study for the English exam?\nSeda: I’d love to. ----?\nMina: How about four o’clock?\nWhich of the following best completes the dialogue?",
+   "options": [
+    "What time shall I come",
+    "Where do you live",
+    "Why are you studying",
+    "Who is your English teacher"
+   ],
+   "explanation": "Mina’nın cevabı bir saat öneriyor (How about four o’clock?). Bu yüzden Seda saati sormuş olmalı: “What time shall I come?”. Diğer sorular yer, neden ve kişi sorar."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Selin: “I’m keen on music. I go to my guitar course twice a week, but I can’t stand playing computer games. They are boring for me.”\nWhich of the following is TRUE about Selin?",
+   "options": [
+    "She doesn’t like computer games.",
+    "She plays the guitar every day.",
+    "She is fond of computer games.",
+    "She never goes to a music course."
+   ],
+   "explanation": "“Can’t stand” dayanamamak, hiç sevmemek demektir; Selin bilgisayar oyunlarını sevmiyor. Gitar kursuna haftada iki kez gidiyor, her gün değil."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "I usually get up at seven o’clock on weekdays, but on Sundays I ---- until ten because I don’t have school.\nWhich of the following best completes the sentence?",
+   "options": [
+    "sleep",
+    "go to bed",
+    "have breakfast",
+    "catch the bus"
+   ],
+   "explanation": "Pazar günü okul olmadığı için saat ona kadar “uyuyor” (sleep until ten). Yatmak, kahvaltı etmek ve otobüse yetişmek “until ten” ile anlamlı bir neden-sonuç oluşturmaz."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Kerem: What do you do in your free time?\nNil: ----\nWhich of the following best completes the dialogue?",
+   "options": [
+    "I usually hang out with my friends.",
+    "I’m fourteen years old.",
+    "I live in Bursa.",
+    "I’m in the eighth grade."
+   ],
+   "explanation": "“Boş zamanında ne yaparsın?” sorusuna bir etkinlikle cevap verilir: “Genellikle arkadaşlarımla takılırım.” Diğerleri yaş, yer ve sınıf bilgisidir."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Burak prefers watching football matches on TV to playing football. He says playing is too tiring for him.\nWhich of the following is TRUE about Burak?",
+   "options": [
+    "He likes watching football more than playing it.",
+    "He likes playing football more than watching it.",
+    "He doesn’t like football at all.",
+    "He plays football every weekend."
+   ],
+   "explanation": "“Prefer A to B”, A’yı B’ye tercih etmek demektir. Burak maç izlemeyi oynamaya tercih ediyor; futbolu seviyor ama oynamayı yorucu buluyor."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Daily routine of Ayda:\n07:00 get up\n07:30 have breakfast\n08:00 go to school\n16:30 do homework\n19:00 have dinner\n21:30 go to bed\nWhich of the following is CORRECT according to the routine?",
+   "options": [
+    "She does her homework before dinner.",
+    "She goes to school before breakfast.",
+    "She goes to bed at half past nine in the morning.",
+    "She has dinner after she goes to bed."
+   ],
+   "explanation": "Ödev 16.30’da, akşam yemeği 19.00’da; yani ödevini yemekten önce yapıyor. Okula kahvaltıdan sonra gidiyor, 21.30 sabah değil akşamdır, yemek de yatmadan önce yeniyor."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Teenagers like different things. Some of them adore going to concerts, but Mert detests crowded places, so he ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "never goes to concerts",
+    "goes to concerts every weekend",
+    "loves noisy concerts",
+    "always buys concert tickets"
+   ],
+   "explanation": "“Detest” nefret etmek demektir. Mert kalabalık yerlerden nefret ettiği için konserlere hiç gitmez. Diğer seçenekler konserleri sevdiğini gösterir; “so” ile kurulan sonuçla çelişir."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Lara: I spend most of my weekends at the library. I adore reading novels, especially detective stories. My brother, Can, is different. He thinks reading is boring and prefers doing sports outdoors.\nWhich of the following can we understand from the text?",
+   "options": [
+    "Lara and Can have different interests.",
+    "Can is keen on detective stories.",
+    "Lara enjoys outdoor sports more than reading.",
+    "They both go to the library at weekends."
+   ],
+   "explanation": "Metin Lara’nın okumayı, Can’ın ise açık havada spor yapmayı sevdiğini söylüyor; ilgi alanları farklıdır. Can okumayı sıkıcı buluyor; Lara’nın spor sevdiği ve ikisinin birlikte kütüphaneye gittiği metinde yok."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Survey: Activities of 8/B students at weekends\n• Playing video games: 14\n• Meeting friends: 10\n• Reading books: 6\n• Doing sports: 10\nWhich of the following is NOT correct according to the survey?",
+   "options": [
+    "Reading books is the most popular activity.",
+    "Meeting friends and doing sports are equally popular.",
+    "Playing video games is more popular than reading books.",
+    "Fewer students read books than do sports."
+   ],
+   "explanation": "Kitap okumak en az tercih edilen etkinliktir (6); en popüler olan video oyunudur (14). Arkadaşlarla buluşmak ve spor eşittir (10), video oyunu okumaktan fazladır, okuyanlar spor yapanlardan azdır."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Defne: Do you like rap music?\nOnur: ----. I find it too loud. I prefer classical music.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Not really",
+    "Yes, I adore it",
+    "Of course, it’s my favourite",
+    "I’m crazy about it"
+   ],
+   "explanation": "Onur rap müziği fazla gürültülü bulduğunu ve klasik müziği tercih ettiğini söylüyor; yani sevmiyor. “Not really” (Pek değil) uygun cevaptır; diğerleri sevdiğini gösterir."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "You need a knife to ---- the onions into small pieces.\nWhich of the following best completes the sentence?",
+   "options": [
+    "chop",
+    "boil",
+    "pour",
+    "bake"
+   ],
+   "explanation": "Soğanı küçük parçalara bıçakla doğrarız (chop). “Boil” kaynatmak, “pour” dökmek, “bake” fırında pişirmek demektir; bunlar bıçakla yapılmaz."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Grandma’s lemonade: Squeeze six lemons. Add sugar and cold water. Mix them well and serve with ice.\nWhich of the following is NOT an ingredient of the lemonade?",
+   "options": [
+    "Milk",
+    "Lemons",
+    "Sugar",
+    "Water"
+   ],
+   "explanation": "Tarifte limon, şeker, su ve buz var; süt (milk) yok. Bu yüzden limonatanın malzemesi olmayan süttür."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Chef: ----?\nWaiter: It’s a traditional Turkish dish made with rice, meat and vine leaves.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "What is sarma",
+    "How much is sarma",
+    "Who cooks sarma",
+    "When do we eat sarma"
+   ],
+   "explanation": "Garson yemeğin ne olduğunu ve neyle yapıldığını anlatıyor. Bu yüzden soru “Sarma nedir?” olmalıdır. Fiyat, kişi ve zaman soruları bu cevaba uymaz."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "How to make pancakes:\n1. Mix the flour, eggs and milk in a bowl.\n2. ----\n3. Pour some of the mix into the pan.\n4. Cook each side for a minute.\nWhich of the following best completes step 2?",
+   "options": [
+    "Heat some oil in a pan.",
+    "Serve them with honey.",
+    "Wash the bowl and put it away.",
+    "Eat them while they are hot."
+   ],
+   "explanation": "Karışım tavaya dökülmeden önce tavada yağ ısıtılmalıdır. Servis etmek ve yemek son adımlardır; kabı yıkamak bu aşamada yapılmaz çünkü karışım hâlâ kabın içinde."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Making menemen: First, chop the peppers and tomatoes. Then, fry the peppers in some olive oil. Next, add the tomatoes and cook for five minutes. Finally, break the eggs into the pan and stir.\nWhat do we do just after we fry the peppers?",
+   "options": [
+    "We add the tomatoes.",
+    "We chop the tomatoes.",
+    "We break the eggs.",
+    "We stir the eggs."
+   ],
+   "explanation": "Sıralama sözcükleri adımları gösterir: biberler kızartıldıktan hemen sonra (next) domatesler eklenir. Doğramak daha önce, yumurtayı kırıp karıştırmak en sonda (finally) yapılır."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Put the cake into the oven and ---- it for forty minutes at 180 °C.\nWhich of the following best completes the instruction?",
+   "options": [
+    "bake",
+    "grate",
+    "peel",
+    "slice"
+   ],
+   "explanation": "Kek fırında pişirilir: “bake”. “Grate” rendelemek, “peel” soymak, “slice” dilimlemek demektir; fırında 40 dakika yapılan iş değildir."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Elif: I’m making a salad. First, I wash the lettuce and tomatoes. After that, I slice the tomatoes. Then, I put everything in a bowl. Finally, I add olive oil, lemon juice and some salt.\nWhich of the following is the correct order?",
+   "options": [
+    "wash – slice – put in a bowl – add oil and lemon",
+    "slice – wash – add oil and lemon – put in a bowl",
+    "put in a bowl – wash – slice – add oil and lemon",
+    "wash – add oil and lemon – slice – put in a bowl"
+   ],
+   "explanation": "Elif önce yıkıyor (first), sonra dilimliyor (after that), sonra kaseye koyuyor (then) ve en son yağ, limon ve tuz ekliyor (finally). Doğru sıralama budur."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Recipe card – Mercimek çorbası (for 4 people)\nIngredients: 1 cup of red lentils, 1 onion, 1 carrot, 6 cups of water, salt\nTime: 35 minutes\nWhich of the following CANNOT be answered using the recipe card?",
+   "options": [
+    "How many calories does the soup have?",
+    "How long does it take to make the soup?",
+    "How many people is the soup for?",
+    "How much water do we need?"
+   ],
+   "explanation": "Kartta süre (35 dakika), kişi sayısı (4) ve su miktarı (6 bardak) yazıyor. Kalori bilgisi kartta yok; bu yüzden bu soru kartla cevaplanamaz."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Mom: The water is boiling. What should I do next?\nDeniz: ----, and cook it for ten minutes. Don’t forget to stir it.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Put the pasta into the water",
+    "Wash the plates",
+    "Turn off the oven",
+    "Set the table for dinner"
+   ],
+   "explanation": "Deniz “ve on dakika pişir, karıştırmayı unutma” diyor. Kaynayan suya eklenip on dakika pişirilen ve karıştırılan şey makarnadır. Diğer seçeneklerdeki işler pişirilmez."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Receptionist: Good afternoon, City Library. ----?\nAyşe: Hello, I’d like to learn your opening hours.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "How can I help you",
+    "Who are you",
+    "Where are you",
+    "How old are you"
+   ],
+   "explanation": "Telefonu açan görevli yardım teklif eder: “How can I help you?” (Nasıl yardımcı olabilirim?). Ayşe de isteğini söylüyor. Diğer sorular telefonu açarken kullanılmaz."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Hande is calling Ozan, but he can’t answer because he is in a meeting. Hande can ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "leave a message",
+    "hang up the meeting",
+    "answer the phone",
+    "pick up the meeting"
+   ],
+   "explanation": "Aradığı kişi cevap veremiyorsa mesaj bırakabilir (leave a message). “Hang up” telefonu kapatmaktır; “answer the phone” telefona cevap vermek, Hande arayan kişi olduğu için uymaz."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Kerem’s phone rings and he answers it. The caller asks, “Is that Kerem?”\nWhat should Kerem say?",
+   "options": [
+    "Yes, speaking.",
+    "No, he is out.",
+    "Sorry, wrong number.",
+    "Please hang up."
+   ],
+   "explanation": "Arayan kişi Kerem’i soruyor ve telefona Kerem’in kendisi bakıyor. “Yes, speaking.” (Evet, benim) doğru cevaptır. “No, he is out.” ve “Sorry, wrong number.” Kerem’in kendisi için söylenmez; “Please hang up.” kabadır."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Can: Hi, Ela! What are you going to do this weekend?\nEla: ----. Do you want to come with me?\nWhich of the following best completes the dialogue?",
+   "options": [
+    "I’m going to visit the science museum on Saturday",
+    "I visited the museum last weekend",
+    "I don’t like weekends",
+    "I was at home all day"
+   ],
+   "explanation": "Can hafta sonu planını soruyor (be going to). Ela gelecekteki planını söylemeli ve Can’ı çağırmalı: “Cumartesi bilim müzesine gideceğim.” Diğerleri geçmişten söz eder ya da çağrıya uymaz."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Operator: I’m sorry, the line is busy at the moment.\nCaller: ----. I’ll call back later.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "OK, no problem",
+    "Hold the line, please",
+    "Yes, speaking",
+    "Can I take a message"
+   ],
+   "explanation": "Hat meşgul; arayan kişi daha sonra tekrar arayacağını söylüyor. “OK, no problem” (Tamam, sorun değil) uygun cevaptır. Diğerleri telefona cevap veren kişinin sözleridir."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Message note:\nTo: Mrs. Yılmaz\nFrom: Bora (Doctor Aksoy’s office)\nMessage: Your appointment is changed to Monday at 10:30. Please call back.\nWhich of the following is TRUE according to the note?",
+   "options": [
+    "Mrs. Yılmaz should call Doctor Aksoy’s office.",
+    "Bora is the doctor.",
+    "The appointment is on Tuesday.",
+    "Mrs. Yılmaz left the message."
+   ],
+   "explanation": "Notta “Please call back” yazıyor; Bayan Yılmaz doktorun muayenehanesini geri aramalı. Bora muayenehaneden arayan kişidir, randevu pazartesi, mesajı bırakan da Bora’dır."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Secretary: Good morning, Star School. How can I help you?\nMr. Kılıç: Hello. I’d like to talk to the principal.\nSecretary: I’m afraid she is in a meeting now. ----?\nMr. Kılıç: Yes, please. Tell her that Mr. Kılıç called.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Would you like to leave a message",
+    "Can you call the wrong number",
+    "Is this Star School",
+    "Are you the principal"
+   ],
+   "explanation": "Bay Kılıç “Evet, lütfen. Ona Bay Kılıç’ın aradığını söyleyin.” diyor; yani bir mesaj bırakıyor. Sekreter “Mesaj bırakmak ister misiniz?” diye sormuş olmalı."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Tuna: Hi, Mira. It’s Tuna. Are you free tomorrow?\nMira: Hi! Yes, I am. Why?\nTuna: There’s a new bookshop near the park. Let’s go there together.\nMira: Great idea! ----?\nTuna: At the park entrance at three.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Where and when shall we meet",
+    "How much are the books",
+    "Who opened the bookshop",
+    "Why do you like books"
+   ],
+   "explanation": "Tuna buluşma yerini ve saatini söylüyor (parkın girişinde, saat üçte). Bu yüzden Mira nerede ve ne zaman buluşacaklarını sormuş olmalı."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Which of the following is NOT polite language on the phone?",
+   "options": [
+    "Give me the manager now!",
+    "Could I speak to the manager, please?",
+    "Would you mind holding for a moment?",
+    "Thank you for calling."
+   ],
+   "explanation": "“Give me the manager now!” emir cümlesidir ve kaba bir ifadedir. “Could I …, please?”, “Would you mind …?” ve “Thank you for calling.” telefonda kullanılan kibar ifadelerdir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "To watch this video offline later, you should ---- it to your tablet.\nWhich of the following best completes the sentence?",
+   "options": [
+    "download",
+    "delete",
+    "log out",
+    "type"
+   ],
+   "explanation": "Videoyu internetsiz izlemek için cihaza indirmek (download) gerekir. Silmek (delete), oturumu kapatmak (log out) ve yazmak (type) bu amaca uymaz."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Hacer uses the internet for her homework. She searches for information about volcanoes on a ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "search engine",
+    "printer",
+    "keyboard",
+    "charger"
+   ],
+   "explanation": "İnternette bilgi aramak için arama motoru (search engine) kullanılır. Yazıcı, klavye ve şarj aleti bilgi aramak için kullanılan araçlar değildir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Umut: Have you got an account on any social media app?\nEda: No, I haven’t. ----, I think it wastes my time.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Because",
+    "Although",
+    "But",
+    "So"
+   ],
+   "explanation": "Eda sosyal medya kullanmamasının nedenini söylüyor: “Çünkü zamanımı boşa harcadığını düşünüyorum.” Neden bildiren bağlaç “because”dır."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Somebody keeps sending hurtful messages to Arda online, and he feels very upset. What is the best advice for Arda?",
+   "options": [
+    "Tell a parent or a teacher and block that person.",
+    "Send hurtful messages back.",
+    "Share your password with that person.",
+    "Keep it a secret from everyone."
+   ],
+   "explanation": "Siber zorbalığa uğrayan kişi bir yetişkine (ebeveyn ya da öğretmen) söylemeli ve o kişiyi engellemelidir. Karşılık vermek, şifre paylaşmak ve saklamak sorunu büyütür."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Internet use of Mert (hours per day):\n• Online games: 3\n• Homework research: 1\n• Video chat with cousins: 1\n• Social media: 2\nWhich of the following is CORRECT according to the chart?",
+   "options": [
+    "He spends most of his online time playing games.",
+    "He spends more time on homework than on social media.",
+    "He never chats with his cousins.",
+    "He uses social media for three hours a day."
+   ],
+   "explanation": "En çok vakti çevrim içi oyunlara (3 saat) harcıyor. Ödeve 1 saat, sosyal medyaya 2 saat ayırıyor; kuzenleriyle 1 saat konuşuyor ve sosyal medya 3 değil 2 saattir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Zeynep: Can you help me? I can’t ---- to my e-mail account.\nTarık: Maybe you typed the wrong password.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "log in",
+    "turn off",
+    "upload",
+    "print out"
+   ],
+   "explanation": "Yanlış şifre yazmak hesaba giriş yapmayı (log in) engeller. Kapatmak, yüklemek ve yazdırmak şifreyle ilgili bir sorun değildir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Online safety tips:\n1. Never share personal information like your address.\n2. Use strong passwords and change them often.\n3. Don’t click on links from strangers.\n4. Tell an adult if something online makes you uncomfortable.\nWhich of the following is NOT one of the tips above?",
+   "options": [
+    "Spend at least five hours a day online.",
+    "Keep your address private.",
+    "Change your passwords from time to time.",
+    "Avoid links sent by people you don’t know."
+   ],
+   "explanation": "Listede günde beş saat internette kalmakla ilgili bir öneri yoktur. Adresi paylaşmamak, şifreyi sık değiştirmek ve yabancıların bağlantılarına tıklamamak listede vardır."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Baran: I think the internet is very useful. I can take online courses, read e-books and talk to my friends abroad. However, some people spend too much time online and don’t do any physical activity.\nWhat is Baran’s opinion about the internet?",
+   "options": [
+    "It has many advantages, but it can also cause problems.",
+    "It is completely harmful for teenagers.",
+    "It is only useful for playing games.",
+    "People should never use it."
+   ],
+   "explanation": "Baran internetin faydalarını (çevrim içi kurslar, e-kitaplar, yurt dışındaki arkadaşlar) sayıyor, sonra “however” ile bir sorunu belirtiyor: fazla vakit geçirip hareketsiz kalmak. Yani hem faydası hem de sorunu var."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Nehir: Why don’t you use online banking?\nGrandpa: ----. I’m worried that someone may steal my information.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "I don’t think it’s safe",
+    "It’s really safe and easy",
+    "I use it every day",
+    "I love online banking"
+   ],
+   "explanation": "Dede bilgilerinin çalınmasından endişe ettiğini söylüyor; yani internet bankacılığını güvenli bulmuyor. “I don’t think it’s safe” bu nedene uygun tek cevaptır."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Skydiving is ---- than walking in the park. You jump out of a plane!\nWhich of the following best completes the sentence?",
+   "options": [
+    "more dangerous",
+    "safer",
+    "more boring",
+    "easier"
+   ],
+   "explanation": "Uçaktan atlamak parkta yürümekten daha tehlikelidir: “more dangerous than”. Daha güvenli, daha sıkıcı ya da daha kolay demek cümlenin anlamına uymaz."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Which of the following sports do people do on a river?",
+   "options": [
+    "Rafting",
+    "Skydiving",
+    "Hiking",
+    "Skateboarding"
+   ],
+   "explanation": "Rafting nehirde botla yapılan bir spordur. Serbest paraşüt havada, yürüyüş doğada, kaykay ise sokakta ya da parkta yapılır."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Aslı: Would you like to try bungee jumping?\nEfe: ----. I’m scared of heights.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "No way",
+    "Absolutely",
+    "Of course",
+    "Why not"
+   ],
+   "explanation": "Efe yükseklikten korktuğunu söylüyor; bu yüzden teklifi reddediyor: “No way” (Asla). Diğerleri isteyerek kabul etmeyi gösterir."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Ranking of activities by Toprak (1 = the most exciting):\n1. Scuba diving\n2. Camping\n3. Hiking\n4. Fishing\nWhich of the following is CORRECT according to Toprak?",
+   "options": [
+    "Fishing is the least exciting activity.",
+    "Hiking is more exciting than camping.",
+    "Camping is the most exciting activity.",
+    "Scuba diving is less exciting than fishing."
+   ],
+   "explanation": "Listede 1 en heyecan verici olduğuna göre son sıradaki balık tutmak en az heyecan vericidir. Yürüyüş kamptan, kamp tüplü dalıştan, balık tutmak da tüplü dalıştan sonra gelir."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Ufuk: I prefer canoeing to cycling because I love being on the water.\nWhich of the following is TRUE about Ufuk?",
+   "options": [
+    "He likes canoeing more than cycling.",
+    "He likes cycling more than canoeing.",
+    "He hates water sports.",
+    "He has never tried canoeing."
+   ],
+   "explanation": "“Prefer A to B” A’yı B’ye tercih etmek demektir; Ufuk kanoyu bisiklete tercih ediyor çünkü suda olmayı seviyor. Su sporlarından nefret etmiyor."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "You must wear a helmet and follow the instructor’s rules during rock climbing. Otherwise, it can be ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "risky",
+    "relaxing",
+    "cheap",
+    "boring"
+   ],
+   "explanation": "Kask takılmaz ve kurallara uyulmazsa kaya tırmanışı riskli (risky) olabilir. “Otherwise” (aksi hâlde) olumsuz bir sonuç gerektirir; rahatlatıcı, ucuz ve sıkıcı buna uymaz."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Ada: Last summer, I tried paragliding in Fethiye. Before the flight, I was really nervous. But when I was in the air, I felt free like a bird. It was the most amazing experience of my life.\nWhich of the following is NOT true according to the text?",
+   "options": [
+    "Ada didn’t enjoy paragliding at all.",
+    "Ada felt nervous before the flight.",
+    "Ada went paragliding in Fethiye.",
+    "Ada thinks it was a great experience."
+   ],
+   "explanation": "Ada havada kendini kuş gibi özgür hissettiğini ve bunun hayatının en harika deneyimi olduğunu söylüyor; yani çok keyif almış. Uçuştan önce gergin olduğu ve Fethiye’de yaptığı metinde vardır."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Survey: Which adventure would you like to try?\nBungee jumping – Ali ✔, Bade ✘, Cem ✔\nScuba diving – Ali ✘, Bade ✔, Cem ✔\nZip-lining – Ali ✔, Bade ✔, Cem ✔\nWhich of the following is CORRECT according to the survey?",
+   "options": [
+    "All of them would like to try zip-lining.",
+    "Bade would like to try bungee jumping.",
+    "Ali would like to try scuba diving.",
+    "Cem doesn’t want to try any of them."
+   ],
+   "explanation": "Zip-line satırında üç kişinin de işareti var. Bade bungee jumping’i, Ali tüplü dalışı istemiyor; Cem ise üçünü de denemek istiyor."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Coach: Have you ever tried canyoning?\nMelis: No, I haven’t. ----?\nCoach: You walk, swim and climb down a canyon. It’s really thrilling!\nWhich of the following best completes the dialogue?",
+   "options": [
+    "What is it like",
+    "Where is the canyon",
+    "When did you try it",
+    "How much does it cost"
+   ],
+   "explanation": "Koç canyoning’in nasıl bir şey olduğunu anlatıyor (yürüyorsun, yüzüyorsun, kanyondan iniyorsun). Bu yüzden Melis “Nasıl bir şey?” diye sormuş olmalı."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Officer: Can I see your ----, please?\nTourist: Here you are.\nOfficer: Welcome to Türkiye!\nWhich of the following best completes the dialogue?",
+   "options": [
+    "passport",
+    "souvenir",
+    "map",
+    "camera"
+   ],
+   "explanation": "Ülkeye girişte görevli pasaport ister. Hediyelik eşya, harita ya da kamera sınır kapısında istenen belgeler değildir."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Seda bought a small model of the Galata Tower to remember her trip to İstanbul. It is a ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "souvenir",
+    "ticket",
+    "suitcase",
+    "reservation"
+   ],
+   "explanation": "Bir geziyi hatırlamak için alınan küçük eşyaya hediyelik eşya (souvenir) denir. Bilet, bavul ve rezervasyon bu anlamı taşımaz."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Ali: Have you ever been to Cappadocia?\nKaya: ----. I went there with my family last year.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Yes, I have",
+    "No, I haven’t",
+    "No, never",
+    "I’d like to go there"
+   ],
+   "explanation": "Kaya geçen yıl ailesiyle oraya gittiğini söylüyor; yani daha önce bulunmuş. “Yes, I have” doğru cevaptır; diğerleri hiç gitmediğini gösterir."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Hotel Deniz: 2 km to the beach, swimming pool, free breakfast, 900 TL per night\nHotel Güneş: next to the beach, no pool, breakfast extra, 1,200 TL per night\nWhich of the following is CORRECT?",
+   "options": [
+    "Hotel Güneş is closer to the beach.",
+    "Hotel Deniz is more expensive.",
+    "Hotel Güneş has a swimming pool.",
+    "Breakfast is free at Hotel Güneş."
+   ],
+   "explanation": "Güneş Oteli plajın hemen yanında, Deniz Oteli 2 km uzakta; yani Güneş plaja daha yakın. Deniz daha ucuzdur, Güneş’in havuzu yoktur ve kahvaltısı ücretlidir."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Travel agent: Where would you like to stay?\nTourist: ----. I don’t want to spend too much money.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "In a cheap hostel",
+    "In a five-star hotel",
+    "In a luxury villa",
+    "In the most expensive room"
+   ],
+   "explanation": "Turist çok para harcamak istemediğini söylüyor; bu yüzden ucuz bir pansiyonda kalmayı tercih eder. Beş yıldızlı otel, lüks villa ve en pahalı oda bu nedenle çelişir."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Ephesus is an ancient city near İzmir. Every year, thousands of tourists visit it to see the Library of Celsus and the Great Theatre.\nWhy do tourists visit Ephesus?",
+   "options": [
+    "To see its historical sites",
+    "To go skiing",
+    "To swim in a lake",
+    "To go shopping in a mall"
+   ],
+   "explanation": "Metin Efes’in antik bir kent olduğunu ve turistlerin Celsus Kütüphanesi ile Büyük Tiyatro’yu görmeye geldiğini söylüyor; yani tarihî yerler için gelirler."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Leyla: I have visited many cities in Türkiye, but Mardin is my favourite. The old stone houses are amazing, and the local people are very friendly. However, it was very hot in August, so next time I will go there in spring.\nWhich of the following is TRUE about Leyla?",
+   "options": [
+    "She is planning to visit Mardin again.",
+    "She didn’t like the people in Mardin.",
+    "She went to Mardin in spring.",
+    "Mardin is the only city she has visited."
+   ],
+   "explanation": "Leyla “bir dahaki sefere ilkbaharda gideceğim” diyor; yani yeniden gitmeyi planlıyor. İnsanları cana yakın buldu, ağustosta gitti ve birçok şehir gezdi."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Tour programme – Day 2\n09:00 Breakfast at the hotel\n10:00 Boat trip around the islands\n13:00 Lunch at a fish restaurant\n15:00 Free time on the beach\n19:00 Dinner\nWhich of the following is NOT correct according to the programme?",
+   "options": [
+    "The tourists will visit a museum in the afternoon.",
+    "They will have lunch at one o’clock.",
+    "They will take a boat trip in the morning.",
+    "They will have free time after lunch."
+   ],
+   "explanation": "Programda müze ziyareti yok; öğleden sonra plajda serbest zaman var. Öğle yemeği 13.00’te, tekne turu sabah 10.00’da ve serbest zaman öğle yemeğinden sonradır."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Tourist: Excuse me, ----?\nLocal: You can try Kebapçı Hasan. It’s cheap and the food is delicious.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "can you recommend a good restaurant",
+    "where is the museum",
+    "what time is it",
+    "how far is the airport"
+   ],
+   "explanation": "Yerel kişi bir restoran öneriyor (ucuz ve yemekleri lezzetli). Bu yüzden turist iyi bir restoran önerisi istemiş olmalı."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "After dinner, Yusuf always ---- the table and puts the plates in the dishwasher.\nWhich of the following best completes the sentence?",
+   "options": [
+    "clears",
+    "feeds",
+    "irons",
+    "waters"
+   ],
+   "explanation": "Yemekten sonra masa toplanır: “clear the table”. Besliyor (feeds), ütülüyor (irons) ve suluyor (waters) masa için kullanılmaz."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Which of the following is a chore we do with a vacuum cleaner?",
+   "options": [
+    "Cleaning the carpets",
+    "Washing the dishes",
+    "Ironing the clothes",
+    "Cooking the dinner"
+   ],
+   "explanation": "Elektrik süpürgesi (vacuum cleaner) halıları temizlemek için kullanılır. Bulaşık yıkamak, ütü yapmak ve yemek pişirmek için başka araçlar gerekir."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Mom: Can you take out the rubbish, please?\nDila: ----. I’ll do it now.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "Sure",
+    "No, I can’t",
+    "I hate it",
+    "Never"
+   ],
+   "explanation": "Dila “Şimdi yapacağım” diyor; yani isteği kabul ediyor. “Sure” (Tabii) uygun cevaptır; diğerleri reddeder."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "In our family, everybody has a responsibility. I ---- make my bed every morning. It’s my duty.\nWhich of the following best completes the sentence?",
+   "options": [
+    "have to",
+    "don’t have to",
+    "never",
+    "can’t"
+   ],
+   "explanation": "“It’s my duty” (Bu benim görevim) sorumluluk bildirir; bu yüzden “have to” (zorundayım) kullanılır. “Don’t have to” zorunda olmamak, “never” asla, “can’t” yapamamak demektir."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Taner: I don’t mind doing the shopping, but I really hate ironing. It’s so boring.\nWhich of the following is TRUE about Taner?",
+   "options": [
+    "He dislikes ironing.",
+    "He loves ironing.",
+    "He hates doing the shopping.",
+    "He never does any chores."
+   ],
+   "explanation": "“Don’t mind” sorun etmemek, “hate” nefret etmek demektir. Taner alışverişi sorun etmiyor ama ütü yapmaktan nefret ediyor."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Ms. Aydın: Children, you ---- wash the dishes today. We have a new dishwasher!\nWhich of the following best completes the sentence?",
+   "options": [
+    "don’t have to",
+    "must",
+    "have to",
+    "should"
+   ],
+   "explanation": "Yeni bulaşık makinesi olduğu için çocukların bulaşık yıkaması gerekmiyor: “don’t have to” (zorunda değilsiniz). “Must”, “have to” ve “should” yıkamaları gerektiğini söyler."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Chore chart:\n• Ali: take out the rubbish (every day)\n• Ela: do the laundry (on Saturdays)\n• Can: water the plants (twice a week)\n• Ela: set the table (every day)\nWhich of the following is CORRECT according to the chart?",
+   "options": [
+    "Ela is responsible for two chores.",
+    "Can waters the plants every day.",
+    "Ali does the laundry on Saturdays.",
+    "Nobody sets the table."
+   ],
+   "explanation": "Tabloda Ela’nın iki görevi var: çamaşır yıkamak ve sofrayı kurmak. Can bitkileri haftada iki kez suluyor, çamaşırı Ali değil Ela yıkıyor, sofrayı her gün Ela kuruyor."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Berk: My parents both work, so we share the housework. My sister does the cooking on weekdays, and I tidy the living room. At weekends, my dad cooks and my mom does the shopping.\nWhich of the following is NOT true according to the text?",
+   "options": [
+    "Berk’s mom cooks at weekends.",
+    "Berk’s sister cooks on weekdays.",
+    "Berk tidies the living room.",
+    "The family members share the housework."
+   ],
+   "explanation": "Metne göre hafta sonu yemeği baba yapıyor, anne alışverişe gidiyor. Kız kardeşin hafta içi yemek yapması, Berk’in salonu toplaması ve ev işlerini paylaşmaları metinde vardır."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Dad: Your room is really messy. ----\nOrhan: OK, Dad. I’ll put my clothes in the wardrobe right now.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "You should tidy it up.",
+    "You should go out and play.",
+    "You don’t have to clean it.",
+    "You must buy new clothes."
+   ],
+   "explanation": "Orhan kıyafetlerini dolaba yerleştireceğini söylüyor; yani babası odasını toplamasını istemiş: “You should tidy it up.” Diğerleri dağınık odayla ilgili bir istek değildir."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Alexander Graham Bell ---- the telephone in 1876.\nWhich of the following best completes the sentence?",
+   "options": [
+    "invented",
+    "invents",
+    "is inventing",
+    "will invent"
+   ],
+   "explanation": "1876 geçmiş bir tarihtir; bu yüzden fiil geçmiş zamanda olmalıdır: “invented”. Diğerleri geniş, şimdiki ve gelecek zamandır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Scientists do ---- in a laboratory to test their ideas.\nWhich of the following best completes the sentence?",
+   "options": [
+    "experiments",
+    "souvenirs",
+    "chores",
+    "recipes"
+   ],
+   "explanation": "Bilim insanları fikirlerini laboratuvarda deney (experiments) yaparak test ederler. Hediyelik eşya, ev işleri ve tarifler laboratuvarla ilgili değildir."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Student: What is a microscope used for?\nTeacher: ----.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "It is used to see very small things",
+    "It is used to call people",
+    "It is used to cook food",
+    "It is used to measure the temperature"
+   ],
+   "explanation": "Mikroskop çok küçük şeyleri görmek için kullanılır. Telefon etmek, yemek pişirmek ve sıcaklık ölçmek başka araçlarla yapılır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Penicillin ---- by Alexander Fleming in 1928. It has saved millions of lives since then.\nWhich of the following best completes the sentence?",
+   "options": [
+    "was discovered",
+    "discovers",
+    "is discovering",
+    "discover"
+   ],
+   "explanation": "Cümlede keşfi yapan kişi “by Alexander Fleming” ile verilmiştir; bu yüzden edilgen ve geçmiş zaman gerekir: “was discovered”. Diğerleri etken ve yanlış zamandadır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Cahit Arf was a famous Turkish mathematician. He was born in 1910 in Selanik. His face is on the 10 Turkish lira banknote, and the “Arf invariant” is named after him.\nWhich of the following is NOT mentioned in the text?",
+   "options": [
+    "The name of his school",
+    "His job",
+    "His birthplace",
+    "The banknote with his picture"
+   ],
+   "explanation": "Metinde mesleği (matematikçi), doğum yeri (Selanik) ve resminin olduğu banknot (10 TL) var; okuduğu okulun adı yok."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Reporter: How did you become a scientist?\nDr. Elif: ----. I always asked questions about nature.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "I was very curious as a child",
+    "I don’t like science",
+    "I will become a teacher",
+    "I work in a hospital now"
+   ],
+   "explanation": "Dr. Elif çocukken doğa hakkında hep sorular sorduğunu söylüyor; yani çok meraklıydı. Bilimi sevmemek, öğretmen olacağını söylemek ve şu anki işi bu açıklamaya uymaz."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Experiment steps:\n1. Fill a glass with water.\n2. Put an egg into the water. → The egg sinks.\n3. Add a lot of salt and mix.\n4. Put the egg into the salty water. → The egg floats.\nWhat can we understand from the experiment?",
+   "options": [
+    "An egg floats in very salty water.",
+    "An egg always floats in water.",
+    "Salt makes the egg heavier.",
+    "An egg sinks in salty water."
+   ],
+   "explanation": "Yumurta normal suda batıyor, çok tuzlu suda yüzüyor. Yani yumurta çok tuzlu suda yüzer. Her zaman yüzmez, tuzlu suda batmaz; tuz yumurtayı ağırlaştırmaz, suyu yoğunlaştırır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Inventions timeline:\n1879 – the light bulb\n1903 – the aeroplane\n1928 – penicillin\n1969 – the first person on the Moon\nWhich of the following is CORRECT according to the timeline?",
+   "options": [
+    "The light bulb was invented before the aeroplane.",
+    "Penicillin was discovered before the light bulb.",
+    "The aeroplane was invented in 1928.",
+    "People went to the Moon before 1903."
+   ],
+   "explanation": "Ampul 1879’da, uçak 1903’te; yani ampul uçaktan önce icat edildi. Penisilin ampulden sonra (1928), uçak 1903’te ve Ay’a gidiş 1969’da gerçekleşti."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Aziz Sancar is a Turkish scientist. He won the Nobel Prize in Chemistry in 2015 for his studies on how cells repair damaged DNA. Today he works at a university in the USA.\nWhich of the following is TRUE about Aziz Sancar?",
+   "options": [
+    "He studied how cells repair DNA.",
+    "He won the Nobel Prize in Physics.",
+    "He works at a university in Türkiye.",
+    "He won the Nobel Prize in 1915."
+   ],
+   "explanation": "Metne göre hücrelerin hasarlı DNA’yı nasıl onardığı üzerine çalıştı. Ödülü fizikte değil kimyada, 1915’te değil 2015’te aldı ve şu an ABD’deki bir üniversitede çalışıyor."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "A ---- is a very big sea wave. It often happens after an earthquake under the sea.\nWhich of the following best completes the sentence?",
+   "options": [
+    "tsunami",
+    "drought",
+    "avalanche",
+    "forest fire"
+   ],
+   "explanation": "Deniz altındaki depremden sonra oluşan dev dalgaya tsunami denir. Kuraklık (drought), çığ (avalanche) ve orman yangını (forest fire) dalga değildir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "There was no rain in the region for months, so the farmers lost their crops. This natural disaster is called a ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "drought",
+    "flood",
+    "tsunami",
+    "landslide"
+   ],
+   "explanation": "Aylarca yağmur yağmaması kuraklıktır (drought). Sel (flood) çok yağmurdan olur; tsunami ve heyelan (landslide) yağmursuzlukla oluşmaz."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Kaan: What will the weather be like tomorrow?\nAnchor: ----. Don’t forget your umbrella!\nWhich of the following best completes the dialogue?",
+   "options": [
+    "It will rain heavily",
+    "It will be sunny and dry",
+    "It was very windy",
+    "It is snowing now"
+   ],
+   "explanation": "Spiker şemsiyeyi unutmamayı söylüyor; demek ki yarın yağmur yağacak. Cevap gelecek zamanda olmalı: “It will rain heavily.” Güneşli hava şemsiyeyle çelişir, diğer ikisi de yarını anlatmaz."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "If people cut down too many trees, ----.\nWhich of the following best completes the sentence?",
+   "options": [
+    "there will be more floods and landslides",
+    "the air will become cleaner",
+    "animals will have more homes",
+    "the soil will be stronger"
+   ],
+   "explanation": "Ağaçlar toprağı tutar; çok ağaç kesilirse sel ve heyelan artar. Havanın temizlenmesi, hayvanların yuva bulması ve toprağın güçlenmesi ağaç kesmenin sonucu olamaz."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "What to do during a flood:\n• Move to higher ground.\n• Stay away from rivers.\n• Don’t walk or drive through flood water.\nWhich of the following is the correct thing to do during a flood?",
+   "options": [
+    "Go to a higher place.",
+    "Go fishing in the river.",
+    "Drive through the water quickly.",
+    "Stay in the basement."
+   ],
+   "explanation": "Listede yüksek bir yere çıkmak öneriliyor. Nehre yaklaşmak, su içinden araba sürmek ve bodrumda kalmak tehlikelidir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Reporter: What do you think about global warming?\nScientist: ----. The ice at the poles will melt and sea levels will rise.\nWhich of the following best completes the dialogue?",
+   "options": [
+    "It is a big danger for our planet",
+    "It isn’t a serious problem",
+    "It will make the ice stronger",
+    "It only affects the Moon"
+   ],
+   "explanation": "Bilim insanı kutuplardaki buzların eriyeceğini ve deniz seviyesinin yükseleceğini söylüyor; bu, küresel ısınmanın gezegen için büyük bir tehlike olduğunu gösterir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Avalanche safety: Avalanches usually happen on steep mountains after heavy snow. Skiers should check the weather report before they go, and they should never ski alone. They should also carry a special device that helps rescuers find them.\nWhich of the following is NOT advice for skiers in the text?",
+   "options": [
+    "Ski only at night.",
+    "Check the weather report.",
+    "Don’t ski alone.",
+    "Carry a device that helps rescuers."
+   ],
+   "explanation": "Metinde hava raporuna bakmak, yalnız kaymamak ve kurtarma ekiplerine yardım eden bir cihaz taşımak öneriliyor. Sadece gece kaymak öneriler arasında yoktur."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Natural disasters in a country (last 10 years):\n• Floods: 25\n• Earthquakes: 8\n• Forest fires: 30\n• Avalanches: 4\nWhich of the following is CORRECT according to the chart?",
+   "options": [
+    "Forest fires happened more often than floods.",
+    "Earthquakes were the most common disaster.",
+    "There were more avalanches than earthquakes.",
+    "Floods happened less often than avalanches."
+   ],
+   "explanation": "Orman yangını 30, sel 25 kez olmuş; yangınlar selden daha sık. En sık olan deprem değil yangındır; çığ (4) depremden (8), sel de çığdan az değildir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Experts predict that the summers in Türkiye will be hotter in the future. As a result, there will be less water in the dams.\nWhich of the following can we understand from the text?",
+   "options": [
+    "We should save water.",
+    "Summers will be cooler.",
+    "There will be more water in the dams.",
+    "Experts don’t care about the future."
+   ],
+   "explanation": "Yazların daha sıcak olacağı ve barajlarda daha az su olacağı tahmin ediliyor; bu yüzden su tasarrufu yapmalıyız. Diğer seçenekler metindeki tahminlerle çelişir."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Hi Ela,\nI'm really sorry I couldn't come to the cinema yesterday. My bike had a flat tyre on the way. Can we meet this Saturday instead? You can choose the film this time!\nSevgi\n\nWhy did Sevgi write this message?",
+   "options": [
+    "To apologize and suggest another day",
+    "To invite Ela to a birthday party",
+    "To thank Ela for choosing a good film",
+    "To refuse Ela's invitation for Saturday"
+   ],
+   "explanation": "Sevgi “I'm really sorry” diyerek özür diliyor ve Cumartesi’yi kendisi öneriyor. Doğum günü ya da teşekkür yok; Cumartesi’yi reddetmiyor, tam tersine o günü teklif ediyor."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Mert: Would you like to join us for a picnic on Sunday?\nCan: ----. I have to visit my grandparents.\n\nWhich option completes the dialogue?",
+   "options": [
+    "I'd love to, but I can't",
+    "Sure, I'll be there",
+    "Yes, that sounds great",
+    "Of course, what time?"
+   ],
+   "explanation": "Can’in sonraki cümlesi (“büyükannemleri ziyaret etmem gerek”) daveti reddettiğini gösterir. Diğer seçenekler daveti kabul eder."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "A good friend always ---- your secrets.\n\nWhich word completes the sentence?",
+   "options": [
+    "keeps",
+    "breaks",
+    "tells",
+    "forgets"
+   ],
+   "explanation": "“Keep a secret” sır saklamak demektir; iyi bir arkadaş sırlarını saklar. “Tell” anlatmak, “break” bozmak anlamındadır."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Which sentence describes a friend who is \"reliable\"?",
+   "options": [
+    "You can always count on her when you need help.",
+    "She always talks about herself.",
+    "She often forgets our plans.",
+    "She is very good at sports."
+   ],
+   "explanation": "“Reliable” güvenilir demektir: “ihtiyacın olduğunda her zaman ona güvenebilirsin.” Planları unutan biri güvenilir sayılmaz."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Zeynep: I'm having a party on Friday. Can you come?\nDeniz: ----\nZeynep: Great! See you there.\n\nWhich option completes the dialogue?",
+   "options": [
+    "Sure, why not? I'd love to come.",
+    "Sorry, I have other plans.",
+    "No, I don't like parties.",
+    "I'm afraid I can't."
+   ],
+   "explanation": "Zeynep’in “Great! See you there.” cevabı Deniz’in daveti kabul ettiğini gösterir. Diğer seçenekler reddetme cümleleridir."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Ahmet and Kerem are best friends. They both enjoy playing chess, and they go to the same school. But Ahmet is talkative, while Kerem is quiet.\n\nWhich is TRUE according to the text?",
+   "options": [
+    "They have different personalities but similar hobbies.",
+    "They go to different schools.",
+    "Kerem talks more than Ahmet.",
+    "They don't have any common interests."
+   ],
+   "explanation": "Metinde ikisinin de satranç sevdiği (benzer hobi) ama birinin konuşkan, diğerinin sessiz olduğu (farklı kişilik) söylenir."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Which of these is a way to ACCEPT an invitation?",
+   "options": [
+    "That would be great. Thanks for asking.",
+    "I wish I could, but I'm busy.",
+    "Sorry, maybe next time.",
+    "I'm afraid I have homework."
+   ],
+   "explanation": "“Harika olur, sorduğun için teşekkürler.” daveti kabul eder. Diğerleri kibarca reddetme kalıplarıdır."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Selin's message: \"Thanks for helping me with my science project, Arda. Without you, I couldn't have finished it on time. You're a true friend!\"\n\nWhat does Selin mean?",
+   "options": [
+    "Arda's help was necessary for her to finish the project.",
+    "She finished the project without any help.",
+    "Arda didn't help her at all.",
+    "She wants Arda to do her next project."
+   ],
+   "explanation": "“Without you, I couldn't have finished it” “Sen olmasan bitiremezdim” demektir; Arda’nın yardımı gerekliydi."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Survey: What do students expect from a friend?\nHonesty: 45%  Being fun: 30%  Sharing hobbies: 15%  Being popular: 10%\n\nWhich is TRUE according to the survey?",
+   "options": [
+    "Most students think honesty is more important than being popular.",
+    "Being popular is the most important quality.",
+    "Sharing hobbies is more important than being fun.",
+    "Nobody cares about being fun."
+   ],
+   "explanation": "Dürüstlük %45 ile en yüksek, popüler olmak %10 ile en düşüktür. Eğlenceli olmak (%30) hobi paylaşmaktan (%15) daha önemli görülmüştür."
+  },
+  {
+   "theme": "Arkadaşlık",
+   "prompt": "Emre: I'm sorry, but I can't come to your house tonight. ----\nBerk: No problem. Maybe another time.\n\nWhich option completes the dialogue best?",
+   "options": [
+    "I have to study for my maths exam tomorrow.",
+    "I'm very happy to come.",
+    "What time should I come?",
+    "Thank you for the nice dinner."
+   ],
+   "explanation": "Emre özür dileyip gelemeyeceğini söylüyor; boşluğa bir sebep gelmelidir: yarınki matematik sınavına çalışması gerekiyor."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "I ---- doing puzzles. They are boring for me.\n\nWhich option completes the sentence?",
+   "options": [
+    "can't stand",
+    "adore",
+    "am keen on",
+    "am fond of"
+   ],
+   "explanation": "Bulmacaların sıkıcı olduğunu söylediği için boşluğa “hiç dayanamam” anlamındaki “can't stand” gelir. Diğerleri sevmek anlamındadır."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Which activity is usually done \"at the weekend\" by teenagers who like sports?",
+   "options": [
+    "playing basketball with friends",
+    "doing the washing up",
+    "sleeping all day",
+    "watching cartoons alone"
+   ],
+   "explanation": "Spor seven gençlerin hafta sonu yapacağı etkinlik arkadaşlarla basketbol oynamaktır."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Ali: How often do you go to the cinema?\nAyşe: ----\n\nWhich option completes the dialogue?",
+   "options": [
+    "Once a month.",
+    "With my sister.",
+    "Because I love films.",
+    "At the shopping mall."
+   ],
+   "explanation": "“How often” ne sıklıkla sorusudur; cevap “ayda bir” olmalıdır. Diğer seçenekler kimle, neden ve nerede sorularına cevaptır."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Melis is a teenager. She gets up early on school days, but she sleeps until noon on Sundays. She spends her free time drawing pictures. She doesn't like spending time on social media.\n\nWhich is NOT true about Melis?",
+   "options": [
+    "She is addicted to social media.",
+    "She likes drawing.",
+    "She sleeps late on Sundays.",
+    "She gets up early on school days."
+   ],
+   "explanation": "Metinde Melis’in sosyal medyada zaman geçirmeyi sevmediği söylenir; bu yüzden “sosyal medya bağımlısı” ifadesi doğru değildir."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Which sentence about free-time preferences is grammatically correct?",
+   "options": [
+    "My brother prefers reading books to watching TV.",
+    "My brother prefers read books than watching TV.",
+    "My brother prefer reading books to watch TV.",
+    "My brother is prefer to reading books."
+   ],
+   "explanation": "“Prefer -ing to -ing” kalıbında iki eylem de -ing alır ve “to” ile bağlanır. Üçüncü tekil şahısta “prefers” kullanılır."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Teenagers in some countries have to be home by 10 p.m. on weekdays. This is a rule set by their ----.\n\nWhich word completes the sentence?",
+   "options": [
+    "parents",
+    "teachers",
+    "friends",
+    "neighbours"
+   ],
+   "explanation": "Eve dönüş saati gibi kurallar genellikle ebeveynler tarafından konur."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Kerem: Do you want to go shopping with us?\nTuna: No, thanks. Shopping is not my ----.\n\nWhich option completes the dialogue?",
+   "options": [
+    "cup of tea",
+    "piece of cake",
+    "best friend",
+    "free time"
+   ],
+   "explanation": "“Not my cup of tea” “bana göre değil, hoşuma gitmez” anlamında bir deyimdir. “A piece of cake” “çok kolay” demektir."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Survey of 100 teenagers: \"What do you do after school?\"\nDo homework: 40  Play online games: 25  Do sports: 20  Help at home: 15\n\nWhich is TRUE?",
+   "options": [
+    "More teenagers do sports than help at home.",
+    "Most teenagers play online games after school.",
+    "Fewer teenagers do homework than do sports.",
+    "Helping at home is the most popular activity."
+   ],
+   "explanation": "Spor yapanlar (20) evde yardım edenlerden (15) fazladır. En popüler etkinlik ödev yapmaktır (40)."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Arda: I think teenagers should have a part-time job.\nBerk: I don't agree. ----\n\nWhich option best completes Berk's idea?",
+   "options": [
+    "They should focus on their studies first.",
+    "Earning money is very useful.",
+    "They can learn responsibility at work.",
+    "I worked last summer and loved it."
+   ],
+   "explanation": "Berk katılmıyor; bu yüzden karşı bir gerekçe vermelidir: önce derslerine odaklanmalılar. Diğer seçenekler Arda’yı destekler."
+  },
+  {
+   "theme": "Gençlik Hayatı",
+   "prompt": "Read the note: \"Dear Mum, I'm at Efe's house. We're studying for tomorrow's English quiz. I'll be back before dinner. Love, Can\"\n\nWhich question can NOT be answered from the note?",
+   "options": [
+    "What time is dinner?",
+    "Where is Can?",
+    "What is Can doing?",
+    "When will Can come back?"
+   ],
+   "explanation": "Notta Can’in nerede olduğu (Efe’nin evi), ne yaptığı (sınava çalışma) ve ne zaman döneceği (akşam yemeğinden önce) vardır; yemeğin saati yazmaz."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "First, ---- the potatoes into small pieces.\n\nWhich verb completes the instruction?",
+   "options": [
+    "chop",
+    "boil",
+    "pour",
+    "bake"
+   ],
+   "explanation": "Patatesi küçük parçalara ayırmak için “chop” (doğramak) kullanılır. “Pour” dökmek, “boil” haşlamak, “bake” fırında pişirmek demektir."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Which one is a liquid?",
+   "options": [
+    "milk",
+    "flour",
+    "sugar",
+    "salt"
+   ],
+   "explanation": "Süt sıvıdır. Un, şeker ve tuz toz hâlinde katı malzemelerdir."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "You use an \"oven\" to ----.\n\nWhich option completes the sentence?",
+   "options": [
+    "bake a cake",
+    "cut vegetables",
+    "mix eggs",
+    "wash dishes"
+   ],
+   "explanation": "Fırın (oven) kek pişirmek için kullanılır. Sebzeler bıçakla kesilir, yumurtalar kâseyle karıştırılır."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Recipe: Menemen\n1. Chop the onions, peppers and tomatoes.\n2. Fry the onions and peppers in olive oil.\n3. ----\n4. Break the eggs into the pan and stir.\n\nWhich step comes third?",
+   "options": [
+    "Add the tomatoes and cook for five minutes.",
+    "Serve it with bread.",
+    "Wash the dishes.",
+    "Put the eggs in the fridge."
+   ],
+   "explanation": "Soğan ve biberden sonra domates eklenir, ardından yumurta kırılır. Servis yapmak en son adımdır."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Choose the correct order: \"Mix / then / the flour / bake / it / and / sugar\"",
+   "options": [
+    "Mix the flour and sugar, then bake it.",
+    "Bake it, then mix the flour and sugar.",
+    "Then mix the flour, bake sugar and it.",
+    "Mix it then bake the flour and sugar."
+   ],
+   "explanation": "Önce un ve şeker karıştırılır, sonra pişirilir. “Then” iki adımı sırasıyla bağlar."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Chef: How many eggs do we need?\nAssistant: ----\n\nWhich option completes the dialogue?",
+   "options": [
+    "Three eggs.",
+    "A cup of milk.",
+    "Two teaspoons.",
+    "For ten minutes."
+   ],
+   "explanation": "“How many” sayılabilen şeyler için sorulur; cevap yumurta sayısı olmalıdır: üç yumurta."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Which of these is NOT a cooking method?",
+   "options": [
+    "slice",
+    "fry",
+    "boil",
+    "grill"
+   ],
+   "explanation": "“Slice” dilimlemek demektir; bir hazırlık adımıdır, pişirme yöntemi değildir. Fry, boil ve grill pişirme yöntemleridir."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Read the recipe: \"Put the pasta into boiling water. Cook it for 8–10 minutes. Then drain it and add the sauce.\"\n\nWhat does \"drain\" mean here?",
+   "options": [
+    "To take the water away from the pasta",
+    "To add more water",
+    "To cut the pasta",
+    "To put the pasta in the oven"
+   ],
+   "explanation": "Makarna haşlandıktan sonra suyu süzülür; “drain” burada suyunu süzmek demektir."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Ece: This soup is too salty!\nMom: Oh, sorry. I think I ---- too much salt.\n\nWhich option completes the dialogue?",
+   "options": [
+    "added",
+    "add",
+    "am adding",
+    "will add"
+   ],
+   "explanation": "Tuz koyma işi geçmişte olmuştur; çorba şimdi tuzlu. Bu yüzden geçmiş zaman “added” kullanılır."
+  },
+  {
+   "theme": "Mutfakta",
+   "prompt": "Lemonade: You need 4 lemons, 1 litre of water and 5 tablespoons of sugar for 4 glasses.\n\nHow many lemons do you need for 8 glasses?",
+   "options": [
+    "8",
+    "4",
+    "5",
+    "10"
+   ],
+   "explanation": "4 bardak için 4 limon gerekiyorsa 8 bardak için iki katı, yani 8 limon gerekir."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Caller: Hello, is Kerem there?\nKerem's sister: ----. He's at football practice.\n\nWhich option completes the dialogue?",
+   "options": [
+    "Sorry, he's out at the moment",
+    "Yes, speaking",
+    "Hold on, I'll get him",
+    "Wrong number"
+   ],
+   "explanation": "Kız kardeşi Kerem’in futbol antrenmanında olduğunu söylüyor; yani Kerem evde değil: “Üzgünüm, şu an dışarıda.”"
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Which sentence is used to END a phone call?",
+   "options": [
+    "Talk to you later. Bye!",
+    "Hello, who's calling?",
+    "Can I speak to Ali?",
+    "Is this 555 12 34?"
+   ],
+   "explanation": "“Sonra konuşuruz, hoşça kal!” konuşmayı bitirmek için kullanılır. Diğerleri konuşmayı başlatmak için kullanılır."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "A: Can I leave a message for Sena?\nB: ----\n\nWhich option completes the dialogue?",
+   "options": [
+    "Of course. Go ahead.",
+    "Sorry, it's a wrong number.",
+    "Speaking.",
+    "Who's calling?"
+   ],
+   "explanation": "Mesaj bırakmak isteyen birine “Tabii, buyurun.” denir."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Burak: Hello, is that Tolga?\nTolga: ----\n\nWhich option means \"Yes, I'm Tolga\"?",
+   "options": [
+    "Speaking.",
+    "Hang on.",
+    "Call me back.",
+    "Let me check."
+   ],
+   "explanation": "Telefonda “Speaking.” “Benim, konuşuyorum.” anlamına gelir."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Elif called her friend, but the line was busy. What should she do?",
+   "options": [
+    "Call back later",
+    "Leave the phone in her bag forever",
+    "Hang up and never call again",
+    "Send a letter by post"
+   ],
+   "explanation": "Hat meşgulse daha sonra tekrar aramak gerekir (call back later)."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Ayla: I'm calling to ask about the science homework.\nOya: ----\n\nWhich option is the best response?",
+   "options": [
+    "Sure, what do you want to know?",
+    "Wrong number, sorry.",
+    "I'm not at home now.",
+    "Please speak up, I can't hear you."
+   ],
+   "explanation": "Ödevi sormak için arayan birine en uygun cevap “Tabii, ne öğrenmek istiyorsun?”dur."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "The phone is ringing, but I am in the shower. Can you ---- it, please?\n\nWhich verb completes the sentence?",
+   "options": [
+    "answer",
+    "hang up",
+    "dial",
+    "call back"
+   ],
+   "explanation": "Çalan telefonu açmak “answer the phone” ile anlatılır. “Hang up” kapatmak, “dial” numara çevirmektir."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Message: \"Hi Mehmet, this is Kaan. I tried to call you, but your phone was off. Our basketball practice is at 5, not 4 tomorrow. Please call me back.\"\n\nWhat is the main purpose of the message?",
+   "options": [
+    "To tell about a change in the practice time",
+    "To cancel the practice",
+    "To invite Mehmet to a party",
+    "To complain about Mehmet"
+   ],
+   "explanation": "Kaan antrenman saatinin 4’ten 5’e değiştiğini haber vermek istiyor; antrenman iptal edilmemiştir."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Receptionist: Good morning, City Library. How can I help you?\nCaller: ----\nReceptionist: It's open from 9 a.m. to 6 p.m.\n\nWhich option completes the dialogue?",
+   "options": [
+    "What are your opening hours?",
+    "Can I borrow this book?",
+    "Where is the library?",
+    "Who is the librarian?"
+   ],
+   "explanation": "Görevlinin cevabı açılış ve kapanış saatleridir; soru “Çalışma saatleriniz nedir?” olmalıdır."
+  },
+  {
+   "theme": "Telefonda",
+   "prompt": "Selim: Hello, this is Selim. Can I talk to Defne?\nDefne's mum: I'm sorry, she's out at the moment. ----\nSelim: Yes, please tell her to call me back.\n\nWhich option completes the dialogue?",
+   "options": [
+    "Would you like to leave a message?",
+    "Do you want to speak to her now?",
+    "Who are you looking for?",
+    "Is this the right number?"
+   ],
+   "explanation": "Selim’in “ona beni geri aramasını söyleyin” cevabı, kendisine mesaj bırakmak isteyip istemediğinin sorulduğunu gösterir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "You need a ---- to log in to your account.\n\nWhich word completes the sentence?",
+   "options": [
+    "password",
+    "printer",
+    "keyboard",
+    "speaker"
+   ],
+   "explanation": "Hesaba giriş yapmak için şifre (password) gerekir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Which one is a safe behaviour on the internet?",
+   "options": [
+    "Not sharing personal information with strangers",
+    "Telling everyone your password",
+    "Clicking on every link",
+    "Meeting online friends alone"
+   ],
+   "explanation": "Kişisel bilgileri tanımadığın kişilerle paylaşmamak güvenli bir davranıştır."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "I want to send a photo to my friend. I will ---- it.\n\nWhich verb completes the sentence?",
+   "options": [
+    "attach",
+    "delete",
+    "print",
+    "type"
+   ],
+   "explanation": "E-postaya fotoğraf eklemek “attach” ile anlatılır. “Delete” silmek demektir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Doruk spends six hours a day online. He doesn't go out with his friends and sleeps very late. He gets angry when his parents tell him to stop.\n\nWhat is Doruk's problem?",
+   "options": [
+    "He is addicted to the internet.",
+    "He has no computer.",
+    "He doesn't know how to use the internet.",
+    "He goes out too often."
+   ],
+   "explanation": "Günde altı saat internette olması, arkadaşlarıyla çıkmaması ve uyarılınca sinirlenmesi internet bağımlılığının belirtileridir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Which sentence is a piece of ADVICE for internet users?",
+   "options": [
+    "You should use strong passwords.",
+    "I use the internet every day.",
+    "The internet was invented many years ago.",
+    "My computer is very fast."
+   ],
+   "explanation": "Tavsiye “should” ile verilir: “Güçlü şifreler kullanmalısın.” Diğerleri bilgi cümleleridir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Online survey: \"What do you use the internet for?\"\nHomework: 35%  Social media: 30%  Games: 25%  Shopping: 10%\n\nWhich is TRUE?",
+   "options": [
+    "Students use the internet for homework the most.",
+    "Shopping is the most popular use.",
+    "Games are more popular than social media.",
+    "Nobody uses the internet for homework."
+   ],
+   "explanation": "En yüksek oran %35 ile ödevdir. Oyunlar (%25), sosyal medyadan (%30) daha düşüktür."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Ece: How do I download this file?\nCan: ----\n\nWhich option completes the dialogue?",
+   "options": [
+    "Just click on the \"download\" button.",
+    "Turn off the computer.",
+    "You should buy a printer.",
+    "Close the website."
+   ],
+   "explanation": "“Bu dosyayı nasıl indiririm?” sorusuna uygun cevap “İndir düğmesine tıkla.”dır."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Read: \"Cyberbullying means sending mean messages or sharing embarrassing photos of someone online. If you see it, don't reply. Save the messages and tell an adult you trust.\"\n\nWhat should you do if someone cyberbullies you?",
+   "options": [
+    "Keep the messages and talk to a trusted adult.",
+    "Send mean messages back.",
+    "Share the photos with everyone.",
+    "Delete your account and say nothing."
+   ],
+   "explanation": "Metin cevap vermemeyi, mesajları saklamayı ve güvendiğin bir yetişkine anlatmayı önerir."
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "A: I can't connect to the internet.\nB: ----\nA: Yes, I did. It still doesn't work.\n\nWhich option completes the dialogue?",
+   "options": [
+    "Did you restart the modem?",
+    "What's your favourite website?",
+    "Do you have a printer?",
+    "When did you buy your phone?"
+   ],
+   "explanation": "A’nın “Evet, yaptım. Hâlâ çalışmıyor.” cevabı, kendisine bir çözüm denediğinin sorulduğunu gösterir: “Modemi yeniden başlattın mı?”"
+  },
+  {
+   "theme": "İnternet",
+   "prompt": "Which statement is an OPINION, not a fact?",
+   "options": [
+    "Social media is the best way to make friends.",
+    "The internet connects computers around the world.",
+    "You need a password to open an e-mail account.",
+    "Many people use the internet for shopping."
+   ],
+   "explanation": "“Sosyal medya arkadaş edinmenin en iyi yoludur.” kişiden kişiye değişen bir görüştür. Diğerleri doğrulanabilir bilgilerdir."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Which one is an extreme sport?",
+   "options": [
+    "bungee jumping",
+    "chess",
+    "bowling",
+    "table tennis"
+   ],
+   "explanation": "Bungee jumping yüksekten iple atlamaktır; tehlikeli ve heyecanlı bir ekstrem spordur."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Bungee jumping is ---- than reading a book at home.\n\nWhich word completes the sentence?",
+   "options": [
+    "riskier",
+    "safer",
+    "quieter",
+    "easier"
+   ],
+   "explanation": "Yüksekten iple atlamak evde kitap okumaktan daha risklidir: “riskier”."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Ozan: Would you like to try rafting?\nKaya: No way! I'm ---- of water.\n\nWhich option completes the dialogue?",
+   "options": [
+    "scared",
+    "fond",
+    "keen",
+    "proud"
+   ],
+   "explanation": "“No way!” reddetmedir; sebebi sudan korkmasıdır: “scared of”."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Which sentence about adventure sports is grammatically correct?",
+   "options": [
+    "Paragliding is the most exciting sport I have ever tried.",
+    "Paragliding is the more exciting sport I have ever tried.",
+    "Paragliding is most excitinger sport.",
+    "Paragliding is excitinger than rafting."
+   ],
+   "explanation": "Üstünlük derecesi uzun sıfatlarda “the most + sıfat” ile yapılır: “the most exciting”. “Excitinger” diye bir kelime yoktur."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Elif: I think rock climbing is thrilling.\nMert: ----. It's too risky for me.\n\nWhich option completes the dialogue?",
+   "options": [
+    "I don't agree with you",
+    "You're absolutely right",
+    "Me too",
+    "I think so too"
+   ],
+   "explanation": "Mert’in “benim için çok riskli” demesi Elif’e katılmadığını gösterir."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Last summer, Yiğit ---- scuba diving in Kaş for the first time.\n\nWhich option completes the sentence?",
+   "options": [
+    "went",
+    "goes",
+    "is going",
+    "will go"
+   ],
+   "explanation": "“Last summer” geçmiş zaman bildirir; “go” fiilinin geçmiş hâli “went” kullanılır."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Which piece of equipment do you need for skiing?",
+   "options": [
+    "a pair of skis and poles",
+    "a surfboard",
+    "a parachute",
+    "a tennis racket"
+   ],
+   "explanation": "Kayak yapmak için kayak takımı ve batonlar gerekir. Paraşüt skydiving, sörf tahtası sörf içindir."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Survey about adventure sports:\nRafting: easy to learn, cheap\nSkydiving: difficult, very expensive\nCanoeing: easy to learn, cheap\nBungee jumping: easy to learn, expensive\n\nDeniz wants a sport that is cheap and easy to learn. Which ones can she choose?",
+   "options": [
+    "Rafting or canoeing",
+    "Skydiving or bungee jumping",
+    "Only skydiving",
+    "Only bungee jumping"
+   ],
+   "explanation": "Hem ucuz hem kolay öğrenilen sporlar rafting ve kanodur. Bungee kolay ama pahalı, skydiving zor ve pahalıdır."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Read: \"Ahmet loves adventures, but he is careful. Before every climb, he checks his rope and helmet twice. He never climbs alone.\"\n\nWhat can we understand about Ahmet?",
+   "options": [
+    "He takes safety seriously.",
+    "He doesn't like adventures.",
+    "He always climbs alone.",
+    "He never uses equipment."
+   ],
+   "explanation": "İpini ve kaskını iki kez kontrol etmesi ve asla yalnız tırmanmaması güvenliğe önem verdiğini gösterir."
+  },
+  {
+   "theme": "Maceralar",
+   "prompt": "Which sentence gives a REASON?",
+   "options": [
+    "I prefer hiking because it is cheaper than skiing.",
+    "I prefer hiking to skiing.",
+    "Hiking and skiing are popular sports.",
+    "Do you like hiking?"
+   ],
+   "explanation": "“Because” ile neden bildirilir: “Kayaktan daha ucuz olduğu için yürüyüşü tercih ederim.”"
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Where do tourists usually stay during their holiday?",
+   "options": [
+    "in a hotel",
+    "in a museum",
+    "in a bank",
+    "in a school"
+   ],
+   "explanation": "Turistler tatilde genellikle otelde kalır."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Have you ever ---- Cappadocia?\n\nWhich option completes the sentence?",
+   "options": [
+    "visited",
+    "visit",
+    "visiting",
+    "visits"
+   ],
+   "explanation": "“Have you ever” kalıbından sonra fiilin üçüncü hâli gelir: “visited”."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "You need a ---- to travel to another country.\n\nWhich word completes the sentence?",
+   "options": [
+    "passport",
+    "pillow",
+    "menu",
+    "umbrella"
+   ],
+   "explanation": "Başka bir ülkeye seyahat için pasaport gerekir."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Receptionist: Welcome to Sea View Hotel. How can I help you?\nTourist: ----\n\nWhich option completes the dialogue?",
+   "options": [
+    "I'd like to book a double room for three nights.",
+    "I'd like a cup of coffee with milk.",
+    "Where can I buy a train ticket?",
+    "Can I see the menu, please?"
+   ],
+   "explanation": "Otel resepsiyonunda en uygun istek oda ayırtmaktır."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Read: \"Safranbolu is famous for its old wooden houses. Visitors can taste the delicious local Turkish delight and walk on narrow streets.\"\n\nWhich is NOT mentioned in the text?",
+   "options": [
+    "beaches",
+    "old houses",
+    "local food",
+    "streets"
+   ],
+   "explanation": "Metinde eski ahşap evler, lokum ve dar sokaklar geçer; plajlardan söz edilmez."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Tour guide: The museum ---- at 9 a.m. and closes at 5 p.m.\n\nWhich option completes the sentence?",
+   "options": [
+    "opens",
+    "open",
+    "opened",
+    "is opening"
+   ],
+   "explanation": "Müzenin çalışma saatleri genel bir bilgidir; geniş zaman ve üçüncü tekil şahıs: “opens”."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Which question asks for an opinion about a holiday?",
+   "options": [
+    "What did you think of the hotel?",
+    "Where did you stay?",
+    "How long did you stay?",
+    "When did you arrive?"
+   ],
+   "explanation": "“Otel hakkında ne düşündün?” sorusu görüş ister. Diğerleri yer, süre ve zaman bilgisi ister."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Hotel reviews:\nHotel A: great view, noisy rooms\nHotel B: quiet rooms, far from the beach\nHotel C: quiet rooms, near the beach, expensive\n\nMs. Aksoy wants a quiet room near the beach, and money is not a problem. Which hotel should she choose?",
+   "options": [
+    "Hotel C",
+    "Hotel A",
+    "Hotel B",
+    "None of them"
+   ],
+   "explanation": "Hem sessiz hem plaja yakın olan tek otel C’dir; pahalı olması Bayan Aksoy için sorun değildir."
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Ali: I've been to Antalya three times.\nCan: ----\nAli: Because it has amazing beaches and historical places.\n\nWhich option completes the dialogue?",
+   "options": [
+    "Why do you like it so much?",
+    "When did you go there?",
+    "How did you go there?",
+    "Who did you go with?"
+   ],
+   "explanation": "Ali’nin cevabı “because” ile başlıyor; Can’in sorusu bir neden sormalıdır: “Orayı neden bu kadar seviyorsun?”"
+  },
+  {
+   "theme": "Turizm",
+   "prompt": "Read the sign: \"Please do not touch the paintings. Taking photos without flash is allowed.\"\n\nWhich is TRUE according to the sign?",
+   "options": [
+    "You can take photos if you don't use flash.",
+    "You can touch the paintings.",
+    "Taking photos is forbidden.",
+    "You must use flash."
+   ],
+   "explanation": "Tabelaya göre flaşsız fotoğraf çekmek serbesttir; tablolara dokunmak yasaktır."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Which one is a household chore?",
+   "options": [
+    "doing the laundry",
+    "playing football",
+    "watching a film",
+    "reading a comic"
+   ],
+   "explanation": "Çamaşır yıkamak (doing the laundry) bir ev işidir."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "After dinner, I always ---- the table.\n\nWhich verb completes the sentence?",
+   "options": [
+    "clear",
+    "make",
+    "take",
+    "feed"
+   ],
+   "explanation": "Yemekten sonra masayı toplamak “clear the table” ile anlatılır."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "You use a vacuum cleaner to ----.\n\nWhich option completes the sentence?",
+   "options": [
+    "clean the carpet",
+    "water the plants",
+    "cook the meal",
+    "iron the clothes"
+   ],
+   "explanation": "Elektrik süpürgesi halıyı temizlemek için kullanılır."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Mum: Can you take out the rubbish, please?\nOnur: ----\n\nWhich option shows that Onur ACCEPTS?",
+   "options": [
+    "No problem, I'll do it now.",
+    "Sorry, I'm busy.",
+    "I hate doing that.",
+    "Why should I?"
+   ],
+   "explanation": "“Sorun değil, hemen yaparım.” isteği kabul eder. Diğerleri reddetme ya da itiraz cümleleridir."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Chore chart:\nMonday: Leyla – wash the dishes\nTuesday: Kaan – vacuum the floor\nWednesday: Leyla – water the plants\nThursday: Kaan – wash the dishes\n\nWhich is TRUE?",
+   "options": [
+    "Both children wash the dishes on different days.",
+    "Kaan waters the plants.",
+    "Leyla vacuums the floor on Tuesday.",
+    "Kaan has no chores."
+   ],
+   "explanation": "Leyla pazartesi, Kaan perşembe bulaşık yıkar. Çiçekleri Leyla sular, süpürgeyi Kaan yapar."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "I ---- making my bed every morning. It's boring.\n\nWhich option completes the sentence?",
+   "options": [
+    "hate",
+    "love",
+    "enjoy",
+    "adore"
+   ],
+   "explanation": "“Sıkıcı” dediğine göre yatağını toplamaktan nefret ediyor: “hate”."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Which sentence is about a responsibility?",
+   "options": [
+    "I am responsible for feeding the cat.",
+    "My cat is very cute.",
+    "Cats like milk.",
+    "I bought a cat toy."
+   ],
+   "explanation": "“Kediyi beslemekten ben sorumluyum.” bir sorumluluğu anlatır."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Read: \"In Deniz's family, everyone helps. Dad cooks dinner, Mum does the shopping, Deniz sets the table and her brother takes out the rubbish.\"\n\nWho is responsible for setting the table?",
+   "options": [
+    "Deniz",
+    "Dad",
+    "Mum",
+    "Her brother"
+   ],
+   "explanation": "Metinde sofrayı Deniz’in kurduğu söylenir (Deniz sets the table)."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Ayşe: You should tidy your room. It's really messy.\nBora: ----\n\nWhich option is a polite EXCUSE?",
+   "options": [
+    "I'd like to, but I have to finish my homework first.",
+    "I don't care.",
+    "It's not my room.",
+    "You do it!"
+   ],
+   "explanation": "Kibar bir bahane “İsterdim ama önce ödevimi bitirmem gerek.” biçimindedir. Diğerleri kaba cevaplardır."
+  },
+  {
+   "theme": "Ev İşleri",
+   "prompt": "Survey: \"Which chore do you dislike the most?\"\nIroning: 40%  Washing dishes: 25%  Dusting: 20%  Making the bed: 15%\n\nWhich is TRUE?",
+   "options": [
+    "Ironing is the least popular chore.",
+    "Most students dislike making the bed.",
+    "Dusting is more disliked than washing dishes.",
+    "Washing dishes is the most disliked chore."
+   ],
+   "explanation": "En çok sevilmeyen iş %40 ile ütü yapmaktır; yani en az sevilen ev işidir. Yatak toplamak en az sevilmeyen (%15) iştir."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "A person who studies science is called a ----.\n\nWhich word completes the sentence?",
+   "options": [
+    "scientist",
+    "pilot",
+    "farmer",
+    "chef"
+   ],
+   "explanation": "Bilimle uğraşan kişiye “scientist” (bilim insanı) denir."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Which one is an invention?",
+   "options": [
+    "the telephone",
+    "the sun",
+    "a river",
+    "a mountain"
+   ],
+   "explanation": "Telefon insanlar tarafından icat edilmiştir. Güneş, nehir ve dağ doğal varlıklardır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Scientists do ---- in laboratories.\n\nWhich word completes the sentence?",
+   "options": [
+    "experiments",
+    "holidays",
+    "meals",
+    "sports"
+   ],
+   "explanation": "Bilim insanları laboratuvarlarda deney (experiment) yapar."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Many new medicines ---- in laboratories every year.\n\nWhich option completes the sentence?",
+   "options": [
+    "are tested",
+    "test",
+    "is testing",
+    "tested"
+   ],
+   "explanation": "İlaçlar test eden değil, test edilen şeydir ve bu her yıl tekrar eden bir olaydır; geniş zamanda edilgen yapı kullanılır: “are tested”."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Read: \"Aziz Sancar is a Turkish scientist. He won the Nobel Prize in Chemistry in 2015 for his work on DNA repair.\"\n\nWhat is the text mainly about?",
+   "options": [
+    "A Turkish scientist and his award",
+    "How to repair a computer",
+    "The history of chemistry",
+    "A science fair at school"
+   ],
+   "explanation": "Metin Türk bilim insanı Aziz Sancar’ı ve DNA onarımı çalışmalarıyla kazandığı Nobel ödülünü anlatır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Experiment steps:\n1. Fill a glass with water.\n2. ----\n3. Wait and observe if the egg floats.\n\nWhich step comes second?",
+   "options": [
+    "Put an egg into the glass.",
+    "Drink the water.",
+    "Break the glass.",
+    "Wash your hands and go home."
+   ],
+   "explanation": "Üçüncü adımda yumurtanın yüzüp yüzmediği gözlemleniyor; öyleyse ikinci adım yumurtayı bardağa koymaktır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Which question is about the RESULT of an experiment?",
+   "options": [
+    "What did you find out?",
+    "What do you need?",
+    "Where is the lab?",
+    "When will you start?"
+   ],
+   "explanation": "“Ne buldun?” sorusu deneyin sonucunu sorar. Diğerleri malzeme, yer ve zaman sorularıdır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Ece: Why did you wear goggles during the experiment?\nOğuz: ----\n\nWhich option completes the dialogue?",
+   "options": [
+    "To protect my eyes from chemicals.",
+    "Because I can't see the board.",
+    "To look cool in the photo.",
+    "Because it was very sunny."
+   ],
+   "explanation": "Deneyde koruyucu gözlük, gözleri kimyasallardan korumak için takılır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Read: \"Thomas Edison tried thousands of materials before he made a working light bulb. He said: 'I have not failed. I've just found 10,000 ways that won't work.'\"\n\nWhat does this story teach us?",
+   "options": [
+    "Scientists learn from their mistakes and don't give up.",
+    "Edison never made a light bulb.",
+    "Scientists should stop after the first mistake.",
+    "Light bulbs were invented in one day."
+   ],
+   "explanation": "Edison binlerce denemeyi başarısızlık değil öğrenme olarak görüyor; hikâye hatalardan öğrenmeyi ve pes etmemeyi anlatır."
+  },
+  {
+   "theme": "Bilim",
+   "prompt": "Which sentence is in the passive voice?",
+   "options": [
+    "The results were written in the notebook.",
+    "She wrote the results in the notebook.",
+    "They are writing the results.",
+    "We will write the results tomorrow."
+   ],
+   "explanation": "Edilgen yapı “be + fiilin üçüncü hâli” ile kurulur: “were written”. Diğer cümlelerde işi yapan öznedir (etken)."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Which one is a natural disaster?",
+   "options": [
+    "an earthquake",
+    "a traffic jam",
+    "a power cut",
+    "a broken window"
+   ],
+   "explanation": "Deprem (earthquake) doğal bir afettir. Trafik sıkışıklığı ve elektrik kesintisi doğal afet değildir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "During an earthquake, you should ---- under a strong table.\n\nWhich option completes the sentence?",
+   "options": [
+    "take cover",
+    "run around",
+    "use the lift",
+    "stand near windows"
+   ],
+   "explanation": "Deprem sırasında sağlam bir masanın altına girip korunmak gerekir (take cover). Asansör kullanılmaz, pencerelerden uzak durulur."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "A very strong wind with heavy rain is called a ----.\n\nWhich word completes the sentence?",
+   "options": [
+    "storm",
+    "drought",
+    "earthquake",
+    "flood"
+   ],
+   "explanation": "Şiddetli rüzgâr ve yağmura “storm” (fırtına) denir. Drought kuraklık, flood sel demektir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Read: \"When there is no rain for a long time, plants die and rivers dry up. Farmers can't grow food.\"\n\nWhich natural event is described?",
+   "options": [
+    "a drought",
+    "a flood",
+    "an avalanche",
+    "a tsunami"
+   ],
+   "explanation": "Uzun süre yağmur yağmaması ve nehirlerin kuruması kuraklığı (drought) anlatır."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "If you ---- an emergency kit, you will be ready for a disaster.\n\nWhich option completes the sentence?",
+   "options": [
+    "prepare",
+    "prepared",
+    "will prepare",
+    "preparing"
+   ],
+   "explanation": "Birinci tip koşul cümlesinde “if” kısmında geniş zaman kullanılır: “If you prepare …, you will be ready.”"
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Which item should NOT be in an emergency kit?",
+   "options": [
+    "a video game console",
+    "a torch",
+    "bottled water",
+    "a first aid kit"
+   ],
+   "explanation": "Acil durum çantasında el feneri, su ve ilk yardım malzemesi olmalıdır. Oyun konsolu acil durumda işe yaramaz."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Tuna: What should we do during a flood?\nAyla: ----\n\nWhich option is the best advice?",
+   "options": [
+    "We should go to higher ground.",
+    "We should swim in the water.",
+    "We should go to the basement.",
+    "We should drive through the water."
+   ],
+   "explanation": "Sel sırasında yüksek yerlere çıkmak gerekir. Bodruma inmek ya da suyun içinden geçmek tehlikelidir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Read: \"Tsunamis are giant waves. They usually happen after an earthquake under the sea. The water first moves away from the beach, and then huge waves come.\"\n\nWhat is a warning sign of a tsunami?",
+   "options": [
+    "The sea water suddenly moves away from the beach.",
+    "It starts to snow.",
+    "The wind stops completely.",
+    "The sun becomes very hot."
+   ],
+   "explanation": "Metne göre tsunamiden önce deniz suyu kıyıdan çekilir; bu bir uyarı işaretidir."
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Which sentence is a PREDICTION?",
+   "options": [
+    "There will be heavy snow in the mountains tomorrow.",
+    "It snowed a lot last winter.",
+    "Snow is white and cold.",
+    "I like playing with snow."
+   ],
+   "explanation": "Gelecekle ilgili tahmin “will” ile yapılır: “Yarın dağlarda yoğun kar olacak.”"
+  },
+  {
+   "theme": "Doğa Olayları",
+   "prompt": "Read: \"Global warming causes ice to melt at the poles. As a result, sea levels rise and some coastal cities may be in danger.\"\n\nWhat is the RESULT of melting ice?",
+   "options": [
+    "Sea levels rise.",
+    "The poles become colder.",
+    "Coastal cities become bigger.",
+    "Global warming stops."
+   ],
+   "explanation": "“As a result” sonucu bildirir: buzlar erirse deniz seviyesi yükselir."
+  }
+ ]
+}

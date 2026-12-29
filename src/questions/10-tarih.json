@@ -1,0 +1,315 @@
+{
+ "grade": "10",
+ "subject": "Tarih",
+ "themes": [
+  "Türkistan’dan Türkiye’ye (1040-1299)",
+  "Beylikten Devlete Osmanlı (1299-1453)",
+  "Cihan Devleti Osmanlı (1453-1683)"
+ ],
+ "outcomes": {
+  "TAR.10.1.1": "Türkistan’dan Türkiye’ye uzanan süreçte 1040-1299 yılları arasında meydana gelen önemli askerî mücadelelerin Türk tarihinin seyrine etkilerini karşılaştırabilme",
+  "TAR.10.1.2": "Türkistan’dan Türkiye’ye uzanan süreçte Türklerde devlet ve ordu teşkilatında meydana gelen değişim ve sürekliliği yorumlayabilme",
+  "TAR.10.1.3": "Türkistan’dan Türkiye’ye uzanan süreçte Türklerin sosyoekonomik faaliyetleri ile yerleşme ve şehirleşme anlayışları arasındaki ilişkiyi sorgulayabilme",
+  "TAR.10.1.4": "Türkistan’dan Türkiye’ye uzanan süreçte Türk-İslam medeniyetinde bilim, kültür, eğitim ve sanat alanlarında meydana gelen gelişmeleri Anadolu’nun Türkleşme ve İslamlaşma sürecine etkisi açısından değerlendirebilme",
+  "TAR.10.2.1": "Osmanlı Devleti’nin kuruluşuna dair farklı görüşleri tartışabilme",
+  "TAR.10.2.2": "1299-1453 yılları arasında Osmanlı Devleti’nin Anadolu ve Rumeli’de gerçekleştirdiği siyasi ve askerî mücadeleleri yorumlayabilme",
+  "TAR.10.2.3": "Osmanlı Devleti’nin ordu, hukuk ve toprak sistemi ile devletleşme süreci arasındaki ilişkiyi çözümleyebilme",
+  "TAR.10.2.4": "Osmanlı Devleti’nin fethettiği topraklarda kalıcı olabilmek için izlediği politikaları sorgulayabilme",
+  "TAR.10.2.5": "Osmanlı Devleti’nin ilim ve irfan geleneğinin oluşmasında şehir, kurum ve şahsiyetlerin etkilerine dair fikirler üretebilme",
+  "TAR.10.3.1": "1453-1683 yılları arasındaki siyasi ve askerî mücadelelerin Osmanlı Devleti’nin cihan devleti hâline gelmesindeki rolüne ilişkin özgün fikirler üretebilme",
+  "TAR.10.3.2": "1453-1683 yılları arasında Osmanlı Devleti’nin yönetim ve ordu yapısında meydana gelen değişim ve sürekliliğe ilişkin kaynakları yorumlayabilme",
+  "TAR.10.3.3": "Avrupalıların sömürgeci politikalarının etkilerini tarihsel bağlamı içerisinde değerlendirebilme",
+  "TAR.10.3.4": "1453-1683 yılları arasında Osmanlı Devleti’nde gerçekleşen önemli isyanların neden ve sonuçlarını müzakere edebilme",
+  "TAR.10.3.5": "1453-1683 yılları arasında Osmanlı Devleti’nde bilim, kültür, eğitim ve sanat alanlarında ortaya çıkan gelişmelere ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+ },
+ "questions": [
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "Selçuklular 1040 yılında Gaznelilerle Dandanakan’da savaştı ve savaşı kazandı. Bu zaferin Türk tarihi açısından en önemli sonucu hangisidir?",
+   "options": [
+    "Büyük Selçuklu Devleti’nin kuruluşunu sağlaması",
+    "Anadolu Selçuklu Devleti’nin yıkılması",
+    "Osmanlı Devleti’nin Rumeli’ye geçmesi",
+    "İstanbul’un Türkler tarafından fethedilmesi"
+   ],
+   "explanation": "Dandanakan Zaferi ile Selçuklular Horasan’a hâkim oldu ve Büyük Selçuklu Devleti resmen kuruldu."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "Sultan Alparslan komutasındaki Selçuklu ordusu 1071’de Malazgirt’te Bizans ordusunu yendi. Bu savaşın Türk tarihinin seyrine en önemli etkisi nedir?",
+   "options": [
+    "Anadolu’nun kapılarının Türklere açılması",
+    "Moğolların Anadolu’dan tamamen çekilmesi",
+    "Haçlı Seferleri’nin kesin olarak sona ermesi",
+    "Osmanlı Devleti’nin kuruluşunun tamamlanması"
+   ],
+   "explanation": "Malazgirt Zaferi’nden sonra Türkler Anadolu’ya kitleler hâlinde yerleşmeye başladı ve Anadolu’nun Türkleşme süreci hızlandı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "Malazgirt (1071), Miryokefalon (1176) ve Kösedağ (1243) savaşları karşılaştırılıyor. Bizans’ın Türkleri Anadolu’dan çıkarma umudunu kesin olarak yitirdiği savaş hangisidir?",
+   "options": [
+    "Miryokefalon Savaşı",
+    "Malazgirt Savaşı",
+    "Kösedağ Savaşı",
+    "Dandanakan Savaşı"
+   ],
+   "explanation": "Miryokefalon’da Anadolu Selçuklu Sultanı II. Kılıçarslan’ın zaferiyle Bizans, Anadolu’yu geri alamayacağını anladı. Kösedağ’da ise Anadolu Selçuklu Moğollara yenilmiştir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Büyük Selçuklularda saray okullarında yetiştirilerek askerî ve idari görevlere getirilen kişilere ne ad verilirdi?",
+   "options": [
+    "Gulam",
+    "Sipahi",
+    "Atabey",
+    "Kadı"
+   ],
+   "explanation": "Gulamlar saray okullarında eğitilip orduda ve yönetimde görev alırdı. Bu uygulama, Osmanlı’daki devşirme sistemine örnek olmuştur. Atabeyler ise şehzadelerin eğitmenleridir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Türk devletlerinde ülke, hükümdar ailesinin ortak malı sayılırdı ve hanedanın her erkek üyesi tahtta hak sahibiydi. Bu anlayış Selçuklularda hangi soruna yol açmıştır?",
+   "options": [
+    "Taht kavgalarına ve bölünmeye",
+    "Ordunun tamamen dağıtılmasına",
+    "Ticaretin tümüyle yasaklanmasına",
+    "Yazının hiç kullanılmamasına"
+   ],
+   "explanation": "Ülkenin hanedanın ortak malı sayılması, hükümdar ölünce şehzadeler arasında taht kavgalarına neden oldu; bu da devletlerin bölünmesini kolaylaştırdı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Anadolu’da esnaf ve zanaatkârları bir araya getiren, mesleki eğitim veren, kaliteyi ve ahlak kurallarını denetleyen teşkilat hangisidir?",
+   "options": [
+    "Ahilik",
+    "Tımar",
+    "Devşirme",
+    "Divan"
+   ],
+   "explanation": "Ahilik teşkilatı esnafın mesleki eğitimini, ürün kalitesini ve dürüstlüğü düzenlemiş; Anadolu’da şehir ekonomisinin gelişmesine katkı sağlamıştır."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Anadolu Selçukluları ticaret yolları üzerine kervansaraylar kurmuş, eşkıya saldırısında zarara uğrayan tüccarın kaybını da devlet hazinesinden karşılamıştır. Bu uygulamaların temel amacı nedir?",
+   "options": [
+    "Ticareti geliştirip ekonomiyi canlandırmak",
+    "Tüccarların Anadolu’ya gelmesini engellemek",
+    "Halkı tarımı bırakıp göçebe olmaya zorlamak",
+    "Şehirlerin büyümesini tamamen durdurmak"
+   ],
+   "explanation": "Güvenli yollar, konaklama yerleri ve devlet güvencesi tüccarları Anadolu’ya çekti. Ticaret geliştikçe yol üzerindeki şehirler de büyüdü."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Yunus Emre şiirlerini halkın konuştuğu sade Türkçeyle yazmış, bu şiirler Anadolu’nun dört bir yanında okunup ezberlenmiştir. Bu durum hangi sürece katkı sağlamıştır?",
+   "options": [
+    "Türkçenin yaygınlaşmasına ve Anadolu’nun Türkleşmesine",
+    "Arapçanın Anadolu’da tek dil hâline gelmesine",
+    "Halkın şiirden tamamen uzaklaşmasına",
+    "Medreselerin kapatılmasına"
+   ],
+   "explanation": "Sade Türkçeyle yazılan tasavvuf şiirleri halk arasında hızla yayıldı; bu, Türkçenin ve Türk-İslam kültürünün Anadolu’da kök salmasına katkı sağladı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Büyük Selçuklu veziri Nizamülmülk, Bağdat başta olmak üzere birçok şehirde devlet desteğiyle eğitim veren kurumlar açtırmıştır. Bu kurumlara ne ad verilir?",
+   "options": [
+    "Nizamiye Medreseleri",
+    "Enderun Mektebi",
+    "Darülfünun Okulu",
+    "Lonca Teşkilatı"
+   ],
+   "explanation": "Nizamiye Medreseleri devletin ihtiyaç duyduğu yetişmiş insanları yetiştiren, düzenli eğitim veren kurumlardı. Enderun Osmanlı’ya, Darülfünun ise çok daha sonraki döneme aittir."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "prompt": "Bazı tarihçiler Osmanlı Devleti’nin kuruluşunu Türk boylarının birikimi ve Anadolu’nun toplumsal yapısıyla açıklarken, bazı tarihçiler başka nedenleri öne çıkarır. Bu durum tarih bilimi hakkında neyi gösterir?",
+   "options": [
+    "Aynı olay farklı tarihçilerce farklı yorumlanabilir.",
+    "Tarihte her olayın yalnızca tek bir açıklaması vardır.",
+    "Tarihçiler kaynak kullanmadan görüş bildirir.",
+    "Kuruluş dönemi hakkında hiçbir kaynak yoktur."
+   ],
+   "explanation": "Tarihçiler kaynakları farklı bakış açılarıyla yorumlayabilir. Fuad Köprülü gibi tarihçilerin görüşleri, kuruluşu farklı açıklayan görüşlere karşı kaynaklara dayanarak geliştirilmiştir."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "Osmanlılar 1354 yılında Çimpe Kalesi’ni alarak Gelibolu Yarımadası’na geçti. Bu gelişmenin Osmanlı tarihi açısından önemi nedir?",
+   "options": [
+    "Rumeli’deki fetihlerin başlangıcı olması",
+    "Anadolu Türk birliğinin tamamlanması",
+    "İstanbul’un fethedilmesi",
+    "Akdeniz’in tamamen ele geçirilmesi"
+   ],
+   "explanation": "Çimpe Kalesi, Osmanlıların Rumeli’de elde ettiği ilk üs oldu. Buradan başlayan fetihlerle Osmanlı Balkanlarda hızla genişledi."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "1402 Ankara Savaşı’nda Yıldırım Bayezid, Timur’a yenilerek esir düştü. Bu yenilginin Osmanlı Devleti’ne etkisi ne olmuştur?",
+   "options": [
+    "Şehzadeler arasında taht kavgalarının yaşandığı Fetret Devri başladı.",
+    "Osmanlı Devleti İstanbul’u hemen fethetti.",
+    "Osmanlı Devleti Rumeli’deki bütün topraklarını kalıcı olarak kaybetti.",
+    "Timur, Osmanlı tahtına geçerek devleti yönetti."
+   ],
+   "explanation": "Ankara yenilgisinden sonra Bayezid’in oğulları arasında 1402-1413 yılları arasında Fetret Devri yaşandı. Devlet, Çelebi Mehmed döneminde yeniden birliğini sağladı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "Osmanlı Devleti’nde fethedilen toprakların vergi geliri, karşılığında savaşa atlı asker (cebelü) götürmek üzere sipahilere bırakılırdı. Toprağın mülkiyeti ise devlette kalırdı. Bu sistem hangisidir?",
+   "options": [
+    "Tımar sistemi",
+    "Feodalite",
+    "Ahilik",
+    "Vakıf sistemi"
+   ],
+   "explanation": "Tımar sistemi sayesinde devlet hazineden para harcamadan büyük bir atlı ordu besledi, üretimin sürmesini ve toprağın denetimini sağladı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "Devşirme sistemiyle yetiştirilen, doğrudan padişaha bağlı, maaşlı ve sürekli asker olan Osmanlı birliği hangisidir?",
+   "options": [
+    "Yeniçeri Ocağı",
+    "Tımarlı sipahiler",
+    "Akıncı birlikleri",
+    "Azap birlikleri"
+   ],
+   "explanation": "Yeniçeriler Kapıkulu ordusunun piyade birliğiydi; maaşlarını hazineden alırlardı. Tımarlı sipahiler ise dirlik geliriyle geçinen eyalet askerleriydi."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Osmanlı Devleti, fethettiği Balkan topraklarına Anadolu’dan Türkmen aileleri göç ettirip yerleştirmiştir. Bu politikanın adı ve amacı nedir?",
+   "options": [
+    "İskân; fethedilen yerleri Türkleştirip kalıcı kılmak",
+    "İstimalet; yerli halkı topraklarından çıkarmak",
+    "Müsadere; halkın mallarına el koymak",
+    "Kapitülasyon; yabancılara ayrıcalık vermek"
+   ],
+   "explanation": "İskân politikasıyla fethedilen bölgelere Türk nüfus yerleştirildi; böylece bölgeler güvence altına alındı ve kalıcı hâle getirildi."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Osmanlı Devleti fethettiği yerlerdeki halkın dinine, diline ve geleneklerine karışmamış, vergileri hafifleterek halkın gönlünü kazanmaya çalışmıştır. Bu politikaya ne ad verilir?",
+   "options": [
+    "İstimalet",
+    "İskân",
+    "Merkezileşme",
+    "Sürgün"
+   ],
+   "explanation": "İstimalet, hoşgörü ve adaletle yerli halkın gönlünü kazanma politikasıdır. Bu sayede fethedilen yerlerde isyanlar azaldı ve Osmanlı yönetimi kalıcı oldu."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "prompt": "Orhan Bey döneminde İznik’te ilk Osmanlı medresesi açılmış ve başına dönemin tanınmış bir âlimi getirilmiştir. Bu medresenin açılması hangi ihtiyaca cevap vermiştir?",
+   "options": [
+    "Devletin kadı, müderris gibi yetişmiş insan ihtiyacına",
+    "Ordunun deniz savaşlarında kullanacağı gemi ihtiyacına",
+    "Tüccarların konaklayacağı han ihtiyacına",
+    "Sarayın süslenmesi için sanatçı ihtiyacına"
+   ],
+   "explanation": "Büyüyen devlet hukuk, eğitim ve yönetim işleri için yetişmiş insana ihtiyaç duyuyordu. Medreseler kadı, müderris gibi ilim insanlarını yetiştirdi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması 1538 Preveze Deniz Savaşı’nda Haçlı donanmasını yendi. Bu zaferin sonucu nedir?",
+   "options": [
+    "Akdeniz’de Osmanlı deniz üstünlüğü sağlandı.",
+    "Osmanlı donanması tamamen yok oldu.",
+    "Osmanlı Devleti Mısır’ı kaybetti.",
+    "Coğrafi keşifler kesin olarak durduruldu."
+   ],
+   "explanation": "Preveze Zaferi ile Akdeniz bir süre “Türk gölü” hâline geldi ve Osmanlı deniz gücü zirveye ulaştı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "Yavuz Sultan Selim 1516 Mercidabık ve 1517 Ridaniye savaşlarıyla Memlükleri yenerek Suriye ve Mısır’ı aldı. Bu seferlerin sonuçlarından biri hangisidir?",
+   "options": [
+    "Halifeliğin Osmanlılara geçmesi",
+    "Osmanlı’nın Rumeli’ye ilk kez geçmesi",
+    "İstanbul’un fethedilmesi",
+    "Fetret Devri’nin başlaması"
+   ],
+   "explanation": "Mısır seferiyle halifelik Osmanlı padişahlarına geçti; kutsal şehirler ve önemli ticaret yolları Osmanlı denetimine girdi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "17. yüzyılda Osmanlı’da tahta, padişahın oğlu yerine hanedanın en yaşlı ve olgun erkek üyesinin geçmesi (ekber ve erşed sistemi) benimsenmiştir. Bu değişiklikle hangi sorunun azaltılması amaçlanmıştır?",
+   "options": [
+    "Taht kavgalarının ve kardeş katlinin",
+    "Ordunun maaş ödemelerinin",
+    "Ticaret yollarının güvensizliğinin",
+    "Medreselerin sayısının azlığının"
+   ],
+   "explanation": "Ekber ve erşed sistemiyle tahta kimin geçeceği belirli hâle getirildi; böylece şehzadeler arasındaki taht kavgaları ve kardeş katli azaltılmaya çalışıldı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Coğrafi Keşifler’den sonra Avrupalılar Amerika’dan büyük miktarda altın ve gümüş taşımıştır. Bu sömürgeci politikaların Amerika’nın yerli halklarına etkisi ne olmuştur?",
+   "options": [
+    "Topraklarını kaybettiler ve nüfusları büyük ölçüde azaldı.",
+    "Hızla zenginleşip Avrupa’yı sömürmeye başladılar.",
+    "Hiçbir şekilde etkilenmeden yaşamlarını sürdürdüler.",
+    "Avrupa’ya göç ederek orada yeni devletler kurdular."
+   ],
+   "explanation": "Sömürgecilik, yerli halkların topraklarına el konulmasına, zorla çalıştırılmalarına ve salgınlarla birlikte nüfuslarının büyük ölçüde azalmasına yol açtı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "16. ve 17. yüzyıllarda Anadolu’da Celali isyanları adı verilen ayaklanmalar çıkmıştır. Bu isyanların sonuçlarından biri hangisidir?",
+   "options": [
+    "Köylülerin köylerini bırakıp kaçması",
+    "Tımar sisteminin daha da güçlenmesi",
+    "Anadolu’da nüfusun ve üretimin hızla artması",
+    "Osmanlı’nın Avrupa’da yeni topraklar kazanması"
+   ],
+   "explanation": "Celali isyanları sırasında güvenliğin bozulması köylülerin köylerini terk etmesine (Büyük Kaçgun) yol açtı; tarımsal üretim ve vergi gelirleri azaldı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "Mimar Sinan, Edirne’de yaptığı bir camiyi “ustalık eserim” olarak nitelendirmiştir. Bu cami hangisidir?",
+   "options": [
+    "Selimiye Camii",
+    "Süleymaniye Camii",
+    "Şehzade Camii",
+    "Sultanahmet Camii"
+   ],
+   "explanation": "Mimar Sinan Şehzade Camii’ni çıraklık, Süleymaniye’yi kalfalık, Edirne’deki Selimiye’yi ustalık eseri olarak tanımlamıştır. Sultanahmet Camii Sedefkâr Mehmed Ağa’nın eseridir."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "16. yüzyılda Takiyüddin, İstanbul’da gökyüzünü gözlemlemek için bir kurum kurmuş ve burada yıldızların konumlarını ölçmüştür. Bu kurum hangisidir?",
+   "options": [
+    "Rasathane (gözlemevi)",
+    "Darüşşifa (hastane)",
+    "Kervansaray",
+    "Kütüphane"
+   ],
+   "explanation": "Takiyüddin’in İstanbul Rasathanesi, dönemin önemli gözlemevlerinden biriydi ve astronomi alanında Osmanlı bilim birikimini gösterir."
+  }
+ ]
+}

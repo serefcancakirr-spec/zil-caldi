@@ -1,0 +1,530 @@
+{
+ "grade": "9",
+ "subject": "Biyoloji",
+ "themes": [
+  "Yaşam",
+  "Organizasyon"
+ ],
+ "outcomes": {
+  "BİY.9.1.1": "Biyolojideki dönüm noktalarının insan hayatına katkılarını sorgulayabilme",
+  "BİY.9.1.2": "Bilimsel araştırma süreçlerinde bilimin doğasını yorumlayabilme",
+  "BİY.9.1.3": "Bilimsel araştırmaların bilim etiğine uygunluğu ile ilgili bilgi toplayabilme",
+  "BİY.9.1.4": "Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme",
+  "BİY.9.1.5": "İnorganik moleküllerin önemi hakkında bilimsel çıkarım yapabilme",
+  "BİY.9.1.6": "Organik moleküllerin yapısı ve çeşitleriyle ilgili bilgi toplayabilme",
+  "BİY.9.1.7": "Besinlerin yapısında karbohidrat, lipit ve protein varlığının belirlenmesiyle ilgili deney yapabilme",
+  "BİY.9.1.8": "pH ve sıcaklığın enzim aktivitesini etkilediğini gösteren deney yapabilme",
+  "BİY.9.2.1": "Hücre alt birimlerini ve bu birimlerin işlevleri arasındaki ilişkileri çözümleyebilme",
+  "BİY.9.2.2": "Hücre zarından madde geçişlerini sınıflandırabilme",
+  "BİY.9.2.3": "Küçük moleküllerin hücre zarından pasif geçişi ile ilgili deney yapabilme",
+  "BİY.9.2.4": "Canlıları sınıflandırabilme",
+  "BİY.9.2.5": "Üç üst âlem (domain) sisteminde yer alan canlıların özellikleri ile ilgili çıkarım yapabilme",
+  "BİY.9.2.6": "Biyoçeşitliliği oluşturan unsurlarla ilgili bilimsel çıkarım yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.1",
+   "prompt": "Alexander Fleming’in 1928’de penisilini keşfetmesi insan sağlığına en çok hangi alanda katkı sağlamıştır?",
+   "options": [
+    "Bakterilerin neden olduğu enfeksiyonların tedavisinde",
+    "Virüslerin neden olduğu hastalıkların tedavisinde",
+    "Kan gruplarının belirlenmesinde",
+    "Kalıtsal hastalıkların tamamen önlenmesinde"
+   ],
+   "explanation": "Penisilin bir antibiyotiktir ve bakterilere etki eder. Antibiyotikler virüslere etki etmez; bu yüzden gereksiz antibiyotik kullanılmamalıdır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.1",
+   "prompt": "Robert Hooke 1665’te mantar (şişe mantarı) dokusunu mikroskopla inceleyip küçük odacıklar gördü ve bunlara “hücre” adını verdi. Bu çalışma hangi gelişmenin temelini oluşturmuştur?",
+   "options": [
+    "Canlıların hücrelerden oluştuğu fikrinin",
+    "DNA’nın yapısının çözülmesinin",
+    "Penisilinin keşfedilmesinin",
+    "Kan dolaşımının keşfedilmesinin"
+   ],
+   "explanation": "Hooke’un gözlemi “hücre” kavramını başlattı. Daha sonraki araştırmalarla tüm canlıların hücrelerden oluştuğunu söyleyen hücre teorisi gelişti."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.2",
+   "prompt": "Bir araştırmacının hipotezi, yaptığı deneylerin sonuçlarıyla desteklenmedi. Bilimsel süreç açısından en uygun davranış hangisidir?",
+   "options": [
+    "Hipotezi gözden geçirip yeni deneyler tasarlamak",
+    "Sonuçları hipoteze uyacak şekilde değiştirmek",
+    "Deneyi bırakıp hipotezi doğru kabul etmek",
+    "Hipotezi desteklemeyen verileri rapordan çıkarmak"
+   ],
+   "explanation": "Bilimde veriler hipoteze göre değiştirilmez. Desteklenmeyen bir hipotez gözden geçirilir ve yeni araştırmalarla sınanır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.2",
+   "prompt": "Bir ders kitabında, yıllar önce doğru kabul edilen bir bilginin yeni araştırmaların sonuçlarıyla güncellendiği görülüyor. Bu durum bilimin hangi özelliğini gösterir?",
+   "options": [
+    "Bilimsel bilgi yeni kanıtlarla değişebilir.",
+    "Bilimsel bilgi kesindir ve hiç değişmez.",
+    "Eski bilim insanları her zaman yanılmıştır.",
+    "Bilimsel bilgi kişisel görüşlere dayanır."
+   ],
+   "explanation": "Bilimsel bilgi kanıta dayanır ve yeni kanıtlar ortaya çıktığında değişebilir veya geliştirilebilir. Bu, eski çalışmaların değersiz olduğu anlamına gelmez."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.3",
+   "prompt": "Yeni bir ilacı gönüllü insanlar üzerinde deneyecek bir araştırma ekibi için aşağıdakilerden hangisi bilim etiğine uygundur?",
+   "options": [
+    "Katılımcıları bilgilendirip yazılı onaylarını almak",
+    "Katılımcılara ilaç hakkında hiçbir bilgi vermemek",
+    "Görülen olumsuz yan etkileri rapora yazmamak",
+    "Başka ekibin verilerini kaynak göstermeden kullanmak"
+   ],
+   "explanation": "İnsanlarla yapılan araştırmalarda katılımcılar bilgilendirilmeli ve gönüllü onayları alınmalıdır. Sonuçların eksiksiz raporlanması ve kaynak gösterilmesi de etik kurallardır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.4",
+   "prompt": "Sıcak bir günde koşan bir sporcu terleyerek vücut sıcaklığını yaklaşık 37 °C’de tutmaya çalışır. Bu durum canlıların hangi ortak özelliğine örnektir?",
+   "options": [
+    "Homeostazi",
+    "Üreme",
+    "Varyasyon",
+    "Büyüme ve gelişme"
+   ],
+   "explanation": "Homeostazi, canlının iç ortamını (sıcaklık, su miktarı vb.) belirli sınırlar içinde sabit tutmasıdır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.4",
+   "prompt": "Küstüm otu (mimoza) bitkisinin yapraklarına dokunulduğunda yapraklar birkaç saniye içinde kapanır. Bu gözlem canlıların hangi ortak özelliğine örnektir?",
+   "options": [
+    "Uyarılara tepki",
+    "Boşaltım",
+    "Üreme",
+    "Beslenme"
+   ],
+   "explanation": "Dokunma bir uyarıdır; yaprakların kapanması bu uyarıya verilen tepkidir. Bitkiler de çevrelerindeki uyarılara tepki verir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.5",
+   "prompt": "Uzun süre terleyerek antrenman yapan sporculara yalnızca su değil, mineral içeren içecekler de önerilir. Bunun nedeni nedir?",
+   "options": [
+    "Terle kaybedilen mineraller vücudun dengesi için gereklidir.",
+    "Mineraller vücuda enerji vererek yorgunluğu giderir.",
+    "Mineraller sindirilerek vücutta glikoza dönüşür.",
+    "Su tek başına vücut tarafından emilemez."
+   ],
+   "explanation": "Ter ile sodyum, potasyum gibi mineraller de kaybedilir; bunlar sinir ve kas çalışması için gereklidir. Mineraller enerji vermez ve sindirime uğramadan emilir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.5",
+   "prompt": "Suyun öz ısısı yüksektir; yani sıcaklığını değiştirmek için çok ısı gerekir. Bu özellik canlılar için neden önemlidir?",
+   "options": [
+    "Vücut sıcaklığının hızla değişmesini önler.",
+    "Suyun canlılara enerji vermesini sağlar.",
+    "Suyun hücre zarından geçmesini engeller.",
+    "Suyun donma sıcaklığını yükseltir."
+   ],
+   "explanation": "Vücudun büyük kısmı sudur. Su ısıyı yavaş aldığı ve yavaş verdiği için dış ortam sıcaklığı değişse de vücut sıcaklığı ani değişmez. Su enerji vermez."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "prompt": "Sebze ve tam tahıllı gıdalarda bol bulunan “lif”in büyük kısmı, bitki hücre çeperinde bulunan ve insanların sindiremediği bir karbohidrattır. Bu karbohidrat hangisidir?",
+   "options": [
+    "Selüloz",
+    "Glikojen",
+    "Nişasta",
+    "Laktoz"
+   ],
+   "explanation": "Selüloz bitki hücre çeperinin yapısındaki bir polisakkarittir; insanlarda onu sindiren enzim yoktur ama bağırsak hareketlerine yardım eder. Glikojen hayvanlarda depolanır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "prompt": "Bir sporcunun beslenme planında, kasların onarımı ve gelişimi için yapı taşı amino asitler olan bir besin grubunun artırılması öneriliyor. Bu besin grubu hangisidir?",
+   "options": [
+    "Protein",
+    "Karbohidrat",
+    "Lipit (yağ)",
+    "Vitamin"
+   ],
+   "explanation": "Proteinlerin yapı taşı amino asitlerdir. Kas dokusunun onarımı ve büyümesi için proteinler gereklidir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "prompt": "A, D, E ve K vitaminleri yağda çözünen vitaminlerdir. Bu özellikleri nedeniyle hangisi söylenebilir?",
+   "options": [
+    "Vücutta depolanabilir; aşırı alınmaları zararlı olabilir.",
+    "Vücutta hiç depolanamaz; fazlası hemen atılır.",
+    "Yalnızca bol suyla birlikte alındıklarında emilir.",
+    "Vücuda enerji vermek için parçalanırlar."
+   ],
+   "explanation": "Yağda çözünen vitaminler yağ dokusunda ve karaciğerde depolanabilir; bu yüzden takviyelerin fazla alınması zararlı olabilir. Vitaminler enerji vermez."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.7",
+   "prompt": "Bir öğrenci patates dilimine birkaç damla iyot çözeltisi damlatıyor ve damlattığı yerin rengi koyu mavi-mor oluyor. Bu sonuç patateste hangi molekülün varlığını gösterir?",
+   "options": [
+    "Nişasta",
+    "Protein",
+    "Yağ",
+    "Glikoz"
+   ],
+   "explanation": "İyot çözeltisi nişasta ile koyu mavi-mor renk verir. Glikoz gibi basit şekerler iyotla bu rengi vermez."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.7",
+   "prompt": "Bir öğrenci ceviz içini beyaz bir kâğıda sürtüyor. Kâğıtta, ışığa tutulunca ışığı geçiren yarı saydam bir leke kalıyor. Bu deney cevizde hangi molekülün varlığını gösterir?",
+   "options": [
+    "Lipit (yağ)",
+    "Protein",
+    "Nişasta",
+    "C vitamini"
+   ],
+   "explanation": "Yağlar kâğıtta kurumayan, ışığı geçiren yarı saydam leke bırakır. Bu basit deney besinlerde lipit varlığını gösterir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "Bir deneyde tükürük (amilaz enzimi) ile nişastanın sindirimi 10 °C’de yavaş, 37 °C’de en hızlı gerçekleşiyor; 70 °C’de ise hiç gerçekleşmiyor. 70 °C’de sindirimin olmamasının nedeni nedir?",
+   "options": [
+    "Yüksek sıcaklık enzimin yapısını bozmuştur.",
+    "Yüksek sıcaklıkta nişasta miktarı artmıştır.",
+    "Yüksek sıcaklıkta enzim sayısı çok artmıştır.",
+    "Enzimler yalnızca 10 °C’de çalışabilir."
+   ],
+   "explanation": "Enzimler protein yapılıdır. Uygun sıcaklığın çok üzerinde yapıları bozulur ve görevlerini yapamaz. İnsan enzimleri için uygun sıcaklık yaklaşık 37 °C’dir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "Midede proteinleri sindiren pepsin enzimi en iyi asidik ortamda (pH yaklaşık 2) çalışır. Pepsin, pH’si 8 olan bir ortama konursa ne olması beklenir?",
+   "options": [
+    "Etkinliği büyük ölçüde azalır.",
+    "Etkinliği çok artar.",
+    "Etkinliği değişmez.",
+    "Nişastayı sindirmeye başlar."
+   ],
+   "explanation": "Her enzimin en iyi çalıştığı bir pH aralığı vardır. Pepsin asidik ortama uyumludur; bazik ortamda etkinliği büyük ölçüde azalır. Enzimler belirli substratlara özgüdür."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Kas hücreleri hareket için çok fazla enerji (ATP) kullanır. Kas hücrelerinde, deri hücrelerine göre daha fazla sayıda bulunması beklenen yapı hangisidir?",
+   "options": [
+    "Mitokondri",
+    "Kloroplast",
+    "Büyük merkezî koful",
+    "Hücre çeperi"
+   ],
+   "explanation": "Mitokondri, hücresel solunumla ATP üretilen organeldir. Kloroplast, büyük merkezî koful ve hücre çeperi bitki hücrelerine özgü yapılardır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "prompt": "Akyuvarlar, vücuda giren bakterileri hücre zarlarıyla sararak hücrelerinin içine alır ve yok eder. Bu madde geçişi hangisidir?",
+   "options": [
+    "Endositoz (fagositoz)",
+    "Ekzositoz",
+    "Basit difüzyon",
+    "Ozmoz"
+   ],
+   "explanation": "Büyük parçacıkların zarla sarılarak hücre içine alınması endositozdur; katı parçaların alınmasına fagositoz denir. Ekzositoz maddelerin hücre dışına atılmasıdır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Salatalık dilimleri çok tuzlu suda bir süre bekletilince büzüşüp yumuşuyor. Bunun nedeni hangisidir?",
+   "options": [
+    "Su, ozmozla hücrelerden tuzlu suya geçer.",
+    "Su, ozmozla tuzlu sudan hücrelere geçer.",
+    "Tuz, aktif taşımayla hücrelerden dışarı pompalanır.",
+    "Hücreler endositozla tuzu içlerine alır."
+   ],
+   "explanation": "Ozmozda su, su derişiminin yüksek olduğu yerden (hücre içi) düşük olduğu yere (tuzlu su) geçer. Hücreler su kaybedip büzüşür. Bu pasif bir geçiştir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "prompt": "İkili adlandırmaya göre ev kedisinin bilimsel adı Felis catus’tur. Bu addaki “Felis” kelimesi neyi gösterir?",
+   "options": [
+    "Cins adını",
+    "Âlem adını",
+    "Takım adını",
+    "Familya adını"
+   ],
+   "explanation": "Linne’nin ikili adlandırmasında ilk kelime cins adıdır (büyük harfle başlar), ikinci kelime tür belirtecidir. İkisi birlikte türün bilimsel adını oluşturur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "prompt": "Aşırı tuzlu bir gölden alınan örnekte bir canlı bulunuyor: tek hücreli, çekirdeği zarla çevrili değil ve hücre çeperinde peptidoglikan yok. Bu canlı büyük olasılıkla hangi gruptadır?",
+   "options": [
+    "Arkeler",
+    "Bakteriler",
+    "Protistler",
+    "Mantarlar"
+   ],
+   "explanation": "Çekirdeği zarla çevrili olmayan canlılar bakteriler ve arkelerdir. Bakterilerin hücre çeperinde peptidoglikan bulunur, arkelerde bulunmaz. Arkeler aşırı tuzlu ortamlarda yaşayabilir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.6",
+   "prompt": "Türkiye, yüzölçümüne göre çok sayıda bitki ve hayvan türüne ev sahipliği yapar. Bunun nedenlerinden biri hangisidir?",
+   "options": [
+    "Farklı iklim tiplerinin ve yer şekillerinin bir arada bulunması",
+    "Ülkenin her yerinde aynı iklimin görülmesi",
+    "Yüzölçümünün tamamının ormanlarla kaplı olması",
+    "Ülkede hiç dağlık alan bulunmaması"
+   ],
+   "explanation": "Farklı iklimler, dağlar, ovalar, kıyılar ve göller farklı yaşam alanları oluşturur. Yaşam alanı çeşitliliği tür çeşitliliğini artırır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.6",
+   "prompt": "Buğday türünün kuraklığa dayanıklı, hastalığa dirençli veya erken olgunlaşan farklı yerel çeşitleri vardır. Bu durum biyoçeşitliliğin hangi unsuruna örnektir?",
+   "options": [
+    "Genetik çeşitlilik",
+    "Ekosistem çeşitliliği",
+    "Tür çeşitliliği",
+    "Habitat kaybı"
+   ],
+   "explanation": "Aynı tür içindeki bireylerin farklı kalıtsal özellikler taşıması genetik çeşitliliktir. Yerel çeşitlerin korunması gıda güvenliği için önemlidir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.4",
+   "prompt": "Aşağıdakilerden hangisi bütün canlıların ortak özelliklerinden biridir?",
+   "options": [
+    "Hücreden oluşma",
+    "Fotosentez yapma",
+    "Yer değiştirme",
+    "Akciğerle solunum yapma"
+   ],
+   "explanation": "Bütün canlılar bir ya da daha çok hücreden oluşur. Fotosentezi yalnızca bitki ve bazı canlılar yapar; bitkiler yer değiştirmez; akciğer yalnızca bazı hayvanlarda vardır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.5",
+   "prompt": "Kanda oksijen taşıyan hemoglobinin yapısında bulunan ve eksikliğinde kansızlık görülen mineral hangisidir?",
+   "options": [
+    "Demir",
+    "Kalsiyum",
+    "İyot",
+    "Sodyum"
+   ],
+   "explanation": "Demir hemoglobinin yapısına katılır ve oksijen taşınmasında görev alır; eksikliğinde kansızlık (anemi) görülür. Kalsiyum kemik, iyot tiroit hormonu için gereklidir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "prompt": "Ekmek, makarna ve patateste en çok bulunan organik molekül hangisidir?",
+   "options": [
+    "Karbohidrat (nişasta)",
+    "Protein",
+    "Yağ",
+    "Vitamin"
+   ],
+   "explanation": "Bu besinler bitkisel nişasta bakımından zengindir; nişasta bir karbohidrattır ve vücudun temel enerji kaynağıdır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.2",
+   "prompt": "Bir öğrenci, ışık süresinin fasulye bitkisinin boyuna etkisini araştırıyor. Bitkileri 4, 8 ve 12 saat ışıkta tutuyor; su miktarı, toprak türü ve sıcaklık bütün saksılarda aynıdır.\nBu deneyde bağımsız değişken hangisidir?",
+   "options": [
+    "Işık süresi",
+    "Bitkinin boyu",
+    "Su miktarı",
+    "Toprak türü"
+   ],
+   "explanation": "Araştırmacının değiştirdiği değişken bağımsız değişkendir: ışık süresi. Bitkinin boyu ölçülen (bağımlı) değişkendir; su, toprak ve sıcaklık sabit (kontrol) değişkenlerdir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.7",
+   "prompt": "Bir besin örneğine iyot çözeltisi damlatıldığında renk mavi-siyaha dönüyor.\nBu sonuç besinde hangi molekülün bulunduğunu gösterir?",
+   "options": [
+    "Nişasta",
+    "Protein",
+    "Yağ",
+    "Glikoz"
+   ],
+   "explanation": "İyot çözeltisi nişastayla mavi-siyah renk verir. Protein için biüre çözeltisi (mor), yağ için kâğıtta yağ lekesi testi kullanılır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "Bir enzim 37 °C’de en hızlı çalışıyor; 70 °C’ye ısıtıldıktan sonra soğutulsa bile artık çalışmıyor.\nBunun nedeni hangisidir?",
+   "options": [
+    "Yüksek sıcaklıkta enzimin yapısı kalıcı olarak bozulmuştur.",
+    "Enzim soğukta çalışmaz.",
+    "Enzim tepkimede harcanıp bitmiştir.",
+    "Enzimin yapısı yağdan oluşur ve erimiştir."
+   ],
+   "explanation": "Enzimler protein yapılıdır. Yüksek sıcaklık protein yapısını kalıcı olarak bozar (denatürasyon). Düşük sıcaklıkta ise enzim yalnızca yavaşlar, sıcaklık uygun olunca yeniden çalışır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.3",
+   "prompt": "Bir araştırmacı, ilaç deneyine katılan kişilere deneyin risklerini anlatmadan onların izni olmadan ilaç veriyor.\nBu davranış hangi bilim etiği ilkesine aykırıdır?",
+   "options": [
+    "Katılımcıların bilgilendirilmiş onayının alınması",
+    "Sonuçların tekrarlanabilir olması",
+    "Deneyin kontrol grubu içermesi",
+    "Verilerin grafikle gösterilmesi"
+   ],
+   "explanation": "İnsanlarla yapılan araştırmalarda katılımcılar riskler hakkında bilgilendirilmeli ve gönüllü olarak onay vermelidir. Bu ilke çiğnenmiştir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.5",
+   "prompt": "Sıcak bir günde uzun süre koşan bir sporcu çok terliyor ve yalnızca saf su içiyor. Bir süre sonra kas krampları yaşıyor.\nBu durumun en olası açıklaması hangisidir?",
+   "options": [
+    "Terle kaybedilen sodyum ve potasyum gibi mineraller yerine konmamıştır.",
+    "Sporcu fazla protein almıştır.",
+    "Saf su vücutta enerjiye dönüşmüştür.",
+    "Kaslarda nişasta birikmiştir."
+   ],
+   "explanation": "Terle su yanında sodyum ve potasyum gibi mineraller de kaybedilir. Bu mineraller kasların düzgün kasılması için gereklidir; yalnızca su içmek bu kaybı karşılamaz."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "prompt": "Bir hücrede bulunan bir molekülün yapı birimleri amino asitlerdir ve bu molekül vücutta hem yapı malzemesi hem de enzim olarak görev yapabilmektedir.\nBu molekül hangisidir?",
+   "options": [
+    "Protein",
+    "Karbohidrat",
+    "Lipit",
+    "Nükleik asit"
+   ],
+   "explanation": "Proteinlerin yapı birimi amino asittir. Proteinler kas, saç gibi yapılara katılır ve enzim olarak tepkimeleri hızlandırır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.2",
+   "prompt": "Bir deneyde iki grup bitkiden birine gübre verilmiş, diğerine verilmemiştir. Gübre verilen grup daha çok büyümüştür.\nBu deneyin güvenilir olması için en çok neye dikkat edilmelidir?",
+   "options": [
+    "Gübre dışındaki bütün koşulların iki grupta aynı tutulmasına",
+    "Gübre verilen grubun daha güneşli yere konmasına",
+    "Her grupta yalnızca bir bitki kullanılmasına",
+    "Sonuçların tahmin edilerek yazılmasına"
+   ],
+   "explanation": "Sonucun gübreden kaynaklandığını söyleyebilmek için yalnızca gübre değişmeli, diğer koşullar aynı kalmalıdır. Her grupta çok sayıda bitki kullanmak da güvenilirliği artırır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Hücrede enerji (ATP) üretiminden sorumlu organel hangisidir?",
+   "options": [
+    "Mitokondri",
+    "Ribozom",
+    "Koful",
+    "Golgi cisimciği"
+   ],
+   "explanation": "Mitokondri, besinlerin oksijenle parçalanarak ATP üretildiği organeldir. Ribozom protein sentezler, koful depolar, Golgi paketleyip salgılar."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "prompt": "Sınıflandırma basamaklarından hangisi en fazla sayıda canlıyı içerir?",
+   "options": [
+    "Âlem",
+    "Tür",
+    "Cins",
+    "Takım"
+   ],
+   "explanation": "Basamaklar büyükten küçüğe âlem, şube, sınıf, takım, aile, cins, türdür. Âlem en geniş basamaktır; tür en dardır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.6",
+   "prompt": "Aşağıdakilerden hangisi biyoçeşitliliği azaltan bir etkendir?",
+   "options": [
+    "Ormanların tahrip edilmesi",
+    "Milli parkların korunması",
+    "Ağaçlandırma çalışmaları",
+    "Tohum bankası kurulması"
+   ],
+   "explanation": "Ormanların yok edilmesi pek çok canlının yaşam alanını ortadan kaldırır ve biyoçeşitliliği azaltır. Diğerleri biyoçeşitliliği korumaya yönelik çalışmalardır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "prompt": "Glikoz molekülleri, bağırsak hücrelerine az yoğun ortamdan çok yoğun ortama doğru taşınabiliyor.\nBu taşıma için hangisi doğrudur?",
+   "options": [
+    "Aktif taşımadır ve ATP harcanır.",
+    "Basit difüzyondur ve ATP harcanmaz.",
+    "Osmozdur.",
+    "Kolaylaştırılmış difüzyondur ve yoğunluk farkı yönündedir."
+   ],
+   "explanation": "Maddenin az yoğun ortamdan çok yoğun ortama, yani yoğunluk farkına karşı taşınması aktif taşımadır ve enerji (ATP) gerektirir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Taze bir havuç dilimi çok tuzlu suya konuyor. Birkaç saat sonra dilim yumuşayıp küçülüyor.\nBunun nedeni hangisidir?",
+   "options": [
+    "Havuç hücrelerinden tuzlu suya osmozla su çıkmıştır.",
+    "Tuz hücrelere girip hücreleri büyütmüştür.",
+    "Hücreler tuzlu suyu emmiştir.",
+    "Hücre duvarı erimiştir."
+   ],
+   "explanation": "Tuzlu su hücre içine göre daha yoğundur. Su, osmozla az yoğun ortamdan (hücre içi) çok yoğun ortama (tuzlu su) geçer; hücreler su kaybedip büzülür."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "prompt": "Bir canlının hücrelerinde zarla çevrili çekirdek ve mitokondri bulunuyor.\nBu canlı hangi üst âleme aittir?",
+   "options": [
+    "Ökaryotlar",
+    "Bakteriler",
+    "Arkeler",
+    "Virüsler"
+   ],
+   "explanation": "Zarla çevrili çekirdeği ve zarlı organelleri olan canlılar ökaryotlardır. Bakteriler ve arkeler çekirdeksiz (prokaryot) canlılardır; virüsler hücre yapısında değildir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Pankreasın sindirim enzimi salgılayan hücrelerinde hangi organellerin çok sayıda bulunması beklenir?",
+   "options": [
+    "Ribozom ve Golgi cisimciği",
+    "Kloroplast ve koful",
+    "Sentrozom ve lizozom",
+    "Hücre duvarı ve kloroplast"
+   ],
+   "explanation": "Enzimler proteindir; ribozomlarda üretilir. Golgi cisimciği bu proteinleri paketleyip hücre dışına salgılar. Bu yüzden salgı yapan hücrelerde ikisi de çoktur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Bir öğrenci aynı büyüklükte üç patates dilimini saf su, %1 tuzlu su ve %10 tuzlu suya koyup 1 saat sonra tartıyor.\nBeklenen sonuç hangisidir?",
+   "options": [
+    "Saf sudaki dilimin kütlesi artar, %10 tuzlu sudakinin azalır.",
+    "Üç dilimin kütlesi de artar.",
+    "Saf sudaki dilimin kütlesi azalır, %10 tuzlu sudakinin artar.",
+    "Hiçbirinin kütlesi değişmez."
+   ],
+   "explanation": "Saf su hücreden daha az yoğundur; su hücreye girer ve kütle artar. %10 tuzlu su hücreden daha yoğundur; hücreden su çıkar ve kütle azalır. %1 tuzlu suda değişim az olur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "prompt": "Bir hücre, büyük bir bakteriyi zarıyla sararak içine alıyor ve kesecik içinde parçalıyor.\nBu olayla ilgili hangisi doğrudur?",
+   "options": [
+    "Endositozdur (fagositoz); ATP harcanır ve lizozomlar sindirimde görev alır.",
+    "Osmozdur; enerji harcanmaz.",
+    "Ekzositozdur; madde hücre dışına atılır.",
+    "Basit difüzyondur; bakteri zardan kendiliğinden geçer."
+   ],
+   "explanation": "Büyük taneciklerin zarla sarılıp hücre içine alınması endositozdur (katı tanecikler için fagositoz); enerji gerektirir. İçeri alınan kesecik lizozomla birleşip sindirilir."
+  }
+ ]
+}

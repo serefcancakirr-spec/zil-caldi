@@ -1,0 +1,561 @@
+{
+ "grade": "11",
+ "subject": "İngilizce",
+ "themes": [
+  "B1 · Dilbilgisi",
+  "B1 · Kelime"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "I ___ this film three times, so I already know the ending.",
+   "options": [
+    "have seen",
+    "saw",
+    "am seeing",
+    "see"
+   ],
+   "explanation": "Ne zaman olduğu söylenmeyen ve etkisi şimdi süren bir deneyim anlatılıyor; present perfect: have seen."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "We have lived in this flat ___ 2019.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "explanation": "Başlangıç noktasıyla (2019) “since”, süreyle (five years) “for” kullanılır."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "Don’t worry about the dishes. I ___ washed them.",
+   "options": [
+    "have just",
+    "just have",
+    "am just",
+    "was just"
+   ],
+   "explanation": "“just” present perfect’te “have” ile V3 arasına girer: I have just washed them (az önce yıkadım)."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "If it ___ tomorrow, we will stay at home.",
+   "options": [
+    "rains",
+    "will rain",
+    "rained",
+    "would rain"
+   ],
+   "explanation": "Birinci tip koşulda “if” cümleciği geniş zamandadır: If it rains, … will … “If it will rain” sık yapılan bir hatadır."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "If I ___ more free time, I would learn to play the piano.",
+   "options": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ],
+   "explanation": "Hayalî durumlar için ikinci tip koşul: If + past simple, would + fiil."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "English ___ in many countries.",
+   "options": [
+    "is spoken",
+    "speaks",
+    "is speaking",
+    "spoken"
+   ],
+   "explanation": "Dil konuşan değil, konuşulandır: edilgen yapı “is + V3” → is spoken."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "This bridge ___ in 1973.",
+   "options": [
+    "was built",
+    "built",
+    "is built",
+    "has built"
+   ],
+   "explanation": "Köprü geçmişte inşa edilmiştir: past simple edilgen “was + V3”."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "He asked me where I ___ .",
+   "options": [
+    "lived",
+    "do live",
+    "did live",
+    "does live"
+   ],
+   "explanation": "Aktarılan sorularda soru düzeni bozulur ve zaman bir geri gider: where I lived. “do/did” kullanılmaz."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "When I was a child, I ___ be afraid of the dark.",
+   "options": [
+    "used to",
+    "use to",
+    "was used to",
+    "am used to"
+   ],
+   "explanation": "Geçmişteki ama artık olmayan alışkanlıklar “used to + fiil” ile anlatılır. “be used to” bir şeye alışkın olmaktır."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "That’s the student ___ project won the science fair.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "who's"
+   ],
+   "explanation": "Sahiplik bildiren ilgi zamiri “whose” olur: projesi kazanan öğrenci. “who’s” = who is."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "I’m looking forward to ___ you next week.",
+   "options": [
+    "seeing",
+    "see",
+    "to see",
+    "saw"
+   ],
+   "explanation": "“look forward to” kalıbındaki “to” bir edattır, bu yüzden fiil -ing alır: looking forward to seeing."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "He has been running for an hour. He ___ be tired.",
+   "options": [
+    "must",
+    "can't",
+    "mustn't",
+    "needn't"
+   ],
+   "explanation": "Güçlü bir çıkarım için “must” kullanılır (yorgun olmalı). “mustn’t” yasak bildirir, çıkarım değil."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "When we arrived at the cinema, the film ___ already started.",
+   "options": [
+    "had",
+    "has",
+    "was",
+    "did"
+   ],
+   "explanation": "Geçmişteki bir olaydan (vardık) daha önce olan olay past perfect ile anlatılır: had started."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "He isn’t old ___ to get a driving licence.",
+   "options": [
+    "enough",
+    "too",
+    "very",
+    "so"
+   ],
+   "explanation": "“enough” sıfattan sonra gelir: old enough (yeterince yaşlı)."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "It was ___ a good book that I read it in two days.",
+   "options": [
+    "such",
+    "so",
+    "too",
+    "very"
+   ],
+   "explanation": "“a + sıfat + isim” öncesinde “such” kullanılır: such a good book. “so” yalnız sıfatla gelir (so good)."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "You’re coming to the party, ___ ?",
+   "options": [
+    "aren't you",
+    "don't you",
+    "isn't it",
+    "are you"
+   ],
+   "explanation": "Olumlu cümleye olumsuz soru eki eklenir; yardımcı fiil “are” olduğu için: aren’t you?"
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "I’ve bought the flour and eggs. I ___ make a cake.",
+   "options": [
+    "am going to",
+    "will",
+    "would",
+    "was"
+   ],
+   "explanation": "Önceden yapılmış bir plan (malzemeler alındı) “be going to” ile anlatılır."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "You look tired. ___ you been studying all night?",
+   "options": [
+    "Have",
+    "Did",
+    "Were",
+    "Are"
+   ],
+   "explanation": "Present perfect continuous “have been + -ing” ile kurulur; soru: Have you been studying…?"
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "This phone is ___ cheaper than the old one.",
+   "options": [
+    "much",
+    "more",
+    "very",
+    "most"
+   ],
+   "explanation": "Karşılaştırmayı güçlendirmek için “much” kullanılır: much cheaper. “very cheaper” yanlıştır."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "I knocked, but ___ answered the door.",
+   "options": [
+    "nobody",
+    "anybody",
+    "nothing",
+    "anything"
+   ],
+   "explanation": "Olumlu fiille (answered) olumsuz anlam için “nobody” kullanılır. “anybody” olumsuz fiil ister."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "My little sister is afraid ___ spiders.",
+   "options": [
+    "of",
+    "from",
+    "with",
+    "to"
+   ],
+   "explanation": "Kalıp “afraid of” şeklindedir. Türkçedeki “-den korkmak” yüzünden “from” seçmek sık yapılan bir hatadır."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "My parents let me ___ late on Saturdays.",
+   "options": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "explanation": "“let + kişi + fiilin yalın hâli” kalıbı kullanılır: let me stay. “to” eklenmez."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "You won’t pass ___ you study harder.",
+   "options": [
+    "unless",
+    "if",
+    "when",
+    "because"
+   ],
+   "explanation": "“unless” = if … not (-mezsen). Daha çok çalışmazsan geçemezsin."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "___ it was raining, we went for a walk.",
+   "options": [
+    "Although",
+    "Despite",
+    "However",
+    "Because of"
+   ],
+   "explanation": "Cümlecikten (it was raining) önce “although” gelir. “despite” isim ya da -ing alır (despite the rain)."
+  },
+  {
+   "theme": "B1 · Dilbilgisi",
+   "prompt": "The teacher made us ___ the essay again.",
+   "options": [
+    "write",
+    "to write",
+    "writing",
+    "wrote"
+   ],
+   "explanation": "“make + kişi + fiilin yalın hâli”: made us write."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Before an important exam, try to ___ a good night’s sleep.",
+   "options": [
+    "get",
+    "make",
+    "do",
+    "take"
+   ],
+   "explanation": "Kalıp “get a good night’s sleep” (iyi bir gece uykusu çekmek) şeklindedir. “uyku yapmak” yüzünden “make” seçmek sık yapılan bir hatadır."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "I need to ___ a decision about which university to choose.",
+   "options": [
+    "make",
+    "do",
+    "give",
+    "have"
+   ],
+   "explanation": "Karar vermek “make a decision” olur. Türkçedeki “karar vermek” yüzünden “give” seçmek sık yapılan bir hatadır."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Could you ___ attention, please? This part is important.",
+   "options": [
+    "pay",
+    "do",
+    "make",
+    "spend"
+   ],
+   "explanation": "Dikkat etmek “pay attention” kalıbıyla söylenir."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Can you ___ my cat while I’m on holiday?",
+   "options": [
+    "look after",
+    "look for",
+    "look up",
+    "look at"
+   ],
+   "explanation": "“look after” bakmak, ilgilenmek demektir. look for = aramak, look at = bakmak (gözle)."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "I don’t know this word. I’ll ___ it in the dictionary.",
+   "options": [
+    "look up",
+    "look after",
+    "look out",
+    "look into"
+   ],
+   "explanation": "Sözlükte bir kelimeye bakmak “look up” ile söylenir."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "The concert was ___ because the singer was ill.",
+   "options": [
+    "cancelled",
+    "celebrated",
+    "repaired",
+    "invited"
+   ],
+   "explanation": "Şarkıcı hasta olduğu için konser iptal edildi: cancelled."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Many students feel a lot of ___ before exams.",
+   "options": [
+    "stress",
+    "stretch",
+    "strength",
+    "struggle"
+   ],
+   "explanation": "Sınav öncesi hissedilen gerginlik “stress” olur. stretch = germek, strength = güç."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Our teacher ___ us to use a dictionary.",
+   "options": [
+    "advised",
+    "suggested",
+    "said",
+    "explained"
+   ],
+   "explanation": "“advise + kişi + to” kalıbı doğrudur. “suggest us to” sık yapılan bir hatadır; suggest kişi + to almaz."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "I ___ my best, but I couldn’t finish the race.",
+   "options": [
+    "did",
+    "made",
+    "gave",
+    "took"
+   ],
+   "explanation": "Elinden geleni yapmak “do your best” olur."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "The museum is free, so you don’t have to pay an entrance ___ .",
+   "options": [
+    "fee",
+    "bill",
+    "salary",
+    "tip"
+   ],
+   "explanation": "Giriş ücreti “entrance fee” olur. bill = fatura, salary = maaş, tip = bahşiş."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "She was ___ when she won the scholarship.",
+   "options": [
+    "delighted",
+    "disappointed",
+    "annoyed",
+    "ashamed"
+   ],
+   "explanation": "Burs kazanan kişi çok sevinir: delighted. disappointed = hayal kırıklığına uğramış."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Please ___ the form and give it back to the secretary.",
+   "options": [
+    "fill in",
+    "fill up",
+    "give up",
+    "turn up"
+   ],
+   "explanation": "Form doldurmak “fill in” ile söylenir. “fill up” bir kabı tamamen doldurmaktır."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "He ___ smoking last year and feels much healthier now.",
+   "options": [
+    "gave up",
+    "gave in",
+    "took up",
+    "set up"
+   ],
+   "explanation": "“give up” bir alışkanlığı bırakmaktır. “take up” bir uğraşa başlamaktır."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "It’s a ___ that you can’t come to the party.",
+   "options": [
+    "pity",
+    "sorry",
+    "sad",
+    "regret"
+   ],
+   "explanation": "“It’s a pity” (ne yazık) kalıbıdır. “a sorry / a sad” bu kalıpta kullanılmaz."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Turn ___ the lights when you leave the room.",
+   "options": [
+    "off",
+    "up",
+    "over",
+    "back"
+   ],
+   "explanation": "Işığı kapatmak “turn off” olur. turn up = sesini açmak, turn over = çevirmek."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "The ___ of living in big cities is getting higher every year.",
+   "options": [
+    "cost",
+    "price",
+    "value",
+    "money"
+   ],
+   "explanation": "Hayat pahalılığı “the cost of living” kalıbıyla söylenir."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "My cousin and I ___ along very well; we never argue.",
+   "options": [
+    "get",
+    "go",
+    "come",
+    "take"
+   ],
+   "explanation": "İyi geçinmek “get along (with)” ile söylenir."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "We ___ a great time at the summer camp.",
+   "options": [
+    "had",
+    "spent",
+    "did",
+    "made"
+   ],
+   "explanation": "İyi vakit geçirmek “have a great time” olur. “spent a great time” Türkçeden çeviri bir hatadır; “spend” süreyle kullanılır (spent two weeks)."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "The weather ___ says it will be sunny all weekend.",
+   "options": [
+    "forecast",
+    "predict",
+    "guess",
+    "foresee"
+   ],
+   "explanation": "Hava tahmini “weather forecast” olur. “predict”, “guess” ve “foresee” fiildir; burada bir isim gerekir."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "I can’t ___ to buy a new laptop right now.",
+   "options": [
+    "afford",
+    "allow",
+    "effort",
+    "offer"
+   ],
+   "explanation": "Bir şeye parası yetmek “afford” ile söylenir. effort = çaba (isim)."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Our flight was ___ for two hours because of the snow.",
+   "options": [
+    "delayed",
+    "missed",
+    "lost",
+    "waited"
+   ],
+   "explanation": "Uçuşun ertelenmesi, gecikmesi “delayed” ile söylenir."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "Can you ___ me to call grandma tonight?",
+   "options": [
+    "remind",
+    "remember",
+    "memorize",
+    "mention"
+   ],
+   "explanation": "“remind” birine bir şeyi hatırlatmaktır. “remember” kendin hatırlamaktır."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "There’s a ___ of 20% on all shoes this week.",
+   "options": [
+    "discount",
+    "receipt",
+    "change",
+    "refund"
+   ],
+   "explanation": "İndirim “discount” olur. receipt = fiş, change = para üstü, refund = para iadesi."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "My brother is very ___ ; he always tells the truth.",
+   "options": [
+    "honest",
+    "lazy",
+    "rude",
+    "shy"
+   ],
+   "explanation": "Her zaman doğruyu söyleyen kişi “honest” (dürüst) olur."
+  },
+  {
+   "theme": "B1 · Kelime",
+   "prompt": "She ___ a lot of money on clothes.",
+   "options": [
+    "spends",
+    "pays",
+    "costs",
+    "buys"
+   ],
+   "explanation": "Bir şeye para harcamak “spend money on” ile söylenir. “pay” ödemektir ve “for” alır (pay for)."
+  }
+ ]
+}

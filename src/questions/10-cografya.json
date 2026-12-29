@@ -1,0 +1,311 @@
+{
+ "grade": "10",
+ "subject": "Coğrafya",
+ "themes": [
+  "Coğrafyanın Doğası",
+  "Mekânsal Bilgi Teknolojileri",
+  "Doğal Sistemler ve Süreçler",
+  "Beşerî Sistemler ve Süreçler",
+  "Ekonomik Faaliyetler ve Etkileri",
+  "Afetler ve Sürdürülebilir Çevre",
+  "Bölgeler, Ülkeler ve Küresel Bağlantılar"
+ ],
+ "outcomes": {
+  "COĞ.10.1.1": "Örnek olay, olgu ve/veya mekânı coğrafyanın temel kavramları ile ilişkilendirebilme",
+  "COĞ.10.2.1": "Örnek uygulamalar üzerinden CBS ve uzaktan algılamanın kullanım alanlarını özetleyebilme",
+  "COĞ.10.2.2": "Mekânsal bilgi teknolojilerini kullanarak altlık haritalar üzerinde mekânsal veriler oluşturabilme",
+  "COĞ.10.3.1": "Yerkürenin tektonik yapısını çözümleyebilme",
+  "COĞ.10.3.2": "Yeryüzü şekillerinin oluşumunda etkili olan aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri yapılandırabilme",
+  "COĞ.10.3.3": "Yeryüzü şekillerinin oluşumunu aşınım ve birikim süreçleri açısından çözümleyebilme",
+  "COĞ.10.3.4": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha/sanal saha çalışmalarıyla araştırabilme",
+  "COĞ.10.3.5": "Yakın çevresindeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
+  "COĞ.10.4.1": "Yerleşme yeri seçiminde ve yerleşmelerin gelişiminde etkili olan coğrafi faktörleri sorgulayabilme",
+  "COĞ.10.4.2": "Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme",
+  "COĞ.10.5.1": "Ekonomik faaliyetleri sektörlere göre sınıflandırabilme",
+  "COĞ.10.5.2": "Ekonomik sektörlerin dağılımını gösteren tablo, grafik, şekil ve/veya diyagramlar üzerinden farklı gelişmişlik seviyesine sahip ülkeleri karşılaştırabilme",
+  "COĞ.10.5.3": "Ekonomik sektörlerin Türkiye ekonomisindeki yeri ve önemini gösteren tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+  "COĞ.10.6.1": "Afetlerle mücadelede iyi uygulama örneklerini sorgulayabilme",
+  "COĞ.10.6.2": "Afete dirençli yaşam alanlarının coğrafi koşullarını çözümleyebilme",
+  "COĞ.10.6.3": "Mekânın özelliklerine göre afetlerden korunma uygulamalarına karar verebilme",
+  "COĞ.10.6.4": "Afetlerden korunma amacı ile afet bilinci oluşturmanın faydalarını yansıtabilme",
+  "COĞ.10.7.1": "Türk dünyasının ortak kültürel özellikleri hakkında analojik çıkarım yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.10.1.1",
+   "prompt": "Bir köyün halkı yıllarca çevredeki ormanı yakacak olarak kullanmış ve orman alanı küçülmüştür. Bu durum coğrafyanın hangi temel kavramıyla en çok ilgilidir?",
+   "options": [
+    "İnsan-çevre etkileşimi",
+    "Matematik konum",
+    "Harita ölçeği",
+    "Yerel saat farkı"
+   ],
+   "explanation": "İnsanların doğal çevreyi kullanması ve değiştirmesi, çevrenin de insan yaşamını etkilemesi insan-çevre etkileşimidir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.1",
+   "prompt": "Bir orman yangınından sonra uzmanlar uydu görüntülerini karşılaştırarak yanan alanın büyüklüğünü belirliyor. Bu çalışmada kullanılan yöntem hangisidir?",
+   "options": [
+    "Uzaktan algılama",
+    "Anket uygulama",
+    "Nüfus sayımı",
+    "Arazide tek tek ölçüm"
+   ],
+   "explanation": "Uzaktan algılama, yeryüzü hakkında bilgiyi uydu veya hava araçlarıyla, alana temas etmeden toplamaktır. Afetlerin etkisini belirlemede sık kullanılır."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.2",
+   "prompt": "Bir öğrenci CBS programında okul çevresindeki eczaneleri noktalarla, yolları çizgilerle, parkları ise alanlarla gösteriyor. Öğrencinin oluşturduğu bu veriler hangi türdendir?",
+   "options": [
+    "Nokta, çizgi ve alan verileri",
+    "Yalnızca sözel anket verileri",
+    "Ses ve video kayıtları",
+    "Nüfus piramidi verileri"
+   ],
+   "explanation": "CBS’de yeryüzündeki nesneler nokta (eczane), çizgi (yol) ve alan/poligon (park) olarak gösterilir. Bunlar vektör verileridir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Türkiye’de depremlerin sık görülmesinin temel nedeni hangisidir?",
+   "options": [
+    "Levhaların etkileşim alanında bulunması",
+    "Ekvator’a çok yakın bir konumda bulunması",
+    "Yüzölçümünün büyük kısmının ova olması",
+    "Üç tarafının denizlerle çevrili olması"
+   ],
+   "explanation": "Türkiye; Avrasya, Afrika ve Arap levhalarının etkileşim alanındadır. Afrika ve Arap levhalarının Avrasya levhasına doğru hareketi Kuzey ve Doğu Anadolu fayları gibi aktif fayları oluşturur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Dünyanın en yüksek dağlarının bulunduğu Himalayalar, Hindistan’ın bulunduğu levhanın Avrasya levhasına doğru ilerlemesiyle oluşmuştur. Bu dağların oluşumunu sağlayan levha hareketi hangisidir?",
+   "options": [
+    "İki kıta levhasının çarpışması",
+    "İki levhanın birbirinden uzaklaşması",
+    "Bir volkanın tek başına patlaması",
+    "Akarsuların vadileri derinleştirmesi"
+   ],
+   "explanation": "Kıta levhaları çarpıştığında kayaçlar kıvrılıp yükselir ve kıvrım dağları oluşur. Levhaların uzaklaştığı yerlerde ise okyanus ortası sırtları oluşur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "prompt": "Kalker (kireç taşı) bulunan yağışlı alanlarda yağmur suyu kayacı çözerek mağaralar, düdenler ve obruklar oluşturur. Bu yer şekillerine genel olarak ne ad verilir?",
+   "options": [
+    "Karstik şekiller",
+    "Buzul şekilleri",
+    "Rüzgâr şekilleri",
+    "Volkanik şekiller"
+   ],
+   "explanation": "Suyun kalker, jips gibi kayaçları çözmesiyle oluşan şekiller karstik şekillerdir. Kayacın türü ve yağış miktarı bu şekillerin oluşumunda belirleyicidir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "prompt": "Denizli’deki Pamukkale travertenleri, kalsiyum karbonat içeren sıcak su kaynaklarının akarken taşıdığı maddeleri çökeltmesiyle oluşmuştur. Bu şekil hangi grupta yer alır?",
+   "options": [
+    "Karstik birikim şekli",
+    "Buzul aşındırma şekli",
+    "Rüzgâr aşındırma şekli",
+    "Dalga aşındırma şekli"
+   ],
+   "explanation": "Travertenler, suda çözünmüş kalsiyum karbonatın çökelmesiyle oluşan karstik birikim şekilleridir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Bir akarsu denize döküldüğü yerde taşıdığı alüvyonları biriktirir ve zamanla üçgene benzeyen verimli bir ova oluşur. Bu yer şekli hangisidir?",
+   "options": [
+    "Delta",
+    "Kanyon",
+    "Peri bacası",
+    "Falez"
+   ],
+   "explanation": "Delta, akarsuyun taşıdığı malzemeyi ağız kısmında biriktirmesiyle oluşan bir birikim şeklidir. Kanyon ve falez aşınım şekilleridir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Kapadokya’daki peri bacaları, volkanik tüflerden oluşan arazinin sel suları ve rüzgârla aşındırılması sonucu oluşmuştur. Peri bacalarının üstünde sert bir “şapka” bulunmasının nedeni nedir?",
+   "options": [
+    "Sert kayacın altındaki yumuşak tüfü aşınmaya karşı koruması",
+    "Şapkaların insanlar tarafından sonradan yerleştirilmesi",
+    "Tepenin en çok aşınan kısım olması",
+    "Şapkanın buzulların taşıdığı bir kaya olması"
+   ],
+   "explanation": "Üstteki sert kayaç, altındaki yumuşak tüfün aşınmasını yavaşlatır. Çevresi aşınırken korunan kısımlar sütun gibi yükselir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.4",
+   "prompt": "Bir öğrenci grubu, yakınlarındaki bir derenin vadisini incelemek için saha çalışması yapacak. Çalışmaya başlamadan önce yapılması gereken en uygun hazırlık hangisidir?",
+   "options": [
+    "Amacı belirleyip harita, gözlem formu ve güvenlik planı hazırlamak",
+    "Hiç plan yapmadan vadide rastgele dolaşmak",
+    "Yalnızca fotoğraf çekmek için en riskli noktalara gitmek",
+    "Sonuçları sahaya gitmeden önce yazıp bitirmek"
+   ],
+   "explanation": "Saha çalışması amaç, yöntem ve güvenlik planlamasıyla başlar. Harita ve gözlem formu, verilerin düzenli toplanmasını sağlar."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.5",
+   "prompt": "Doğu Karadeniz’de evlerin çoğu yamaçlara dağınık biçimde kurulmuştur. Bunun yer şekilleriyle ilgili temel nedeni nedir?",
+   "options": [
+    "Arazinin engebeli olması ve düz alanların az bulunması",
+    "Bölgede hiç yağış görülmemesi",
+    "Bölgenin tamamının geniş ovalardan oluşması",
+    "Kıyıların buzullarla kaplı olması"
+   ],
+   "explanation": "Dağların kıyıya paralel uzandığı Doğu Karadeniz’de düz alan azdır. İnsanlar tarım yapabildikleri yamaçlara dağınık olarak yerleşmiştir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.1",
+   "prompt": "Tarih boyunca birçok şehir akarsu kenarlarında kurulmuştur. Bunun temel nedeni hangisidir?",
+   "options": [
+    "Su kaynağına, verimli toprağa ve ulaşıma yakınlık",
+    "Akarsu kenarlarının her zaman sel riskinden uzak olması",
+    "Akarsu kenarlarında hiç rüzgâr esmemesi",
+    "Bu alanların insanlar için en soğuk yerler olması"
+   ],
+   "explanation": "Su; içme, tarım, ulaşım ve ticaret için gereklidir. Bu nedenle yerleşme yeri seçiminde akarsular ve verimli ovalar önemli bir çekim faktörüdür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.2",
+   "prompt": "Zonguldak’ın bir şehir olarak gelişmesinde en etkili olan ekonomik fonksiyon hangisidir?",
+   "options": [
+    "Taş kömürü madenciliği",
+    "Kış turizmi merkezi",
+    "Pamuk ve tütün tarımı",
+    "Askerî üs bölgesi"
+   ],
+   "explanation": "Zonguldak, Türkiye’nin en önemli taş kömürü yataklarının bulunduğu yerdir. Şehrin nüfusu ve ekonomisi büyük ölçüde madencilikle gelişmiştir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.1",
+   "prompt": "Bir öğretmen, bir doktor ve bir banka çalışanının yaptığı işler hangi ekonomik sektörde yer alır?",
+   "options": [
+    "Hizmet sektörü",
+    "Tarım sektörü",
+    "Sanayi sektörü",
+    "Madencilik sektörü"
+   ],
+   "explanation": "Mal üretmeden insanlara hizmet sunan eğitim, sağlık, bankacılık gibi faaliyetler hizmet (üçüncül) sektörüdür."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.1",
+   "prompt": "Bir çiftçinin ürettiği buğday, bir fabrikada una dönüştürülüyor. Buğdayın una dönüştürülmesi hangi sektöre girer?",
+   "options": [
+    "Sanayi (ikincil) sektör",
+    "Tarım (birincil) sektör",
+    "Hizmet (üçüncül) sektör",
+    "Ormancılık sektörü"
+   ],
+   "explanation": "Doğadan doğrudan ürün elde etmek birincil (tarım), bu ürünleri işleyip yeni ürüne dönüştürmek ikincil (sanayi) sektördür."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.2",
+   "prompt": "Örnek bir ülkede çalışan nüfusun büyük kısmının tarımda, küçük bir kısmının sanayi ve hizmette çalıştığı görülüyor. Bu tablo ülkenin ekonomisi hakkında en çok neyi düşündürür?",
+   "options": [
+    "Tarıma dayalı, gelişmekte olan bir ekonomisi olduğunu",
+    "Teknolojide dünyanın en gelişmiş ülkesi olduğunu",
+    "Ekonomisinin tamamen hizmete dayandığını",
+    "Hiç tarım ürünü üretmediğini"
+   ],
+   "explanation": "Gelişmiş ülkelerde çalışanların çoğu hizmet ve sanayide, az bir kısmı tarımda çalışır. Tarımdaki payın çok yüksek olması genellikle gelişmekte olan ekonomileri gösterir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.10.5.3",
+   "prompt": "Bir öğrenci TÜİK verilerini kullanarak Türkiye’de çalışanların tarım, sanayi ve hizmet sektörlerine göre dağılımını tek bir grafikte göstermek istiyor. Bütünün parçalara dağılımını göstermek için en uygun grafik hangisidir?",
+   "options": [
+    "Daire (pasta) grafiği",
+    "Çizgi grafiği",
+    "Nüfus piramidi",
+    "Sıcaklık-yağış grafiği"
+   ],
+   "explanation": "Daire grafiği bir bütünün (tüm çalışanlar) parçalara nasıl dağıldığını gösterir. Çizgi grafiği ise zaman içindeki değişimi göstermek için kullanılır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.1",
+   "prompt": "Japonya’da okullarda düzenli deprem tatbikatları yapılır, binalar sıkı denetimden geçer ve halk afet anında ne yapacağını bilir. Bu iyi uygulama örneği neyi gösterir?",
+   "options": [
+    "Hazırlığın ve sağlam binaların kayıpları azalttığını",
+    "Depremlerin teknolojiyle tamamen önlenebildiğini",
+    "Tatbikatların afetlerde hiçbir işe yaramadığını",
+    "Depremlerin yalnızca Japonya’da görüldüğünü"
+   ],
+   "explanation": "Deprem doğal bir olaydır ve önlenemez; ancak hazırlık, eğitim ve dayanıklı binalar can ve mal kayıplarını büyük ölçüde azaltır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.2",
+   "prompt": "Bir belediye yeni bir konut alanı için yer arıyor. Afet riskleri açısından en uygun alan hangisidir?",
+   "options": [
+    "Fay hattından uzak, sağlam zeminli bir alan",
+    "Kurumuş bir dere yatağının içindeki düz alan",
+    "Eskiden göl olan, dolgu zeminli bir alan",
+    "Heyelan izleri görülen dik ve kaygan bir yamaç"
+   ],
+   "explanation": "Afete dirençli yerleşim için zemin, fay hattına uzaklık, sel ve heyelan riskleri birlikte değerlendirilmelidir. Dere yatakları ve dolgu zeminler risklidir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.3",
+   "prompt": "Dere kenarındaki bir evde yaşayan aile için şiddetli yağış uyarısı yapıldı. Sel riskine karşı en doğru davranış hangisidir?",
+   "options": [
+    "Resmî uyarıları izleyip önceden belirlenen yüksek bir yere geçmek",
+    "Selin nasıl aktığını görmek için dere kenarına gitmek",
+    "Evin bodrum katına inip orada beklemek",
+    "Su basmış yoldan araçla hızla geçmeye çalışmak"
+   ],
+   "explanation": "Sel riskinde yüksek ve güvenli yerlere gidilmeli, bodrum katlardan ve su basmış yollardan uzak durulmalıdır. Kısa bir su akıntısı bile araçları sürükleyebilir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.4",
+   "prompt": "Bir okulda öğrencilere deprem çantası hazırlatılıyor ve yılda birkaç kez tatbikat yapılıyor. Bu çalışmaların en önemli faydası nedir?",
+   "options": [
+    "Afet anında paniği azaltıp doğru davranışları hızlandırması",
+    "Depremlerin daha seyrek olmasını sağlaması",
+    "Okul binasını otomatik olarak sağlamlaştırması",
+    "Deprem dalgalarını okula ulaşmadan durdurması"
+   ],
+   "explanation": "Afet bilinci, insanların afet anında ne yapacağını önceden bilmesini sağlar. Bu da paniği azaltır ve can kayıplarını önlemeye yardımcı olur."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.10.7.1",
+   "prompt": "Nevruz; Türkiye, Azerbaycan, Kazakistan, Özbekistan ve Kırgızistan gibi ülkelerde baharın gelişi olarak kutlanır. Bu durum neyi gösterir?",
+   "options": [
+    "Türk dünyasının ortak kültürel mirasını",
+    "Bu ülkelerin aynı iklim tipine sahip olduğunu",
+    "Bu ülkelerin tek bir devlet olduğunu",
+    "Nevruz’un yalnızca bir ülkeye ait olduğunu"
+   ],
+   "explanation": "Ortak bayramlar, gelenekler, destanlar ve dil benzerlikleri Türk dünyasının ortak kültürel bağlarını gösterir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.10.7.1",
+   "prompt": "Türkiye Türkçesindeki “su, ata, kol, kız” gibi kelimelerin Azerbaycan, Kazak ve Özbek Türkçelerinde de aynı ya da çok benzer biçimde kullanılması hangi çıkarımı destekler?",
+   "options": [
+    "Bu dillerin ortak bir kökten geldiğini",
+    "Bu kelimelerin İngilizceden alındığını",
+    "Bu ülkelerin aynı kıtada olmadığını",
+    "Bu dillerin hiçbir ortak özelliği olmadığını"
+   ],
+   "explanation": "Temel kelimelerin benzer olması, Türk lehçelerinin ortak bir kökten geldiğini gösterir. Dil, Türk dünyasının en güçlü ortak bağlarından biridir."
+  }
+ ]
+}

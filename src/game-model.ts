@@ -1,0 +1,144 @@
+// The rules of the game: pure functions, no Firebase, no screen. Tested in tests/model.test.ts.
+
+export type SeedQuestion = {
+  /** Left out in the imported files: multiple choice. */
+  type?: 'mc' | 'tf';
+  prompt: string;
+  /** mc: four options, the FIRST one is correct (they are mixed when a game opens). tf: ['Doğru', 'Yanlış']. */
+  options: string[];
+  /** Only for tf: 0 = Doğru, 1 = Yanlış. */
+  correct?: 0 | 1;
+  explanation: string;
+  theme: string;
+  /** Learning outcome code of the MEB program, e.g. MAT.9.1.1 (grades 9–11, not English). */
+  outcome?: string;
+};
+/** One grade and subject: src/questions/<grade>-<subject>.json */
+export type Pool = { grade: string; subject: string; themes: string[]; outcomes: Record<string, string>; questions: SeedQuestion[] };
+export type QuestionSet = { title: string; questions: SeedQuestion[]; outcomes: Record<string, string> };
+/** A question as it is played: options in their final order. */
+export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string };
+export type Answer = { choice: number; at: number };
+/** One graded answer: chosen option and points. */
+export type Graded = { c: number; p: number };
+export type Standing = { uid: string; name: string; total: number; rank: number };
+
+export const CORRECT_POINTS = 800;
+export const SPEED_POINTS = 200;
+export const MIN_NAME = 2;
+export const MAX_NAME = 16;
+/** The rules accept answers this long after the time is over; the teacher's tablet waits a little longer. */
+export const GRACE_MS = 1500;
+export const CLOSE_AFTER_MS = GRACE_MS + 300;
+
+export const mix = <T>(items: T[], random: () => number = Math.random): T[] => {
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+};
+
+export const prepare = (seed: SeedQuestion, random: () => number = Math.random): PlayQuestion => {
+  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}) };
+  if (seed.type === 'tf') return { type: 'tf', ...common, options: ['Doğru', 'Yanlış'], correct: seed.correct ?? 0 };
+  const order = mix(seed.options.map((_, i) => i), random);
+  return { type: 'mc', ...common, options: order.map((i) => seed.options[i]), correct: order.indexOf(0) };
+};
+
+/** 800 for a right answer plus up to 200 for speed (in tens). A wrong answer is 0. */
+export const pointsFor = (right: boolean, elapsedMs: number, durationMs: number): number => {
+  if (!right) return 0;
+  const left = Math.min(1, Math.max(0, 1 - elapsedMs / durationMs));
+  return CORRECT_POINTS + Math.round((SPEED_POINTS * left) / 10) * 10;
+};
+
+export const gradeAnswers = (question: PlayQuestion, answers: Record<string, Answer>, startedAt: number, durationMs: number) => {
+  const graded: Record<string, Graded> = {};
+  const counts = question.options.map(() => 0);
+  for (const [uid, answer] of Object.entries(answers)) {
+    if (!(answer.choice in counts)) continue;
+    counts[answer.choice]++;
+    graded[uid] = { c: answer.choice, p: pointsFor(answer.choice === question.correct, answer.at - startedAt, durationMs) };
+  }
+  return { graded, counts };
+};
+
+/** Everyone in the game, best first; equal points share a rank (1, 2, 2, 4). */
+export const standings = (names: Record<string, string>, rounds: Array<Record<string, Graded> | undefined>): Standing[] => {
+  const rows = Object.entries(names).map(([uid, name]) => ({ uid, name, total: rounds.reduce((sum, round) => sum + (round?.[uid]?.p ?? 0), 0), rank: 0 }));
+  rows.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name, 'tr'));
+  rows.forEach((row, i) => {
+    row.rank = i > 0 && rows[i - 1].total === row.total ? rows[i - 1].rank : i + 1;
+  });
+  return rows;
+};
+
+export type Hard = { index: number; prompt: string; answer: string; right: number; answered: number };
+/** Questions with at least one wrong answer, the lowest share of right answers first. */
+export const hardest = (questions: PlayQuestion[], rounds: Array<Record<string, Graded> | undefined>, limit = 3): Hard[] =>
+  questions
+    .map((q, index) => {
+      const all = Object.values(rounds[index] ?? {});
+      return { index, prompt: q.prompt, answer: q.options[q.correct], right: all.filter((g) => g.c === q.correct).length, answered: all.length };
+    })
+    .filter((row) => row.answered > row.right)
+    .sort((a, b) => a.right / a.answered - b.right / b.answered || a.index - b.index)
+    .slice(0, limit);
+
+/** Spaces tidied, invisible characters out, at most 16 characters. */
+export const cleanName = (raw: string): string =>
+  Array.from(raw.replace(/[\p{Cc}\p{Cf}]/gu, '').replace(/\s+/g, ' ').trim())
+    .reduce((out, ch) => (out.length + ch.length <= MAX_NAME ? out + ch : out), '')
+    .trim();
+
+/** A name already in the game gets a number: Papatya, Papatya 2 … */
+export const uniqueName = (name: string, taken: string[]): string => {
+  const key = (s: string) => s.toLocaleLowerCase('tr');
+  const used = new Set(taken.map(key));
+  if (!used.has(key(name))) return name;
+  for (let n = 2; ; n++) if (!used.has(key(`${name} ${n}`))) return `${name} ${n}`;
+};
+
+export const cleanCode = (raw: string): string => raw.replace(/\D/g, '').slice(0, 6);
+export const showCode = (code: string): string => `${code.slice(0, 3)} ${code.slice(3)}`;
+export const newCode = (random: () => number = Math.random): string => String(100000 + Math.floor(random() * 900000));
+/** 3845 → "3 845" */
+export const showPoints = (n: number): string => String(n).replace(/\B(?=(\d{3})+$)/g, ' ');
+
+/** What a question practises: theme and learning outcome (the theme alone when there is no code). */
+export const targetOf = (q: { theme: string; outcome?: string }): string => `${q.theme}|${q.outcome ?? ''}`;
+
+/**
+ * Questions for one game: one from each chosen target in turn, so that every chosen outcome is practised before any
+ * comes twice. Questions not played yet on this tablet come first.
+ */
+export const pickQuestions = (pool: Pool, targets: readonly string[], count: number, played: ReadonlySet<string> = new Set(), random: () => number = Math.random): SeedQuestion[] => {
+  const piles = mix([...targets], random)
+    .map((target) => {
+      const all = mix(pool.questions.filter((q) => targetOf(q) === target), random);
+      return [...all.filter((q) => !played.has(q.prompt)), ...all.filter((q) => played.has(q.prompt))];
+    })
+    .filter((pile) => pile.length > 0);
+  const out: SeedQuestion[] = [];
+  for (let round = 0; out.length < count && piles.some((p) => p.length > round); round++)
+    for (const pile of piles) if (out.length < count && pile[round]) out.push(pile[round]);
+  return out;
+};
+
+export type TargetRow = { target: string; theme: string; outcome?: string; right: number; answered: number };
+/** Class result per learning outcome, the weakest first. */
+export const byTarget = (questions: PlayQuestion[], rounds: Array<Record<string, Graded> | undefined>): TargetRow[] => {
+  const rows = new Map<string, TargetRow>();
+  questions.forEach((q, i) => {
+    const target = targetOf(q);
+    const row = rows.get(target) ?? { target, theme: q.theme, ...(q.outcome ? { outcome: q.outcome } : {}), right: 0, answered: 0 };
+    for (const g of Object.values(rounds[i] ?? {})) {
+      row.answered++;
+      if (g.c === q.correct) row.right++;
+    }
+    rows.set(target, row);
+  });
+  return [...rows.values()].filter((r) => r.answered > 0).sort((a, b) => a.right / a.answered - b.right / b.answered);
+};

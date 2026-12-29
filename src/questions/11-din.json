@@ -1,0 +1,271 @@
+{
+ "grade": "11",
+ "subject": "Din Kültürü ve Ahlak Bilgisi",
+ "themes": [
+  "Kader, İrade ve Sorumluluk",
+  "Din, Felsefe, Bilim ve Sanat",
+  "İslam Medeniyeti ve Gönül Coğrafyamız",
+  "İnançla İlgili Meseleler",
+  "Yahudilik ve Hristiyanlık"
+ ],
+ "outcomes": {
+  "DKAB.11.1.1": "Kader ve kaderle ilgili kavramları yapılandırabilme",
+  "DKAB.11.1.2": "İnsan, akıl, irade ve sorumluluk kavramları arasındaki ilişki hakkında eleştirel düşünebilme",
+  "DKAB.11.1.3": "Bakara suresinin 286. ayetinin mesajlarını anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+  "DKAB.11.2.1": "Din tanımlarını ve farklı disiplinlerin dine yaklaşımları arasında mukayese yapabilme",
+  "DKAB.11.2.2": "Dinin felsefe ve bilimle ilişkisini sorgulayabilme",
+  "DKAB.11.2.3": "Din ve sanat arasındaki ilişkiyi çözümleyebilme",
+  "DKAB.11.2.4": "Al-i İmran suresinin 190-191. ayetlerindeki mesajları anlamak için Kur’an-ı Kerim meallerine başvurabilme",
+  "DKAB.11.3.1": "Medeniyetin oluşumuna etki eden unsurları çözümleyebilme",
+  "DKAB.11.3.2": "İslam medeniyetinin izlerini özetleyebilme",
+  "DKAB.11.3.3": "İslam medeniyetinin bugünü ve geleceği hakkında akıl yürütebilme",
+  "DKAB.11.3.4": "Rum suresinin 9. ayetinin mesajlarını yorumlayabilme",
+  "DKAB.11.4.1": "İnançla ilgili felsefi yaklaşımları sorgulayabilme",
+  "DKAB.11.4.2": "Kötülük problemi hakkında eleştirel düşünebilme",
+  "DKAB.11.4.3": "Din istismarının ve yeni dinî hareketlerin ortaya çıkış sebeplerini sorgulayabilme",
+  "DKAB.11.4.4": "Hadid suresi 1-5. ayetlerin mesajlarını tahlil edebilme",
+  "DKAB.11.5.1": "Yahudilik ve Hristiyanlık dinlerinin tarihini ve temel özelliklerini özetleyebilme"
+ },
+ "questions": [
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.1",
+   "prompt": "Allah’ın, ezelden ebede kadar olacak her şeyi zamanı, yeri ve özellikleriyle bilip belirlemesine “kader”, bu belirlemenin zamanı gelince gerçekleşmesine ise ne denir?",
+   "options": [
+    "Kaza",
+    "Tevekkül",
+    "Ecel",
+    "Rızık"
+   ],
+   "explanation": "Kader Allah’ın her şeyi önceden bilip belirlemesi, kaza ise bu belirlemenin zamanı gelince gerçekleşmesidir. Ecel ömrün sona ereceği an, rızık ise canlıların yararlandığı her şeydir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.1",
+   "prompt": "Bir öğrenci sınava hiç çalışmadan girip “Kaderimde ne varsa o olur.” diyor. Arkadaşı ise ona “Önce elinden gelen bütün çabayı göster, sonra sonucu Allah’a bırak.” diye cevap veriyor. Arkadaşının sözü hangi kavramı doğru biçimde açıklar?",
+   "options": [
+    "Tevekkül",
+    "Kanaat",
+    "İstikamet",
+    "Kaza"
+   ],
+   "explanation": "Tevekkül, gerekli bütün çabayı gösterdikten sonra sonucu Allah’a bırakmaktır. Çaba göstermeden “kader” deyip beklemek tevekkül değildir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.2",
+   "prompt": "İslam’a göre bir insanın yaptıklarından dinen sorumlu tutulabilmesi için akıllı olması, ergenlik çağına girmiş olması ve özgür iradesiyle hareket etmesi gerekir. Buna göre aşağıdakilerden hangisi dinen sorumlu tutulmaz?",
+   "options": [
+    "Henüz ergenlik çağına girmemiş bir çocuk",
+    "Akıllı ve ergenlik çağındaki bir genç",
+    "Kendi isteğiyle karar veren bir yetişkin",
+    "Bilerek ve isteyerek yalan söyleyen bir yetişkin"
+   ],
+   "explanation": "Ergenlik çağına girmemiş bir çocuk, sorumluluğun şartlarından birini taşımadığı için dinen sorumlu tutulmaz. Akıllı, ergen ve özgür iradeyle davranan kişi ise sorumludur."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.2",
+   "prompt": "İnsan dünyaya geleceği yeri, anne babasını ve göz rengini seçemez; ama doğruyu söyleyip söylememeyi, yardım edip etmemeyi seçebilir. İslam düşüncesinde insanın seçim yapabildiği alanlardaki bu gücüne ne ad verilir ve bu güç neyin temelidir?",
+   "options": [
+    "Cüzi irade; insanın davranışlarından sorumlu olmasının temelidir.",
+    "Külli irade; insanın hiçbir şeyden sorumlu olmamasının temelidir.",
+    "Ecel; insanın ömrünün uzunluğunun temelidir.",
+    "Rızık; insanın zenginliğinin temelidir."
+   ],
+   "explanation": "İnsanın seçim yapabilme gücüne cüzi irade denir ve insan bu gücüyle yaptığı seçimlerden sorumludur. Külli irade ise Allah’ın sonsuz iradesidir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.3",
+   "prompt": "Bakara suresinin 286. ayetinde “Allah hiç kimseye gücünün yetmediği bir şeyi yüklemez. Herkesin kazandığı iyilik kendi yararına, işlediği kötülük de kendi zararınadır.” buyrulur. Bu ayetten çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
+   "options": [
+    "İnsanın sorumluluğu gücüyle sınırlıdır ve herkes kendi yaptığının sonucunu görür.",
+    "İnsan, başkalarının yaptığı kötülüklerden de sorumlu tutulur.",
+    "İnsana çoğu zaman gücünün yetmeyeceği görevler yüklenir.",
+    "Yapılan iyilik ve kötülüklerin insan için hiçbir sonucu yoktur."
+   ],
+   "explanation": "Ayet, sorumluluğun insanın gücüyle sınırlı olduğunu ve herkesin kendi yaptıklarının karşılığını göreceğini bildirir. Kimse başkasının yükünü taşımaz."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.1",
+   "prompt": "Bir araştırmacı dinin insanın iç dünyasındaki etkilerini, örneğin ibadetin kaygıyı nasıl etkilediğini; başka bir araştırmacı ise dinin toplumsal kurumlar ve gruplarla ilişkisini inceliyor. Bu iki araştırmacının çalıştığı alanlar sırasıyla hangileridir?",
+   "options": [
+    "Din psikolojisi ve din sosyolojisi",
+    "Din sosyolojisi ve din psikolojisi",
+    "Din felsefesi ve dinler tarihi",
+    "Dinler tarihi ve din felsefesi"
+   ],
+   "explanation": "Dinin bireyin iç dünyasına etkilerini din psikolojisi, toplumla ilişkisini din sosyolojisi inceler. Din felsefesi dinî iddiaları akılla sorgular, dinler tarihi ise dinlerin tarihini araştırır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.2",
+   "prompt": "Kur’an’da insanlar evrene bakıp düşünmeye, göklerin ve yerin yaratılışını incelemeye çağrılır. İslam medeniyetinde de pek çok âlim hem dinî ilimlerle hem de astronomi, matematik ve tıpla uğraşmıştır. Bu durum din ve bilim ilişkisi hakkında neyi gösterir?",
+   "options": [
+    "Din ile bilimin birbirini dışlamadığını",
+    "Dinin bilimsel çalışmaları yasakladığını",
+    "Bilimin yalnızca Avrupa’da geliştiğini",
+    "Âlimlerin tek bir alanla uğraşabildiğini"
+   ],
+   "explanation": "Kur’an’ın evreni incelemeye çağırması ve âlimlerin hem dinî hem de doğa bilimleriyle uğraşması, İslam’da din ile bilimin birbirini dışlamadığını gösterir."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.3",
+   "prompt": "Kur’an ayetlerinin güzel yazıyla yazılması “hat”, sayfaların altın varak ve boyalarla süslenmesi “tezhip”, cami ve külliyelerin inşası da “mimari” alanında eserler doğurmuştur. Bu örnekler din ile sanat arasındaki hangi ilişkiyi gösterir?",
+   "options": [
+    "Dinin sanata ilham kaynağı olduğunu",
+    "Dinin sanatı tamamen yasakladığını",
+    "Sanatın dinle hiçbir ilgisinin bulunmadığını",
+    "Sanatın yalnızca saraylarda yapıldığını"
+   ],
+   "explanation": "Hat, tezhip ve mimari gibi sanatlar dinî duygu ve değerlerden ilham almıştır. Din, sanatın gelişmesinde önemli bir kaynak olmuştur."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.4",
+   "prompt": "Al-i İmran suresinin 190-191. ayetlerinde göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için ayetler (işaretler) olduğu; bu kişilerin ayaktayken, otururken ve yanları üzerine yatarken Allah’ı andıkları ve göklerin ve yerin yaratılışı üzerine düşündükleri bildirilir. Bu ayetlerin vurguladığı tutum aşağıdakilerden hangisidir?",
+   "options": [
+    "Evreni gözlemleyip üzerinde düşünmek ve Allah’ı anmak",
+    "Evreni incelemekten ve düşünmekten uzak durmak",
+    "Yalnızca belli zamanlarda ve yerlerde düşünmek",
+    "Aklı kullanmadan, alışkanlıklarla yaşamak"
+   ],
+   "explanation": "Ayetler “akıl sahiplerini”, evreni gözlemleyip üzerinde düşünen ve her durumda Allah’ı anan kişiler olarak tanıtır. Düşünmek ve anmak birlikte övülür."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.1",
+   "prompt": "Bir medeniyetin oluşmasında inanç ve değerler, dil, bilim ve sanat, ekonomik hayat ve coğrafya gibi unsurlar etkilidir. İslam medeniyetinin oluşmasında en belirleyici unsur olarak aşağıdakilerden hangisi gösterilebilir?",
+   "options": [
+    "Kur’an ve sünnetin ortaya koyduğu inanç ve değerler",
+    "Yalnızca ticaret yollarının bulunduğu yer",
+    "Yalnızca bölgenin iklim koşulları",
+    "Yalnızca orduların askerî gücü"
+   ],
+   "explanation": "İslam medeniyetinin temelinde Kur’an ve sünnetten gelen inanç, değer ve ahlak anlayışı vardır. Coğrafya, ticaret gibi unsurlar da etkilidir ama belirleyici olan inanç ve değerlerdir."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.2",
+   "prompt": "Bağdat’ta kurulan ve Yunanca, Farsça, Hintçe eserlerin Arapçaya çevrildiği, bilim insanlarının çalıştığı ünlü kurum aşağıdakilerden hangisidir?",
+   "options": [
+    "Beytülhikme",
+    "Nizamiye Medresesi",
+    "Süleymaniye Külliyesi",
+    "Enderun Mektebi"
+   ],
+   "explanation": "Abbasiler döneminde Bağdat’ta kurulan Beytülhikme, çeviri ve bilim çalışmalarının merkeziydi. Nizamiye medreseleri Selçuklu, Süleymaniye ve Enderun ise Osmanlı dönemine aittir."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.2",
+   "prompt": "Tıp alanındaki “el-Kanun fi’t-Tıb” adlı eseri yüzyıllarca Doğu’da ve Batı’da ders kitabı olarak okutulan İslam âlimi aşağıdakilerden hangisidir?",
+   "options": [
+    "İbn Sina",
+    "Harezmi",
+    "Biruni",
+    "Farabi"
+   ],
+   "explanation": "“el-Kanun fi’t-Tıb” İbn Sina’nın eseridir. Harezmi cebir, Biruni astronomi ve coğrafya, Farabi ise felsefe ve musiki alanındaki çalışmalarıyla tanınır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.3",
+   "prompt": "Bir öğrenci “İslam medeniyetinin geleceği” konulu bir sunum hazırlıyor. Aşağıdaki önerilerden hangisi geçmişteki medeniyet birikimini bugüne taşımak için en uygun yaklaşımdır?",
+   "options": [
+    "Bilime, eğitime ve ahlaka önem verip geçmişin birikiminden yararlanmak",
+    "Geçmişin başarılarıyla övünüp yeni bir çalışma yapmamak",
+    "Bütün yenilikleri hiç düşünmeden ve incelemeden reddetmek",
+    "Geçmişin birikimini tamamen unutup her şeye sıfırdan başlamak"
+   ],
+   "explanation": "Bir medeniyetin geleceği, geçmişin birikimini bilip bilim, eğitim ve ahlak alanında yeni çalışmalar yapmakla mümkündür. Yalnızca övünmek ya da her şeyi reddetmek geleceği kurmaz."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.4",
+   "prompt": "Rum suresinin 9. ayetinde “Yeryüzünde gezip dolaşmadılar mı ki kendilerinden öncekilerin sonunun nasıl olduğunu görsünler? Onlar kendilerinden daha güçlüydü, toprağı işlemiş ve onu imar etmişlerdi.” buyrulur. Bu ayetin mesajı aşağıdakilerden hangisidir?",
+   "options": [
+    "Geçmiş toplumların hayatından ders çıkarılmalıdır.",
+    "Tarihi ve geçmiş toplumları öğrenmek gereksizdir.",
+    "Güçlü toplumlar hiçbir zaman yıkılmaz ve yok olmaz.",
+    "Yeryüzünde gezip dolaşmak yasaklanmıştır."
+   ],
+   "explanation": "Ayet, yeryüzünde gezip geçmiş toplumların akıbetine bakmaya ve onlardan ibret almaya çağırır. Güçlü toplumlar da yanlışları yüzünden yıkılabilir."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.1",
+   "prompt": "Bir kişi “Tanrı’nın var olduğunu da yok olduğunu da bilemeyiz; insan aklı bu konuda kesin bir bilgiye ulaşamaz.” diyor. Bu kişinin görüşü aşağıdakilerden hangisidir?",
+   "options": [
+    "Agnostisizm",
+    "Ateizm",
+    "Panteizm",
+    "Monoteizm"
+   ],
+   "explanation": "Tanrı’nın varlığı ya da yokluğu hakkında kesin bilginin mümkün olmadığını savunan görüş agnostisizmdir. Ateizm Tanrı’nın varlığını reddeder."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.2",
+   "prompt": "“Allah her şeye gücü yeten ve sonsuz merhamet sahibi ise dünyada neden kötülükler var?” sorusuna İslam düşüncesinde verilen cevaplardan biri aşağıdakilerden hangisidir?",
+   "options": [
+    "Dünya bir imtihan yeridir; insan kötülükleri özgür iradesiyle seçer.",
+    "Kötülük diye bir şey yoktur, yaşananların hepsi hayaldir.",
+    "Allah dünyada olan kötülüklerden haberdar değildir.",
+    "İnsanın hiçbir davranışında seçme özgürlüğü yoktur."
+   ],
+   "explanation": "İslam düşüncesinde dünya bir imtihan yeridir. İnsanın işlediği kötülüklerin önemli bir kısmı onun özgür iradesiyle yaptığı seçimlerden doğar ve insan bunlardan sorumludur."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.3",
+   "prompt": "Bir kişi, sosyal medyada kendini “özel güçleri olan bir din büyüğü” olarak tanıtıyor ve dua karşılığında insanlardan para istiyor. Bu davranış aşağıdakilerden hangisine örnektir?",
+   "options": [
+    "Din istismarı",
+    "Kurban ibadeti",
+    "Sadaka vermek",
+    "Tevekkül etmek"
+   ],
+   "explanation": "Dinî duyguları kişisel çıkar, para veya güç için kullanmak din istismarıdır. İslam’da dua bir ücret karşılığında satılmaz."
+  },
+  {
+   "theme": "İnançla İlgili Meseleler",
+   "outcome": "DKAB.11.4.4",
+   "prompt": "Hadid suresinin ilk ayetlerinde göklerde ve yerde ne varsa Allah’ı tespih ettiği, göklerin ve yerin mülkünün O’na ait olduğu, O’nun her şeyi bildiği ve “Nerede olursanız olun, O sizinle beraberdir.” buyrulur. Bu ayetlerin insana kazandırması beklenen bilinç aşağıdakilerden hangisidir?",
+   "options": [
+    "Allah’ın her an insanla beraber olduğunu bilip dikkatli davranmak",
+    "Allah’ın yalnızca belli yerlerde bulunduğunu düşünmek",
+    "Evrendeki varlıkların başıboş ve amaçsız olduğunu düşünmek",
+    "Göklerin ve yerin mülkünün yalnızca insana ait olduğunu düşünmek"
+   ],
+   "explanation": "Ayetler, her şeyin Allah’ın mülkü olduğunu ve O’nun her yerde insanla beraber olduğunu bildirir. Bu bilinç insanı davranışlarında dikkatli olmaya yöneltir."
+  },
+  {
+   "theme": "Yahudilik ve Hristiyanlık",
+   "outcome": "DKAB.11.5.1",
+   "prompt": "Bir öğrenci, bir dinin özelliklerini sıralıyor: Hz. Musa’ya indirilen Tevrat’ı kutsal kabul eder, ibadethanesine sinagog denir, cumartesi günü “Şabat” olarak dinlenme günüdür. Öğrencinin anlattığı din aşağıdakilerden hangisidir?",
+   "options": [
+    "Yahudilik",
+    "Hristiyanlık",
+    "Budizm",
+    "Hinduizm"
+   ],
+   "explanation": "Tevrat, sinagog ve Şabat Yahudiliğe aittir. Hristiyanlıkta kutsal kitap İncil (Kitab-ı Mukaddes), ibadethane kilise ve dinlenme günü pazardır."
+  },
+  {
+   "theme": "Yahudilik ve Hristiyanlık",
+   "outcome": "DKAB.11.5.1",
+   "prompt": "Hristiyanlıkla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+   "options": [
+    "Paskalya – Hz. İsa’nın yeniden dirildiğine inanılan günün kutlanması",
+    "Sinagog – Hristiyanların ibadethanesi",
+    "Tevrat – Hristiyanların yalnızca kendilerine ait kutsal kitabı",
+    "Şabat – Hristiyanların cumartesi günü dinlenmesi"
+   ],
+   "explanation": "Paskalya, Hristiyanların Hz. İsa’nın dirildiğine inandıkları günü kutladıkları bayramdır. Sinagog ve Şabat Yahudiliğe aittir; Hristiyanların kutsal kitabı İncil’i de içeren Kitab-ı Mukaddes’tir."
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "grade": "10",
+ "subject": "Fizik",
+ "themes": [
+  "Kuvvet ve Hareket",
+  "Enerji",
+  "Elektrik",
+  "Dalgalar"
+ ],
+ "outcomes": {
+  "FİZ.10.1.1": "Yatay doğrultuda sabit hızlı hareket ile ilgili tümevarımsal akıl yürütebilme",
+  "FİZ.10.1.2": "İvme ve hız değişimi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.10.1.3": "Yatay doğrultuda sabit ivmeyle hareket eden cisimlerin hareket grafiklerinden elde edilen matematiksel modelleri yorumlayabilme",
+  "FİZ.10.2.1": "Kuvvet-yer değiştirme grafiği kullanılarak iş ile ilgili tümevarımsal akıl yürütebilme",
+  "FİZ.10.2.2": "İş, enerji ve güç kavramlarına ilişkin çıkarım yapabilme",
+  "FİZ.10.2.3": "Enerji biçimlerini karşılaştırabilme",
+  "FİZ.10.2.4": "Mekanik enerjiyi çözümleyebilme",
+  "FİZ.10.2.5": "Yenilenebilen ve yenilenemeyen enerji kaynaklarını karşılaştırabilme",
+  "FİZ.10.3.1": "Basit elektrik devresinde potansiyel fark, elektrik akımı ve direnç kavramlarının tanımına ilişkin analojik akıl yürütebilme",
+  "FİZ.10.3.2": "Elektrik yükünün hareketi üzerinden elektrik akımı kavramını çözümleyebilme",
+  "FİZ.10.3.3": "Ohm Yasası ile ilgili tümevarımsal akıl yürütebilme",
+  "FİZ.10.3.4": "Dirençlerin bağlanma türüne göre eşdeğer dirence ilişkin bilimsel çıkarım yapabilme",
+  "FİZ.10.3.5": "Üreteçlerin bağlanma türüne göre devreye sağladıkları potansiyel farka ilişkin bilimsel çıkarım yapabilme",
+  "FİZ.10.3.6": "Elektrik akımının oluşturabileceği tehlikelere karşı alınması gereken önlemlerle ilgili bilgi toplayabilme",
+  "FİZ.10.3.7": "Topraklama olayının önemini sorgulayabilme",
+  "FİZ.10.4.1": "Periyodik hareketlere ilişkin deneyimlerini yansıtabilme",
+  "FİZ.10.4.2": "Dalgaların temel kavramlarına ilişkin operasyonel tanımlama yapabilme",
+  "FİZ.10.4.3": "Dalgaları özelliklerine göre sınıflandırabilme",
+  "FİZ.10.4.4": "Dalgaların yayılma süratini etkileyen etmenlere ilişkin bilimsel gözleme dayalı tahmin yapabilme",
+  "FİZ.10.4.5": "Su dalgalarında yansıma ve kırılma ile ilgili tümevarımsal akıl yürütebilme",
+  "FİZ.10.4.6": "Rezonans ve depreme ilişkin kavramlar üzerinden depremi sorgulayabilme",
+  "FİZ.10.4.7": "Depremle ilgili bilimsel model oluşturabilme"
+ },
+ "questions": [
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.1",
+   "prompt": "Bir bisikletli düz bir yolda sabit 5 m/s hızla 2 dakika boyunca ilerliyor. Bisikletlinin bu sürede aldığı yol kaç metredir?",
+   "options": [
+    "600 m",
+    "10 m",
+    "300 m",
+    "1000 m"
+   ],
+   "explanation": "Sabit hızlı harekette yol = hız · zaman. 2 dakika = 120 s; 5 · 120 = 600 m. Dakikayı saniyeye çevirmeden çarpmak 10 m hatasını verir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.2",
+   "prompt": "Kırmızı ışıkta duran bir otomobil, ışık yeşile dönünce 4 saniyede hızını 20 m/s’ye çıkarıyor. Otomobilin ortalama ivmesi kaç m/s²’dir?",
+   "options": [
+    "5 m/s²",
+    "80 m/s²",
+    "20 m/s²",
+    "0,2 m/s²"
+   ],
+   "explanation": "İvme = hız değişimi / zaman = (20 − 0) / 4 = 5 m/s². 80, hız ile zamanı çarpmaktan gelen bir hatadır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "prompt": "Bir koşucunun hız-zaman grafiğinde hız 0’dan başlayıp 5 saniyede düzgün olarak 10 m/s’ye çıkıyor. Koşucunun bu 5 saniyede aldığı yol kaç metredir?",
+   "options": [
+    "25 m",
+    "50 m",
+    "2 m",
+    "10 m"
+   ],
+   "explanation": "Hız-zaman grafiğinin altındaki alan yer değiştirmeyi verir. Bu alan bir üçgendir: (5 · 10) / 2 = 25 m. 50 m, alanı dikdörtgen gibi hesaplamaktır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "prompt": "Bir koşu uygulaması, bir öğrencinin konum-zaman grafiğini çiziyor. Bu grafiğin herhangi bir aralıktaki eğimi öğrencinin hangi büyüklüğünü verir?",
+   "options": [
+    "Hızını",
+    "İvmesini",
+    "Kütlesini",
+    "Aldığı toplam yolun karesini"
+   ],
+   "explanation": "Konum-zaman grafiğinde eğim = konum değişimi / zaman = hızdır. İvme ise hız-zaman grafiğinin eğimidir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.1",
+   "prompt": "Bir öğrenci bir kutuyu yatay zeminde 10 N’luk sabit bir kuvvetle, kuvvet doğrultusunda 3 m itiyor. Kuvvet-yer değiştirme grafiğine göre öğrencinin yaptığı iş kaç joule’dür?",
+   "options": [
+    "30 J",
+    "13 J",
+    "3,3 J",
+    "0 J"
+   ],
+   "explanation": "Kuvvet-yer değiştirme grafiğinin altındaki alan işi verir: 10 N · 3 m = 30 J. 13 J, kuvvet ile yer değiştirmeyi toplamaktan gelen bir hatadır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.2",
+   "prompt": "Ali ve Can özdeş iki kutuyu aynı yükseklikteki rafa kaldırıyor. Ali bu işi 2 saniyede, Can 4 saniyede bitiriyor. Hangisi doğrudur?",
+   "options": [
+    "İkisi eşit iş yapar; Ali’nin gücü daha büyüktür.",
+    "Ali daha fazla iş yapar; güçleri eşittir.",
+    "Can daha fazla iş yapar; Can’ın gücü daha büyüktür.",
+    "İkisinin işi de gücü de eşittir."
+   ],
+   "explanation": "İş = kuvvet · yer değiştirme; kutular ve yükseklik aynı olduğu için işler eşittir. Güç = iş / zaman; aynı işi daha kısa sürede yapan Ali’nin gücü daha büyüktür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.2",
+   "prompt": "Bir kişi bir duvarı dakikalarca bütün gücüyle itiyor ama duvar hiç kıpırdamıyor. Kişinin duvar üzerinde fizik anlamında yaptığı iş için ne söylenebilir?",
+   "options": [
+    "Duvar yer değiştirmediği için iş sıfırdır.",
+    "Kişi yorulduğu için çok büyük bir iş yapmıştır.",
+    "İş, itme süresiyle doğru orantılıdır.",
+    "Kuvvet büyük olduğu için iş de büyüktür."
+   ],
+   "explanation": "Fizikte iş, kuvvetin cismi kuvvet doğrultusunda yer değiştirmesiyle yapılır. Yer değiştirme olmadığı için duvar üzerinde yapılan iş sıfırdır; yorulmak işin ölçüsü değildir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.3",
+   "prompt": "Bir evin çatısındaki güneş panelleri gün boyunca evin elektriğini üretiyor. Güneş paneli hangi enerji dönüşümünü yapar?",
+   "options": [
+    "Işık enerjisini elektrik enerjisine",
+    "Elektrik enerjisini ışık enerjisine",
+    "Kimyasal enerjiyi ısı enerjisine",
+    "Hareket enerjisini ses enerjisine"
+   ],
+   "explanation": "Güneş panelleri Güneş’ten gelen ışık enerjisini doğrudan elektrik enerjisine dönüştürür. Ampul ise bunun tersini yapar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "prompt": "Sürtünmesiz bir kaydırağın 5 m yüksekliğindeki tepesinden bir top serbest bırakılıyor. Top yere ulaştığında hızı kaç m/s olur? (g = 10 m/s²)",
+   "options": [
+    "10 m/s",
+    "50 m/s",
+    "100 m/s",
+    "5 m/s"
+   ],
+   "explanation": "Sürtünme yoksa mekanik enerji korunur: m · g · h = m · v² / 2. 10 · 5 = v² / 2, v² = 100, v = 10 m/s. Kütle sonucu etkilemez."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.5",
+   "prompt": "Bir belediye, elektrik üretimi için yenilenebilir bir enerji kaynağına yatırım yapmak istiyor. Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?",
+   "options": [
+    "Rüzgâr",
+    "Kömür",
+    "Doğal gaz",
+    "Petrol"
+   ],
+   "explanation": "Rüzgâr doğada sürekli yenilenir ve tükenmez. Kömür, doğal gaz ve petrol fosil yakıtlardır; oluşmaları milyonlarca yıl sürer ve tükenebilir."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.1",
+   "prompt": "Basit bir elektrik devresi, bir su pompası ve borulardan oluşan kapalı bir su sistemine benzetiliyor. Bu benzetmede su pompasının elektrik devresindeki karşılığı hangisidir?",
+   "options": [
+    "Üreteç (pil)",
+    "Direnç",
+    "Ampermetre",
+    "Bağlantı kablosu"
+   ],
+   "explanation": "Pompa suyu dolaştıran basınç farkını oluşturur; üreteç de yükleri hareket ettiren potansiyel farkı sağlar. Borudaki daralma direnç, akan su miktarı akım gibidir."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.2",
+   "prompt": "Bir iletken telin kesitinden 2 saniyede 6 coulomb elektrik yükü geçiyor. Telden geçen elektrik akımı kaç amperdir?",
+   "options": [
+    "3 A",
+    "12 A",
+    "8 A",
+    "0,33 A"
+   ],
+   "explanation": "Akım = yük / zaman = 6 C / 2 s = 3 A. 12 A, yük ile zamanı çarpmaktan gelen bir hatadır."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.3",
+   "prompt": "12 V’luk bir üretece bağlanan bir lambadan 0,5 A akım geçiyor. Ohm Yasası’na göre lambanın direnci kaç ohm’dur?",
+   "options": [
+    "24 Ω",
+    "6 Ω",
+    "12,5 Ω",
+    "11,5 Ω"
+   ],
+   "explanation": "Ohm Yasası: V = I · R, R = V / I = 12 / 0,5 = 24 Ω. 6 Ω, gerilimle akımı çarpmaktan gelir."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.4",
+   "prompt": "Evdeki prizlere takılan cihazlar birbirine paralel bağlıdır. Dirençleri 6 Ω olan iki özdeş cihaz paralel bağlanırsa eşdeğer direnç kaç ohm olur?",
+   "options": [
+    "3 Ω",
+    "12 Ω",
+    "6 Ω",
+    "36 Ω"
+   ],
+   "explanation": "Paralel bağlamada 1/Reş = 1/6 + 1/6 = 2/6, Reş = 3 Ω. Paralel bağlamada eşdeğer direnç, en küçük dirençten bile küçüktür. 12 Ω seri bağlamanın sonucudur."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.4",
+   "prompt": "Eski tip bir yılbaşı ışık zincirinde ampullerden biri bozulunca bütün ampuller sönüyor. Bunun nedeni hangisidir?",
+   "options": [
+    "Ampuller seri bağlıdır; bir ampul bozulunca devre açılır.",
+    "Ampuller paralel bağlıdır; akım her ampulden ayrı geçer.",
+    "Bozulan ampul diğer ampullerin direncini sıfırlar.",
+    "Üretecin potansiyel farkı bir anda iki katına çıkar."
+   ],
+   "explanation": "Seri bağlamada akımın geçebileceği tek bir yol vardır. Bir ampul bozulunca bu yol kesilir ve hiçbir ampulden akım geçmez."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.5",
+   "prompt": "Bir el fenerine 1,5 V’luk iki pil, artı ucu diğerinin eksi ucuna gelecek şekilde (seri ve aynı yönde) yerleştiriliyor. Pillerin devreye sağladığı toplam potansiyel fark kaç volttur?",
+   "options": [
+    "3 V",
+    "1,5 V",
+    "0,75 V",
+    "0 V"
+   ],
+   "explanation": "Seri ve aynı yönde bağlanan üreteçlerin potansiyel farkları toplanır: 1,5 + 1,5 = 3 V. Paralel bağlansalardı toplam 1,5 V olurdu."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.6",
+   "prompt": "Elektrikli cihazlara ıslak elle dokunulmaması gerektiği söylenir. Bunun temel nedeni nedir?",
+   "options": [
+    "Islak cildin direnci azalır, vücuttan büyük akım geçebilir.",
+    "Su, cihazın içindeki elektriği tamamen ve kalıcı olarak yok eder.",
+    "Islak cildin direnci artar, bu yüzden cihaz hemen bozulur.",
+    "Su yalıtkan olduğu için cihaz o anda hiç çalışmaz."
+   ],
+   "explanation": "Su ve terle ıslanan cildin direnci düşer. Aynı gerilimde direnç azalınca vücuttan geçebilecek akım artar ve çarpılma tehlikesi büyür."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.7",
+   "prompt": "Çamaşır makinesi, buzdolabı gibi metal gövdeli cihazların topraklı prize takılması istenir. Topraklamanın amacı nedir?",
+   "options": [
+    "Kaçak akımı toprağa ileterek çarpılmayı önlemek",
+    "Cihazın daha az elektrik harcamasını sağlamak",
+    "Cihazın daha hızlı ve güçlü çalışmasını sağlamak",
+    "Prize gelen gerilimi iki katına çıkarmak"
+   ],
+   "explanation": "Bir arıza sonucu cihazın metal gövdesine elektrik kaçarsa topraklama hattı bu akımı toprağa iletir. Böylece gövdeye dokunan kişi çarpılmaz."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.1",
+   "prompt": "Parktaki bir salıncak 10 saniyede 5 tam gidiş-geliş (salınım) yapıyor. Salıncağın periyodu kaç saniyedir?",
+   "options": [
+    "2 s",
+    "0,5 s",
+    "50 s",
+    "5 s"
+   ],
+   "explanation": "Periyot, bir tam salınım için geçen süredir: 10 / 5 = 2 s. 0,5 ise bir saniyedeki salınım sayısı, yani frekanstır (Hz)."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.2",
+   "prompt": "Bir havuzda oluşturulan su dalgalarının frekansı 5 Hz, dalga boyu 2 m’dir. Bu dalgaların yayılma sürati kaç m/s’dir?",
+   "options": [
+    "10 m/s",
+    "2,5 m/s",
+    "0,4 m/s",
+    "7 m/s"
+   ],
+   "explanation": "Dalga sürati = dalga boyu · frekans = 2 · 5 = 10 m/s. 2,5, dalga boyunu frekansa bölmekten gelen bir hatadır."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.3",
+   "prompt": "Bir konserde hoparlörden çıkan ses, havadaki tanecikleri sıkıştırıp seyrelterek dinleyicilere ulaşıyor. Ses dalgası hangi gruplara girer?",
+   "options": [
+    "Mekanik ve boyuna dalga",
+    "Elektromanyetik ve enine dalga",
+    "Mekanik ve enine dalga",
+    "Elektromanyetik ve boyuna dalga"
+   ],
+   "explanation": "Ses yayılmak için madde (ortam) ister, bu yüzden mekaniktir. Havada tanecikler dalganın yayılma doğrultusunda titreştiği için boyuna dalgadır."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.4",
+   "prompt": "Bir öğrenci, gergin bir ipin ucunu daha hızlı sallayarak (frekansı artırarak) ipteki dalgaların daha hızlı yayılacağını düşünüyor. Bu düşünce için hangisi doğrudur?",
+   "options": [
+    "Yanlıştır; sürat ortama bağlıdır, frekans artınca dalga boyu kısalır.",
+    "Doğrudur; frekans artınca dalganın sürati de aynı oranda artar.",
+    "Doğrudur; ip daha çok sallanınca gerginliği azalır.",
+    "Yanlıştır; frekans artınca dalga tamamen durur."
+   ],
+   "explanation": "Bir ipteki dalganın sürati ipin gerginliğine ve kalınlığına (ortama) bağlıdır. Ortam aynıyken frekans artarsa sürat değişmez, dalga boyu kısalır."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.5",
+   "prompt": "Bir dalga leğeninde su dalgaları derin bölgeden sığ bölgeye geçiyor. Bu geçişte dalgalar için ne söylenebilir?",
+   "options": [
+    "Sürati azalır, dalga boyu kısalır; frekans değişmez.",
+    "Sürati artar, dalga boyu uzar; frekans değişmez.",
+    "Frekansı artar, sürati ve dalga boyu değişmez.",
+    "Dalgalar sığ bölgeye hiç geçemez, tamamen yansır."
+   ],
+   "explanation": "Su dalgaları sığ ortamda daha yavaş yayılır. Frekansı kaynak belirlediği için değişmez; bu yüzden sürat azalınca dalga boyu kısalır (kırılma)."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.6",
+   "prompt": "Bir binanın doğal titreşim frekansı, depremde yer sarsıntısının frekansına çok yakınsa ne olması beklenir?",
+   "options": [
+    "Rezonans oluşur; binanın salınımı büyür ve hasar riski artar.",
+    "Binanın salınımı tamamen durur, hiç hasar oluşmaz.",
+    "Deprem dalgaları binaya hiç ulaşamaz.",
+    "Binanın kütlesi azalır ve daha hafif hâle gelir."
+   ],
+   "explanation": "Zorlayıcı titreşimin frekansı, sistemin doğal frekansına eşit veya yakın olduğunda rezonans olur ve salınımın genliği büyür. Depreme dayanıklı tasarımda bu durum dikkate alınır."
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.7",
+   "prompt": "Deprem sırasında yer içinde farklı dalgalar oluşur. Katı, sıvı ve gaz ortamların hepsinde yayılabilen ve deprem istasyonlarına ilk ulaşan dalga hangisidir?",
+   "options": [
+    "P (birincil) dalgaları",
+    "S (ikincil) dalgaları",
+    "Yüzey dalgaları",
+    "Elektromanyetik dalgalar"
+   ],
+   "explanation": "P dalgaları boyuna dalgalardır, en hızlı deprem dalgalarıdır ve her ortamda yayılabilir. S dalgaları eninedir ve sıvılarda yayılamaz."
+  }
+ ]
+}

@@ -1,0 +1,733 @@
+{
+ "grade": "9",
+ "subject": "Fizik",
+ "themes": [
+  "Fizik Bilimi ve Kariyer Keşfi",
+  "Kuvvet ve Hareket",
+  "Akışkanlar",
+  "Enerji"
+ ],
+ "outcomes": {
+  "FİZ.9.1.1": "Fizik biliminin tanımına yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.9.1.2": "Fizik biliminin alt dallarını sınıflandırabilme",
+  "FİZ.9.1.3": "Fizik bilimine katkıda bulunmuş bilim insanlarının deneyimlerini yansıtabilme",
+  "FİZ.9.1.4": "Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme",
+  "FİZ.9.2.1": "Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme",
+  "FİZ.9.2.2": "Skaler ve vektörel nicelikleri karşılaştırabilme",
+  "FİZ.9.2.3": "Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme",
+  "FİZ.9.2.4": "Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.9.2.5": "Doğadaki temel kuvvetleri karşılaştırabilme",
+  "FİZ.9.2.6": "Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.9.2.7": "Hareket türlerini sınıflandırabilme",
+  "FİZ.9.3.1": "Basınca yönelik bilimsel çıkarımlarda bulunabilme",
+  "FİZ.9.3.2": "Durgun sıvılarda basınca yönelik bilimsel çıkarımlarda bulunabilme",
+  "FİZ.9.3.3": "Sıvılarda basıncın kullanıldığı günlük hayat örneklerine ilişkin sorgulama yapabilme",
+  "FİZ.9.3.4": "Açık hava basıncına ilişkin çıkarım yapabilme",
+  "FİZ.9.3.5": "Kaldırma kuvvetini etkileyen değişkenleri belirlemeye yönelik deney yapabilme",
+  "FİZ.9.3.7": "Akışkanın geçtiği borunun kesit alanı ile akışkanın sürati ve boru çeperlerine yaptığı basınç arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+  "FİZ.9.4.1": "İç enerjinin ısı ve sıcaklık ile arasındaki ilişki hakkında tümevarımsal akıl yürütebilme",
+  "FİZ.9.4.2": "Isı, öz ısı, ısı sığası ve sıcaklık farkı arasındaki matematiksel modele ilişkin tümevarımsal akıl yürütebilme",
+  "FİZ.9.4.3": "Hâl değiştirme sıcaklığında bulunan saf bir maddenin hâl değiştirmesi için alınan veya verilen ısı miktarının bağlı olduğu değişkenler hakkında bilimsel çıkarım yapabilme",
+  "FİZ.9.4.4": "Isıl denge durumu hakkında bilimsel gözlem yapabilme",
+  "FİZ.9.4.5": "Isı aktarım yollarını sınıflayabilme",
+  "FİZ.9.4.6": "Günlük hayattaki deneyimlerinden yola çıkarak katı maddelerdeki ısı iletim hızını etkileyen etmenlere yönelik yansıtma yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.1",
+   "prompt": "Bir bilim şenliğinde öğrenciler farklı araştırma soruları hazırladı. Aşağıdaki sorulardan hangisi en çok fizik biliminin inceleme alanına girer?",
+   "options": [
+    "Bisikletin fren mesafesi hızına nasıl bağlıdır?",
+    "Bir bitkinin yaprağında hangi pigmentler bulunur?",
+    "Osmanlı ticaret yolları zamanla nasıl değişti?",
+    "Bir şiirde hangi söz sanatları kullanılmıştır?"
+   ],
+   "explanation": "Fizik; madde, enerji, hareket ve kuvvet arasındaki ilişkileri inceler. Fren mesafesi ile hız arasındaki ilişki hareket ve kuvvet konusudur."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.2",
+   "prompt": "Bir araştırma ekibi, gözlük camlarının ışığı nasıl kırdığını ve görüntüyü nasıl netleştirdiğini inceliyor. Bu çalışma fiziğin hangi alt dalına aittir?",
+   "options": [
+    "Optik",
+    "Termodinamik",
+    "Nükleer fizik",
+    "Katıhal fiziği"
+   ],
+   "explanation": "Optik, ışığın davranışını (yansıma, kırılma) ve görüntü oluşumunu inceleyen alt daldır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.1",
+   "prompt": "Bir öğrenci deney raporuna şu nicelikleri yazmıştır: kütle, hız, sıcaklık, kuvvet. Bunlardan hangileri SI birim sisteminde temel niceliktir?",
+   "options": [
+    "Kütle ve sıcaklık",
+    "Hız ve kuvvet",
+    "Kütle ve kuvvet",
+    "Hız ve sıcaklık"
+   ],
+   "explanation": "Kütle (kg) ve sıcaklık (K) temel niceliklerdir. Hız (m/s) ve kuvvet (N = kg·m/s²) temel niceliklerden türetilir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.2",
+   "prompt": "Bir navigasyon uygulaması “Hedefiniz bulunduğunuz yerden kuzeydoğu yönünde 5 km uzaklıkta.” diyor. Uygulamanın verdiği bilgi hangi niceliği ve türünü anlatır?",
+   "options": [
+    "Yer değiştirme; vektörel nicelik",
+    "Alınan yol; skaler nicelik",
+    "Sürat; skaler nicelik",
+    "Zaman; vektörel nicelik"
+   ],
+   "explanation": "Hem büyüklüğü (5 km) hem yönü (kuzeydoğu) verilen başlangıç-bitiş farkı yer değiştirmedir ve vektöreldir. Alınan yolun yönü yoktur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.3",
+   "prompt": "Halat çekme yarışmasında A takımı halatı doğuya doğru 600 N, B takımı batıya doğru 450 N kuvvetle çekiyor. Halata etki eden bileşke kuvvet nedir?",
+   "options": [
+    "150 N, doğu yönünde",
+    "1050 N, doğu yönünde",
+    "150 N, batı yönünde",
+    "0 N, halat hareket etmez"
+   ],
+   "explanation": "Aynı doğrultuda zıt yönlü kuvvetler çıkarılır: 600 − 450 = 150 N. Bileşke, büyük kuvvetin yönündedir (doğu)."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.4",
+   "prompt": "Bir tekne, durgun suya göre doğuya 4 m/s hızla ilerliyor. Nehrin akıntısı ise kuzeye doğru 3 m/s’dir. Kıyıda duran birine göre teknenin hızının büyüklüğü kaç m/s’dir?",
+   "options": [
+    "5 m/s",
+    "7 m/s",
+    "1 m/s",
+    "12 m/s"
+   ],
+   "explanation": "Dik iki vektör uç uca eklenince bileşke dik üçgenin hipotenüsü olur: √(4² + 3²) = √25 = 5 m/s. 7 m/s, yönleri dikkate almadan toplamaktan gelir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.5",
+   "prompt": "Atom çekirdeğindeki protonlar aynı yükte oldukları için birbirlerini elektriksel olarak iterler. Buna rağmen çekirdeği bir arada tutan temel kuvvet hangisidir?",
+   "options": [
+    "Güçlü nükleer kuvvet",
+    "Kütle çekim kuvveti",
+    "Elektromanyetik kuvvet",
+    "Zayıf nükleer kuvvet"
+   ],
+   "explanation": "Güçlü nükleer kuvvet çok kısa mesafede etkilidir ve protonlar arasındaki elektriksel itmeden çok daha büyüktür. Kütle çekimi bu ölçekte çok zayıftır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.6",
+   "prompt": "Ela evinden okula 1200 m yürüyor, okuldan da aynı yoldan evine geri dönüyor. Ela’nın toplam aldığı yol ve yer değiştirmesi nedir?",
+   "options": [
+    "2400 m ve 0 m",
+    "2400 m ve 2400 m",
+    "1200 m ve 0 m",
+    "0 m ve 2400 m"
+   ],
+   "explanation": "Alınan yol gidilen tüm mesafedir: 1200 + 1200 = 2400 m. Yer değiştirme başlangıç ile bitiş noktası arasındaki farktır; Ela aynı yere döndüğü için 0 m’dir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.7",
+   "prompt": "Bir gitarın teline vurulduğunda tel, denge konumunun iki yanında hızlıca gidip gelir. Telin bu hareketi hangi hareket türüne örnektir?",
+   "options": [
+    "Titreşim hareketi",
+    "Öteleme hareketi",
+    "Dönme hareketi",
+    "Serbest düşme hareketi"
+   ],
+   "explanation": "Bir denge konumu etrafında tekrarlanan gidip gelme hareketi titreşim hareketidir."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.1",
+   "prompt": "Kışın karda yürüyen dağcılar, tabanı geniş kar ayakkabıları giyerek karın içine daha az batarlar. Bunun nedeni nedir?",
+   "options": [
+    "Ağırlık daha geniş yüzeye yayıldığı için basınç azalır.",
+    "Ayakkabılar dağcının ağırlığını azalttığı için basınç azalır.",
+    "Yüzey alanı küçüldüğü için basınç artar ve kar sertleşir.",
+    "Ayakkabılar karla aradaki sürtünmeyi tamamen yok eder."
+   ],
+   "explanation": "Basınç = kuvvet / yüzey alanı. Ağırlık (kuvvet) aynı kalır; yüzey alanı büyüyünce basınç azalır ve kişi kara daha az batar."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.2",
+   "prompt": "Bir dalgıç denizde 10 m derinlikten 20 m derinliğe iniyor. Dalgıca yalnızca suyun uyguladığı basınç (açık hava basıncı hariç) nasıl değişir?",
+   "options": [
+    "2 katına çıkar",
+    "Değişmez",
+    "Yarıya iner",
+    "4 katına çıkar"
+   ],
+   "explanation": "Sıvı basıncı derinlikle doğru orantılıdır (P = h · d · g). Derinlik 2 katına çıkınca suyun basıncı da 2 katına çıkar."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.3",
+   "prompt": "Barajların duvarları üstte ince, tabana doğru ise giderek kalınlaşacak şekilde yapılır. Bunun temel nedeni hangisidir?",
+   "options": [
+    "Sıvı basıncı derinlik arttıkça artar.",
+    "Su barajın tabanında daha sıcaktır.",
+    "Suyun ağırlığı yüzeyde toplanır.",
+    "Açık hava basıncı tabanda artar."
+   ],
+   "explanation": "Durgun sıvılarda basınç derinlikle artar; barajın tabanına en büyük basınç etki eder. Bu yüzden duvar tabanda daha kalın yapılır."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.4",
+   "prompt": "Deniz kenarında kapağı sıkıca kapatılan boş bir plastik şişe, yüksek bir dağın zirvesine çıkarıldığında hafifçe şişkinleşiyor. Bunun nedeni nedir?",
+   "options": [
+    "Yükseldikçe dışarıdaki açık hava basıncı azalır.",
+    "Yükseldikçe dışarıdaki açık hava basıncı artar.",
+    "Zirvede hava daha sıcak olduğu için şişe genleşir.",
+    "Şişenin içindeki havanın kütlesi zamanla artar."
+   ],
+   "explanation": "Yükseklik arttıkça üstteki hava sütunu kısalır ve açık hava basıncı azalır. İçerideki hava, deniz seviyesindeki basınçta kaldığı için şişeyi dışarı doğru iter."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.5",
+   "prompt": "Bir öğrenci hacimleri aynı olan demir ve alüminyum küpleri suya tamamen batırıyor ve dinamometreyle ölçtüğü kaldırma kuvvetlerini eşit buluyor. Bu deneyden hangi sonuç çıkarılabilir?",
+   "options": [
+    "Kaldırma kuvveti cismin yapıldığı maddeye bağlı değildir.",
+    "Kaldırma kuvveti cismin kütlesi arttıkça artar.",
+    "Kaldırma kuvveti suyun derinliği arttıkça artar.",
+    "Ağır cisimlere kaldırma kuvveti etki etmez."
+   ],
+   "explanation": "Kaldırma kuvveti, cismin batan hacmine ve sıvının öz kütlesine bağlıdır (F = V · d · g). Batan hacimler eşit olduğu için kuvvetler eşittir; cismin cinsi değişse de sonuç değişmez."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.7",
+   "prompt": "Bahçe hortumunun ucu parmakla kısmen kapatılınca su daha uzağa fışkırıyor. Hortumun daralan kısmında suyun sürati ve hortum çeperine yaptığı basınç nasıl değişir?",
+   "options": [
+    "Sürat artar, basınç azalır.",
+    "Sürat artar, basınç artar.",
+    "Sürat azalır, basınç artar.",
+    "Sürat ve basınç değişmez."
+   ],
+   "explanation": "Kesit alanı küçülünce akışkanın sürati artar. Bernoulli ilkesine göre süratin arttığı yerde akışkanın çeperlere yaptığı basınç azalır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.1",
+   "prompt": "Aynı sıcaklıktaki bir bardak çay ile dolu bir demlik çay karşılaştırılıyor. Hangisinin iç enerjisi daha fazladır?",
+   "options": [
+    "Demlikteki çayın, tanecik sayısı daha fazla olduğu için",
+    "Bardaktaki çayın, daha çabuk soğuduğu için",
+    "İkisi eşittir, çünkü sıcaklıkları aynıdır",
+    "Bardaktaki çayın, hacmi daha küçük olduğu için"
+   ],
+   "explanation": "Sıcaklık taneciklerin ortalama hareket enerjisini gösterir; iç enerji ise tüm taneciklerin enerjilerinin toplamıdır. Sıcaklık aynıysa daha çok taneciği olan demlikteki çayın iç enerjisi büyüktür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.2",
+   "prompt": "Bir öğrenci demlikteki 500 g suyu 20 °C’den 60 °C’ye kadar ısıtıyor. Suyun öz ısısı 1 cal/g·°C ise suya verilen ısı kaç kaloridir?",
+   "options": [
+    "20 000 cal",
+    "30 000 cal",
+    "10 000 cal",
+    "40 000 cal"
+   ],
+   "explanation": "Q = m · c · ΔT = 500 · 1 · (60 − 20) = 20 000 cal. Son sıcaklığı (60) ya da ilk sıcaklığı (20) ΔT yerine kullanmak sık yapılan hatadır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.3",
+   "prompt": "Bir dondurma atölyesinde 0 °C’de 2 kg ve 4 kg kütleli iki buz kalıbı bulunuyor. 4 kg’lık kalıbın tamamen erimesi için gereken ısı, 2 kg’lık kalıbınkinin kaç katıdır?",
+   "options": [
+    "2 katı",
+    "Eşittir",
+    "4 katı",
+    "Yarısı"
+   ],
+   "explanation": "Erime sıcaklığındaki bir maddenin erimesi için gereken ısı Q = m · L’dir (L: erime ısısı). L aynı madde için sabittir; kütle 2 katı olunca gereken ısı da 2 katıdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.4",
+   "prompt": "Sıcak bir çay bardağının içine oda sıcaklığındaki metal bir kaşık konuyor. Bir süre sonra ne olur?",
+   "options": [
+    "Isı çaydan kaşığa geçer, sıcaklıklar eşitlenince net ısı akışı durur.",
+    "Kaşıktan çaya “soğukluk” geçer ve çay soğur.",
+    "Kaşığın sıcaklığı yükselir ve çayın sıcaklığını geçer.",
+    "Sıcaklıklar eşitlendikten sonra da ısı çaydan kaşığa akmaya devam eder."
+   ],
+   "explanation": "Isı, sıcaklığı yüksek olandan düşük olana kendiliğinden akar. Sıcaklıklar eşitlendiğinde ısıl dengeye ulaşılır ve net ısı akışı durur. “Soğukluk” diye aktarılan bir şey yoktur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.5",
+   "prompt": "Güneş ile Dünya arasındaki uzay büyük ölçüde boşluktur. Buna rağmen Güneş’in enerjisi Dünya’ya hangi ısı aktarım yoluyla ulaşır?",
+   "options": [
+    "Işıma",
+    "İletim",
+    "Konveksiyon (taşıma)",
+    "Yoğuşma"
+   ],
+   "explanation": "İletim ve konveksiyon için madde gerekir. Işıma ise elektromanyetik dalgalarla olur ve boşlukta da gerçekleşir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.6",
+   "prompt": "Aynı uzunluk ve kalınlıktaki bakır ve tahta kaşıkların uçları aynı anda sıcak çorbaya konuyor. Bakır kaşığın sapı çok daha çabuk ısınıyor. Bu gözlem, ısı iletim hızını hangi etkenin etkilediğini gösterir?",
+   "options": [
+    "Maddenin cinsi",
+    "Kaşığın uzunluğu",
+    "Sıcaklık farkı",
+    "Kesit alanı"
+   ],
+   "explanation": "Uzunluk, kalınlık ve sıcaklık farkı aynı tutulmuştur; değişen tek şey maddenin cinsidir. Metaller tahtadan çok daha iyi ısı iletir."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.2",
+   "prompt": "Bir mühendis, yeni yapılacak bir asma köprünün kablolarına etki edecek kuvvetleri hesaplıyor.\nBu çalışma fiziğin hangi alt dalıyla en çok ilgilidir?",
+   "options": [
+    "Mekanik",
+    "Optik",
+    "Nükleer fizik",
+    "Termodinamik"
+   ],
+   "explanation": "Kuvvetler, denge ve hareket mekaniğin konusudur. Optik ışığı, nükleer fizik atom çekirdeğini, termodinamik ısı ve enerji dönüşümlerini inceler."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.1",
+   "prompt": "Aşağıdakilerden hangisi fizik biliminin inceleme alanına girer?",
+   "options": [
+    "Gök gürültüsünün şimşekten sonra duyulması",
+    "Bir şiirin ölçüsünün belirlenmesi",
+    "Bir ülkenin nüfus artış hızı",
+    "Bir hastalığın tedavi yöntemi"
+   ],
+   "explanation": "Fizik madde, enerji ve aralarındaki etkileşimleri inceler. Işığın sesten hızlı yayılması bu yüzden fiziğin konusudur. Diğerleri edebiyat, coğrafya ve tıbbın konusudur."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.4",
+   "prompt": "Aşağıdaki mesleklerden hangisi fizik bilgisinin en doğrudan kullanıldığı meslektir?",
+   "options": [
+    "Radyoloji teknisyeni",
+    "Muhasebeci",
+    "Avukat",
+    "Tarihçi"
+   ],
+   "explanation": "Radyoloji teknisyeni X ışınları ve görüntüleme cihazlarıyla çalışır; bu cihazlar fizik ilkelerine dayanır."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.2",
+   "prompt": "Aşağıdaki çalışma ve fizik alt dalı eşleştirmelerinden hangisi yanlıştır?",
+   "options": [
+    "Gözlük camının odak uzaklığının ölçülmesi – Nükleer fizik",
+    "Bir motorun ısı verimliliğinin artırılması – Termodinamik",
+    "Deprem dalgalarının yayılmasının incelenmesi – Dalgalar",
+    "Elektrik devresindeki akımın ölçülmesi – Elektrik"
+   ],
+   "explanation": "Gözlük camının odak uzaklığı ışığın kırılmasıyla ilgilidir; bu optiğin konusudur. Nükleer fizik atom çekirdeğini inceler."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.1",
+   "prompt": "Bir öğrenci “Fizik yalnızca laboratuvarda yapılan deneylerle ilgilidir.” diyor.\nBu düşünceye en uygun karşı örnek hangisidir?",
+   "options": [
+    "Bisiklet frenine basınca tekerleğin yavaşlaması",
+    "Bir deney tüpüne sıvı konması",
+    "Laboratuvarda mikroskopla hücre incelenmesi",
+    "Bir kimyasal maddenin etiketinin okunması"
+   ],
+   "explanation": "Frenle yavaşlama sürtünme kuvvetiyle açıklanan, günlük hayatta her gün görülen bir fizik olayıdır. Fizik doğadaki ve günlük hayattaki olayları da inceler."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.3",
+   "prompt": "Bir bilim insanı, uzun yıllar boyunca başarısız deneylerine rağmen yöntemini değiştirerek çalışmaya devam ediyor ve sonunda yeni bir element buluyor.\nBu durum bilim insanının en çok hangi özelliğini gösterir?",
+   "options": [
+    "Sabırlı ve kararlı olma",
+    "Sonuçları hemen paylaşma",
+    "Başkalarının çalışmalarını kopyalama",
+    "Yalnızca kuramla yetinme"
+   ],
+   "explanation": "Başarısızlıklara rağmen yöntemini geliştirip çalışmayı sürdürmek sabır ve kararlılık gösterir. Bilimsel başarıda bu tutum çok önemlidir."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.4",
+   "prompt": "Güneş panellerinin verimini artırmak için çalışan bir ekipte aşağıdaki meslek gruplarından hangisinin bulunması en gereklidir?",
+   "options": [
+    "Fizik mühendisi ve malzeme bilimci",
+    "Grafik tasarımcı ve fotoğrafçı",
+    "Diyetisyen ve aşçı",
+    "Rehber öğretmen ve psikolog"
+   ],
+   "explanation": "Güneş paneli, ışığın yarı iletken malzemelerde elektriğe dönüşmesiyle çalışır. Bu konu fizik mühendisliği ve malzeme biliminin uzmanlık alanıdır."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.2",
+   "prompt": "Bir hastanede MR cihazı, güçlü mıknatıslar ve radyo dalgalarıyla vücudun içini görüntülüyor.\nBu cihazın çalışmasıyla en çok ilgili fizik alt dalları hangileridir?",
+   "options": [
+    "Elektromanyetizma ve dalgalar",
+    "Mekanik ve termodinamik",
+    "Optik ve nükleer fizik",
+    "Termodinamik ve optik"
+   ],
+   "explanation": "Güçlü mıknatıslar elektromanyetizmanın, radyo dalgaları dalgaların konusudur. MR, adına rağmen radyasyon (nükleer) kullanmaz."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.1",
+   "prompt": "Aşağıdaki ifadelerden hangisi bilimsel bir bilgi olarak değerlendirilemez?",
+   "options": [
+    "Mavi renk insanları daha başarılı yapar.",
+    "Su deniz seviyesinde 100 °C’de kaynar.",
+    "Işık boşlukta yaklaşık 300 000 km/s hızla yayılır.",
+    "Yere bırakılan cisimler Dünya’nın çekim kuvveti nedeniyle düşer."
+   ],
+   "explanation": "Bilimsel bilgi gözlem ve deneyle sınanabilir ve tekrarlanabilir olmalıdır. “Mavi renk başarılı yapar” sınanmış bir bilgi değildir, bir kanaattir."
+  },
+  {
+   "theme": "Fizik Bilimi ve Kariyer Keşfi",
+   "outcome": "FİZ.9.1.3",
+   "prompt": "Aşağıdakilerden hangisi bilimsel bilginin değişebilir olduğunu gösteren bir örnektir?",
+   "options": [
+    "Atom modelinin yeni deneylerle yıllar içinde değişmesi",
+    "Bir deneyin her seferinde aynı sonucu vermesi",
+    "Bir bilim insanının deney sonuçlarını kaydetmesi",
+    "Ölçümlerde SI birimlerinin kullanılması"
+   ],
+   "explanation": "Yeni deney ve gözlemler eski açıklamaları değiştirebilir. Atom modelinin Dalton’dan bugüne değişmesi bilimsel bilginin değişebilir olduğunu gösterir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.1",
+   "prompt": "Aşağıdaki niceliklerden hangisi temel bir niceliktir?",
+   "options": [
+    "Kütle",
+    "Hız",
+    "Kuvvet",
+    "Hacim"
+   ],
+   "explanation": "Kütle (kg) SI sisteminin yedi temel niceliğinden biridir. Hız, kuvvet ve hacim temel niceliklerden türetilir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.2",
+   "prompt": "Aşağıdakilerden hangisi vektörel bir niceliktir?",
+   "options": [
+    "Kuvvet",
+    "Kütle",
+    "Sıcaklık",
+    "Zaman"
+   ],
+   "explanation": "Kuvvetin büyüklüğü yanında yönü de vardır; bu yüzden vektöreldir. Kütle, sıcaklık ve zaman yalnızca büyüklükle anlatılır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.5",
+   "prompt": "Aşağıdaki olaylardan hangisi kütle çekim kuvvetiyle açıklanır?",
+   "options": [
+    "Daldan kopan elmanın yere düşmesi",
+    "Mıknatısın toplu iğneleri çekmesi",
+    "Saça sürtülen tarağın kâğıt parçalarını çekmesi",
+    "Radyoaktif bir atomun bozunması"
+   ],
+   "explanation": "Kütlesi olan cisimler birbirini çeker; elmanın yere düşmesi Dünya’nın kütle çekimindendir. Mıknatıs ve tarak örnekleri elektromanyetik, radyoaktif bozunma zayıf nükleer kuvvetle açıklanır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.3",
+   "prompt": "Bir kutuya doğuya doğru 50 N ve batıya doğru 30 N büyüklüğünde iki kuvvet uygulanıyor.\nKutuya etki eden bileşke kuvvet hangisidir?",
+   "options": [
+    "20 N, doğuya",
+    "80 N, doğuya",
+    "20 N, batıya",
+    "0 N"
+   ],
+   "explanation": "Zıt yönlü kuvvetler çıkarılır ve bileşke büyük kuvvetin yönündedir: 50 − 30 = 20 N, doğuya. 80 N, zıt yönlü kuvvetleri toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.6",
+   "prompt": "Bir öğrenci 400 m’lik bir koşu pistini bir tam turda 80 saniyede koşup başladığı yere dönüyor.\nÖğrencinin ortalama sürati ve ortalama hızı hangisidir?",
+   "options": [
+    "Ortalama sürat 5 m/s, ortalama hız 0",
+    "Ortalama sürat 5 m/s, ortalama hız 5 m/s",
+    "Ortalama sürat 0, ortalama hız 5 m/s",
+    "Ortalama sürat 0,2 m/s, ortalama hız 0"
+   ],
+   "explanation": "Ortalama sürat = alınan yol ÷ zaman = 400 ÷ 80 = 5 m/s. Öğrenci başladığı yere döndüğü için yer değiştirme 0’dır; ortalama hız da 0’dır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.4",
+   "prompt": "Bir cisme birbirine dik iki kuvvet uygulanıyor: 6 N kuzeye ve 8 N doğuya.\nBileşke kuvvetin büyüklüğü kaç N’dur?",
+   "options": [
+    "10",
+    "14",
+    "2",
+    "48"
+   ],
+   "explanation": "Dik kuvvetlerin bileşkesi dik üçgenin hipotenüsü gibi bulunur: √(6² + 8²) = √100 = 10 N. 14, dik kuvvetleri aynı yönlüymüş gibi toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.7",
+   "prompt": "Yokuş aşağı yuvarlanan bir topun hareketi için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Öteleme ve dönme hareketlerinin birleşimidir.",
+    "Yalnızca titreşim hareketidir.",
+    "Yalnızca dönme hareketidir.",
+    "Yalnızca öteleme hareketidir."
+   ],
+   "explanation": "Top hem kendi ekseni etrafında döner (dönme) hem de yokuş boyunca ilerler (öteleme). Bu yüzden iki hareketin birleşimidir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.6",
+   "prompt": "Bir bisikletli önce 6 km doğuya, sonra 8 km kuzeye gidiyor. Yolculuk 1 saat sürüyor.\nBisikletlinin ortalama sürati ve ortalama hızının büyüklüğü hangisidir?",
+   "options": [
+    "14 km/h ve 10 km/h",
+    "10 km/h ve 14 km/h",
+    "14 km/h ve 14 km/h",
+    "10 km/h ve 10 km/h"
+   ],
+   "explanation": "Alınan yol 6 + 8 = 14 km’dir; ortalama sürat 14 km/h. Yer değiştirme başlangıçtan bitişe olan düz uzaklıktır: √(36 + 64) = 10 km; ortalama hız 10 km/h."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.3",
+   "prompt": "Bir halat çekme oyununda A takımı doğuya 420 N, B takımı batıya 380 N kuvvet uyguluyor. B takımına batıya 60 N kuvvet uygulayan bir oyuncu daha katılıyor.\nYeni durumda bileşke kuvvet hangisidir?",
+   "options": [
+    "20 N, batıya",
+    "40 N, doğuya",
+    "20 N, doğuya",
+    "100 N, batıya"
+   ],
+   "explanation": "B takımının kuvveti 380 + 60 = 440 N olur. 440 − 420 = 20 N, büyük kuvvetin yönünde, yani batıya. 40 N doğuya, yeni oyuncu katılmadan önceki bileşkedir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.9.2.5",
+   "prompt": "Atom çekirdeğindeki protonlar aynı yüklü oldukları hâlde çekirdek dağılmıyor.\nBunu sağlayan kuvvet ve özelliği hangisidir?",
+   "options": [
+    "Güçlü nükleer kuvvet; çok kısa mesafede etkili ve en şiddetli temel kuvvettir.",
+    "Kütle çekim kuvveti; en şiddetli temel kuvvettir.",
+    "Elektromanyetik kuvvet; protonları birbirine çeker.",
+    "Zayıf nükleer kuvvet; uzun mesafelerde etkilidir."
+   ],
+   "explanation": "Protonlar arasındaki elektriksel itmeyi yenen kuvvet, yalnızca çekirdek boyutunda etkili olan güçlü nükleer kuvvettir. Kütle çekimi temel kuvvetlerin en zayıfıdır; aynı yükler elektriksel olarak birbirini iter."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.1",
+   "prompt": "Kesici aletlerin (bıçak, makas) ağızlarının ince yapılmasının nedeni nedir?",
+   "options": [
+    "Yüzey alanını küçültüp basıncı artırmak",
+    "Kuvveti azaltmak",
+    "Yüzey alanını büyütüp basıncı azaltmak",
+    "Ağırlığı artırmak"
+   ],
+   "explanation": "Katı basıncı = kuvvet ÷ yüzey alanıdır. Aynı kuvvet küçük bir alana uygulanınca basınç artar ve alet kolayca keser."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.4",
+   "prompt": "Deniz seviyesinden yükseklere çıkıldıkça açık hava basıncı nasıl değişir?",
+   "options": [
+    "Azalır.",
+    "Artar.",
+    "Değişmez.",
+    "Önce azalır, sonra artar."
+   ],
+   "explanation": "Yükseldikçe üstümüzdeki hava sütunu kısalır ve hava seyrekleşir; bu yüzden açık hava basıncı azalır."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.5",
+   "prompt": "Bir taş suya bırakıldığında suyun taşa uyguladığı yukarı yönlü kuvvetin adı nedir?",
+   "options": [
+    "Kaldırma kuvveti",
+    "Sürtünme kuvveti",
+    "Kütle çekim kuvveti",
+    "Manyetik kuvvet"
+   ],
+   "explanation": "Sıvılar içlerindeki cisimlere yukarı yönde kaldırma kuvveti uygular. Bu kuvvet cismin batan hacmine ve sıvının yoğunluğuna bağlıdır."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.2",
+   "prompt": "Su dolu bir pet şişenin yan yüzüne, farklı yüksekliklerde üç delik açılıyor: üstte K, ortada L, altta M. Delikler aynı anda açılıyor.\nSu hangi delikten en büyük hızla çıkar ve neden?",
+   "options": [
+    "M; çünkü en derindeki delikte sıvı basıncı en büyüktür.",
+    "K; çünkü su yüzeyine en yakın delikte basınç en büyüktür.",
+    "L; çünkü ortadaki delik şişenin ağırlık merkezine en yakındır.",
+    "Üçünden de aynı hızla çıkar; çünkü sıvı basıncı yalnızca sıvının cinsine bağlıdır."
+   ],
+   "explanation": "Sıvı basıncı derinlikle artar. En derindeki M deliğinde basınç en büyük olduğu için su en hızlı oradan çıkar. Basınç sıvının cinsine ve derinliğe bağlıdır."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.1",
+   "prompt": "Ağırlığı 500 N olan bir öğrenci, toplam taban alanı 0,05 m² olan ayakkabılarla duruyor.\nÖğrencinin yere yaptığı basınç kaç pascaldır?",
+   "options": [
+    "10 000",
+    "25",
+    "1000",
+    "100 000"
+   ],
+   "explanation": "P = F ÷ A = 500 ÷ 0,05 = 10 000 Pa. 25, ağırlık ile alanı çarpan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.3",
+   "prompt": "Araçların hidrolik fren sisteminde pedala uygulanan küçük bir kuvvet tekerleklerde büyük bir kuvvete dönüşüyor.\nBu sistem sıvıların hangi özelliğinden yararlanır?",
+   "options": [
+    "Sıvıların, üzerlerine uygulanan basıncı her yöne aynı büyüklükte iletmesi",
+    "Sıvıların kolayca sıkıştırılabilmesi",
+    "Sıvıların ısıyı iyi iletmesi",
+    "Sıvıların buharlaşabilmesi"
+   ],
+   "explanation": "Kapalı kaptaki sıvıya uygulanan basınç her noktaya aynen iletilir (Pascal ilkesi). Geniş pistonda aynı basınç daha büyük kuvvet oluşturur. Sıvılar neredeyse sıkıştırılamaz."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.7",
+   "prompt": "Bir nehrin geniş kısmında yavaş akan su, dar bir boğazdan geçerken hızlanıyor.\nBu durumun nedeni hangisidir?",
+   "options": [
+    "Kesit alanı küçülünce aynı sürede aynı miktar suyun geçebilmesi için akış hızı artar.",
+    "Dar boğazda suyun yoğunluğu azalır.",
+    "Dar boğazda yer çekimi daha fazladır.",
+    "Dar boğazda suyun basıncı artar ve suyu iter."
+   ],
+   "explanation": "Akışkanın birim zamanda geçen miktarı sabittir. Kesit alanı küçüldüğünde akışkan daha hızlı akar. Hızın arttığı yerde akışkanın basıncı da azalır."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.2",
+   "prompt": "Bir dalgıç tatlı suda (1000 kg/m³) 12 m derinlikte, deniz suyunda (1030 kg/m³) aynı derinlikte bulunuyor. (g = 10 m/s²; açık hava basıncını hesaba katmayınız.)\nİki durumdaki sıvı basınçları için hangisi doğrudur?",
+   "options": [
+    "Deniz suyunda 123 600 Pa, tatlı suda 120 000 Pa’dır.",
+    "İkisi de 120 000 Pa’dır.",
+    "Tatlı suda daha büyüktür.",
+    "Deniz suyunda 1236 Pa, tatlı suda 1200 Pa’dır."
+   ],
+   "explanation": "P = d · g · h. Tatlı su: 1000 · 10 · 12 = 120 000 Pa; deniz suyu: 1030 · 10 · 12 = 123 600 Pa. Aynı derinlikte yoğunluğu büyük olan sıvının basıncı daha büyüktür."
+  },
+  {
+   "theme": "Akışkanlar",
+   "outcome": "FİZ.9.3.4",
+   "prompt": "Bir öğrenci Torricelli deneyini deniz seviyesinde ve yüksek bir dağda yapıyor; ayrıca deniz seviyesinde cıva yerine su kullanmayı düşünüyor.\nAşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Dağda cıva sütunu kısalır; su kullanılırsa sütun çok daha uzun olur.",
+    "Dağda cıva sütunu uzar; su kullanılırsa sütun kısalır.",
+    "Cıva sütunu her yerde 76 cm’dir; su kullanmak sonucu değiştirmez.",
+    "Dağda cıva sütunu kısalır; su kullanılırsa sütun da kısalır."
+   ],
+   "explanation": "Yükseklerde açık hava basıncı azaldığı için cıva sütunu kısalır. Su cıvadan yaklaşık 13,6 kat daha az yoğundur; aynı basıncı dengelemek için su sütunu çok daha uzun (yaklaşık 10 m) olur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.5",
+   "prompt": "Güneş’ten gelen ısının boşluktan geçerek Dünya’ya ulaşması hangi ısı aktarım yoluyla olur?",
+   "options": [
+    "Işıma",
+    "İletim",
+    "Konveksiyon",
+    "Buharlaşma"
+   ],
+   "explanation": "Işıma madde ortamı gerektirmez; boşlukta da gerçekleşir. İletim ve konveksiyon için madde gerekir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.4",
+   "prompt": "Sıcak bir çay bardağı oda sıcaklığında bir masada bekletiliyor.\nBir süre sonra ne olur?",
+   "options": [
+    "Çay ile oda aynı sıcaklığa ulaşınca ısı alışverişi durur.",
+    "Çay sürekli soğur ve oda sıcaklığının altına iner.",
+    "Oda çaydan daha sıcak hâle gelir.",
+    "Çayın sıcaklığı hiç değişmez."
+   ],
+   "explanation": "Isı sıcaktan soğuğa akar. Çay ile ortamın sıcaklığı eşitlendiğinde (ısıl denge) net ısı aktarımı durur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.2",
+   "prompt": "2 kg suyun sıcaklığını 20 °C’den 50 °C’ye çıkarmak için kaç joule ısı gerekir? (Suyun öz ısısı 4200 J/kg·°C)",
+   "options": [
+    "252 000",
+    "126 000",
+    "420 000",
+    "168 000"
+   ],
+   "explanation": "Q = m · c · ΔT = 2 · 4200 · 30 = 252 000 J. 420 000, son sıcaklığı ΔT olarak alan öğrencinin; 126 000 ise kütleyi unutan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.3",
+   "prompt": "Buz eriyip su olurken termometrede sıcaklık bir süre 0 °C’de sabit kalıyor.\nBunun nedeni hangisidir?",
+   "options": [
+    "Verilen ısı tanecikler arasındaki bağları zayıflatmak için harcanır.",
+    "Buz hiç ısı almaz.",
+    "Termometre bozulmuştur.",
+    "Buzun kütlesi artar."
+   ],
+   "explanation": "Hâl değişimi sırasında alınan ısı sıcaklığı artırmak için değil, tanecikler arasındaki çekim kuvvetlerini yenmek için kullanılır; bu yüzden sıcaklık sabit kalır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.6",
+   "prompt": "Kışın aynı odadaki metal bir kapı kolu, tahta kapıdan daha soğuk hissettiriyor.\nBunun nedeni hangisidir?",
+   "options": [
+    "Metal ısıyı elimizden tahtadan daha hızlı iletir.",
+    "Metalin sıcaklığı tahtadan daha düşüktür.",
+    "Tahta ısı üretir.",
+    "Metal soğuğu yayar."
+   ],
+   "explanation": "İkisi de oda sıcaklığındadır. Metal iyi bir iletken olduğu için elimizdeki ısıyı hızla çeker; bu yüzden daha soğuk hissederiz. “Soğuk yayılır” yanılgısı yaygındır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.2",
+   "prompt": "Aynı ocakta, aynı kütlede su ve zeytinyağı eşit süre ısıtılıyor. Zeytinyağının sıcaklığı daha çok artıyor.\nBunun nedeni hangisidir?",
+   "options": [
+    "Zeytinyağının öz ısısı sudan küçüktür.",
+    "Zeytinyağı daha çok ısı almıştır.",
+    "Zeytinyağının kütlesi daha büyüktür.",
+    "Suyun kaynama noktası düşüktür."
+   ],
+   "explanation": "Eşit süre aynı ocakta ısıtılan maddeler eşit ısı alır. Öz ısısı küçük olan maddenin sıcaklığı aynı ısıyla daha çok artar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.4",
+   "prompt": "60 °C’deki 1 kg su ile 20 °C’deki 3 kg su karıştırılıyor. Çevreyle ısı alışverişi olmadığına göre karışımın denge sıcaklığı kaç °C’dir?",
+   "options": [
+    "30",
+    "40",
+    "35",
+    "45"
+   ],
+   "explanation": "Verilen ısı = alınan ısı: 1 · (60 − T) = 3 · (T − 20). 60 − T = 3T − 60, 4T = 120, T = 30 °C. 40, kütleleri hesaba katmadan ortalama alan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.9.4.3",
+   "prompt": "0 °C’deki 0,5 kg buzun tamamen eriyip 0 °C’de su olması için kaç joule ısı gerekir? (Buzun erime ısısı 334 000 J/kg)",
+   "options": [
+    "167 000",
+    "334 000",
+    "668 000",
+    "0"
+   ],
+   "explanation": "Q = m · L = 0,5 · 334 000 = 167 000 J. Sıcaklık değişmese de erime için ısı gerekir; “sıcaklık değişmediği için ısı gerekmez” yanılgısı 0 cevabına götürür."
+  }
+ ]
+}

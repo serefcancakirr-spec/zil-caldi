@@ -1,0 +1,346 @@
+{
+ "grade": "11",
+ "subject": "Biyoloji",
+ "themes": [
+  "Tepki",
+  "Homeostazi"
+ ],
+ "outcomes": {
+  "BİY.11.1.1": "Farklı canlıların uyaranlara karşı oluşturduğu tepki mekanizmaları ile ilgili tümevarımsal akıl yürütebilme",
+  "BİY.11.1.2": "Bitkisel hormonların etkileri hakkında akıl yürütebilme",
+  "BİY.11.1.3": "Bitkilerdeki tepki mekanizmalarını sınıflandırabilme",
+  "BİY.11.1.4": "Bitkilerde yönelme hareketlerini gözlemleyebileceği deney yapabilme",
+  "BİY.11.1.5": "Duyu reseptörlerini ve duyu reseptörlerinin bulunduğu duyu organlarını sınıflandırabilme",
+  "BİY.11.1.6": "Hayvanlardaki sinir sistemi farklılıkları ile ilgili analojik akıl yürütebilme",
+  "BİY.11.1.7": "İnsanda sinir sistemi yapısını çözümleyebilme",
+  "BİY.11.1.8": "Refleks olayını yorumlayabilme",
+  "BİY.11.1.9": "Harekete dayalı tepkinin oluşmasında iskelet, kas ve eklemlerin eş güdümlü çalışmasıyla ilgili eleştirel düşünebilme",
+  "BİY.11.1.10": "İskelet kaslarının kasılma ve gevşeme mekanizması ile ilgili bilimsel model oluşturabilme",
+  "BİY.11.1.11": "Bağışıklığı sınıflandırabilme",
+  "BİY.11.1.12": "Alerjik tepkilerin oluşumunu sorgulayabilme",
+  "BİY.11.2.1": "Homeostazinin canlılar için önemiyle ilgili bilimsel çıkarım yapabilme",
+  "BİY.11.2.2": "Homeostatik süreçleri sorgulayabilme",
+  "BİY.11.2.3": "Pozitif ve negatif geri bildirim mekanizmalarını karşılaştırabilme",
+  "BİY.11.2.4": "Homeostazinin sağlanmasında sinir sisteminin etkilerini çözümleyebilme",
+  "BİY.11.2.5": "Endokrin sisteminin homeostazi işlevine yönelik bilimsel çıkarım yapabilme",
+  "BİY.11.2.6": "Dolaşım sistemi ve homeostazi arasındaki ilişki ile ilgili bilimsel model oluşturabilme",
+  "BİY.11.2.7": "Solunum sisteminin homeostazinin sağlanmasındaki rolünü kanıtlarla ortaya koyabilme",
+  "BİY.11.2.8": "Boşaltım sisteminin homeostazi işlevine yönelik bilimsel çıkarım yapabilme",
+  "BİY.11.2.9": "Homeostazinin sağlanmasında sistemlerin eş güdümlü çalışmasıyla ilgili eleştirel düşünebilme",
+  "BİY.11.2.10": "Homeostazinin sağlanamadığı durumlarda oluşabilecek sağlık problemleri hakkında hipotez oluşturabilme"
+ },
+ "questions": [
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.1",
+   "prompt": "Küstüm otunun yaprağına dokunulunca yapraklar kısa sürede kapanıyor; bir kedi ise bir ses duyunca kulaklarını sesin geldiği yöne çeviriyor. Bu iki örnekten hangi sonuç çıkarılabilir?",
+   "options": [
+    "Bitkiler ve hayvanlar uyaranlara farklı mekanizmalarla tepki verir.",
+    "Yalnızca hayvanlar uyaranlara tepki verebilir.",
+    "Bitkilerdeki tepkiler de sinir sistemiyle sağlanır.",
+    "Tepki verebilmek için her canlının kas dokusu olmalıdır."
+   ],
+   "explanation": "Bütün canlılar uyaranlara tepki verir. Bitkilerde tepkiler hormonlar ve hücrelerdeki su (turgor) değişimiyle, hayvanlarda sinir ve kas sistemiyle sağlanır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.2",
+   "prompt": "Olgun bir muz, ham avokadoların bulunduğu kâğıt torbaya konuluyor ve avokadoların daha hızlı olgunlaştığı görülüyor. Bu olaydan sorumlu bitkisel hormon hangisidir?",
+   "options": [
+    "Etilen",
+    "Oksin",
+    "Sitokinin",
+    "Absisik asit"
+   ],
+   "explanation": "Etilen gaz hâlinde bir hormondur ve meyvelerin olgunlaşmasını hızlandırır. Olgun meyvelerin saldığı etilen yanındaki meyveleri de etkiler."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.2",
+   "prompt": "Pencere kenarındaki bir saksı bitkisinin gövdesinin birkaç gün içinde ışığa doğru büküldüğü gözleniyor. Bu durumun açıklaması hangisidir?",
+   "options": [
+    "Oksin gölgede kalan tarafta birikir; o taraftaki hücreler daha çok uzar.",
+    "Oksin ışık alan tarafta birikir; o taraftaki hücreler daha çok uzar.",
+    "Işık alan taraftaki hücreler ışığın etkisiyle ölür ve gövde bükülür.",
+    "Bitki, kaslarını kasarak gövdesini ışığa doğru çevirir."
+   ],
+   "explanation": "Oksin gölge tarafta birikir ve oradaki hücrelerin uzamasını artırır. Gölge taraf daha çok uzadığı için gövde ışığa doğru bükülür (fototropizma)."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.3",
+   "prompt": "Lale çiçekleri sıcak havada açılıp serin havada kapanıyor; bu hareketin yönü sıcaklığın geldiği yöne bağlı değildir. Bu tepki hangi gruba girer?",
+   "options": [
+    "Nasti (ırganım)",
+    "Tropizma (yönelim)",
+    "Taksi (göçüm)",
+    "Refleks"
+   ],
+   "explanation": "Uyaranın yönünden bağımsız hareketler nastidir. Tropizmada hareketin yönü uyaranın geldiği yöne bağlıdır; refleks ise sinir sistemi olan canlılarda görülür."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.4",
+   "prompt": "Fasulye tohumlarını yatay konumda çimlendiren bir öğrenci, kökün aşağı, gövdenin yukarı yöneldiğini görüyor. Bu yönelimin yer çekiminden kaynaklandığını göstermek için deneye hangi grup eklenmelidir?",
+   "options": [
+    "Yavaşça döndürülen bir düzenekte çimlendirilen ve yer çekimi etkisinin her yönde eşitlendiği bir grup",
+    "Daha fazla su verilen ve aynı konumda çimlendirilen bir grup",
+    "Farklı renkte saksılarda, aynı konumda çimlendirilen bir grup",
+    "Aynı düzeneğin iki gün sonra tekrar fotoğraflandığı bir grup"
+   ],
+   "explanation": "Kontrollü deneyde yalnızca test edilen değişken (yer çekiminin yönü) değiştirilir. Döndürülen düzenekte (klinostat) yer çekimi tek yönden etki etmez; yönelim görülmezse etkenin yer çekimi olduğu anlaşılır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.5",
+   "prompt": "Sıcak çaydan bir yudum alan kişi hem çayın tadını hem de sıcaklığını algılıyor. Sıcaklığı algılayan reseptör türü hangisidir?",
+   "options": [
+    "Termoreseptör",
+    "Kemoreseptör",
+    "Fotoreseptör",
+    "Mekanoreseptör"
+   ],
+   "explanation": "Sıcaklık değişimlerini termoreseptörler algılar. Tadı algılayan tat tomurcukları kimyasal uyaranları algılayan kemoreseptörlerdir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.6",
+   "prompt": "Denizanasında vücuda yayılmış ağ şeklinde bir sinir sistemi, insanda ise beyin ve omurilikten oluşan merkezî bir sinir sistemi bulunur. Bu farkın sonucu hangisidir?",
+   "options": [
+    "İnsanda uyarılar merkezde işlenir, daha karmaşık tepkiler verilebilir.",
+    "Denizanası insandan daha karmaşık davranışlar gösterebilir.",
+    "Ağ şeklindeki sinir sisteminde uyarı hiçbir şekilde iletilmez.",
+    "İki canlı da uyaranlara aynı karmaşıklıkta tepki verir."
+   ],
+   "explanation": "Merkezî sinir sisteminde bilgiler beyinde birleştirilip yorumlanır; öğrenme ve karmaşık davranışlar mümkün olur. Ağ sinir sisteminde uyarılar iletilir ama merkezde işlenmez."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.7",
+   "prompt": "Bisiklet sürmeyi öğrenen bir çocuğun dengesini sağlaması ve hareketlerini uyumlu hâle getirmesinde en çok görev alan beyin bölümü hangisidir?",
+   "options": [
+    "Beyincik",
+    "Omurilik soğanı",
+    "Hipotalamus",
+    "Görme merkezi"
+   ],
+   "explanation": "Beyincik, denge ve kas hareketlerinin koordinasyonundan sorumludur. Omurilik soğanı solunum ve kalp atışı gibi hayati işlevleri, hipotalamus vücut sıcaklığı gibi dengeleri düzenler."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.7",
+   "prompt": "Bir öğrenci, uyarının bir nöron boyunca ilerleyişini gösteren bir model hazırlıyor. Uyarının nöronda izlediği doğru yol hangisidir?",
+   "options": [
+    "Dendrit → hücre gövdesi → akson",
+    "Akson → hücre gövdesi → dendrit",
+    "Hücre gövdesi → dendrit → akson",
+    "Akson → dendrit → hücre gövdesi"
+   ],
+   "explanation": "Dendritler uyarıyı alır ve hücre gövdesine iletir; akson uyarıyı hücre gövdesinden diğer hücrelere taşır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.8",
+   "prompt": "Sıcak sobaya değen el, kişi acıyı fark etmeden önce geri çekiliyor. Bu tepkinin oluşturulduğu merkez hangisidir?",
+   "options": [
+    "Omurilik",
+    "Beyin kabuğu",
+    "Beyincik",
+    "Hipofiz bezi"
+   ],
+   "explanation": "Bu bir reflekstir. Uyarı omurilikte değerlendirilir ve tepki beyne ulaşmadan oluşturulur; acının farkına varmamız ise beyin kabuğunda biraz sonra gerçekleşir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.9",
+   "prompt": "Kolunu dirsekten büken bir öğrencinin kollarında hangisi gerçekleşir?",
+   "options": [
+    "Pazı kası (biseps) kasılır, arka kol kası (triseps) gevşer.",
+    "Pazı kası ve arka kol kası aynı anda kasılır.",
+    "Kemikler kendileri kasılarak kolun bükülmesini sağlar.",
+    "Pazı kası kemiği iterek kolu yukarı kaldırır."
+   ],
+   "explanation": "Kaslar yalnızca çekebilir. Karşıt çalışan kaslardan biri kasılırken diğeri gevşer; hareket, kasların kemikleri çekmesiyle eklemde gerçekleşir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.10",
+   "prompt": "Kayan iplikler modeline göre bir iskelet kası kasılırken sarkomerde hangisi gerçekleşir?",
+   "options": [
+    "Aktin iplikleri miyozin üzerinde kayar; sarkomer kısalır, ipliklerin boyu değişmez.",
+    "Aktin ve miyozin iplikleri kısalarak sarkomerin boyunu kısaltır.",
+    "Aktin iplikleri birbirinden uzaklaşır ve sarkomer uzar.",
+    "Miyozin iplikleri parçalanarak yok olur, sarkomer kısalır."
+   ],
+   "explanation": "Kasılmada Ca²⁺ iyonları ve ATP kullanılarak aktin iplikleri miyozinin üzerinde merkeze doğru kayar. İpliklerin boyu değişmez, sarkomer kısalır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.11",
+   "prompt": "Kızamık aşısı olan bir çocuğun vücudu, hastalığa yakalanmadan kızamık virüsüne karşı antikor ve hafıza hücreleri üretiyor. Bu bağışıklık türü hangisidir?",
+   "options": [
+    "Aktif bağışıklık (kazanılmış)",
+    "Pasif bağışıklık",
+    "Doğal (doğuştan) bağışıklık",
+    "Hiçbir bağışıklık oluşmaz."
+   ],
+   "explanation": "Vücut antikorları kendisi ürettiği için bağışıklık aktiftir ve uzun sürelidir. Hazır antikorların alındığı bağışıklığa (anne sütü, serum) pasif bağışıklık denir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.11",
+   "prompt": "Bir bebek, anne sütüyle annesinin ürettiği hazır antikorları alıyor. Bebekte oluşan bu bağışıklık için hangisi doğrudur?",
+   "options": [
+    "Pasif bağışıklıktır; kısa sürelidir.",
+    "Aktif bağışıklıktır; ömür boyu sürer.",
+    "Bebeğin kendi ürettiği antikorlarla sağlanır.",
+    "Aşı ile kazanılan bağışıklıkla aynıdır."
+   ],
+   "explanation": "Antikorlar hazır alındığı için bağışıklık pasiftir; vücut hafıza hücresi üretmediği için koruma kısa sürer."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.12",
+   "prompt": "Polen alerjisi olan bir kişi baharda hapşırma, burun akıntısı ve göz kaşıntısı yaşıyor. Bu belirtilerin nedeni hangisidir?",
+   "options": [
+    "Bağışıklık sisteminin zararsız bir maddeye aşırı tepki vermesi",
+    "Polenlerin vücutta çoğalan mikroorganizmalar olması",
+    "Bağışıklık sisteminin hiç çalışmaması",
+    "Polenlerin kana karışarak vücudu zehirlemesi"
+   ],
+   "explanation": "Alerjide bağışıklık sistemi polen gibi zararsız bir maddeyi (alerjen) tehlikeli sanır; histamin salgılanır ve belirtiler ortaya çıkar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.1",
+   "prompt": "Sıcak havada terlememiz ve soğukta titrememiz aynı ortak amaca hizmet eder. Bu amaç hangisidir?",
+   "options": [
+    "Vücut sıcaklığını belirli bir aralıkta tutmak",
+    "Kas kütlesini artırmak",
+    "Kan şekerini yükseltmek",
+    "Sindirimi hızlandırmak"
+   ],
+   "explanation": "Terleme vücuttan ısı atar, titreme ısı üretir. İkisi de iç ortamın dengede tutulmasını, yani homeostaziyi sağlar."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.2",
+   "prompt": "Gün içinde çok su içen bir kişinin idrarının açık renkli ve bol olduğu gözleniyor. Bu durumun açıklaması hangisidir?",
+   "options": [
+    "Böbrekler fazla suyu atarak vücudun su dengesini korur.",
+    "Böbrekler çok su içilince çalışmayı durdurur.",
+    "İçilen suyun hiçbiri kana geçmez, doğrudan atılır.",
+    "Vücut içilen suyun tamamını depolar."
+   ],
+   "explanation": "Kandaki su miktarı artınca böbrekler daha az su geri emer ve fazla su idrarla atılır. Böylece vücut sıvılarının dengesi korunur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.3",
+   "prompt": "Doğum sırasında oksitosin hormonu rahim kasılmalarını artırır; kasılmalar da daha fazla oksitosin salgılanmasına yol açar. Bu düzenleme hangisine örnektir?",
+   "options": [
+    "Pozitif geri bildirim",
+    "Negatif geri bildirim",
+    "Homeostazinin bozulması",
+    "Refleks yayı"
+   ],
+   "explanation": "Pozitif geri bildirimde sonuç, başlatan etkiyi daha da artırır; süreç bir sona (doğum) ulaşınca durur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.3",
+   "prompt": "Kan şekeri yükselince pankreastan insülin salgılanır; kan şekeri normale dönünce insülin salgısı azalır. Bu düzenleme hangisine örnektir?",
+   "options": [
+    "Negatif geri bildirim",
+    "Pozitif geri bildirim",
+    "Refleks",
+    "Bağışıklık tepkisi"
+   ],
+   "explanation": "Negatif geri bildirimde sonuç, başlatan etkiyi azaltır ve değer normal aralığa döner. Homeostazinin büyük kısmı bu şekilde sağlanır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.4",
+   "prompt": "Otobüse yetişmek için koşan bir öğrencinin kalp atışı ve solunumu hızlanıyor. Bu değişiklikleri sağlayan sistem hangisidir?",
+   "options": [
+    "Sempatik sinir sistemi",
+    "Parasempatik sinir sistemi",
+    "Somatik sinir sistemi",
+    "Beyincik"
+   ],
+   "explanation": "Sempatik sinir sistemi vücudu harekete ve strese hazırlar; kalp atışını ve solunumu hızlandırır. Dinlenme sırasında parasempatik sistem bunları yavaşlatır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.5",
+   "prompt": "Yemekten sonra kan şekeri yükseliyor ve kısa süre sonra normale dönüyor. Kan şekerini düşüren, pankreastan salgılanan hormon hangisidir?",
+   "options": [
+    "İnsülin",
+    "Glukagon",
+    "Adrenalin",
+    "Tiroksin"
+   ],
+   "explanation": "İnsülin hücrelerin glikozu almasını ve karaciğerde depolanmasını sağlar. Glukagon ise kan şekeri düştüğünde şekeri yükseltir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.6",
+   "prompt": "Sıcak bir yaz gününde koşan bir öğrencinin yüzü kızarıyor, çünkü deri yüzeyine yakın damarlar genişliyor. Bu durum homeostaziye nasıl katkı sağlar?",
+   "options": [
+    "Deriye daha çok kan gelir, ısı vücuttan daha kolay atılır.",
+    "Kan dolaşımı yavaşlar ve vücut ısısı korunur.",
+    "Kandaki oksijen miktarı azalarak vücut serinler.",
+    "Kan basıncı sıfıra iner ve kalp dinlenir."
+   ],
+   "explanation": "Deri damarları genişleyince sıcak kan yüzeye yaklaşır ve ısı çevreye verilir. Soğukta ise damarlar daralarak ısı kaybını azaltır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.7",
+   "prompt": "Egzersiz sırasında kandaki CO₂ miktarı artınca soluk alıp verme hızı da artıyor. Bu değişikliğin homeostazideki rolü hangisidir?",
+   "options": [
+    "Fazla CO₂ atılır, kanın pH’ı dengede tutulur.",
+    "Kandaki CO₂ miktarı daha da artar.",
+    "Akciğerler kana oksijen üretir.",
+    "Soluk alıp verme hızı kanın pH’ını etkilemez."
+   ],
+   "explanation": "CO₂ kanda asit oluşturur. Solunum hızlanınca fazla CO₂ dışarı atılır ve kanın pH’ı normal aralıkta kalır. Oksijeni akciğerler üretmez, havadan alır."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.8",
+   "prompt": "Böbreklerde kanla birlikte glikoz da süzülür; ancak sağlıklı bir kişinin idrarında glikoz bulunmaz. Bu durum neyi gösterir?",
+   "options": [
+    "Süzülen glikoz böbrek kanalcıklarında geri emilerek kana döner.",
+    "Glikoz böbreklerde hiçbir zaman süzülmez.",
+    "Glikoz idrar kesesinde parçalanarak yok olur.",
+    "Glikoz böbrekler yerine akciğerlerden atılır."
+   ],
+   "explanation": "Böbrekler süzülen faydalı maddeleri (glikoz, amino asit, su) geri emer. İdrarda glikoz görülmesi, kan şekerinin çok yüksek olduğunu gösterebilir."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.9",
+   "prompt": "Uzun süre su içemeyen bir kişide vücut suyu azalıyor. Bu durumda sistemlerin birlikte çalışmasını en doğru anlatan hangisidir?",
+   "options": [
+    "Hipotalamus su azlığını algılar, hipofizden ADH salınır, böbrekler daha az su atar.",
+    "Böbrekler daha çok su atar, böylece kan sulanır ve dengelenir.",
+    "Yalnızca sindirim sistemi çalışır, diğer sistemler etkilenmez.",
+    "Kalp atışı durur, böylece vücuttaki su korunmuş olur."
+   ],
+   "explanation": "Sinir sistemi (hipotalamus), endokrin sistem (ADH hormonu) ve boşaltım sistemi (böbrekler) birlikte çalışır; idrar azalır ve susama hissi oluşur."
+  },
+  {
+   "theme": "Homeostazi",
+   "outcome": "BİY.11.2.10",
+   "prompt": "Tip 1 diyabette pankreas yeterli insülin üretemez. Bu bilgiye dayanarak kurulabilecek en uygun hipotez hangisidir?",
+   "options": [
+    "İnsülin olmazsa hücreler kandaki glikozu alamaz, kan şekeri yüksek kalır.",
+    "İnsülin olmadığında kan şekeri sürekli olarak düşük kalır.",
+    "Diyabet yalnızca kas sistemini etkiler, kan şekeri değişmez.",
+    "İnsülin eksikliği vücut sıcaklığını düşürerek hastalık yapar."
+   ],
+   "explanation": "İnsülin glikozun hücrelere girmesini sağlar. İnsülin yetersizse glikoz kanda birikir; uzun süre yüksek kalması damarlara ve organlara zarar verebilir."
+  }
+ ]
+}

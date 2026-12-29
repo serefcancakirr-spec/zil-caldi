@@ -1,0 +1,322 @@
+{
+ "grade": "10",
+ "subject": "Kimya",
+ "themes": [
+  "Etkileşim",
+  "Çeşitlilik",
+  "Sürdürülebilirlik"
+ ],
+ "outcomes": {
+  "KİM.10.1.1": "Kimyasal değişimlere ilişkin kanıtları belirlemeye yönelik bilimsel gözlem yapabilme",
+  "KİM.10.1.2": "Kimyasal tepkimelerin oluşumunu açıklamak için bilimsel model oluşturabilme",
+  "KİM.10.1.3": "Kimyasal tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem yapabilme",
+  "KİM.10.1.4": "Mol kavramına ilişkin operasyonel tanımlama yapabilme",
+  "KİM.10.1.5": "Saf maddelerin ölçülebilir özellikleri arasındaki ilişkileri belirlemeye yönelik tümdengelimsel akıl yürütebilme",
+  "KİM.10.1.6": "Kimyasal tepkime denklemlerinde tanecik sayılarının tutarsızlıklarına ilişkin çelişkiyi giderebilme",
+  "KİM.10.1.7": "Kimyasal tepkimelerde stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütebilme",
+  "KİM.10.1.8": "Gazların özelliklerine ilişkin bilimsel gözlem yapabilme",
+  "KİM.10.1.9": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulayabilme",
+  "KİM.10.1.10": "İdeal gaz denklemini tümevarımsal akıl yürütme yoluyla oluşturabilme",
+  "KİM.10.1.11": "Gazların farklı ortamlarda yayılmasına ilişkin deney yapabilme",
+  "KİM.10.2.1": "Çözünme sürecine ilişkin bilimsel model oluşturabilme",
+  "KİM.10.2.2": "Farklı maddelerin birbiri içinde çözünebilirliğini kanıt kullanarak açıklayabilme",
+  "KİM.10.2.3": "Çözünme olayını sınıflandırabilme",
+  "KİM.10.2.4": "Çözünürlük kavramına ilişkin operasyonel tanımlama yapabilme",
+  "KİM.10.2.5": "Çözünürlüğe etki eden faktörleri belirlemeye yönelik kanıt kullanabilme",
+  "KİM.10.2.6": "Çözeltileri sınıflandırabilme",
+  "KİM.10.2.7": "Çözeltilerin molar derişimine ilişkin tümevarımsal akıl yürütebilme",
+  "KİM.10.2.8": "Çözünen maddenin tanecik sayısının çözeltilerin kaynama ve donma noktasına etkisini belirlemeye yönelik hipotez oluşturabilme",
+  "KİM.10.3.1": "Kimya dersinde mikro ölçekli deney tercih etmenin sonuçlarını ekosistem açısından değerlendirebilme",
+  "KİM.10.3.2": "Kimyasal tepkimeler sonucunda atmosferin doğasındaki değişimin ekosisteme etkilerine yönelik problem çözebilme"
+ },
+ "questions": [
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.1",
+   "prompt": "Bir öğrenci mutfakta farklı değişimleri gözlemliyor. Aşağıdaki gözlemlerden hangisi kimyasal bir değişimin kanıtıdır?",
+   "options": [
+    "Sirkeye karbonat eklenince gaz çıkması",
+    "Buzun oda sıcaklığında yavaşça erimesi",
+    "Şekerin sıcak çayın içinde çözünmesi",
+    "Bir cam bardağın yere düşüp kırılması"
+   ],
+   "explanation": "Gaz çıkışı, renk değişimi, çökelti oluşumu gibi belirtiler yeni bir madde oluştuğunu gösterir. Erime, çözünme ve kırılma fiziksel değişimlerdir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.2",
+   "prompt": "Çarpışma teorisine göre iki maddenin tanecikleri arasında kimyasal bir tepkimenin gerçekleşmesi için hangisi gereklidir?",
+   "options": [
+    "Taneciklerin uygun yönde ve yeterli enerjiyle çarpışması",
+    "Taneciklerin birbirine hiç dokunmadan yan yana durması",
+    "Taneciklerin yalnızca katı hâlde bulunması",
+    "Ortamın sıcaklığının sıfır derecenin altında olması"
+   ],
+   "explanation": "Tepkime için tanecikler çarpışmalı; çarpışma doğru yönelimde olmalı ve aktivasyon enerjisini aşacak kadar enerjili olmalıdır. Her çarpışma tepkimeyle sonuçlanmaz."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "prompt": "Evlerde ısınmak için kullanılan doğal gazın (metan) yanma denklemi: CH₄ + 2O₂ → CO₂ + 2H₂O. Bu tepkime hangi türdendir?",
+   "options": [
+    "Yanma tepkimesi",
+    "Nötrleşme tepkimesi",
+    "Çözünme-çökelme tepkimesi",
+    "Analiz (ayrışma) tepkimesi"
+   ],
+   "explanation": "Bir maddenin oksijenle tepkimeye girip ısı ve ışık açığa çıkardığı tepkimeler yanma tepkimesidir. Karbon içeren yakıtlar yanınca CO₂ ve H₂O oluşur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "prompt": "Mide ekşimesi yaşayan biri, içinde magnezyum hidroksit (Mg(OH)₂) bulunan bir antiasit alıyor. Midedeki asit ile bu madde arasında gerçekleşen tepkime hangi türdendir?",
+   "options": [
+    "Asit-baz (nötrleşme) tepkimesi",
+    "Yanma tepkimesi",
+    "Sentez (birleşme) tepkimesi",
+    "Fiziksel çözünme olayı"
+   ],
+   "explanation": "Mg(OH)₂ bir bazdır; midedeki hidroklorik asitle tepkimeye girerek tuz ve su oluşturur. Asit ile bazın tepkimesi nötrleşmedir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.4",
+   "prompt": "1 mol, 6,02 · 10²³ tane tanecik demektir. Bir bardaktaki 2 mol su kaç tane su molekülü içerir?",
+   "options": [
+    "1,204 · 10²⁴",
+    "6,02 · 10²³",
+    "3,01 · 10²³",
+    "6,02 · 10²⁵"
+   ],
+   "explanation": "2 mol = 2 · 6,02 · 10²³ = 12,04 · 10²³ = 1,204 · 10²⁴ molekül. 3,01 · 10²³ yarım mole karşılık gelir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.5",
+   "prompt": "Suyun (H₂O) mol kütlesi 18 g/mol’dür. Bir şişedeki 36 g su kaç moldür?",
+   "options": [
+    "2 mol",
+    "18 mol",
+    "0,5 mol",
+    "648 mol"
+   ],
+   "explanation": "Mol sayısı = kütle / mol kütlesi = 36 / 18 = 2 mol. 0,5, oranı ters kurmaktan; 648 ise iki sayıyı çarpmaktan gelir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.6",
+   "prompt": "Hidrojen yakıtlı araçlarda gerçekleşen tepkime denklemi H₂ + O₂ → H₂O şeklinde yazılmıştır. Bu denklem denkleştirildiğinde katsayılar sırasıyla hangisi olur?",
+   "options": [
+    "2, 1, 2",
+    "1, 1, 1",
+    "1, 2, 1",
+    "2, 2, 1"
+   ],
+   "explanation": "2H₂ + O₂ → 2H₂O: iki tarafta da 4 H ve 2 O atomu vardır. Denkleştirme, atomların korunduğunu gösterir; formüllerin içindeki küçük sayılar değiştirilmez."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.7",
+   "prompt": "2H₂ + O₂ → 2H₂O tepkimesine göre 4 mol hidrojen gazı yeterli oksijenle tamamen tepkimeye girerse kaç mol su oluşur?",
+   "options": [
+    "4 mol",
+    "2 mol",
+    "8 mol",
+    "1 mol"
+   ],
+   "explanation": "Denklemde H₂ ile H₂O’nun katsayıları eşittir (2 : 2 = 1 : 1). Bu yüzden 4 mol H₂’den 4 mol H₂O oluşur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.8",
+   "prompt": "Ucu kapatılmış hava dolu bir şırınganın pistonu itilince hava sıkışıyor; aynı şırınga suyla doldurulunca piston neredeyse hiç ilerlemiyor. Bu gözlem gazlarla ilgili neyi gösterir?",
+   "options": [
+    "Gaz tanecikleri arasında çok fazla boşluk vardır.",
+    "Gaz taneciklerinin kütlesi sudan büyüktür.",
+    "Gazların belirli bir hacmi ve şekli vardır.",
+    "Gaz tanecikleri hiç hareket etmez."
+   ],
+   "explanation": "Gaz tanecikleri arasında büyük boşluklar olduğu için gazlar sıkıştırılabilir. Sıvılarda tanecikler birbirine yakın olduğundan sıkıştırma çok zordur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "Bir bisiklet pompasının ucu kapatılıyor ve sıcaklık sabitken piston itilerek içerideki havanın hacmi yarıya indiriliyor. Havanın basıncı nasıl değişir?",
+   "options": [
+    "2 katına çıkar",
+    "Yarıya iner",
+    "Değişmez",
+    "4 katına çıkar"
+   ],
+   "explanation": "Boyle Yasası’na göre sabit sıcaklıkta belirli miktar gazın basıncı ile hacmi ters orantılıdır (P · V = sabit). Hacim yarıya inince basınç 2 katına çıkar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "Sıcak bir odada şişirilen balon, soğuk bir kış gününde dışarı çıkarılınca bir miktar küçülüyor. Bu gözlem hangi ilişkiyi gösterir?",
+   "options": [
+    "Sabit basınçta sıcaklık azalınca gazın hacmi azalır.",
+    "Sabit basınçta sıcaklık azalınca gazın hacmi artar.",
+    "Gazın hacmi sıcaklıktan hiç etkilenmez.",
+    "Soğukta balonun içindeki gaz kütlesi artar."
+   ],
+   "explanation": "Charles Yasası’na göre sabit basınçta bir gazın hacmi mutlak sıcaklıkla doğru orantılıdır. Soğukta tanecikler yavaşlar ve balon küçülür; gazın kütlesi değişmez."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.10",
+   "prompt": "Kapalı ve hacmi değişmeyen bir kaptaki gazın mutlak sıcaklığı (kelvin) 2 katına çıkarılıyor. İdeal gaz denklemine (P · V = n · R · T) göre gazın basıncı nasıl değişir?",
+   "options": [
+    "2 katına çıkar",
+    "Yarıya iner",
+    "Değişmez",
+    "4 katına çıkar"
+   ],
+   "explanation": "V ve n sabitse P, T ile doğru orantılıdır. Mutlak sıcaklık 2 katına çıkınca basınç da 2 katına çıkar. Bu yüzden yazın araç lastiklerinin basıncı artar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.11",
+   "prompt": "Uzun bir cam borunun bir ucuna amonyak (NH₃, 17 g/mol), diğer ucuna hidrojen klorür (HCl, 36,5 g/mol) emdirilmiş pamuk aynı anda konuyor. Gazlar karşılaşınca beyaz bir halka (NH₄Cl) oluşuyor. Bu halka borunun neresinde oluşur?",
+   "options": [
+    "HCl’nin bulunduğu uca daha yakın",
+    "NH₃’ün bulunduğu uca daha yakın",
+    "Borunun tam ortasında",
+    "Halka hiçbir yerde oluşmaz"
+   ],
+   "explanation": "Graham Yasası’na göre aynı koşullarda hafif gazlar daha hızlı yayılır. NH₃ daha hafif olduğu için daha uzun yol alır; gazlar HCl ucuna yakın bir yerde karşılaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.1",
+   "prompt": "Sofra tuzu (NaCl) suya atılınca bir süre sonra gözden kayboluyor. Çözünme sürecini en iyi açıklayan model hangisidir?",
+   "options": [
+    "Su molekülleri Na⁺ ve Cl⁻ iyonlarını sararak birbirinden ayırır.",
+    "Tuz tanecikleri suda yok olur ve kütlesi sıfırlanır.",
+    "Tuz, su ile yanarak yeni bir maddeye dönüşür.",
+    "Su molekülleri tuzun içine girip donar."
+   ],
+   "explanation": "Polar su molekülleri iyonları sarar (hidratasyon) ve kristalden ayırır. Tuz yok olmaz; çözeltinin kütlesi, su ve tuzun kütleleri toplamıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.2",
+   "prompt": "Giysiye bulaşan yağ lekesi suyla çıkmazken, aseton gibi apolar bir çözücüyle daha kolay çıkıyor. Bu durum hangi ilkeyle açıklanır?",
+   "options": [
+    "Benzer benzeri çözer: apolar yağ apolar çözücüde çözünür.",
+    "Yağ, polar olduğu için polar suda çözünür.",
+    "Tüm maddeler her çözücüde aynı ölçüde çözünür.",
+    "Aseton yağı yakarak yok eder."
+   ],
+   "explanation": "Polar maddeler polar çözücülerde, apolar maddeler apolar çözücülerde iyi çözünür. Yağ apolardır; polar suda çözünmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.3",
+   "prompt": "Şeker suda çözündüğünde şeker molekülleri birbirinden ayrılır ama moleküllerin kendisi parçalanmaz. Bu çözünme hangi türdendir?",
+   "options": [
+    "Moleküler çözünme",
+    "İyonik çözünme",
+    "Kimyasal tepkime",
+    "Erime"
+   ],
+   "explanation": "Şeker (sakkaroz) kovalent bağlı moleküllerden oluşur; suda moleküller hâlinde dağılır. Tuz gibi iyonik bileşikler ise iyonlarına ayrışarak çözünür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.4",
+   "prompt": "Belirli bir sıcaklıkta 100 g suda en fazla 36 g tuz çözünebiliyor. Aynı sıcaklıkta 50 g suya 25 g tuz eklenirse ne olur?",
+   "options": [
+    "18 g çözünür, 7 g dipte kalır.",
+    "25 g tuzun tamamı çözünür.",
+    "36 g tuz çözünür, su taşar.",
+    "12,5 g çözünür, kalanı dipte kalır."
+   ],
+   "explanation": "Çözünürlük 100 g suda 36 g ise 50 g suda en fazla 18 g çözünür. 25 − 18 = 7 g tuz çözünmeden dipte kalır. 12,5 g, eklenen tuzu 2’ye bölmekten gelen bir hatadır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.5",
+   "prompt": "Gazlı bir içecek açıldığında gaz kabarcıkları çıkıyor; ılık bırakılan içeceğin gazı ise soğuk olandan daha çabuk kaçıyor. Bu gözlemler gazların çözünürlüğü hakkında neyi gösterir?",
+   "options": [
+    "Basınç azalınca ve sıcaklık artınca çözünürlük azalır.",
+    "Basınç azalınca ve sıcaklık artınca çözünürlük artar.",
+    "Gazların çözünürlüğü sıcaklıktan etkilenmez.",
+    "Gazların çözünürlüğü yalnızca şişenin rengine bağlıdır."
+   ],
+   "explanation": "Kapak açılınca basınç düşer ve çözünen gaz çıkar. Katıların çoğunun aksine gazların suda çözünürlüğü sıcaklık arttıkça azalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.6",
+   "prompt": "Sıcaklık sabitken bir tuz çözeltisine biraz daha tuz ekleniyor ve eklenen tuz karıştırılmasına rağmen hiç çözünmeden dibe çöküyor. Bu çözelti için ne söylenebilir?",
+   "options": [
+    "Doymuş bir çözeltidir.",
+    "Doymamış bir çözeltidir.",
+    "Saf bir maddedir.",
+    "Hiç tuz içermeyen bir sıvıdır."
+   ],
+   "explanation": "Belirli sıcaklıkta çözebileceği en fazla maddeyi çözmüş çözelti doymuştur; eklenen madde artık çözünmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.7",
+   "prompt": "Bir laboratuvarda 0,5 mol NaCl kullanılarak toplam hacmi 250 mL olan bir çözelti hazırlanıyor. Bu çözeltinin molar derişimi kaçtır?",
+   "options": [
+    "2 M",
+    "0,125 M",
+    "125 M",
+    "0,5 M"
+   ],
+   "explanation": "Molarite = mol / litre. 250 mL = 0,25 L; 0,5 / 0,25 = 2 M. Mililitreyi litreye çevirmeden işlem yapmak yanlış sonuç verir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.8",
+   "prompt": "Kışın buzlanmayı önlemek için yollara tuz serpilir. Bunun nedeni nedir?",
+   "options": [
+    "Tuz, suyun donma noktasını düşürür.",
+    "Tuz, suyun donma noktasını yükseltir.",
+    "Tuz, güneş ışığını yansıtıp yolu ısıtır.",
+    "Tuz, buzla yanarak ısı açığa çıkarır."
+   ],
+   "explanation": "Suda çözünen tanecikler suyun donmasını zorlaştırır ve donma noktasını düşürür (koligatif özellik). Böylece su 0 °C’nin altında da sıvı kalabilir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.1",
+   "prompt": "Bir kimya öğretmeni, deneyleri büyük beherler yerine çok küçük miktarlarla yapılan mikro ölçekli deneylerle yaptırmaya karar veriyor. Bu tercihin ekosistem açısından en önemli sonucu hangisidir?",
+   "options": [
+    "Daha az kimyasal kullanılır ve daha az atık oluşur.",
+    "Deneylerde daha fazla tehlikeli atık oluşur.",
+    "Kimyasalların doğaya etkisi hiç önemsenmez.",
+    "Deneylerin sonuçları her zaman yanlış çıkar."
+   ],
+   "explanation": "Mikro ölçekli deneyler yeşil kimyanın atık önleme ilkesine uygundur: daha az madde ve enerji kullanılır, daha az atık oluşur, güvenlik artar."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.2",
+   "prompt": "Fosil yakıtların yakılmasıyla atmosfere karışan bazı gazlar yağmur suyuyla tepkimeye girerek asit yağmurlarına neden olur. Bu gazlar başlıca hangileridir?",
+   "options": [
+    "Kükürt dioksit ve azot oksitler",
+    "Oksijen ve azot gazları",
+    "Argon ve helyum gazları",
+    "Su buharı ve oksijen gazı"
+   ],
+   "explanation": "Kükürt dioksit (SO₂) ve azot oksit (NOₓ) gazları su ile tepkimeye girerek asitler oluşturur. Asit yağmurları ormanlara, göllere ve tarihî yapılara zarar verir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.10.3.2",
+   "prompt": "Eskiden spreylerde ve buzdolaplarında kullanılan bazı maddelerin üretimi uluslararası anlaşmalarla sınırlandırılmıştır. Ozon tabakasının incelmesine en çok neden olan bu maddeler hangileridir?",
+   "options": [
+    "Kloroflorokarbonlar (CFC)",
+    "Su buharı ve oksijen gazı",
+    "Sodyum klorür ve şeker",
+    "Azot ve argon gazları"
+   ],
+   "explanation": "CFC’ler üst atmosfere ulaşınca açığa çıkan klor atomları ozon moleküllerini parçalar. Montreal Protokolü ile bu maddelerin kullanımı aşamalı olarak durdurulmuştur."
+  }
+ ]
+}

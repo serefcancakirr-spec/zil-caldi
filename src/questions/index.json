@@ -1,0 +1,212 @@
+[
+ {
+  "id": "8-turkce",
+  "grade": "8",
+  "subject": "Türkçe",
+  "count": 213
+ },
+ {
+  "id": "8-matematik",
+  "grade": "8",
+  "subject": "Matematik",
+  "count": 242
+ },
+ {
+  "id": "8-fen",
+  "grade": "8",
+  "subject": "Fen Bilimleri",
+  "count": 139
+ },
+ {
+  "id": "8-inkilap",
+  "grade": "8",
+  "subject": "T.C. İnkılap Tarihi",
+  "count": 135
+ },
+ {
+  "id": "8-din",
+  "grade": "8",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "count": 98
+ },
+ {
+  "id": "8-ingilizce",
+  "grade": "8",
+  "subject": "İngilizce",
+  "count": 200
+ },
+ {
+  "id": "9-matematik",
+  "grade": "9",
+  "subject": "Matematik",
+  "count": 90
+ },
+ {
+  "id": "9-fizik",
+  "grade": "9",
+  "subject": "Fizik",
+  "count": 58
+ },
+ {
+  "id": "9-kimya",
+  "grade": "9",
+  "subject": "Kimya",
+  "count": 51
+ },
+ {
+  "id": "9-biyoloji",
+  "grade": "9",
+  "subject": "Biyoloji",
+  "count": 42
+ },
+ {
+  "id": "9-edebiyat",
+  "grade": "9",
+  "subject": "Türk Dili ve Edebiyatı",
+  "count": 52
+ },
+ {
+  "id": "9-tarih",
+  "grade": "9",
+  "subject": "Tarih",
+  "count": 50
+ },
+ {
+  "id": "9-cografya",
+  "grade": "9",
+  "subject": "Coğrafya",
+  "count": 89
+ },
+ {
+  "id": "9-din",
+  "grade": "9",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "count": 67
+ },
+ {
+  "id": "9-ingilizce",
+  "grade": "9",
+  "subject": "İngilizce",
+  "count": 160
+ },
+ {
+  "id": "10-matematik",
+  "grade": "10",
+  "subject": "Matematik",
+  "count": 25
+ },
+ {
+  "id": "10-fizik",
+  "grade": "10",
+  "subject": "Fizik",
+  "count": 25
+ },
+ {
+  "id": "10-kimya",
+  "grade": "10",
+  "subject": "Kimya",
+  "count": 24
+ },
+ {
+  "id": "10-biyoloji",
+  "grade": "10",
+  "subject": "Biyoloji",
+  "count": 26
+ },
+ {
+  "id": "10-edebiyat",
+  "grade": "10",
+  "subject": "Türk Dili ve Edebiyatı",
+  "count": 20
+ },
+ {
+  "id": "10-tarih",
+  "grade": "10",
+  "subject": "Tarih",
+  "count": 24
+ },
+ {
+  "id": "10-cografya",
+  "grade": "10",
+  "subject": "Coğrafya",
+  "count": 23
+ },
+ {
+  "id": "10-felsefe",
+  "grade": "10",
+  "subject": "Felsefe",
+  "count": 19
+ },
+ {
+  "id": "10-din",
+  "grade": "10",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "count": 20
+ },
+ {
+  "id": "10-ingilizce",
+  "grade": "10",
+  "subject": "İngilizce",
+  "count": 50
+ },
+ {
+  "id": "11-matematik",
+  "grade": "11",
+  "subject": "Matematik",
+  "count": 30
+ },
+ {
+  "id": "11-fizik",
+  "grade": "11",
+  "subject": "Fizik",
+  "count": 38
+ },
+ {
+  "id": "11-kimya",
+  "grade": "11",
+  "subject": "Kimya",
+  "count": 32
+ },
+ {
+  "id": "11-biyoloji",
+  "grade": "11",
+  "subject": "Biyoloji",
+  "count": 26
+ },
+ {
+  "id": "11-edebiyat",
+  "grade": "11",
+  "subject": "Türk Dili ve Edebiyatı",
+  "count": 19
+ },
+ {
+  "id": "11-tarih",
+  "grade": "11",
+  "subject": "Tarih",
+  "count": 25
+ },
+ {
+  "id": "11-cografya",
+  "grade": "11",
+  "subject": "Coğrafya",
+  "count": 23
+ },
+ {
+  "id": "11-felsefe",
+  "grade": "11",
+  "subject": "Felsefe",
+  "count": 22
+ },
+ {
+  "id": "11-din",
+  "grade": "11",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "count": 20
+ },
+ {
+  "id": "11-ingilizce",
+  "grade": "11",
+  "subject": "İngilizce",
+  "count": 50
+ }
+]

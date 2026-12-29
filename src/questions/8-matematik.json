@@ -1,0 +1,2683 @@
+{
+ "grade": "8",
+ "subject": "Matematik",
+ "themes": [
+  "Çarpanlar ve Katlar",
+  "Üslü İfadeler",
+  "Kareköklü İfadeler",
+  "Veri Analizi",
+  "Basit Olayların Olma Olasılığı",
+  "Cebirsel İfadeler ve Özdeşlikler",
+  "Doğrusal Denklemler",
+  "Eşitsizlikler",
+  "Üçgenler",
+  "Eşlik ve Benzerlik",
+  "Dönüşüm Geometrisi",
+  "Geometrik Cisimler"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Uzunlukları 36 cm ve 48 cm olan iki kurdele, hiç artmayacak şekilde eşit uzunlukta ve mümkün olan en uzun parçalara kesilecektir. Bir parçanın uzunluğu kaç santimetredir?",
+   "options": [
+    "12",
+    "6",
+    "24",
+    "144"
+   ],
+   "explanation": "Parça uzunluğu iki sayıyı da tam bölmeli ve en büyük olmalı: EBOB(36, 48) = 12. 144 ise iki sayının EKOK’udur."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Bir duraktan A otobüsü 12 dakikada bir, B otobüsü 18 dakikada bir kalkıyor. İki otobüs saat 08.00’de birlikte kalktığına göre bir sonraki birlikte kalkış saat kaçtadır?",
+   "options": [
+    "08.36",
+    "08.06",
+    "08.30",
+    "09.36"
+   ],
+   "explanation": "Birlikte kalkış için iki sürenin ortak katlarının en küçüğü gerekir: EKOK(12, 18) = 36 dakika. 08.00 + 36 dakika = 08.36. 6 dakika ise EBOB’dur."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Bir bakteri türü her saat sayısını iki katına çıkarıyor. Başlangıçta 2⁵ bakteri olan bir kapta 3 saat sonra kaç bakteri olur?",
+   "options": [
+    "2⁸",
+    "2¹⁵",
+    "6⁵",
+    "2⁶"
+   ],
+   "explanation": "Her saat 2 ile çarpılır: 2⁵ · 2 · 2 · 2 = 2⁵ · 2³ = 2⁸. Tabanları aynı üslü sayılar çarpılırken üsler toplanır, çarpılmaz."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Dünya ile Güneş arasındaki ortalama uzaklık yaklaşık 150 000 000 km’dir. Bu uzaklığın bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "options": [
+    "1,5 · 10⁸",
+    "15 · 10⁷",
+    "1,5 · 10⁷",
+    "0,15 · 10⁹"
+   ],
+   "explanation": "Bilimsel gösterimde katsayı 1 ile 10 arasında olmalıdır: 150 000 000 = 1,5 · 10⁸. 15 · 10⁷ aynı sayıya eşittir ama katsayısı 10’dan büyük olduğu için bilimsel gösterim değildir."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Ece, her birinin alanı 48 cm² olan kare biçimindeki üç fayansı aralarında boşluk kalmayacak şekilde yan yana dizerek bir dikdörtgen oluşturuyor. Oluşan dikdörtgenin uzun kenarı kaç santimetredir?",
+   "options": [
+    "12√3",
+    "4√3",
+    "12√2",
+    "16√3"
+   ],
+   "explanation": "Bir fayansın kenarı √48 = √(16 · 3) = 4√3 cm’dir. Üç fayans yan yana gelince uzun kenar 3 · 4√3 = 12√3 cm olur. 4√3 yalnızca bir fayansın kenarıdır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√45 sayısı hangi iki ardışık tam sayı arasındadır?",
+   "options": [
+    "6 ile 7",
+    "5 ile 6",
+    "7 ile 8",
+    "22 ile 23"
+   ],
+   "explanation": "6² = 36 ve 7² = 49’dur. 45 bu iki kare arasında olduğu için √45 de 6 ile 7 arasındadır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir sınıftaki 24 öğrencinin 6’sı basketbolu, 12’si futbolu, 6’sı voleybolu seviyor. Bu veriler daire grafiğinde gösterilirse futbolu temsil eden daire diliminin merkez açısı kaç derece olur?",
+   "options": [
+    "180",
+    "90",
+    "120",
+    "12"
+   ],
+   "explanation": "Futbolu sevenler öğrencilerin 12/24 = 1/2’sidir. Dairenin yarısı 360° / 2 = 180°’dir."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir kırtasiyenin bir haftada sattığı defter sayıları şöyledir: Pazartesi 20, Salı 35, Çarşamba 15, Perşembe 30, Cuma 25. Bu verilere göre aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "En çok ve en az satış yapılan günler arasındaki fark 20’dir.",
+    "Haftalık toplam satış 120’dir.",
+    "Salı satışı, pazartesi satışının iki katıdır.",
+    "Satışlar her gün bir önceki güne göre artmıştır."
+   ],
+   "explanation": "En çok satış salı (35), en az satış çarşamba (15) günüdür: 35 − 15 = 20. Toplam 125’tir; salı satışı pazartesinin iki katı (40) değildir; satışlar çarşamba günü düşmüştür."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir torbada 3 kırmızı, 5 mavi ve 4 yeşil bilye vardır. Torbadan rastgele çekilen bir bilyenin mavi olma olasılığı kaçtır?",
+   "options": [
+    "5/12",
+    "1/3",
+    "5/7",
+    "1/5"
+   ],
+   "explanation": "Torbada 3 + 5 + 4 = 12 bilye vardır; 5’i mavidir. Olasılık 5/12 olur. Üç renk olması olasılığı 1/3 yapmaz, çünkü renklerin bilye sayıları farklıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Üzerinde 1’den 8’e kadar numaralar yazılı 8 kart arasından rastgele bir kart çekiliyor. Aşağıdaki olaylardan hangisinin olma olasılığı en fazladır?",
+   "options": [
+    "Çekilen kartın 6’dan küçük olması",
+    "Çekilen kartın çift sayı olması",
+    "Çekilen kartın asal sayı olması",
+    "Çekilen kartın 3’ün katı olması"
+   ],
+   "explanation": "6’dan küçük sayılar 1, 2, 3, 4, 5’tir: 5/8. Çift sayılar 4/8, asal sayılar (2, 3, 5, 7) 4/8, 3’ün katları (3, 6) 2/8’dir."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "(x + 3)² ifadesinin özdeşi aşağıdakilerden hangisidir?",
+   "options": [
+    "x² + 6x + 9",
+    "x² + 9",
+    "x² + 3x + 9",
+    "x² + 6x + 6"
+   ],
+   "explanation": "(a + b)² = a² + 2ab + b² özdeşliğine göre (x + 3)² = x² + 2 · x · 3 + 3² = x² + 6x + 9. Ortadaki 6x terimini unutmak sık yapılan bir hatadır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "Alanı (x² − 16) cm² olan bir dikdörtgenin bir kenarı (x − 4) cm ise diğer kenarı kaç santimetredir?",
+   "options": [
+    "x + 4",
+    "x − 4",
+    "x + 16",
+    "x² + 4"
+   ],
+   "explanation": "İki kare farkı özdeşliğine göre x² − 16 = (x − 4)(x + 4). Bir kenar x − 4 olduğuna göre diğer kenar x + 4’tür."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Bir taksi açılış ücreti olarak 30 TL, gidilen her kilometre için 20 TL alıyor. Taksiye toplam 150 TL ödeyen bir yolcu kaç kilometre yol gitmiştir?",
+   "options": [
+    "6",
+    "7,5",
+    "9",
+    "5"
+   ],
+   "explanation": "Gidilen yol x km olsun: 30 + 20x = 150, 20x = 120, x = 6. 150’yi doğrudan 20’ye bölmek açılış ücretini unutmak olur."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "y = 3x − 2 doğrusunun eğimi kaçtır?",
+   "options": [
+    "3",
+    "−2",
+    "2/3",
+    "−3"
+   ],
+   "explanation": "y = mx + n biçimindeki bir doğrunun eğimi x’in katsayısı olan m’dir. Burada m = 3’tür; −2 ise doğrunun y eksenini kestiği noktadır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Bir asansör en fazla 480 kg taşıyabiliyor. 75 kg ağırlığındaki bir görevli, her biri 30 kg olan kolilerle asansöre biniyor. Görevli bir seferde en fazla kaç koli taşıyabilir?",
+   "options": [
+    "13",
+    "14",
+    "16",
+    "12"
+   ],
+   "explanation": "Koli sayısı x olsun: 75 + 30x ≤ 480, 30x ≤ 405, x ≤ 13,5. Koli sayısı tam sayı olduğu için en fazla 13 koli taşınabilir. 16, görevlinin ağırlığı unutulunca bulunur."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "2x − 5 < 7 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+   "options": [
+    "5",
+    "6",
+    "1",
+    "7"
+   ],
+   "explanation": "2x − 5 < 7 → 2x < 12 → x < 6. Eşitsizlik “küçüktür” olduğu için 6 çözüme dahil değildir; en büyük tam sayı 5’tir."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir duvara dayanan 13 m uzunluğundaki merdivenin alt ucu duvardan 5 m uzaktadır. Merdivenin üst ucu yerden kaç metre yüksektedir?",
+   "options": [
+    "12",
+    "8",
+    "18",
+    "√194"
+   ],
+   "explanation": "Duvar, yer ve merdiven dik üçgen oluşturur; merdiven hipotenüstür. 13² = 5² + h² → 169 = 25 + h² → h² = 144 → h = 12. √194, kareleri toplamak gibi yanlış bir işlemle bulunur."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Boyu 1,6 m olan Ece’nin gölgesinin uzunluğu 2 m’dir. Aynı anda gölgesinin uzunluğu 15 m olan bir ağacın boyu kaç metredir?",
+   "options": [
+    "12",
+    "18,75",
+    "13,6",
+    "16,6"
+   ],
+   "explanation": "Aynı anda oluşan gölgelerde boy ile gölge oranı eşittir: 1,6 / 2 = h / 15 → h = 15 · 0,8 = 12 m. 18,75 oran ters kurulunca bulunur."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Koordinat düzleminde A(2, 3) noktasının x eksenine göre yansımasının koordinatları aşağıdakilerden hangisidir?",
+   "options": [
+    "(2, −3)",
+    "(−2, 3)",
+    "(−2, −3)",
+    "(3, 2)"
+   ],
+   "explanation": "x eksenine göre yansımada x koordinatı aynı kalır, y koordinatı işaret değiştirir: (2, −3). (−2, 3) ise y eksenine göre yansımadır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Taban yarıçapı 5 cm, yüksekliği 10 cm olan silindir biçimindeki bir bardak tamamen suyla dolduruluyor. Bardaktaki suyun hacmi kaç santimetreküptür? (π yerine 3 alınız.)",
+   "options": [
+    "750",
+    "300",
+    "150",
+    "1500"
+   ],
+   "explanation": "Silindirin hacmi taban alanı × yüksekliktir: π · r² · h = 3 · 25 · 10 = 750 cm³. 300, yanal alan (2 · π · r · h) hesaplanınca bulunur."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "84 sayısının asal çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
+   "options": [
+    "2² · 3 · 7",
+    "2 · 3 · 7",
+    "4 · 3 · 7",
+    "2² · 21"
+   ],
+   "explanation": "84 = 2 · 42 = 2 · 2 · 21 = 2 · 2 · 3 · 7 = 2² · 3 · 7. 4 ve 21 asal sayı olmadığı için bu çarpanlarla yazılan biçimler asal çarpanlara ayrılmış sayılmaz."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Aşağıdaki sayı ikililerinden hangisi aralarında asaldır?",
+   "options": [
+    "8 ve 15",
+    "6 ve 9",
+    "10 ve 25",
+    "14 ve 21"
+   ],
+   "explanation": "8 ile 15’in 1’den başka ortak böleni yoktur; bu yüzden aralarında asaldır. 6 ve 9’un ortak böleni 3, 10 ve 25’in 5, 14 ve 21’in 7’dir. İki sayının kendisinin asal olması gerekmez."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Aşağıdakilerden hangisi 36 sayısının bir çarpanı değildir?",
+   "options": [
+    "8",
+    "9",
+    "12",
+    "18"
+   ],
+   "explanation": "36’nın çarpanları 1, 2, 3, 4, 6, 9, 12, 18 ve 36’dır. 36 ÷ 8 = 4,5 olduğu için 8, 36’nın çarpanı değildir."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "İki doğal sayının EBOB’u 6, EKOK’u 72’dir. Sayılardan biri 18 olduğuna göre diğeri kaçtır?",
+   "options": [
+    "24",
+    "12",
+    "36",
+    "4"
+   ],
+   "explanation": "İki sayının çarpımı, EBOB ile EKOK’un çarpımına eşittir: 18 · b = 6 · 72 = 432, b = 24. Kontrol: EBOB(18, 24) = 6 ve EKOK(18, 24) = 72."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Kenarları 60 m ve 84 m olan dikdörtgen biçimindeki bir bahçenin kenarlarına, köşelere de birer fidan gelecek şekilde eşit aralıklarla fidan dikilecektir. En az kaç fidan gerekir?",
+   "options": [
+    "24",
+    "12",
+    "288",
+    "48"
+   ],
+   "explanation": "En az fidan için aralık en büyük olmalı ve iki kenarı da tam bölmeli: EBOB(60, 84) = 12 m. Çevre 2 · (60 + 84) = 288 m’dir; kapalı bir çevrede fidan sayısı aralık sayısına eşittir: 288 ÷ 12 = 24."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Kenarları 18 cm ve 30 cm olan dikdörtgen biçimindeki özdeş kartonlar, aynı yönde yan yana ve alt alta boşluksuz dizilerek bir kare oluşturulacaktır. Bu iş için en az kaç karton gerekir?",
+   "options": [
+    "15",
+    "90",
+    "8",
+    "45"
+   ],
+   "explanation": "Karenin kenarı iki uzunluğun da katı ve en küçük olmalı: EKOK(18, 30) = 90 cm. Bir kenara 90 ÷ 18 = 5, diğer kenara 90 ÷ 30 = 3 karton gelir: 5 · 3 = 15 karton. 90 ise karenin kenar uzunluğudur."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "4’e, 6’ya ve 9’a bölündüğünde her seferinde 1 kalanını veren üç basamaklı en küçük doğal sayı kaçtır?",
+   "options": [
+    "109",
+    "108",
+    "145",
+    "73"
+   ],
+   "explanation": "Sayının 1 eksiği 4, 6 ve 9’un ortak katıdır. EKOK(4, 6, 9) = 36; ortak katlar 36, 72, 108 … Üç basamaklı en küçük sayı için 108 + 1 = 109. 145 de koşulu sağlar ama en küçük değildir; 73 iki basamaklıdır."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Bir sınıftaki öğrenciler 3’erli, 4’erli ya da 5’erli gruplara ayrıldığında her seferinde 2 öğrenci artıyor. Sınıf mevcudu 40 ile 80 arasında olduğuna göre sınıfta kaç öğrenci vardır?",
+   "options": [
+    "62",
+    "60",
+    "58",
+    "122"
+   ],
+   "explanation": "Mevcudun 2 eksiği 3, 4 ve 5’in ortak katıdır: EKOK(3, 4, 5) = 60. 40 ile 80 arasında 60 + 2 = 62 öğrenci olur. 58’de 2 öğrenci artmaz, eksik kalır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Bir hücrenin çapı 0,00004 m’dir. Bu uzunluğun bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "options": [
+    "4 · 10⁻⁵",
+    "4 · 10⁻⁴",
+    "4 · 10⁵",
+    "0,4 · 10⁻⁴"
+   ],
+   "explanation": "Virgül 5 basamak sağa kayarsa 4 elde edilir: 0,00004 = 4 · 10⁻⁵. Katsayı 1 ile 10 arasında olmalıdır. 0,4 · 10⁻⁴ aynı sayıya eşittir ama katsayısı 1’den küçük olduğu için bilimsel gösterim değildir."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "(−2)⁴ − 2⁴ + (−1)⁷ işleminin sonucu kaçtır?",
+   "options": [
+    "−1",
+    "−33",
+    "1",
+    "31"
+   ],
+   "explanation": "(−2)⁴ = 16 (negatif sayının çift kuvveti pozitiftir), 2⁴ = 16, (−1)⁷ = −1 (tek kuvvet negatiftir). 16 − 16 − 1 = −1."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "2⁻³ + 2⁻³ toplamı aşağıdakilerden hangisine eşittir?",
+   "options": [
+    "2⁻²",
+    "2⁻⁶",
+    "4⁻⁶",
+    "2⁻⁹"
+   ],
+   "explanation": "2⁻³ = 1/8’dir. 1/8 + 1/8 = 2/8 = 1/4 = 2⁻². Toplamada üsler toplanmaz; aynı iki sayının toplamı, sayının 2 katıdır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "(3⁴)² · 3⁻⁵ işleminin sonucu 3’ün kaçıncı kuvvetidir?",
+   "options": [
+    "3",
+    "1",
+    "13",
+    "−40"
+   ],
+   "explanation": "Üssün üssü alınırken üsler çarpılır: (3⁴)² = 3⁸. Tabanları aynı sayılar çarpılırken üsler toplanır: 3⁸ · 3⁻⁵ = 3³."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "0,0006 · 10⁸ sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "options": [
+    "6 · 10⁴",
+    "6 · 10¹²",
+    "6 · 10⁵",
+    "6 · 10³"
+   ],
+   "explanation": "0,0006 = 6 · 10⁻⁴’tür. 6 · 10⁻⁴ · 10⁸ = 6 · 10⁴. Virgül sağa kaydırılınca üs küçülür."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Bir veri merkezi her gün 4⁵ GB veri kaydetmektedir. Bu merkez 2⁶ günde toplam kaç GB veri kaydeder?",
+   "options": [
+    "2¹⁶",
+    "8¹¹",
+    "2³⁰",
+    "4¹¹"
+   ],
+   "explanation": "Tabanları eşitlemek için 4⁵ = (2²)⁵ = 2¹⁰ yazılır. 2¹⁰ · 2⁶ = 2¹⁶. Tabanları farklı sayılarda üsler doğrudan toplanamaz; üslerin çarpılması da yanlıştır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "a = 2 · 10⁻³ ve b = 5 · 10⁻⁴ olduğuna göre a ÷ b kaçtır?",
+   "options": [
+    "4",
+    "0,4",
+    "40",
+    "10⁻⁷"
+   ],
+   "explanation": "a ÷ b = (2 ÷ 5) · (10⁻³ ÷ 10⁻⁴) = 0,4 · 10¹ = 4. Bölmede üsler çıkarılır: −3 − (−4) = 1."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Bir uzay aracı saatte 4 · 10⁴ km hızla 3 · 10² saat yol alıyor. Aracın aldığı yolun bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "options": [
+    "1,2 · 10⁷ km",
+    "1,2 · 10⁸ km",
+    "12 · 10⁸ km",
+    "7 · 10⁶ km"
+   ],
+   "explanation": "Yol = hız · zaman = 4 · 10⁴ · 3 · 10² = 12 · 10⁶ = 1,2 · 10⁷ km. Katsayılar çarpılır (toplanmaz), üsler toplanır; sonra katsayı 1 ile 10 arasına getirilir."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Aşağıdaki sayılardan hangisi tam kare sayıdır?",
+   "options": [
+    "144",
+    "48",
+    "90",
+    "200"
+   ],
+   "explanation": "144 = 12 · 12 olduğu için tam karedir. 48, 90 ve 200 hiçbir doğal sayının karesi değildir (örneğin 14² = 196, 15² = 225)."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√72 ifadesinin a√b biçiminde yazılışı aşağıdakilerden hangisidir?",
+   "options": [
+    "6√2",
+    "2√6",
+    "8√3",
+    "36√2"
+   ],
+   "explanation": "72 = 36 · 2 ve √36 = 6’dır. Bu yüzden √72 = 6√2. Kök dışına sayının kendisi değil, karekökü çıkar."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√2 · √18 işleminin sonucu kaçtır?",
+   "options": [
+    "6",
+    "3√2",
+    "√20",
+    "9"
+   ],
+   "explanation": "Kareköklü sayılar çarpılırken kök içleri çarpılır: √2 · √18 = √36 = 6. Kök içleri toplanmaz."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "2√3 + 5√3 − √12 işleminin sonucu aşağıdakilerden hangisidir?",
+   "options": [
+    "5√3",
+    "6",
+    "7√3",
+    "5√6"
+   ],
+   "explanation": "√12 = √(4 · 3) = 2√3’tür. 2√3 + 5√3 − 2√3 = 5√3. Kök içleri aynı olan ifadeler toplanırken yalnızca katsayılar toplanır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Kare biçimindeki bir bahçenin alanı 75 m²’dir. Bu bahçenin çevresi kaç metredir?",
+   "options": [
+    "20√3",
+    "5√3",
+    "300",
+    "10√3"
+   ],
+   "explanation": "Bir kenar √75 = √(25 · 3) = 5√3 m’dir. Çevre 4 · 5√3 = 20√3 m. 5√3 yalnızca bir kenarın uzunluğudur."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√a sayısının 4 ile 5 arasında olmasını sağlayan kaç tane a doğal sayısı vardır?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "1"
+   ],
+   "explanation": "4 = √16 ve 5 = √25’tir. 16 < a < 25 olmalı: a = 17, 18, …, 24, yani 8 sayı. 16 ve 25 alınmaz, çünkü kökleri tam olarak 4 ve 5’tir."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√0,49 + √0,0009 işleminin sonucu kaçtır?",
+   "options": [
+    "0,73",
+    "0,1",
+    "0,37",
+    "0,76"
+   ],
+   "explanation": "0,49 = 0,7² olduğu için √0,49 = 0,7; 0,0009 = 0,03² olduğu için √0,0009 = 0,03. Toplam 0,7 + 0,03 = 0,73."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Kenar uzunlukları √8 cm ve √18 cm olan dikdörtgenin çevresi kaç santimetredir?",
+   "options": [
+    "10√2",
+    "5√2",
+    "2√26",
+    "12"
+   ],
+   "explanation": "√8 = 2√2 ve √18 = 3√2’dir. Çevre 2 · (2√2 + 3√2) = 10√2 cm. 12 ise dikdörtgenin alanıdır (√8 · √18 = √144). Kök içleri toplanamaz."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir öğrencinin boyunun 5 yıl boyunca nasıl değiştiğini göstermek için aşağıdaki gösterimlerden hangisi en uygundur?",
+   "options": [
+    "Çizgi grafiği",
+    "Daire grafiği",
+    "Sıklık tablosu",
+    "Ağaç şeması"
+   ],
+   "explanation": "Bir verinin zamanla nasıl değiştiğini göstermek için çizgi grafiği kullanılır. Daire grafiği ise bir bütünün parçalarını karşılaştırmak için uygundur."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir fidanlıkta bir haftada satılan fidan sayıları şöyledir: çam 40, meşe 30, ıhlamur 20, çınar 10. Satılan çam fidanları, tüm satışın yüzde kaçıdır?",
+   "options": [
+    "40",
+    "25",
+    "4",
+    "10"
+   ],
+   "explanation": "Toplam satış 40 + 30 + 20 + 10 = 100 fidandır. Çam fidanı 40 tanedir: 40/100 = %40. Dört tür olması her birini %25 yapmaz."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir daire grafiğinde merkez açısı 90° olan dilim, bütünün ne kadarını gösterir?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "9/10"
+   ],
+   "explanation": "Dairenin tamamı 360°’dir. 90/360 = 1/4. Yarım daire 180°, üçte bir 120° olurdu."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir sınıftaki 30 öğrencinin okula geliş biçimleri şöyledir: yürüyerek 12, servisle 9, otobüsle 6, bisikletle 3. Bu veriler daire grafiğinde gösterilirse servisle gelenleri gösteren dilimin merkez açısı kaç derece olur?",
+   "options": [
+    "108",
+    "90",
+    "72",
+    "9"
+   ],
+   "explanation": "Servisle gelenler öğrencilerin 9/30’udur. Merkez açısı 360° · 9/30 = 108°. Dilimin açısı öğrenci sayısına değil, bütün içindeki payına göre bulunur."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir dükkânın beş aylık satışları (bin TL) şöyledir: ocak 12, şubat 15, mart 15, nisan 10, mayıs 18. Bu verilerle çizilen çizgi grafiği için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Satışların azaldığı tek dönem mart ile nisan arasıdır.",
+    "Şubat ile mart arasında satışlar artmıştır.",
+    "Satışlar her ay bir önceki aya göre artmıştır.",
+    "En düşük satış ocak ayında yapılmıştır."
+   ],
+   "explanation": "Çizgi yalnızca mart (15) ile nisan (10) arasında aşağı iner. Şubat ile mart arasında satış değişmemiştir; en düşük satış nisan ayındadır (10)."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir ailenin aylık harcamaları daire grafiğinde gösterilmiştir: kira 144°, mutfak 90°, ulaşım 54°, diğer giderler 72°. Mutfak harcaması 6000 TL olduğuna göre kira harcaması kaç TL’dir?",
+   "options": [
+    "9600",
+    "14 400",
+    "8400",
+    "24 000"
+   ],
+   "explanation": "90° 6000 TL ise 1° = 6000 ÷ 90 TL’dir. Kira 144 · 6000 ÷ 90 = 9600 TL. 24 000 TL ise ailenin toplam harcamasıdır (360°)."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "25 kişilik bir sınıfta öğrencilerin en sevdiği dersler şöyledir: Matematik 10, Fen Bilimleri 5, Türkçe 5, İngilizce 5. Bu veriler daire grafiğinde gösterilirse Matematik ile Fen Bilimleri dilimlerinin merkez açıları arasındaki fark kaç derece olur?",
+   "options": [
+    "72",
+    "5",
+    "144",
+    "36"
+   ],
+   "explanation": "Bir öğrenci 360° ÷ 25 = 14,4°’lik dilime karşılık gelir. Matematik 10 · 14,4 = 144°, Fen Bilimleri 5 · 14,4 = 72°; fark 72°. 5 ise öğrenci sayıları arasındaki farktır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "8-A sınıfındaki 20 öğrencinin 8’i, 8-B sınıfındaki 30 öğrencinin 9’u en çok kitap okumayı seviyor. Her sınıfın verileri ayrı bir daire grafiğinde gösteriliyor. Kitap okumayı seven öğrencileri gösteren dilimler için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "8-A’daki dilim, 8-B’dekinden 36° daha büyüktür.",
+    "8-B’deki dilim daha büyüktür, çünkü kitap okumayı seven öğrenci sayısı daha fazladır.",
+    "İki dilim eşittir.",
+    "8-A’daki dilim, 8-B’dekinden 1° daha büyüktür."
+   ],
+   "explanation": "8-A: 360° · 8/20 = 144°; 8-B: 360° · 9/30 = 108°. Fark 36°’dir. Daire grafiğinde dilimin büyüklüğü sayıya değil, sınıf içindeki paya bağlıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "30 kişilik bir sınıfta 18 kız öğrenci vardır. Sınıftan rastgele seçilen bir öğrencinin erkek olma olasılığı kaçtır?",
+   "options": [
+    "2/5",
+    "3/5",
+    "12/18",
+    "1/2"
+   ],
+   "explanation": "Erkek öğrenci sayısı 30 − 18 = 12’dir. Olasılık 12/30 = 2/5. Payda tüm öğrenciler (30) olmalıdır, yalnızca kızlar değil."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Yüzlerinde 1’den 6’ya kadar sayılar yazılı hilesiz bir zar bir kez atılıyor. Aşağıdakilerden hangisi imkânsız olaydır?",
+   "options": [
+    "Üst yüze 7 gelmesi",
+    "Üst yüze çift sayı gelmesi",
+    "Üst yüze 6’dan küçük bir sayı gelmesi",
+    "Üst yüze 1 gelmesi"
+   ],
+   "explanation": "Zarda 7 yazan bir yüz yoktur; bu olayın olasılığı 0’dır, yani imkânsızdır. Diğer olayların her biri gerçekleşebilir."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir çark 8 eş dilime ayrılmıştır: 3 dilim kırmızı, 3 dilim mavi, 2 dilim sarıdır. Çark çevrildiğinde aşağıdaki olaylardan hangi ikisinin olma olasılığı eşittir?",
+   "options": [
+    "Kırmızı gelmesi ile mavi gelmesi",
+    "Kırmızı gelmesi ile sarı gelmesi",
+    "Mavi gelmesi ile sarı gelmesi",
+    "Sarı gelmesi ile sarı gelmemesi"
+   ],
+   "explanation": "Kırmızı ve mavinin olasılıkları 3/8’dir, eşittir. Sarı 2/8, sarı gelmemesi ise 6/8’dir."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir torbada 6 mavi top ve bir miktar kırmızı top vardır. Torbadan rastgele çekilen bir topun mavi olma olasılığı 2/5 olduğuna göre torbada kaç kırmızı top vardır?",
+   "options": [
+    "9",
+    "4",
+    "15",
+    "10"
+   ],
+   "explanation": "6 top tüm topların 2/5’i ise toplam top sayısı 6 · 5 ÷ 2 = 15’tir. Kırmızı top 15 − 6 = 9 tanedir. 15 toplam top sayısıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir okulun kermesinde 1’den 20’ye kadar numaralanmış biletler satılmış ve hepsi bir kutuya atılmıştır. Hediye, kutudan rastgele çekilen biletin numarası 4’ün katı olursa verilecektir. Hediyenin verilme olasılığı kaçtır?",
+   "options": [
+    "1/4",
+    "1/5",
+    "4/5",
+    "1/20"
+   ],
+   "explanation": "4’ün katları 4, 8, 12, 16, 20’dir: 5 bilet. Olasılık 5/20 = 1/4. 1/5 sonucu, 4’ün katlarının sayısını 4 sanmaktan gelir."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir torbada 5 kırmızı ve 3 beyaz top vardır. Torbadan bir top çekiliyor, kırmızı olduğu görülüp torbaya geri konmuyor. Torbadan ikinci kez rastgele bir top çekilirse bu topun kırmızı olma olasılığı kaçtır?",
+   "options": [
+    "4/7",
+    "5/8",
+    "1/2",
+    "4/8"
+   ],
+   "explanation": "İlk çekilişten sonra torbada 4 kırmızı ve 3 beyaz, toplam 7 top kalır. Kırmızı olma olasılığı 4/7. Top geri konmadığı için toplam da 1 azalır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir kutuda 24 kalem vardır: sarı, yeşil ve turuncu. Rastgele çekilen bir kalemin sarı olma olasılığı 1/4, yeşil olma olasılığı 1/3’tür. Kutuda kaç turuncu kalem vardır?",
+   "options": [
+    "10",
+    "14",
+    "6",
+    "8"
+   ],
+   "explanation": "Sarı 24 · 1/4 = 6, yeşil 24 · 1/3 = 8 kalemdir. Turuncu 24 − 6 − 8 = 10 kalem. Olasılıkların toplamı 1 olduğu için turuncunun olasılığı 5/12’dir."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir sınıfta yapılan çekilişte her öğrencinin adı bir kez yazılıyor ve Ali’nin kazanma olasılığı 1/25 oluyor. Çekilişten önce sınıfa 5 yeni öğrenci katılıyor ve onların adları da birer kez yazılıyor. Ali’nin kazanma olasılığı kaç olur?",
+   "options": [
+    "1/30",
+    "1/20",
+    "1/25",
+    "6/30"
+   ],
+   "explanation": "Önce 25 ad vardı; 5 yeni öğrenciyle 30 ad olur. Ali’nin adı yine bir kez yazıldığı için olasılık 1/30’a düşer. Katılım arttıkça olasılık azalır, artmaz."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "3x(x − 2) çarpımının sonucu aşağıdakilerden hangisidir?",
+   "options": [
+    "3x² − 6x",
+    "3x² − 6",
+    "3x² − 2x",
+    "4x − 2"
+   ],
+   "explanation": "3x, parantezin içindeki her terimle çarpılır: 3x · x = 3x², 3x · (−2) = −6x. Sonuç 3x² − 6x."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "(a − 5)(a + 5) çarpımının özdeşi aşağıdakilerden hangisidir?",
+   "options": [
+    "a² − 25",
+    "a² + 25",
+    "a² − 10a − 25",
+    "a² − 10"
+   ],
+   "explanation": "İki terimin farkı ile toplamının çarpımı, karelerinin farkına eşittir: (a − 5)(a + 5) = a² − 5² = a² − 25."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "Bir bahçenin eni (x + 2) metre, boyu (x + 5) metredir. Bu bahçenin metrekare cinsinden alanı aşağıdakilerden hangisidir?",
+   "options": [
+    "x² + 7x + 10",
+    "x² + 10",
+    "2x + 7",
+    "x² + 7x + 7"
+   ],
+   "explanation": "Alan = (x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10. 2x + 7 ise iki kenarın toplamıdır, alan değildir."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "(2x − 3)² ifadesinin özdeşi aşağıdakilerden hangisidir?",
+   "options": [
+    "4x² − 12x + 9",
+    "4x² − 9",
+    "4x² − 6x + 9",
+    "2x² − 12x + 9"
+   ],
+   "explanation": "(a − b)² = a² − 2ab + b²: (2x)² − 2 · 2x · 3 + 3² = 4x² − 12x + 9. Ortadaki terimi atlamak ya da 2x’in karesini 2x² almak sık yapılan hatalardır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "x² − 9x ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
+   "options": [
+    "x(x − 9)",
+    "(x − 3)(x + 3)",
+    "(x − 3)²",
+    "9x(x − 1)"
+   ],
+   "explanation": "İki terimde de ortak çarpan x’tir: x² − 9x = x(x − 9). (x − 3)(x + 3) ise x² − 9’un çarpanlarıdır; burada 9, x ile birliktedir."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "a + b = 7 ve a · b = 10 olduğuna göre a² + b² kaçtır?",
+   "options": [
+    "29",
+    "49",
+    "39",
+    "69"
+   ],
+   "explanation": "(a + b)² = a² + 2ab + b² olduğundan 49 = a² + b² + 20, yani a² + b² = 29. (a + b)²’yi doğrudan a² + b² sanmak sık yapılan bir hatadır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "Deniz, 99² işlemini özdeşlik kullanarak zihinden yapıyor. Bu işlemin sonucu kaçtır?",
+   "options": [
+    "9801",
+    "9999",
+    "9081",
+    "9701"
+   ],
+   "explanation": "99² = (100 − 1)² = 100² − 2 · 100 · 1 + 1² = 10 000 − 200 + 1 = 9801."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "Bir kenarı x metre olan kare biçimindeki bir bahçenin bir kenarı 3 m uzatılıyor, diğer kenarı 3 m kısaltılıyor. Oluşan dikdörtgenin alanı, karenin alanına göre nasıl değişir?",
+   "options": [
+    "9 m² azalır.",
+    "Değişmez.",
+    "6 m² azalır.",
+    "9 m² artar."
+   ],
+   "explanation": "Yeni alan (x + 3)(x − 3) = x² − 9’dur. Karenin alanı x² olduğuna göre alan 9 m² azalır. Bir kenarın uzayıp diğerinin aynı kadar kısalması alanı korumaz."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "2(x − 3) = 10 denkleminin çözümü kaçtır?",
+   "options": [
+    "8",
+    "2",
+    "6,5",
+    "13"
+   ],
+   "explanation": "2x − 6 = 10, 2x = 16, x = 8. Parantez açılırken 2, x ile birlikte 3’le de çarpılmalıdır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Aşağıdaki noktalardan hangisi y = 2x + 1 doğrusu üzerindedir?",
+   "options": [
+    "(3, 7)",
+    "(7, 3)",
+    "(2, 4)",
+    "(0, 2)"
+   ],
+   "explanation": "x = 3 için y = 2 · 3 + 1 = 7 olur; (3, 7) doğrunun üzerindedir. (7, 3)’te koordinatların yeri değişmiştir: önce x, sonra y yazılır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Koordinat düzleminde (0, 4) ve (2, 0) noktalarından geçen doğrunun eğimi kaçtır?",
+   "options": [
+    "−2",
+    "2",
+    "−1/2",
+    "4"
+   ],
+   "explanation": "Eğim = dikey değişim ÷ yatay değişim = (0 − 4) ÷ (2 − 0) = −2. Doğru soldan sağa doğru aşağı indiği için eğim negatiftir."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Boyu 24 cm olan bir mum yakıldığında her saat 3 cm kısalıyor. Mumun x saat sonraki boyu y cm olduğuna göre x ile y arasındaki ilişkiyi gösteren denklem aşağıdakilerden hangisidir?",
+   "options": [
+    "y = 24 − 3x",
+    "y = 3x − 24",
+    "y = 24x − 3",
+    "y = 24 + 3x"
+   ],
+   "explanation": "Başlangıçta 24 cm vardır ve her saat 3 cm azalır: y = 24 − 3x. Mum kısaldığı için 3x eklenmez, çıkarılır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "x/3 + 2 = x/2 − 1 denkleminin çözümü kaçtır?",
+   "options": [
+    "18",
+    "6",
+    "−18",
+    "3"
+   ],
+   "explanation": "Her iki taraf 6 ile çarpılır: 2x + 12 = 3x − 6. Buradan x = 18. Kontrol: 18/3 + 2 = 8 ve 18/2 − 1 = 8."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Eğimi 3 olan ve (1, 5) noktasından geçen doğrunun y eksenini kestiği nokta aşağıdakilerden hangisidir?",
+   "options": [
+    "(0, 2)",
+    "(2, 0)",
+    "(0, 5)",
+    "(0, −2)"
+   ],
+   "explanation": "Doğru y = 3x + b biçimindedir. (1, 5) için 5 = 3 + b, b = 2. y eksenini x = 0’da keser: (0, 2). (2, 0) x ekseni üzerindedir."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Boş bir depoya her dakika 20 litre su dolduruluyor. Depodaki su miktarı y litre, geçen süre x dakika olarak alınıp grafik çiziliyor. Bu doğrunun eğimi neyi gösterir?",
+   "options": [
+    "Depoya bir dakikada giren su miktarını",
+    "Deponun toplam hacmini",
+    "Deponun dolma süresini",
+    "Başlangıçtaki su miktarını"
+   ],
+   "explanation": "Eğim, x 1 arttığında y’nin ne kadar değiştiğidir: bir dakikada giren 20 litre. Başlangıçtaki su miktarı doğrunun y eksenini kestiği noktadır (burada 0)."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Ayşe’nin 120 TL, Can’ın 40 TL parası vardır. Ayşe her hafta 10 TL harcıyor, Can her hafta 10 TL biriktiriyor. Kaç hafta sonra ikisinin parası eşit olur?",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "16"
+   ],
+   "explanation": "x hafta sonra Ayşe’de 120 − 10x, Can’da 40 + 10x TL olur. 120 − 10x = 40 + 10x, 80 = 20x, x = 4. Aradaki 80 TL fark her hafta 20 TL kapanır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "“Bu filmi en az 13 yaşındakiler izleyebilir.” ifadesini, izleyicinin yaşı x olmak üzere gösteren eşitsizlik aşağıdakilerden hangisidir?",
+   "options": [
+    "x ≥ 13",
+    "x > 13",
+    "x ≤ 13",
+    "x < 13"
+   ],
+   "explanation": "“En az 13” ifadesi 13 yaşındakileri de kapsar: x ≥ 13. x > 13 yazılırsa 13 yaşındakiler dışarıda kalır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Aşağıdaki sayılardan hangisi x > −2 eşitsizliğini sağlamaz?",
+   "options": [
+    "−3",
+    "−1",
+    "0",
+    "5"
+   ],
+   "explanation": "−3 sayı doğrusunda −2’nin solundadır, yani −2’den küçüktür; eşitsizliği sağlamaz. −1, 0 ve 5, −2’den büyüktür."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "x + 4 ≤ 9 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
+   "options": [
+    "x ≤ 5",
+    "x ≤ 13",
+    "x ≥ 5",
+    "x < 5"
+   ],
+   "explanation": "Her iki taraftan 4 çıkarılır: x ≤ 5. Toplama ve çıkarmada eşitsizlik yön değiştirmez; “eşit” de korunur."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Bir eşitsizliğin çözümü sayı doğrusunda 3’ün üzerinde içi dolu bir daire ve buradan sola doğru giden bir okla gösterilmiştir. Bu eşitsizlik aşağıdakilerden hangisidir?",
+   "options": [
+    "x ≤ 3",
+    "x < 3",
+    "x ≥ 3",
+    "x > 3"
+   ],
+   "explanation": "İçi dolu daire 3’ün çözüme dahil olduğunu, sola giden ok 3’ten küçük sayıları gösterir: x ≤ 3. İçi boş daire olsaydı x < 3 olurdu."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "−2x ≥ 8 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
+   "options": [
+    "x ≤ −4",
+    "x ≥ −4",
+    "x ≤ 4",
+    "x ≥ 4"
+   ],
+   "explanation": "Her iki taraf −2’ye bölünür. Negatif bir sayıya bölünce eşitsizliğin yönü değişir: x ≤ −4. Yönü değiştirmeyi unutmak en sık yapılan hatadır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Bir dersten geçmek için üç sınavın ortalaması en az 70 olmalıdır. Elif’in ilk iki notu 60 ve 75’tir. Elif’in dersten geçmesi için üçüncü sınavdan en az kaç alması gerekir?",
+   "options": [
+    "75",
+    "70",
+    "67,5",
+    "85"
+   ],
+   "explanation": "Üç notun toplamı en az 3 · 70 = 210 olmalı: 60 + 75 + x ≥ 210, x ≥ 75. Üçüncü notun 70 olması ortalamayı 70’e çıkarmaz, çünkü ilk notlardan biri 70’in altındadır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "−1 < 2x + 3 ≤ 9 eşitsizliğini sağlayan kaç tane x tam sayısı vardır?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "explanation": "Her taraftan 3 çıkarılır: −4 < 2x ≤ 6; 2’ye bölünür: −2 < x ≤ 3. Tam sayılar −1, 0, 1, 2, 3’tür: 5 tane. −2 dahil değildir, 3 dahildir."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Bir kargo firması 10 kg’dan hafif paketleri kabul ediyor. Boş kutunun ağırlığı 0,5 kg’dır ve kutuya her biri 1,5 kg olan kitaplar konacaktır. Kutuya en çok kaç kitap konabilir?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "10"
+   ],
+   "explanation": "Kitap sayısı x ise 0,5 + 1,5x < 10, 1,5x < 9,5, x < 6,33… Kitap sayısı doğal sayı olduğu için en çok 6 kitap konabilir. 7 kitapla paket 11 kg olur."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Dik kenarları 6 cm ve 8 cm olan bir dik üçgenin hipotenüsü kaç santimetredir?",
+   "options": [
+    "10",
+    "14",
+    "48",
+    "12"
+   ],
+   "explanation": "Pisagor bağıntısı: 6² + 8² = 36 + 64 = 100 ve √100 = 10. Dik kenarlar doğrudan toplanmaz."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Aşağıdaki uzunluklardan hangisi bir üçgenin kenar uzunlukları olabilir?",
+   "options": [
+    "4 cm, 5 cm, 7 cm",
+    "2 cm, 3 cm, 6 cm",
+    "1 cm, 4 cm, 5 cm",
+    "3 cm, 3 cm, 7 cm"
+   ],
+   "explanation": "Üçgende her kenar, diğer iki kenarın toplamından küçük olmalıdır. 4 + 5 > 7 olduğu için ilk üçlü olur. 2 + 3 < 6, 1 + 4 = 5 ve 3 + 3 < 7 olduğu için diğerleriyle üçgen çizilemez."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir üçgende kenarortay aşağıdakilerden hangisidir?",
+   "options": [
+    "Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası",
+    "Bir köşeden karşı kenara dik olarak inen doğru parçası",
+    "Bir açıyı iki eş açıya ayıran doğru parçası",
+    "İki kenarın orta noktalarını birleştiren doğru parçası"
+   ],
+   "explanation": "Kenarortay köşeyi karşı kenarın orta noktasına birleştirir. Karşı kenara dik inen doğru parçası yükseklik, açıyı iki eş parçaya ayıran ise açıortaydır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "İki kenarının uzunluğu 5 cm ve 9 cm olan bir üçgenin üçüncü kenarının uzunluğu santimetre cinsinden bir tam sayıdır. Üçüncü kenar kaç farklı değer alabilir?",
+   "options": [
+    "9",
+    "8",
+    "13",
+    "4"
+   ],
+   "explanation": "Üçüncü kenar, iki kenarın farkından büyük, toplamından küçük olmalı: 9 − 5 < c < 9 + 5, yani 4 < c < 14. Tam sayılar 5, 6, …, 13: 9 değer."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Kenar uzunlukları aşağıda verilen üçgenlerden hangisi dik üçgendir?",
+   "options": [
+    "9 cm, 12 cm, 15 cm",
+    "4 cm, 5 cm, 6 cm",
+    "5 cm, 6 cm, 8 cm",
+    "7 cm, 8 cm, 10 cm"
+   ],
+   "explanation": "Dik üçgende kısa iki kenarın kareleri toplamı en uzun kenarın karesine eşittir: 81 + 144 = 225 = 15². Diğerlerinde eşitlik sağlanmaz (örneğin 16 + 25 = 41 ≠ 36)."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "KLM üçgeninde |KL| = 5 cm, |LM| = 8 cm ve |KM| = 6 cm’dir. Bu üçgenin en büyük açısı hangisidir?",
+   "options": [
+    "K açısı",
+    "L açısı",
+    "M açısı",
+    "L ve M açıları eşit ve en büyüktür."
+   ],
+   "explanation": "Üçgende en uzun kenarın karşısında en büyük açı bulunur. En uzun kenar LM’dir (8 cm) ve karşısındaki açı K açısıdır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Ela, ipinin uzunluğu 25 m olan bir uçurtmayı uçuruyor. İpin elindeki ucu yerden 1 m yukarıdadır, ip gergindir ve uçurtma Ela’dan yatayda 20 m uzaktadır. Uçurtma yerden kaç metre yüksektedir?",
+   "options": [
+    "16",
+    "15",
+    "26",
+    "21"
+   ],
+   "explanation": "İp hipotenüstür: 25² − 20² = 625 − 400 = 225, yani elden itibaren yükseklik 15 m’dir. Ela’nın eli yerden 1 m yukarıda olduğu için uçurtma 15 + 1 = 16 m yüksektedir."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Kare biçimindeki bir tarlanın köşegeninin uzunluğu 10√2 m’dir. Bu tarlanın çevresi kaç metredir?",
+   "options": [
+    "40",
+    "20√2",
+    "40√2",
+    "100"
+   ],
+   "explanation": "Kenar a ise köşegen için a² + a² = (10√2)² = 200, a² = 100, a = 10 m. Çevre 4 · 10 = 40 m. 100 ise tarlanın alanıdır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir gemi limandan önce 9 km doğuya, sonra 12 km kuzeye gidiyor. Gemi, limana kuş uçuşu kaç kilometre uzaklıktadır?",
+   "options": [
+    "15",
+    "21",
+    "3",
+    "√63"
+   ],
+   "explanation": "Doğu ve kuzey yolları birbirine diktir; kuş uçuşu uzaklık hipotenüstür: √(9² + 12²) = √225 = 15 km. 21 km geminin aldığı toplam yoldur."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Eş iki üçgen için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Karşılıklı kenarlarının uzunlukları ve karşılıklı açılarının ölçüleri eşittir.",
+    "Yalnızca açıları eşittir; kenarları farklı olabilir.",
+    "Alanları farklı olabilir.",
+    "Birinin çevresi diğerinin iki katıdır."
+   ],
+   "explanation": "Eş şekiller birbirinin tıpatıp aynısıdır: kenarları, açıları, çevreleri ve alanları eşittir. Yalnızca açıları eşit olan üçgenler benzer üçgenlerdir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Benzerlik oranı 2 olan iki üçgenden küçüğünün bir kenarı 5 cm’dir. Büyük üçgende bu kenara karşılık gelen kenar kaç santimetredir?",
+   "options": [
+    "10",
+    "7",
+    "2,5",
+    "25"
+   ],
+   "explanation": "Benzerlik oranı 2 ise büyük üçgenin kenarları küçüğün 2 katıdır: 5 · 2 = 10 cm. Benzerlikte kenarlar çarpılarak büyür; 2 eklenmez."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Aşağıdaki şekil ikililerinden hangisi her zaman benzerdir?",
+   "options": [
+    "Herhangi iki kare",
+    "Herhangi iki dikdörtgen",
+    "Herhangi iki dik üçgen",
+    "Herhangi iki ikizkenar üçgen"
+   ],
+   "explanation": "Bütün karelerin açıları 90° ve kenar oranları 1’dir; bu yüzden iki kare her zaman benzerdir. İki dikdörtgenin kenar oranları farklı olabilir (örneğin 2×3 ve 2×5)."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Bir oyuncak araba gerçek arabaya benzerdir ve benzerlik oranı 1/40’tır. Oyuncak arabanın uzunluğu 11 cm olduğuna göre gerçek araba kaç metredir?",
+   "options": [
+    "4,4",
+    "44",
+    "0,44",
+    "51"
+   ],
+   "explanation": "Gerçek araba 11 · 40 = 440 cm = 4,4 m’dir. Sonucu metreye çevirirken 100’e bölmek gerekir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Benzer iki üçgenin çevreleri 18 cm ve 27 cm’dir. Küçük üçgenin en kısa kenarı 4 cm olduğuna göre büyük üçgenin en kısa kenarı kaç santimetredir?",
+   "options": [
+    "6",
+    "13",
+    "8",
+    "9"
+   ],
+   "explanation": "Benzer üçgenlerde çevrelerin oranı benzerlik oranına eşittir: 27/18 = 3/2. Büyük üçgenin en kısa kenarı 4 · 3/2 = 6 cm. Çevre farkını (9) eklemek yanlıştır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Benzer iki üçgenin karşılıklı açıları için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Karşılıklı açıların ölçüleri eşittir.",
+    "Açılar benzerlik oranı kadar büyür.",
+    "Karşılıklı açıların toplamı 90°’dir.",
+    "Büyük üçgenin açıları küçüğünkilerin iki katıdır."
+   ],
+   "explanation": "Benzerlikte kenarlar aynı oranda büyür ya da küçülür, açılar ise değişmez. Üçgenin iç açıları toplamı her zaman 180°’dir; açılar büyüseydi bu toplam bozulurdu."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Kenarları 6 cm, 8 cm ve 10 cm olan bir üçgene benzer olan başka bir üçgenin en uzun kenarı 25 cm’dir. Bu üçgenin en kısa kenarı kaç santimetredir?",
+   "options": [
+    "15",
+    "21",
+    "12",
+    "18"
+   ],
+   "explanation": "Benzerlik oranı 25/10 = 2,5’tir. En kısa kenar 6 · 2,5 = 15 cm. Farkı (15 cm) eklemek oranı bozar."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Boyu 1,5 m olan Mert, bir sokak lambasının dibinden 4 m uzakta duruyor ve gölgesinin uzunluğu 2 m oluyor. Gölgenin ucu, lambanın ışığının Mert’in başının üstünden geçtiği yerdir. Lambanın boyu kaç metredir?",
+   "options": [
+    "4,5",
+    "3",
+    "6",
+    "4"
+   ],
+   "explanation": "Lambanın dibinden gölgenin ucuna kadar uzaklık 4 + 2 = 6 m’dir. Lambanın oluşturduğu büyük üçgen ile Mert’in oluşturduğu küçük üçgen benzerdir: h/6 = 1,5/2, h = 4,5 m. Yalnızca 4 m’yi kullanmak yanlış sonuç verir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Kenarları 3 cm ve 5 cm olan bir dikdörtgene benzer başka bir dikdörtgenin uzun kenarı 15 cm’dir. Büyük dikdörtgenin alanı, küçüğün alanının kaç katıdır?",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "27"
+   ],
+   "explanation": "Benzerlik oranı 15/5 = 3’tür; büyük dikdörtgen 9 cm × 15 cm olur. Alanlar 15 cm² ve 135 cm²: 135/15 = 9. Kenarlar 3 katına çıkınca alan 3 · 3 = 9 katına çıkar."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir robot süpürge, kareli bir zemin planında P(−4, 1) noktasında duruyor ve 3 birim sağa gidiyor (öteleniyor). Robotun yeni konumu hangi noktadır?",
+   "options": [
+    "(−1, 1)",
+    "(−7, 1)",
+    "(−4, 4)",
+    "(−4, −2)"
+   ],
+   "explanation": "Sağa öteleme x koordinatını artırır, y değişmez: −4 + 3 = −1. Nokta (−1, 1) olur. Yukarı öteleme ise y’yi değiştirirdi."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "R(5, −2) noktasının y eksenine göre yansıması aşağıdakilerden hangisidir?",
+   "options": [
+    "(−5, −2)",
+    "(5, 2)",
+    "(−5, 2)",
+    "(−2, 5)"
+   ],
+   "explanation": "y eksenine göre yansımada x koordinatı ters işaret alır, y aynı kalır: (−5, −2). (5, 2) x eksenine göre yansımadır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir şeklin bir doğruya göre yansıması için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Şeklin her noktası ve o noktanın görüntüsü, yansıma doğrusuna eşit uzaklıktadır.",
+    "Görüntü, şeklin kendisinden daha büyüktür.",
+    "Şekil ile görüntüsünün yönü her zaman aynıdır.",
+    "Yansıma doğrusu şeklin içinden geçmek zorundadır."
+   ],
+   "explanation": "Yansımada her nokta, yansıma doğrusunun öbür tarafına aynı uzaklıkta taşınır; şeklin boyutları değişmez ama yönü ayna görüntüsü gibi ters döner. Yansıma doğrusu şeklin dışında da olabilir."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir nokta 2 birim aşağı ve 5 birim sola ötelendiğinde (1, 4) noktası elde ediliyor. Noktanın ilk konumu aşağıdakilerden hangisidir?",
+   "options": [
+    "(6, 6)",
+    "(−4, 2)",
+    "(6, 2)",
+    "(−4, 6)"
+   ],
+   "explanation": "Öteleme geriye doğru yapılır: 5 birim sağa ve 2 birim yukarı. (1 + 5, 4 + 2) = (6, 6). Kontrol: (6, 6) 5 sola, 2 aşağı ötelenince (1, 4) olur."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir şekil koordinat düzleminde ötelendiğinde aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Şeklin boyutları ve yönü değişmez, yalnızca yeri değişir.",
+    "Şekil ayna görüntüsü gibi ters döner.",
+    "Şeklin kenar uzunlukları büyür.",
+    "Şeklin açılarının ölçüleri değişir."
+   ],
+   "explanation": "Ötelemede şekil kaydırılır; kenarları, açıları ve yönü aynı kalır. Ters dönme yansımada görülür."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Uç noktaları (1, 2) ve (4, 2) olan bir doğru parçası x eksenine göre yansıtılıyor. Görüntünün uç noktaları aşağıdakilerden hangisidir?",
+   "options": [
+    "(1, −2) ve (4, −2)",
+    "(−1, 2) ve (−4, 2)",
+    "(2, 1) ve (2, 4)",
+    "(−1, −2) ve (−4, −2)"
+   ],
+   "explanation": "x eksenine göre yansımada x koordinatları aynı kalır, y koordinatları ters işaret alır: (1, −2) ve (4, −2). Doğru parçasının uzunluğu (3 birim) değişmez."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir bilgisayar oyununda bir taş M(3, 5) noktasında duruyor. Oyuncu taşı önce x eksenine göre, ardından y eksenine göre yansıtarak hareket ettiriyor. Taş en son hangi noktaya gelir?",
+   "options": [
+    "(−3, −5)",
+    "(3, −5)",
+    "(−3, 5)",
+    "(5, 3)"
+   ],
+   "explanation": "x eksenine göre yansıma: (3, −5). Ardından y eksenine göre yansıma: (−3, −5). İki yansımadan sonra iki koordinat da ters işaret alır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Köşeleri (0, 0), (4, 0) ve (0, 3) olan bir üçgen 2 birim yukarı öteleniyor. Oluşan üçgenin alanı kaç birimkaredir?",
+   "options": [
+    "6",
+    "12",
+    "8",
+    "14"
+   ],
+   "explanation": "İlk üçgen dik üçgendir: alan 4 · 3 ÷ 2 = 6 birimkare. Öteleme şeklin boyutlarını değiştirmediği için görüntünün alanı da 6 birimkaredir."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir nokta x eksenine göre yansıtıldığında (−2, 7) noktası elde ediliyor. Aynı ilk nokta y eksenine göre yansıtılsaydı hangi nokta elde edilirdi?",
+   "options": [
+    "(2, −7)",
+    "(2, 7)",
+    "(−2, 7)",
+    "(7, −2)"
+   ],
+   "explanation": "İlk nokta, (−2, 7)’nin x eksenine göre yansımasıdır: (−2, −7). Bu noktanın y eksenine göre yansıması (2, −7) olur."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Tabanları üçgen olan ve yan yüzleri tabana dik dikdörtgenlerden oluşan cismin adı aşağıdakilerden hangisidir?",
+   "options": [
+    "Üçgen dik prizma",
+    "Üçgen piramit",
+    "Koni",
+    "Kare dik prizma"
+   ],
+   "explanation": "Dik prizmanın adı tabanından gelir: tabanı üçgen olan dik prizma, üçgen dik prizmadır. Piramidin yan yüzleri dikdörtgen değil, üçgendir."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Bir dik koninin kaç tabanı vardır?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "explanation": "Dik koninin bir dairesel tabanı ve bir tepe noktası vardır. İki dairesel taban silindirde bulunur."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Aşağıdaki nesnelerden hangisi dik dairesel silindir biçimindedir?",
+   "options": [
+    "Konserve kutusu",
+    "Futbol topu",
+    "Dondurma külahı",
+    "Zar"
+   ],
+   "explanation": "Konserve kutusunun birbirine paralel iki dairesel tabanı vardır: silindirdir. Futbol topu küre, külah koni, zar küp biçimindedir."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Silindir biçimindeki bir bardağın iç kısmının taban yarıçapı 4 cm, yüksekliği 6 cm’dir. Bardak ağzına kadar suyla doldurulursa içinde kaç cm³ su olur? (π yerine 3 alınız.)",
+   "options": [
+    "288",
+    "144",
+    "72",
+    "96"
+   ],
+   "explanation": "Hacim = taban alanı · yükseklik = π · r² · h = 3 · 16 · 6 = 288 cm³. Yarıçapın karesini almayı unutmak sık yapılan bir hatadır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Taban kenarı 5 cm, yüksekliği 8 cm olan kare dik prizmanın hacmi kaç santimetreküptür?",
+   "options": [
+    "200",
+    "160",
+    "40",
+    "100"
+   ],
+   "explanation": "Taban alanı 5 · 5 = 25 cm²’dir. Hacim 25 · 8 = 200 cm³. 40 cm² yalnızca bir yan yüzün alanıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Dik dairesel silindirin açınımı hangi şekillerden oluşur?",
+   "options": [
+    "İki daire ve bir dikdörtgen",
+    "Bir daire ve bir daire dilimi",
+    "İki dikdörtgen ve bir daire",
+    "Üç daire"
+   ],
+   "explanation": "Silindirin iki tabanı daire, yan yüzü açılınca dikdörtgendir. Bir daire ve bir daire dilimi ise koninin açınımıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Kapaklı, silindir biçiminde bir kalemliğin taban yarıçapı 2 cm, yüksekliği 5 cm’dir. Kalemliğin dışının tamamı (iki taban ve yan yüz) renkli kâğıtla kaplanacaktır. Kaç cm² kâğıt gerekir? (π yerine 3 alınız.)",
+   "options": [
+    "84",
+    "60",
+    "72",
+    "48"
+   ],
+   "explanation": "İki taban: 2 · π · r² = 2 · 3 · 4 = 24 cm². Yan yüz: 2 · π · r · h = 2 · 3 · 2 · 5 = 60 cm². Toplam 84 cm². 60 yalnızca yan yüzün alanıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Taban yarıçapı 1 m, yüksekliği 2 m olan silindir biçimindeki bir su deposu tamamen doludur. Depoda kaç litre su vardır? (π yerine 3 alınız; 1 m³ = 1000 L)",
+   "options": [
+    "6000",
+    "600",
+    "12 000",
+    "3000"
+   ],
+   "explanation": "Hacim = 3 · 1² · 2 = 6 m³’tür. 1 m³ 1000 litre olduğu için 6 · 1000 = 6000 L."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Bir silindirin yüksekliği değiştirilmeden taban yarıçapı 2 katına çıkarılırsa hacmi kaç katına çıkar?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "6"
+   ],
+   "explanation": "Hacim π · r² · h’dir. Yarıçap 2 katına çıkınca r² 2 · 2 = 4 katına çıkar; yükseklik aynı kaldığı için hacim de 4 katına çıkar."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+   "options": [
+    "53",
+    "51",
+    "57",
+    "91"
+   ],
+   "explanation": "53’ün 1 ve kendisinden başka böleni yoktur. 51 = 3 · 17, 57 = 3 · 19 ve 91 = 7 · 13 olduğu için bu sayılar asal değildir."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "120 sayısının asal çarpanları aşağıdakilerin hangisinde doğru verilmiştir?",
+   "options": [
+    "2, 3 ve 5",
+    "2, 3, 4 ve 5",
+    "2 ve 3",
+    "1, 2, 3 ve 5"
+   ],
+   "explanation": "120 = 2³ · 3 · 5 olduğundan asal çarpanları 2, 3 ve 5’tir. 4 asal sayı değildir; 1 de asal sayı sayılmaz."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "12 ve 30 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+   "options": [
+    "6",
+    "3",
+    "60",
+    "2"
+   ],
+   "explanation": "12’nin bölenleri 1, 2, 3, 4, 6, 12; 30’un bölenleri 1, 2, 3, 5, 6, 10, 15, 30’dur. Ortak bölenlerin en büyüğü 6’dır. 60 bu iki sayının EKOK’udur."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Elif 6 günde bir, Can 8 günde bir kütüphaneye gidiyor. İkisi 3 Ocak Pazartesi günü kütüphanede karşılaştı.\nElif ve Can bir sonraki kez hangi gün kütüphanede karşılaşır?",
+   "options": [
+    "27 Ocak Perşembe",
+    "24 Ocak Pazartesi",
+    "27 Ocak Pazartesi",
+    "17 Ocak Pazartesi"
+   ],
+   "explanation": "6 ve 8’in EKOK’u 24’tür; yani 24 gün sonra yine karşılaşırlar: 3 + 24 = 27 Ocak. 24 gün 3 hafta ve 3 gündür; Pazartesi’den 3 gün sonrası Perşembe olur. “27 Ocak Pazartesi” günü saymayı unutan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "a = 2³ · 3 · 5 ve b = 2² · 3² · 7 olduğuna göre EBOB(a, b) kaçtır?",
+   "options": [
+    "12",
+    "36",
+    "6",
+    "2520"
+   ],
+   "explanation": "EBOB için ortak asal çarpanların en küçük kuvvetleri alınır: 2² ve 3¹. EBOB = 4 · 3 = 12. 2520 ise bütün çarpanların en büyük kuvvetleriyle bulunan EKOK’tur."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Aşağıdaki sayılardan hangisinin pozitif çarpanlarının (bölenlerinin) sayısı tek sayıdır?",
+   "options": [
+    "49",
+    "48",
+    "50",
+    "45"
+   ],
+   "explanation": "Çarpanlar ikişer ikişer eşleşir (ör. 48 = 1·48 = 2·24 …). Yalnızca tam kare sayılarda bir çarpan kendisiyle eşleşir: 49 = 7 · 7. Bu yüzden 49’un çarpanları 1, 7, 49 olmak üzere 3 tanedir."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Aralarında asal iki doğal sayının çarpımı 91’dir. Bu iki sayının EKOK’u kaçtır?",
+   "options": [
+    "91",
+    "1",
+    "7",
+    "13"
+   ],
+   "explanation": "Aralarında asal sayıların EBOB’u 1’dir ve EKOK’u çarpımlarına eşittir. Bu yüzden EKOK = 91. 1 bu sayıların EBOB’udur."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "EBOB’u 8, EKOK’u 96 olan iki doğal sayının toplamı en az kaçtır?",
+   "options": [
+    "56",
+    "104",
+    "40",
+    "96"
+   ],
+   "explanation": "Sayılar 8a ve 8b biçimindedir; a ile b aralarında asaldır ve a · b = 96 ÷ 8 = 12. Uygun ikililer (1, 12) ve (3, 4)’tür. (1, 12) için sayılar 8 ve 96, toplam 104; (3, 4) için 24 ve 32, toplam 56. En küçük toplam 56’dır."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Asal çarpanları yalnızca 2 ve 5 olan bir doğal sayı 60 ile 150 arasındadır. Bu sayı kaç farklı değer alabilir?",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "explanation": "Sayı 2 ve 5’in ikisini de çarpan olarak içermelidir: 10, 20, 40, 80, 160 …; 50, 100, 200 …; 250 … Bunlardan 60 ile 150 arasında olanlar 80 ve 100’dür. Yani 2 farklı değer vardır."
+  },
+  {
+   "theme": "Çarpanlar ve Katlar",
+   "prompt": "Bir kavşaktaki iki trafik ışığından biri 40 saniyede bir, diğeri 60 saniyede bir yeşile dönüyor. İki ışık saat 10.00’da birlikte yeşile döndü.\n10.00’dan sonra saat 10.30’a kadar (10.30 dahil) iki ışık kaç kez birlikte yeşile döner?",
+   "options": [
+    "15",
+    "30",
+    "10",
+    "16"
+   ],
+   "explanation": "40 ve 60’ın EKOK’u 120 saniye, yani 2 dakikadır. 30 dakikada 30 ÷ 2 = 15 kez birlikte yeşile dönerler (10.02, 10.04 … 10.30). 16, 10.00’daki ilk yanmayı da sayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "(−2)⁴ ifadesinin değeri kaçtır?",
+   "options": [
+    "16",
+    "−16",
+    "−8",
+    "8"
+   ],
+   "explanation": "(−2)⁴ = (−2) · (−2) · (−2) · (−2) = 16. Negatif bir sayının çift kuvveti pozitiftir. −16 ise −2⁴ ifadesinin değeridir; parantez fark yaratır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "5⁰ + 5¹ toplamı kaçtır?",
+   "options": [
+    "6",
+    "5",
+    "10",
+    "1"
+   ],
+   "explanation": "Sıfırdan farklı her sayının sıfırıncı kuvveti 1’dir: 5⁰ = 1. 5¹ = 5. Toplam 1 + 5 = 6."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "0,00034 sayısının bilimsel gösterimi aşağıdakilerden hangisidir?",
+   "options": [
+    "3,4 · 10⁻⁴",
+    "34 · 10⁻⁵",
+    "3,4 · 10⁻³",
+    "0,34 · 10⁻³"
+   ],
+   "explanation": "Bilimsel gösterimde katsayı 1 ile 10 arasında olmalıdır: 3,4. Virgül 4 basamak sağa kaydırıldığı için 10⁻⁴ ile çarpılır. 34 · 10⁻⁵ eşit değerdedir ama katsayı 10’dan büyük olduğu için bilimsel gösterim değildir."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "2⁵ · 2⁻³ ÷ 2⁻¹ işleminin sonucu kaçtır?",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "16"
+   ],
+   "explanation": "Tabanlar aynı olduğu için çarpmada üsler toplanır, bölmede çıkarılır: 5 + (−3) − (−1) = 3. 2³ = 8."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Işığın boşluktaki hızı yaklaşık 3 · 10⁸ m/s’dir. Işık 5 saniyede yaklaşık kaç metre yol alır?",
+   "options": [
+    "1,5 · 10⁹",
+    "15 · 10⁹",
+    "1,5 · 10⁸",
+    "8 · 10⁸"
+   ],
+   "explanation": "Yol = hız · zaman = 3 · 10⁸ · 5 = 15 · 10⁸ = 1,5 · 10⁹ metre. 8 · 10⁸, 3 ile 5’i çarpmak yerine toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "3⁻² ifadesinin değeri kaçtır?",
+   "options": [
+    "1/9",
+    "−9",
+    "−6",
+    "9"
+   ],
+   "explanation": "Negatif üs, sayının çarpmaya göre tersini alır: 3⁻² = 1 / 3² = 1/9. Negatif üs sonucu negatif yapmaz."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "4³ · 8 çarpımı 2’nin kaçıncı kuvvetine eşittir?",
+   "options": [
+    "9",
+    "5",
+    "6",
+    "24"
+   ],
+   "explanation": "4³ = (2²)³ = 2⁶ ve 8 = 2³. Çarpım 2⁶ · 2³ = 2⁹ olur. 24, üsleri toplamak yerine çarpan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "a = 10⁻³ ve b = 10⁵ olduğuna göre a · b² işleminin sonucu 10’un kaçıncı kuvvetidir?",
+   "options": [
+    "7",
+    "2",
+    "−15",
+    "12"
+   ],
+   "explanation": "b² = (10⁵)² = 10¹⁰. a · b² = 10⁻³ · 10¹⁰ = 10⁷. 2, b’nin karesini almayı unutan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "Bir bakteri türünün sayısı her saat 2 katına çıkıyor. Başlangıçta 3 · 2⁴ bakteri vardır.\n6 saat sonra kaç bakteri olur?",
+   "options": [
+    "3 · 2¹⁰",
+    "3 · 2²⁴",
+    "6 · 2¹⁰",
+    "3 · 2⁸"
+   ],
+   "explanation": "Her saat 2 ile çarpıldığı için 6 saatte 2⁶ ile çarpılır: 3 · 2⁴ · 2⁶ = 3 · 2¹⁰. Üsler çarpılmaz, toplanır; 3 katsayısı da değişmez."
+  },
+  {
+   "theme": "Üslü İfadeler",
+   "prompt": "2²⁰ + 2²⁰ + 2²⁰ + 2²⁰ toplamı aşağıdakilerden hangisine eşittir?",
+   "options": [
+    "2²²",
+    "2⁸⁰",
+    "8²⁰",
+    "2²⁴"
+   ],
+   "explanation": "Dört eş terimin toplamı 4 · 2²⁰ = 2² · 2²⁰ = 2²² olur. Toplamada üsler toplanmaz; bu yüzden 2⁸⁰ yanlıştır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√81 + √16 işleminin sonucu kaçtır?",
+   "options": [
+    "13",
+    "√97",
+    "97",
+    "25"
+   ],
+   "explanation": "√81 = 9 ve √16 = 4; toplam 13’tür. Karekökler toplanırken içleri toplanmaz: √81 + √16, √97’ye eşit değildir."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Aşağıdakilerden hangisi tam kare bir sayıdır?",
+   "options": [
+    "144",
+    "150",
+    "160",
+    "200"
+   ],
+   "explanation": "144 = 12 · 12 olduğu için tam karedir. 150, 160 ve 200 hiçbir doğal sayının karesi değildir."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√50 ifadesinin a√b biçiminde yazılışı aşağıdakilerden hangisidir?",
+   "options": [
+    "5√2",
+    "2√5",
+    "25√2",
+    "10√5"
+   ],
+   "explanation": "50 = 25 · 2 ve √25 = 5 olduğu için √50 = 5√2. 25 kök dışına 5 olarak çıkar, 25 olarak değil."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√45 sayısı hangi iki ardışık doğal sayı arasındadır?",
+   "options": [
+    "6 ile 7",
+    "7 ile 8",
+    "5 ile 6",
+    "22 ile 23"
+   ],
+   "explanation": "6² = 36 ve 7² = 49’dur. 36 < 45 < 49 olduğu için 6 < √45 < 7. 22 ile 23, 45’i 2’ye bölen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "2√3 · 3√2 çarpımı kaçtır?",
+   "options": [
+    "6√6",
+    "5√5",
+    "6√5",
+    "36"
+   ],
+   "explanation": "Kök dışındakiler kendi aralarında (2 · 3 = 6), kök içindekiler kendi aralarında (3 · 2 = 6) çarpılır: 6√6."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√12 + √27 toplamı kaçtır?",
+   "options": [
+    "5√3",
+    "√39",
+    "6√3",
+    "13√3"
+   ],
+   "explanation": "√12 = 2√3 ve √27 = 3√3. Kök içleri aynı olduğu için katsayılar toplanır: 2√3 + 3√3 = 5√3. √39, kök içlerini toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Alanı 72 cm² olan bir karenin bir kenarı kaç santimetredir?",
+   "options": [
+    "6√2",
+    "8√2",
+    "36",
+    "2√6"
+   ],
+   "explanation": "Karenin kenarı alanın kareköküdür: √72 = √(36 · 2) = 6√2. 36, alanı 2’ye bölen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "Aşağıdakilerden hangisi rasyonel bir sayıdır?",
+   "options": [
+    "√0,36",
+    "√0,4",
+    "√2 / 2",
+    "√8"
+   ],
+   "explanation": "√0,36 = 0,6 olduğu için rasyoneldir. 0,4 = 40/100 tam kare değildir; √2 / 2 ve √8 = 2√2 de irrasyoneldir."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "√18 · √2 ÷ √9 işleminin sonucu kaçtır?",
+   "options": [
+    "2",
+    "6",
+    "4",
+    "3√2"
+   ],
+   "explanation": "√18 · √2 = √36 = 6. √9 = 3. 6 ÷ 3 = 2."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "prompt": "a = √3 olduğuna göre √12 sayısı a cinsinden aşağıdakilerden hangisidir?",
+   "options": [
+    "2a",
+    "4a",
+    "a²",
+    "3a"
+   ],
+   "explanation": "√12 = √(4 · 3) = 2√3 = 2a. a² = 3 olur, √12’ye eşit değildir."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir çizgi grafiğinde bir şehrin aylık ortalama sıcaklıkları şöyle gösterilmiştir:\nOcak 2 °C, Şubat 4 °C, Mart 9 °C, Nisan 15 °C\nSıcaklığın en çok arttığı ardışık iki ay hangileridir?",
+   "options": [
+    "Mart – Nisan",
+    "Ocak – Şubat",
+    "Şubat – Mart",
+    "Ocak – Nisan"
+   ],
+   "explanation": "Artışlar: Ocak → Şubat 2 °C, Şubat → Mart 5 °C, Mart → Nisan 6 °C. En büyük artış Mart ile Nisan arasındadır. Ocak ile Nisan ardışık aylar değildir."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir sütun grafiğine göre kitap okuma yarışmasına 8-A sınıfından 12, 8-B sınıfından 18, 8-C sınıfından 15 öğrenci katılmıştır.\nYarışmaya bu sınıflardan toplam kaç öğrenci katılmıştır?",
+   "options": [
+    "45",
+    "33",
+    "30",
+    "18"
+   ],
+   "explanation": "Sütunların gösterdiği değerler toplanır: 12 + 18 + 15 = 45. 18, yalnızca en uzun sütunu okuyan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir bebeğin aylara göre kilosundaki değişimi göstermek için aşağıdaki grafiklerden hangisi en uygundur?",
+   "options": [
+    "Çizgi grafiği",
+    "Daire grafiği",
+    "Sıklık tablosu",
+    "Resim grafiği"
+   ],
+   "explanation": "Bir değerin zamana göre nasıl değiştiğini göstermek için çizgi grafiği en uygunudur; artış ve azalış çizginin eğiminden kolayca görülür."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir fırının bir haftalık ekmek satışları (yüz adet olarak) tablodadır:\nPazartesi 4, Salı 6, Çarşamba 3, Perşembe 7, Cuma 8\nSatışların bir önceki güne göre azaldığı tek gün hangisidir?",
+   "options": [
+    "Çarşamba",
+    "Salı",
+    "Perşembe",
+    "Cuma"
+   ],
+   "explanation": "Salı 4’ten 6’ya, Perşembe 3’ten 7’ye, Cuma 7’den 8’e artmıştır. Yalnızca Çarşamba 6’dan 3’e düşmüştür."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir haber sitesi, bir ürünün fiyatlarını gösteren çizgi grafiğinde dikey ekseni 0’dan değil 50’den başlatmıştır.\nBu durumun okuyucu üzerindeki olası etkisi aşağıdakilerden hangisidir?",
+   "options": [
+    "Değerler arasındaki farklar olduğundan büyük görünür.",
+    "Değerler arasındaki farklar hiç görünmez.",
+    "Grafikteki fiyatlar değişmiş olur.",
+    "Grafik daire grafiğine dönüşür."
+   ],
+   "explanation": "Eksen 50’den başlayınca küçük farklar grafikte uzun çizgiler olarak görünür; okuyucu değişimi olduğundan büyük sanabilir. Verilerin kendisi değişmez."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "İkili sütun grafiğinde bir okulun öğrenci sayıları verilmiştir:\n6. sınıf: kız 50, erkek 40\n7. sınıf: kız 30, erkek 45\n8. sınıf: kız 40, erkek 35\nKız öğrenci sayısının erkek öğrenci sayısından az olduğu sınıf hangisidir?",
+   "options": [
+    "7. sınıf",
+    "8. sınıf",
+    "6. sınıf",
+    "Hem 6. hem 8. sınıf"
+   ],
+   "explanation": "Yalnızca 7. sınıfta kızlar (30) erkeklerden (45) azdır. 6. ve 8. sınıflarda kız öğrenciler daha fazladır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir öğrencinin dört matematik sınavından aldığı puanlar sütun grafiğinde 70, 80, 90 ve 60 olarak gösterilmiştir.\nBu öğrencinin puanlarının ortalaması kaçtır?",
+   "options": [
+    "75",
+    "80",
+    "70",
+    "300"
+   ],
+   "explanation": "Ortalama = puanların toplamı ÷ sınav sayısı = (70 + 80 + 90 + 60) ÷ 4 = 300 ÷ 4 = 75. 300 yalnızca toplamdır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir şirketin kârı tablodadır:\n1. yıl 120 bin TL, 2. yıl 150 bin TL, 3. yıl 180 bin TL\nKâr her yıl aynı miktarda artmaya devam ederse 5. yıl kaç bin TL olur?",
+   "options": [
+    "240",
+    "210",
+    "270",
+    "300"
+   ],
+   "explanation": "Kâr her yıl 30 bin TL artmaktadır. 4. yıl 210, 5. yıl 240 bin TL olur. 210, bir sonraki yılı soruyor sanan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Bir bitkinin boyu çizgi grafiğinde şöyle gösterilmiştir:\n1. hafta 4 cm, 2. hafta 7 cm, 3. hafta 9 cm, 4. hafta 10 cm\nBu grafiğe göre aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Bitkinin haftalık uzama miktarı giderek azalmıştır.",
+    "Bitki her hafta aynı miktarda uzamıştır.",
+    "Bitkinin boyu 3. haftadan sonra kısalmıştır.",
+    "Bitkinin haftalık uzaması giderek artmıştır."
+   ],
+   "explanation": "Haftalık uzamalar 3 cm, 2 cm ve 1 cm’dir; yani bitki her hafta uzamış ama uzama miktarı azalmıştır. Boy hiçbir hafta kısalmamıştır."
+  },
+  {
+   "theme": "Veri Analizi",
+   "prompt": "Üç aylık kütüphane ödünç kitap sayıları:\nA okulu: 100, 120, 140\nB okulu: 300, 320, 340\nBu verilere göre aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "İki okulda da kitap sayısı her ay 20 artmıştır.",
+    "B okulundaki aylık artış A okulundakinin 3 katıdır.",
+    "A okulundaki aylık artış daha fazladır.",
+    "B okulunda kitap sayısı azalmıştır."
+   ],
+   "explanation": "Her iki okulda da sayılar her ay 20 artmıştır. B okulunun değerleri büyüktür ama artış miktarı A okuluyla aynıdır; büyük değerleri büyük artış sanmamak gerekir."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Hilesiz bir zar atıldığında üst yüze 7 gelmesi nasıl bir olaydır?",
+   "options": [
+    "İmkânsız olay",
+    "Kesin olay",
+    "Olasılığı 1/2 olan olay",
+    "Olasılığı 1/6 olan olay"
+   ],
+   "explanation": "Bir zarın yüzlerinde 1’den 6’ya kadar sayılar vardır; 7 gelmesi mümkün değildir. Olasılığı 0 olan olaya imkânsız olay denir."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Haftanın günlerinden biri rastgele seçiliyor.\nSeçilen günün adının “C” harfiyle başlama olasılığı kaçtır?",
+   "options": [
+    "2/7",
+    "3/7",
+    "1/7",
+    "2/5"
+   ],
+   "explanation": "Haftada 7 gün vardır; “C” ile başlayanlar Cuma ve Cumartesi’dir: 2/7. Çarşamba “Ç” ile başlar; onu da sayan öğrenci 3/7 bulur."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Aşağıdakilerden hangisi bir olayın olma olasılığı olamaz?",
+   "options": [
+    "5/4",
+    "0",
+    "1",
+    "0,25"
+   ],
+   "explanation": "Bir olayın olasılığı 0 ile 1 arasındadır (0 ve 1 dahil). 5/4, 1’den büyük olduğu için olasılık değeri olamaz."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "“ANKARA” kelimesinin harfleri ayrı ayrı özdeş kartlara yazılıp bir kutuya konuyor. Kutudan rastgele bir kart çekiliyor.\nÇekilen kartta A harfi yazma olasılığı kaçtır?",
+   "options": [
+    "1/2",
+    "1/6",
+    "1/4",
+    "3/5"
+   ],
+   "explanation": "Kelimede 6 harf vardır ve bunların 3’ü A’dır. Olasılık 3/6 = 1/2. 1/6, A harfini yalnızca bir kez sayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir kutuda 1’den 20’ye kadar numaralanmış 20 top vardır. Kutudan rastgele bir top alınıyor.\nAlınan topun numarasının 3’ün katı olma olasılığı kaçtır?",
+   "options": [
+    "3/10",
+    "1/3",
+    "7/20",
+    "1/4"
+   ],
+   "explanation": "1 ile 20 arasında 3’ün katları 3, 6, 9, 12, 15, 18’dir; 6 tanedir. Olasılık 6/20 = 3/10. 1/3, “her üç sayıdan biri” diye düşünüp 20’nin 3’e tam bölünmediğini unutan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir kumbarada yalnızca 1 TL’lik ve 5 TL’lik madenî paralar var. 1 TL’liklerin sayısı, 5 TL’liklerin sayısının 3 katıdır.\nKumbaradan rastgele düşen bir paranın 5 TL’lik olma olasılığı kaçtır?",
+   "options": [
+    "1/4",
+    "1/3",
+    "3/4",
+    "1/2"
+   ],
+   "explanation": "5 TL’lik sayısına 1 pay dersek 1 TL’likler 3 paydır; toplam 4 pay. 5 TL’lik olma olasılığı 1/4. 1/3, iki türün sayılarını birbirine oranlayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Aşağıdakilerin hangisinde iki olayın olma olasılıkları kesinlikle eşittir?",
+   "options": [
+    "Hilesiz bir parayı atınca yazı ya da tura gelmesi",
+    "İçinde 2 kırmızı ve 5 beyaz bilye olan torbadan kırmızı ya da beyaz bilye çekilmesi",
+    "Bir zar atınca 6 ya da 6’dan küçük bir sayı gelmesi",
+    "Bir sınıftan rastgele seçilen öğrencinin kız ya da erkek olması"
+   ],
+   "explanation": "Hilesiz parada yazı ve tura olasılıkları 1/2’dir; eşit olasılıklıdır. Bilyelerde kırmızı 2/7, beyaz 5/7’dir. Zarda 6 gelmesi 1/6, küçük gelmesi 5/6’dır. Sınıftaki kız ve erkek sayısı bilinmediği için eşit olduğu söylenemez."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir çekiliş için 10 bilet satıldı; Ece bunlardan 2’sini aldı. İlk çekilen bilet Ece’nin değildi ve bu bilet kenara ayrıldı.\nİkinci çekilişte Ece’nin biletlerinden birinin çıkma olasılığı kaçtır?",
+   "options": [
+    "2/9",
+    "1/5",
+    "1/9",
+    "1/2"
+   ],
+   "explanation": "Kenara ayrılan biletten sonra 9 bilet kalır; 2’si Ece’nindir. Olasılık 2/9. 1/5 (yani 2/10), kenara ayrılan bileti hesaba katmayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Bir kütüphane rafından rastgele alınan bir kitabın roman olma olasılığı 2/5’tir. Rafta roman olmayan 36 kitap vardır.\nRafta toplam kaç kitap vardır?",
+   "options": [
+    "60",
+    "90",
+    "24",
+    "40"
+   ],
+   "explanation": "Roman olmama olasılığı 1 − 2/5 = 3/5’tir. Kitapların 3/5’i 36 ise 1/5’i 12, tamamı 60 kitaptır. 90, 36’yı 2/5’e karşılık getiren; 24 ise roman sayısını bulan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Basit Olayların Olma Olasılığı",
+   "prompt": "Sekiz eş dilime ayrılmış bir çarkın 3 dilimi kırmızı, 2 dilimi mavi, kalan dilimleri sarıdır. Çark çevriliyor.\nOkun sarı ya da mavi bir dilimde durma olasılığı kaçtır?",
+   "options": [
+    "5/8",
+    "3/8",
+    "1/4",
+    "2/8"
+   ],
+   "explanation": "Sarı dilim sayısı 8 − 3 − 2 = 3’tür. Sarı ya da mavi dilim sayısı 3 + 2 = 5; olasılık 5/8. 3/8 yalnızca sarı dilimlerin olasılığıdır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "3x · 4x çarpımı aşağıdakilerden hangisine eşittir?",
+   "options": [
+    "12x²",
+    "7x",
+    "12x",
+    "7x²"
+   ],
+   "explanation": "Katsayılar çarpılır (3 · 4 = 12), değişkenler çarpılır (x · x = x²): 12x². 7x, çarpmak yerine toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "(x + 5)² ifadesinin açılımı aşağıdakilerden hangisidir?",
+   "options": [
+    "x² + 10x + 25",
+    "x² + 25",
+    "x² + 5x + 25",
+    "2x + 10"
+   ],
+   "explanation": "İki terim toplamının karesi: birincinin karesi + 2 · birinci · ikinci + ikincinin karesi = x² + 10x + 25. Ortadaki 10x’i unutmak sık yapılan bir hatadır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "2(a − 3) − (a + 1) ifadesinin en sade hâli aşağıdakilerden hangisidir?",
+   "options": [
+    "a − 7",
+    "a − 5",
+    "3a − 7",
+    "a − 2"
+   ],
+   "explanation": "2a − 6 − a − 1 = a − 7. Parantezin önündeki eksi, içindeki her terimin işaretini değiştirir; −1 yerine +1 yazılırsa a − 5 bulunur."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "x² − 49 ifadesinin çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?",
+   "options": [
+    "(x − 7)(x + 7)",
+    "(x − 7)²",
+    "(x − 49)(x + 1)",
+    "x(x − 49)"
+   ],
+   "explanation": "İki kare farkı özdeşliği: a² − b² = (a − b)(a + b). x² − 7² = (x − 7)(x + 7). (x − 7)² açılınca ortada −14x terimi oluşur."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "Kısa kenarı x cm olan bir dikdörtgenin uzun kenarı, kısa kenarından 3 cm uzundur.\nBu dikdörtgenin alanını gösteren ifade aşağıdakilerden hangisidir?",
+   "options": [
+    "x² + 3x",
+    "2x + 3",
+    "4x + 6",
+    "x² + 3"
+   ],
+   "explanation": "Uzun kenar x + 3’tür. Alan = x · (x + 3) = x² + 3x. 4x + 6 dikdörtgenin çevresidir."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "a + b = 9 ve a · b = 14 olduğuna göre a² + b² kaçtır?",
+   "options": [
+    "53",
+    "81",
+    "67",
+    "95"
+   ],
+   "explanation": "(a + b)² = a² + 2ab + b² olduğundan 81 = a² + b² + 28. Buradan a² + b² = 53. 67, 2ab yerine ab çıkaran öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "6x² − 9x ifadesinin ortak çarpan parantezine alınmış biçimi aşağıdakilerden hangisidir?",
+   "options": [
+    "3x(2x − 3)",
+    "3(2x² − 9x)",
+    "x(6x − 9x)",
+    "3x(2x − 9)"
+   ],
+   "explanation": "İki terimin ortak çarpanı 3x’tir: 6x² ÷ 3x = 2x ve 9x ÷ 3x = 3. Sonuç 3x(2x − 3). Diğer ifadeler açıldığında 6x² − 9x elde edilmez."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "Kenarları (x + 5) cm ve (x + 1) cm olan dikdörtgen biçimindeki bir bahçenin alanını gösteren ifade aşağıdakilerden hangisidir?",
+   "options": [
+    "x² + 6x + 5",
+    "x² + 5",
+    "2x + 6",
+    "x² + 5x + 1"
+   ],
+   "explanation": "(x + 5)(x + 1) = x² + x + 5x + 5 = x² + 6x + 5. x² + 5 ortadaki terimleri unutan öğrencinin cevabıdır; 2x + 6 ise kenarları toplar."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "98² − 2² işleminin sonucu kaçtır?",
+   "options": [
+    "9600",
+    "9604",
+    "9216",
+    "10 000"
+   ],
+   "explanation": "İki kare farkından 98² − 2² = (98 − 2)(98 + 2) = 96 · 100 = 9600. 9216, 96’nın karesidir."
+  },
+  {
+   "theme": "Cebirsel İfadeler ve Özdeşlikler",
+   "prompt": "(2x − 1)² − (2x + 1)² ifadesi aşağıdakilerden hangisine eşittir?",
+   "options": [
+    "−8x",
+    "−2",
+    "8x",
+    "0"
+   ],
+   "explanation": "(4x² − 4x + 1) − (4x² + 4x + 1) = −8x. İki karenin aynı terimleri birbirini götürür ama ortadaki terimler götürmez."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "3x − 7 = 11 denkleminin çözümü kaçtır?",
+   "options": [
+    "6",
+    "4/3",
+    "18",
+    "−6"
+   ],
+   "explanation": "3x = 11 + 7 = 18, x = 6. 4/3, 7’yi eşitliğin öbür tarafına geçirirken işaretini değiştirmeyen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "y = 2x + 1 denkleminin grafiği aşağıdaki noktalardan hangisinden geçer?",
+   "options": [
+    "(3, 7)",
+    "(7, 3)",
+    "(2, 4)",
+    "(0, 2)"
+   ],
+   "explanation": "x = 3 için y = 2 · 3 + 1 = 7; nokta (3, 7) doğrunun üzerindedir. (7, 3) yazımında x ve y yer değiştirmiştir."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Aşağıdaki denklemlerden hangisinin grafiği orijinden (0, 0) geçer?",
+   "options": [
+    "y = 4x",
+    "y = x + 4",
+    "y = 4",
+    "y = −x + 1"
+   ],
+   "explanation": "x = 0 için y = 4 · 0 = 0 olduğundan y = 4x orijinden geçer. Diğerlerinde x = 0 iken y sıfırdan farklıdır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Bir taksinin açılış ücreti 20 TL, kilometre başına ücreti 15 TL’dir.\n12 km yol giden bir yolcu kaç TL öder?",
+   "options": [
+    "200",
+    "180",
+    "420",
+    "35"
+   ],
+   "explanation": "Ücret = 20 + 15 · 12 = 20 + 180 = 200 TL. 180, açılış ücretini eklemeyen; 420, açılış ücretini de her kilometre için ödenen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "(2, 5) ve (4, 9) noktalarından geçen doğrunun eğimi kaçtır?",
+   "options": [
+    "2",
+    "1/2",
+    "4",
+    "7"
+   ],
+   "explanation": "Eğim = y’deki değişim ÷ x’teki değişim = (9 − 5) ÷ (4 − 2) = 4 ÷ 2 = 2. 1/2, oranı ters kuran öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Aşağıdaki doğrulardan hangisinin eğimi −3’tür?",
+   "options": [
+    "y = −3x + 2",
+    "y = 3x − 2",
+    "y = 2x − 3",
+    "y = −x/3"
+   ],
+   "explanation": "y = mx + n biçiminde x’in katsayısı m eğimdir. y = −3x + 2 doğrusunun eğimi −3’tür. y = 2x − 3’te −3 doğrunun y eksenini kestiği noktadır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Bir mum 24 cm uzunluğundadır ve yandıkça her saat 3 cm kısalıyor.\nMum x saat yandıktan sonra boyu y cm ise x ile y arasındaki ilişki hangisidir?",
+   "options": [
+    "y = 24 − 3x",
+    "y = 24 + 3x",
+    "y = 3x − 24",
+    "y = 21x"
+   ],
+   "explanation": "Her saat 3 cm kısaldığı için x saatte 3x cm kısalır: y = 24 − 3x. Mum kısaldığı için 3x eklenmez, çıkarılır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Bir doğru x eksenini (6, 0) noktasında, y eksenini (0, −3) noktasında kesiyor.\nBu doğrunun denklemi aşağıdakilerden hangisidir?",
+   "options": [
+    "y = x/2 − 3",
+    "y = 2x − 3",
+    "y = −x/2 − 3",
+    "y = x/2 + 6"
+   ],
+   "explanation": "Eğim = (0 − (−3)) ÷ (6 − 0) = 3/6 = 1/2. y eksenini −3’te kestiği için y = x/2 − 3. Kontrol: x = 6 için y = 3 − 3 = 0."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "Bir rampanın yüksekliği 1,2 m, yerdeki yatay uzunluğu 4 m’dir.\nBu rampanın eğimi kaçtır?",
+   "options": [
+    "0,3",
+    "3,3",
+    "1,2",
+    "0,12"
+   ],
+   "explanation": "Eğim = dikey uzunluk ÷ yatay uzunluk = 1,2 ÷ 4 = 0,3. 3,3 civarındaki değer, yatayı dikeye bölen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Doğrusal Denklemler",
+   "prompt": "y = ax + 4 doğrusu (2, 10) noktasından geçiyor.\nBu doğru x eksenini hangi noktada keser?",
+   "options": [
+    "(−4/3, 0)",
+    "(4/3, 0)",
+    "(0, 4)",
+    "(−3, 0)"
+   ],
+   "explanation": "10 = 2a + 4’ten a = 3 bulunur: y = 3x + 4. x eksenini kestiği noktada y = 0’dır: 3x + 4 = 0, x = −4/3. (0, 4) y eksenini kestiği noktadır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "x > −2 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+   "options": [
+    "−1",
+    "−2",
+    "0",
+    "−3"
+   ],
+   "explanation": "x, −2’den büyük olmalıdır; −2’nin kendisi dahil değildir. −2’den büyük en küçük tam sayı −1’dir."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "“Bir asansör en fazla 600 kg yük taşıyabilir.” ifadesi, taşınan yük y ile hangi eşitsizlikle gösterilir?",
+   "options": [
+    "y ≤ 600",
+    "y < 600",
+    "y ≥ 600",
+    "y > 600"
+   ],
+   "explanation": "“En fazla 600” demek 600 dahil, 600’den büyük olmamak demektir: y ≤ 600. y < 600 yazılırsa tam 600 kg dışarıda kalır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Sayı doğrusunda 3’ün üzerinde içi boş bir daire çizilmiş ve buradan sağa doğru bir ok çıkmıştır.\nBu gösterim hangi eşitsizliğe aittir?",
+   "options": [
+    "x > 3",
+    "x ≥ 3",
+    "x < 3",
+    "x ≤ 3"
+   ],
+   "explanation": "İçi boş daire 3’ün dahil olmadığını, sağa doğru ok 3’ten büyük sayıları gösterir: x > 3. 3 dahil olsaydı daire içi dolu çizilirdi."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "2x − 5 < 9 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
+   "options": [
+    "x < 7",
+    "x > 7",
+    "x < 2",
+    "x < 14"
+   ],
+   "explanation": "2x < 9 + 5 = 14, x < 7. Pozitif bir sayıya bölündüğü için eşitsizliğin yönü değişmez."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "−3x ≥ 12 eşitsizliğinin çözümü aşağıdakilerden hangisidir?",
+   "options": [
+    "x ≤ −4",
+    "x ≥ −4",
+    "x ≤ 4",
+    "x ≥ 4"
+   ],
+   "explanation": "Her iki taraf −3’e bölünür; negatif bir sayıya bölünce eşitsizliğin yönü değişir: x ≤ −4. Yönü değiştirmeyi unutan öğrenci x ≥ −4 bulur."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Bir otoparkta ilk saat 30 TL, sonraki her saat 10 TL ücret alınıyor. Ali en fazla 100 TL ödemek istiyor.\nAli arabasını en çok kaç saat park edebilir?",
+   "options": [
+    "8",
+    "7",
+    "10",
+    "9"
+   ],
+   "explanation": "h saat için ücret 30 + 10(h − 1) ≤ 100 olmalıdır. 10(h − 1) ≤ 70, h − 1 ≤ 7, h ≤ 8. 7, ilk saati saymayı unutan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "−1 < x ≤ 3 eşitsizliğini sağlayan tam sayıların toplamı kaçtır?",
+   "options": [
+    "6",
+    "5",
+    "3",
+    "2"
+   ],
+   "explanation": "Eşitsizliği sağlayan tam sayılar 0, 1, 2 ve 3’tür (−1 dahil değil, 3 dahil). Toplam 6. 5, −1’i de dahil eden öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "3 ≤ 2x + 1 < 11 eşitsizliğini sağlayan kaç tam sayı vardır?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "explanation": "Her taraftan 1 çıkarılır: 2 ≤ 2x < 10; 2’ye bölünür: 1 ≤ x < 5. Tam sayılar 1, 2, 3, 4’tür; 4 tanedir."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "Bir öğrenci üç sınavdan 65, 80 ve 70 aldı. Dört sınavın ortalamasının en az 75 olmasını istiyor.\nDördüncü sınavdan en az kaç alması gerekir?",
+   "options": [
+    "85",
+    "75",
+    "80",
+    "90"
+   ],
+   "explanation": "Dört sınavın toplamı en az 4 · 75 = 300 olmalıdır. İlk üç sınavın toplamı 215’tir; 300 − 215 = 85. 75, ortalamayı tek bir sınavda tutturmak gerektiğini sanan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşitsizlikler",
+   "prompt": "a < 0 < b olduğuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "options": [
+    "a · b < 0",
+    "a + b > 0",
+    "a + b < 0",
+    "b − a < 0"
+   ],
+   "explanation": "Negatif ile pozitif sayının çarpımı her zaman negatiftir. a + b’nin işareti sayıların büyüklüğüne bağlıdır; b − a ise her zaman pozitiftir."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Kenar uzunlukları 3 cm, 4 cm ve x cm olan bir üçgende x aşağıdakilerden hangisi olabilir?",
+   "options": [
+    "5",
+    "7",
+    "1",
+    "8"
+   ],
+   "explanation": "Üçgen eşitsizliğine göre bir kenar, diğer ikisinin farkından büyük, toplamından küçük olmalıdır: 1 < x < 7. Yalnızca 5 bu aralıktadır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir bahçenin köşesinde dik kesişen iki duvarın uzunlukları 6 m ve 8 m’dir. Duvarların uçları arasına gerilen ipin uzunluğu kaç metredir?",
+   "options": [
+    "10",
+    "14",
+    "48",
+    "√14"
+   ],
+   "explanation": "Duvarlar dik kesiştiği için ip bir dik üçgenin hipotenüsüdür: 6² + 8² = 100, ip √100 = 10 m. 14, uzunlukları doğrudan toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir üçgende açıortay aşağıdakilerden hangisidir?",
+   "options": [
+    "Bir açıyı iki eş parçaya bölen doğru parçası",
+    "Bir kenarı iki eş parçaya bölen doğru parçası",
+    "Bir köşeden karşı kenara dik inen doğru parçası",
+    "Üçgenin en uzun kenarı"
+   ],
+   "explanation": "Açıortay, açıyı iki eş açıya böler. Kenarı ortadan bölen kenarortay, köşeden karşı kenara dik inen ise yüksekliktir."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "ABC üçgeninde m(A) = 50° ve m(B) = 70°’dir.\nBu üçgenin en uzun kenarı hangisidir?",
+   "options": [
+    "AC",
+    "AB",
+    "BC",
+    "Üç kenar eşittir."
+   ],
+   "explanation": "m(C) = 180° − 50° − 70° = 60°. En büyük açı B’dir (70°); en uzun kenar en büyük açının karşısındadır: AC."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir çocuk parkındaki kaydırağın yerden yüksekliği 1,5 m, yerdeki izdüşümünün uzunluğu 2 m’dir.\nKaydırağın eğik yüzeyinin uzunluğu kaç metredir?",
+   "options": [
+    "2,5",
+    "3,5",
+    "3",
+    "1,75"
+   ],
+   "explanation": "Kaydırak bir dik üçgenin hipotenüsüdür: 1,5² + 2² = 2,25 + 4 = 6,25; √6,25 = 2,5 m. 3,5 iki uzunluğu toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Kenar uzunlukları 7 cm, 24 cm ve 25 cm olan bir üçgen için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Dik üçgendir.",
+    "Eşkenar üçgendir.",
+    "Geniş açılı üçgendir.",
+    "Böyle bir üçgen çizilemez."
+   ],
+   "explanation": "7² + 24² = 49 + 576 = 625 = 25² olduğundan Pisagor bağıntısı sağlanır; üçgen dik üçgendir."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir ikizkenar üçgenin tepe açısı 40°’dir.\nBu üçgenin taban açılarından birinin ölçüsü kaç derecedir?",
+   "options": [
+    "70",
+    "40",
+    "140",
+    "50"
+   ],
+   "explanation": "Taban açıları eşittir ve toplamları 180° − 40° = 140°’dir. Her biri 140° ÷ 2 = 70°."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Kenar uzunlukları santimetre cinsinden tam sayı olan bir üçgenin iki kenarı 5 cm ve 9 cm’dir.\nBu üçgenin çevresi en fazla kaç santimetredir?",
+   "options": [
+    "27",
+    "28",
+    "23",
+    "14"
+   ],
+   "explanation": "Üçüncü kenar 4’ten büyük, 14’ten küçük olmalıdır; en büyük tam sayı değeri 13’tür. Çevre en fazla 5 + 9 + 13 = 27 cm. 28, 14’ü de kabul eden öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Koordinat düzleminde A(1, 2) ve B(4, 6) noktaları arasındaki uzaklık kaç birimdir?",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "√7"
+   ],
+   "explanation": "Yatay fark 4 − 1 = 3, dikey fark 6 − 2 = 4’tür. Bu farklar bir dik üçgenin dik kenarlarıdır: √(3² + 4²) = √25 = 5."
+  },
+  {
+   "theme": "Üçgenler",
+   "prompt": "Bir kenarı 10 cm olan karenin köşegen uzunluğu kaç santimetredir?",
+   "options": [
+    "10√2",
+    "20",
+    "10",
+    "5√2"
+   ],
+   "explanation": "Köşegen, dik kenarları 10 cm olan bir dik üçgenin hipotenüsüdür: √(10² + 10²) = √200 = 10√2 cm."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Birbirine eş iki üçgen için aşağıdakilerden hangisi her zaman söylenebilir?",
+   "options": [
+    "Karşılıklı kenar uzunlukları ve açı ölçüleri eşittir.",
+    "Yalnızca açı ölçüleri eşittir, kenarlar farklı olabilir.",
+    "Yalnızca çevreleri eşittir.",
+    "Biri diğerinin iki katı büyüklüğündedir."
+   ],
+   "explanation": "Eş şekiller üst üste tam olarak çakışır: karşılıklı bütün kenarlar ve açılar eşittir. Yalnızca açıları eşit olan şekiller benzerdir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Benzer iki üçgenden büyüğünün kenarları, küçüğünün kenarlarının 3 katıdır. Küçük üçgenin kenarları 2 cm, 3 cm ve 4 cm’dir.\nBüyük üçgenin çevresi kaç santimetredir?",
+   "options": [
+    "27",
+    "9",
+    "12",
+    "18"
+   ],
+   "explanation": "Küçük üçgenin çevresi 2 + 3 + 4 = 9 cm’dir. Kenarlar 3 katına çıktığı için çevre de 3 katına çıkar: 27 cm. 9, küçük üçgenin çevresidir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Bir fotokopi makinesi bir resmi kenarları 2 katına çıkacak şekilde büyütüyor.\nBüyütülmüş resim ile ilk resim için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "Benzerdir; kenarlar 2 katına çıkmış, açılar aynı kalmıştır.",
+    "Eştir; kenarlar ve açılar aynıdır.",
+    "Benzer değildir; açılar değişmiştir.",
+    "Benzerdir; açılar da 2 katına çıkmıştır."
+   ],
+   "explanation": "Büyütmede bütün uzunluklar aynı oranda büyür, açılar değişmez; bu yüzden iki resim benzerdir. Uzunluklar değiştiği için eş değildir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Bir haritada 1 cm, gerçekte 5 km’ye karşılık geliyor. İki şehir arasındaki uzaklık haritada 7,5 cm’dir.\nBu iki şehir arasındaki gerçek uzaklık kaç kilometredir?",
+   "options": [
+    "37,5",
+    "12,5",
+    "75",
+    "3,75"
+   ],
+   "explanation": "Her santimetre 5 km olduğu için 7,5 · 5 = 37,5 km. 12,5, çarpmak yerine toplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "10 cm × 15 cm boyutundaki bir fotoğraf, benzer biçimde büyütülerek kısa kenarı 30 cm olacak şekilde basılıyor.\nBüyütülmüş fotoğrafın uzun kenarı kaç santimetredir?",
+   "options": [
+    "45",
+    "35",
+    "50",
+    "20"
+   ],
+   "explanation": "Kısa kenar 10’dan 30’a, yani 3 katına çıkmıştır. Benzer şekilde uzun kenar da 3 katına çıkar: 15 · 3 = 45 cm. 35, her kenara 20 ekleyen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "ABC ve DEF üçgenleri benzerdir ve ABC’nin kenarları DEF’in kenarlarının 3/2 katıdır. ABC’nin çevresi 36 cm’dir.\nDEF üçgeninin çevresi kaç santimetredir?",
+   "options": [
+    "24",
+    "54",
+    "16",
+    "36"
+   ],
+   "explanation": "Benzer üçgenlerde çevreler de kenarlarla aynı oranda büyür. DEF’in çevresi 36 ÷ 3/2 = 36 · 2/3 = 24 cm. 54, oranı ters kullanan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Benzer iki üçgenden birinin açıları 50°, 60° ve 70°’dir. Diğer üçgen daha büyüktür.\nBüyük üçgenin en büyük açısı kaç derecedir?",
+   "options": [
+    "70",
+    "140",
+    "35",
+    "60"
+   ],
+   "explanation": "Benzer üçgenlerde karşılıklı açılar eşittir; üçgen büyüse de açılar büyümez. En büyük açı yine 70°’dir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Bir oyuncak araba, gerçek bir arabanın 1/18 oranında küçültülmüş benzeridir. Gerçek arabanın uzunluğu 4,5 m’dir.\nOyuncak araba kaç santimetre uzunluğundadır?",
+   "options": [
+    "25",
+    "81",
+    "2,5",
+    "250"
+   ],
+   "explanation": "4,5 m = 450 cm’dir. Oyuncak, gerçeğinin 1/18’i olduğu için 450 ÷ 18 = 25 cm’dir. 81, 4,5 ile 18’i çarpan; 2,5 ise 4,5 m’yi 45 cm sanan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Bir köprünün maketi gerçeğine benzer biçimde 1/50 oranında yapılmıştır. Maketteki köprünün uzunluğu 1,2 m’dir.\nGerçek köprünün uzunluğu kaç metredir?",
+   "options": [
+    "60",
+    "6",
+    "120",
+    "50"
+   ],
+   "explanation": "Maketteki her uzunluk gerçeğinin 1/50’sidir; gerçek uzunluk 1,2 · 50 = 60 m. 6, çarpımda bir basamak kaydıran öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "prompt": "Benzer iki dikdörtgenden birinin kenarları 4 cm ve 6 cm’dir. Diğerinin kısa kenarı 6 cm’dir.\nİkinci dikdörtgenin alanı kaç santimetrekaredir?",
+   "options": [
+    "54",
+    "36",
+    "48",
+    "24"
+   ],
+   "explanation": "Benzerlik oranı 6 ÷ 4 = 1,5; ikinci dikdörtgenin uzun kenarı 6 · 1,5 = 9 cm. Alan 6 · 9 = 54 cm². 48, uzun kenarı 8 sanan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "A(3, 2) noktasının x eksenine göre yansıması olan noktanın koordinatları aşağıdakilerden hangisidir?",
+   "options": [
+    "(3, −2)",
+    "(−3, 2)",
+    "(−3, −2)",
+    "(2, 3)"
+   ],
+   "explanation": "x eksenine göre yansımada apsis (x) aynı kalır, ordinatın (y) işareti değişir: (3, −2). (−3, 2) y eksenine göre yansımadır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir şekil ötelendiğinde şeklin aşağıdaki özelliklerinden hangisi değişir?",
+   "options": [
+    "Konumu",
+    "Kenar uzunlukları",
+    "Açı ölçüleri",
+    "Alanı"
+   ],
+   "explanation": "Ötelemede şekil kaydırılır; yalnızca yeri değişir. Kenarları, açıları ve alanı aynı kalır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "B(−1, 4) noktası 3 birim sağa ötelenirse hangi noktaya gelir?",
+   "options": [
+    "(2, 4)",
+    "(−4, 4)",
+    "(−1, 7)",
+    "(−1, 1)"
+   ],
+   "explanation": "Sağa öteleme x’i artırır, y değişmez: −1 + 3 = 2. Nokta (2, 4) olur. (−1, 7) yukarı öteleme yapan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir nokta y eksenine göre yansıtıldığında (−2, −5) noktasına geliyor.\nNoktanın ilk konumu aşağıdakilerden hangisidir?",
+   "options": [
+    "(2, −5)",
+    "(−2, 5)",
+    "(2, 5)",
+    "(−5, 2)"
+   ],
+   "explanation": "y eksenine göre yansımada ordinat aynı kalır, apsisin işareti değişir. Geriye doğru da aynı kural geçerlidir: (−2, −5) → (2, −5)."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir satranç oyununu gösteren koordinat düzleminde bir taş (1, 2) noktasındadır. Taş önce 2 birim sağa, sonra 1 birim yukarı kaydırılıyor.\nTaşın son konumu aşağıdakilerden hangisidir?",
+   "options": [
+    "(3, 3)",
+    "(2, 4)",
+    "(3, 1)",
+    "(−1, 3)"
+   ],
+   "explanation": "Sağa kaydırma apsisi artırır: 1 + 2 = 3. Yukarı kaydırma ordinatı artırır: 2 + 1 = 3. Son konum (3, 3)."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Aşağıdaki büyük harflerden hangisinin, harfi ortadan bölen dikey bir doğruya göre yansıması kendisiyle aynıdır?",
+   "options": [
+    "A",
+    "F",
+    "L",
+    "R"
+   ],
+   "explanation": "A harfinin sol ve sağ yarısı birbirinin aynası gibidir; dikey simetri doğrusu vardır. F, L ve R harflerinin sağ ve sol tarafları farklıdır."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Köşeleri A(1, 1), B(3, 1) ve C(1, 4) olan üçgen x eksenine göre yansıtılıyor.\nC köşesinin görüntüsünün koordinatları aşağıdakilerden hangisidir?",
+   "options": [
+    "(1, −4)",
+    "(−1, 4)",
+    "(4, 1)",
+    "(−1, −4)"
+   ],
+   "explanation": "x eksenine göre yansımada x aynı kalır, y’nin işareti değişir: C(1, 4) → (1, −4)."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir P noktası önce x eksenine göre yansıtılıyor, sonra 2 birim aşağı öteleniyor ve (3, −7) noktasına geliyor.\nP noktasının koordinatları aşağıdakilerden hangisidir?",
+   "options": [
+    "(3, 5)",
+    "(3, −5)",
+    "(−3, 5)",
+    "(3, 9)"
+   ],
+   "explanation": "Sondan geriye gidilir: 2 birim aşağı ötelemeden önce nokta (3, −5)’tir. x eksenine göre yansımadan önce ise (3, 5)’tir."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Bir şeklin y eksenine göre yansıması alınıyor; sonra bu görüntünün de y eksenine göre yansıması alınıyor.\nSonuçta ne elde edilir?",
+   "options": [
+    "Şeklin kendisi",
+    "Şeklin x eksenine göre yansıması",
+    "Şeklin 2 birim ötelenmiş hâli",
+    "Şeklin baş aşağı çevrilmiş hâli"
+   ],
+   "explanation": "Aynı doğruya göre iki kez yansıma alınca her nokta ilk yerine döner; x’in işareti iki kez değişir. Sonuç şeklin kendisidir."
+  },
+  {
+   "theme": "Dönüşüm Geometrisi",
+   "prompt": "Köşeleri A(−2, 1), B(0, 3) ve C(2, 1) olan üçgen 4 birim aşağı kaydırılıyor.\nGörüntü üçgen için aşağıdakilerden hangisi doğrudur?",
+   "options": [
+    "B′ köşesi (0, −1) noktasındadır ve alanı ilk üçgenin alanına eşittir.",
+    "B′ köşesi (0, −1) noktasındadır ve alanı ilk üçgenin alanının yarısıdır.",
+    "B′ köşesi (4, 3) noktasındadır ve alanı ilk üçgenin alanına eşittir.",
+    "B′ köşesi (0, 7) noktasındadır ve alanı iki katına çıkmıştır."
+   ],
+   "explanation": "Aşağı kaydırma ordinattan çıkarır: B′(0, 3 − 4) = (0, −1). Öteleme şeklin büyüklüğünü değiştirmez; alan aynı kalır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Tabanı üçgen olan bir dik prizmanın kaç yüzü vardır?",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "9"
+   ],
+   "explanation": "Üçgen dik prizmanın 2 tabanı (üçgen) ve 3 yan yüzü (dikdörtgen) vardır: 5 yüz. 9 ayrıt sayısıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Bir koninin kaç tabanı vardır?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "explanation": "Koninin bir dairesel tabanı ve bir tepe noktası vardır. İki dairesel tabanı olan cisim silindirdir."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Dik dairesel silindirin açınımında yan yüz hangi şekildir?",
+   "options": [
+    "Dikdörtgen",
+    "Daire",
+    "Üçgen",
+    "Yamuk"
+   ],
+   "explanation": "Silindirin yan yüzü açıldığında bir dikdörtgen olur; bir kenarı taban çevresine, diğeri yüksekliğe eşittir. Tabanlar dairedir."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Bir konserve kutusu dik dairesel silindir biçimindedir; taban çapı 6 cm, yüksekliği 5 cm’dir.\nKutunun hacmi kaç santimetreküptür? (π = 3 alınız.)",
+   "options": [
+    "135",
+    "540",
+    "90",
+    "45"
+   ],
+   "explanation": "Çap 6 cm ise yarıçap 3 cm’dir. Hacim = π · r² · h = 3 · 9 · 5 = 135 cm³. 540, çapı yarıçap sanan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Bir ayrıtı 4 cm olan küpün yüzey alanı kaç santimetrekaredir?",
+   "options": [
+    "96",
+    "64",
+    "16",
+    "48"
+   ],
+   "explanation": "Küpün 6 eş kare yüzü vardır: 6 · 4² = 6 · 16 = 96 cm². 64 küpün hacmidir (cm³)."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Bir şeker kutusu kapalı silindir biçimindedir; yarıçapı 2 cm, boyu 7 cm’dir. Kutu dışından tamamen ambalaj kâğıdıyla sarılacak.\nEn az kaç santimetrekare kâğıt gerekir? (π = 3 alınız.)",
+   "options": [
+    "108",
+    "84",
+    "96",
+    "120"
+   ],
+   "explanation": "İki taban: 2 · 3 · 2² = 24 cm². Yan yüz: 2 · 3 · 2 · 7 = 84 cm². Toplam 108 cm². 84 yalnızca yan yüzdür; 96 ise tek tabanı ekleyen öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Kare dik prizma biçimindeki bir süt kutusunun taban ayrıtı 6 cm, yüksekliği 20 cm’dir.\nBu kutu en çok kaç mililitre süt alır? (1 cm³ = 1 mL)",
+   "options": [
+    "720",
+    "120",
+    "480",
+    "2880"
+   ],
+   "explanation": "Hacim = taban alanı · yükseklik = 6 · 6 · 20 = 720 cm³ = 720 mL. 480, dört yan yüzün alanını hesaplayan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Silindir biçimindeki bir su deposunun taban yarıçapı 1 m, yüksekliği 2 m’dir.\nBoş depoyu tamamen doldurmak için kaç litre su gerekir? (π = 3 ve 1 m³ = 1000 L alınız.)",
+   "options": [
+    "6000",
+    "600",
+    "3000",
+    "12 000"
+   ],
+   "explanation": "Hacim = 3 · 1² · 2 = 6 m³ = 6000 L. 3000, yüksekliği hesaba katmayan; 12 000, yanal alanı hesaplayan öğrencinin cevabına yakındır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Silindir biçimindeki A ve B bardaklarının ağızları aynı büyüklüktedir. B bardağı, A bardağından 3 kat daha uzundur.\nA bardağı 200 mL su aldığına göre B bardağı kaç mL su alır?",
+   "options": [
+    "600",
+    "1800",
+    "200",
+    "400"
+   ],
+   "explanation": "Tabanları aynı olan silindirlerde hacim yükseklikle doğru orantılıdır. B, A’dan 3 kat uzun olduğu için 3 · 200 = 600 mL alır. 1800, yüksekliğin karesini alan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Geometrik Cisimler",
+   "prompt": "Ayrıtları 2 cm, 3 cm ve 5 cm olan bir dikdörtgenler prizmasının yüzey alanı kaç santimetrekaredir?",
+   "options": [
+    "62",
+    "30",
+    "31",
+    "60"
+   ],
+   "explanation": "Karşılıklı yüzler eştir: 2 · (2 · 3 + 2 · 5 + 3 · 5) = 2 · (6 + 10 + 15) = 62 cm². 30 prizmanın hacmidir; 31, 2 ile çarpmayı unutan öğrencinin cevabıdır."
+  },
+  {
+   "theme": "Kareköklü İfadeler",
+   "type": "tf",
+   "prompt": "√72 = 6√2",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "72 = 36 · 2 ve √36 = 6’dır. Bu yüzden √72 = 6√2."
+  },
+  {
+   "theme": "Üçgenler",
+   "type": "tf",
+   "prompt": "Kenarları 2 cm, 3 cm ve 6 cm olan bir üçgen çizilebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Her kenar, diğer ikisinin toplamından küçük olmalıdır. 2 + 3, 6’dan küçüktür."
+  }
+ ]
+}

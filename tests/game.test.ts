@@ -1,0 +1,152 @@
+// A whole game: the teacher's tablet, the board and two phones in real browsers, plus 28 virtual students.
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { test } from 'node:test';
+import { onValue, ref, serverTimestamp, set } from 'firebase/database';
+import { crowd, errors, open, shot, type Page } from './browser.ts';
+import { admin, connect, peek } from './virtual.ts';
+
+test('a game with 30 students', { timeout: 180000 }, async () => {
+  const teacher = await open('ogretmen', 800, 1200);
+  await teacher.getByRole('button', { name: 'Google ile gir' }).click();
+  const uid = await teacher.locator('.uid').innerText();
+  await admin(`teachers/${uid}`, true);
+  await teacher.getByRole('button', { name: '9. sınıf' }).click();
+  await teacher.getByRole('button', { name: 'Matematik' }).click();
+  await teacher.getByRole('checkbox', { name: /Sayılar/ }).check();
+  await teacher.getByText('Öğrenme çıktıları (').first().click();
+  await shot(teacher, '1-ogretmen-secim');
+  await teacher.getByRole('button', { name: '5', exact: true }).click();
+  await teacher.getByRole('button', { name: 'Oyunu aç' }).click();
+  const code = (await teacher.locator('.code-big').innerText()).replace(/\D/g, '');
+  assert.match(code, /^\d{6}$/);
+  assert.ok(await teacher.getByRole('button', { name: 'Zili çal' }).isDisabled(), 'nobody joined yet');
+
+  const board = await open('tahta', 1280, 720);
+  await board.getByLabel('Öğretmenin tabletindeki kod').fill(code);
+  await board.getByRole('button', { name: 'Tahtayı aç' }).click();
+  await board.getByText('İlk katılan sen ol!').waitFor();
+
+  const join = async (page: Page, name: string) => {
+    await page.getByLabel('Oyun kodu').fill(code);
+    await page.getByLabel('Takma adın').fill(name);
+    await page.getByRole('button', { name: 'Katıl' }).click();
+    await page.getByText(/Hoş geldin/).waitFor();
+  };
+  const p1 = await open('', 390, 844), p2 = await open(`oyna/${code}`, 360, 640);
+  await p1.getByLabel('Oyun kodu').waitFor();
+  await shot(p1, '2-ogrenci-katil');
+  await p1.getByLabel('Oyun kodu').fill('000001');
+  await p1.getByLabel('Takma adın').fill('Papatya');
+  await p1.getByRole('button', { name: 'Katıl' }).click();
+  await p1.getByText('Bu kodla açık bir oyun yok').waitFor();
+  await join(p1, 'Papatya');
+  await join(p2, 'papatya');
+  await p2.getByText('Hoş geldin, papatya 2!').waitFor();
+
+  // 28 virtual students: they answer a random option 0.2–2 s after each question.
+  const NAMES = ['Kuzey', 'Limon', 'Roket', 'Kaplan', 'Bulut', 'Çınar', 'Yıldız', 'Penguen', 'Zeytin', 'Mavi', 'Tostçu', 'Kedi', 'Atom', 'Sincap', 'Fırtına', 'Kiraz', 'Panda', 'Şimşek', 'Portakal', 'Gece', 'Robot', 'Kaktüs', 'Balina', 'Turp', 'Uçurtma', 'Simit', 'Lale', 'Çıkarılacak'];
+  crowd.push(...(await Promise.all(NAMES.map(() => connect()))));
+  let refused = 0;
+  await Promise.all(crowd.map(async (c, i) => {
+    await set(ref(c.db, `games/${code}/players/${c.uid}`), { name: NAMES[i], at: serverTimestamp() });
+    let done = -1;
+    onValue(ref(c.db, `games/${code}/state`), (snap) => {
+      const s = snap.val();
+      if (s?.phase !== 'question' || done === s.index || i === 27) return;
+      done = s.index;
+      setTimeout(() => void set(ref(c.db, `games/${code}/answers/${s.index}/${c.uid}`), { choice: Math.floor(Math.random() * s.question.options.length), at: serverTimestamp() }).catch(() => refused++), 200 + Math.random() * 1800);
+    });
+  }));
+  await board.getByText('30 kişi hazır').waitFor();
+  await shot(board, '3-tahta-lobi');
+  // The QR code on the board really opens this game.
+  await board.addScriptTag({ path: createRequire(import.meta.url).resolve('jsqr') });
+  const scanned = await board.evaluate(() => {
+    const img = document.querySelector('.b-code img') as HTMLImageElement;
+    const canvas = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight });
+    const context = canvas.getContext('2d')!;
+    context.drawImage(img, 0, 0);
+    const pixels = context.getImageData(0, 0, canvas.width, canvas.height);
+    return (window as never as { jsQR: (d: Uint8ClampedArray, w: number, h: number) => { data: string } | null }).jsQR(pixels.data, canvas.width, canvas.height)?.data;
+  });
+  assert.ok(scanned?.endsWith(`/#/oyna/${code}`), scanned);
+  await teacher.getByRole('button', { name: 'Çıkarılacak, oyundan çıkar' }).click();
+  await teacher.getByRole('button', { name: 'Çıkarılacak çıksın' }).click();
+  await board.getByText('29 kişi hazır').waitFor();
+  await shot(teacher, '4-ogretmen-lobi');
+
+  const host = async () => (await peek(`games/${code}/host/questions`)) as Array<{ correct: number; options: string[] }>;
+  const keys = await host();
+  await teacher.getByRole('button', { name: 'Zili çal, başlat' }).click();
+  await p1.locator('.choices').waitFor();
+  await board.locator('.b-tiles').waitFor();
+  assert.equal(JSON.stringify(await peek(`games/${code}/state`)).includes('correct'), false, 'the answer is not sent while the question is open');
+  await shot(p2, '5-ogrenci-soru');
+  await shot(board, '6-tahta-soru');
+  await p1.locator('.tile').nth(keys[0].correct).click();
+  await p1.getByText('Cevabın alındı').waitFor();
+  assert.ok(await p1.locator('.tile').first().isDisabled());
+
+  // The phone is refreshed in the middle: same name, answer kept.
+  await p1.reload();
+  await p1.getByText('Cevabın alındı').waitFor();
+  // The teacher's tablet is refreshed in the middle: the game goes on.
+  await teacher.reload();
+  await teacher.getByRole('button', { name: 'Süreyi bitir' }).waitFor();
+  await p2.locator('.tile').nth((keys[0].correct + 1) % 4).click();
+  // Everybody has answered: the time ends by itself.
+  await p1.getByText('Doğru!').waitFor({ timeout: 10000 });
+  await p2.getByText('Bu sefer olmadı').waitFor();
+  await board.getByText(/^Doğru cevap:/).waitFor();
+  await shot(p1, '7-ogrenci-dogru');
+  await shot(p2, '8-ogrenci-yanlis');
+  await shot(board, '9-tahta-dogru-cevap');
+  await teacher.getByRole('button', { name: 'Sıralamayı göster' }).click();
+  await board.getByText('İlk beş').waitFor();
+  assert.equal(await board.locator('li').count(), 5);
+  await shot(board, '10-tahta-ilk-bes');
+
+  // Question 2: phone 1 loses its connection, answers late; phone 2 does nothing; the teacher ends the time.
+  await teacher.getByRole('button', { name: 'Sonraki soru' }).click();
+  await board.getByText('Soru 2 / 5').waitFor();
+  await p1.context().setOffline(true);
+  await board.getByText(/29 kişiden 27 cevap/).waitFor({ timeout: 10000 });
+  await teacher.getByRole('button', { name: 'Süreyi bitir' }).click();
+  await p2.getByText('Süre yetmedi').waitFor();
+  await p1.context().setOffline(false);
+  await p1.getByText('Süre yetmedi').waitFor({ timeout: 40000 });
+  await teacher.getByRole('button', { name: 'Sıralamayı göster' }).click();
+
+  for (let i = 2; i < 5; i++) {
+    await teacher.getByRole('button', { name: 'Sonraki soru' }).click();
+    await p1.getByText(`Soru ${i + 1} / 5`).waitFor();
+    await p1.locator('.tile').nth(keys[i].correct).click();
+    await p2.locator('.tile').nth(keys[i].correct).click();
+    await p1.getByText('Doğru!').waitFor({ timeout: 10000 });
+    await teacher.getByRole('button', { name: i === 4 ? 'Kazananları göster' : 'Sıralamayı göster' }).click();
+  }
+  await board.getByText('Tebrikler!').waitFor();
+  assert.equal(await board.locator('li').count(), 3);
+  await shot(board, '11-tahta-kazananlar');
+  await p1.getByText(/oldun!|Oyun bitti!/).waitFor();
+  assert.equal(await p1.locator('.score strong').first().innerText().then((t: string) => t.endsWith('/ 29')), true);
+  await shot(p1, '12-ogrenci-son');
+  await teacher.getByText('Öğrenme çıktılarına göre sınıf').waitFor();
+  assert.match(await teacher.locator('[data-testid=targets]').innerText(), /MAT\.9\.1\.\d/);
+  await shot(teacher, '13-ogretmen-rapor');
+
+  // The database agrees: totals are the sum of the graded rounds, and no answer was refused.
+  const game = await peek(`games/${code}`);
+  for (const [who, result] of Object.entries(game.results as Record<string, { total: number }>)) {
+    const sum = Object.values(game.host.graded as Record<string, { p: number }>[]).reduce((n, round) => n + ((round as never)?.[who]?.['p'] ?? 0), 0);
+    assert.equal(result.total, sum);
+  }
+  assert.equal(refused, 0);
+  await teacher.getByRole('button', { name: 'Oyunu kapat ve sil' }).click();
+  await teacher.getByText('Yeni oyun').waitFor();
+  await p1.getByText('Oyun kapandı').waitFor();
+  assert.equal(await peek(`games/${code}`), null, 'everything is deleted');
+  assert.equal(await peek(`hosts/${uid}`), null);
+  assert.deepEqual(errors, []);
+});

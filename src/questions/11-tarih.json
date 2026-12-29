@@ -1,0 +1,324 @@
+{
+ "grade": "11",
+ "subject": "Tarih",
+ "themes": [
+  "Değişen Dünyada Osmanlı (1683-1789)",
+  "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+  "Savaşlar Sarmalında Osmanlı (1908-1918)"
+ ],
+ "outcomes": {
+  "TAR.11.1.1": "Osmanlı Devleti’nin 1683-1789 yılları arasındaki siyasi ve askerî mücadelelerini sonuçları açısından değerlendirebilme",
+  "TAR.11.1.2": "Lale Devri’nde Osmanlı devlet ve toplum hayatında meydana gelen değişimi tarihsel bağlamı içerisinde yorumlayabilme",
+  "TAR.11.1.3": "1755 Lizbon ve 1766 İstanbul depremlerini ortaya çıkardığı etkiler bakımından karşılaştırabilme",
+  "TAR.11.1.4": "Sanayi Devrimi’nin meydana getirdiği siyasi, sosyal ve ekonomik değişimi neden ve sonuçlarıyla birlikte yorumlayabilme",
+  "TAR.11.2.1": "Fransız İhtilali’nin devlet ve toplum hayatında meydana getirdiği değişimi neden ve sonuçlarıyla yorumlayabilme",
+  "TAR.11.2.2": "1789-1908 yılları arasında meydana gelen siyasi, askerî ve idari gelişmelerin Osmanlı Devleti’nin yönetim ve toplum yapısına etkilerini sorgulayabilme",
+  "TAR.11.2.3": "1789-1908 yılları arasında Osmanlı Devleti’nde bilim, sanat ve teknoloji alanlarında yapılan uygulamaları yorumlayabilme",
+  "TAR.11.2.4": "Osmanlı Devleti’nin sanayileşmede geri kalmasına neden olan etmenleri ortadan kaldırmaya yönelik alternatif fikirler üretebilme",
+  "TAR.11.3.1": "1908-1918 yılları arasında Osmanlı Devleti’nde meydana gelen siyasi ve askerî gelişmelerin sonuçlarını tarihsel bağlamı içerisinde değerlendirebilme",
+  "TAR.11.3.2": "1908-1918 yılları arasında yaşanan kitlesel göç ve salgınların Osmanlı devlet ve toplum hayatına etkilerine ilişkin bakış açısı geliştirebilme",
+  "TAR.11.3.3": "Osmanlı Devleti’nin insanlık tarihine katkılarına ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+ },
+ "questions": [
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "II. Viyana Kuşatması’nın (1683) başarısız olmasından sonra Osmanlı Devleti, Kutsal İttifak devletleriyle 16 yıl savaştı. Bu savaşların sonunda imzalanan ve Osmanlı’nın ilk kez büyük çapta toprak kaybettiği antlaşma hangisidir?",
+   "options": [
+    "Karlofça Antlaşması (1699)",
+    "Pasarofça Antlaşması (1718)",
+    "Belgrad Antlaşması (1739)",
+    "Küçük Kaynarca Antlaşması (1774)"
+   ],
+   "explanation": "Karlofça Antlaşması ile Macaristan’ın büyük bölümü Avusturya’ya, Mora Venedik’e, Podolya Lehistan’a bırakıldı. Osmanlı ilk kez bu kadar geniş toprak kaybetti."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "Bir öğrenci 1683-1789 arasındaki antlaşmaları inceliyor ve birinin “Müslüman nüfusun çoğunlukta olduğu bir toprağın ilk kez Osmanlı’dan ayrılması” sonucunu doğurduğunu yazıyor. Öğrencinin sözünü ettiği gelişme hangisidir?",
+   "options": [
+    "Küçük Kaynarca Antlaşması ile Kırım Hanlığı’nın bağımsız olması",
+    "Karlofça Antlaşması ile Macaristan’ın Avusturya’ya bırakılması",
+    "Pasarofça Antlaşması ile Mora’nın Osmanlı’da kalması",
+    "Belgrad Antlaşması ile Belgrad’ın Osmanlı’ya geri dönmesi"
+   ],
+   "explanation": "Küçük Kaynarca Antlaşması (1774) ile halkı Müslüman olan Kırım, Osmanlı’dan ayrıldı; kısa süre sonra Rusya tarafından ilhak edildi (1783). Rusya bu antlaşmadan sonra Ortodokslar üzerinde söz hakkı iddia etmeye başladı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale Devri’nde (1718-1730) Paris’e geçici elçi gönderildi ve Avrupa’dan etkilenen köşk, saray ve bahçeler yapıldı. Bu gelişmeler hangi değişimi gösterir?",
+   "options": [
+    "Avrupa ile ilişkilerin kültür ve yaşam tarzına da yansımaya başladığını",
+    "Osmanlı’nın Avrupa ile bütün ilişkilerini kestiğini",
+    "Osmanlı’da ilk anayasanın ilan edildiğini",
+    "Yeniçeri Ocağı’nın kaldırılarak yeni bir ordu kurulduğunu"
+   ],
+   "explanation": "Lale Devri’nde barış ortamında Avrupa yakından tanınmaya çalışıldı; mimari, eğlence hayatı ve matbaa gibi alanlarda yeni uygulamalar başladı. Anayasa 1876’da, Yeniçeri Ocağı’nın kaldırılması 1826’da gerçekleşti."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale Devri’nde İbrahim Müteferrika ve Said Mehmed Efendi tarafından kurulan bir kurum, kitapların çok daha hızlı ve ucuz çoğaltılmasını sağladı. Bu kurum hangisidir?",
+   "options": [
+    "İlk Türk matbaası",
+    "İlk Osmanlı üniversitesi",
+    "İlk Osmanlı gazetesi",
+    "İlk telgraf merkezi"
+   ],
+   "explanation": "İlk Türk matbaası 1727’de kuruldu ve ilk kitap 1729’da basıldı. İlk resmî gazete (Takvim-i Vekayi) 1831’de, telgraf ise 1855’te kullanılmaya başlandı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale Devri, İstanbul’da çıkan ve dönemin yöneticilerinin israf ettiği iddiasıyla başlayan bir ayaklanma ile sona erdi. Bu ayaklanma hangisidir?",
+   "options": [
+    "Patrona Halil İsyanı (1730)",
+    "Kabakçı Mustafa İsyanı (1807)",
+    "Vaka-i Hayriye (1826)",
+    "31 Mart Olayı (1909)"
+   ],
+   "explanation": "Patrona Halil İsyanı ile III. Ahmed tahttan indirildi, Sadrazam Nevşehirli Damat İbrahim Paşa öldürüldü ve Lale Devri sona erdi."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "Bir öğrenci 1755 Lizbon ve 1766 İstanbul depremlerini karşılaştıran bir tablo hazırlıyor. Tablonun “iki depremin ortak sonucu” sütununa hangisini yazması doğrudur?",
+   "options": [
+    "Şehirlerde büyük yıkım oldu ve yeniden yapılanma çalışmaları başladı.",
+    "İki deprem de yalnızca kırsal alanları etkiledi.",
+    "İki depremden sonra şehirler tamamen terk edildi.",
+    "İki deprem de hiçbir can kaybına ve hasara yol açmadı."
+   ],
+   "explanation": "Lizbon depreminden sonra şehir planlı biçimde yeniden kuruldu. İstanbul depreminde ise Fatih Camii gibi pek çok yapı yıkıldı ve yeniden inşa edildi."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "1755 Lizbon depremi Avrupa’da Voltaire gibi düşünürlerin de yazılarına konu oldu. Bu deprem Avrupa’da en çok hangi tartışmayı alevlendirmiştir?",
+   "options": [
+    "Doğal afetlerin nedenleri üzerine bilim ve felsefe tartışmalarını",
+    "Buhar makinesinin fabrikalarda kullanılması tartışmasını",
+    "Amerika kıtasının keşfedilmesi tartışmasını",
+    "Matbaanın Avrupa’da yasaklanması tartışmasını"
+   ],
+   "explanation": "Aydınlanma Çağı’nda gerçekleşen Lizbon depremi, afetlerin doğal nedenlerle açıklanması gerektiği düşüncesini güçlendirdi ve sismolojinin gelişimine katkı sağladı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "Sanayi Devrimi 18. yüzyılın ikinci yarısında İngiltere’de başladı. Bunun nedenlerinden biri hangisidir?",
+   "options": [
+    "Zengin kömür ve demir yatakları ile sömürgelerden gelen sermaye",
+    "Tarımın tamamen bırakılmış ve köylerin boşalmış olması",
+    "Nüfusun çok az ve kırsal alanlara dağınık olması",
+    "Deniz ticaretine ve sömürgelere tamamen kapalı olması"
+   ],
+   "explanation": "İngiltere’de kömür ve demir yatakları, sömürge ticaretinden biriken sermaye, işgücü ve buhar makinesi gibi buluşlar sanayileşmeyi başlattı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "Sanayi Devrimi’nden sonra Avrupa’da fabrikalarda üretilen ucuz mallar Osmanlı pazarlarına girdi. Bunun Osmanlı ekonomisine etkisi hangisidir?",
+   "options": [
+    "El tezgâhlarına dayanan lonca üretimi zor duruma düştü.",
+    "Osmanlı, Avrupa’ya sanayi ürünü satan en büyük ülke oldu.",
+    "Osmanlı’da lonca sistemi güçlenip yaygınlaştı.",
+    "Avrupa, Osmanlı’dan hammadde almayı tamamen bıraktı."
+   ],
+   "explanation": "Makineyle üretilen ucuz mallarla rekabet edemeyen loncalar geriledi. Osmanlı, Avrupa için hem hammadde kaynağı hem de açık pazar hâline geldi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "Fransız İhtilali’nin (1789) yaydığı milliyetçilik fikri, farklı milletlerden oluşan Osmanlı Devleti’ni nasıl etkilemiştir?",
+   "options": [
+    "Farklı milletlerin bağımsızlık isyanlarını hızlandırdı.",
+    "Osmanlı’nın nüfusunu tek bir millete dönüştürdü.",
+    "Osmanlı’nın Avrupa’daki topraklarını genişletti.",
+    "Osmanlı’yı hiçbir şekilde etkilemedi."
+   ],
+   "explanation": "Milliyetçilik akımının etkisiyle önce Sırplar (1804), sonra Rumlar ayaklandı; Yunanistan 1830’da bağımsız oldu. Çok uluslu imparatorluklar bu akımdan en çok etkilenen devletlerdir."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "Fransız İhtilali’nden sonra Avrupa’da yaygınlaşan ve siyasi düşünceyi değiştiren kavramlar hangisidir?",
+   "options": [
+    "Eşitlik, özgürlük, insan hakları ve millî egemenlik",
+    "Mutlak monarşi, derebeylik ve kilisenin üstünlüğü",
+    "Kast sistemi ve soyluluğa dayalı vergi ayrıcalıkları",
+    "Lonca ayrıcalıkları ve krala sınırsız bağlılık"
+   ],
+   "explanation": "İhtilal, krallığın mutlak gücüne ve soyluların ayrıcalıklarına karşı çıktı; eşitlik, özgürlük ve egemenliğin millete ait olduğu fikirleri yayıldı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "1839’da ilan edilen bir belgeyle padişah, herkesin can, mal ve namus güvenliğini sağlayacağını ve kanunların herkese eşit uygulanacağını ilan etti. Bu belge hangisidir?",
+   "options": [
+    "Tanzimat Fermanı",
+    "Kanun-i Esasi",
+    "Islahat Fermanı",
+    "Sened-i İttifak"
+   ],
+   "explanation": "Tanzimat Fermanı (1839) ile padişah ilk kez kendi yetkilerini sınırlayan güvenceler verdi. Kanun-i Esasi 1876’da ilk anayasa olarak ilan edildi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "Osmanlı’da ilk anayasanın ilan edildiği ve halkın seçtiği temsilcilerden oluşan bir meclisin ilk kez açıldığı dönem hangisidir?",
+   "options": [
+    "I. Meşrutiyet (1876)",
+    "Lale Devri (1718-1730)",
+    "Tanzimat Fermanı (1839)",
+    "Islahat Fermanı (1856)"
+   ],
+   "explanation": "I. Meşrutiyet ile Kanun-i Esasi ilan edildi ve 1877’de Meclis-i Mebusan açıldı. Böylece halk ilk kez yönetime katılmaya başladı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "II. Mahmud döneminde Yeniçeri Ocağı kaldırıldı (1826). Bu kararın devlet yönetimi açısından en önemli amacı hangisidir?",
+   "options": [
+    "Modern ve merkeze bağlı bir ordunun önünü açmak",
+    "Ordunun asker sayısını sıfıra indirmek",
+    "Avrupa devletleriyle bütün ilişkileri kesmek",
+    "Tımar sistemini yeniden güçlendirmek"
+   ],
+   "explanation": "Yenilikleri engelleyen Yeniçeri Ocağı kaldırılınca Asakir-i Mansure-i Muhammediye adlı yeni ordu kuruldu; merkezî otorite güçlendi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.3",
+   "prompt": "19. yüzyılda Osmanlı Devleti telgraf hatları kurdu ve demiryolları yaptırdı. Bu teknolojik yatırımların temel amacı hangisidir?",
+   "options": [
+    "Haberleşmeyi ve ulaşımı hızlandırıp merkezî yönetimi güçlendirmek",
+    "Taşradaki halkın başkentle bağını tamamen koparmak",
+    "Avrupa ile ticareti tamamen sona erdirmek",
+    "Askerlerin cephelere ulaşmasını yavaşlatmak"
+   ],
+   "explanation": "Telgraf ve demiryolu sayesinde merkezden taşraya emirler hızla ulaştı, asker ve yük taşımacılığı kolaylaştı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.3",
+   "prompt": "“Kaplumbağa Terbiyecisi” tablosunun ressamı olan, Sanayi-i Nefise Mektebi’ni kuran ve arkeoloji müzeciliğine öncülük eden Osmanlı aydını kimdir?",
+   "options": [
+    "Osman Hamdi Bey",
+    "İbrahim Müteferrika",
+    "Hezarfen Ahmed Çelebi",
+    "Mimar Sinan"
+   ],
+   "explanation": "Osman Hamdi Bey 1882’de Sanayi-i Nefise Mektebi’ni kurdu ve İstanbul Arkeoloji Müzesi’nin gelişmesine öncülük etti."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.4",
+   "prompt": "1838 Balta Limanı Ticaret Antlaşması ile yabancı tüccarlara düşük gümrük vergisi uygulandı ve yerli üretici zor duruma düştü. Bu soruna yönelik en uygun öneri hangisi olurdu?",
+   "options": [
+    "Yerli üretimi korumak için gümrük vergilerini artırmak ve fabrikaları desteklemek",
+    "Yabancı malların gümrük vergisini tamamen kaldırarak ithalatı artırmak",
+    "Yerli üreticilerden yabancı tüccarlardan daha yüksek vergi almak",
+    "Bütün fabrikaları kapatıp Avrupa’ya yalnızca hammadde satmak"
+   ],
+   "explanation": "Düşük gümrük vergisi yabancı malları ucuzlattı. Yerli sanayinin gelişmesi için koruyucu gümrük politikası ve yatırım desteği gerekirdi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.4",
+   "prompt": "Bir tarih kulübü, Osmanlı’da nitelikli işçi ve mühendis azlığının sanayileşmeyi yavaşlattığını tartışıyor. Bu soruna yönelik en uygun öneri hangisidir?",
+   "options": [
+    "Teknik okullar açarak usta, işçi ve mühendis yetiştirmek",
+    "Makineleri yalnızca yabancı uzmanlara kullandırmak",
+    "Okulları kapatıp herkesi tarımda çalıştırmak",
+    "Fabrikalarda yalnızca el tezgâhı kullanmak"
+   ],
+   "explanation": "Sanayileşme için bilgi ve beceri sahibi insan gücü gerekir. Mühendishaneler ve sanayi mektepleri bu ihtiyaca yönelik açılan okullardır."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.1",
+   "prompt": "Trablusgarp Savaşı (1911-1912) sonunda Osmanlı Devleti, Kuzey Afrika’daki son toprağını hangi devlete bırakmak zorunda kaldı?",
+   "options": [
+    "İtalya",
+    "Fransa",
+    "İngiltere",
+    "Yunanistan"
+   ],
+   "explanation": "Uşi Antlaşması (1912) ile Trablusgarp ve Bingazi İtalya’ya bırakıldı. Mustafa Kemal de bu savaşta Derne ve Tobruk’ta görev yaptı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.1",
+   "prompt": "Balkan Savaşları (1912-1913) ile ilgili bir sunum hazırlayan öğrenci, savaşların sonuçlarına hangisini yazmalıdır?",
+   "options": [
+    "Osmanlı, Balkanlardaki topraklarının çoğunu kaybetti; Edirne geri alındı.",
+    "Osmanlı, Balkanlardaki topraklarını Tuna’ya kadar genişletti.",
+    "Osmanlı, Kırım’ı yeniden topraklarına kattı.",
+    "Balkan devletleri Osmanlı’ya yeniden bağlandı."
+   ],
+   "explanation": "I. Balkan Savaşı’nda büyük toprak kayıpları yaşandı. II. Balkan Savaşı’nda Balkan devletleri birbiriyle savaşınca Osmanlı, Edirne’yi geri aldı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.1",
+   "prompt": "I. Dünya Savaşı’nda Çanakkale Cephesi’nde kazanılan zafer, savaşın gidişatını da etkiledi. Bu zaferin sonuçlarından biri hangisidir?",
+   "options": [
+    "İtilaf Devletlerinin Boğazlardan Rusya’ya yardım ulaştırması engellendi.",
+    "Osmanlı Devleti savaşı kazanan taraf olarak bitirdi.",
+    "Rusya savaşın sonuna kadar daha da güçlenerek savaştı.",
+    "Osmanlı, savaşın sonunda Mondros Ateşkesi’ni imzalamadı."
+   ],
+   "explanation": "Boğazlar geçilemeyince Rusya’ya yardım gönderilemedi; bu durum Rusya’nın savaştan çekilmesini kolaylaştırdı. Osmanlı ise savaştan yenik ayrıldı ve 1918’de Mondros Ateşkesi’ni imzaladı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.2",
+   "prompt": "Balkan Savaşları sırasında yüz binlerce kişi Balkanlardan Anadolu’ya göç etti. Bu göçün Osmanlı Devleti’nde ortaya çıkardığı sorunlardan biri hangisidir?",
+   "options": [
+    "Göçmenlerin barınma, beslenme ve sağlık ihtiyaçlarının karşılanması",
+    "Anadolu’daki şehirlerin nüfusunun birden yarıya inmesi",
+    "Göçmenlerin tamamının kısa sürede Avrupa’ya geri dönmesi",
+    "Şehirlerde boş kalan konut ve dükkân sayısının artması"
+   ],
+   "explanation": "Göçmenler için iskân (yerleştirme) çalışmaları yapıldı. Kalabalık ve zor koşullar salgın hastalıkların yayılmasını da kolaylaştırdı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.2",
+   "prompt": "I. Dünya Savaşı yıllarında cephelerde ve şehirlerde tifüs ve kolera gibi salgınlar yayıldı. Bu salgınların yayılmasını kolaylaştıran etken hangisidir?",
+   "options": [
+    "Kalabalık ortamlar, temiz su eksikliği ve beslenme yetersizliği",
+    "Şehirlerdeki nüfusun çok azalmış ve dağılmış olması",
+    "Hastane ve doktor sayısının ihtiyaçtan fazla olması",
+    "Askerlerin cephelerde hiç bir araya gelmemesi"
+   ],
+   "explanation": "Savaş koşullarında temizlik, beslenme ve sağlık hizmetleri yetersiz kaldı; salgınlar cephelerde savaştan daha fazla can kaybına yol açabildi."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.3",
+   "prompt": "İngiliz elçisinin eşi Lady Mary Montagu, 1717’de İstanbul’da gördüğü bir sağlık uygulamasını İngiltere’ye tanıttı. Osmanlı’nın tıp alanındaki bu katkısı hangisidir?",
+   "options": [
+    "Çiçek hastalığına karşı aşılama (variolasyon)",
+    "Kan grubunu belirleyerek kan nakli yapma",
+    "Genel anestezi ile ağrısız ameliyat yapma",
+    "Antibiyotikle enfeksiyonları tedavi etme"
+   ],
+   "explanation": "Osmanlı’da çiçek hastalığına karşı hafif hastalık geçirtilerek bağışıklık kazandırma yöntemi uygulanıyordu. Montagu’nun tanıtımı, Avrupa’da aşı çalışmalarına katkı sağladı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.3",
+   "prompt": "Bir öğrenci “Osmanlı’nın insanlığa katkıları” konulu bir afiş hazırlıyor. Afişe hangi örneği eklemesi en uygundur?",
+   "options": [
+    "Vakıflarla kurulup herkese açık hizmet veren imaret, darüşşifa ve çeşmeler",
+    "Yalnızca saray halkının kullanabildiği özel bahçeler",
+    "Sadece askerî amaçla yapılan gözetleme kuleleri",
+    "Yabancıların girmesinin yasak olduğu çarşılar"
+   ],
+   "explanation": "Vakıflar aracılığıyla yoksullara yemek veren imaretler, hastaları ücretsiz tedavi eden darüşşifalar ve çeşmeler toplumun her kesimine hizmet etti."
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+import { onAuthStateChanged, signOut, type User } from 'firebase/auth';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { auth, signInTeacher } from './firebase.ts';
+import { pickQuestions, showCode, targetOf, type Pool } from './game-model.ts';
+import { HostGame, type HostView } from './host-game.ts';
+import { addPlayed, GRADES, loadPool, POOLS, readPlayed } from './question-pools.ts';
+import { Brand, Message, Offline, TimeBar, useAwake, useTimeLeft, useValue } from './shared.tsx';
+
+export function Teacher() {
+  const [user, setUser] = useState<User | null | undefined>(undefined);
+  const [error, setError] = useState('');
+  useEffect(() => onAuthStateChanged(auth, (now) => setUser(now && !now.isAnonymous ? now : null)), []);
+  if (user === undefined) return <Message title="Bağlanıyor…" />;
+  if (user === null)
+    return (
+      <Message title="Öğretmen girişi">
+        <p className="lead">Oyun açmak için Google hesabınla gir. Öğrenciler hesap açmaz.</p>
+        {error && <p className="error">{error}</p>}
+        <button className="btn" onClick={() => signInTeacher().then(() => setError(''), () => setError('Giriş yapılamadı. Yeniden dene.'))}>
+          Google ile gir
+        </button>
+        <a className="quiet" href="#/">
+          Öğrenci ekranı
+        </a>
+      </Message>
+    );
+  return <Allowed key={user.uid} user={user} />;
+}
+
+function Allowed({ user }: { user: User }) {
+  const allowed = useValue<boolean>(`teachers/${user.uid}`);
+  if (allowed === undefined) return <Message title="Bağlanıyor…" />;
+  if (allowed !== true)
+    return (
+      <Message title="Hesabın henüz öğretmen listesinde değil">
+        <p className="lead">Listeye eklenecek kod:</p>
+        <p className="card uid">{user.uid}</p>
+        <button className="btn light" onClick={() => void signOut(auth)}>
+          Çıkış yap
+        </button>
+      </Message>
+    );
+  return <Desk uid={user.uid} />;
+}
+
+type Preset = { poolId: string; targets: string[] };
+
+function Desk({ uid }: { uid: string }) {
+  const [view, setView] = useState<HostView | null | undefined>(undefined);
+  const [preset, setPreset] = useState<Preset | null>(null);
+  const [error, setError] = useState('');
+  const game = useRef<HostGame | null>(null);
+  useEffect(() => {
+    let gone = false;
+    HostGame.resume(uid, setView).then(
+      (found) => {
+        if (gone) return found?.stop();
+        game.current = found;
+        if (!found) setView(null);
+      },
+      () => !gone && setView(null),
+    );
+    return () => {
+      gone = true;
+      game.current?.stop();
+    };
+  }, [uid]);
+
+  if (view === undefined) return <Message title="Bağlanıyor…" />;
+  if (view && game.current)
+    return (
+      <Running
+        view={view}
+        game={game.current}
+        again={async (targets) => {
+          setPreset({ poolId: view.poolId, targets });
+          await game.current?.finish();
+        }}
+      />
+    );
+  return (
+    <Setup
+      key={preset?.poolId ?? ''}
+      preset={preset}
+      error={error}
+      start={async (poolId, pool, targets, count, seconds) => {
+        setError('');
+        try {
+          const questions = pickQuestions(pool, targets, count, readPlayed());
+          game.current = await HostGame.create(uid, poolId, { title: `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, setView);
+          addPlayed(questions.map((q) => q.prompt));
+        } catch {
+          setError('Oyun açılamadı. İnterneti kontrol edip yeniden dene.');
+        }
+      }}
+    />
+  );
+}
+
+type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number) => Promise<void>;
+
+function Setup({ preset, error, start }: { preset: Preset | null; error: string; start: Start }) {
+  const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
+  const [poolId, setPoolId] = useState(preset?.poolId ?? '');
+  const [pool, setPool] = useState<Pool | null>(null);
+  const [chosen, setChosen] = useState<Set<string>>(new Set(preset?.targets));
+  const [count, setCount] = useState(10);
+  const [seconds, setSeconds] = useState(30);
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    if (!poolId) return setPool(null);
+    let gone = false;
+    setPool(null);
+    setFailed(false);
+    loadPool(poolId).then((got) => !gone && setPool(got), () => !gone && setFailed(true));
+    return () => {
+      gone = true;
+    };
+  }, [poolId]);
+
+  const themes = useMemo(() => {
+    if (!pool) return [];
+    return pool.themes.map((theme) => {
+      const mine = pool.questions.filter((q) => q.theme === theme);
+      const targets = [...new Set(mine.map(targetOf))].sort((a, b) => a.localeCompare(b, 'tr', { numeric: true }));
+      return { theme, targets, size: mine.length };
+    });
+  }, [pool]);
+  const available = pool ? pool.questions.filter((q) => chosen.has(targetOf(q))).length : 0;
+  const toggle = (targets: string[], on: boolean) =>
+    setChosen((old) => {
+      const next = new Set(old);
+      targets.forEach((t) => (on ? next.add(t) : next.delete(t)));
+      return next;
+    });
+  const choosePool = (id: string) => {
+    setPoolId(id);
+    setChosen(new Set());
+  };
+
+  return (
+    <main className="page">
+      <Brand right="Öğretmen" />
+      <h1>Yeni oyun</h1>
+      <Picks label="Sınıf" values={GRADES} value={grade} show={(g) => `${g}. sınıf`} choose={(g) => { setGrade(g); choosePool(''); }} />
+      {grade && <Picks label="Ders" values={POOLS.filter((p) => p.grade === grade).map((p) => p.id)} value={poolId} show={(id) => POOLS.find((p) => p.id === id)!.subject} choose={choosePool} />}
+      {failed && <p className="error">Sorular yüklenemedi. İnterneti kontrol edip dersi yeniden seç.</p>}
+      {pool && (
+        <section className="block">
+          <div className="block-head">
+            <h2>{Object.keys(pool.outcomes).length > 0 ? 'Yazılıda çıkacak tema ve öğrenme çıktıları' : 'Yazılıda çıkacak konular'}</h2>
+            <button className="btn light small-btn" onClick={() => toggle(themes.flatMap((t) => t.targets), chosen.size === 0)}>
+              {chosen.size === 0 ? 'Hepsini seç' : 'Seçimi temizle'}
+            </button>
+          </div>
+          {themes.map(({ theme, targets, size }) => {
+            const on = targets.filter((t) => chosen.has(t)).length;
+            const codes = targets.filter((t) => !t.endsWith('|'));
+            return (
+              <div className="card theme" key={theme}>
+                <label className="check">
+                  <input type="checkbox" checked={on === targets.length} ref={(el) => { if (el) el.indeterminate = on > 0 && on < targets.length; }} onChange={() => toggle(targets, on < targets.length)} />
+                  <strong>{theme}</strong>
+                  <span className="small">{size} soru</span>
+                </label>
+                {codes.length > 0 && (
+                  <details>
+                    <summary>Öğrenme çıktıları ({codes.filter((t) => chosen.has(t)).length} / {codes.length} seçili)</summary>
+                    {codes.map((target) => {
+                      const code = target.split('|')[1];
+                      return (
+                        <label className="check" key={target}>
+                          <input type="checkbox" checked={chosen.has(target)} onChange={() => toggle([target], !chosen.has(target))} />
+                          <span>
+                            <strong>{code}</strong> {pool.outcomes[code]}
+                          </span>
+                        </label>
+                      );
+                    })}
+                  </details>
+                )}
+              </div>
+            );
+          })}
+        </section>
+      )}
+      {pool && (
+        <>
+          <Picks label="Soru sayısı" values={[5, 10, 15, 20]} value={count} show={String} choose={setCount} />
+          <Picks label="Soru başına süre" values={[20, 30, 45, 60, 90]} value={seconds} show={(s) => `${s} sn`} choose={setSeconds} />
+          <div className="bottom">
+            {error && <p className="error">{error}</p>}
+            <p className="small">{chosen.size === 0 ? 'Önce en az bir tema seç.' : available < count ? `Seçtiğin yerde ${available} soru var, oyun ${available} soruluk olur.` : `Seçtiğin yerde ${available} soru var. Her çıktıdan sırayla soru gelir.`}</p>
+            <button
+              className="btn"
+              disabled={busy || available === 0}
+              onClick={async () => {
+                setBusy(true);
+                await start(poolId, pool, [...chosen], count, seconds);
+                setBusy(false);
+              }}
+            >
+              Oyunu aç
+            </button>
+          </div>
+        </>
+      )}
+      <Offline />
+      <button className="quiet" onClick={() => void signOut(auth)}>
+        Çıkış yap
+      </button>
+    </main>
+  );
+}
+
+function Picks<T extends string | number>({ label, values, value, show, choose }: { label: string; values: T[]; value: T; show: (v: T) => string; choose: (v: T) => void }) {
+  return (
+    <section className="block" role="group" aria-label={label}>
+      <h2>{label}</h2>
+      <div className="picks">
+        {values.map((v) => (
+          <button key={v} aria-pressed={v === value} onClick={() => choose(v)}>
+            {show(v)}
+          </button>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Running({ view, game, again }: { view: HostView; game: HostGame; again: (targets: string[]) => Promise<void> }) {
+  useAwake();
+  const { state, code, names, answered, hard, targets, outcomes } = view;
+  const [busy, setBusy] = useState(false);
+  const [asking, setAsking] = useState(false);
+  const left = useTimeLeft(state.phase === 'question' ? state.startedAt : undefined, state.durationMs);
+  const players = Object.entries(names);
+  const last = state.index >= state.count - 1;
+  const label = { lobby: 'Zili çal, başlat', question: 'Süreyi bitir', closed: 'Cevaplar sayılıyor…', reveal: last ? 'Kazananları göster' : 'Sıralamayı göster', ranking: 'Sonraki soru', end: '' }[state.phase];
+  const press = async () => {
+    setBusy(true);
+    try {
+      await game.next();
+    } finally {
+      setBusy(false);
+    }
+  };
+  const weak = targets.filter((t) => t.right / t.answered < 0.6);
+
+  return (
+    <main className="page" data-phase={state.phase}>
+      <Brand right={`Kod ${showCode(code)}`} />
+      <Offline />
+      {state.phase === 'lobby' && (
+        <>
+          <h1>{state.title}</h1>
+          <div className="card">
+            <p>
+              Tahtada aç: <strong>{location.href.split('#')[0].replace(/^https?:\/\//, '')}#/tahta</strong>
+            </p>
+            <p>
+              Kod: <strong className="code-big">{showCode(code)}</strong>
+            </p>
+          </div>
+        </>
+      )}
+      {state.question && state.phase !== 'lobby' && state.phase !== 'end' && (
+        <>
+          <p className="small strong">
+            Soru {state.index + 1} / {state.count} · {state.question.label}
+          </p>
+          <h1 className="card prompt">{state.question.prompt}</h1>
+          <p className="answer">
+            Doğru cevap: <strong>{view.correctText}</strong>
+          </p>
+          {state.phase === 'question' && (
+            <>
+              <TimeBar left={left} of={state.durationMs ?? 0} />
+              <p className="lead">
+                {Math.ceil(left / 1000)} saniye · {players.length} kişiden {answered} cevap
+              </p>
+            </>
+          )}
+          {state.explanation && <p>{state.explanation}</p>}
+        </>
+      )}
+      {state.phase === 'end' && (
+        <>
+          <h1>Oyun bitti</h1>
+          <section className="block" data-testid="targets">
+            <h2>{targets.some((t) => t.outcome) ? 'Öğrenme çıktılarına göre sınıf' : 'Konulara göre sınıf'}</h2>
+            {targets.map((t) => (
+              <div className="card row" key={t.target}>
+                <span>
+                  <strong>{t.outcome ?? t.theme}</strong> {t.outcome ? outcomes[t.outcome] || t.theme : ''}
+                </span>
+                <strong className={t.right / t.answered < 0.6 ? 'weak' : 'strong-row'}>
+                  {t.answered} cevaptan {t.right} doğru
+                </strong>
+              </div>
+            ))}
+            {targets.length === 0 && <p>Bu oyunda cevap gelmedi.</p>}
+          </section>
+          {hard.length > 0 && (
+            <section className="block">
+              <h2>En çok yanlış yapılan sorular</h2>
+              {hard.map((h) => (
+                <div className="card" key={h.index}>
+                  <p>{h.prompt}</p>
+                  <p>
+                    Doğrusu: <strong>{h.answer}</strong> · {h.answered} cevaptan {h.right} doğru
+                  </p>
+                </div>
+              ))}
+            </section>
+          )}
+          <p className="small">Oyunu kapatınca bu sonuçlar silinir.</p>
+          {weak.length > 0 && (
+            <button className="btn" onClick={() => void again(weak.map((t) => t.target))}>
+              Zorlanılanlardan yeni oyun hazırla
+            </button>
+          )}
+        </>
+      )}
+      {label && (
+        <div className="bottom">
+          <button className="btn huge" disabled={busy || state.phase === 'closed' || (state.phase === 'lobby' && players.length === 0)} onClick={() => void press()}>
+            {label}
+          </button>
+        </div>
+      )}
+      {state.phase !== 'end' && (
+        <section className="block">
+          <h2>{players.length === 0 ? 'Henüz katılan yok' : `${players.length} kişi oyunda`}</h2>
+          <div className="people">
+            {players.map(([uid, name]) => (
+              <Person key={uid} name={name} remove={() => void game.kick(uid)} />
+            ))}
+          </div>
+        </section>
+      )}
+      {asking || state.phase === 'end' ? (
+        <div className="card">
+          {state.phase !== 'end' && <p>Oyun herkes için kapanır ve puanlar silinir.</p>}
+          <div className="two">
+            <button className="btn light" onClick={() => void game.finish()}>
+              Oyunu kapat ve sil
+            </button>
+            {state.phase !== 'end' && (
+              <button className="btn light" onClick={() => setAsking(false)}>
+                Vazgeç
+              </button>
+            )}
+          </div>
+        </div>
+      ) : (
+        <button className="quiet" onClick={() => setAsking(true)}>
+          Oyunu kapat
+        </button>
+      )}
+    </main>
+  );
+}
+
+function Person({ name, remove }: { name: string; remove: () => void }) {
+  const [sure, setSure] = useState(false);
+  return sure ? (
+    <span className="person">
+      <button className="out" onClick={remove}>
+        {name} çıksın
+      </button>
+      <button onClick={() => setSure(false)}>Vazgeç</button>
+    </span>
+  ) : (
+    <span className="person">
+      <button aria-label={`${name}, oyundan çıkar`} onClick={() => setSure(true)}>
+        {name} <b aria-hidden="true">×</b>
+      </button>
+    </span>
+  );
+}

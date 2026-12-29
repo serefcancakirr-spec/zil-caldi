@@ -1,0 +1,257 @@
+{
+ "grade": "10",
+ "subject": "Felsefe",
+ "themes": [
+  "Felsefenin Doğası",
+  "Felsefe, Mantık ve Argümantasyon",
+  "Varlık Felsefesi",
+  "Bilgi Felsefesi",
+  "Ahlak Felsefesi",
+  "Estetik ve Sanat Felsefesi",
+  "Siyaset Felsefesi",
+  "Din Felsefesi",
+  "Bilim Felsefesi"
+ ],
+ "outcomes": {
+  "FEL.10.1.1": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
+  "FEL.10.2.1": "Düşünme ve dil ilişkisini yapılandırabilme",
+  "FEL.10.2.2": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
+  "FEL.10.3.1": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+  "FEL.10.4.1": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+  "FEL.10.5.1": "Ahlak felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+  "FEL.10.6.1": "Estetik ve sanat felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+  "FEL.10.7.1": "Siyaset felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+  "FEL.10.8.1": "Din felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+  "FEL.10.9.1": "Bilim felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+ },
+ "questions": [
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "Bir öğrenci “felsefe” kelimesinin kökenini araştırıyor ve Yunanca “philo” ile “sophia” sözcüklerinden oluştuğunu öğreniyor. Bu kelimenin anlamı aşağıdakilerden hangisidir?",
+   "options": [
+    "Bilgelik sevgisi",
+    "Doğa bilgisi",
+    "Doğru düşünme sanatı",
+    "Tanrı bilgisi"
+   ],
+   "explanation": "“Philo” sevgi, “sophia” bilgelik demektir; felsefe “bilgelik sevgisi” anlamına gelir. Doğru düşünmenin kurallarını inceleyen alan mantıktır."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "Thales, evrenin ana maddesini açıklarken mitlere ve tanrılara başvurmadı; gözlemlerine dayanarak “Her şeyin ana maddesi sudur.” dedi. Thales’in bu tutumu felsefenin doğuşu açısından neden önemlidir?",
+   "options": [
+    "Evreni akıl yoluyla açıklama çabasının başlangıcını gösterdiği için",
+    "Suyun ana madde olduğu deneylerle kesin olarak kanıtlandığı için",
+    "Felsefenin dinî inançları tamamen ortadan kaldırdığını gösterdiği için",
+    "Bütün filozofların ana madde konusunda uzlaştığını gösterdiği için"
+   ],
+   "explanation": "Thales’in cevabı bugün doğru kabul edilmez; önemli olan, evreni mitlerle değil akılla açıklamaya çalışmasıdır. Sonraki filozoflar ana madde için farklı cevaplar verdi."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "Bir felsefe öğretmeni, “Kavramlarımız olmadan düşüncelerimizi açıkça ifade edemeyiz; dil de düşüncemizi düzenler ve başkalarına aktarır.” diyor. Öğretmenin vurguladığı düşünce aşağıdakilerden hangisidir?",
+   "options": [
+    "Düşünme ile dil birbirini etkileyen ve birbirine bağlı süreçlerdir.",
+    "Dil yalnızca düşünceler tamamlandıktan sonra kullanılan bir süstür.",
+    "Düşünme dilden tamamen bağımsız ve kendi başına gerçekleşir.",
+    "Kavramlar yalnızca bilim insanlarının kullandığı terimlerdir."
+   ],
+   "explanation": "Metin, kavramların düşünmeyi mümkün kıldığını ve dilin düşünceyi düzenleyip aktardığını söylüyor; yani düşünme ve dil iç içedir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "Gündelik dilde “ağır” kelimesi hem “ağır bir çanta” hem de “ağır bir söz” için kullanılır. Felsefede ise kavramların anlamı açık ve tek anlamlı olacak biçimde tanımlanmaya çalışılır. Bunun temel amacı aşağıdakilerden hangisidir?",
+   "options": [
+    "Anlam karışıklığını önleyerek düşünceyi açık ve tutarlı hâle getirmek",
+    "Felsefi metinleri herkesin anlayamayacağı kadar zorlaştırmak",
+    "Gündelik dildeki bütün kelimeleri kullanımdan kaldırmak",
+    "Kavramların duygusal etkisini artırmak"
+   ],
+   "explanation": "Bir kavram farklı anlamlarda kullanılırsa tartışmada karışıklık çıkar. Felsefe kavramları açıkça tanımlayarak tutarlı düşünmeyi amaçlar."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "“Bütün insanlar ölümlüdür. Sokrates bir insandır. O hâlde Sokrates ölümlüdür.” Bu akıl yürütmenin türü aşağıdakilerden hangisidir?",
+   "options": [
+    "Tümdengelim",
+    "Tümevarım",
+    "Analoji",
+    "Sezgi"
+   ],
+   "explanation": "Genel bir önermeden (bütün insanlar ölümlüdür) tek bir duruma (Sokrates) ulaşıldığı için bu bir tümdengelimdir. Tümevarımda tek tek gözlemlerden genel bir sonuca gidilir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "Bir öğrenci, gözlemlediği on kuğunun beyaz olduğunu görüp “Bütün kuğular beyazdır.” sonucuna varıyor. Daha sonra Avustralya’da siyah kuğuların yaşadığını öğreniyor. Bu durum, kullanılan akıl yürütme türüyle ilgili neyi gösterir?",
+   "options": [
+    "Tümevarımla ulaşılan genel sonuçlar kesin değil, olasılıklıdır.",
+    "Tümdengelimle ulaşılan sonuçlar her zaman yanlıştır.",
+    "Gözlem, bilgi edinmede hiçbir işe yaramaz.",
+    "Analojiyle ulaşılan sonuçlar her zaman kesindir."
+   ],
+   "explanation": "Sınırlı sayıda gözlemden genel bir sonuca ulaşmak tümevarımdır. Yeni bir gözlem sonucu çürütebildiği için tümevarımın sonuçları olasılıklıdır."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "Bir tartışmada Ali, Ayşe’nin geri dönüşüm önerisine şöyle karşılık veriyor: “Sen daha geçen hafta plastik bardak kullanmıştın, senin önerin dinlenmez.” Ali’nin yaptığı akıl yürütme hatası aşağıdakilerden hangisidir?",
+   "options": [
+    "Öneriyi değil, öneriyi yapan kişiyi hedef almak",
+    "Bir uzmanın sözünü kanıt olarak göstermek",
+    "Az sayıda örnekten genel bir sonuca varmak",
+    "Sonucu öncüllerde baştan kabul etmek"
+   ],
+   "explanation": "Ali, önerinin gerekçelerini tartışmak yerine Ayşe’nin kişisel davranışına saldırıyor. Bu, “kişiye saldırı” (ad hominem) safsatasıdır."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "Bir filozof “Gerçekten var olan nedir? Varlık değişir mi, yoksa hep aynı mı kalır?” sorularını soruyor. Bu sorular felsefenin hangi alanına aittir?",
+   "options": [
+    "Varlık felsefesi (ontoloji)",
+    "Ahlak felsefesi",
+    "Estetik",
+    "Siyaset felsefesi"
+   ],
+   "explanation": "Varlığın var olup olmadığı, ne olduğu ve değişip değişmediği varlık felsefesinin (ontolojinin) sorularıdır."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "Herakleitos “Aynı nehirde iki kez yıkanılmaz.” derken, Parmenides değişimin duyuların bir yanılsaması olduğunu ve gerçek varlığın değişmediğini savunur. İki filozofun tartıştığı varlık problemi aşağıdakilerden hangisidir?",
+   "options": [
+    "Varlığın değişen mi yoksa değişmeyen mi olduğu",
+    "Doğru bilginin kaynağının ne olduğu",
+    "İyi eylemin ölçütünün ne olduğu",
+    "Devletin nasıl yönetilmesi gerektiği"
+   ],
+   "explanation": "Herakleitos her şeyin sürekli değiştiğini (oluş), Parmenides ise gerçek varlığın değişmediğini savunur. Tartışma varlığın niteliğiyle ilgilidir."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "Elif, bir sabah uyandığında gece gördüğü rüyanın uyanıkken yaşadıkları kadar canlı olduğunu fark eder. Defterine şunu yazar: “Rüyadayken her şeyi gerçek sanıyordum. O hâlde şu an gördüklerimin de gerçek olduğundan nasıl emin olabilirim?” Elif’in sorusu aşağıdaki felsefi problemlerden hangisiyle doğrudan ilgilidir?",
+   "options": [
+    "Doğru bilgiye ulaşmanın mümkün olup olmadığı",
+    "Ahlaki eylemin ölçütünün ne olduğu",
+    "Güzelin nesnel bir özelliği olup olmadığı",
+    "Devletin kaynağının ne olduğu"
+   ],
+   "explanation": "Elif, duyularıyla elde ettiği bilgilerin güvenilir olup olmadığını sorguluyor. Bu, bilgi felsefesinin “doğru bilgi mümkün müdür?” problemidir. Diğer seçenekler ahlak, estetik ve siyaset felsefesinin konularıdır."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "John Locke’a göre insan zihni doğduğunda “boş bir levha” gibidir; bütün bilgilerimiz deneyim yoluyla bu levhaya yazılır. Locke’un bu görüşü bilginin kaynağı konusunda hangi yaklaşımı temsil eder?",
+   "options": [
+    "Deneycilik (empirizm)",
+    "Akılcılık (rasyonalizm)",
+    "Sezgicilik",
+    "Şüphecilik"
+   ],
+   "explanation": "Bilginin kaynağını deneyim ve duyular olarak gören yaklaşım deneyciliktir. Akılcılar ise doğuştan gelen fikirleri ve aklı bilginin temel kaynağı sayar."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "Kant’a göre bir eylemin ahlaki değeri, sonuçlarına değil, ödev bilinciyle ve iyi niyetle yapılmasına bağlıdır. Buna göre aşağıdaki davranışlardan hangisi Kant’ın ahlak anlayışına en uygundur?",
+   "options": [
+    "Kimse görmese de doğru olduğu için bulduğu cüzdanı sahibine vermek",
+    "Ödül alacağını bildiği için bulduğu cüzdanı teslim etmek",
+    "Ceza almaktan korktuğu için yalan söylememek",
+    "Sonucu herkesi mutlu edecekse yalan söylemek"
+   ],
+   "explanation": "Kant için ahlaki eylem, ödül ya da ceza beklentisiyle değil, “doğru olan budur” bilinciyle yapılan eylemdir. Sonuca göre yalanı haklı çıkarmak da bu anlayışa uymaz."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "Bir belediye, sınırlı bütçesiyle ya bir mahallede küçük bir park ya da şehirdeki daha çok insanın kullanacağı bir hastane otoparkı yapacaktır. Meclis üyelerinden biri “En çok sayıda insana en fazla yararı sağlayan seçenek doğrudur.” diyor. Bu üyenin yaklaşımı aşağıdakilerden hangisidir?",
+   "options": [
+    "Faydacılık",
+    "Ödev ahlakı",
+    "Hazcılık (bireysel haz)",
+    "Bencillik"
+   ],
+   "explanation": "“En çok sayıda insanın en büyük mutluluğu” ilkesi Bentham ve Mill’in savunduğu faydacılığın temel ilkesidir. Ödev ahlakı ise sonuçlara değil niyete bakar."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Bir sergide iki ziyaretçi aynı tablo hakkında tartışıyor. Biri “Bu tablo herkes için güzeldir, çünkü uyumu ve oranları kusursuz.” derken diğeri “Güzellik bakanın gözündedir.” diyor. Tartışılan problem aşağıdakilerden hangisidir?",
+   "options": [
+    "Güzelin nesnel mi yoksa öznel mi olduğu",
+    "Bilginin sınırının ne olduğu",
+    "Varlığın ana maddesinin ne olduğu",
+    "Devletin meşruiyetinin kaynağı"
+   ],
+   "explanation": "Biri güzelliği nesnenin kendi özelliği (nesnel), diğeri bakan kişiye bağlı (öznel) görüyor. Bu, estetiğin temel problemlerinden biridir."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Aristoteles’e göre sanatçı, doğada ve insan hayatında gördüklerini kendi yorumuyla yeniden canlandırır; tragedya da insan eylemlerinin bir canlandırmasıdır. Aristoteles’in sanat anlayışı hangi kavramla açıklanır?",
+   "options": [
+    "Taklit (mimesis)",
+    "Oyun",
+    "Sezgi ve ifade",
+    "Toplumsal fayda"
+   ],
+   "explanation": "Platon ve Aristoteles sanatı doğanın ve hayatın taklidi (mimesis) olarak görür. Aristoteles bu taklidi değerli bir yeniden yaratma olarak yorumlar."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "Thomas Hobbes’a göre devletten önceki doğa durumunda “insan insanın kurdudur”; herkesin herkesle savaşını sona erdirmek için insanlar haklarını güçlü bir yöneticiye devreder. Hobbes’un bu görüşünden hangi sonuç çıkarılabilir?",
+   "options": [
+    "Devletin temel görevi güvenliği ve düzeni sağlamaktır.",
+    "İnsanlar doğuştan iyi olduğu için devlete gerek yoktur.",
+    "Yöneticiyi halk her zaman kolayca değiştirebilmelidir.",
+    "Devleti en bilge filozoflar yönetmelidir."
+   ],
+   "explanation": "Hobbes, doğa durumundaki güvensizliği sona erdirmek için güçlü bir devleti savunur; devletin varlık nedeni güvenliktir. Filozof kral görüşü Platon’a aittir."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "Bir öğrenci siyaset felsefesi ödevinde “Bir yönetimin gücü, ancak halk tarafından kabul görüyor ve hukuka dayanıyorsa haklı sayılır.” diye yazıyor. Öğrencinin üzerinde durduğu kavram aşağıdakilerden hangisidir?",
+   "options": [
+    "Meşruiyet",
+    "Ütopya",
+    "Hazcılık",
+    "Tümevarım"
+   ],
+   "explanation": "Bir iktidarın haklı ve kabul edilebilir olmasına meşruiyet denir. Öğrenci gücün kaynağının halkın onayı ve hukuk olması gerektiğini vurguluyor."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "prompt": "Bir felsefe metninde şu görüş anlatılıyor: “Tanrı evreni yaratmış ve ona yasalar koymuştur; ancak yarattıktan sonra evrene müdahale etmez, peygamber göndermez.” Bu görüş aşağıdakilerden hangisidir?",
+   "options": [
+    "Deizm",
+    "Teizm",
+    "Ateizm",
+    "Agnostisizm"
+   ],
+   "explanation": "Tanrı’nın varlığını kabul eden ama evrene müdahale etmediğini ve vahiy göndermediğini savunan görüş deizmdir. Teizm, Tanrı’nın evrenle ilgilendiğini ve vahiy gönderdiğini kabul eder."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "prompt": "Karl Popper’a göre bir önermenin bilimsel sayılabilmesi için onu yanlışlayabilecek bir gözlemin ya da deneyin tasarlanabilmesi gerekir. Buna göre aşağıdaki önermelerden hangisi bilimsel bir önermedir?",
+   "options": [
+    "Su deniz seviyesinde 100 °C’de kaynar.",
+    "Bu evde görünmez ve ölçülemez bir varlık yaşar.",
+    "Gelecek her zaman bugünden daha güzel olacaktır.",
+    "Bu şiir yazılmış en güzel şiirdir."
+   ],
+   "explanation": "Suyun kaynama noktası deneyle sınanabilir, yani yanlışlanabilir. Görünmez ve ölçülemez bir varlık ya da bir değer yargısı deneyle sınanamaz."
+  }
+ ]
+}

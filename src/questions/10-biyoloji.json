@@ -1,0 +1,343 @@
+{
+ "grade": "10",
+ "subject": "Biyoloji",
+ "themes": [
+  "Enerji",
+  "Ekoloji"
+ ],
+ "outcomes": {
+  "BİY.10.1.1": "Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulayabilme",
+  "BİY.10.1.2": "Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+  "BİY.10.1.3": "Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapabilme",
+  "BİY.10.1.4": "Kemosentez hakkında bilgi toplayabilme",
+  "BİY.10.1.5": "Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırabilme",
+  "BİY.10.1.6": "İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapabilme",
+  "BİY.10.1.7": "Hücresel solunum reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+  "BİY.10.1.8": "Farklı besin gruplarından enerji eldesi süreçlerini karşılaştırabilme",
+  "BİY.10.1.9": "Fermantasyon ile ilgili deney yapabilme",
+  "BİY.10.1.10": "Besinlerden elde edilen enerjinin canlının metabolik süreçlerine katkısı ile ilgili bilimsel çıkarım yapabilme",
+  "BİY.10.2.1": "Ekosistemin cansız ve canlı bileşenleri arasındaki ilişkileri çözümleyebilme",
+  "BİY.10.2.2": "Komünitelerde ve popülasyonlarda görülen etkileşimleri ve değişimleri sorgulayabilme",
+  "BİY.10.2.3": "Ekosistemdeki enerji akışıyla ilgili tümevarımsal akıl yürütebilme",
+  "BİY.10.2.4": "Madde döngüleri ile ilgili bilimsel model oluşturabilme",
+  "BİY.10.2.5": "Ekolojik sürdürülebilirliğin önemini yorumlayabilme",
+  "BİY.10.2.6": "Çevresinde sürdürülebilirliği kısıtlayan durumlarla ilgili gözleme dayalı tahmin yapabilme",
+  "BİY.10.2.7": "Ekolojik ayak izini küçültebilme yollarını bilimsel olarak sorgulayabilme",
+  "BİY.10.2.8": "Doğal kaynakların ve biyoçeşitliliğin korunması için alınan önlemleri sorgulayabilme",
+  "BİY.10.2.9": "Çevresinde atık yönetimi konusunda yapılan çalışmalarla ilgili bilgi toplayabilme"
+ },
+ "questions": [
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.1",
+   "prompt": "Kaslarımız kasılırken, sinir hücrelerimiz uyarı iletirken hücreler doğrudan bir molekülün enerjisini kullanır; bu molekül enerjisini verince ADP’ye dönüşür. Bu molekül hangisidir?",
+   "options": [
+    "ATP",
+    "DNA",
+    "Glikojen",
+    "Hemoglobin"
+   ],
+   "explanation": "ATP hücrenin enerji taşıyıcısıdır. Bir fosfat grubunu bırakıp ADP’ye dönüşürken açığa çıkan enerji hücresel işlerde kullanılır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.2",
+   "prompt": "Bir öğrenci fotosentezin genel denklemini sınıf panosuna yazacak. Hangi denklem doğrudur?",
+   "options": [
+    "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (ışık ve klorofil ile)",
+    "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O (ışık ve klorofil ile)",
+    "6O₂ + 6H₂O → C₆H₁₂O₆ + 6CO₂ (ışık ve klorofil ile)",
+    "6CO₂ + 6O₂ → C₆H₁₂O₆ + 6H₂O (ışık ve klorofil ile)"
+   ],
+   "explanation": "Fotosentezde karbon dioksit ve su, ışık enerjisi kullanılarak glikoza ve oksijene dönüştürülür. İkinci denklem, hücresel solunumun denklemidir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.2",
+   "prompt": "Bilim insanları, işaretli (izotop) oksijen atomları kullanarak fotosentezde açığa çıkan oksijenin kaynağını araştırmıştır. Fotosentezde atmosfere verilen oksijen hangi maddeden gelir?",
+   "options": [
+    "Sudan (H₂O)",
+    "Karbon dioksitten (CO₂)",
+    "Glikozdan (C₆H₁₂O₆)",
+    "Klorofilden"
+   ],
+   "explanation": "İzotop deneyleri, fotosentezde açığa çıkan O₂’nin suyun parçalanmasından geldiğini göstermiştir. CO₂’deki oksijen glikozun ve suyun yapısına katılır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.3",
+   "prompt": "Bir öğrenci, suda yaşayan bir bitkiyi bir lambaya farklı uzaklıklarda koyup bitkinin bir dakikada çıkardığı gaz kabarcıklarını sayıyor. Bu deneyde bağımsız değişken hangisidir?",
+   "options": [
+    "Işık şiddeti (lambanın uzaklığı)",
+    "Bir dakikadaki kabarcık sayısı",
+    "Bitkinin türü",
+    "Kaptaki suyun miktarı"
+   ],
+   "explanation": "Araştırmacının bilerek değiştirdiği değişken bağımsız değişkendir (lambanın uzaklığı). Ölçülen kabarcık sayısı bağımlı değişkendir; bitki türü ve su miktarı sabit tutulur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.4",
+   "prompt": "Okyanus tabanındaki sıcak su bacalarında güneş ışığı hiç yoktur; buna rağmen burada besin üreten bakteriler yaşar. Bu bakteriler besin üretmek için gereken enerjiyi nereden sağlar?",
+   "options": [
+    "İnorganik maddelerin (ör. hidrojen sülfür) oksitlenmesinden",
+    "Derin sudaki zayıf güneş ışığından",
+    "Başka canlıları yiyerek elde ettikleri besinlerden",
+    "Sıcak suyun hareket enerjisinden"
+   ],
+   "explanation": "Kemosentez yapan canlılar inorganik maddeleri oksitleyerek açığa çıkan kimyasal enerjiyle besin üretir. Bu sayede ışık olmayan ortamlarda da üretici olabilirler."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.5",
+   "prompt": "Bir amip, besin parçacığını hücre zarıyla sarıp içine alıyor ve hücresinin içindeki besin kofulunda sindiriyor. Bu sindirim çeşidi hangisidir?",
+   "options": [
+    "Hücre içi sindirim",
+    "Hücre dışı sindirim",
+    "Fotosentez",
+    "Kemosentez"
+   ],
+   "explanation": "Besinin hücrenin içinde, besin kofulunda lizozom enzimleriyle sindirilmesi hücre içi sindirimdir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.5",
+   "prompt": "İnsanda besinler ağızda, midede ve ince bağırsakta enzimlerle küçük moleküllere parçalanır. Bu sindirim hangi gruba girer?",
+   "options": [
+    "Hücre dışı sindirim",
+    "Hücre içi sindirim",
+    "Kemosentez",
+    "Fermantasyon"
+   ],
+   "explanation": "Sindirim kanalının boşluğu hücrelerin dışındadır. Enzimler bu boşluğa salgılandığı için insanda sindirim hücre dışı sindirimdir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.6",
+   "prompt": "İnce bağırsağın iç yüzeyi, villus (tümür) adı verilen milyonlarca parmak şeklindeki çıkıntıyla kaplıdır. Bu yapının sindirim sistemindeki önemi nedir?",
+   "options": [
+    "Emilim yüzeyini artırıp besinlerin kana geçişini hızlandırmak",
+    "Besinleri çiğneyerek mekanik olarak küçük parçalara ayırmak",
+    "Mide asidini üretip proteinleri kimyasal olarak parçalamak",
+    "Safra üreterek yağları küçük damlacıklara ayırmak"
+   ],
+   "explanation": "Villuslar ince bağırsağın yüzey alanını çok büyük ölçüde artırır. Böylece sindirilmiş besinler daha hızlı ve daha çok emilir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.6",
+   "prompt": "Sindirim sonucu ince bağırsakta oluşan glikoz, ayak parmağımızdaki bir kas hücresine nasıl ulaşır?",
+   "options": [
+    "Kana emilir ve dolaşım sistemiyle taşınır.",
+    "Sinirler aracılığıyla elektrik olarak iletilir.",
+    "Kemiklerin içinden geçerek kaslara ulaşır.",
+    "Akciğerlerden havayla birlikte taşınır."
+   ],
+   "explanation": "Sindirilmiş besinler ince bağırsakta kana (yağların bir kısmı lenfe) emilir ve dolaşım sistemi ile vücudun tüm hücrelerine taşınır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.7",
+   "prompt": "Koşan bir sporcunun kas hücrelerinde glikoz, oksijen kullanılarak parçalanıyor ve enerji elde ediliyor. Bu oksijenli solunumun ürünleri hangileridir?",
+   "options": [
+    "Karbon dioksit, su ve ATP",
+    "Oksijen, glikoz ve ATP",
+    "Laktik asit ve oksijen",
+    "Etil alkol ve karbon dioksit"
+   ],
+   "explanation": "Oksijenli solunum: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + enerji (ATP). Laktik asit ve etil alkol fermantasyon ürünleridir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.7",
+   "prompt": "Hücresel solunumun ilk evresi olan glikolizde glikoz iki pirüvik asit molekülüne parçalanır. Glikoliz hücrenin neresinde gerçekleşir?",
+   "options": [
+    "Sitoplazmada",
+    "Mitokondri iç zarında",
+    "Çekirdekte",
+    "Kloroplastta"
+   ],
+   "explanation": "Glikoliz oksijen gerektirmez ve sitoplazmada gerçekleşir. Oksijenli solunumun sonraki evreleri (sitrik asit döngüsü ve elektron taşıma sistemi) mitokondride gerçekleşir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.8",
+   "prompt": "Bir beslenme etiketinde 1 g yağın yaklaşık 9 kcal, 1 g karbonhidratın yaklaşık 4 kcal enerji verdiği yazıyor. Bu bilgiye göre hangisi söylenebilir?",
+   "options": [
+    "Aynı kütlede yağ, karbonhidrattan iki katından fazla enerji verir.",
+    "Aynı kütlede karbonhidrat, yağdan daha fazla enerji verir.",
+    "Yağ ve karbonhidrat aynı kütlede eşit enerji verir.",
+    "Yağlar vücutta hiç enerji kaynağı olarak kullanılmaz."
+   ],
+   "explanation": "Yağlar, aynı kütledeki karbonhidratlardan yaklaşık 2,25 kat fazla enerji verir (9 / 4). Vücut yine de önce karbonhidratları kullanmayı tercih eder."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.9",
+   "prompt": "Ekmek hamuruna maya eklenip ılık bir yerde bekletilince hamur kabarıyor. Bunun nedeni nedir?",
+   "options": [
+    "Mayaların fermantasyonla karbon dioksit gazı üretmesi",
+    "Mayaların fotosentez yaparak oksijen gazı üretmesi",
+    "Unun ısıyla genleşip içinin havayla dolması",
+    "Hamurdaki suyun ısınarak hızla buharlaşması"
+   ],
+   "explanation": "Maya mantarları hamurdaki şekeri oksijensiz ortamda etil alkol fermantasyonuyla parçalar. Açığa çıkan CO₂ gazı hamuru kabartır; alkol pişirme sırasında buharlaşır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.9",
+   "prompt": "Çok yoğun bir egzersizde kas hücrelerine yeterli oksijen ulaşamadığında hücreler bir süre oksijensiz yoldan enerji üretir. Bu sırada insan kas hücrelerinde oluşan madde hangisidir?",
+   "options": [
+    "Laktik asit",
+    "Etil alkol",
+    "Oksijen",
+    "Nişasta"
+   ],
+   "explanation": "Oksijen yetersizken insan kas hücrelerinde laktik asit fermantasyonu gerçekleşir. Etil alkol fermantasyonu maya gibi canlılarda görülür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.10",
+   "prompt": "Bir gece boyunca hiç yemek yememiş birinin vücudu, kan şekerini korumak için önce hangi depodaki besini kullanır?",
+   "options": [
+    "Karaciğer ve kaslardaki glikojeni",
+    "Kemiklerde depolanan kalsiyumu",
+    "Deri altında biriken vitaminleri",
+    "Kanda taşınan hemoglobini"
+   ],
+   "explanation": "Kan şekeri düşünce önce karaciğerdeki glikojen glikoza çevrilir. Açlık uzarsa yağlar, çok uzarsa proteinler enerji için kullanılmaya başlanır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.1",
+   "prompt": "Bir öğrenci okulunun yakınındaki gölün ekosistemini inceliyor. Aşağıdakilerden hangisi bu ekosistemin cansız (abiyotik) bileşenidir?",
+   "options": [
+    "Suyun sıcaklığı",
+    "Gölde yaşayan balıklar",
+    "Su yosunları",
+    "Ayrıştırıcı bakteriler"
+   ],
+   "explanation": "Sıcaklık, ışık, su, mineraller ve oksijen gibi faktörler cansız bileşenlerdir. Balıklar, yosunlar ve bakteriler canlı (biyotik) bileşenlerdir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.2",
+   "prompt": "Arılar çiçeklerden nektar toplarken vücutlarına yapışan polenleri başka çiçeklere taşıyarak tozlaşmayı sağlar. Arı ile çiçekli bitki arasındaki bu ilişki hangisidir?",
+   "options": [
+    "Mutualizm",
+    "Parazitlik",
+    "Kommensalizm",
+    "Rekabet"
+   ],
+   "explanation": "İki tarafın da yararlandığı ilişki mutualizmdir: arı besin bulur, bitki tozlaşır. Parazitlikte bir taraf zarar görür, kommensalizmde bir taraf etkilenmez."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.2",
+   "prompt": "Bir orman yangınından sonra yanan alan önce otlarla, birkaç yıl sonra çalılarla, onlarca yıl sonra da yeniden ağaçlarla kaplanıyor. Bu süreç nedir?",
+   "options": [
+    "Süksesyon (ekolojik ardışıklık)",
+    "Mutasyon (kalıtsal değişim)",
+    "Fotosentez (besin üretimi)",
+    "Göç (yer değiştirme)"
+   ],
+   "explanation": "Bir alandaki komünitenin zaman içinde birbirini izleyen aşamalarla değişmesine süksesyon denir. Yangın sonrası görülen bu süreç ikincil süksesyondur."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.3",
+   "prompt": "Bir besin zincirinde her basamaktan bir sonrakine enerjinin yaklaşık %10’u aktarılır. Üreticilerde 10 000 kJ enerji varsa ikincil tüketicilere (üçüncü basamak) yaklaşık ne kadar enerji ulaşır?",
+   "options": [
+    "100 kJ",
+    "1000 kJ",
+    "10 kJ",
+    "3333 kJ"
+   ],
+   "explanation": "Üreticiden birincil tüketiciye 10 000 · 0,1 = 1000 kJ, birincil tüketiciden ikincil tüketiciye 1000 · 0,1 = 100 kJ aktarılır. Enerjinin çoğu her basamakta ısı olarak kaybolur."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.4",
+   "prompt": "Havanın yaklaşık %78’i azottur, fakat bitkiler bu azotu doğrudan kullanamaz. Havadaki azotu bitkilerin kullanabileceği bileşiklere dönüştüren canlılar hangileridir?",
+   "options": [
+    "Azot bağlayan bakteriler",
+    "Yapraklardaki kloroplastlar",
+    "Toprağı kazan solucanlar",
+    "Bitkileri yiyen otçullar"
+   ],
+   "explanation": "Azot bağlayan bakteriler (bazıları baklagillerin, örneğin fasulye ve nohudun köklerindeki nodüllerde yaşar) havadaki N₂’yi amonyak gibi bileşiklere dönüştürür."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.4",
+   "prompt": "Fosil yakıtların (kömür, petrol, doğal gaz) yaygın olarak yakılması karbon döngüsünü nasıl etkiler?",
+   "options": [
+    "Atmosferdeki karbon dioksit miktarını artırır.",
+    "Atmosferdeki karbon dioksit miktarını azaltır.",
+    "Karbon döngüsünü tamamen durdurur.",
+    "Karbonu doğrudan oksijene dönüştürür."
+   ],
+   "explanation": "Milyonlarca yıl önce yerin altında depolanan karbon, yakıtlar yakılınca kısa sürede CO₂ olarak atmosfere geçer. Bu artış küresel ısınmaya katkı yapar."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.5",
+   "prompt": "Bir okulun çevre kulübü “ekolojik sürdürülebilirlik” kavramını tanımlıyor. Hangi tanım en uygundur?",
+   "options": [
+    "Bugünün ihtiyaçlarını gelecek nesilleri tehlikeye atmadan karşılamak",
+    "Doğal kaynakları mümkün olduğunca hızlı ve bol miktarda tüketmek",
+    "Kararları yalnızca bugünkü ekonomik kazanca göre vermek",
+    "Bütün doğal alanları hızla yerleşime ve sanayiye açmak"
+   ],
+   "explanation": "Sürdürülebilirlik, kaynakları kendini yenileyebileceği hızdan daha hızlı tüketmemek ve doğal dengeyi gelecek nesiller için korumaktır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.6",
+   "prompt": "Bir öğrenci, okulunun yakınındaki derede son yıllarda balıkların azaldığını ve suyun yer yer köpüklendiğini fark ediyor. Bu durumun en olası nedeni hangisidir?",
+   "options": [
+    "Dereye arıtılmamış atık su karışması",
+    "Dere çevresine çok sayıda ağaç dikilmesi",
+    "Bölgeye düzenli olarak yağmur yağması",
+    "Balıkların başka bir mevsimde yumurtlaması"
+   ],
+   "explanation": "Arıtılmamış evsel ve endüstriyel atık sular suyu kirletir, sudaki oksijeni azaltır ve canlıların ölümüne yol açar. Köpüklenme deterjan kirliliğinin bir işareti olabilir."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.7",
+   "prompt": "Ekolojik ayak izi, bir kişinin tükettiği kaynakları karşılamak için gereken doğal alanın ölçüsüdür. Aşağıdaki davranışlardan hangisi ekolojik ayak izini küçültür?",
+   "options": [
+    "Kısa mesafede araba yerine yürümek veya toplu taşıma kullanmak",
+    "Her alışverişte yeni bir plastik poşet alıp sonra çöpe atmak",
+    "Odadan çıkarken bütün ışıkları ve cihazları açık bırakmak",
+    "Tamir edilebilecek eşyaları onarmadan hemen çöpe atmak"
+   ],
+   "explanation": "Yürümek ve toplu taşıma kullanmak yakıt tüketimini ve karbon salımını azaltır. Diğer davranışlar kaynak tüketimini ve atığı artırır."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.8",
+   "prompt": "Türkiye’de bazı alanlar millî park, tabiat parkı veya tabiatı koruma alanı olarak ilan edilmiştir. Bu uygulamanın temel amacı nedir?",
+   "options": [
+    "Doğal kaynakları ve biyoçeşitliliği korumak",
+    "Bu alanları sanayi tesislerine açmak",
+    "Bu alanlardaki canlı türlerini azaltmak",
+    "Alanların tamamını tarım arazisine çevirmek"
+   ],
+   "explanation": "Koruma alanları, canlıların yaşam alanlarını ve doğal kaynakları koruyarak biyoçeşitliliğin sürdürülmesine katkı sağlar."
+  },
+  {
+   "theme": "Ekoloji",
+   "outcome": "BİY.10.2.9",
+   "prompt": "Belediyenin atık yönetimi broşüründe “önce azalt” ilkesi vurgulanıyor. Atık yönetiminde öncelik sırası hangisidir?",
+   "options": [
+    "Azaltma → yeniden kullanma → geri dönüşüm → bertaraf",
+    "Bertaraf → geri dönüşüm → yeniden kullanma → azaltma",
+    "Geri dönüşüm → bertaraf → azaltma → yeniden kullanma",
+    "Yeniden kullanma → bertaraf → azaltma → geri dönüşüm"
+   ],
+   "explanation": "En iyi atık hiç oluşmayan atıktır. Önce atık azaltılır, sonra eşyalar yeniden kullanılır, ardından geri dönüştürülür; geriye kalanlar güvenle bertaraf edilir."
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "grade": "11",
+ "subject": "Coğrafya",
+ "themes": [
+  "Coğrafyanın Doğası",
+  "Mekânsal Bilgi Teknolojileri",
+  "Doğal Sistemler ve Süreçler",
+  "Beşerî Sistemler ve Süreçler",
+  "Ekonomik Faaliyetler ve Etkileri",
+  "Afetler ve Sürdürülebilir Çevre",
+  "Bölgeler, Ülkeler ve Küresel Bağlantılar"
+ ],
+ "outcomes": {
+  "COĞ.11.1.1": "Mekânsal sorunların çözümünde coğrafya biliminin katkılarını yapılandırabilme",
+  "COĞ.11.2.1": "Web tabanlı CBS aracılığı ile harita uygulamaları yapabilme",
+  "COĞ.11.3.1": "Yeryüzündeki su kaynaklarını sınıflandırabilme",
+  "COĞ.11.3.2": "Türkiye’deki su kaynaklarının çevresel, ekonomik, politik ve sosyokültürel etkilerini sorgulayabilme",
+  "COĞ.11.4.1": "Türkiye ve dünyadaki yerleşmelerin mekânsal organizasyonunu çözümleyebilme",
+  "COĞ.11.4.2": "Türkiye ve dünyadaki yerleşmelerin etki alanını sorgulayabilme",
+  "COĞ.11.5.1": "Tarımsal faaliyetleri gıda güvencesi açısından sorgulayabilme",
+  "COĞ.11.5.2": "Dünya ve Türkiye’deki tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirebilme",
+  "COĞ.11.5.3": "Dünya ve Türkiye’de bulunan stratejik-kritik madenlerin ülke ekonomileri ve ülkeler arası ilişkilerdeki yerine yönelik çıkarım yapabilme",
+  "COĞ.11.5.4": "Dünya ve Türkiye’deki enerji kaynaklarının kullanımında meydana gelen değişim ve sürekliliği algılayabilme",
+  "COĞ.11.5.5": "Sanayi faaliyetlerinin mekânsal etkilerini sorgulayabilme",
+  "COĞ.11.6.1": "Gezegen sınırının zorlanması sonucu oluşan çevre sorunlarına yönelik içerik oluşturabilme",
+  "COĞ.11.6.2": "Küresel iklim değişikliğinin etkilerini azaltma ve iklim değişikliğine uyum sağlamaya yönelik stratejileri tartışabilme",
+  "COĞ.11.6.3": "Türkiye’de bulunan su kaynaklarının sürdürülebilir kullanımını sorgulayabilme",
+  "COĞ.11.7.1": "Türkiye ile Türkiye’nin kültürel açıdan güçlü ve köklü bağlara sahip olduğu yerler arasındaki etkileşimi sorgulayabilme",
+  "COĞ.11.7.2": "Örnek bir ülkenin tarımsal üretim özelliklerini coğrafi açıdan özetleyebilme",
+  "COĞ.11.7.3": "Örnek ülkelerin sanayileşme süreçlerini coğrafi açıdan karşılaştırabilme",
+  "COĞ.11.7.4": "Örnek bir ülkede yürütülen madencilik faaliyetleriyle ilgili tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+  "COĞ.11.7.5": "Örnek ülkelerin enerji kaynaklarını coğrafi açıdan karşılaştırabilme"
+ },
+ "questions": [
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.11.1.1",
+   "prompt": "Bir ilçede her yıl sel taşkınları yaşanıyor ve evler zarar görüyor. Coğrafya biliminin bu soruna en önemli katkısı hangisidir?",
+   "options": [
+    "Yer şekilleri, yağış ve yerleşme verilerini birlikte inceleyerek riskli alanları belirlemek",
+    "Yalnızca yağış miktarını ölçüp sonuçları başka verilerle karşılaştırmadan saklamak",
+    "Selin nedenlerini araştırmadan dere yatağına yeni evler yapılmasını önermek",
+    "Sorunun coğrafyayla ilgisi olmadığını, yalnızca belediyeyi ilgilendirdiğini söylemek"
+   ],
+   "explanation": "Coğrafya, doğal ve beşerî unsurları birlikte ele alır. Akarsu yatağı, eğim, yağış ve yapılaşma verileri birlikte değerlendirilerek yerleşime uygun olmayan alanlar belirlenebilir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.11.2.1",
+   "prompt": "Web tabanlı bir CBS uygulamasında yollar, akarsular ve okullar ayrı ayrı veri olarak tutuluyor ve harita üzerinde üst üste getirilebiliyor. Bu ayrı veri gruplarına ne ad verilir?",
+   "options": [
+    "Katman",
+    "Lejant",
+    "Ölçek",
+    "Projeksiyon"
+   ],
+   "explanation": "CBS’de her veri türü bir katmanda tutulur; katmanlar açılıp kapatılarak ve üst üste getirilerek analiz yapılır. Lejant, haritadaki işaretlerin açıklamasıdır."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.11.2.1",
+   "prompt": "Bir öğrenci web tabanlı CBS ile okulunun çevresindeki parkları işaretliyor. Okulun en yakın parka olan kuş uçuşu uzaklığını bulmak için hangi işlemi yapmalıdır?",
+   "options": [
+    "Mesafe ölçme aracıyla iki nokta arasını ölçmek",
+    "Haritanın rengini değiştirmek",
+    "Parkların adlarını büyük harfle yazmak",
+    "Haritayı uydu görüntüsünden çizime çevirmek"
+   ],
+   "explanation": "Web tabanlı CBS araçlarında mesafe ve alan ölçme araçları bulunur. Bu araçlar gerçek ölçeğe göre uzaklığı hesaplar."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Yeryüzündeki su kaynaklarını sınıflandıran bir öğrenci, “tatlı su kaynakları” grubuna hangisini yazmalıdır?",
+   "options": [
+    "Yeraltı suları",
+    "Okyanus suları",
+    "Deniz suları",
+    "Tuz Gölü’nün suyu"
+   ],
+   "explanation": "Yeraltı suları, akarsular, buzullar ve tatlı su gölleri tatlı su kaynaklarıdır. Okyanus ve deniz suları tuzludur; Tuz Gölü de çok tuzlu bir göldür."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Yeryüzündeki suyun çok küçük bir bölümü tatlı sudur. Bu tatlı suyun en büyük kısmı nerede bulunur?",
+   "options": [
+    "Buzullarda ve kalıcı kar örtüsünde",
+    "Akarsularda ve derelerde",
+    "Tatlı su göllerinde",
+    "Atmosferdeki su buharında"
+   ],
+   "explanation": "Tatlı suyun büyük bölümü kutuplardaki ve yüksek dağlardaki buzullarda bulunur; ikinci sırada yeraltı suları gelir. Akarsu ve göllerdeki su payı çok küçüktür."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.2",
+   "prompt": "Güneydoğu Anadolu Projesi (GAP) kapsamında Fırat ve Dicle üzerinde barajlar kuruldu. Bu barajların etkilerinden biri hangisidir?",
+   "options": [
+    "Sulama ile tarımsal üretim ve elektrik üretimi arttı.",
+    "Bölgedeki tarım alanları tamamen kurudu.",
+    "Bölgede elektrik üretimi tamamen durdu.",
+    "Akarsular komşu ülkelere hiç ulaşmaz oldu."
+   ],
+   "explanation": "Barajlar sulama ve enerji üretimi sağladı; tarımda ürün çeşidi ve verim arttı. Sınır aşan akarsular olduğu için komşu ülkelerle su kullanımı da önemli bir siyasi konudur."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.1",
+   "prompt": "Bir şehrin merkezinde bankalar ve iş yerleri, çevresinde konut alanları, dış kesiminde ise organize sanayi bölgesi bulunuyor. Bu durum neyi gösterir?",
+   "options": [
+    "Şehrin işlevlere göre mekânsal olarak düzenlendiğini",
+    "Şehirde işlevlere göre hiçbir ayrım yapılmadığını",
+    "Şehrin ekonomisinin yalnızca tarıma dayandığını",
+    "Şehrin nüfusunun her yıl hızla azaldığını"
+   ],
+   "explanation": "Şehirlerde ticaret, konut, sanayi ve rekreasyon gibi işlevler farklı alanlarda toplanır. Bu, yerleşmenin mekânsal organizasyonudur."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.2",
+   "prompt": "Çevre illerden insanlar alışveriş, üniversite eğitimi ve ileri sağlık hizmetleri için düzenli olarak bir büyükşehre gidiyor. Bu durum o büyükşehir için neyi gösterir?",
+   "options": [
+    "Etki alanının geniş olduğunu",
+    "Nüfusunun çok az olduğunu",
+    "Hizmet çeşitliliğinin az olduğunu",
+    "Ulaşım bağlantılarının zayıf olduğunu"
+   ],
+   "explanation": "Bir yerleşmenin sunduğu hizmetler çeşitlendikçe çevresindeki yerleşmeleri etkileme alanı genişler. Büyükşehirlerin etki alanı çevre illeri de kapsayabilir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.1",
+   "prompt": "Bir ovadaki verimli tarım arazileri her yıl biraz daha konut ve sanayi alanlarına dönüşüyor. Bu durum gıda güvencesi açısından nasıl değerlendirilir?",
+   "options": [
+    "Gıda üretimini azaltarak gıda güvencesini tehdit eder.",
+    "Gıda üretimini artırarak gıda güvencesini güçlendirir.",
+    "Gıda güvencesini hiçbir şekilde etkilemez.",
+    "Yalnızca sanayi üretimini azaltır."
+   ],
+   "explanation": "Gıda güvencesi herkesin yeterli, güvenli ve besleyici gıdaya sürekli ulaşabilmesidir. Verimli tarım arazilerinin kaybı üretimi ve bu güvenceyi azaltır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.2",
+   "prompt": "Bir çiftçi tarımını sürdürülebilirlik ölçütlerine göre düzenlemek istiyor. Hangi uygulama bu amaca uygundur?",
+   "options": [
+    "Damla sulama ve ekim nöbeti uygulamak",
+    "Vahşi sulamayla tarlaya çok su vermek",
+    "Her yıl aynı ürünü aşırı gübreyle ekmek",
+    "Hasattan sonra tarladaki anızı yakmak"
+   ],
+   "explanation": "Damla sulama suyu tasarruflu kullanır, ekim nöbeti toprağın verimini korur. Anız yakmak toprağın canlılarını ve organik maddesini yok eder."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "prompt": "Türkiye, dünyadaki bor rezervlerinin büyük kısmına sahiptir. Borun stratejik bir maden olarak görülmesinin nedeni hangisidir?",
+   "options": [
+    "Cam, seramik, enerji ve savunma sanayisinde kullanılması",
+    "Yalnızca süs eşyası ve takı yapımında kullanılması",
+    "Dünyanın her ülkesinde bol miktarda bulunması",
+    "Hiçbir sanayi ve teknoloji dalında kullanılmaması"
+   ],
+   "explanation": "Stratejik madenler, sanayi ve teknoloji için önemli olup her ülkede bulunmayan madenlerdir. Bor, cam ve seramikten enerji ve savunma sanayisine kadar geniş bir alanda kullanılır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "prompt": "Son yıllarda lityum madenine olan talep hızla arttı ve lityum yatağı olan ülkelerle ticaret anlaşmaları önem kazandı. Bu talep artışının temel nedeni hangisidir?",
+   "options": [
+    "Elektrikli araç ve telefon bataryalarında kullanılması",
+    "Bina temellerinde kum yerine kullanılması",
+    "Tarımda gübre olarak kullanılmaya başlanması",
+    "Yalnızca takı yapımında kullanılması"
+   ],
+   "explanation": "Lityum, şarj edilebilir pillerin temel hammaddesidir. Elektrikli araç ve elektronik cihaz üretimi arttıkça lityum ülkeler arası ilişkilerde kritik hâle gelmiştir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.4",
+   "prompt": "Dünyada son yıllarda güneş ve rüzgâr enerjisinin kullanımı hızla artarken kömür, petrol ve doğal gaz hâlâ önemli enerji kaynakları olmaya devam ediyor. Bu durum neyi gösterir?",
+   "options": [
+    "Enerji kullanımında hem değişim hem süreklilik olduğunu",
+    "Fosil yakıtların artık hiç kullanılmadığını",
+    "Yenilenebilir enerjinin hiç kullanılmadığını",
+    "Enerji kullanımının hiç değişmediğini"
+   ],
+   "explanation": "Yenilenebilir enerjinin payı artıyor (değişim), ancak fosil yakıtlar hâlâ büyük pay taşıyor (süreklilik). İkisi aynı anda gözlenebilir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.5",
+   "prompt": "Bir kıyı kentinin yakınında büyük bir organize sanayi bölgesi kuruluyor. Bunun mekânsal etkilerinden biri hangisidir?",
+   "options": [
+    "Kentin göç alması ve konut alanlarının genişlemesi",
+    "Kentin nüfusunun hızla azalması",
+    "Kıyı ve hava kirliliği riskinin tamamen ortadan kalkması",
+    "Kentteki ulaşım ihtiyacının azalması"
+   ],
+   "explanation": "Sanayi iş imkânı yarattığı için göç çeker; konut, ulaşım ve altyapı ihtiyacı artar. Önlem alınmazsa hava ve su kirliliği riski de artar."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.1",
+   "prompt": "“Gezegen sınırları” yaklaşımı, insan faaliyetlerinin Dünya’nın dengesini bozmaması için aşılmaması gereken sınırları tanımlar. Hangisi bu sınırların zorlanmasına örnektir?",
+   "options": [
+    "Ormanların hızla yok edilmesi ve aşırı fosil yakıt kullanımı",
+    "Okullarda geri dönüşüm kutularının yaygınlaştırılması",
+    "Şehirlerde bisiklet yollarının ve parkların artırılması",
+    "Atık suyun arıtıldıktan sonra doğaya verilmesi"
+   ],
+   "explanation": "Orman kaybı, iklim değişikliği, biyolojik çeşitlilik kaybı ve kirlilik gezegen sınırlarını zorlar. Diğer seçenekler bu baskıyı azaltan uygulamalardır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.2",
+   "prompt": "İklim değişikliğiyle mücadelede “azaltma” sera gazı salımını düşürmeyi, “uyum” ise değişimin etkilerine hazırlanmayı ifade eder. Hangisi bir uyum stratejisidir?",
+   "options": [
+    "Kuraklığa dayanıklı tohum çeşitleri kullanmak",
+    "Yenilenebilir enerji kaynaklarına geçmek",
+    "Toplu taşımayı yaygınlaştırmak",
+    "Fosil yakıt tüketimini azaltmak"
+   ],
+   "explanation": "Kuraklığa dayanıklı tohum, iklimin etkilerine uyum sağlamaya yöneliktir. Yenilenebilir enerji, toplu taşıma ve fosil yakıtı azaltmak ise sera gazı salımını azaltma stratejileridir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "prompt": "Bir öğrenci “Türkiye su zengini bir ülkedir.” diyor. Bu yorumun neden yanlış olduğunu en iyi açıklayan ifade hangisidir?",
+   "options": [
+    "Kişi başına kullanılabilir su miktarı düşüktür, Türkiye su stresi yaşar.",
+    "Türkiye’de hiç akarsu, göl ve yeraltı suyu yoktur.",
+    "Türkiye’de yağışların tamamı kara yerine denizlere düşer.",
+    "Türkiye’de su yalnızca sanayide kullanıldığı için azdır."
+   ],
+   "explanation": "Türkiye’de su kaynakları vardır ama nüfusa göre kişi başına düşen kullanılabilir su miktarı düşüktür. Bu yüzden suyu tasarruflu ve sürdürülebilir kullanmak gerekir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "prompt": "Bir ovada tarımsal sulama için çok sayıda kaçak kuyu açılıyor ve yeraltı suyu seviyesi her yıl düşüyor. Su kaynaklarının sürdürülebilir kullanımı için hangisi yapılmalıdır?",
+   "options": [
+    "Kuyuları denetlemek, damla sulamayı yaygınlaştırmak ve atık suyu arıtıp kullanmak",
+    "Daha derin ve daha çok kuyu açarak yeraltından daha fazla su çekmek",
+    "Su tüketimini hiç denetlemeden herkesin isteğine bırakmak",
+    "Yağmur sularını toplamadan hemen kanalizasyona vermek"
+   ],
+   "explanation": "Yeraltı suyu aşırı çekilince seviye düşer, obruklar oluşabilir. Denetim, tasarruflu sulama ve arıtılmış suyun yeniden kullanımı sürdürülebilirlik sağlar."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.1",
+   "prompt": "Türkiye ile Azerbaycan ve Orta Asya’daki Türk cumhuriyetleri arasında öğrenci değişimi, ortak kültür etkinlikleri ve ticaret giderek artıyor. Bu etkileşimi kolaylaştıran temel etken hangisidir?",
+   "options": [
+    "Ortak dil, tarih ve kültür bağları",
+    "Bu ülkelerin aynı iklim kuşağında olmaları",
+    "Bu ülkelerin tamamının denize kıyısı olması",
+    "Bu ülkelerin hiç ticaret yapmaması"
+   ],
+   "explanation": "Köklü kültürel bağlar; eğitim, turizm, ticaret ve diplomasi alanlarında iş birliğini kolaylaştırır. Türk Devletleri Teşkilatı bu iş birliğinin bir örneğidir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.2",
+   "prompt": "Hollanda, yüz ölçümü küçük olmasına rağmen dünyanın önde gelen tarım ürünü ihracatçıları arasındadır. Bunu sağlayan en önemli etken hangisidir?",
+   "options": [
+    "Seracılık, yüksek teknoloji ve verimli tarım yöntemleri",
+    "Ülkenin tamamının yüksek dağlarla kaplı olması",
+    "Çok geniş çöl alanlarına sahip olması",
+    "Tarımda hiç makine kullanılmaması"
+   ],
+   "explanation": "Hollanda’da teknolojik seralar, araştırma ve verimli üretim yöntemleri sayesinde küçük alanlarda yüksek üretim yapılır."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.3",
+   "prompt": "İngiltere ve Güney Kore’nin sanayileşme süreçleri karşılaştırılıyor. Hangisi bu iki ülkenin sanayileşmesini doğru biçimde karşılaştırır?",
+   "options": [
+    "İngiltere 18. yüzyılda kömürle, Güney Kore 20. yüzyılda devlet desteğiyle sanayileşti.",
+    "İki ülke de 21. yüzyılda tarım ürünü satarak sanayileşti.",
+    "İngiltere 20. yüzyılda, Güney Kore 18. yüzyılda sanayileşti.",
+    "İki ülkenin sanayileşmesinde enerji kaynaklarının hiç rolü olmadı."
+   ],
+   "explanation": "İngiltere kömür ve demir kaynaklarıyla Sanayi Devrimi’ni başlattı. Güney Kore 20. yüzyılın ikinci yarısında devlet planlaması, eğitim ve ihracata dayalı sanayiyle hızla sanayileşti."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.4",
+   "prompt": "Bir öğrenci, örnek bir ülkede bir madenin yıllara göre üretim miktarındaki değişimi göstermek istiyor. En uygun grafik türü hangisidir?",
+   "options": [
+    "Çizgi grafik",
+    "Daire grafik",
+    "Haritada nokta yöntemi",
+    "Piramit grafik"
+   ],
+   "explanation": "Zaman içindeki değişimi göstermek için çizgi grafik uygundur. Daire grafik bir bütünün parçalarının payını, nüfus piramidi ise yaş ve cinsiyet yapısını gösterir."
+  },
+  {
+   "theme": "Bölgeler, Ülkeler ve Küresel Bağlantılar",
+   "outcome": "COĞ.11.7.5",
+   "prompt": "Norveç elektriğinin büyük kısmını hidroelektrikten, Suudi Arabistan ise petrol ve doğal gazdan elde eder. Bu farkın coğrafi nedeni hangisidir?",
+   "options": [
+    "Norveç’in yağışlı ve engebeli, Suudi Arabistan’ın petrol yatakları zengin olması",
+    "Norveç’te hiç akarsu ve göl bulunmaması, petrolün ise çok ucuz olması",
+    "Suudi Arabistan’ın çok yağışlı ve akarsuları bol bir iklime sahip olması",
+    "İki ülkenin yer şekillerinin ve enerji kaynaklarının tamamen aynı olması"
+   ],
+   "explanation": "Bol yağış ve eğimli yer şekilleri hidroelektrik potansiyelini artırır. Suudi Arabistan ise kurak ama zengin petrol ve doğal gaz yataklarına sahiptir."
+  }
+ ]
+}

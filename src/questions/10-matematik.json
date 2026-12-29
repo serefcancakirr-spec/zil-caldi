@@ -1,0 +1,338 @@
+{
+ "grade": "10",
+ "subject": "Matematik",
+ "themes": [
+  "Geometrik Şekiller",
+  "İstatistiksel Araştırma Süreci",
+  "Sayılar",
+  "Nicelikler ve Değişimler",
+  "Sayma, Algoritma ve Bilişim",
+  "Analitik İnceleme",
+  "Veriden Olasılığa"
+ ],
+ "outcomes": {
+  "MAT.10.1.1": "Dik üçgende trigonometrik oranlara (sinüs, kosinüs, tanjant, kotanjant) ve trigonometrik özdeşliklere ilişkin çıkarım yapabilme",
+  "MAT.10.1.2": "Üçgenin yardımcı elemanlarının özellikleri ile ilgili çıkarım yapabilme",
+  "MAT.10.1.3": "Üçgenin bir kenarı ve o kenara ait yüksekliğinin değişimine bağlı olarak alanının değişimine ilişkin çıkarım yapabilme",
+  "MAT.10.1.4": "Sinüs ve kosinüs teoremlerini doğrulayabilme veya ispatlayabilme",
+  "MAT.10.2.1": "İki kategorik değişkenli veri ile çalışabilme ve iki kategorik değişken arasındaki ilişkililiğe dayalı karar verebilme",
+  "MAT.10.2.2": "Başkaları tarafından oluşturulan iki kategorik değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme",
+  "MAT.10.3.1": "Bir doğal sayı ile asal çarpanları ve bölenleri arasındaki ilişkilere dair çıkarım yapabilme",
+  "MAT.10.3.2": "Birden çok doğal sayının ortak bölenleriyle bunların en büyüğü ve ortak katlarıyla bunların en küçüğü arasındaki ilişkilere dair muhakeme yapabilme",
+  "MAT.10.3.3": "Bir doğal sayının belirli doğal sayılara bölümünden kalanlarına dair muhakeme yapabilme",
+  "MAT.10.4.1": "Gerçek sayılarda fonksiyon olma şartları ile gerçek sayılarda tanımlı fonksiyonların nitel özelliklerini matematiksel temsillerle değerlendirebilme",
+  "MAT.10.4.2": "Gerçek sayılarda f(x) = x² şeklinde tanımlı karesel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karesel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+  "MAT.10.4.3": "Gerçek sayılarda f(x) = √x (x ≥ 0) şeklinde tanımlı karekök referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karekök fonksiyonlarının nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+  "MAT.10.4.4": "Gerçek sayılarda f(x) = 1/x (x ≠ 0) şeklinde tanımlı rasyonel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) rasyonel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+  "MAT.10.4.5": "Doğrusal, karesel, karekök ve rasyonel referans fonksiyonlar ile bu fonksiyonlardan türetilebilen fonksiyonların ters fonksiyonlarına dair çıkarım yapabilme",
+  "MAT.10.4.6": "Doğrusal, karesel, karekök, rasyonel referans fonksiyonlar ve bunlardan türetilen fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problemleri çözebilme",
+  "MAT.10.5.1": "Sayma stratejileri kullanarak problem çözebilme",
+  "MAT.10.5.2": "Cebirsel ve fonksiyonel işlemleri algoritmik bir dille yapılandırabilme",
+  "MAT.10.6.1": "Dik koordinat sisteminde iki nokta arasındaki uzaklık ve bir doğru parçasını belli oranda bölen noktanın koordinatlarıyla ilgili çıkarım yapabilme",
+  "MAT.10.6.2": "Dik koordinat sistemini doğrunun özelliklerini incelemek ve doğru ile ilgili problemleri çözebilmek için uygun bir temsil aracı olarak kullanabilme",
+  "MAT.10.7.1": "Koşullu olasılık ile çıkarım yapabilme",
+  "MAT.10.7.2": "Bir olayın gerçekleşmesinin diğer bir olayın meydana gelmesine bağlı olduğu durumların olasılığını mevcut bilgiye/veriye dayalı tahmin edebilme"
+ },
+ "questions": [
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.1",
+   "prompt": "Bir okulun girişindeki tekerlekli sandalye rampasının uzunluğu 10 m, rampanın ulaştığı yükseklik 6 m’dir. Rampanın yerle yaptığı açı α ise sin α kaçtır?",
+   "options": [
+    "3/5",
+    "4/5",
+    "3/4",
+    "4/3"
+   ],
+   "explanation": "Dik üçgende sinüs = karşı dik kenar / hipotenüs = 6 / 10 = 3/5. Yatay kenar 8 m olduğu için 4/5 kosinüs, 3/4 tanjant değeridir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.1",
+   "prompt": "Bir öğrenci hesap makinesinde sin 35° ≈ 0,57 ve cos 35° ≈ 0,82 değerlerini buluyor. Bu değerlere göre sin²35° + cos²35° ifadesinin değeri yaklaşık kaçtır?",
+   "options": [
+    "1",
+    "1,39",
+    "0,25",
+    "0,47"
+   ],
+   "explanation": "Her açı için sin²x + cos²x = 1 özdeşliği geçerlidir: 0,57² + 0,82² ≈ 0,32 + 0,67 ≈ 1. 1,39, değerlerin karelerini almadan toplanmasıyla bulunan hatalı sonuçtur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.2",
+   "prompt": "Üçgen biçimli bir levha, kenarortaylarının kesiştiği noktadan (ağırlık merkezi) tek parmakla dengede tutulabiliyor. Levhanın bir kenarortayı 9 cm ise ağırlık merkezinin bu kenarortayın köşesine uzaklığı kaç cm’dir?",
+   "options": [
+    "6 cm",
+    "3 cm",
+    "4,5 cm",
+    "9 cm"
+   ],
+   "explanation": "Ağırlık merkezi her kenarortayı köşeden itibaren 2 : 1 oranında böler. 9 cm’nin 2/3’ü 6 cm’dir; kenara olan uzaklık 3 cm’dir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.3",
+   "prompt": "Üçgen şeklindeki bir yelkenin tabanı aynı kalırken yüksekliği 3 katına çıkarılıyor. Yelkenin alanı nasıl değişir?",
+   "options": [
+    "3 katına çıkar",
+    "9 katına çıkar",
+    "6 katına çıkar",
+    "Değişmez"
+   ],
+   "explanation": "Üçgenin alanı = taban · yükseklik / 2. Taban sabitken yükseklik 3 katına çıkarsa alan da 3 katına çıkar. 9 kat, iki boyutun birden 3 katına çıktığı benzerlik durumudur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.4",
+   "prompt": "İki yol bir kavşaktan aralarında 60° açı olacak şekilde ayrılıyor. Ali birinci yolda 3 km, Ayşe ikinci yolda 5 km ilerliyor. İkisi arasındaki kuş uçuşu uzaklık kaç km’dir?",
+   "options": [
+    "√19 km",
+    "8 km",
+    "√34 km",
+    "7 km"
+   ],
+   "explanation": "Kosinüs teoremi: d² = 3² + 5² − 2 · 3 · 5 · cos 60° = 9 + 25 − 15 = 19, d = √19 km. 7 km, açının 120° alınmasıyla; 8 km ise kenarları doğrudan toplamakla bulunur."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.10.2.1",
+   "prompt": "Bir okulda 200 öğrenciye anket yapılıyor. Düzenli spor yapan 80 öğrencinin 60’ı, spor yapmayan 120 öğrencinin 60’ı her gün kahvaltı ediyor. Bu verilere göre hangi sonuç doğrudur?",
+   "options": [
+    "Spor yapanlarda her gün kahvaltı etme oranı daha yüksektir.",
+    "İki grupta kahvaltı eden sayısı eşit olduğu için oranlar da eşittir.",
+    "Spor yapmayanlarda her gün kahvaltı etme oranı daha yüksektir.",
+    "Grupların büyüklüğü farklı olduğu için oran hesaplanamaz."
+   ],
+   "explanation": "Oranlar karşılaştırılmalıdır: spor yapanlarda 60/80 = %75, yapmayanlarda 60/120 = %50. Sayıların eşit olması oranların eşit olduğu anlamına gelmez."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.10.2.2",
+   "prompt": "Bir haber sitesinde “Araştırmaya göre çok kahve içen öğrencilerin notları daha yüksek. Demek ki kahve başarıyı artırıyor.” yazıyor. Bu yoruma yöneltilebilecek en uygun eleştiri hangisidir?",
+   "options": [
+    "İki değişken arasında ilişki olması, birinin diğerine neden olduğunu göstermez.",
+    "Kahve ile not arasında hiçbir zaman ilişki bulunamaz.",
+    "Araştırmada yüzde kullanılmadığı için sonuç kesinlikle yanlıştır.",
+    "Haber sitesinde yayımlandığı için sonuç kesinlikle doğrudur."
+   ],
+   "explanation": "İlişkililik nedensellik değildir. Örneğin çok çalışan öğrenciler hem daha çok kahve içiyor hem de daha yüksek not alıyor olabilir."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.10.3.1",
+   "prompt": "Bir öğretmen 72 öğrenciyi, her grupta eşit sayıda öğrenci olacak şekilde gruplara ayırmak istiyor. Tek grup ve 72 grup da dâhil olmak üzere kaç farklı grup büyüklüğü mümkündür?",
+   "options": [
+    "12",
+    "6",
+    "5",
+    "9"
+   ],
+   "explanation": "72 = 2³ · 3² olduğundan pozitif bölen sayısı (3 + 1)(2 + 1) = 12’dir. Her bölen, mümkün bir grup büyüklüğüdür."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.10.3.2",
+   "prompt": "Uzunlukları 24 m ve 36 m olan iki ip, hiç artmayacak şekilde birbirine eşit ve olabildiğince uzun parçalara kesilecek. Bir parçanın uzunluğu kaç metre olur?",
+   "options": [
+    "12 m",
+    "6 m",
+    "72 m",
+    "4 m"
+   ],
+   "explanation": "Hem 24’ü hem 36’yı bölen en büyük sayı aranır: EBOB(24, 36) = 12. 72, iki sayının en küçük ortak katıdır."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.10.3.2",
+   "prompt": "Bir duraktan A otobüsü 12 dakikada bir, B otobüsü 18 dakikada bir kalkıyor. İki otobüs saat 08.00’de birlikte kalktıysa bir sonraki birlikte kalkış saati kaçtır?",
+   "options": [
+    "08.36",
+    "08.30",
+    "09.00",
+    "08.06"
+   ],
+   "explanation": "Birlikte kalkış için 12’nin ve 18’in ortak katı aranır: EKOK(12, 18) = 36 dakika. 08.00 + 36 dakika = 08.36."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.10.3.3",
+   "prompt": "Bugün günlerden çarşamba. 100 gün sonra günlerden hangisi olur?",
+   "options": [
+    "Cuma",
+    "Perşembe",
+    "Cumartesi",
+    "Çarşamba"
+   ],
+   "explanation": "Günler 7’de bir tekrar eder. 100 = 7 · 14 + 2 olduğundan 100 gün sonra, 2 gün sonrası ile aynı gündür: çarşamba + 2 = cuma."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.1",
+   "prompt": "Bir okulda tanım kümesi “okulun öğrencileri”, değer kümesi “okul numaraları” olan eşleştirmeler inceleniyor. Hangi durumda bu eşleştirme bir fonksiyondur?",
+   "options": [
+    "Her öğrenciye tek bir okul numarası eşlenmişse",
+    "Bazı öğrencilere iki farklı numara eşlenmişse",
+    "Bazı öğrencilere hiç numara eşlenmemişse",
+    "Bir öğrenciye hem 15 hem 27 eşlenmişse"
+   ],
+   "explanation": "Fonksiyon olması için tanım kümesindeki her eleman, değer kümesindeki tek bir elemanla eşlenmelidir. Açıkta eleman kalması veya iki görüntü olması bu şartı bozar."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.2",
+   "prompt": "Yukarı atılan bir topun t saniye sonraki yüksekliği h(t) = −5(t − 2)² + 20 metre ile modelleniyor. Top en yüksek noktaya kaçıncı saniyede ulaşır ve bu yükseklik kaç metredir?",
+   "options": [
+    "2. saniyede 20 m",
+    "20. saniyede 2 m",
+    "2. saniyede 5 m",
+    "0. saniyede 20 m"
+   ],
+   "explanation": "g(x) = a(x − r)² + k biçiminde a < 0 ise tepe noktası (r, k) en yüksek noktadır: (2, 20). Top 2. saniyede 20 m yüksekliğe ulaşır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.3",
+   "prompt": "Bir grafik çizim programına f(x) = √(x − 3) fonksiyonu yazılıyor. Program bu fonksiyonun grafiğini hangi x değerleri için çizer?",
+   "options": [
+    "x ≥ 3",
+    "x ≥ −3",
+    "x > 3",
+    "x ≤ 3"
+   ],
+   "explanation": "Karekök içindeki ifade negatif olamaz: x − 3 ≥ 0, yani x ≥ 3. x = 3 için √0 = 0 tanımlı olduğundan 3 de dâhildir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.4",
+   "prompt": "Bir pizza n kişi arasında eşit paylaşıldığında kişi başına düşen pay P(n) = 1/n pizza ile hesaplanıyor. Kişi sayısı arttıkça kişi başına düşen pay için ne söylenebilir?",
+   "options": [
+    "Azalır, ama hiçbir zaman sıfır olmaz.",
+    "Artar ve sonunda bir bütün pizzayı geçer.",
+    "Önce artar, sonra azalır.",
+    "Kişi sayısından bağımsız olarak hep aynı kalır."
+   ],
+   "explanation": "f(x) = 1/x fonksiyonu x > 0 için azalandır; x büyüdükçe değeri sıfıra yaklaşır ama sıfıra eşit olmaz (y = 0 yatay asimptot)."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.5",
+   "prompt": "Celsius cinsinden sıcaklığı Fahrenheit’a çeviren fonksiyon F(C) = 1,8C + 32’dir. Fahrenheit’tan Celsius’a çeviren ters fonksiyon hangisidir?",
+   "options": [
+    "C = (F − 32) / 1,8",
+    "C = F / 1,8 − 32",
+    "C = 1,8F + 32",
+    "C = (F + 32) / 1,8"
+   ],
+   "explanation": "Ters fonksiyon için işlemler ters sırayla geri alınır: önce 32 çıkarılır, sonra 1,8’e bölünür. F / 1,8 − 32 yazmak işlem sırasını karıştırmaktır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.6",
+   "prompt": "Kenar uzunluğu x metre olan kare biçimli bir oyun alanının alanı 49 m²’den büyük olmalıdır. x için hangisi doğrudur?",
+   "options": [
+    "x > 7",
+    "x > 49",
+    "x > 24,5",
+    "x < 7"
+   ],
+   "explanation": "x² > 49 ve uzunluk pozitif olduğundan x > 7 olmalıdır. 24,5, alanı 2’ye bölmekten gelen bir hatadır."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.1",
+   "prompt": "Ece’nin 4 farklı tişörtü ve 3 farklı pantolonu var. Bir tişört ve bir pantolonu kaç farklı şekilde bir araya getirebilir?",
+   "options": [
+    "12",
+    "7",
+    "24",
+    "64"
+   ],
+   "explanation": "Çarpma ilkesine göre her tişört her pantolonla eşleşebilir: 4 · 3 = 12. 7, seçenekleri toplamaktan gelen bir hatadır."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.1",
+   "prompt": "Bir fotoğraf çekiminde 5 arkadaş yan yana tek sırada duracak. Bu 5 kişi kaç farklı şekilde sıralanabilir?",
+   "options": [
+    "120",
+    "25",
+    "5",
+    "60"
+   ],
+   "explanation": "Birinci yere 5, ikinci yere 4, üçüncüye 3, dördüncüye 2, sonuncuya 1 kişi seçilebilir: 5 · 4 · 3 · 2 · 1 = 5! = 120."
+  },
+  {
+   "theme": "Sayma, Algoritma ve Bilişim",
+   "outcome": "MAT.10.5.2",
+   "prompt": "Bir algoritma şöyledir: 1) x sayısını al. 2) x’i 3 ile çarp. 3) Sonuca 4 ekle. 4) Sonucu yaz. Bu algoritma hangi fonksiyonun değerini hesaplar?",
+   "options": [
+    "f(x) = 3x + 4",
+    "f(x) = 3(x + 4)",
+    "f(x) = 4x + 3",
+    "f(x) = x + 7"
+   ],
+   "explanation": "Adımlar sırayla uygulanır: önce çarpma (3x), sonra toplama (+ 4). 3(x + 4) olsaydı önce toplama yapılırdı."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "prompt": "Bir şehir haritasında okul A(1, 2), kütüphane B(4, 6) noktasında gösteriliyor (birimler km). Okul ile kütüphane arasındaki kuş uçuşu uzaklık kaç km’dir?",
+   "options": [
+    "5 km",
+    "7 km",
+    "25 km",
+    "√7 km"
+   ],
+   "explanation": "İki nokta arasındaki uzaklık √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5 km. 7, farkları kare almadan toplamaktır."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "prompt": "Koordinat düzleminde A(2, 3) ve B(8, 7) noktalarındaki iki köyü birleştiren yolun tam ortasına bir otobüs durağı yapılacak. Durağın koordinatları nedir?",
+   "options": [
+    "(5, 5)",
+    "(6, 4)",
+    "(10, 10)",
+    "(3, 2)"
+   ],
+   "explanation": "Orta nokta, koordinatların ortalamasıdır: ((2 + 8) / 2, (3 + 7) / 2) = (5, 5). (6, 4) ise iki nokta arasındaki farklardır."
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.2",
+   "prompt": "Bir taksinin ücreti açılış için 40 TL ve her kilometre için 20 TL’dir. Ücretin kilometreye göre grafiği bir doğrudur. Bu doğrunun eğimi neyi gösterir?",
+   "options": [
+    "Kilometre başına ödenen ücreti (20 TL)",
+    "Taksiye binerken ödenen açılış ücretini (40 TL)",
+    "Yolculuğun toplam süresini",
+    "Yolculukta gidilen toplam mesafeyi"
+   ],
+   "explanation": "y = 20x + 40 doğrusunda eğim 20’dir: x 1 km artınca ücret 20 TL artar. 40, doğrunun y eksenini kestiği noktadır (açılış ücreti)."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.1",
+   "prompt": "Bir sınıftaki 30 öğrencinin 12’si gözlüklüdür ve gözlüklü öğrencilerin 8’i kızdır. Gözlüklü öğrenciler arasından rastgele seçilen bir öğrencinin kız olma olasılığı kaçtır?",
+   "options": [
+    "2/3",
+    "4/15",
+    "2/5",
+    "1/3"
+   ],
+   "explanation": "Koşullu olasılıkta örnek uzay yalnızca gözlüklülerdir: 8 / 12 = 2/3. 8/30 = 4/15 ise tüm sınıftan gözlüklü bir kız seçme olasılığıdır."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.2",
+   "prompt": "Bir okulda öğrencilerin %10’u grip olmuştur. Grip olanların %90’ında, grip olmayanların ise %10’unda ateş vardır. Ateşi olan rastgele bir öğrencinin grip olma olasılığı kaçtır?",
+   "options": [
+    "1/2",
+    "9/10",
+    "1/10",
+    "9/100"
+   ],
+   "explanation": "100 öğrenci düşünelim: 10 griplinin 9’unda, 90 grip olmayanın 9’unda ateş var. Ateşi olan 18 kişinin 9’u griptir: 9/18 = 1/2. 9/10 cevabı, ters koşullu olasılıkla karıştırmaktır."
+  }
+ ]
+}

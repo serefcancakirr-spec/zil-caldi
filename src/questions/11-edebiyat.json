@@ -1,0 +1,247 @@
+{
+ "grade": "11",
+ "subject": "Türk Dili ve Edebiyatı",
+ "themes": [
+  "Bir Diyeceğim Var!",
+  "Kültür Yolculuğu",
+  "Yaşamın İzinde",
+  "Hayatın Aynası"
+ ],
+ "outcomes": {
+  "TDE2.1": "Okuma: süreci yönetme",
+  "TDE2.2": "Okuma: anlam oluşturma",
+  "TDE2.3": "Okuma: metni çözümleme",
+  "TDE2.4": "Okuma: süreci değerlendirme",
+  "TDE4.3": "Yazma: kuralları uygulama"
+ },
+ "questions": [
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.3",
+   "prompt": "Karagöz oyununda Hacivat süslü ve yabancı kelimelerle konuşur; Karagöz ise bu sözleri yanlış anlayarak bambaşka cevaplar verir. Oyundaki güldürünün temel kaynağı hangisidir?",
+   "options": [
+    "İki karakter arasındaki dil ve anlayış farkı",
+    "Karakterlerin sahnede şarkı söylemesi",
+    "Oyunun çok kısa sürmesi",
+    "Olayların gerçek bir tarihî olaya dayanması"
+   ],
+   "explanation": "Karagöz oyunlarında güldürü büyük ölçüde dil oyunlarından ve yanlış anlamalardan doğar. Hacivat’ın aydın dili ile Karagöz’ün halk dili arasındaki fark iletişim engelini de gösterir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "Bir öğrencinin kardeşine yazdığı mektuptan: “Buraya geleli bir ay oldu. Sabahları erkenden derslere gidiyorum, akşamları pencereden şehrin ışıklarına bakıp seni düşünüyorum. Yalnız değilim ama sesini duymayı özledim.” Bu mektupta ağır basan duygu hangisidir?",
+   "options": [
+    "Özlem",
+    "Öfke",
+    "Kıskançlık",
+    "Pişmanlık"
+   ],
+   "explanation": "“Seni düşünüyorum” ve “sesini duymayı özledim” ifadeleri yazarın kardeşine duyduğu özlemi gösterir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci aynı tema içindeki bir mektup ile bir dilekçeyi karşılaştırıyor. Dilekçeyi özel mektuptan ayıran özellik hangisidir?",
+   "options": [
+    "Resmî bir kuruma, bir istek veya şikâyeti bildirmek için yazılması",
+    "Samimi bir dille yakın arkadaşlara ve akrabalara yazılması",
+    "Ölçülü ve uyaklı dizelerle, şiir biçiminde yazılması",
+    "Yazarın bütün hayatını doğumundan itibaren anlatması"
+   ],
+   "explanation": "Dilekçe resmî bir yazıdır: belirli bir kuruma, belirli bir istek, şikâyet veya bildirim için yazılır; tarih, ad-soyad ve imza bulunur."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE4.3",
+   "prompt": "Okul müdürlüğüne kütüphanenin hafta sonu da açık olması isteğiyle dilekçe yazan bir öğrencinin cümlelerinden hangisinde yazım ve noktalama doğrudur?",
+   "options": [
+    "Gereğinin yapılmasını saygılarımla arz ederim.",
+    "Gereğinin yapılmasını saygılarımla arz ederim",
+    "gereğinin yapılmasını Saygılarımla arz ederim.",
+    "Gereğinin yapılmasını, saygılarımla, arz ederim."
+   ],
+   "explanation": "Cümle büyük harfle başlar ve nokta ile biter. Cümle içindeki kelimeler küçük harfle yazılır; “saygılarımla” gereksiz virgüllerle ayrılmaz."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "Orhun Abideleri’nde Bilge Kağan şöyle seslenir: “Üstte gök çökmedikçe, altta yer delinmedikçe, Türk milleti, senin ilini ve töreni kim bozabilir?” Bu sözlerde vurgulanan düşünce hangisidir?",
+   "options": [
+    "Birlik içinde olan milletin devletini kimse yıkamaz.",
+    "Gökyüzü ve yer her zaman değişir.",
+    "Devletin kuralları sık sık değiştirilmelidir.",
+    "Türk milleti başka ülkelere göç etmelidir."
+   ],
+   "explanation": "Bilge Kağan, milleti töresine (kurallarına) ve birliğine sahip çıktıkça devletin yıkılmayacağını vurgular."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.3",
+   "prompt": "Kâşgarlı Mahmud, 11. yüzyılda yazdığı Dîvânu Lugâti’t-Türk’te Türkçe kelimeleri Arapça açıklamış ve atasözü, şiir gibi örnekler vermiştir. Eserin yazılış amacı hangisidir?",
+   "options": [
+    "Araplara Türkçeyi öğretmek ve Türkçenin zenginliğini göstermek",
+    "Türklere Arapça şiir ve mektup yazmayı öğretmek",
+    "Osmanlı padişahlarının hayatını sırayla anlatmak",
+    "Türk dünyasına ait masalları bir kitapta derlemek"
+   ],
+   "explanation": "Dîvânu Lugâti’t-Türk, Türkçenin Arapçadan geri kalmadığını göstermek ve Araplara Türkçe öğretmek amacıyla yazılmış bir sözlüktür; Türk kültürüne ait pek çok bilgi içerir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.1",
+   "prompt": "Bir yazar, yıllar önce dedesiyle birlikte katıldığı bir Nevruz kutlamasını o gün yaşadıklarını ve hissettiklerini hatırlayarak, kendi ağzından anlatıyor. Bu metin hangi türe örnektir?",
+   "options": [
+    "Anı",
+    "Fabl",
+    "Destan",
+    "Masal"
+   ],
+   "explanation": "Anı (hatıra), yazarın kendi yaşadığı olayları, geçmişi hatırlayarak birinci ağızdan anlattığı metindir. Fabl ve masal hayalî, destan ise toplumun ortak hafızasına ait anlatılardır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.4",
+   "prompt": "Türk dünyasından bir hikâyede misafire sofrada en güzel yerin verildiği ve atın ailenin bir üyesi gibi görüldüğü anlatılıyor. Bu ayrıntılar okura en çok neyi gösterir?",
+   "options": [
+    "Türk dünyasında ortak olan misafirperverlik ve ata verilen değeri",
+    "Hikâyenin tamamen hayal ürünü olduğunu",
+    "Hikâyenin yalnızca bir şehirde geçtiğini",
+    "Hikâye kişilerinin birbirini tanımadığını"
+   ],
+   "explanation": "Hikâyelerdeki gelenek ve davranışlar, Türk dünyasının ortak kültürünü yansıtır. Misafirperverlik ve at kültürü bu ortak değerlerdendir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE4.3",
+   "prompt": "Çevrim içi müze gezisi hakkında yazı yazan bir öğrencinin cümlelerinden hangisinde yazım doğrudur?",
+   "options": [
+    "Kâşgarlı Mahmud, Dîvânu Lugâti’t-Türk’ü 11. yüzyılda yazmıştır.",
+    "Kâşgarlı Mahmud, Dîvânu Lugâti’t-Türk’ü 11. Yüzyılda yazmıştır.",
+    "kâşgarlı Mahmud, dîvânu lugâti’t-türk’ü 11. yüzyılda yazmıştır.",
+    "Kâşgarlı Mahmud, Dîvânu Lugâti’t-Türk’ü 11 yüzyılda yazmıştır."
+   ],
+   "explanation": "Kişi ve eser adları büyük harfle başlar. Sıra sayısı rakamla yazılırken rakamdan sonra nokta konur (11.) ve “yüzyıl” küçük harfle yazılır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci, ünlü bir bilim insanının hayatını başka bir yazarın kaleminden okuyor. Okuduğu metnin türünü otobiyografiden ayıran özellik hangisidir?",
+   "options": [
+    "Bir kişinin hayatının başka biri tarafından anlatılması",
+    "Kişinin kendi hayatını kendisinin anlatması",
+    "Olayların tamamen hayal ürünü olması",
+    "Metnin ölçülü ve uyaklı dizelerle yazılması"
+   ],
+   "explanation": "Biyografide bir kişinin hayatını başka biri anlatır. Otobiyografide ise kişi kendi hayatını kendisi yazar."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.3",
+   "prompt": "Divan edebiyatında şairlerin hayatları hakkında bilgi veren ve şiirlerinden örnekler sunan eserler, bugün edebiyat tarihçileri için önemli bir kaynaktır. Bu eserlere ne ad verilir?",
+   "options": [
+    "Tezkire",
+    "Divan",
+    "Mesnevi",
+    "Münşeat"
+   ],
+   "explanation": "Tezkireler şairlerin biyografilerini ve şiir örneklerini bir araya getirir. Divan bir şairin şiirlerinin toplandığı kitaptır; münşeat mektupların derlendiği eserdir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "Bir romandan: “Kasabanın tek saatçisi Nuri Usta, yıllardır bozuk saatleri onarırken kendi hayatının durduğunu fark etmemişti. Bir sabah dükkânın camında yansıyan beyaz saçlarını gördü ve ilk kez saatlerin değil, zamanın onarılamayacağını düşündü.” Bu parçada vurgulanan düşünce hangisidir?",
+   "options": [
+    "Geçen zamanın geri getirilemeyeceği",
+    "Saatçiliğin çok kazançlı bir meslek olduğu",
+    "Kasabada saatlerin sık sık bozulduğu",
+    "Nuri Usta’nın dükkânını kapatmak istediği"
+   ],
+   "explanation": "Nuri Usta saatleri onarabilir ama kendi geçen yıllarını geri getiremez; “zamanın onarılamayacağı” ifadesi bu düşünceyi vurgular."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.4",
+   "prompt": "Bir romancının, çocukken yaşadığı göç deneyimini romanındaki bir karakterin hayatına yansıttığı biliniyor. Bu bilgi okura hangi değerlendirmeyi yapma imkânı verir?",
+   "options": [
+    "Sanatçının yaşadıklarının esere kaynaklık edebileceğini görme",
+    "Romandaki bütün olayların gerçek olduğuna karar verme",
+    "Romanın hiçbir hayal unsuru içermediğini düşünme",
+    "Yazarın hayatının romanla hiç ilgisi olmadığını söyleme"
+   ],
+   "explanation": "Sanatçının hayatı esere malzeme olabilir; ancak roman kurmaca bir metindir, her ayrıntı gerçek değildir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE4.3",
+   "prompt": "Bir yazarın biyografisini yazan öğrencinin cümlelerinden hangisinde yazım doğrudur?",
+   "options": [
+    "Yazar, 1914’te İstanbul’da doğdu.",
+    "Yazar, 1914 te İstanbul da doğdu.",
+    "Yazar, 1914’de İstanbul’da doğdu.",
+    "Yazar, 1914’te istanbul’da doğdu."
+   ],
+   "explanation": "Sayılara ve özel adlara gelen ekler kesme işaretiyle ayrılır. “Bin dokuz yüz on dört” sert ünsüzle bittiği için ek “-te” olur; şehir adı büyük harfle başlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci okuduğu tiyatro metnini roman ve hikâyeden ayıran özelliği bulmaya çalışıyor. Bu özellik hangisidir?",
+   "options": [
+    "Sahnede oynanmak üzere, karakterlerin konuşmalarıyla yazılması",
+    "Olayların bir anlatıcı tarafından uzun betimlemelerle anlatılması",
+    "Ölçülü ve uyaklı dizelerden oluşması",
+    "Yalnızca yazarın kendi hayatını anlatması"
+   ],
+   "explanation": "Tiyatro metinleri sahnelenmek için yazılır; olaylar diyaloglarla ve sahne yönergeleriyle aktarılır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "Bir küçürek hikâye: “Asansörde her sabah karşılaştığı komşusuna yıllarca yalnızca başıyla selam verdi. Taşınma kamyonu kapıya geldiğinde, onun adını hiç sormadığını fark etti.” Bu hikâyede eleştirilen durum hangisidir?",
+   "options": [
+    "İnsanların yanı başındakilerle bile gerçek bir iletişim kuramaması",
+    "Asansörlerin sık sık bozulması",
+    "Taşınma işlerinin çok uzun sürmesi",
+    "Komşuların birbirine fazla müdahale etmesi"
+   ],
+   "explanation": "Yıllarca yalnızca selamlaşıp komşusunun adını bile sormamak, modern hayatta iletişimin yüzeysel kaldığını gösterir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.3",
+   "prompt": "Bir tiyatro metninde “(Kapıya doğru yürür, sesini alçaltarak)” gibi ayraç içinde verilen açıklamalar bulunuyor. Bu açıklamalara ne ad verilir?",
+   "options": [
+    "Sahne yönergesi",
+    "Monolog",
+    "Perde",
+    "Dekor"
+   ],
+   "explanation": "Sahne yönergeleri oyuncuların hareketlerini, ses tonlarını ve sahnedeki düzeni anlatan açıklamalardır. Monolog, bir karakterin tek başına yaptığı konuşmadır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.4",
+   "prompt": "Küçürek hikâyeler birkaç cümleden oluşur ve olayların çoğu okura sezdirilir. Bu türün okur üzerindeki etkisini en iyi açıklayan ifade hangisidir?",
+   "options": [
+    "Okurun boşlukları kendi yorumuyla tamamlamasını sağlar.",
+    "Okurun hiçbir şey düşünmeden okumasını sağlar.",
+    "Bütün ayrıntıları açıkça vererek yorumu gereksiz kılar.",
+    "Okurun yalnızca kelime sayısına dikkat etmesini sağlar."
+   ],
+   "explanation": "Küçürek hikâyede söylenmeyenler en az söylenenler kadar önemlidir; okur metni kendi deneyimiyle tamamlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE4.3",
+   "prompt": "İzlediği belgesel için afiş hazırlayan bir öğrencinin yazdığı cümlelerden hangisinde yazım doğrudur?",
+   "options": [
+    "Belgeselin adı “Kayıp Şehirler” olarak belirlendi.",
+    "Belgeselin adı “kayıp şehirler” olarak belirlendi.",
+    "Belgeselin adı Kayıp Şehirler, olarak belirlendi.",
+    "Belgeselin Adı “Kayıp Şehirler” Olarak Belirlendi."
+   ],
+   "explanation": "Eser adlarının her kelimesi büyük harfle başlar ve tırnak içinde yazılabilir. Cümlenin diğer kelimeleri küçük harfle yazılır; ad ile yüklem arasına virgül konmaz."
+  }
+ ]
+}

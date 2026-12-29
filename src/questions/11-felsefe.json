@@ -1,0 +1,292 @@
+{
+ "grade": "11",
+ "subject": "Felsefe",
+ "themes": [
+  "Çevre Sorunları ve Felsefe",
+  "Teknoloji ve Hayat",
+  "Akıl ve İnanç",
+  "Edebiyat ve Felsefe",
+  "Hayatın Anlamı",
+  "Hukuk ve Felsefe"
+ ],
+ "outcomes": {
+  "FEL.11.1.1": "Çevre ile ilgili felsefi soru ve problemleri anlayabilme",
+  "FEL.11.1.2": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+  "FEL.11.2.1": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+  "FEL.11.2.2": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+  "FEL.11.3.1": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+  "FEL.11.3.2": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+  "FEL.11.4.1": "Edebiyat felsefe ilişkisi ile ilgili soru ve problemleri anlayabilme",
+  "FEL.11.4.2": "Edebiyat felsefe ilişkisi ile ilgili felsefi düşünce ortaya koyabilme",
+  "FEL.11.5.1": "Hayatın anlamına ilişkin felsefi soru ve problemleri anlayabilme",
+  "FEL.11.5.2": "Hayatın anlamına ilişkin felsefi düşünce ortaya koyabilme",
+  "FEL.11.6.1": "Hukukun doğasına yönelik soru ve felsefi problemleri anlayabilme",
+  "FEL.11.6.2": "Hukuk sorunları üzerine felsefi düşünce ortaya koyabilme"
+ },
+ "questions": [
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "Bir düşünür “Doğa yalnızca insanın ihtiyaçları için vardır; ormanlar ve hayvanlar insana yararlı olduğu ölçüde değerlidir.” diyor. Bu görüş aşağıdakilerden hangisidir?",
+   "options": [
+    "İnsan merkezcilik",
+    "Ekoloji merkezcilik",
+    "Derin ekoloji",
+    "Hayvan hakları savunuculuğu"
+   ],
+   "explanation": "Doğanın değerini yalnızca insana yararıyla ölçen görüş insan merkezciliktir (antroposentrizm). Ekoloji merkezcilik ise doğanın kendi başına değerli olduğunu savunur."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "Filozof Hans Jonas, “Öyle davran ki eylemlerinin sonuçları yeryüzünde gerçek insan hayatının sürmesiyle bağdaşsın.” der. Jonas’ın bu ilkesiyle vurguladığı düşünce aşağıdakilerden hangisidir?",
+   "options": [
+    "Bugünkü insanların gelecek kuşaklara karşı da sorumlu olduğu",
+    "Doğanın yalnızca bugünkü insanların kullanımı için var olduğu",
+    "Teknolojinin doğa üzerinde hiçbir etkisi olmadığı",
+    "Çevre sorunlarının yalnızca bilim insanlarını ilgilendirdiği"
+   ],
+   "explanation": "Jonas’ın sorumluluk ilkesi, bugünkü eylemlerimizin gelecekteki insanların yaşam koşullarını tehlikeye atmaması gerektiğini söyler."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "prompt": "Bir öğrenci, okulunda “Tek kullanımlık plastikleri azaltalım” kampanyası başlatıyor ve şöyle diyor: “Denizdeki canlıların acı çekmesi, bize hiçbir zararı olmasa bile yanlıştır.” Öğrencinin bu gerekçesi hangi görüşe en yakındır?",
+   "options": [
+    "Canlıların insana yararından bağımsız olarak değerli olduğunu savunan görüşe",
+    "Doğanın yalnızca insan için değerli olduğunu savunan görüşe",
+    "Ekonomik büyümenin her şeyden önemli olduğunu savunan görüşe",
+    "Çevre sorunlarının teknolojiyle kendiliğinden çözüleceğini savunan görüşe"
+   ],
+   "explanation": "Öğrenci, canlıların acısını insana zarar verip vermemesinden bağımsız olarak önemsiyor. Bu, canlıların kendi başına değerli olduğunu savunan ekoloji merkezli bir yaklaşımdır."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "Bir uygulama, kullanıcılarının izni olmadan konum bilgilerini toplayıp reklam şirketlerine satıyor. Bu durumla ilgili en temel felsefi soru aşağıdakilerden hangisidir?",
+   "options": [
+    "Kişisel verilerin ve mahremiyetin korunması bir hak mıdır?",
+    "Telefonun ekranı ne kadar büyük olmalıdır?",
+    "Uygulamanın renkleri estetik midir?",
+    "Uygulama hangi programlama diliyle yazılmıştır?"
+   ],
+   "explanation": "İzinsiz veri toplamak, mahremiyet hakkı ve teknolojinin kullanımındaki ahlaki sınırlar sorusunu doğurur. Diğer sorular teknik ya da zevkle ilgilidir."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "Bir düşünür şöyle diyor: “Teknoloji ne iyidir ne kötüdür; ama tarafsız da değildir. Bir aracı kullanma biçimimiz, onu kullanan insanı da değiştirir.” Bu görüşten hangi sonuç çıkarılabilir?",
+   "options": [
+    "Teknolojiyi kullanırken etkilerini ve sorumluluğumuzu düşünmeliyiz.",
+    "Teknolojinin insan üzerinde hiçbir etkisi yoktur.",
+    "Bütün teknolojik araçlar tamamen yasaklanmalıdır.",
+    "Teknoloji yalnızca mühendislerin düşünmesi gereken bir konudur."
+   ],
+   "explanation": "Düşünür, teknolojinin insanı ve hayatı dönüştürdüğünü söylüyor. Bu yüzden onu bilinçli ve sorumlu kullanmak gerekir. Yasaklamak ya da önemsizleştirmek bu görüşe uymaz."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "Bazı düşünürler, gelecekte genetik ve teknolojik müdahalelerle insanın zihinsel ve bedensel sınırlarının aşılması gerektiğini savunur. Bu görüşe yöneltilebilecek felsefi bir itiraz aşağıdakilerden hangisidir?",
+   "options": [
+    "Bu imkânlar herkese ulaşmazsa insanlar arasında yeni eşitsizlikler doğabilir.",
+    "İnsan bedeni hiçbir teknolojik araçla değiştirilemez.",
+    "Teknoloji tarih boyunca hiç değişmemiş ve gelişmemiştir.",
+    "Genetik bilimi insan hakkında hiçbir bilgi veremez."
+   ],
+   "explanation": "İnsanı teknolojiyle “geliştirme” fikri, adalet ve eşitlik açısından tartışılır: bu imkânlar herkese eşit ulaşmazsa toplumda yeni ayrımlar oluşabilir."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "İbn Rüşd’e göre akıl ile vahiy aynı gerçeği farklı yollardan dile getirir; bu yüzden doğru bir akıl yürütme ile doğru anlaşılmış bir dinî metin çatışmaz. İbn Rüşd’ün akıl-inanç ilişkisi hakkındaki görüşü aşağıdakilerden hangisidir?",
+   "options": [
+    "Akıl ve inanç birbiriyle uyumludur.",
+    "İnanç akla tamamen karşıttır.",
+    "Akıl, dinî konularda hiç kullanılmamalıdır.",
+    "Yalnızca deneyle elde edilen bilgi değerlidir."
+   ],
+   "explanation": "İbn Rüşd, felsefe ile dinin uyumlu olduğunu savunur; ona göre gerçek, gerçekle çelişmez. Aklı dinî konulardan dışlayan görüşlere karşı çıkar."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "Bir felsefe dersinde öğretmen şu soruyu tahtaya yazıyor: “İnandığımız şeyleri akılla temellendirmek zorunda mıyız, yoksa inanç aklın sınırlarının ötesinde mi yer alır?” Bu soru hangi felsefi konuya aittir?",
+   "options": [
+    "Akıl-inanç ilişkisi",
+    "Sanatın kaynağı",
+    "Devletin kökeni",
+    "Doğa yasalarının ölçülmesi"
+   ],
+   "explanation": "Soru, inancın akılla ilişkisini ve aklın sınırlarını tartışıyor. Bu, “Akıl ve İnanç” ünitesinin temel problemidir."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "prompt": "Gazali, gençliğinde duyuların ve aklın verdiği bilgilerden şüphe ettiğini, sonunda kesin bilgiye ancak kalbe doğan bir ışık (sezgi) ile ulaştığını yazar. Gazali’nin bu düşüncesi aşağıdakilerden hangisini gösterir?",
+   "options": [
+    "Aklın sınırları olduğunu ve sezginin de bir bilgi yolu sayıldığını",
+    "Aklın her konuda tek ve yeterli bilgi kaynağı olduğunu",
+    "Duyuların verdiği bilgilerin hiçbir zaman yanılmadığını",
+    "Şüphe etmenin her zaman bilgisizliğe yol açtığını"
+   ],
+   "explanation": "Gazali, akıl ve duyuların yanılabildiğini fark etmiş; kesin bilgiye sezgi yoluyla ulaştığını söylemiştir. Ona göre aklın ulaşamadığı alanlar vardır."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "prompt": "Pascal, Tanrı’nın varlığına inanmayı bir bahse benzetir: “İnanırsan ve Tanrı varsa her şeyi kazanırsın; yoksa çok az şey kaybedersin.” Bu yaklaşıma yöneltilebilecek en güçlü eleştiri aşağıdakilerden hangisidir?",
+   "options": [
+    "İnancı içten bir kabul değil, bir kazanç hesabına dönüştürdüğü",
+    "Pascal bir matematikçi olduğu için felsefe yapamayacağı",
+    "Bahis kavramının yalnızca oyunlarda kullanılabileceği",
+    "İnanç konusunun akılla hiçbir zaman düşünülmemesi gerektiği"
+   ],
+   "explanation": "Pascal’ın bahsi, inancı bir fayda hesabına dönüştürdüğü için eleştirilir: içten olmayan, çıkar için benimsenen bir inancın değeri sorgulanır. Kişinin mesleğine dayanan itiraz bir safsatadır."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "Bir öğretmen şöyle diyor: “Felsefe düşüncelerini kavramlar ve akıl yürütmelerle açıklar; edebiyat ise aynı soruları karakterler, olaylar ve imgeler aracılığıyla yaşatır.” Öğretmen, edebiyat ile felsefe arasındaki hangi ilişkiye dikkat çekiyor?",
+   "options": [
+    "Benzer sorulara farklı anlatım yollarıyla yaklaştıklarına",
+    "Hiçbir ortak konularının bulunmadığına",
+    "Edebiyatın yalnızca eğlence amacı taşıdığına",
+    "Felsefenin hiç metin üretmediğine"
+   ],
+   "explanation": "Edebiyat ve felsefe ölüm, özgürlük, adalet gibi ortak sorularla ilgilenir; felsefe kavramsal, edebiyat ise imgesel ve anlatısal bir yol izler."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "Platon düşüncelerini çoğunlukla Sokrates’in başkalarıyla konuştuğu karşılıklı konuşmalar biçiminde yazmıştır. Platon’un bu tercihi, edebiyat ve felsefe ilişkisi açısından neyi gösterir?",
+   "options": [
+    "Felsefi düşüncenin edebî bir anlatım biçimiyle de aktarılabildiğini",
+    "Felsefenin yalnızca şiir biçiminde yazılabileceğini",
+    "Platon’un felsefeye değil yalnızca edebiyata ilgi duyduğunu",
+    "Diyaloğun bilimsel bir deney yöntemi olduğunu"
+   ],
+   "explanation": "Platon’un diyalogları, felsefi soruların karakterler ve konuşmalar aracılığıyla, yani edebî bir biçimde işlenebileceğini gösterir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "Albert Camus, Sisifos Söyleni’nde sonsuza dek kayayı tepeye taşıyıp geri yuvarlanışını izleyen Sisifos’u anlatır ve “Sisifos’u mutlu düşlemek gerek.” der. Camus bu edebî imgeyle hangi felsefi düşünceyi dile getirir?",
+   "options": [
+    "Anlamsız görünen bir dünyada bile insanın hayatı üstlenebileceğini",
+    "İnsanın kaderinin sonunda tanrılar tarafından ödüllendirileceğini",
+    "Çok çalışmanın her zaman zenginlik ve mutluluk getireceğini",
+    "Mitlerin yalnızca çocukları eğlendirmek için yazıldığını"
+   ],
+   "explanation": "Camus’ye göre hayat “absürt”tür, ama insan bu durumu bilinçle kabul edip ona başkaldırarak kendi anlamını kurabilir. Sisifos bu tutumun simgesidir."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "Dostoyevski’nin Suç ve Ceza romanında Raskolnikov, “olağanüstü insanların” toplum yararı için ahlak kurallarını çiğneme hakkı olduğuna inanır ve bir suç işler. Roman ilerledikçe vicdan azabı onu çökertir. Roman bu yönüyle hangi felsefi soruyu tartışmaya açar?",
+   "options": [
+    "Bir amaç uğruna her türlü aracın haklı görülüp görülemeyeceğini",
+    "Evrenin ana maddesinin ne olduğunu ve nasıl oluştuğunu",
+    "Matematiksel bilginin kaynağının akıl mı deney mi olduğunu",
+    "Doğa yasalarının zamanla değişip değişmediğini"
+   ],
+   "explanation": "Raskolnikov’un düşüncesi “amaç aracı haklı çıkarır mı?” sorusunu gündeme getirir. Vicdan azabı, ahlakın kişisel hesaplarla aşılamayacağını düşündürür."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "Bir öğrenci günlüğüne şöyle yazıyor: “Her gün okula gidiyorum, ders çalışıyorum, uyuyorum. Peki bütün bunların bir anlamı var mı? Neden yaşıyorum?” Öğrencinin sorusu hangi felsefi konuya aittir?",
+   "options": [
+    "Hayatın anlamı",
+    "Bilimsel yöntem",
+    "Siyasi iktidar",
+    "Mantıksal çıkarım türleri"
+   ],
+   "explanation": "Yaşamanın amacını ve değerini sorgulamak, “hayatın anlamı” konusunun temel sorusudur."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "Jean-Paul Sartre, “Varoluş özden önce gelir.” der: İnsan önce dünyaya gelir, sonra yaptığı seçimlerle kendini tanımlar. Sartre’a göre hayatın anlamı hakkında hangisi söylenebilir?",
+   "options": [
+    "Hayatın anlamını insan kendi seçimleri ve eylemleriyle yaratır.",
+    "Hayatın anlamı insan doğmadan önce kesin olarak belirlenmiştir.",
+    "İnsanın seçim yapma özgürlüğü yoktur.",
+    "Hayatın anlamını yalnızca toplum belirler."
+   ],
+   "explanation": "Sartre’a göre insanın önceden belirlenmiş bir özü yoktur; özgür seçimleriyle kendini ve hayatının anlamını kurar. Bu özgürlük sorumluluğu da beraberinde getirir."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "prompt": "Psikiyatrist ve düşünür Viktor Frankl, toplama kampında yaşadıklarına dayanarak “Yaşamak için bir nedeni olan insan, her türlü nasıla katlanabilir.” düşüncesini savunur. Bu düşünceden hangi sonuç çıkarılabilir?",
+   "options": [
+    "Anlam duygusu, insanın zorluklara dayanma gücünü artırır.",
+    "Zor koşullar her zaman anlamı yok eder.",
+    "İnsan ancak rahat koşullarda anlam bulabilir.",
+    "Anlam arayışı insanı zayıflatır."
+   ],
+   "explanation": "Frankl, en ağır koşullarda bile bir amacı ve anlamı olan insanların ayakta kalabildiğini gözlemlemiştir. Anlam, insana direnç kazandırır."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "prompt": "Aristoteles’e göre insan hayatının en yüksek amacı “eudaimonia”dır; bu da gelip geçici zevklerden değil, insanın aklını ve erdemlerini en iyi biçimde gerçekleştirdiği bir yaşamdan doğar. Buna göre aşağıdakilerden hangisi Aristoteles’in anlayışına en uygun yaşamdır?",
+   "options": [
+    "Yeteneklerini geliştiren, ölçülü ve erdemli davranan birinin yaşamı",
+    "Yalnızca anlık zevklerin peşinden koşan birinin yaşamı",
+    "Her şeyden elini eteğini çekip hiçbir şey yapmayan birinin yaşamı",
+    "Başkalarına zarar verse de en çok parayı kazanan birinin yaşamı"
+   ],
+   "explanation": "Eudaimonia (iyi yaşam, mutluluk), insanın erdemlerini ve aklını geliştirdiği etkin bir yaşamdır. Anlık zevkler ya da başkalarına zarar veren kazanç bu amaca uymaz."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "Doğal hukuk savunucularına göre insanın doğuştan sahip olduğu haklar vardır ve devletin koyduğu yasalar bu haklara uygun olmalıdır. Hukuki pozitivistlere göre ise hukuk, devletin usulüne uygun koyduğu yasalardan ibarettir. Bu iki görüşün ayrıldığı temel soru aşağıdakilerden hangisidir?",
+   "options": [
+    "Yasaların geçerliliği ahlaki ilkelere bağlı mıdır?",
+    "Mahkemeler hangi binada kurulmalıdır?",
+    "Bir yasa kaç maddeden oluşmalıdır?",
+    "Avukatlar hangi üniversitelerde okumalıdır?"
+   ],
+   "explanation": "Doğal hukukçular adaletsiz bir yasanın gerçek anlamda hukuk olmadığını, pozitivistler ise yasanın geçerliliğinin ahlaktan bağımsız olduğunu savunur."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "Sophokles’in tragedyasında Antigone, kralın yasağına rağmen kardeşini gömer ve “Tanrıların yazılı olmayan yasaları, bir kralın emrinden üstündür.” der. Antigone’nin bu tavrı hangi felsefi soruyu gündeme getirir?",
+   "options": [
+    "Adaletsiz bulduğumuz bir yasaya uymak zorunda mıyız?",
+    "Doğru bilgi yalnızca duyularla mı elde edilir?",
+    "Sanat eseri doğanın bir taklidi midir?",
+    "Evren sonlu mudur yoksa sonsuz mu?"
+   ],
+   "explanation": "Antigone, devletin yasası ile vicdanının ve “yazısız yasaların” çatıştığı bir durumda kalır. Bu, hukuk ile adalet arasındaki ilişkiyi tartışmaya açar."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "prompt": "Sokrates, haksız yere ölüme mahkûm edildiğinde arkadaşı Kriton’un kaçma önerisini reddeder ve “Yasalara bir ömür boyu uydum; şimdi bana zarar verdi diye onları çiğneyemem.” der. Sokrates’in bu tutumu aşağıdakilerden hangisini vurgular?",
+   "options": [
+    "Yasalara saygı ve tutarlılığın ahlaki bir yükümlülük olduğunu",
+    "Yasaların yalnızca işimize geldiğinde uyulacak kurallar olduğunu",
+    "Ölüm korkusunun her zaman yasalardan önemli olduğunu",
+    "Mahkeme kararlarının her zaman adil olduğunu"
+   ],
+   "explanation": "Sokrates, kararı haksız bulsa da yasalara uymayı kendi ilkelerine sadakat olarak görür. Bu, kararın adil olduğunu söylemek değil, tutarlılığı ve hukuka saygıyı vurgulamaktır."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "prompt": "Henry David Thoreau, haksız bulduğu bir savaşa vergileriyle destek olmamak için vergisini ödemeyi reddeder ve bunun cezasını açıkça kabul eder. Bu tutum hangi kavramla açıklanır ve en önemli özelliği nedir?",
+   "options": [
+    "Sivil itaatsizlik; şiddete başvurmadan ve cezayı göze alarak açıkça yapılması",
+    "Anarşi; bütün devlet kurumlarının şiddetle yıkılmasını istemesi",
+    "Faydacılık; en çok insana en fazla yararı hesaplaması",
+    "Şüphecilik; hiçbir bilginin mümkün olmadığını savunması"
+   ],
+   "explanation": "Sivil itaatsizlik, adaletsiz bulunan bir yasaya şiddete başvurmadan, açıkça karşı çıkmak ve bunun yasal sonuçlarını kabul etmektir. Devleti tümden reddetmek anlamına gelmez."
+  }
+ ]
+}

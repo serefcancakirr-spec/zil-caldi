@@ -1,0 +1,6 @@
+*.log
+.firebase
+dist
+dist-test
+node_modules
+tests/out
