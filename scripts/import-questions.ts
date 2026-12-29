@@ -8,6 +8,7 @@ import { PREP_TEST_9 } from '@site/exam-prep-test9';
 import { QUIZ_QUESTION_BANK, type QuizQuestion } from '@site/quiz-question-bank';
 import { topicName } from './topic-name';
 import { TRUE_FALSE } from './true-false';
+import { readOwn } from './own-questions';
 
 const DATA = process.env.SITE_DATA!, OUT = process.env.OUT_DIR!;
 // The board shows a question to a whole class: longer texts stay on the site.
@@ -65,16 +66,19 @@ for (const grade of ['8', '9', '10', '11'])
       return keep;
     }).map(({ row }) => row);
     const id = `${grade}-${slug}`;
-    const extra = TRUE_FALSE[id] ?? [];
+    // Questions written for this app only (scripts/own/<id>.txt). An outcome's theme is the one the site's questions use.
+    const own = readOwn(id, (code) => questions.find((q) => 'outcome' in q && q.outcome === code)?.theme);
+    const extra = [...(TRUE_FALSE[id] ?? []), ...own];
     const order = grade === '8' || subject === 'English' ? [...new Set(mine.map((q) => topicName(q.topic)))] : maarifThemes(grade, subject as never).map(topicName);
-    const themes = [...order, ...questions.map((q) => q.theme)].filter((t, i, a) => a.indexOf(t) === i && questions.some((q) => q.theme === t));
+    const ownThemes = subject === 'English' ? own.map((q) => q.theme) : [];
+    const themes = [...ownThemes, ...order, ...questions.map((q) => q.theme)].filter((t, i, a) => a.indexOf(t) === i && [...questions, ...own].some((q) => q.theme === t));
     for (const t of extra) if (!themes.includes(t.theme)) throw new Error(`${id}: ${t.theme}`);
-    const codes = [...new Set(questions.flatMap((q) => ('outcome' in q && q.outcome ? [q.outcome as string] : [])))].sort((a, b) => a.localeCompare(b, 'tr', { numeric: true }));
+    const codes = [...new Set([...questions, ...own].flatMap((q) => ('outcome' in q && q.outcome ? [q.outcome as string] : [])))].sort((a, b) => a.localeCompare(b, 'tr', { numeric: true }));
     const outcomes = Object.fromEntries(codes.map((c) => [c, TDE[c] ?? texts[c] ?? '']));
     writeFileSync(`${OUT}/${id}.json`, JSON.stringify({ grade, subject: name, themes, outcomes, questions: [...questions, ...extra] }, null, 1) + '\n');
     index.push({ id, grade, subject: name, count: questions.length + extra.length });
     const was = new Set(mine.map((q) => mebOutcome(q)).filter(Boolean));
-    console.log(id, `${questions.length}/${mine.length}`, `themes ${themes.length}`, `outcomes ${codes.length}/${was.size}`, `no text ${codes.filter((c) => !texts[c]).length}`, 'min/theme', Math.min(...themes.map((t) => questions.filter((q) => q.theme === t).length)));
+    console.log(id, `${questions.length}/${mine.length}`, `themes ${themes.length}`, `outcomes ${codes.length}/${was.size}`, `no text ${codes.filter((c) => !texts[c]).length}`, 'min/theme', Math.min(...themes.map((t) => [...questions, ...own].filter((q) => q.theme === t).length)), `own ${own.length}`);
   }
 writeFileSync(`${OUT}/index.json`, JSON.stringify(index, null, 1) + '\n');
 console.log('total', index.reduce((n, r) => n + r.count, 0), 'left out', left.length);

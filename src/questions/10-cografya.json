@@ -306,6 +306,486 @@
     "Bu dillerin hiçbir ortak özelliği olmadığını"
    ],
    "explanation": "Temel kelimelerin benzer olması, Türk lehçelerinin ortak bir kökten geldiğini gösterir. Dil, Türk dünyasının en güçlü ortak bağlarından biridir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.10.1.1",
+   "prompt": "“Ankara, 40° kuzey enlemi ile 33° doğu boylamı yakınındadır.” cümlesi coğrafyanın hangi kavramını anlatır?",
+   "options": [
+    "Konum",
+    "Bölge",
+    "Değişim",
+    "Nüfus"
+   ],
+   "explanation": "Enlem ve boylam bir yerin mutlak konumunu gösterir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.10.1.1",
+   "prompt": "Benzer iklim özelliklerine sahip alanların sınırlandırılıp adlandırılması hangi kavramla ilgilidir?",
+   "options": [
+    "Bölge",
+    "Hareket",
+    "Ölçek",
+    "Zaman"
+   ],
+   "explanation": "Bölge, belirli özellikler bakımından benzerlik gösteren ve çevresinden ayrılan alandır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.10.1.1",
+   "prompt": "Antalya’da yetişen domatesin İstanbul’daki pazarlara taşınması en çok hangi kavrama örnektir?",
+   "options": [
+    "Mekânlar arası etkileşim",
+    "Doğal afet",
+    "Mutlak konum",
+    "Jeolojik zaman"
+   ],
+   "explanation": "İnsan, mal ve bilgi hareketi mekânları birbirine bağlar."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.10.1.1",
+   "type": "tf",
+   "prompt": "Bir yerin konumu yalnızca enlem ve boylam değerleriyle belirtilebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Konum, çevredeki yerlere göre de anlatılabilir. “Boğaz’ın iki yakasında” ifadesi göreceli konuma örnektir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.1",
+   "prompt": "Telefondaki navigasyon uygulaması bulunduğumuz yeri hangi teknolojiyle belirler?",
+   "options": [
+    "Uydularla konum belirleme (GPS)",
+    "Hava basıncı ölçümü (barometre)",
+    "Sismik dalga kaydı (sismograf)",
+    "Rüzgâr hızı ölçümü (anemometre)"
+   ],
+   "explanation": "Telefon, birden fazla uydudan gelen sinyallerle konumunu hesaplar."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.1",
+   "prompt": "Çiftçiler uzaktan algılamayı en çok hangi amaçla kullanır?",
+   "options": [
+    "Ekinlerin gelişimini izlemek",
+    "Tohumları toprağa eşit ekmek",
+    "Ürünleri pazara hızlı taşımak",
+    "Toprağı daha derin sürmek"
+   ],
+   "explanation": "Uydu ve dron görüntüleri bitki sağlığını ve su ihtiyacını geniş alanlarda gösterir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.1",
+   "prompt": "Yeni bir okul için en uygun yer aranırken CBS’nin en önemli yararı nedir?",
+   "options": [
+    "Farklı katmanları birlikte analiz etmesi",
+    "Okul binasının mimari planını çizmesi",
+    "Öğrencilerin not ortalamasını hesaplaması",
+    "Seçilen arsanın satış işlemini yapması"
+   ],
+   "explanation": "Nüfus, ulaşım, eğim ve fay hattı gibi katmanlar üst üste getirilerek uygun alanlar bulunur."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.1",
+   "type": "tf",
+   "prompt": "CBS’de bir nesnenin hem konumu hem de adı, nüfusu gibi bilgileri birlikte tutulabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu bilgilere öznitelik verisi denir. Haritadaki her nesneye bir tablo satırı bağlıdır."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.2",
+   "prompt": "İllerin nüfus yoğunluğunu haritada açık tondan koyu tona renklerle göstermek hangi yönteme örnektir?",
+   "options": [
+    "Koroplet yöntemi",
+    "İzohips yöntemi",
+    "Tarama yöntemi",
+    "Akış oku yöntemi"
+   ],
+   "explanation": "Koroplet, renklendirme yöntemidir. Ton koyulaştıkça değerin arttığı kabul edilir, böylece iller kolayca karşılaştırılır."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.2",
+   "prompt": "CBS’de bir göl, büyük ölçekli bir haritada hangi vektör veri türüyle gösterilir?",
+   "options": [
+    "Alan (poligon)",
+    "Nokta",
+    "Çizgi",
+    "Metin"
+   ],
+   "explanation": "Yüzölçümü olan göl, orman ve park gibi nesneler alanla; yollar çizgiyle gösterilir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.2",
+   "prompt": "Altlık harita nedir?",
+   "options": [
+    "Üzerine yeni verilerin eklendiği temel harita",
+    "Yalnızca denizlerin gösterildiği harita",
+    "Ölçeği bulunmayan kroki",
+    "Yalnızca nüfusu gösteren harita"
+   ],
+   "explanation": "Okul çevresini haritalarken yolların ve binaların yer aldığı altlık üzerine kendi verilerimizi ekleriz."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.10.2.2",
+   "type": "tf",
+   "prompt": "1/25.000 ölçekli harita, 1/500.000 ölçekli haritadan daha az ayrıntı gösterir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Paydası küçük olan haritanın ölçeği büyüktür. 1/25.000 ölçekli harita daha fazla ayrıntı gösterir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Okyanus tabanında levhaların birbirinden uzaklaştığı yerlerde hangi yer şekli oluşur?",
+   "options": [
+    "Okyanus ortası sırtı",
+    "Okyanus çukuru (hendek)",
+    "Kıvrım dağları",
+    "Kıyı kordonu"
+   ],
+   "explanation": "Yükselen magma katılaşarak yeni okyanus tabanını ve sırtı oluşturur. Hendekler levhaların yaklaştığı yerde görülür."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Yer içinde depremin başladığı noktaya ne ad verilir?",
+   "options": [
+    "İç merkez (odak)",
+    "Dış merkez",
+    "Fay aynası",
+    "Krater"
+   ],
+   "explanation": "Odağın yeryüzündeki en yakın noktası dış merkezdir (episantr)."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Levhaların hareket etmesinde temel etken nedir?",
+   "options": [
+    "Mantodaki konveksiyon akımları",
+    "Ay’ın çekim gücü",
+    "Rüzgârların yönü",
+    "Akarsuların akış hızı"
+   ],
+   "explanation": "Isınan malzemenin yükselip soğuyanın alçalmasıyla oluşan akımlar levhaları hareket ettirir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "type": "tf",
+   "prompt": "Kuzey Anadolu Fay Hattı, yanal hareketin görüldüğü doğrultu atımlı bir faydır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Fayın iki yanındaki bloklar yatay yönde birbirine göre yer değiştirir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "prompt": "Sıcaklık farkına bağlı fiziksel ufalanma en çok hangi alanda etkilidir?",
+   "options": [
+    "Çöllerde",
+    "Ekvatoral ormanlarda",
+    "Ilıman okyanus kıyılarında",
+    "Sürekli buzla kaplı alanlarda"
+   ],
+   "explanation": "Çöllerde gece-gündüz sıcaklık farkı büyüktür. Kayaçlar genleşip büzüldükçe parçalanır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "prompt": "Kimyasal çözünme en hızlı hangi iklim koşullarında gerçekleşir?",
+   "options": [
+    "Sıcak ve nemli",
+    "Soğuk ve kurak",
+    "Sıcak ve kurak",
+    "Soğuk ve nemli"
+   ],
+   "explanation": "Kimyasal çözünme için su gerekir, yüksek sıcaklık da tepkimeleri hızlandırır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "prompt": "Aşağıdaki karstik aşınım şekillerinden hangisi en küçüktür?",
+   "options": [
+    "Lapya",
+    "Dolin",
+    "Uvala",
+    "Polye"
+   ],
+   "explanation": "Boyutları küçükten büyüğe lapya, dolin, uvala ve polyedir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "type": "tf",
+   "prompt": "Granit, suda kolay çözündüğü için karstik şekillerin en çok görüldüğü kayaçtır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Karstik şekiller kalker, jips ve kaya tuzu gibi kolay çözünen kayaçlarda oluşur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Rüzgârın taşıdığı kumları biriktirmesiyle oluşan hilal biçimli kum tepesi hangisidir?",
+   "options": [
+    "Barkan",
+    "Falez",
+    "Sirk",
+    "Dev kazanı"
+   ],
+   "explanation": "Falez dalga, sirk buzul, dev kazanı ise akarsu aşındırmasıyla oluşur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Kıyılarda dalgaların kara kenarını aşındırmasıyla oluşan dik yamaca ne ad verilir?",
+   "options": [
+    "Falez (yalıyar)",
+    "Kumsal",
+    "Delta",
+    "Tombolo"
+   ],
+   "explanation": "Dalgalar yamacın altını oyar, üst kısım çöker ve dik bir yamaç oluşur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Aşağıdakilerden hangisi buzul biriktirme şeklidir?",
+   "options": [
+    "Moren (buzul taş)",
+    "Sirk",
+    "Hörgüç kaya",
+    "Tekne vadi"
+   ],
+   "explanation": "Moren, buzulun taşıyıp bıraktığı malzemedir. Öbürleri buzul aşındırmasıyla oluşur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "type": "tf",
+   "prompt": "Eğimin azaldığı yerde akarsuyun taşıma gücü de azalır ve birikim artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden dağ eteklerinde birikinti konileri ve birikinti yelpazeleri oluşur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.4",
+   "prompt": "Uzaktaki bir vadiyi sınıftan incelemek isteyen öğrenciler için en uygun araç hangisidir?",
+   "options": [
+    "Dijital yerküre",
+    "Barometre",
+    "Sismograf",
+    "Anemometre"
+   ],
+   "explanation": "Üç boyutlu uydu görüntüleriyle yer şekilleri araziye gitmeden incelenebilir. Buna sanal saha çalışması denir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.4",
+   "prompt": "Arazide bir yamacın hangi yöne baktığını belirlemek için hangi araç kullanılır?",
+   "options": [
+    "Pusula",
+    "Termometre",
+    "Higrometre",
+    "Plüviyometre"
+   ],
+   "explanation": "Pusula yön bulmayı sağlar. Higrometre nemi, plüviyometre yağışı ölçer."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.4",
+   "prompt": "Saha çalışmasında veriler toplandıktan sonra sıradaki adım hangisidir?",
+   "options": [
+    "Verileri sınıflandırıp yorumlamak",
+    "Araştırma sorusunu belirlemek",
+    "Gezi güzergâhını seçmek",
+    "Gerekli izinleri almak"
+   ],
+   "explanation": "Soru, güzergâh ve izin çalışmanın hazırlık aşamasındadır. Verilerden sonra analiz ve rapor gelir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.4",
+   "type": "tf",
+   "prompt": "Sanal saha çalışması yapabilmek için incelenen araziye gitmek zorunludur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sanal saha çalışması, arazinin uydu görüntüsü ve panoramik fotoğraf gibi dijital kaynaklarla incelenmesidir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.5",
+   "prompt": "Akarsu taşkın yatağına ev yapılması en çok hangi riski artırır?",
+   "options": [
+    "Taşkından zarar görme",
+    "Lav akıntısından zarar görme",
+    "Çığ altında kalma",
+    "Tsunamiden zarar görme"
+   ],
+   "explanation": "Taşkın yatağı, akarsuyun suları yükselince yayıldığı alandır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.5",
+   "prompt": "Eğimli yamaçlarda toprağın aşınmasını azaltmak için hangi yöntem kullanılır?",
+   "options": [
+    "Taraçalama",
+    "Tarlayı eğim yönünde sürme",
+    "Bitki örtüsünü yok etme",
+    "Nadası her yıl yapma"
+   ],
+   "explanation": "Taraçalama, yamacın basamaklandırılmasıdır. Taraçalar suyun akış hızını keser ve toprağı tutar."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.5",
+   "prompt": "Karadeniz’de dağların kıyıya paralel uzanması hangi sonucu doğurur?",
+   "options": [
+    "Kıyı ile iç kesim arasında ulaşımın zorlaşması",
+    "Kıyıda geniş ovaların oluşması",
+    "Deniz etkisinin iç kesimlere kadar girmesi",
+    "Kıyıda yağışın çok azalması"
+   ],
+   "explanation": "Dağlar bir duvar gibi uzanır; ulaşım geçitlerle sağlanır ve deniz etkisi içerilere sokulamaz."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.5",
+   "type": "tf",
+   "prompt": "Dağlık alanlarda kara yolları çoğunlukla geçitlerden ve vadilerden geçirilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yerler eğimin ve yükseltinin daha elverişli olduğu doğal geçiş alanlarıdır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.1",
+   "prompt": "Neolitik Dönem’de insanların yerleşik hayata geçmesinde en etkili gelişme hangisidir?",
+   "options": [
+    "Tarımın başlaması",
+    "Yazının bulunması",
+    "Sanayinin gelişmesi",
+    "Demir yollarının yapılması"
+   ],
+   "explanation": "Ekip biçmek, insanların tarlalarının yakınında kalıcı köyler kurmasını sağladı."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.1",
+   "prompt": "İzmir’in büyük bir liman şehri olarak gelişmesinde en etkili faktör hangisidir?",
+   "options": [
+    "Korunaklı körfezi ve verimli art bölgesi",
+    "Yüksek dağlarla iç kesimden ayrılması",
+    "Karasal iklimin etkisinde olması",
+    "Zengin taş kömürü yatakları"
+   ],
+   "explanation": "Dağların denize dik uzanması iç kesimle ulaşımı kolaylaştırır. Ege’nin ürünleri İzmir limanından gönderilir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.1",
+   "prompt": "İç Anadolu’da kırsal yerleşmelerin genellikle toplu olmasının temel nedeni nedir?",
+   "options": [
+    "Su kaynaklarının belirli yerlerde bulunması",
+    "Yağışın her mevsim bol olması",
+    "Arazinin çok engebeli olması",
+    "Ormanların geniş yer kaplaması"
+   ],
+   "explanation": "Evler su kaynaklarının çevresinde toplanır. Suyun bol, arazinin engebeli olduğu yerlerde ise dağınık yerleşme görülür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.1",
+   "type": "tf",
+   "prompt": "Yerleşmelerin gelişiminde yalnızca doğal faktörler etkilidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ulaşım, sanayi, ticaret, turizm ve yönetim gibi beşerî faktörler de yerleşmeleri büyütür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.2",
+   "prompt": "Aşağıdaki yerleşme ve öne çıkan fonksiyon eşleştirmelerinden hangisi doğrudur?",
+   "options": [
+    "Vatikan – dinî",
+    "Oxford – madencilik",
+    "Mekke – sanayi",
+    "Alanya – askerî"
+   ],
+   "explanation": "Oxford eğitim, Mekke dinî, Alanya ise turizm fonksiyonuyla öne çıkar."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.2",
+   "prompt": "Hollanda’daki Rotterdam şehri dünyada en çok hangi fonksiyonuyla tanınır?",
+   "options": [
+    "Liman",
+    "Madencilik",
+    "Kış turizmi",
+    "Dinî merkez"
+   ],
+   "explanation": "Rotterdam, Avrupa’nın en işlek limanlarından birine sahiptir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.2",
+   "prompt": "1923’ten sonra Ankara’nın hızla büyümesinde en etkili fonksiyon hangisidir?",
+   "options": [
+    "İdari",
+    "Liman",
+    "Madencilik",
+    "Tarım"
+   ],
+   "explanation": "Başkent olması kamu kurumlarını, memurları ve hizmetleri şehre çekti."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.2",
+   "type": "tf",
+   "prompt": "Bir şehir aynı anda birden fazla fonksiyona sahip olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İstanbul ticaret, sanayi, turizm, kültür ve liman fonksiyonlarını bir arada taşır."
   }
  ]
 }

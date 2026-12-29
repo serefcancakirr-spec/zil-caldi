@@ -266,6 +266,534 @@
     "Şabat – Hristiyanların cumartesi günü dinlenmesi"
    ],
    "explanation": "Paskalya, Hristiyanların Hz. İsa’nın dirildiğine inandıkları günü kutladıkları bayramdır. Sinagog ve Şabat Yahudiliğe aittir; Hristiyanların kutsal kitabı İncil’i de içeren Kitab-ı Mukaddes’tir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.1",
+   "prompt": "Allah’ın olacak her şeyi bir ölçü ve plana göre önceden bilip takdir etmesine ne ad verilir?",
+   "options": [
+    "Kader",
+    "Kaza",
+    "Tevekkül",
+    "Cüz’i irade"
+   ],
+   "explanation": "Kaza, takdir edilenin zamanı gelince gerçekleşmesidir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.1",
+   "prompt": "İnsanın elinden geleni yaptıktan sonra sonucu Allah’a bırakmasına ne denir?",
+   "options": [
+    "Tevekkül",
+    "Kaza",
+    "Ecel",
+    "Rızık"
+   ],
+   "explanation": "Hz. Peygamber, devesini bağlamadan bırakan kişiye önce devesini bağlayıp sonra tevekkül etmesini söylemiştir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.1",
+   "prompt": "Her canlı için belirlenmiş yaşam süresinin sona ermesi hangi kavramla ifade edilir?",
+   "options": [
+    "Ecel",
+    "Rızık",
+    "Kaza",
+    "Hidayet"
+   ],
+   "explanation": "Rızık, Allah’ın canlılara verdiği nimetlerdir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.1",
+   "type": "tf",
+   "prompt": "Tevekkül, hiçbir çaba göstermeden her şeyi Allah’tan beklemektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tevekkülden önce tedbir almak ve çalışmak gerekir. Çalışmadan beklemek yanlış bir kader anlayışıdır."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.2",
+   "prompt": "Allah’ın sınırsız iradesine ne ad verilir?",
+   "options": [
+    "Küllî irade",
+    "Cüz’i irade",
+    "Ortak irade",
+    "Geçici irade"
+   ],
+   "explanation": "İnsana verilen sınırlı seçme gücü ise cüz’i iradedir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.2",
+   "prompt": "Aşağıdakilerden hangisi insanın iradesi dışında olduğu için sorumlu tutulmadığı bir durumdur?",
+   "options": [
+    "Doğduğu ülke",
+    "Verdiği sözü tutmaması",
+    "Arkadaşına yalan söylemesi",
+    "Çevreyi kirletmesi"
+   ],
+   "explanation": "İnsan yalnızca seçerek yaptığı davranışlardan sorumludur."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.2",
+   "prompt": "Bir işin ahlaki sorumluluk doğurması için kişide hangi iki özelliğin birlikte bulunması gerekir?",
+   "options": [
+    "Akıl ve özgür irade",
+    "Zenginlik ve güç",
+    "Ün ve makam",
+    "Sağlık ve gençlik"
+   ],
+   "explanation": "Ne yaptığını bilmeyen ya da zorlanan kişi, aynı ölçüde sorumlu tutulmaz."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.2",
+   "type": "tf",
+   "prompt": "İslam’a göre bir şeyi unutarak ya da baskı altında yapan kişinin sorumluluğu, bilerek ve isteyerek yapanla aynı değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hadislerde yanılma, unutma ve zorlanma durumlarında sorumluluğun kaldırıldığı bildirilir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.3",
+   "prompt": "Bakara suresinin 286. ayetinde müminler “Rabbimiz! Unutur ya da yanılırsak bizi sorumlu tutma.” derler. Bu ifade ayetin hangi bölümüne örnektir?",
+   "options": [
+    "Dua bölümüne",
+    "Kıssa bölümüne",
+    "Miras hükmüne",
+    "Yemin bölümüne"
+   ],
+   "explanation": "Ayet önce sorumluluğun ölçüsünü açıklar, sonra müminlerin duasına yer verir."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.3",
+   "prompt": "Bakara suresinin 286. ayetindeki “Herkesin kazandığı iyilik kendi yararına, kötülük kendi zararınadır.” mesajı hangi ilkeyi anlatır?",
+   "options": [
+    "Sorumluluğun bireysel olmasını",
+    "Suçun aileye geçmesini",
+    "İyiliklerin karşılıksız kalmasını",
+    "Herkesin aynı sonucu almasını"
+   ],
+   "explanation": "Herkes kendi yaptıklarının karşılığını görür, başkasının günahını yüklenmez."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.3",
+   "prompt": "Bakara suresinin 286. ayetine göre hastalığı nedeniyle oruç tutamayan birinin durumu nasıl değerlendirilir?",
+   "options": [
+    "Gücü yettiği kadarından sorumludur.",
+    "Her durumda cezalandırılır.",
+    "Bütün ibadetlerden tamamen muaftır.",
+    "Yerine komşusu sorumlu olur."
+   ],
+   "explanation": "Allah kişiye taşıyabileceğinden fazlasını yüklemez. İbadetlerde hasta ve yolcu için kolaylıklar vardır."
+  },
+  {
+   "theme": "Kader, İrade ve Sorumluluk",
+   "outcome": "DKAB.11.1.3",
+   "type": "tf",
+   "prompt": "“Amenerrasulü” adıyla bilinen ayetler, Bakara suresinin ilk iki ayetidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Amenerrasulü”, surenin son iki ayeti olan 285 ve 286. ayetlerdir."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.1",
+   "prompt": "Dinin toplumla karşılıklı ilişkisini inceleyen bilim dalı hangisidir?",
+   "options": [
+    "Din sosyolojisi",
+    "Din psikolojisi",
+    "Dinler tarihi",
+    "Din felsefesi"
+   ],
+   "explanation": "Din psikolojisi bireyin dinî duygu ve davranışlarını, dinler tarihi dinlerin doğuşunu ve gelişimini inceler."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.1",
+   "prompt": "İslam âlimlerinin tanımına göre din, akıl sahiplerini neye yönelten ilahî bir kanundur?",
+   "options": [
+    "Kendi istekleriyle iyiye",
+    "Zorla itaat etmeye",
+    "Yalnızca dünya malına",
+    "Toplumdan uzaklaşmaya"
+   ],
+   "explanation": "Tanımda insanın aklı ve özgür iradesi vurgulanır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.1",
+   "prompt": "Dinin temel iddialarını akla dayanarak, eleştirel ve tutarlı biçimde inceleyen disiplin hangisidir?",
+   "options": [
+    "Din felsefesi",
+    "Din psikolojisi",
+    "Dinler tarihi",
+    "Din sosyolojisi"
+   ],
+   "explanation": "Tanrı’nın varlığı, kötülük problemi ve ölümden sonraki hayat gibi konuları tartışır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.1",
+   "type": "tf",
+   "prompt": "Dinin farklı bilim dallarına göre farklı tanımlarının yapılmasının nedeni, her birinin dine başka bir açıdan bakmasıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Psikolog bireyin yaşantısını, sosyolog toplumsal işlevini, ilahiyatçı kutsal kaynağını öne çıkarır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.2",
+   "prompt": "Bilim ile dinin alanlarını karşılaştıran aşağıdaki ifadelerden hangisi uygundur?",
+   "options": [
+    "Bilim olayların nasıl işlediğini, din ise hayatın anlam ve amacını da ele alır.",
+    "Bilim yalnızca duayla, din yalnızca deneyle ilgilenir.",
+    "Bilim ahlak kuralları koyar, din yalnızca ölçüm yapar.",
+    "İkisi de yalnızca geçmiş olayları inceler."
+   ],
+   "explanation": "Soruları ve yöntemleri farklıdır; aynı konuya farklı açılardan bakabilirler."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.2",
+   "prompt": "“İlk emri ‘Oku!’ olan bir din, bilgiye ve araştırmaya değer verir.” cümlesi hangi surenin ilk ayetlerine dayanır?",
+   "options": [
+    "Alak suresi",
+    "İhlas suresi",
+    "Fil suresi",
+    "Kevser suresi"
+   ],
+   "explanation": "Alak suresinin ilk beş ayeti, Hz. Peygamber’e gelen ilk vahiydir."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.2",
+   "prompt": "Cebir alanındaki eseriyle matematiğin gelişmesine öncülük eden Müslüman bilgin kimdir?",
+   "options": [
+    "Hârizmî",
+    "İmam Buhârî",
+    "Mimar Sinan",
+    "Itrî"
+   ],
+   "explanation": "“Algoritma” sözcüğü onun adından, “cebir” sözcüğü eserinin adından gelir."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.2",
+   "type": "tf",
+   "prompt": "Zümer suresinin 9. ayetinde bilenlerle bilmeyenlerin eşit olduğu bildirilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette “Hiç bilenlerle bilmeyenler bir olur mu?” diye sorularak bilginin değeri vurgulanır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.3",
+   "prompt": "Suyun üzerine serpilen boyaların kâğıda aktarılmasıyla yapılan geleneksel sanat hangisidir?",
+   "options": [
+    "Ebru",
+    "Hat",
+    "Tezhip",
+    "Çini"
+   ],
+   "explanation": "Hat güzel yazı, tezhip altınla süsleme, çini ise sırlı seramik sanatıdır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.3",
+   "prompt": "Dinî musikinin önemli eserlerinden “Segâh Tekbir”in bestecisi olarak bilinen sanatçı kimdir?",
+   "options": [
+    "Itrî",
+    "Mimar Sinan",
+    "Şeyh Hamdullah",
+    "Levnî"
+   ],
+   "explanation": "Şeyh Hamdullah hattat, Levnî minyatür sanatçısı, Mimar Sinan ise mimardır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.3",
+   "prompt": "Süleyman Çelebi’nin Hz. Peygamber sevgisini anlatan ünlü eseri “Vesîletü’n-Necât” halk arasında hangi adla bilinir?",
+   "options": [
+    "Mevlit",
+    "Mesnevi",
+    "Siyer",
+    "İlahi"
+   ],
+   "explanation": "Mevlit, özellikle Hz. Peygamber’in doğumuyla ilgili bölümleriyle tanınır ve törenlerde okunur."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.3",
+   "type": "tf",
+   "prompt": "Camilerdeki kubbe, hat ve çini süslemeleri, dinin mimari ve süsleme sanatlarına etkisini gösterir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sanatçılar inançlarını ve güzellik anlayışlarını eserlerine yansıtmışlardır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.4",
+   "prompt": "Âl-i İmrân suresinin 190. ayetinde göklerin ve yerin yaratılışında kimler için deliller olduğu bildirilir?",
+   "options": [
+    "Akıl sahipleri",
+    "Zenginler",
+    "Şairler",
+    "Yöneticiler"
+   ],
+   "explanation": "Ayette geçen “ulü’l-elbâb” ifadesi, akl-ı selim sahibi kişiler anlamına gelir."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.4",
+   "prompt": "Âl-i İmrân suresinin 191. ayetine göre akıl sahipleri Allah’ı ne zaman anarlar?",
+   "options": [
+    "Ayakta, otururken ve yatarken",
+    "Yalnızca sabah vakti",
+    "Yalnızca sıkıntıya düşünce",
+    "Yalnızca camideyken"
+   ],
+   "explanation": "Bu ifade, Allah’ı hayatın her anında hatırlamayı anlatır."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.4",
+   "prompt": "Âl-i İmrân suresinin 191. ayetindeki “Rabbimiz! Sen bunu boş yere yaratmadın.” sözü hangi düşünceyi dile getirir?",
+   "options": [
+    "Evrenin bir amacı olduğunu",
+    "Evrenin rastgele oluştuğunu",
+    "Doğanın incelenemeyeceğini",
+    "Evrenin sonsuz olduğunu"
+   ],
+   "explanation": "Evren üzerinde düşünen insan, onun bir anlam ve amaçla yaratıldığını fark eder."
+  },
+  {
+   "theme": "Din, Felsefe, Bilim ve Sanat",
+   "outcome": "DKAB.11.2.4",
+   "type": "tf",
+   "prompt": "Âl-i İmrân suresinin 190-191. ayetlerinde yalnızca Allah’ı anmaktan söz edilir, düşünmeye yer verilmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette hem Allah’ı anmak (zikir) hem de yaratılış üzerinde düşünmek (tefekkür) birlikte geçer."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.1",
+   "prompt": "Kültür ile medeniyet arasındaki farkı en iyi anlatan ifade hangisidir?",
+   "options": [
+    "Kültür bir topluma özgü, medeniyet birçok topluma ortaktır.",
+    "Kültür yalnızca teknolojiden, medeniyet yalnızca dilden oluşur.",
+    "Kültür değişmez, medeniyet her yıl değişir.",
+    "Kültür yazılı, medeniyet sözlü olmak zorundadır."
+   ],
+   "explanation": "Türk, Arap ve Fars kültürleri birbirinden farklıdır ama ortak İslam medeniyetine katkı sağlamıştır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.1",
+   "prompt": "Hz. Peygamber’in Medine’de yaptırdığı mescidin yanındaki, eğitim gören sahabilerin kaldığı yere ne ad verilir?",
+   "options": [
+    "Suffe",
+    "Beytülhikme",
+    "Darüşşifa",
+    "Nizamiye"
+   ],
+   "explanation": "Suffe, İslam eğitim kurumlarının ilk örneklerinden sayılır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.1",
+   "prompt": "İslam medeniyetinin oluşumunda çeviri çalışmalarının rolü nedir?",
+   "options": [
+    "Başka toplumların bilgisinden yararlanmayı sağlaması",
+    "Yeni bilgi üretilmesini engellemesi",
+    "Yalnızca şiirlerin aktarılması",
+    "Arapçanın kullanımını sona erdirmesi"
+   ],
+   "explanation": "Yunan, Hint ve İran eserleri çevrildi. Müslüman bilginler bunları eleştirip geliştirdiler."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.1",
+   "type": "tf",
+   "prompt": "Medeniyetler birbirinden etkilenerek gelişir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İslam medeniyeti öncekilerden yararlanmış, bilim ve felsefedeki birikimiyle Avrupa’yı da etkilemiştir."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.2",
+   "prompt": "Endülüs İslam medeniyetinin İspanya’daki ünlü mimari eseri hangisidir?",
+   "options": [
+    "Elhamra Sarayı",
+    "Tac Mahal",
+    "Selimiye Camii",
+    "Kubbetü’s-Sahra"
+   ],
+   "explanation": "Elhamra Gırnata’dadır. Tac Mahal Hindistan’da, Selimiye Edirne’de, Kubbetü’s-Sahra Kudüs’tedir."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.2",
+   "prompt": "Cerrahlık aletlerinin çizimlerine de yer verdiği et-Tasrîf adlı eseriyle tanınan Endülüslü hekim kimdir?",
+   "options": [
+    "Zehrâvî",
+    "İbn Haldun",
+    "Bîrûnî",
+    "Ali Kuşçu"
+   ],
+   "explanation": "İbn Haldun tarih ve toplum bilimiyle, Bîrûnî ve Ali Kuşçu gök bilimiyle öne çıkmıştır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.2",
+   "prompt": "“Mukaddime” adlı eseriyle tarih felsefesi ve sosyolojinin öncülerinden sayılan bilgin kimdir?",
+   "options": [
+    "İbn Haldun",
+    "İbnü’l-Heysem",
+    "Fârâbî",
+    "Câbir bin Hayyân"
+   ],
+   "explanation": "İbnü’l-Heysem optik, Fârâbî felsefe ve musiki, Câbir bin Hayyân kimya alanındaki çalışmalarıyla tanınır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.2",
+   "type": "tf",
+   "prompt": "Buhara ve Semerkant, İslam medeniyetinin Endülüs’teki ilim merkezleridir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu şehirler Orta Asya’da, Maveraünnehir bölgesindedir. Endülüs’ün ilim merkezlerine Kurtuba örnektir."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.3",
+   "prompt": "İslam medeniyetinde bilimsel üretimin yeniden güçlenmesine hangisi en çok katkı sağlar?",
+   "options": [
+    "Eleştirel düşünmeyi ve araştırmayı desteklemek",
+    "Geçmişle yalnızca övünmek",
+    "Başka toplumların bilgisini reddetmek",
+    "Eğitimi yalnızca belirli kişilere vermek"
+   ],
+   "explanation": "Geçmişteki başarıların temelinde de araştırma, çeviri ve özgün üretim vardı."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.3",
+   "prompt": "Müslüman toplumların günümüzde yardımlaşmasını güçlendiren uygulamaya hangisi örnektir?",
+   "options": [
+    "Uluslararası insani yardım kuruluşlarının ortak çalışması",
+    "Her ülkenin yalnızca kendi çıkarını düşünmesi",
+    "Bilgi paylaşımının yasaklanması",
+    "Mezhep farklarının çatışmaya dönüştürülmesi"
+   ],
+   "explanation": "Ortak çalışmalar dayanışmayı artırır ve toplumlar arasında güven oluşturur."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.3",
+   "prompt": "Tarihî bir caminin aslına uygun restore edilip eğitim amacıyla da kullanılması neye örnektir?",
+   "options": [
+    "Medeniyet mirasını yaşatarak geleceğe taşımaya",
+    "Geçmişi bütünüyle unutmaya",
+    "Eserin tarihî değerini yok etmeye",
+    "Mirasa yalnızca maddi kazanç olarak bakmaya"
+   ],
+   "explanation": "Kültürel miras, korunup günün ihtiyaçlarıyla buluşturulduğunda yaşamaya devam eder."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.3",
+   "type": "tf",
+   "prompt": "Bir medeniyetin canlı kalması, temel değerlerini korurken çağın ihtiyaçlarına cevap üretmesine bağlıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Değerler korunmazsa kimlik, yenilik olmazsa etki kaybolur."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.4",
+   "prompt": "Rûm suresinin 9. ayetinde önceki toplumların hangi özellikleri anlatılır?",
+   "options": [
+    "Daha güçlü oldukları ve yeryüzünü imar ettikleri",
+    "Hiç yerleşik hayata geçmedikleri",
+    "Kendilerine peygamber gelmediği",
+    "Yalnızca ticaretle uğraştıkları"
+   ],
+   "explanation": "Güçlü olmalarına rağmen peygamberlerini yalanlayıp kendilerine zulmettikleri için yok olmuşlardır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.4",
+   "prompt": "Rûm suresinin 9. ayetindeki “Allah onlara zulmediyor değildi, onlar kendilerine zulmediyorlardı.” ifadesinden hangi sonuç çıkar?",
+   "options": [
+    "Toplumlar kendi davranışlarının sonucunu yaşar.",
+    "Toplumların çöküşü tamamen rastlantıdır.",
+    "İnsanlar yaptıklarından sorumlu değildir.",
+    "Güçlü toplumlar hiçbir zaman yıkılmaz."
+   ],
+   "explanation": "Ayet, çöküşün nedeninin toplumların haksızlıkları ve hakikati reddetmeleri olduğunu bildirir."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.4",
+   "prompt": "Rûm suresinin 9. ayetinin öğüdüne uygun davranış hangisidir?",
+   "options": [
+    "Tarihî kalıntıları gezip geçmişten ders çıkarmak",
+    "Tarihî yerleri görmekten kaçınmak",
+    "Geçmiş toplumları hiç araştırmamak",
+    "Yalnızca eski yapıların fotoğrafını paylaşmak"
+   ],
+   "explanation": "Ayette yeryüzünde gezip öncekilerin sonunun nasıl olduğuna bakmaya çağrı vardır."
+  },
+  {
+   "theme": "İslam Medeniyeti ve Gönül Coğrafyamız",
+   "outcome": "DKAB.11.3.4",
+   "type": "tf",
+   "prompt": "Rûm suresinin 9. ayetine göre maddi güç, bir toplumun ayakta kalması için tek başına yeterlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayet, daha güçlü toplumların da peygamberlerini yalanladıkları için yok olduğunu hatırlatır."
   }
  ]
 }

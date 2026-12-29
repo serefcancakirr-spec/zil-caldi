@@ -252,6 +252,246 @@
     "Bu şiir yazılmış en güzel şiirdir."
    ],
    "explanation": "Suyun kaynama noktası deneyle sınanabilir, yani yanlışlanabilir. Görünmez ve ölçülemez bir varlık ya da bir değer yargısı deneyle sınanamaz."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "Aşağıdaki sorulardan hangisi felsefi bir sorudur?",
+   "options": [
+    "Adalet nedir?",
+    "Su kaç derecede kaynar?",
+    "Türkiye’nin en uzun nehri hangisidir?",
+    "Bu kitap kaç sayfadır?"
+   ],
+   "explanation": "Felsefi sorular gözlemle ya da ölçümle kesin olarak cevaplanamaz; kavramları ve ilkeleri sorgular."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "Düşüncenin kendi üzerine dönüp kendini sorgulamasına felsefede ne ad verilir?",
+   "options": [
+    "Refleksif düşünme",
+    "Mitolojik düşünme",
+    "Dogmatik düşünme",
+    "Gündelik düşünme"
+   ],
+   "explanation": "Refleksif düşünen kişi yalnızca “Ne biliyorum?” demez, “Bildiğimi nasıl biliyorum?” diye de sorar."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "“Yeni bir felsefi görüş, öncekileri geçersiz kılmaz; Platon bugün de okunur.” cümlesi felsefenin hangi özelliğini anlatır?",
+   "options": [
+    "Birikimli (yığılan) olması",
+    "Deneye dayanması",
+    "Kesin sonuçlar vermesi",
+    "Pratik fayda sağlaması"
+   ],
+   "explanation": "Felsefede görüşler üst üste eklenir. Eski filozofların soruları bugün de tartışılır."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "type": "tf",
+   "prompt": "Felsefede bir soru cevaplandıktan sonra bir daha tartışılmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Felsefede cevaplar yeni sorular doğurur. Karl Jaspers’e göre felsefede sorular cevaplardan daha önemlidir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "Bir varlığın zihindeki genel tasarımına ne ad verilir?",
+   "options": [
+    "Kavram",
+    "Terim",
+    "Önerme",
+    "Çıkarım"
+   ],
+   "explanation": "“Ağaç” dendiğinde zihnimizde oluşan genel tasarım kavramdır, “ağaç” sözcüğü ise terimdir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "Bir kavramın dildeki ifadesine ne ad verilir?",
+   "options": [
+    "Terim",
+    "Kavram",
+    "Yargı",
+    "Öncül"
+   ],
+   "explanation": "Kavram zihindedir, terim onu söze ya da yazıya döker."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "Wittgenstein “Dilimin sınırları dünyamın sınırlarıdır.” der. Bu sözde ne vurgulanır?",
+   "options": [
+    "Dilin düşünme ve anlama ufkumuzu belirlediği",
+    "Dilin düşünceden bağımsız olduğu",
+    "Herkesin aynı dili konuşması gerektiği",
+    "Dünyanın yalnızca sözcüklerden oluştuğu"
+   ],
+   "explanation": "Dile getirebildiklerimiz, üzerinde düşünüp paylaşabildiklerimizi de belirler."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "type": "tf",
+   "prompt": "Aynı kavram, farklı dillerde farklı terimlerle ifade edilebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Türkçedeki “özgürlük” ile İngilizcedeki “freedom” aynı kavramın farklı dillerdeki ifadeleridir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "Aşağıdaki cümlelerden hangisi bir önermedir?",
+   "options": [
+    "İstanbul başkenttir.",
+    "Lütfen kapıyı kapat.",
+    "Bugün hava nasıl?",
+    "Keşke yağmur yağsa!"
+   ],
+   "explanation": "Önerme doğru ya da yanlış değer alabilen cümledir. “İstanbul başkenttir.” yanlış bir önermedir. Emir, soru ve dilek cümleleri önerme değildir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "Bir argümanda sonucu desteklemek için öne sürülen önermelere ne ad verilir?",
+   "options": [
+    "Öncül",
+    "Terim",
+    "Çelişki",
+    "Tanım"
+   ],
+   "explanation": "Argüman, öncüllerden ve onlara dayanan bir sonuçtan oluşur."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "“Dünya’da atmosfer ve yaşam var. Şu gezegende de atmosfer var, öyleyse orada da yaşam olabilir.” Bu akıl yürütme hangi türdendir?",
+   "options": [
+    "Analoji",
+    "Tümdengelim",
+    "Tümevarım",
+    "Çelişki"
+   ],
+   "explanation": "Analojide iki şeyin benzerliğine dayanarak birindeki özelliğin öbüründe de olacağı düşünülür. Sonuç kesin değildir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "type": "tf",
+   "prompt": "Öncülleri doğru olan her akıl yürütme geçerlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Geçerlilik için sonucun öncüllerden zorunlu olarak çıkması gerekir. Öncüllerin doğru olması tek başına yetmez."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "“Var olan her şeyin temeli maddedir; düşünce de maddenin ürünüdür.” Bu görüş hangi akıma aittir?",
+   "options": [
+    "Materyalizm",
+    "İdealizm",
+    "Nihilizm",
+    "Düalizm"
+   ],
+   "explanation": "Materyalizm varlığın temelini madde, idealizm ise düşünce (idea) olarak görür."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "Gerçek varlığın değişmeyen idealar olduğunu, duyularla algılanan dünyanın ise onların gölgesi olduğunu savunan filozof kimdir?",
+   "options": [
+    "Platon",
+    "Demokritos",
+    "Thales",
+    "Herakleitos"
+   ],
+   "explanation": "Platon bu düşüncesini mağara benzetmesiyle anlatır."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "“Hiçbir şey yoktur; olsa bile bilinemez.” diyen Gorgias’ın görüşü varlık felsefesinde hangi akımla ilişkilendirilir?",
+   "options": [
+    "Nihilizm",
+    "Realizm",
+    "Materyalizm",
+    "İdealizm"
+   ],
+   "explanation": "Nihilizm varlığın gerçekliğini reddeder. Realizm ise varlığın zihinden bağımsız olarak var olduğunu savunur."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "type": "tf",
+   "prompt": "Descartes, varlığı madde ve ruh olarak iki ayrı temele dayandırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu görüşe düalizm (ikicilik) denir."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "Doğru bilginin kaynağının akıl olduğunu savunan görüş hangisidir?",
+   "options": [
+    "Rasyonalizm",
+    "Empirizm",
+    "Septisizm",
+    "Pragmatizm"
+   ],
+   "explanation": "Rasyonalizm aklı, empirizm deneyi temel alır. Descartes rasyonalizmin önemli temsilcilerindendir."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "Bilgi felsefesinde bilginin oluşması için gereken iki öge hangisidir?",
+   "options": [
+    "Özne ve nesne",
+    "Madde ve ruh",
+    "Öncül ve sonuç",
+    "İyi ve kötü"
+   ],
+   "explanation": "Bilgi, bilen özne ile bilinen nesne arasında kurulan ilişkinin ürünüdür."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "Bir bilginin, doğru kabul edilen öbür bilgilerle çelişmiyorsa doğru sayılması hangi doğruluk ölçütüdür?",
+   "options": [
+    "Tutarlılık",
+    "Uygunluk",
+    "Yarar",
+    "Apaçıklık"
+   ],
+   "explanation": "Uygunlukta bilginin nesnesiyle örtüşmesine, yararda ise işe yaramasına bakılır."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "type": "tf",
+   "prompt": "Septikler (kuşkucular), insanın kesin ve doğru bilgiye kolayca ulaşabileceğini savunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Septikler doğru bilginin imkânından kuşku duyar. Pyrrhon bu görüşün önemli temsilcisidir."
   }
  ]
 }

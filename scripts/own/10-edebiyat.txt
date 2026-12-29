@@ -1,0 +1,58 @@
+# TDE2.3 @ Sözün Ezgisi
+? İslamiyet öncesi Türk edebiyatındaki koşukların nazım birimi hangisidir?
+= Dörtlük | Beyit | Bent | Üçlük
+> Koşuklar dörtlüklerle ve hece ölçüsüyle söylenir. Beyit, divan şiirinde sık kullanılan birimdir.
+? Halk şairinin koşmanın son dörtlüğünde adını ya da mahlasını söylemesine ne ad verilir?
+= Tapşırma | Redif | Kavuştak | Ayak
+> Tapşırma sayesinde şiirin kime ait olduğu anlaşılır.
+? Türkülerde her bentten sonra tekrarlanan bölüme ne ad verilir?
+= Kavuştak (nakarat) | Mahlas | Matla | Tekerleme
+> Türkü, asıl sözlerin bulunduğu bentlerden ve tekrarlanan kavuştaktan oluşur.
+? Yiğitlik ve kahramanlık konularını coşkulu bir dille işleyen koşma türü hangisidir?
+= Koçaklama | Güzelleme | Taşlama | Ağıt
+> Güzelleme sevgi ve doğayı, taşlama eleştiriyi, ağıt ölüm acısını işler. Köroğlu koçaklamalarıyla tanınır.
+? Koşmanın yaygın uyak düzeni aşağıdakilerden hangisidir?
+= abab / cccb / dddb | aa / ba / ca | aaxa | abba / abba / ccd
+> aa / ba / ca gazelin, aaxa maninin uyak düzenidir.
+# TDE2.2 @ Sözün Ezgisi
+? “Dandini dandini dastana / Danalar girmiş bostana” dizeleri hangi halk edebiyatı türüne aittir?
+= Ninni | Ağıt | Destan | Koçaklama
+> Ninniler, çocukları uyutmak için ezgiyle söylenen anonim ürünlerdir.
+? “Bir varmış, bir yokmuş. Uzak bir ülkede bir padişah yaşarmış.” Bu giriş masalın hangi özelliğini gösterir?
+= Yer ve zamanın belirsiz olması | Olayların belgelere dayanması | Kahramanların tarihî kişiler olması | Ölçülü ve uyaklı yazılması
+> Masallarda olayların nerede ve ne zaman geçtiği belirsizdir.
+T Koşuklar hece ölçüsüyle söylenmiştir.
+> Hece ölçüsü Türk şiirinin millî ölçüsüdür. Aruz, İslamiyet’in etkisiyle kullanılmaya başlanmıştır.
+F Koşmalar aruz ölçüsüyle ve beyitlerle yazılır.
+> Koşma hece ölçüsüyle, genellikle 11’li kalıpla ve dörtlüklerle söylenir.
+T İslamiyet öncesinde ölen kişinin ardından duyulan acıyı anlatan şiirlere sagu denir.
+> Sagular yuğ adı verilen cenaze törenlerinde söylenirdi. Alp Er Tunga Sagusu buna örnektir.
+# TDE2.3 @ Kelimelerin Ritmi
+? Gazelin ilk beytine ne ad verilir?
+= Matla | Makta | Beytülgazel | Taç beyit
+> Matla beytinin dizeleri kendi arasında uyaklıdır. Makta son beyit, beytülgazel en güzel beyittir.
+? Kasidede asıl övgünün yapıldığı bölüm hangisidir?
+= Methiye | Nesib | Fahriye | Dua
+> Nesib giriş bölümüdür, fahriyede şair kendini över, dua bölümünde övülen kişi için iyi dilekler söylenir.
+? Divan şiirinde temel olarak hangi ölçü kullanılır?
+= Aruz | Hece | Serbest | Durak
+> Aruz, hecelerin uzunluk ve kısalığına dayanır. Hece ölçüsü ise halk şiirinde yaygındır.
+? Cumhuriyet Dönemi’nde saf şiir anlayışına uygun şiirler yazan sanatçı hangisidir?
+= Ahmet Hamdi Tanpınar | Ömer Seyfettin | Ziya Gökalp | Namık Kemal
+> Tanpınar şiirlerinde zaman, rüya ve ahenge önem vermiştir.
+? Redif nedir?
+= Dize sonlarında aynı görevdeki eklerin ya da sözcüklerin tekrarı | Dizelerdeki hece sayısının eşit olması | Şairin şiirde adını kullanması | Bir varlığın başka bir varlığa benzetilmesi
+> Rediften önceki ses benzerliği ise uyaktır.
+# TDE2.2 @ Kelimelerin Ritmi
+? Saf şiir anlayışında şairin öncelikli amacı nedir?
+= Dilde güzellik ve ahenk oluşturmak | Topluma siyasi mesaj vermek | Tarihî bilgileri aktarmak | Günlük olayları haberleştirmek
+> Bu anlayışta şiir bir düşünceyi öğretmek için değil, estetik bir etki oluşturmak için yazılır.
+? Bir sanatçıyla söyleşi yapacak öğrencinin en doğru hazırlığı hangisidir?
+= Sanatçıyı araştırıp açık uçlu sorular hazırlamak | Yalnızca “evet” ya da “hayır” ile yanıtlanan sorular yazmak | Sorulacakları önceden düşünmemek | Verilecek cevapları kendisi yazmak
+> Açık uçlu sorular, konuğun düşüncelerini ayrıntılı anlatmasını sağlar.
+F Kasidenin nesib bölümünde övülen devlet büyüğü için dua edilir.
+> Nesib, bahar ya da sevgili gibi konuların işlendiği giriş bölümüdür. Dua kasidenin son bölümüdür.
+F Saf şiir anlayışına göre şiir, topluma ders vermek için yazılmalıdır.
+> Saf şiirde öğreticilikten kaçınılır; ses, imge ve ahenk öne çıkar.
+T Gazelde şairin mahlası genellikle son beyitte yer alır.
+> Son beyte makta denir. Fuzuli ve Baki gibi şairler mahlaslarını bu beyitte kullanmıştır.

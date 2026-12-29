@@ -254,6 +254,246 @@
     "Ömer Seyfettin, Millî Edebiyat Dönemi’nin Önemli Hikâyecilerindendir."
    ],
    "explanation": "Kişi adları ve edebî dönem adları (Millî Edebiyat Dönemi) büyük harfle başlar. Cümlenin içindeki diğer kelimeler küçük harfle yazılır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "İslamiyet öncesi Türk edebiyatındaki koşukların nazım birimi hangisidir?",
+   "options": [
+    "Dörtlük",
+    "Beyit",
+    "Bent",
+    "Üçlük"
+   ],
+   "explanation": "Koşuklar dörtlüklerle ve hece ölçüsüyle söylenir. Beyit, divan şiirinde sık kullanılan birimdir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "Halk şairinin koşmanın son dörtlüğünde adını ya da mahlasını söylemesine ne ad verilir?",
+   "options": [
+    "Tapşırma",
+    "Redif",
+    "Kavuştak",
+    "Ayak"
+   ],
+   "explanation": "Tapşırma sayesinde şiirin kime ait olduğu anlaşılır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "Türkülerde her bentten sonra tekrarlanan bölüme ne ad verilir?",
+   "options": [
+    "Kavuştak (nakarat)",
+    "Mahlas",
+    "Matla",
+    "Tekerleme"
+   ],
+   "explanation": "Türkü, asıl sözlerin bulunduğu bentlerden ve tekrarlanan kavuştaktan oluşur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "Yiğitlik ve kahramanlık konularını coşkulu bir dille işleyen koşma türü hangisidir?",
+   "options": [
+    "Koçaklama",
+    "Güzelleme",
+    "Taşlama",
+    "Ağıt"
+   ],
+   "explanation": "Güzelleme sevgi ve doğayı, taşlama eleştiriyi, ağıt ölüm acısını işler. Köroğlu koçaklamalarıyla tanınır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.3",
+   "prompt": "Koşmanın yaygın uyak düzeni aşağıdakilerden hangisidir?",
+   "options": [
+    "abab / cccb / dddb",
+    "aa / ba / ca",
+    "aaxa",
+    "abba / abba / ccd"
+   ],
+   "explanation": "aa / ba / ca gazelin, aaxa maninin uyak düzenidir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Dandini dandini dastana / Danalar girmiş bostana” dizeleri hangi halk edebiyatı türüne aittir?",
+   "options": [
+    "Ninni",
+    "Ağıt",
+    "Destan",
+    "Koçaklama"
+   ],
+   "explanation": "Ninniler, çocukları uyutmak için ezgiyle söylenen anonim ürünlerdir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Bir varmış, bir yokmuş. Uzak bir ülkede bir padişah yaşarmış.” Bu giriş masalın hangi özelliğini gösterir?",
+   "options": [
+    "Yer ve zamanın belirsiz olması",
+    "Olayların belgelere dayanması",
+    "Kahramanların tarihî kişiler olması",
+    "Ölçülü ve uyaklı yazılması"
+   ],
+   "explanation": "Masallarda olayların nerede ve ne zaman geçtiği belirsizdir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Koşuklar hece ölçüsüyle söylenmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hece ölçüsü Türk şiirinin millî ölçüsüdür. Aruz, İslamiyet’in etkisiyle kullanılmaya başlanmıştır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Koşmalar aruz ölçüsüyle ve beyitlerle yazılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Koşma hece ölçüsüyle, genellikle 11’li kalıpla ve dörtlüklerle söylenir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "İslamiyet öncesinde ölen kişinin ardından duyulan acıyı anlatan şiirlere sagu denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sagular yuğ adı verilen cenaze törenlerinde söylenirdi. Alp Er Tunga Sagusu buna örnektir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Gazelin ilk beytine ne ad verilir?",
+   "options": [
+    "Matla",
+    "Makta",
+    "Beytülgazel",
+    "Taç beyit"
+   ],
+   "explanation": "Matla beytinin dizeleri kendi arasında uyaklıdır. Makta son beyit, beytülgazel en güzel beyittir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Kasidede asıl övgünün yapıldığı bölüm hangisidir?",
+   "options": [
+    "Methiye",
+    "Nesib",
+    "Fahriye",
+    "Dua"
+   ],
+   "explanation": "Nesib giriş bölümüdür, fahriyede şair kendini över, dua bölümünde övülen kişi için iyi dilekler söylenir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Divan şiirinde temel olarak hangi ölçü kullanılır?",
+   "options": [
+    "Aruz",
+    "Hece",
+    "Serbest",
+    "Durak"
+   ],
+   "explanation": "Aruz, hecelerin uzunluk ve kısalığına dayanır. Hece ölçüsü ise halk şiirinde yaygındır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Cumhuriyet Dönemi’nde saf şiir anlayışına uygun şiirler yazan sanatçı hangisidir?",
+   "options": [
+    "Ahmet Hamdi Tanpınar",
+    "Ömer Seyfettin",
+    "Ziya Gökalp",
+    "Namık Kemal"
+   ],
+   "explanation": "Tanpınar şiirlerinde zaman, rüya ve ahenge önem vermiştir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.3",
+   "prompt": "Redif nedir?",
+   "options": [
+    "Dize sonlarında aynı görevdeki eklerin ya da sözcüklerin tekrarı",
+    "Dizelerdeki hece sayısının eşit olması",
+    "Şairin şiirde adını kullanması",
+    "Bir varlığın başka bir varlığa benzetilmesi"
+   ],
+   "explanation": "Rediften önceki ses benzerliği ise uyaktır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "Saf şiir anlayışında şairin öncelikli amacı nedir?",
+   "options": [
+    "Dilde güzellik ve ahenk oluşturmak",
+    "Topluma siyasi mesaj vermek",
+    "Tarihî bilgileri aktarmak",
+    "Günlük olayları haberleştirmek"
+   ],
+   "explanation": "Bu anlayışta şiir bir düşünceyi öğretmek için değil, estetik bir etki oluşturmak için yazılır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "Bir sanatçıyla söyleşi yapacak öğrencinin en doğru hazırlığı hangisidir?",
+   "options": [
+    "Sanatçıyı araştırıp açık uçlu sorular hazırlamak",
+    "Yalnızca “evet” ya da “hayır” ile yanıtlanan sorular yazmak",
+    "Sorulacakları önceden düşünmemek",
+    "Verilecek cevapları kendisi yazmak"
+   ],
+   "explanation": "Açık uçlu sorular, konuğun düşüncelerini ayrıntılı anlatmasını sağlar."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Kasidenin nesib bölümünde övülen devlet büyüğü için dua edilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Nesib, bahar ya da sevgili gibi konuların işlendiği giriş bölümüdür. Dua kasidenin son bölümüdür."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Saf şiir anlayışına göre şiir, topluma ders vermek için yazılmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Saf şiirde öğreticilikten kaçınılır; ses, imge ve ahenk öne çıkar."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Gazelde şairin mahlası genellikle son beyitte yer alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Son beyte makta denir. Fuzuli ve Baki gibi şairler mahlaslarını bu beyitte kullanmıştır."
   }
  ]
 }

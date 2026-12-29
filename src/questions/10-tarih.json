@@ -310,6 +310,342 @@
     "Kütüphane"
    ],
    "explanation": "Takiyüddin’in İstanbul Rasathanesi, dönemin önemli gözlemevlerinden biriydi ve astronomi alanında Osmanlı bilim birikimini gösterir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "1243 Kösedağ Savaşı’nın Anadolu Selçuklu Devleti için en önemli sonucu nedir?",
+   "options": [
+    "Moğol (İlhanlı) egemenliğine girmesi",
+    "Bizans’ın başkentini alması",
+    "Haçlıları Anadolu’dan çıkarması",
+    "Gazneli topraklarını ele geçirmesi"
+   ],
+   "explanation": "Yenilgiden sonra devletin siyasi gücü çöktü ve Anadolu’da beylikler dönemi başladı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "Büyük Selçukluların Bizans’la yaptığı ilk büyük savaş hangisidir?",
+   "options": [
+    "Pasinler Savaşı (1048)",
+    "Dandanakan Savaşı (1040)",
+    "Miryokefalon Savaşı (1176)",
+    "Yassıçemen Savaşı (1230)"
+   ],
+   "explanation": "Pasinler zaferi, Anadolu’ya yapılan akınları hızlandırdı ve Malazgirt’e giden yolu açtı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "1230 Yassıçemen Savaşı hangi iki devlet arasında yapılmıştır?",
+   "options": [
+    "Anadolu Selçuklu – Harezmşahlar",
+    "Büyük Selçuklu – Gazneliler",
+    "Anadolu Selçuklu – Moğollar",
+    "Büyük Selçuklu – Karahitaylar"
+   ],
+   "explanation": "Harezmşahların yenilmesiyle Anadolu ile Moğollar arasındaki tampon devlet zayıfladı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "type": "tf",
+   "prompt": "1141 Katvan Savaşı’ndaki yenilgi, Büyük Selçuklu Devleti’nin zayıflamasını hızlandırmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sultan Sencer Karahitaylara yenildi ve devlet Maveraünnehir’deki üstünlüğünü yitirdi."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Selçuklularda bazı toprakların vergi gelirinin, hizmet ve asker yetiştirme karşılığında görevlilere bırakılmasına ne denir?",
+   "options": [
+    "İkta",
+    "Vakıf",
+    "Haraç",
+    "Lonca"
+   ],
+   "explanation": "İkta sistemi hem görevlilere gelir sağladı hem de hazineden para çıkmadan ordu beslenmesine yardım etti."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Büyük Selçuklularda ordunun ihtiyaçlarıyla ilgilenen divan hangisidir?",
+   "options": [
+    "Divan-ı Arz",
+    "Divan-ı İşraf",
+    "Divan-ı Tuğra",
+    "Divan-ı İstifa"
+   ],
+   "explanation": "Divan-ı Arz askerlik, İstifa maliye, İşraf denetim, Tuğra ise yazışma işlerine bakardı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Selçuklularda şehzadeleri devlet yönetimi için yetiştiren deneyimli devlet adamına ne ad verilir?",
+   "options": [
+    "Atabey",
+    "Subaşı",
+    "Kadı",
+    "Muhtesip"
+   ],
+   "explanation": "Atabeyler, merkezin zayıfladığı dönemlerde bulundukları bölgelerde kendi yönetimlerini de kurdular."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "type": "tf",
+   "prompt": "İslamiyet öncesi Türk devletlerinde hükümdara yönetme yetkisini kurultayın verdiğine inanılırdı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yönetme yetkisinin Gök Tanrı tarafından verildiğine inanılırdı. Bu anlayışa kut denir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Konargöçer Türklerin temel geçim kaynağı hangisidir?",
+   "options": [
+    "Hayvancılık",
+    "Denizcilik",
+    "Madencilik",
+    "Sulu tarım"
+   ],
+   "explanation": "Hayvanlara otlak bulmak için yaylak ve kışlak arasında göç edilirdi."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Alâeddin Keykubad’ın Alanya’yı alıp burada tersane kurdurmasının amacı nedir?",
+   "options": [
+    "Akdeniz ticaretini ve donanmayı geliştirmek",
+    "Moğol ordusuna asker yetiştirmek",
+    "İpek Yolu’nu ticarete kapatmak",
+    "Göçebeleri kıyıdan uzaklaştırmak"
+   ],
+   "explanation": "Liman ve tersaneler, Anadolu Selçuklularının Akdeniz ticaretinde etkili olmasını sağladı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Selçuklu şehirlerindeki darüşşifalar hangi amaçla kullanılırdı?",
+   "options": [
+    "Hastaları tedavi etmek",
+    "Tüccarları konaklatmak",
+    "Vergi toplamak",
+    "Asker barındırmak"
+   ],
+   "explanation": "Kayseri’deki Gevher Nesibe Darüşşifası, tedaviyle tıp eğitimini bir arada yürüten önemli bir örnektir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "type": "tf",
+   "prompt": "Türk-İslam şehirlerinde birçok caminin, medresenin ve imaretin giderleri vakıf gelirleriyle karşılanmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Vakıflar, bir malın gelirinin hayır işlerine ayrılmasıdır. Şehirlerin gelişmesinde önemli rol oynadılar."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Hikmet adlı şiirleriyle İslamiyet’in Türkler arasında yayılmasına katkı sağlayan mutasavvıf kimdir?",
+   "options": [
+    "Ahmed Yesevi",
+    "Uluğ Bey",
+    "İbn-i Sina",
+    "Nizamülmülk"
+   ],
+   "explanation": "Yesevi’nin sade Türkçeyle söylediği hikmetler, Divan-ı Hikmet’te toplanmıştır."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Hükümdara devlet yönetimiyle ilgili öğütler veren Kutadgu Bilig’in yazarı kimdir?",
+   "options": [
+    "Yusuf Has Hacib",
+    "Kâşgarlı Mahmud",
+    "Edip Ahmet Yükneki",
+    "Nizamülmülk"
+   ],
+   "explanation": "Eser 11. yüzyılda Karahanlılar döneminde yazılmıştır. Siyasetname türünün Türkçe ilk örneklerindendir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Konya’da yaşayan ve Mesnevi adlı eseriyle hoşgörü anlayışını yayan düşünür kimdir?",
+   "options": [
+    "Mevlânâ Celâleddin-i Rûmî",
+    "Hacı Bektaş-ı Veli",
+    "Yunus Emre",
+    "Ahi Evran"
+   ],
+   "explanation": "Mevlânâ, 13. yüzyılda Konya’da yaşamış ve eserlerini çoğunlukla Farsça yazmıştır."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "type": "tf",
+   "prompt": "Dîvânu Lugâti’t-Türk adlı eseri Nizamülmülk yazmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Eserin yazarı Kâşgarlı Mahmud’dur. Nizamülmülk’ün eseri Siyasetname’dir."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "prompt": "Osmanlı kaynaklarına göre Osmanlı Beyliği’ni kuranlar Oğuzların hangi boyundandır?",
+   "options": [
+    "Kayı",
+    "Kınık",
+    "Avşar",
+    "Bayındır"
+   ],
+   "explanation": "Selçuklular ise Oğuzların Kınık boyundandır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "prompt": "Tarihçi Paul Wittek, Osmanlı Devleti’nin kuruluşunu en çok hangi düşünceyle açıklar?",
+   "options": [
+    "Gaza anlayışıyla",
+    "Denizaşırı ticaretle",
+    "Sanayileşmeyle",
+    "Moğol yardımıyla"
+   ],
+   "explanation": "Wittek’e göre Bizans sınırındaki uçta gaza düşüncesi savaşçıları Osmanlı çevresinde birleştirmiştir."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "prompt": "Osmanlı Devleti’nin kuruluşu hakkında farklı görüşler ortaya çıkmasının önemli bir nedeni nedir?",
+   "options": [
+    "Döneme ait yazılı kaynakların az olması",
+    "Kuruluşun 19. yüzyılda gerçekleşmesi",
+    "Bütün belgelerin aynı bilgiyi vermesi",
+    "Konunun tarihçilerce hiç incelenmemesi"
+   ],
+   "explanation": "İlk Osmanlı kronikleri olaylardan uzun süre sonra yazılmıştır. Tarihçiler bu sınırlı kaynakları farklı yorumlar."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "type": "tf",
+   "prompt": "Tarihçi Halil İnalcık, devletin kuruluşunda 1302 Koyunhisar (Bafeus) zaferinin önemini vurgulamıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İnalcık’a göre bu zafer, Osman Bey’e büyük ün ve hanedan kurucusu niteliği kazandırmıştır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "1326 yılında Bursa’nın fethi hangi Osmanlı hükümdarı döneminde tamamlanmıştır?",
+   "options": [
+    "Orhan Bey",
+    "Osman Bey",
+    "I. Murad",
+    "Yıldırım Bayezid"
+   ],
+   "explanation": "Bursa kısa süre sonra başkent yapıldı. Kuşatma Osman Bey döneminde başlamıştı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "1389’da I. Kosova Savaşı’nın sonunda savaş alanında şehit düşen padişah kimdir?",
+   "options": [
+    "I. Murad",
+    "Yıldırım Bayezid",
+    "Çelebi Mehmed",
+    "II. Murad"
+   ],
+   "explanation": "Osmanlı, Balkan devletlerinin birleşik ordusunu yendi. Yerine oğlu Yıldırım Bayezid geçti."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "1453’te İstanbul’un fethiyle hangi devlet sona ermiştir?",
+   "options": [
+    "Bizans İmparatorluğu",
+    "Sırp Despotluğu",
+    "Venedik Cumhuriyeti",
+    "Karamanoğulları Beyliği"
+   ],
+   "explanation": "Fetihle Anadolu ve Rumeli toprakları arasındaki bütünlük de sağlandı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "type": "tf",
+   "prompt": "Fetret Devri’ni sona erdirip Osmanlı birliğini yeniden kuran padişah II. Murad’dır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Birliği 1413’te Çelebi Mehmed sağladı. Bu yüzden devletin ikinci kurucusu sayılır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "İlk Osmanlı medresesi, Orhan Bey döneminde hangi şehirde açılmıştır?",
+   "options": [
+    "İznik",
+    "Edirne",
+    "İstanbul",
+    "Konya"
+   ],
+   "explanation": "İznik Medresesi, devletin ihtiyaç duyduğu kadı ve müderrisleri yetiştirmeye katkı sağladı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "Osmanlı’da örfi hukukun kaynağı nedir?",
+   "options": [
+    "Gelenekler ve padişahın koyduğu kurallar",
+    "Yalnızca Avrupa’dan alınan yasalar",
+    "Ticaret antlaşmaları",
+    "Halk oylaması sonuçları"
+   ],
+   "explanation": "Osmanlı hukuku, dinî esaslara dayanan şer’î hukuk ile örfi hukukun birlikte uygulanmasına dayanır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "Orhan Bey döneminde kurulan ilk düzenli Osmanlı birlikleri hangileridir?",
+   "options": [
+    "Yaya ve müsellem",
+    "Yeniçeri ve cebeci",
+    "Nizam-ı Cedid",
+    "Humbaracı ve lağımcı"
+   ],
+   "explanation": "Yayalar piyade, müsellemler atlı birliklerdi. Yeniçeri Ocağı I. Murad döneminde kuruldu."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "type": "tf",
+   "prompt": "Osmanlı’da kazaskerler, kadı ve müderrislerin atanmasıyla da ilgilenirdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kazaskerlik I. Murad döneminde kuruldu. Kazaskerler Divan’da adalet ve eğitim işlerinden sorumluydu."
   }
  ]
 }

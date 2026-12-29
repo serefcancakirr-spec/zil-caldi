@@ -307,6 +307,438 @@
     "İki ülkenin yer şekillerinin ve enerji kaynaklarının tamamen aynı olması"
    ],
    "explanation": "Bol yağış ve eğimli yer şekilleri hidroelektrik potansiyelini artırır. Suudi Arabistan ise kurak ama zengin petrol ve doğal gaz yataklarına sahiptir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.11.1.1",
+   "prompt": "Bir belediye, heyelan riski olan mahalleleri belirlemek istiyor. Önce hangi veriler birlikte incelenmelidir?",
+   "options": [
+    "Eğim, kayaç yapısı ve yağış",
+    "Nüfusun yaş yapısı ve gelir",
+    "Turist sayısı ve otel kapasitesi",
+    "Boylam ve yerel saat"
+   ],
+   "explanation": "Heyelan; dik yamaçlarda, killi zeminde ve bol yağışta daha sık görülür."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.11.1.1",
+   "prompt": "Aşağıdakilerden hangisi mekânsal bir sorundur?",
+   "options": [
+    "Plansız şehirleşme nedeniyle artan trafik",
+    "Bir kişinin gözlük numarasının değişmesi",
+    "Bir bilgisayarın pilinin bitmesi",
+    "Bir öğrencinin defterini unutması"
+   ],
+   "explanation": "Mekânsal sorunlar belirli bir yerde ortaya çıkar ve arazi kullanımıyla, ulaşımla ya da çevreyle ilgilidir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.11.1.1",
+   "prompt": "Coğrafyacı, bir ilçede orman yangını riskini harita üzerinde gösteriyor. Bu çalışmanın topluma en önemli katkısı nedir?",
+   "options": [
+    "Önlemlerin riskli alanlara öncelikle alınması",
+    "Yangınların bütünüyle ortadan kalkması",
+    "Ormanların yerinin değiştirilmesi",
+    "İlçenin ikliminin değiştirilmesi"
+   ],
+   "explanation": "Risk haritaları kaynakların doğru yerde ve zamanında kullanılmasını sağlar."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.11.1.1",
+   "type": "tf",
+   "prompt": "Coğrafya, mekânsal sorunları incelerken doğal ve beşerî etkenleri birlikte ele alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Örneğin taşkında hem yağış ve eğim hem de dere yatağındaki yapılaşma incelenir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.11.2.1",
+   "prompt": "Web tabanlı CBS’nin masaüstü programlara göre önemli bir üstünlüğü nedir?",
+   "options": [
+    "Haritanın internetten kolayca paylaşılabilmesi",
+    "İnternet olmadan her zaman çalışması",
+    "Hiç veri kullanmadan harita yapması",
+    "Yalnızca kâğıt harita üretmesi"
+   ],
+   "explanation": "Tarayıcıdan açılır, birden çok kişi aynı haritaya erişebilir ve veriler güncellenebilir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.11.2.1",
+   "prompt": "Bir okulun 500 metre çevresindeki bütün durakları bulmak için hangi CBS aracı en uygundur?",
+   "options": [
+    "Tampon bölge (buffer) analizi",
+    "Renk değiştirme",
+    "Ekran görüntüsü alma",
+    "Harita başlığı ekleme"
+   ],
+   "explanation": "Tampon bölge, seçilen nesnenin çevresinde belirli uzaklıkta bir alan oluşturur."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.11.2.1",
+   "prompt": "Web haritasında simgelerin ne anlama geldiğini açıklayan bölüm hangisidir?",
+   "options": [
+    "Lejant",
+    "Ölçek",
+    "Koordinat ağı",
+    "Altlık"
+   ],
+   "explanation": "Lejant (harita anahtarı), kullanılan renk ve simgelerin anlamını gösterir."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.11.2.1",
+   "type": "tf",
+   "prompt": "Web tabanlı CBS’de oluşturulan bir haritaya sonradan yeni veri eklenemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Dijital haritaya yeni noktalar ve katmanlar eklenebilir, var olan bilgiler güncellenebilir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Yeryüzündeki suyun yaklaşık yüzde kaçı tuzlu sudur?",
+   "options": [
+    "%97",
+    "%50",
+    "%75",
+    "%3"
+   ],
+   "explanation": "Tatlı su yaklaşık %3’tür ve bunun büyük bölümü buzullardadır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Aşağıdakilerden hangisi yer altı suyuyla ilgilidir?",
+   "options": [
+    "Artezyen",
+    "Baraj gölü",
+    "Buz dağı",
+    "Boğaz"
+   ],
+   "explanation": "Artezyen, iki geçirimsiz tabaka arasında basınç altında bulunan yer altı suyunun kendiliğinden yüzeye çıkmasıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Yapay göller en çok hangi yolla oluşur?",
+   "options": [
+    "Akarsu üzerine baraj yapılmasıyla",
+    "Fay hattının çökmesiyle",
+    "Volkan kraterinin dolmasıyla",
+    "Buzulun oyduğu çukurun dolmasıyla"
+   ],
+   "explanation": "Atatürk Barajı Gölü Türkiye’nin en büyük yapay gölüdür. Öbür seçenekler doğal göl oluşumlarıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "type": "tf",
+   "prompt": "Bütün göllerin suyu tatlıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Dışarıya akıntısı olmayan (kapalı havzadaki) göllerin suyu genellikle tuzlu ya da sodalıdır. Tuz Gölü ve Van Gölü örnektir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.2",
+   "prompt": "Van Gölü’nün suyunun sulamada ve içmede kullanılmamasının nedeni nedir?",
+   "options": [
+    "Sodalı ve tuzlu olması",
+    "Her mevsim donmuş olması",
+    "Çok sığ olması",
+    "Yer altında bulunması"
+   ],
+   "explanation": "Göl, volkanik set gölüdür ve dışarıya akıntısı yoktur. Bu yüzden suyunda tuz ve soda birikmiştir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.2",
+   "prompt": "Fırat ve Dicle’nin Türkiye’den doğup Suriye ve Irak’a geçmesi hangi sonucu doğurur?",
+   "options": [
+    "Ülkeler arasında su paylaşımının önem kazanması",
+    "Bu akarsuların suyunun tuzlanması",
+    "Türkiye’nin deniz sınırının genişlemesi",
+    "Bu akarsularda ulaşımın gelişmesi"
+   ],
+   "explanation": "Birden fazla ülkeden geçen akarsulara sınır aşan sular denir. Kullanımları politik öneme sahiptir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.2",
+   "prompt": "Baraj yapımının aşağıdaki sonuçlarından hangisi sosyokültürel bir etkidir?",
+   "options": [
+    "Su altında kalan köylerin taşınması",
+    "Elektrik üretiminin artması",
+    "Havadaki nemin artması",
+    "Akarsuyun taşıdığı alüvyonun azalması"
+   ],
+   "explanation": "Yerleşmelerin taşınması insanların yaşam biçimini ve kültürel bağlarını etkiler."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.2",
+   "type": "tf",
+   "prompt": "Türkiye’deki akarsuların çoğunun rejimi düzensizdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yağış rejimi ve kar erimeleri nedeniyle akarsuların akımı yıl içinde büyük değişiklik gösterir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.1",
+   "prompt": "Dağınık yerleşmelerin Doğu Karadeniz’de yaygın olmasının nedeni nedir?",
+   "options": [
+    "Suyun bol, arazinin engebeli olması",
+    "Arazinin geniş ve düz olması",
+    "Su kaynaklarının çok az olması",
+    "Yağışın yalnızca kışın düşmesi"
+   ],
+   "explanation": "Her yerde su bulunması ve tarım arazilerinin küçük, parçalı olması evlerin dağılmasına yol açar."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.1",
+   "prompt": "Yolun ya da akarsuyun iki yanı boyunca uzanan yerleşme tipi hangisidir?",
+   "options": [
+    "Çizgisel yerleşme",
+    "Dairesel yerleşme",
+    "Dağınık yerleşme",
+    "Küme yerleşme"
+   ],
+   "explanation": "Evler ulaşım kolaylığı nedeniyle yol, vadi ya da kıyı boyunca sıralanır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.1",
+   "prompt": "Şehrin gelişme yönünü planlayan bir uzman sanayi alanını seçerken hangisine dikkat etmelidir?",
+   "options": [
+    "Hâkim rüzgârın dumanı konutlara taşımamasına",
+    "Alanın şehir merkezinin tam ortasında olmasına",
+    "Verimli tarım toprağının üzerinde olmasına",
+    "Ulaşım yollarından uzak olmasına"
+   ],
+   "explanation": "Sanayi alanları ulaşımı kolay, konutlardan ayrı ve verimli tarım arazisi dışında seçilmelidir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.1",
+   "type": "tf",
+   "prompt": "Şehirlerde bütün fonksiyonlar her zaman aynı alanda, iç içe bulunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Şehirlerde ticaret, konut, sanayi ve yeşil alanlar çoğunlukla ayrı fonksiyon alanları oluşturur."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.2",
+   "prompt": "Aşağıdaki şehirlerden hangisinin etki alanı küreseldir?",
+   "options": [
+    "New York",
+    "Kırıkkale",
+    "Edremit",
+    "Çorum"
+   ],
+   "explanation": "New York; finans, medya ve Birleşmiş Milletler merkeziyle bütün dünyayı etkiler."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.2",
+   "prompt": "Bir yerleşmenin etki alanını genişleten en önemli özellik hangisidir?",
+   "options": [
+    "Hizmetlerinin çeşitli olması",
+    "Yükseltisinin çok fazla olması",
+    "Eski çağlarda kurulmuş olması",
+    "Halkının yalnızca tarımla uğraşması"
+   ],
+   "explanation": "Üniversite, büyük hastane, havalimanı ve finans kurumları uzak yerlerden de insan çeker."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.2",
+   "prompt": "Haftada bir kurulan pazarıyla yalnızca çevre köylere hizmet veren bir kasabanın etki alanı nasıldır?",
+   "options": [
+    "Yerel",
+    "Bölgesel",
+    "Ulusal",
+    "Küresel"
+   ],
+   "explanation": "Hizmet verdiği alan yakın çevresiyle sınırlıdır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.2",
+   "type": "tf",
+   "prompt": "Nüfusu az olan bir yerleşmenin de etki alanı geniş olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Vatikan’ın nüfusu çok azdır ama dinî işleviyle dünyanın birçok yerini etkiler."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.1",
+   "prompt": "Gıda güvencesi neyi ifade eder?",
+   "options": [
+    "Herkesin yeterli ve sağlıklı gıdaya her zaman ulaşabilmesini",
+    "Bütün gıdaların yurt dışından alınmasını",
+    "Yalnızca paketli gıda tüketilmesini",
+    "Gıda fiyatlarının sürekli artmasını"
+   ],
+   "explanation": "Gıdanın bulunması yetmez; insanların onu alabilmesi ve bunun sürekli olması gerekir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.1",
+   "prompt": "Hasattan sofraya kadar gıda kaybını azaltmak için hangisi yapılmalıdır?",
+   "options": [
+    "Depolama ve soğuk taşıma koşullarının iyileştirilmesi",
+    "Ürünlerin tarlada uzun süre bekletilmesi",
+    "İhtiyaçtan çok yiyecek satın alınması",
+    "Şekli bozuk ürünlerin atılması"
+   ],
+   "explanation": "Kayıpların önemli bölümü depolama, taşıma ve tüketim aşamalarında olur."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.1",
+   "prompt": "Bir ülkenin temel gıdasını tek bir ülkeden alması gıda güvencesi açısından neden risklidir?",
+   "options": [
+    "O ülkede kriz olunca gıdaya ulaşmak zorlaşır.",
+    "İthal gıdalar hiçbir zaman besleyici değildir.",
+    "Tarım arazileri kendiliğinden yok olur.",
+    "Ülkenin iklimi değişir."
+   ],
+   "explanation": "Savaş, kuraklık ya da ihracat yasağı tedariki kesebilir. Yerli üretim ve farklı kaynaklar riski azaltır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.1",
+   "type": "tf",
+   "prompt": "Kuraklık gıda güvencesini etkilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kuraklık verimi düşürür, fiyatları artırır ve özellikle yoksul kesimlerin gıdaya erişimini zorlaştırır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.2",
+   "prompt": "Aynı tarlaya her yıl farklı ürün ekilmesine ne ad verilir?",
+   "options": [
+    "Nöbetleşe ekim",
+    "Nadas",
+    "Monokültür",
+    "Seracılık"
+   ],
+   "explanation": "Nöbetleşe ekim (münavebe) toprağın besin dengesini korur ve zararlıları azaltır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.2",
+   "prompt": "Aşağıdaki uygulamalardan hangisi sürdürülebilir tarıma uygun değildir?",
+   "options": [
+    "Tarlayı anız yakarak temizlemek",
+    "Toprak analizine göre gübre vermek",
+    "Damla sulama yapmak",
+    "Yağmur suyu biriktirmek"
+   ],
+   "explanation": "Anız yakmak topraktaki canlıları ve organik maddeyi yok eder, erozyonu ve hava kirliliğini artırır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.2",
+   "prompt": "Aşırı ve yanlış sulamanın kurak bölgelerde yol açtığı en önemli toprak sorunu nedir?",
+   "options": [
+    "Tuzlanma",
+    "Buzullaşma",
+    "Podzollaşma",
+    "Volkanik birikim"
+   ],
+   "explanation": "Su buharlaşınca içindeki tuzlar toprak yüzeyinde birikir ve verim düşer."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.2",
+   "type": "tf",
+   "prompt": "İyi tarım uygulamalarında ürünün tarladan sofraya izlenebilir olması amaçlanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Üretim aşamaları kayıt altına alınır; insan sağlığı ve çevre korunur."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "prompt": "Türkiye’de bor yataklarının yoğunlaştığı yerler hangileridir?",
+   "options": [
+    "Eskişehir, Kütahya ve Balıkesir",
+    "Zonguldak, Bartın ve Karabük",
+    "Batman, Siirt ve Adıyaman",
+    "Artvin, Rize ve Trabzon"
+   ],
+   "explanation": "Kırka, Emet ve Bigadiç başlıca bor sahalarıdır. Zonguldak taş kömürü, Batman petrolle tanınır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "prompt": "Aşağıdakilerden hangisi bir madenin “kritik” sayılmasında temel ölçüttür?",
+   "options": [
+    "Ekonomik önemi ve tedarik riskinin yüksek olması",
+    "Renginin parlak olması",
+    "Yalnızca süs eşyasında kullanılması",
+    "Dünyanın her yerinde bol bulunması"
+   ],
+   "explanation": "Sanayi için gerekli olan ve az sayıda ülkeden sağlanan madenler kritik kabul edilir."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "prompt": "Rüzgâr türbini ve elektrikli araç motorlarının güçlü mıknatıslarında hangi grup kullanılır?",
+   "options": [
+    "Nadir toprak elementleri",
+    "Soy gazlar",
+    "Kaya tuzu ve jips",
+    "Linyit ve turba"
+   ],
+   "explanation": "Neodimyum gibi elementler güçlü mıknatıslarda kullanılır. Üretimin birkaç ülkede toplanması tedarik riskini artırır."
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "type": "tf",
+   "prompt": "Bir ülkede zengin maden yatağı bulunması, o ülkenin gelişmesi için tek başına yeterlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Madeni işleyecek teknoloji, sermaye ve iyi bir planlama da gerekir. Ham satılan maden daha az gelir getirir."
   }
  ]
 }

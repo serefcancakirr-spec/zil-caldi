@@ -93,120 +93,120 @@
   "id": "10-matematik",
   "grade": "10",
   "subject": "Matematik",
-  "count": 25
+  "count": 73
  },
  {
   "id": "10-fizik",
   "grade": "10",
   "subject": "Fizik",
-  "count": 25
+  "count": 65
  },
  {
   "id": "10-kimya",
   "grade": "10",
   "subject": "Kimya",
-  "count": 24
+  "count": 72
  },
  {
   "id": "10-biyoloji",
   "grade": "10",
   "subject": "Biyoloji",
-  "count": 26
+  "count": 66
  },
  {
   "id": "10-edebiyat",
   "grade": "10",
   "subject": "Türk Dili ve Edebiyatı",
-  "count": 20
+  "count": 40
  },
  {
   "id": "10-tarih",
   "grade": "10",
   "subject": "Tarih",
-  "count": 24
+  "count": 52
  },
  {
   "id": "10-cografya",
   "grade": "10",
   "subject": "Coğrafya",
-  "count": 23
+  "count": 63
  },
  {
   "id": "10-felsefe",
   "grade": "10",
   "subject": "Felsefe",
-  "count": 19
+  "count": 39
  },
  {
   "id": "10-din",
   "grade": "10",
   "subject": "Din Kültürü ve Ahlak Bilgisi",
-  "count": 20
+  "count": 60
  },
  {
   "id": "10-ingilizce",
   "grade": "10",
   "subject": "İngilizce",
-  "count": 50
+  "count": 90
  },
  {
   "id": "11-matematik",
   "grade": "11",
   "subject": "Matematik",
-  "count": 30
+  "count": 62
  },
  {
   "id": "11-fizik",
   "grade": "11",
   "subject": "Fizik",
-  "count": 38
+  "count": 94
  },
  {
   "id": "11-kimya",
   "grade": "11",
   "subject": "Kimya",
-  "count": 32
+  "count": 84
  },
  {
   "id": "11-biyoloji",
   "grade": "11",
   "subject": "Biyoloji",
-  "count": 26
+  "count": 70
  },
  {
   "id": "11-edebiyat",
   "grade": "11",
   "subject": "Türk Dili ve Edebiyatı",
-  "count": 19
+  "count": 39
  },
  {
   "id": "11-tarih",
   "grade": "11",
   "subject": "Tarih",
-  "count": 25
+  "count": 49
  },
  {
   "id": "11-cografya",
   "grade": "11",
   "subject": "Coğrafya",
-  "count": 23
+  "count": 59
  },
  {
   "id": "11-felsefe",
   "grade": "11",
   "subject": "Felsefe",
-  "count": 22
+  "count": 46
  },
  {
   "id": "11-din",
   "grade": "11",
   "subject": "Din Kültürü ve Ahlak Bilgisi",
-  "count": 20
+  "count": 64
  },
  {
   "id": "11-ingilizce",
   "grade": "11",
   "subject": "İngilizce",
-  "count": 50
+  "count": 100
  }
 ]

@@ -1,0 +1,156 @@
+# KİM.11.1.1
+? Aşağıdaki olaylardan hangisi ekzotermiktir?
+= Doğal gazın yanması | Buzun erimesi | Suyun elektrolizi | Suyun buharlaşması
+> Yanma çevreye ısı verir. Erime, buharlaşma ve elektroliz ise enerji alarak gerçekleşir.
+? Kalorimetre kabında bir madde suda çözününce suyun sıcaklığı 20 °C’tan 28 °C’a çıkıyor. Bu çözünme için hangisi doğrudur?
+= Ekzotermiktir, çevreye ısı verir. | Endotermiktir, çevreden ısı alır. | Isı alışverişi yoktur. | Kütle enerjiye dönüşmüştür.
+> Suyun ısınması, çözünme sırasında çevreye ısı verildiğini gösterir.
+? Endotermik bir tepkimede entalpi değişiminin (ΔH) işareti nasıldır?
+= Pozitif | Negatif | Sıfır | Sıcaklığa göre her an değişir
+> Sistem ısı aldığı için ürünlerin entalpisi girenlerden büyüktür: ΔH > 0.
+F Suyun donması endotermik bir olaydır.
+> Su donarken çevreye ısı verir, yani olay ekzotermiktir. Erime ise endotermiktir.
+# KİM.11.1.2
+? 1 g hidrojen yaklaşık 142 kJ, 1 g metan yaklaşık 55 kJ ısı veriyor. Bu verilerle hangi hipotez desteklenir?
+= Eşit kütlede hidrojen metandan daha çok enerji verir. | Eşit hacimde metan hidrojenden daha az enerji verir. | Hidrojenin depolanması metandan daha kolaydır. | Metan hiçbir zaman yakıt olarak kullanılmaz.
+> Veriler 1 gram için verilmiştir. Hacim ya da depolama hakkında bilgi içermez.
+? Hidrojenin temiz bir yakıt sayılmasının nedeni nedir?
+= Yanınca temel ürün olarak su oluşturması | Doğada element hâlinde bol bulunması | Yanarken ısı vermemesi | Taşınmasının tehlikesiz olması
+> 2H₂ + O₂ → 2H₂O. Kullanım sırasında karbondioksit oluşmaz. Üretim yöntemi ise ayrıca değerlendirilmelidir.
+? “Yağ, eşit kütledeki şekerden daha fazla ısı verir.” hipotezini sınayan deneyde hangisi sabit tutulmalıdır?
+= Yakılan besinlerin kütlesi | Besinin türü | Suyun sıcaklık artışı | Ölçülen ısı miktarı
+> Besin türü bağımsız, ısı ise bağımlı değişkendir. Adil karşılaştırma için kütleler eşit olmalıdır.
+T Bir yakıtın birim kütlesinin yanmasıyla verdiği enerji, o yakıtın enerji kaynağı olma potansiyelini değerlendirmede kullanılabilir.
+> Bunun yanında maliyet, depolama ve çevreye etkisi gibi ölçütler de göz önünde bulundurulur.
+# KİM.11.1.3
+? Bir tepkimede kırılan bağların toplam enerjisi 900 kJ, oluşan bağların toplam enerjisi 1100 kJ’dür. ΔH kaç kJ’dür?
+= −200 | +200 | +2000 | −2000
+> ΔH = kırılan bağlar − oluşan bağlar = 900 − 1100 = −200 kJ. Tepkime ekzotermiktir.
+? H₂ + F₂ → 2HF tepkimesinde bağ enerjileri H–H 436, F–F 158, H–F 568 kJ/mol’dür. ΔH kaç kJ’dür?
+= −542 | +542 | +26 | −1162
+> Kırılan: 436 + 158 = 594. Oluşan: 2 · 568 = 1136. ΔH = 594 − 1136 = −542 kJ.
+? Aynı iki atom arasındaki bağlardan hangisini koparmak için genellikle en çok enerji gerekir?
+= Üçlü bağ | İkili bağ | Tekli bağ | Hepsi için eşit enerji gerekir
+> Bağ sayısı arttıkça bağ kısalır ve kuvvetlenir, bağ enerjisi artar.
+F Kimyasal bağlar kırılırken enerji açığa çıkar.
+> Bağ kırmak için enerji gerekir. Enerji, yeni bağlar oluşurken açığa çıkar.
+# KİM.11.1.4
+? Standart koşullarda O₂(g) elementinin standart oluşum entalpisi kaç kJ/mol kabul edilir?
+= 0 | 1 | −286 | 100
+> Elementlerin standart koşullardaki en kararlı hâllerinin oluşum entalpisi sıfır kabul edilir.
+? CaCO₃ → CaO + CO₂ tepkimesinde standart oluşum entalpileri sırasıyla −1207, −635 ve −394 kJ/mol’dür. ΔH° kaç kJ’dür?
+= +178 | −178 | −2236 | +1029
+> ΔH° = (−635 − 394) − (−1207) = −1029 + 1207 = +178 kJ. Tepkime endotermiktir.
+? Standart tepkime entalpisi oluşum entalpilerinden nasıl hesaplanır?
+= Ürünlerin toplamından girenlerin toplamı çıkarılır. | Girenlerin toplamından ürünlerin toplamı çıkarılır. | Ürünler ve girenlerin toplamı alınır. | Ürünlerin toplamı girenlere bölünür.
+> Her maddenin oluşum entalpisi önce denklemdeki katsayısıyla çarpılır.
+T Bir tepkime ters çevrilirse entalpi değişiminin yalnızca işareti değişir.
+> Oluşurken 286 kJ ısı veren 1 mol suyu elementlerine ayırmak için 286 kJ enerji gerekir.
+# KİM.11.1.5
+? Taneciklerin çarpışmasının ürün oluşturması için hangi iki koşul gerekir?
+= Uygun yön ve yeterli enerji | Düşük sıcaklık ve büyük kütle | Eşit kütle ve eşit hacim | Aynı renk ve aynı fiziksel hâl
+> Bu koşulları sağlayan çarpışmaya etkin çarpışma denir.
+? Tepkime sırasında oluşan, enerjisi en yüksek ve kararsız geçiş yapısına ne ad verilir?
+= Aktifleşmiş kompleks | Katalizör | Çökelek | Ara ürün
+> Girenler ürünlere dönüşürken bu yüksek enerjili geçiş durumundan geçer. Ara ürün ise tek başına var olabilen bir maddedir.
+? Oda sıcaklığında hidrojen ve oksijen karışımı uzun süre değişmeden kalabilir, bir kıvılcımla patlayarak suya dönüşür. Kıvılcım ne sağlar?
+= Gerekli aktivasyon enerjisini | Eksik olan oksijeni | Tepkimenin ürününü | Taneciklerin kütlesini
+> Tepkime ekzotermik olsa bile başlaması için aktivasyon enerjisi gerekir.
+F Aktivasyon enerjisi büyük olan bir tepkime, aynı koşullarda küçük olandan daha hızlı gerçekleşir.
+> Aktivasyon enerjisi büyüdükçe bu engeli aşabilen tanecik sayısı azalır ve tepkime yavaşlar.
+# KİM.11.1.6
+? N₂ + 3H₂ → 2NH₃ tepkimesinde N₂’nin harcanma hızı 0,2 M/s ise H₂’nin harcanma hızı kaç M/s’dir?
+= 0,6 | 0,2 | 0,4 | 0,1
+> 1 mol N₂ harcanırken 3 mol H₂ harcanır: 0,2 · 3 = 0,6 M/s.
+? Bir ürünün derişimi 20 saniyede 0’dan 0,8 M’a çıkıyor. Ürünün ortalama oluşma hızı kaç M/s’dir?
+= 0,04 | 16 | 0,4 | 25
+> Hız = derişim değişimi / süre = 0,8 / 20 = 0,04 M/s.
+? 2A → B tepkimesinde B’nin oluşma hızı 0,1 M/s ise A’nın harcanma hızı kaç M/s’dir?
+= 0,2 | 0,1 | 0,05 | 0,4
+> 1 mol B oluşurken 2 mol A harcanır: 0,1 · 2 = 0,2 M/s.
+T Derişim-zaman grafiğinde ürünün derişimi zamanla artar, tepkenin derişimi azalır.
+> Tepkenler harcanıp ürünlere dönüşür. Eğrinin dikliği tepkimenin hızını gösterir.
+# KİM.11.1.7
+? Yiyeceklerin buzdolabında daha geç bozulmasının nedeni nedir?
+= Düşük sıcaklığın bozunma tepkimelerini yavaşlatması | Soğuğun aktivasyon enerjisini sıfırlaması | Buzdolabında oksijen bulunmaması | Soğuğun yiyeceğin kütlesini artırması
+> Sıcaklık azalınca aktivasyon enerjisini aşan tanecik sayısı azalır.
+? Mg metalinin 1 M ve 3 M HCl çözeltilerindeki tepkimeleri karşılaştırılıyor. Hangisi beklenir?
+= 3 M HCl’de gaz çıkışı daha hızlıdır. | 1 M HCl’de gaz çıkışı daha hızlıdır. | İkisinde de gaz çıkışı olmaz. | Hız yalnızca kabın biçimine bağlıdır.
+> Derişim arttıkça birim hacimdeki tanecik sayısı ve etkin çarpışma sayısı artar.
+? Katalizör bir tepkimede hangisini değiştirir?
+= Aktivasyon enerjisini | Tepkimenin ΔH değerini | Oluşan ürünün türünü | Girenlerin toplam enerjisini
+> Katalizör, aktivasyon enerjisi daha düşük başka bir yol sağlar. Tepkime sonunda harcanmamış olarak kalır.
+F Bir tepkimede katalizör kullanılırsa daha fazla ürün elde edilir.
+> Katalizör yalnızca tepkimeyi hızlandırır. Ürün miktarını girenlerin miktarı belirler.
+# KİM.11.1.8
+? Hız denklemi r = k·[A]·[B]² olan bir tepkimenin toplam derecesi kaçtır?
+= 3 | 2 | 1 | 4
+> Toplam derece, derişimlerin üslerinin toplamıdır: 1 + 2 = 3.
+? Hız denklemi r = k·[A]² olan tepkimede A’nın derişimi 3 katına çıkarılırsa hız kaç katına çıkar?
+= 9 | 3 | 6 | 27
+> 3² = 9 katına çıkar.
+? Deneyde [A] sabitken [B] 2 katına çıkarılıyor ve hız değişmiyor. Tepkimenin B’ye göre derecesi kaçtır?
+= 0 | 1 | 2 | 3
+> Hız B’nin derişimine bağlı değildir, yani [B]’nin üssü 0’dır.
+F Hız sabiti k, sıcaklık değiştiğinde değişmez.
+> k sıcaklığa bağlıdır; sıcaklık artınca büyür. Derişim değişikliğinden ise etkilenmez.
+# KİM.11.2.1
+? Tersinir tepkimeler denklemde hangi işaretle gösterilir?
+= ⇌ | → | = | +
+> Çift yönlü ok, tepkimenin hem ileri hem geri yönde gerçekleştiğini anlatır.
+? Mavi renkli CuSO₄·5H₂O ısıtılınca beyazlaşıyor, beyaz katıya su damlatılınca yeniden mavi oluyor. Bu gözlem neyi gösterir?
+= Olayın tersinir olduğunu | Maddenin yok olduğunu | Olayın bir yanma tepkimesi olduğunu | Bakırın başka elemente dönüştüğünü
+> Kristal suyu uzaklaştırılıp geri verilebiliyor, yani değişim iki yönde de gerçekleşiyor.
+? Aşağıdaki değişimlerden hangisi günlük koşullarda tersinmez kabul edilir?
+= Kâğıdın yanması | Buzun erimesi | Suyun buharlaşması | İyot katısının süblimleşmesi
+> Kül ve gazlardan yeniden kâğıt elde edilemez. Hâl değişimleri ise tersinirdir.
+T Tersinir bir tepkimede ürünler birbiriyle tepkimeye girerek yeniden girenleri oluşturabilir.
+> Bu yüzden kapalı kapta girenler tamamen tükenmez, ürünlerle birlikte bulunur.
+# KİM.11.2.2
+? Kimyasal dengede ileri ve geri tepkimelerin hızları için hangisi doğrudur?
+= Birbirine eşittir. | İkisi de sıfırdır. | İleri tepkime daha hızlıdır. | Geri tepkime daha hızlıdır.
+> Denge dinamiktir: iki tepkime de eşit hızla sürer, bu yüzden derişimler sabit kalır.
+? Kapalı kaptaki bir tepkimede gazın rengi önce koyulaşıyor, sonra hiç değişmiyor. Sabit sıcaklıkta bu neyi düşündürür?
+= Sistemin dengeye ulaştığını | Taneciklerin hareketinin bittiğini | Kaptaki maddelerin tükendiğini | Gazın sıvıya dönüştüğünü
+> Gözlenebilir özelliklerin sabit kalması dengeye ulaşıldığını gösterir.
+? Doymuş tuzlu suyun dibinde katı tuz bulunuyor. Dengede hangi olaylar eşit hızda gerçekleşir?
+= Çözünme ve çökelme | Buharlaşma ve donma | Erime ve süblimleşme | Yanma ve ayrışma
+> Birim zamanda çözünen tuz kadar tuz çökelir. Katı miktarı değişmez.
+F Kimyasal dengede girenlerin ve ürünlerin derişimleri birbirine eşit olmak zorundadır.
+> Eşit olan derişimler değil, ileri ve geri tepkime hızlarıdır. Derişimler yalnızca sabit kalır.
+# KİM.11.2.3
+? H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesinde dengede [H₂] = 1 M, [I₂] = 2 M, [HI] = 4 M’dir. Kc kaçtır?
+= 8 | 2 | 4 | 0,125
+> Kc = [HI]² / ([H₂]·[I₂]) = 16 / 2 = 8.
+? Bir tepkimenin denge sabiti Kc = 5 ise aynı sıcaklıkta ters tepkimenin denge sabiti kaçtır?
+= 0,2 | 5 | −5 | 25
+> Tepkime ters çevrilince denge sabiti 1/Kc olur: 1/5 = 0,2.
+? Denge sabitinin çok büyük olması (örneğin Kc = 10¹⁰) neyi gösterir?
+= Dengede ürünlerin çok daha fazla olduğunu | Tepkimenin çok hızlı olduğunu | Girenlerin çok daha fazla olduğunu | Tepkimenin hiç gerçekleşmediğini
+> Kc, dengedeki ürün ve giren derişimlerini karşılaştırır. Tepkimenin hızı hakkında bilgi vermez.
+T Saf katı ve saf sıvılar denge sabiti ifadesine yazılmaz.
+> Bu maddelerin derişimi sabit kabul edilir. İfadeye gazlar ve suda çözünenler yazılır.
+# KİM.11.2.4
+? Qc > Kc ise tepkime dengeye ulaşmak için hangi yönde ilerler?
+= Girenler yönünde | Ürünler yönünde | İki yönde de ilerlemez | Yalnızca sıcaklık artarsa ilerler
+> Ürün oranı dengedekinden fazladır. Geri tepkime baskın olur ve oran azalır.
+? A(g) ⇌ B(g) tepkimesinde Kc = 3’tür. Bir anda [A] = 0,5 M ve [B] = 1,5 M ölçülüyor. Bu an için hangisi doğrudur?
+= Sistem dengededir. | Tepkime ürünler yönüne ilerler. | Tepkime girenler yönüne ilerler. | Dengeyi anlamak için ΔH gerekir.
+> Qc = 1,5 / 0,5 = 3’tür ve Kc’ye eşittir.
+? Tepkime oranı Qc ile denge sabiti Kc arasındaki temel fark nedir?
+= Qc herhangi bir andaki, Kc dengedeki derişimlerle bulunur. | Qc yalnızca katılarla, Kc yalnızca gazlarla bulunur. | Qc hızı, Kc enerjiyi gösterir. | Qc yalnızca ürünleri, Kc yalnızca girenleri içerir.
+> İkisinin matematiksel ifadesi aynıdır. Karşılaştırınca tepkimenin yönü anlaşılır.
+F Qc < Kc ise sistem dengededir.
+> Denge için Qc = Kc olmalıdır. Qc < Kc ise tepkime ürünler yönüne ilerler.
+# KİM.11.2.5
+? Ekzotermik bir tepkime dengedeyken sıcaklık artırılırsa denge hangi yöne kayar?
+= Girenler yönüne | Ürünler yönüne | Kaymaz | Önce ürünlere, sonra girenlere
+> Isı, ekzotermik tepkimede ürün gibi düşünülebilir. Le Châtelier ilkesine göre sistem fazla ısıyı harcayan yöne kayar.
+? H₂(g) + I₂(g) ⇌ 2HI(g) dengesinde kabın hacmi küçültülürse denge için ne söylenir?
+= Kaymaz, çünkü gaz mol sayıları eşittir. | Ürünler yönüne kayar. | Girenler yönüne kayar. | Denge sabiti büyür.
+> Girenlerde 2 mol, ürünlerde 2 mol gaz vardır. Basınç değişimi dengeyi bir yöne kaydırmaz.
+? N₂ + 3H₂ ⇌ 2NH₃ dengesindeki sistemden NH₃ uzaklaştırılırsa ne olur?
+= Denge ürünler yönüne kayar. | Denge girenler yönüne kayar. | Denge sabiti küçülür. | Tepkime tamamen durur.
+> Sistem, azalan ürünü yerine koyacak yönde ilerler.
+T Dengedeki bir tepkimeye katalizör eklenmesi, dengedeki madde miktarlarını değiştirmez.
+> Katalizör ileri ve geri tepkimeyi aynı oranda hızlandırır. Yalnızca dengeye daha çabuk ulaşılmasını sağlar.

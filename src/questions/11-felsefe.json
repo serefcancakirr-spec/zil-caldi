@@ -287,6 +287,294 @@
     "Şüphecilik; hiçbir bilginin mümkün olmadığını savunması"
    ],
    "explanation": "Sivil itaatsizlik, adaletsiz bulunan bir yasaya şiddete başvurmadan, açıkça karşı çıkmak ve bunun yasal sonuçlarını kabul etmektir. Devleti tümden reddetmek anlamına gelmez."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "“Yalnızca insanlar değil, bütün canlılar ahlaki değere sahiptir.” görüşü hangi çevre etiği yaklaşımıdır?",
+   "options": [
+    "Canlı merkezci etik",
+    "İnsan merkezci etik",
+    "Çevre merkezci etik",
+    "Teknoloji merkezci etik"
+   ],
+   "explanation": "Çevre merkezci etik ise canlıların yanı sıra toprak, su ve ekosistemlerin de değerini savunur."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "Aldo Leopold’un “toprak etiği” ahlaki topluluğa neleri de katar?",
+   "options": [
+    "Toprak, su, bitki ve hayvanları",
+    "Yalnızca gelecek kuşakları",
+    "Yalnızca evcil hayvanları",
+    "Yalnızca insanın mülkiyetindeki doğayı"
+   ],
+   "explanation": "Leopold, insanı doğanın efendisi değil, o topluluğun bir üyesi olarak görür. Bu, çevre merkezci bir yaklaşımdır."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "Aşağıdaki sorulardan hangisi çevre etiğinin sorusudur?",
+   "options": [
+    "Doğanın insandan bağımsız bir değeri var mıdır?",
+    "Bir ağaç günde kaç litre su tüketir?",
+    "Ozon tabakası yerden kaç km yüksektedir?",
+    "Hangi ülke en çok ağaç dikmiştir?"
+   ],
+   "explanation": "Çevre etiği değer ve sorumluluk sorularıyla ilgilenir. Öbür sorular ölçüm ve gözlemle cevaplanır."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "type": "tf",
+   "prompt": "İnsan merkezci etikte de doğanın korunması savunulabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yaklaşımda doğa, insanın sağlığı ve geleceği için gerekli olduğu gerekçesiyle korunur."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "prompt": "“Bu dere bizim köyün; istediğimiz kadar kirletiriz.” diyen birine çevre merkezci etik açısından en uygun karşılık hangisidir?",
+   "options": [
+    "Dere, sahibinden bağımsız olarak değerlidir.",
+    "Dere kirlenince turist sayısı azalır.",
+    "Dere başka köyün olsaydı kirletilebilirdi.",
+    "Derenin değerini yalnızca sahibi belirler."
+   ],
+   "explanation": "Çevre merkezci etik, ekosistemlerin insana yararından ve mülkiyetten bağımsız değeri olduğunu savunur."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "prompt": "“Plastik kullanımı sınırlanmalıdır.” savını en iyi destekleyen gerekçe hangisidir?",
+   "options": [
+    "Plastik atıklar canlılara zarar verir.",
+    "Plastik kelimesi yabancı dilden gelmiştir.",
+    "Arkadaşlarım da böyle düşünüyor.",
+    "Plastik ürünler çok renklidir."
+   ],
+   "explanation": "İyi bir gerekçe savla doğrudan ilgilidir ve olgulara dayanır. Çoğunluğun görüşü tek başına gerekçe olmaz."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "prompt": "“Fabrika kapanırsa işçiler işsiz kalır, kapanmazsa göl ölür.” Bu durum felsefi açıdan nasıl adlandırılır?",
+   "options": [
+    "Ahlaki ikilem",
+    "Mantık yasası",
+    "Bilimsel deney",
+    "Estetik yargı"
+   ],
+   "explanation": "Ahlaki ikilemde iki seçenek de önemli bir değerin zarar görmesine yol açar. Gerekçeli bir çözüm aranır."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "type": "tf",
+   "prompt": "Hayvanların acı çekebilmesini ölçüt alan Peter Singer, yalnızca insanların çıkarlarının hesaba katılması gerektiğini savunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Singer, acı çekebilen bütün canlıların çıkarlarının eşit biçimde göz önünde bulundurulmasını savunur."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "İnsanın kendi ürettiği teknolojiye bağımlı olup kendine ve çevresine uzaklaşmasına ne ad verilir?",
+   "options": [
+    "Yabancılaşma",
+    "Tümevarım",
+    "Kuşkuculuk",
+    "Uzlaşma"
+   ],
+   "explanation": "Yabancılaşma, teknolojinin insanın varoluşuna etkisini tartışan ontolojik bir problemdir."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "“Sürücüsüz araç kaza anında kimi korumalı?” sorusu teknolojiyle ilgili hangi tür bir problemdir?",
+   "options": [
+    "Ahlaki (aksiyolojik) problem",
+    "Matematiksel problem",
+    "Estetik problem",
+    "Dil bilgisi problemi"
+   ],
+   "explanation": "Soru, insan yaşamının değeri ve sorumluluğun kimde olduğu ile ilgilidir."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "“Sanal ortamda kurduğumuz kimlik gerçekten biz miyiz?” sorusu en çok hangi felsefe alanıyla ilgilidir?",
+   "options": [
+    "Varlık felsefesi",
+    "Siyaset felsefesi",
+    "Sanat felsefesi",
+    "Mantık"
+   ],
+   "explanation": "Gerçeklik ve var olma ile ilgili sorular ontolojinin konusudur."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "type": "tf",
+   "prompt": "Heidegger’e göre teknoloji, insanın dünyaya bakışını hiç etkilemeyen basit bir araçtır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Heidegger’e göre modern teknoloji, doğayı ve insanı kullanılacak bir kaynak gibi görmemize yol açar."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "“Yapay zekâ işe alımda insandan daha adildir.” savını en iyi sorgulayan düşünce hangisidir?",
+   "options": [
+    "Verilerdeki ön yargıları tekrarlayabilir.",
+    "İnsandan çok daha hızlı hesap yapabilir.",
+    "Adayların hepsine aynı soruyu sorabilir.",
+    "İşe alım yapay zekâdan önce de vardı."
+   ],
+   "explanation": "Geçmiş kararlardaki ön yargılar veriye yansımışsa sistem de adaletsiz sonuç verebilir."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "“Bir şeyi yapabiliyor olmamız, yapmamız gerektiği anlamına gelmez.” sözü teknoloji konusunda neyi vurgular?",
+   "options": [
+    "Teknik imkânın ahlaki sorgulamadan geçmesi gerektiğini",
+    "Teknolojinin tamamen yasaklanması gerektiğini",
+    "Her yeni buluşun yararlı olduğunu",
+    "Bilimin ahlakla ilgisinin olmadığını"
+   ],
+   "explanation": "Gen düzenleme gibi konularda “Yapabilir miyiz?” sorusunun yanında “Yapmalı mıyız?” sorusu da sorulur."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "“Sosyal medya yalnızlığı azaltır.” savına karşı örnek (karşı argüman) hangisidir?",
+   "options": [
+    "Bazı kullanıcılar kendini daha yalnız hissediyor.",
+    "Uzaktaki yakınlarla kolayca görüşülebiliyor.",
+    "Birçok kişinin birden fazla hesabı bulunuyor.",
+    "İnsanlar ortak ilgi grupları kurabiliyor."
+   ],
+   "explanation": "Karşı argüman, savın doğru olmadığı durumları göstererek onu sınar."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "type": "tf",
+   "prompt": "Felsefi bir görüş savunulurken karşı görüşleri de değerlendirmek düşünceyi güçlendirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Karşı görüşlere cevap verebilen bir argüman daha tutarlı ve ikna edici olur."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "“Anlamak için inanıyorum.” sözüyle inancın aklın önünde yer aldığını belirten Orta Çağ düşünürü kimdir?",
+   "options": [
+    "Anselmus",
+    "Demokritos",
+    "Karl Marx",
+    "Protagoras"
+   ],
+   "explanation": "Anselmus’a göre inanç başlangıçtır, akıl da inanılanı anlamaya çalışır."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "İnancın akla dayandırılamayacağını, akla ihtiyaç duymadığını savunan görüş hangisidir?",
+   "options": [
+    "Fideizm (imancılık)",
+    "Rasyonalizm",
+    "Empirizm",
+    "Pozitivizm"
+   ],
+   "explanation": "Kierkegaard’ın “iman sıçraması” düşüncesi bu yaklaşımla ilişkilendirilir."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "İslam düşüncesinde akıl ile vahyin uyumunu “Faslu’l-Makâl” adlı eserinde savunan filozof kimdir?",
+   "options": [
+    "İbn Rüşd",
+    "Gazali",
+    "Pyrrhon",
+    "Platon"
+   ],
+   "explanation": "İbn Rüşd, hakikatin hakikate aykırı olmayacağını söyler."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "type": "tf",
+   "prompt": "Aquinolu Thomas, akıl ile inancın tamamen birbirine düşman olduğunu savunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Thomas’a göre akıl ve inanç birbirini tamamlar. Tanrı’nın varlığı akılla da gösterilebilir."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "prompt": "“Tanrı’dan daha mükemmeli düşünülemez; var olmak mükemmelliğin parçasıdır, öyleyse Tanrı vardır.” Bu argüman hangisidir?",
+   "options": [
+    "Ontolojik kanıt",
+    "Kozmolojik kanıt",
+    "Teleolojik kanıt",
+    "Ahlak kanıtı"
+   ],
+   "explanation": "Argüman deneye değil, yalnızca Tanrı kavramının kendisine dayanır. Anselmus ile ünlüdür."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "prompt": "William Paley’nin saat benzetmesi hangi düşünceyi destekler?",
+   "options": [
+    "Düzenli bir yapının bir tasarımcısı olduğunu",
+    "Zamanın gerçek olmadığını",
+    "Evrenin bir amacı bulunmadığını",
+    "Duyuların bizi hep yanılttığını"
+   ],
+   "explanation": "Saatteki düzen bir saatçiyi düşündürür. Evrendeki düzenin de bir düzenleyeni olduğu sonucuna varılır (teleolojik kanıt)."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "prompt": "“Her şeyin bir nedeni vardır; nedenler sonsuza kadar geri gidemez.” öncüllerinden Tanrı’ya ulaşan kanıt hangisidir?",
+   "options": [
+    "Kozmolojik kanıt",
+    "Ontolojik kanıt",
+    "Ahlak kanıtı",
+    "Dinî tecrübe kanıtı"
+   ],
+   "explanation": "Bu kanıtta zincirin başında nedeni olmayan bir ilk neden olması gerektiği savunulur."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "type": "tf",
+   "prompt": "Bir inancı eleştirel biçimde sorgulamak, o inancı mutlaka reddetmek anlamına gelmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Felsefi sorgulama gerekçeleri inceler. Kişi sorguladıktan sonra inancını daha bilinçli biçimde sürdürebilir."
   }
  ]
 }

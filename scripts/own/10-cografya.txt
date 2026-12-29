@@ -1,0 +1,120 @@
+# COĞ.10.1.1
+? “Ankara, 40° kuzey enlemi ile 33° doğu boylamı yakınındadır.” cümlesi coğrafyanın hangi kavramını anlatır?
+= Konum | Bölge | Değişim | Nüfus
+> Enlem ve boylam bir yerin mutlak konumunu gösterir.
+? Benzer iklim özelliklerine sahip alanların sınırlandırılıp adlandırılması hangi kavramla ilgilidir?
+= Bölge | Hareket | Ölçek | Zaman
+> Bölge, belirli özellikler bakımından benzerlik gösteren ve çevresinden ayrılan alandır.
+? Antalya’da yetişen domatesin İstanbul’daki pazarlara taşınması en çok hangi kavrama örnektir?
+= Mekânlar arası etkileşim | Doğal afet | Mutlak konum | Jeolojik zaman
+> İnsan, mal ve bilgi hareketi mekânları birbirine bağlar.
+F Bir yerin konumu yalnızca enlem ve boylam değerleriyle belirtilebilir.
+> Konum, çevredeki yerlere göre de anlatılabilir. “Boğaz’ın iki yakasında” ifadesi göreceli konuma örnektir.
+# COĞ.10.2.1
+? Telefondaki navigasyon uygulaması bulunduğumuz yeri hangi teknolojiyle belirler?
+= Uydularla konum belirleme (GPS) | Hava basıncı ölçümü (barometre) | Sismik dalga kaydı (sismograf) | Rüzgâr hızı ölçümü (anemometre)
+> Telefon, birden fazla uydudan gelen sinyallerle konumunu hesaplar.
+? Çiftçiler uzaktan algılamayı en çok hangi amaçla kullanır?
+= Ekinlerin gelişimini izlemek | Tohumları toprağa eşit ekmek | Ürünleri pazara hızlı taşımak | Toprağı daha derin sürmek
+> Uydu ve dron görüntüleri bitki sağlığını ve su ihtiyacını geniş alanlarda gösterir.
+? Yeni bir okul için en uygun yer aranırken CBS’nin en önemli yararı nedir?
+= Farklı katmanları birlikte analiz etmesi | Okul binasının mimari planını çizmesi | Öğrencilerin not ortalamasını hesaplaması | Seçilen arsanın satış işlemini yapması
+> Nüfus, ulaşım, eğim ve fay hattı gibi katmanlar üst üste getirilerek uygun alanlar bulunur.
+T CBS’de bir nesnenin hem konumu hem de adı, nüfusu gibi bilgileri birlikte tutulabilir.
+> Bu bilgilere öznitelik verisi denir. Haritadaki her nesneye bir tablo satırı bağlıdır.
+# COĞ.10.2.2
+? İllerin nüfus yoğunluğunu haritada açık tondan koyu tona renklerle göstermek hangi yönteme örnektir?
+= Koroplet yöntemi | İzohips yöntemi | Tarama yöntemi | Akış oku yöntemi
+> Koroplet, renklendirme yöntemidir. Ton koyulaştıkça değerin arttığı kabul edilir, böylece iller kolayca karşılaştırılır.
+? CBS’de bir göl, büyük ölçekli bir haritada hangi vektör veri türüyle gösterilir?
+= Alan (poligon) | Nokta | Çizgi | Metin
+> Yüzölçümü olan göl, orman ve park gibi nesneler alanla; yollar çizgiyle gösterilir.
+? Altlık harita nedir?
+= Üzerine yeni verilerin eklendiği temel harita | Yalnızca denizlerin gösterildiği harita | Ölçeği bulunmayan kroki | Yalnızca nüfusu gösteren harita
+> Okul çevresini haritalarken yolların ve binaların yer aldığı altlık üzerine kendi verilerimizi ekleriz.
+F 1/25.000 ölçekli harita, 1/500.000 ölçekli haritadan daha az ayrıntı gösterir.
+> Paydası küçük olan haritanın ölçeği büyüktür. 1/25.000 ölçekli harita daha fazla ayrıntı gösterir.
+# COĞ.10.3.1
+? Okyanus tabanında levhaların birbirinden uzaklaştığı yerlerde hangi yer şekli oluşur?
+= Okyanus ortası sırtı | Okyanus çukuru (hendek) | Kıvrım dağları | Kıyı kordonu
+> Yükselen magma katılaşarak yeni okyanus tabanını ve sırtı oluşturur. Hendekler levhaların yaklaştığı yerde görülür.
+? Yer içinde depremin başladığı noktaya ne ad verilir?
+= İç merkez (odak) | Dış merkez | Fay aynası | Krater
+> Odağın yeryüzündeki en yakın noktası dış merkezdir (episantr).
+? Levhaların hareket etmesinde temel etken nedir?
+= Mantodaki konveksiyon akımları | Ay’ın çekim gücü | Rüzgârların yönü | Akarsuların akış hızı
+> Isınan malzemenin yükselip soğuyanın alçalmasıyla oluşan akımlar levhaları hareket ettirir.
+T Kuzey Anadolu Fay Hattı, yanal hareketin görüldüğü doğrultu atımlı bir faydır.
+> Fayın iki yanındaki bloklar yatay yönde birbirine göre yer değiştirir.
+# COĞ.10.3.2
+? Sıcaklık farkına bağlı fiziksel ufalanma en çok hangi alanda etkilidir?
+= Çöllerde | Ekvatoral ormanlarda | Ilıman okyanus kıyılarında | Sürekli buzla kaplı alanlarda
+> Çöllerde gece-gündüz sıcaklık farkı büyüktür. Kayaçlar genleşip büzüldükçe parçalanır.
+? Kimyasal çözünme en hızlı hangi iklim koşullarında gerçekleşir?
+= Sıcak ve nemli | Soğuk ve kurak | Sıcak ve kurak | Soğuk ve nemli
+> Kimyasal çözünme için su gerekir, yüksek sıcaklık da tepkimeleri hızlandırır.
+? Aşağıdaki karstik aşınım şekillerinden hangisi en küçüktür?
+= Lapya | Dolin | Uvala | Polye
+> Boyutları küçükten büyüğe lapya, dolin, uvala ve polyedir.
+F Granit, suda kolay çözündüğü için karstik şekillerin en çok görüldüğü kayaçtır.
+> Karstik şekiller kalker, jips ve kaya tuzu gibi kolay çözünen kayaçlarda oluşur.
+# COĞ.10.3.3
+? Rüzgârın taşıdığı kumları biriktirmesiyle oluşan hilal biçimli kum tepesi hangisidir?
+= Barkan | Falez | Sirk | Dev kazanı
+> Falez dalga, sirk buzul, dev kazanı ise akarsu aşındırmasıyla oluşur.
+? Kıyılarda dalgaların kara kenarını aşındırmasıyla oluşan dik yamaca ne ad verilir?
+= Falez (yalıyar) | Kumsal | Delta | Tombolo
+> Dalgalar yamacın altını oyar, üst kısım çöker ve dik bir yamaç oluşur.
+? Aşağıdakilerden hangisi buzul biriktirme şeklidir?
+= Moren (buzul taş) | Sirk | Hörgüç kaya | Tekne vadi
+> Moren, buzulun taşıyıp bıraktığı malzemedir. Öbürleri buzul aşındırmasıyla oluşur.
+T Eğimin azaldığı yerde akarsuyun taşıma gücü de azalır ve birikim artar.
+> Bu yüzden dağ eteklerinde birikinti konileri ve birikinti yelpazeleri oluşur.
+# COĞ.10.3.4
+? Uzaktaki bir vadiyi sınıftan incelemek isteyen öğrenciler için en uygun araç hangisidir?
+= Dijital yerküre | Barometre | Sismograf | Anemometre
+> Üç boyutlu uydu görüntüleriyle yer şekilleri araziye gitmeden incelenebilir. Buna sanal saha çalışması denir.
+? Arazide bir yamacın hangi yöne baktığını belirlemek için hangi araç kullanılır?
+= Pusula | Termometre | Higrometre | Plüviyometre
+> Pusula yön bulmayı sağlar. Higrometre nemi, plüviyometre yağışı ölçer.
+? Saha çalışmasında veriler toplandıktan sonra sıradaki adım hangisidir?
+= Verileri sınıflandırıp yorumlamak | Araştırma sorusunu belirlemek | Gezi güzergâhını seçmek | Gerekli izinleri almak
+> Soru, güzergâh ve izin çalışmanın hazırlık aşamasındadır. Verilerden sonra analiz ve rapor gelir.
+F Sanal saha çalışması yapabilmek için incelenen araziye gitmek zorunludur.
+> Sanal saha çalışması, arazinin uydu görüntüsü ve panoramik fotoğraf gibi dijital kaynaklarla incelenmesidir.
+# COĞ.10.3.5
+? Akarsu taşkın yatağına ev yapılması en çok hangi riski artırır?
+= Taşkından zarar görme | Lav akıntısından zarar görme | Çığ altında kalma | Tsunamiden zarar görme
+> Taşkın yatağı, akarsuyun suları yükselince yayıldığı alandır.
+? Eğimli yamaçlarda toprağın aşınmasını azaltmak için hangi yöntem kullanılır?
+= Taraçalama | Tarlayı eğim yönünde sürme | Bitki örtüsünü yok etme | Nadası her yıl yapma
+> Taraçalama, yamacın basamaklandırılmasıdır. Taraçalar suyun akış hızını keser ve toprağı tutar.
+? Karadeniz’de dağların kıyıya paralel uzanması hangi sonucu doğurur?
+= Kıyı ile iç kesim arasında ulaşımın zorlaşması | Kıyıda geniş ovaların oluşması | Deniz etkisinin iç kesimlere kadar girmesi | Kıyıda yağışın çok azalması
+> Dağlar bir duvar gibi uzanır; ulaşım geçitlerle sağlanır ve deniz etkisi içerilere sokulamaz.
+T Dağlık alanlarda kara yolları çoğunlukla geçitlerden ve vadilerden geçirilir.
+> Bu yerler eğimin ve yükseltinin daha elverişli olduğu doğal geçiş alanlarıdır.
+# COĞ.10.4.1
+? Neolitik Dönem’de insanların yerleşik hayata geçmesinde en etkili gelişme hangisidir?
+= Tarımın başlaması | Yazının bulunması | Sanayinin gelişmesi | Demir yollarının yapılması
+> Ekip biçmek, insanların tarlalarının yakınında kalıcı köyler kurmasını sağladı.
+? İzmir’in büyük bir liman şehri olarak gelişmesinde en etkili faktör hangisidir?
+= Korunaklı körfezi ve verimli art bölgesi | Yüksek dağlarla iç kesimden ayrılması | Karasal iklimin etkisinde olması | Zengin taş kömürü yatakları
+> Dağların denize dik uzanması iç kesimle ulaşımı kolaylaştırır. Ege’nin ürünleri İzmir limanından gönderilir.
+? İç Anadolu’da kırsal yerleşmelerin genellikle toplu olmasının temel nedeni nedir?
+= Su kaynaklarının belirli yerlerde bulunması | Yağışın her mevsim bol olması | Arazinin çok engebeli olması | Ormanların geniş yer kaplaması
+> Evler su kaynaklarının çevresinde toplanır. Suyun bol, arazinin engebeli olduğu yerlerde ise dağınık yerleşme görülür.
+F Yerleşmelerin gelişiminde yalnızca doğal faktörler etkilidir.
+> Ulaşım, sanayi, ticaret, turizm ve yönetim gibi beşerî faktörler de yerleşmeleri büyütür.
+# COĞ.10.4.2
+? Aşağıdaki yerleşme ve öne çıkan fonksiyon eşleştirmelerinden hangisi doğrudur?
+= Vatikan – dinî | Oxford – madencilik | Mekke – sanayi | Alanya – askerî
+> Oxford eğitim, Mekke dinî, Alanya ise turizm fonksiyonuyla öne çıkar.
+? Hollanda’daki Rotterdam şehri dünyada en çok hangi fonksiyonuyla tanınır?
+= Liman | Madencilik | Kış turizmi | Dinî merkez
+> Rotterdam, Avrupa’nın en işlek limanlarından birine sahiptir.
+? 1923’ten sonra Ankara’nın hızla büyümesinde en etkili fonksiyon hangisidir?
+= İdari | Liman | Madencilik | Tarım
+> Başkent olması kamu kurumlarını, memurları ve hizmetleri şehre çekti.
+T Bir şehir aynı anda birden fazla fonksiyona sahip olabilir.
+> İstanbul ticaret, sanayi, turizm, kültür ve liman fonksiyonlarını bir arada taşır.

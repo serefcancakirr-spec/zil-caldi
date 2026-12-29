@@ -2,6 +2,11 @@
  "grade": "11",
  "subject": "İngilizce",
  "themes": [
+  "1. Future Jobs (Gelecekteki Meslekler)",
+  "2. Hobbies and Skills (Hobiler ve Beceriler)",
+  "3. Hard Times (Zor Zamanlar)",
+  "4. What a Life (Ne Hayat Ama)",
+  "5. Back to the Past (Geçmişe Dönüş)",
   "B1 · Dilbilgisi",
   "B1 · Kelime"
  ],
@@ -556,6 +561,556 @@
     "buys"
    ],
    "explanation": "Bir şeye para harcamak “spend money on” ile söylenir. “pay” ödemektir ve “for” alır (pay for)."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "“I have a job interview at 10 a.m. tomorrow. I ____ wear my best suit; I planned it last night.” Which one is best?",
+   "options": [
+    "am going to",
+    "will",
+    "could",
+    "used to"
+   ],
+   "explanation": "Önceden verilmiş bir karar olduğu için “be going to” kullanılır."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "Which sentence is polite for making an appointment?",
+   "options": [
+    "Is it possible to see you at three?",
+    "Come here and see me at three!",
+    "You must see me right now.",
+    "I don’t want to see you at three."
+   ],
+   "explanation": "“Is it possible to …?” kibar bir randevu isteme kalıbıdır."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "On the phone, “Hold on, please” means ____.",
+   "options": [
+    "Wait a moment, please",
+    "Call the police, please",
+    "Speak louder, please",
+    "Never call again, please"
+   ],
+   "explanation": "“Hold on” telefonda beklemesini istemektir."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "What is a CV?",
+   "options": [
+    "A summary of your education and work",
+    "A letter that you write to your family",
+    "A list of the rules in a company",
+    "A ticket that you buy for a job fair"
+   ],
+   "explanation": "CV (özgeçmiş), iş başvurusunda eğitim ve deneyimi anlatan belgedir."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "“Look at those dark clouds! It ____ rain.” Which one is best?",
+   "options": [
+    "is going to",
+    "will be",
+    "is",
+    "has"
+   ],
+   "explanation": "Şu anki bir kanıta dayanan tahminlerde “be going to” kullanılır."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "A person who creates and repairs computer programs is a ____.",
+   "options": [
+    "software developer",
+    "flight attendant",
+    "fashion designer",
+    "veterinarian"
+   ],
+   "explanation": "“Software developer” yazılım geliştiricidir."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "prompt": "The phone rings and you say: “Don’t worry, I ____ it!”",
+   "options": [
+    "will answer",
+    "am going to answered",
+    "answered",
+    "answers"
+   ],
+   "explanation": "Konuşma anında verilen kararlarda “will” kullanılır."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "type": "tf",
+   "prompt": "A job applicant is a person who applies for a job.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Applicant” başvuran kişi, yani adaydır."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "type": "tf",
+   "prompt": "“I guess I’ll be a pilot” shows that the speaker is one hundred percent sure.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“I guess” (sanırım) kesin olmayan bir tahmini gösterir."
+  },
+  {
+   "theme": "1. Future Jobs (Gelecekteki Meslekler)",
+   "type": "tf",
+   "prompt": "In a job interview, it is a good idea to arrive an hour late.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İş görüşmesine zamanında, hatta biraz erken gitmek gerekir."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "Choose the correct words: “My brother is good at ____ broken gadgets.”",
+   "options": [
+    "fixing",
+    "fix",
+    "to fix",
+    "fixed"
+   ],
+   "explanation": "Edatlardan sonra (good at) fiil -ing alır."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "“I would rather ____ at home than go to a party.” Which one is correct?",
+   "options": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "explanation": "“Would rather” kalıbından sonra fiil yalın hâlde gelir."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "“She is keen on calligraphy.” What does “keen on” mean?",
+   "options": [
+    "Very interested in",
+    "Afraid of",
+    "Bored with",
+    "Bad at"
+   ],
+   "explanation": "“Keen on” bir şeye çok meraklı, düşkün olmaktır."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "“When he was five, Mozart ____ play the piano very well.” Which one is correct?",
+   "options": [
+    "could",
+    "can",
+    "is able to",
+    "must"
+   ],
+   "explanation": "Geçmişteki genel bir yetenek için “could” kullanılır."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "Which sentence shows a dislike?",
+   "options": [
+    "I can’t stand getting up early.",
+    "I’m crazy about chess.",
+    "I’m fond of old films.",
+    "I enjoy cooking for my friends."
+   ],
+   "explanation": "“Can’t stand” bir şeye katlanamamak, hiç sevmemek demektir."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "“I prefer reading ____ watching TV.” Which word is correct?",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "as"
+   ],
+   "explanation": "“Prefer … to …” kalıbında karşılaştırma “to” ile yapılır."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "prompt": "A person who has a natural talent for something is ____.",
+   "options": [
+    "gifted",
+    "clumsy",
+    "careless",
+    "curious"
+   ],
+   "explanation": "“Gifted” doğuştan yetenekli demektir."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "type": "tf",
+   "prompt": "“I enjoy hanging out with my friends” means I like spending time with them.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Hang out with” biriyle vakit geçirmektir."
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "type": "tf",
+   "prompt": "“I enjoy to play chess” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Enjoy” fiilinden sonra -ing gelir: “I enjoy playing chess.”"
+  },
+  {
+   "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
+   "type": "tf",
+   "prompt": "“I’d rather have tea” expresses a preference.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“I’d rather” (… tercih ederim) tercih bildirir."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "“My brother ____ his bike when he broke his leg.” Which one is correct?",
+   "options": [
+    "was riding",
+    "rides",
+    "is riding",
+    "has ridden"
+   ],
+   "explanation": "Devam eden uzun eylem geçmişte sürekli zamanla, onu kesen kısa eylem geçmiş zamanla anlatılır."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "“____ I was cooking, my sister was setting the table.” Which word is best?",
+   "options": [
+    "While",
+    "Before",
+    "Until",
+    "Although"
+   ],
+   "explanation": "“While” aynı anda süren iki eylemi bağlar."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "“People used to wash their clothes in the river.” What does this sentence tell us?",
+   "options": [
+    "They did it in the past but not now.",
+    "They are doing it now.",
+    "They will do it soon.",
+    "They have never done it."
+   ],
+   "explanation": "“Used to” geçmişteki, artık sürmeyen alışkanlıkları anlatır."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "Which one was a hard time for people in the past?",
+   "options": [
+    "Living without electricity",
+    "Winning a prize",
+    "Going on holiday",
+    "Celebrating a birthday"
+   ],
+   "explanation": "Elektriksiz yaşam birçok günlük işi zorlaştırıyordu."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "Choose the correct negative sentence.",
+   "options": [
+    "She didn’t use to have a phone.",
+    "She didn’t used to have a phone.",
+    "She doesn’t used to have a phone.",
+    "She not used to have a phone."
+   ],
+   "explanation": "“Did” kullanılınca fiil yalın hâle döner: didn’t use to."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "“We ____ TV when the lights suddenly went out.” Which one is correct?",
+   "options": [
+    "were watching",
+    "watched",
+    "watch",
+    "are watching"
+   ],
+   "explanation": "Işıklar sönerken devam eden eylem past continuous ile anlatılır."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "prompt": "“The family lost everything in the flood.” What is a “flood”?",
+   "options": [
+    "A large amount of water covering dry land",
+    "A strong shaking of the ground",
+    "A long time without rain",
+    "A very big fire"
+   ],
+   "explanation": "“Flood” sel demektir. “Drought” ise kuraklıktır."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "type": "tf",
+   "prompt": "In “When the phone rang, I was sleeping”, the sleeping started before the phone rang.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Uyuma eylemi sürerken telefon çalmıştır."
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "type": "tf",
+   "prompt": "“Did people used to use candles?” is a correct question.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Did” ile soruda fiil yalın olur: “Did people use to use candles?”"
+  },
+  {
+   "theme": "3. Hard Times (Zor Zamanlar)",
+   "type": "tf",
+   "prompt": "“A couple of decades ago” means about twenty years ago.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Decade” on yıl demektir."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "“When we arrived at the station, the train ____.” (It left first.) Which one is correct?",
+   "options": [
+    "had already left",
+    "already leaves",
+    "was leaving",
+    "has already left"
+   ],
+   "explanation": "Geçmişteki iki eylemden önce olanı past perfect (had + V3) ile anlatılır."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "“After I ____ from high school, I entered university.” Which one is correct?",
+   "options": [
+    "had graduated",
+    "graduate",
+    "was graduating",
+    "have graduated"
+   ],
+   "explanation": "Önce mezun olma gerçekleşmiştir, bu yüzden “had graduated” kullanılır."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "What do we call a book about a person’s life written by another person?",
+   "options": [
+    "A biography",
+    "An autobiography",
+    "A diary",
+    "A novel"
+   ],
+   "explanation": "Kişi kendi hayatını yazarsa eser “autobiography” olur."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "Put the events in order: “Before Ali had dinner, he had finished his homework.” What did Ali do first?",
+   "options": [
+    "He finished his homework.",
+    "He had dinner.",
+    "He went to bed.",
+    "He did both at the same time."
+   ],
+   "explanation": "“Had finished” önce gerçekleşen eylemi gösterir."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "“Mimar Sinan built many masterpieces.” What is a “masterpiece”?",
+   "options": [
+    "An excellent work of art",
+    "An unfinished building",
+    "A small mistake",
+    "An old tool"
+   ],
+   "explanation": "“Masterpiece” şaheser, başyapıt demektir."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "“He got ____ at the age of fifty and had two children.” Which word is correct?",
+   "options": [
+    "married",
+    "born",
+    "retired",
+    "graduated"
+   ],
+   "explanation": "“Get married” evlenmek demektir."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "prompt": "What is the past participle (V3) of “write”?",
+   "options": [
+    "written",
+    "wrote",
+    "writed",
+    "writing"
+   ],
+   "explanation": "write – wrote – written."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "type": "tf",
+   "prompt": "In “She had left before I came”, I came first.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Had left” önce olan eylemdir: önce o ayrıldı, sonra ben geldim."
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "type": "tf",
+   "prompt": "We often use the Simple Past Tense to tell the main events of a biography.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Biyografide tamamlanmış olaylar anlatılır: “She was born in 1950.”"
+  },
+  {
+   "theme": "4. What a Life (Ne Hayat Ama)",
+   "type": "tf",
+   "prompt": "“By the time I got home, my mother has cooked dinner” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Doğrusu “had cooked”tur, çünkü yemek pişirme geçmişteki başka bir olaydan önce bitmiştir."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "“If I had studied harder, I ____ the exam.” (But I failed.) Which one is correct?",
+   "options": [
+    "would have passed",
+    "will pass",
+    "would pass",
+    "passed"
+   ],
+   "explanation": "Geçmişte gerçekleşmemiş durumlar için: If + had V3, would have V3."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "“I wish I ____ to another city last year. I miss my friends.” Which one is correct?",
+   "options": [
+    "hadn’t moved",
+    "don’t move",
+    "haven’t moved",
+    "won’t move"
+   ],
+   "explanation": "Geçmişteki bir olaydan pişmanlık “wish + had (not) V3” ile anlatılır."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "“I wish I had seen that concert.” What does the speaker mean?",
+   "options": [
+    "The speaker didn’t see the concert and is sorry.",
+    "The speaker saw the concert and liked it.",
+    "The speaker will see the concert soon.",
+    "The speaker is at the concert now."
+   ],
+   "explanation": "“I wish I had …” geçmişte yapılmayan bir şey için duyulan pişmanlığı anlatır."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "“If she had taken an umbrella, she ____ wet.” Which one is correct?",
+   "options": [
+    "wouldn’t have got",
+    "won’t get",
+    "didn’t get",
+    "doesn’t get"
+   ],
+   "explanation": "Şemsiye almadı ve ıslandı. Gerçekleşmeyen sonuç “wouldn’t have + V3” ile kurulur."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "Which word means “a feeling of sadness about something you did or didn’t do”?",
+   "options": [
+    "regret",
+    "hope",
+    "pride",
+    "joy"
+   ],
+   "explanation": "“Regret” pişmanlık demektir."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "“If only I had saved the file!” What happened?",
+   "options": [
+    "The speaker didn’t save the file.",
+    "The speaker saved the file.",
+    "The speaker is saving the file.",
+    "The speaker will save the file."
+   ],
+   "explanation": "“If only + had V3” geçmişteki bir duruma duyulan güçlü pişmanlığı anlatır."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "prompt": "“If he hadn’t missed the bus, he would have arrived on time.” What do we understand?",
+   "options": [
+    "He missed the bus and was late.",
+    "He caught the bus and was early.",
+    "He missed the bus but was on time.",
+    "He didn’t want to take the bus."
+   ],
+   "explanation": "Cümle geçmişteki gerçeğin tersini anlatır: otobüsü kaçırdı ve geç kaldı."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "type": "tf",
+   "prompt": "“I’d known” can be the short form of “I had known”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“I’d” hem “I had” hem “I would” kısaltmasıdır. V3 gelirse “I had”dir."
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "type": "tf",
+   "prompt": "“If I would have known, I had called you” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Doğrusu: “If I had known, I would have called you.”"
+  },
+  {
+   "theme": "5. Back to the Past (Geçmişe Dönüş)",
+   "type": "tf",
+   "prompt": "“I wish you had come” means that you came.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kişi gelmemiştir. Konuşan bunun için üzgündür."
   }
  ]
 }

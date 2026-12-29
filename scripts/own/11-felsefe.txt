@@ -1,0 +1,72 @@
+# FEL.11.1.1
+? “Yalnızca insanlar değil, bütün canlılar ahlaki değere sahiptir.” görüşü hangi çevre etiği yaklaşımıdır?
+= Canlı merkezci etik | İnsan merkezci etik | Çevre merkezci etik | Teknoloji merkezci etik
+> Çevre merkezci etik ise canlıların yanı sıra toprak, su ve ekosistemlerin de değerini savunur.
+? Aldo Leopold’un “toprak etiği” ahlaki topluluğa neleri de katar?
+= Toprak, su, bitki ve hayvanları | Yalnızca gelecek kuşakları | Yalnızca evcil hayvanları | Yalnızca insanın mülkiyetindeki doğayı
+> Leopold, insanı doğanın efendisi değil, o topluluğun bir üyesi olarak görür. Bu, çevre merkezci bir yaklaşımdır.
+? Aşağıdaki sorulardan hangisi çevre etiğinin sorusudur?
+= Doğanın insandan bağımsız bir değeri var mıdır? | Bir ağaç günde kaç litre su tüketir? | Ozon tabakası yerden kaç km yüksektedir? | Hangi ülke en çok ağaç dikmiştir?
+> Çevre etiği değer ve sorumluluk sorularıyla ilgilenir. Öbür sorular ölçüm ve gözlemle cevaplanır.
+T İnsan merkezci etikte de doğanın korunması savunulabilir.
+> Bu yaklaşımda doğa, insanın sağlığı ve geleceği için gerekli olduğu gerekçesiyle korunur.
+# FEL.11.1.2
+? “Bu dere bizim köyün; istediğimiz kadar kirletiriz.” diyen birine çevre merkezci etik açısından en uygun karşılık hangisidir?
+= Dere, sahibinden bağımsız olarak değerlidir. | Dere kirlenince turist sayısı azalır. | Dere başka köyün olsaydı kirletilebilirdi. | Derenin değerini yalnızca sahibi belirler.
+> Çevre merkezci etik, ekosistemlerin insana yararından ve mülkiyetten bağımsız değeri olduğunu savunur.
+? “Plastik kullanımı sınırlanmalıdır.” savını en iyi destekleyen gerekçe hangisidir?
+= Plastik atıklar canlılara zarar verir. | Plastik kelimesi yabancı dilden gelmiştir. | Arkadaşlarım da böyle düşünüyor. | Plastik ürünler çok renklidir.
+> İyi bir gerekçe savla doğrudan ilgilidir ve olgulara dayanır. Çoğunluğun görüşü tek başına gerekçe olmaz.
+? “Fabrika kapanırsa işçiler işsiz kalır, kapanmazsa göl ölür.” Bu durum felsefi açıdan nasıl adlandırılır?
+= Ahlaki ikilem | Mantık yasası | Bilimsel deney | Estetik yargı
+> Ahlaki ikilemde iki seçenek de önemli bir değerin zarar görmesine yol açar. Gerekçeli bir çözüm aranır.
+F Hayvanların acı çekebilmesini ölçüt alan Peter Singer, yalnızca insanların çıkarlarının hesaba katılması gerektiğini savunur.
+> Singer, acı çekebilen bütün canlıların çıkarlarının eşit biçimde göz önünde bulundurulmasını savunur.
+# FEL.11.2.1
+? İnsanın kendi ürettiği teknolojiye bağımlı olup kendine ve çevresine uzaklaşmasına ne ad verilir?
+= Yabancılaşma | Tümevarım | Kuşkuculuk | Uzlaşma
+> Yabancılaşma, teknolojinin insanın varoluşuna etkisini tartışan ontolojik bir problemdir.
+? “Sürücüsüz araç kaza anında kimi korumalı?” sorusu teknolojiyle ilgili hangi tür bir problemdir?
+= Ahlaki (aksiyolojik) problem | Matematiksel problem | Estetik problem | Dil bilgisi problemi
+> Soru, insan yaşamının değeri ve sorumluluğun kimde olduğu ile ilgilidir.
+? “Sanal ortamda kurduğumuz kimlik gerçekten biz miyiz?” sorusu en çok hangi felsefe alanıyla ilgilidir?
+= Varlık felsefesi | Siyaset felsefesi | Sanat felsefesi | Mantık
+> Gerçeklik ve var olma ile ilgili sorular ontolojinin konusudur.
+F Heidegger’e göre teknoloji, insanın dünyaya bakışını hiç etkilemeyen basit bir araçtır.
+> Heidegger’e göre modern teknoloji, doğayı ve insanı kullanılacak bir kaynak gibi görmemize yol açar.
+# FEL.11.2.2
+? “Yapay zekâ işe alımda insandan daha adildir.” savını en iyi sorgulayan düşünce hangisidir?
+= Verilerdeki ön yargıları tekrarlayabilir. | İnsandan çok daha hızlı hesap yapabilir. | Adayların hepsine aynı soruyu sorabilir. | İşe alım yapay zekâdan önce de vardı.
+> Geçmiş kararlardaki ön yargılar veriye yansımışsa sistem de adaletsiz sonuç verebilir.
+? “Bir şeyi yapabiliyor olmamız, yapmamız gerektiği anlamına gelmez.” sözü teknoloji konusunda neyi vurgular?
+= Teknik imkânın ahlaki sorgulamadan geçmesi gerektiğini | Teknolojinin tamamen yasaklanması gerektiğini | Her yeni buluşun yararlı olduğunu | Bilimin ahlakla ilgisinin olmadığını
+> Gen düzenleme gibi konularda “Yapabilir miyiz?” sorusunun yanında “Yapmalı mıyız?” sorusu da sorulur.
+? “Sosyal medya yalnızlığı azaltır.” savına karşı örnek (karşı argüman) hangisidir?
+= Bazı kullanıcılar kendini daha yalnız hissediyor. | Uzaktaki yakınlarla kolayca görüşülebiliyor. | Birçok kişinin birden fazla hesabı bulunuyor. | İnsanlar ortak ilgi grupları kurabiliyor.
+> Karşı argüman, savın doğru olmadığı durumları göstererek onu sınar.
+T Felsefi bir görüş savunulurken karşı görüşleri de değerlendirmek düşünceyi güçlendirir.
+> Karşı görüşlere cevap verebilen bir argüman daha tutarlı ve ikna edici olur.
+# FEL.11.3.1
+? “Anlamak için inanıyorum.” sözüyle inancın aklın önünde yer aldığını belirten Orta Çağ düşünürü kimdir?
+= Anselmus | Demokritos | Karl Marx | Protagoras
+> Anselmus’a göre inanç başlangıçtır, akıl da inanılanı anlamaya çalışır.
+? İnancın akla dayandırılamayacağını, akla ihtiyaç duymadığını savunan görüş hangisidir?
+= Fideizm (imancılık) | Rasyonalizm | Empirizm | Pozitivizm
+> Kierkegaard’ın “iman sıçraması” düşüncesi bu yaklaşımla ilişkilendirilir.
+? İslam düşüncesinde akıl ile vahyin uyumunu “Faslu’l-Makâl” adlı eserinde savunan filozof kimdir?
+= İbn Rüşd | Gazali | Pyrrhon | Platon
+> İbn Rüşd, hakikatin hakikate aykırı olmayacağını söyler.
+F Aquinolu Thomas, akıl ile inancın tamamen birbirine düşman olduğunu savunur.
+> Thomas’a göre akıl ve inanç birbirini tamamlar. Tanrı’nın varlığı akılla da gösterilebilir.
+# FEL.11.3.2
+? “Tanrı’dan daha mükemmeli düşünülemez; var olmak mükemmelliğin parçasıdır, öyleyse Tanrı vardır.” Bu argüman hangisidir?
+= Ontolojik kanıt | Kozmolojik kanıt | Teleolojik kanıt | Ahlak kanıtı
+> Argüman deneye değil, yalnızca Tanrı kavramının kendisine dayanır. Anselmus ile ünlüdür.
+? William Paley’nin saat benzetmesi hangi düşünceyi destekler?
+= Düzenli bir yapının bir tasarımcısı olduğunu | Zamanın gerçek olmadığını | Evrenin bir amacı bulunmadığını | Duyuların bizi hep yanılttığını
+> Saatteki düzen bir saatçiyi düşündürür. Evrendeki düzenin de bir düzenleyeni olduğu sonucuna varılır (teleolojik kanıt).
+? “Her şeyin bir nedeni vardır; nedenler sonsuza kadar geri gidemez.” öncüllerinden Tanrı’ya ulaşan kanıt hangisidir?
+= Kozmolojik kanıt | Ontolojik kanıt | Ahlak kanıtı | Dinî tecrübe kanıtı
+> Bu kanıtta zincirin başında nedeni olmayan bir ilk neden olması gerektiği savunulur.
+T Bir inancı eleştirel biçimde sorgulamak, o inancı mutlaka reddetmek anlamına gelmez.
+> Felsefi sorgulama gerekçeleri inceler. Kişi sorguladıktan sonra inancını daha bilinçli biçimde sürdürebilir.

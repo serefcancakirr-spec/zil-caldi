@@ -267,6 +267,486 @@
     "Toplumlar arasında çatışma çıkması"
    ],
    "explanation": "Ayet, kavim ve kabilelere ayrılmanın amacının birbirini tanımak olduğunu bildirir. Üstünlük ölçüsü soy ya da ırk değil, takvadır."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.1",
+   "prompt": "İslam düşüncesinde aşağıdakilerden hangisi doğru bilginin kaynaklarından biri sayılmaz?",
+   "options": [
+    "Tahmin ve zan",
+    "Selim akıl",
+    "Doğru haber",
+    "Sağlam duyular"
+   ],
+   "explanation": "Bilgi kaynakları selim akıl, sadık (doğru) haber ve salim duyulardır. Zan, kesin bilgi vermez."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.1",
+   "prompt": "Yalan üzerinde birleşmesi mümkün olmayan bir topluluğun aktardığı habere ne ad verilir?",
+   "options": [
+    "Mütevatir haber",
+    "Asılsız haber",
+    "Kişisel görüş",
+    "Zannî yorum"
+   ],
+   "explanation": "Kur’an-ı Kerim de mütevatir olarak nesilden nesile aktarılmıştır."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.1",
+   "prompt": "Vahiy, İslam’a göre hangi bilgi kaynağı içinde yer alır?",
+   "options": [
+    "Doğru (sadık) haber",
+    "Beş duyu",
+    "Deney ve gözlem",
+    "Tahmin"
+   ],
+   "explanation": "Sadık haber, vahye dayanan peygamber haberi ile mütevatir haberi içerir."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.1",
+   "type": "tf",
+   "prompt": "İslam’da akıl, vahyi anlamak ve üzerinde düşünmek için gerekli görülür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kur’an birçok ayette insanı akletmeye çağırır. Aklı olmayan kişi dinen sorumlu tutulmaz."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.2",
+   "prompt": "İslam düşüncesinde “âlem” kavramı neyi ifade eder?",
+   "options": [
+    "Allah’ın dışındaki bütün varlıkları",
+    "Yalnızca insanları",
+    "Yalnızca gökyüzünü",
+    "Yalnızca ahiret hayatını"
+   ],
+   "explanation": "Âlem; canlı cansız, görünen görünmeyen bütün yaratılmışları kapsar."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.2",
+   "prompt": "Allah’ın evrene koyduğu değişmez düzen ve yasalara ne ad verilir?",
+   "options": [
+    "Sünnetullah",
+    "İcma",
+    "Tefsir",
+    "Kıyas"
+   ],
+   "explanation": "Yer çekimi gibi fizik yasaları ve toplumla ilgili yasalar bu düzenin parçasıdır."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.2",
+   "prompt": "Sonradan var edilmiş, yaratılmış varlıklar için kelamda hangi kavram kullanılır?",
+   "options": [
+    "Hâdis",
+    "Kadîm",
+    "Bâkî",
+    "Ezelî"
+   ],
+   "explanation": "Âlem hâdistir, yani bir başlangıcı vardır. Kadîm ve ezelî, başlangıcı olmayan demektir ve Allah için kullanılır."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.2",
+   "type": "tf",
+   "prompt": "İslam inancına göre Allah âlemi yaratmış, sonra onunla ilgisini kesmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Allah’ın âlemi yaratıp ona karışmadığı görüşü deizme aittir. İslam’a göre Allah âlemi her an yönetir ve korur."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.3",
+   "prompt": "İsra suresinin 36. ayetinde “Hakkında bilgin olmayan şeyin ardına düşme.” buyrulur. Bu ilkeye uygun davranış hangisidir?",
+   "options": [
+    "Bir haberi doğrulamadan paylaşmamak",
+    "Duyduğu her sözü hemen yaymak",
+    "Merak edilen konuları araştırmamak",
+    "Çoğunluğun söylediğini sorgulamadan kabul etmek"
+   ],
+   "explanation": "Ayet, bilgiye dayanmayan söz ve davranıştan sakınmayı öğütler."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.3",
+   "prompt": "İsra suresinin 36. ayetine göre yapılanlardan sorumlu tutulacak olanlar hangileridir?",
+   "options": [
+    "Kulak, göz ve kalp",
+    "El, ayak ve dil",
+    "Akıl, mal ve can",
+    "Söz, yazı ve resim"
+   ],
+   "explanation": "Ayet, bilgi edinme yollarımızı nasıl kullandığımızdan sorumlu olduğumuzu bildirir."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.3",
+   "prompt": "Mülk suresinin 23. ayetinde Allah’ın insanı yarattığı, ona kulaklar, gözler ve gönüller verdiği hatırlatılır. Ayet insanı neye çağırır?",
+   "options": [
+    "Verilen nimetlere şükretmeye",
+    "Dünyadan el çekmeye",
+    "Duyulara hiç güvenmemeye",
+    "Yalnızca ibadetle uğraşmaya"
+   ],
+   "explanation": "Ayetin sonunda “Ne kadar az şükrediyorsunuz!” buyrulur."
+  },
+  {
+   "theme": "İslam’da Varlık ve Bilgi",
+   "outcome": "DKAB.10.1.3",
+   "type": "tf",
+   "prompt": "Kur’an-ı Kerim’in anlamının başka bir dile aktarılmasına meal denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Meal, ayetlerin anlamını yaklaşık olarak aktarır. Ayrıntılı açıklama ve yorum ise tefsirdir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.1",
+   "prompt": "“Evrende büyük bir düzen ve amaç vardır; bu düzenin bir düzenleyeni olmalıdır.” Bu, Allah’ın varlığına ilişkin hangi delildir?",
+   "options": [
+    "Gaye ve nizam delili",
+    "Hudus delili",
+    "İmkân delili",
+    "Fıtrat delili"
+   ],
+   "explanation": "Gezegenlerin hareketi, mevsimler ve canlıların yapısı bu delile örnek gösterilir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.1",
+   "prompt": "“Âlem sonradan var olmuştur; sonradan var olan her şeyin bir var edeni vardır.” Bu düşünce hangi delile aittir?",
+   "options": [
+    "Hudus delili",
+    "Gaye ve nizam delili",
+    "Fıtrat delili",
+    "İmkân delili"
+   ],
+   "explanation": "Hudus, sonradan var olma demektir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.1",
+   "prompt": "İmkân delilinde “mümkün varlık” ne anlama gelir?",
+   "options": [
+    "Var olması da olmaması da düşünülebilen varlık",
+    "Yok olması hiç düşünülemeyen varlık",
+    "Var olması imkânsız olan varlık",
+    "Yalnızca zihinde bulunan varlık"
+   ],
+   "explanation": "Mümkün varlıkların var olması için, varlığı zorunlu bir varlığa ihtiyaç vardır. Bu varlık Allah’tır."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.1",
+   "type": "tf",
+   "prompt": "Hudus delili, evrenin başlangıcının olmadığı düşüncesine dayanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tam tersine, evrenin sonradan var olduğu, yani bir başlangıcı bulunduğu düşüncesine dayanır."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.2",
+   "prompt": "Allah’ın varlığının başlangıcı olmaması hangi sıfatla ifade edilir?",
+   "options": [
+    "Kıdem",
+    "Bekâ",
+    "Vahdaniyet",
+    "Kudret"
+   ],
+   "explanation": "Bekâ Allah’ın varlığının sonu olmaması, vahdaniyet ise tek olmasıdır."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.2",
+   "prompt": "Aşağıdakilerden hangisi Allah’ın zatî sıfatlarındandır?",
+   "options": [
+    "Bekâ",
+    "İlim",
+    "Kudret",
+    "Semi"
+   ],
+   "explanation": "İlim, kudret ve semi subutî sıfatlardandır. Zatî sıfatlar yalnızca Allah’a özgüdür."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.2",
+   "prompt": "“Bütün canlılara rızık veren” anlamına gelen, Allah’ın güzel ismi hangisidir?",
+   "options": [
+    "er-Rezzâk",
+    "el-Gafûr",
+    "el-Adl",
+    "es-Selâm"
+   ],
+   "explanation": "el-Gafûr çok bağışlayan, el-Adl mutlak adalet sahibi, es-Selâm esenlik veren demektir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.2",
+   "type": "tf",
+   "prompt": "Semi sıfatı, Allah’ın her şeyi işittiğini ifade eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Basar her şeyi görmesini, ilim her şeyi bilmesini ifade eder."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.3",
+   "prompt": "Haşr suresinin 22-24. ayetlerinde en çok hangi konu üzerinde durulur?",
+   "options": [
+    "Allah’ın isim ve sıfatları",
+    "Mirasın paylaşılması",
+    "Hac ibadetinin yapılışı",
+    "Bir peygamberin hayatı"
+   ],
+   "explanation": "Bu ayetlerde Allah’ın er-Rahmân, el-Melik, el-Kuddûs ve es-Selâm gibi birçok ismi geçer."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.3",
+   "prompt": "Haşr suresinde Allah için “görülmeyeni de görüleni de bilendir” buyrulur. Bu ifade hangi sıfatla ilgilidir?",
+   "options": [
+    "İlim",
+    "Kudret",
+    "Tekvin",
+    "Kelam"
+   ],
+   "explanation": "İlim, Allah’ın her şeyi bütün ayrıntılarıyla bilmesidir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.3",
+   "prompt": "Haşr suresinin 24. ayetindeki el-Hâlık, el-Bâri ve el-Musavvir isimleri ortak olarak neyle ilgilidir?",
+   "options": [
+    "Yaratma",
+    "Bağışlama",
+    "Hesaba çekme",
+    "Rızık verme"
+   ],
+   "explanation": "el-Hâlık yaratan, el-Bâri uyumlu ve kusursuz var eden, el-Musavvir şekil veren demektir."
+  },
+  {
+   "theme": "Allah’ı Tanımak",
+   "outcome": "DKAB.10.2.3",
+   "type": "tf",
+   "prompt": "Haşr suresinin 24. ayetine göre Allah’ı yalnızca insanlar tesbih eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette göklerde ve yerde olan her şeyin Allah’ı tesbih ettiği bildirilir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.1",
+   "prompt": "Tevhidin karşıtı olan, Allah’a ortak koşmak anlamındaki kavram hangisidir?",
+   "options": [
+    "Şirk",
+    "İhsan",
+    "Takva",
+    "Tevekkül"
+   ],
+   "explanation": "Tevhit Allah’ın bir ve tek olduğuna inanmaktır. Şirk bu inançla bağdaşmaz."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.1",
+   "prompt": "“De ki: O, Allah’tır, bir tektir.” ayetiyle başlayan ve tevhidi özetleyen sure hangisidir?",
+   "options": [
+    "İhlas suresi",
+    "Kevser suresi",
+    "Fil suresi",
+    "Asr suresi"
+   ],
+   "explanation": "İhlas suresi, Allah’ın doğmadığını, doğurmadığını ve hiçbir dengi olmadığını bildirir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.1",
+   "prompt": "Tevhit inancının insanın hayatına etkisine aşağıdakilerden hangisi örnektir?",
+   "options": [
+    "Yalnızca Allah’a kulluk edip özgürleşmesi",
+    "Başka insanları kendinden üstün görmesi",
+    "Uğur getirdiğine inandığı eşyaya güvenmesi",
+    "Sorumluluklarını başkasına bırakması"
+   ],
+   "explanation": "Tevhit, insanı insanlara ve nesnelere kul olmaktan kurtarır."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.1",
+   "type": "tf",
+   "prompt": "Kur’an’a göre bütün peygamberler insanları tevhide çağırmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Enbiya suresinin 25. ayetinde her peygambere Allah’tan başka ilah olmadığının vahyedildiği bildirilir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.2",
+   "prompt": "“Hak sahibine hakkını vermek, her şeyi yerli yerine koymak” hangi kavramın tanımıdır?",
+   "options": [
+    "Adalet",
+    "Merhamet",
+    "Sabır",
+    "Cömertlik"
+   ],
+   "explanation": "Adalet, kişinin yakını ya da rakibi olsa bile hakkı gözetmeyi gerektirir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.2",
+   "prompt": "Hz. Peygamber Veda Hutbesi’nde Arap’ın Arap olmayana üstünlüğü olmadığını söylemiştir. Bu söz hangi ilkeyi vurgular?",
+   "options": [
+    "Eşitlik",
+    "Cömertlik",
+    "Sabır",
+    "Tevazu"
+   ],
+   "explanation": "Hz. Peygamber, üstünlüğün ancak takvada olduğunu belirtmiştir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.2",
+   "prompt": "Adaletin karşıtı olan, haksızlık etmek anlamına gelen kavram hangisidir?",
+   "options": [
+    "Zulüm",
+    "İnfak",
+    "İsraf",
+    "Gıybet"
+   ],
+   "explanation": "Zulüm, bir şeyi ait olduğu yere koymamak ve hakkı çiğnemektir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.2",
+   "type": "tf",
+   "prompt": "İslam’a göre yalnızca Müslümanlara karşı adil olmak yeterlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Maide suresinin 8. ayetinde, bir topluluğa duyulan öfkenin insanı adaletsizliğe götürmemesi istenir. Adalet herkes içindir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.3",
+   "prompt": "“İslam” kelimesinin kökü (s-l-m) hangi anlamı taşır?",
+   "options": [
+    "Barış ve esenlik",
+    "Savaş ve zafer",
+    "Bilgi ve hikmet",
+    "Yolculuk ve göç"
+   ],
+   "explanation": "Aynı kökten gelen “selam” da barış ve esenlik dileğidir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.3",
+   "prompt": "Hz. Peygamber’in Mekkelilerle 628’de yaptığı, savaşı önleyip barış ortamı sağlayan antlaşma hangisidir?",
+   "options": [
+    "Hudeybiye Antlaşması",
+    "Akabe Biatı",
+    "Medine Sözleşmesi",
+    "Veda Hutbesi"
+   ],
+   "explanation": "Bazı şartları ağır görünse de antlaşma barış dönemini başlattı ve İslam’ın yayılmasını kolaylaştırdı."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.3",
+   "prompt": "İki arkadaşı arasındaki küslüğü gidermeye çalışan bir öğrencinin davranışı İslam’da hangi kavramla anlatılır?",
+   "options": [
+    "Islah (ara bulma)",
+    "Riya",
+    "Gıybet",
+    "Haset"
+   ],
+   "explanation": "Hucurat suresinin 10. ayetinde “Kardeşlerinizin arasını düzeltin.” buyrulur."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.3",
+   "type": "tf",
+   "prompt": "Medine Sözleşmesi, farklı inançtan toplulukların bir arada yaşamasına ilişkin kurallar içerir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sözleşme, Medine’deki Müslümanlar ile Yahudilerin hak ve sorumluluklarını düzenlemiştir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.4",
+   "prompt": "Nahl suresinin 90. ayetinde aşağıdakilerden hangisi emredilir?",
+   "options": [
+    "Adalet, iyilik ve akrabaya yardım",
+    "Hac, umre ve kurban",
+    "Ticaret, ziraat ve sanat",
+    "Oruç, zekât ve cihat"
+   ],
+   "explanation": "Aynı ayette hayâsızlık, kötülük ve azgınlık yasaklanır."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.4",
+   "prompt": "Nisa suresinin 58. ayetinde emanetlerin kime verilmesi emredilir?",
+   "options": [
+    "Ehline",
+    "En zengine",
+    "En yaşlıya",
+    "Akrabaya"
+   ],
+   "explanation": "Görevlerin de bir emanet olduğu düşünülürse ayet, işi hak edene ve yapabilene vermeyi gerektirir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.4",
+   "prompt": "Bakara suresinin 208. ayetinde iman edenlerden hep birlikte neye girmeleri istenir?",
+   "options": [
+    "Barış ve esenliğe (silm)",
+    "Büyük bir yarışa",
+    "Uzun bir yolculuğa",
+    "Sessiz bir inzivaya"
+   ],
+   "explanation": "Ayetin devamında şeytanın adımlarını izlememek öğütlenir."
+  },
+  {
+   "theme": "İslam’ın Evrensel Mesajları",
+   "outcome": "DKAB.10.3.4",
+   "type": "tf",
+   "prompt": "Nisa suresinin 58. ayetine göre insanlar arasında hükmederken yakınları kayırmak uygundur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette insanlar arasında hükmedildiğinde adaletle hükmedilmesi emredilir."
   }
  ]
 }

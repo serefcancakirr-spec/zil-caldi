@@ -1,0 +1,108 @@
+# COĞ.11.1.1
+? Bir belediye, heyelan riski olan mahalleleri belirlemek istiyor. Önce hangi veriler birlikte incelenmelidir?
+= Eğim, kayaç yapısı ve yağış | Nüfusun yaş yapısı ve gelir | Turist sayısı ve otel kapasitesi | Boylam ve yerel saat
+> Heyelan; dik yamaçlarda, killi zeminde ve bol yağışta daha sık görülür.
+? Aşağıdakilerden hangisi mekânsal bir sorundur?
+= Plansız şehirleşme nedeniyle artan trafik | Bir kişinin gözlük numarasının değişmesi | Bir bilgisayarın pilinin bitmesi | Bir öğrencinin defterini unutması
+> Mekânsal sorunlar belirli bir yerde ortaya çıkar ve arazi kullanımıyla, ulaşımla ya da çevreyle ilgilidir.
+? Coğrafyacı, bir ilçede orman yangını riskini harita üzerinde gösteriyor. Bu çalışmanın topluma en önemli katkısı nedir?
+= Önlemlerin riskli alanlara öncelikle alınması | Yangınların bütünüyle ortadan kalkması | Ormanların yerinin değiştirilmesi | İlçenin ikliminin değiştirilmesi
+> Risk haritaları kaynakların doğru yerde ve zamanında kullanılmasını sağlar.
+T Coğrafya, mekânsal sorunları incelerken doğal ve beşerî etkenleri birlikte ele alır.
+> Örneğin taşkında hem yağış ve eğim hem de dere yatağındaki yapılaşma incelenir.
+# COĞ.11.2.1
+? Web tabanlı CBS’nin masaüstü programlara göre önemli bir üstünlüğü nedir?
+= Haritanın internetten kolayca paylaşılabilmesi | İnternet olmadan her zaman çalışması | Hiç veri kullanmadan harita yapması | Yalnızca kâğıt harita üretmesi
+> Tarayıcıdan açılır, birden çok kişi aynı haritaya erişebilir ve veriler güncellenebilir.
+? Bir okulun 500 metre çevresindeki bütün durakları bulmak için hangi CBS aracı en uygundur?
+= Tampon bölge (buffer) analizi | Renk değiştirme | Ekran görüntüsü alma | Harita başlığı ekleme
+> Tampon bölge, seçilen nesnenin çevresinde belirli uzaklıkta bir alan oluşturur.
+? Web haritasında simgelerin ne anlama geldiğini açıklayan bölüm hangisidir?
+= Lejant | Ölçek | Koordinat ağı | Altlık
+> Lejant (harita anahtarı), kullanılan renk ve simgelerin anlamını gösterir.
+F Web tabanlı CBS’de oluşturulan bir haritaya sonradan yeni veri eklenemez.
+> Dijital haritaya yeni noktalar ve katmanlar eklenebilir, var olan bilgiler güncellenebilir.
+# COĞ.11.3.1
+? Yeryüzündeki suyun yaklaşık yüzde kaçı tuzlu sudur?
+= %97 | %50 | %75 | %3
+> Tatlı su yaklaşık %3’tür ve bunun büyük bölümü buzullardadır.
+? Aşağıdakilerden hangisi yer altı suyuyla ilgilidir?
+= Artezyen | Baraj gölü | Buz dağı | Boğaz
+> Artezyen, iki geçirimsiz tabaka arasında basınç altında bulunan yer altı suyunun kendiliğinden yüzeye çıkmasıdır.
+? Yapay göller en çok hangi yolla oluşur?
+= Akarsu üzerine baraj yapılmasıyla | Fay hattının çökmesiyle | Volkan kraterinin dolmasıyla | Buzulun oyduğu çukurun dolmasıyla
+> Atatürk Barajı Gölü Türkiye’nin en büyük yapay gölüdür. Öbür seçenekler doğal göl oluşumlarıdır.
+F Bütün göllerin suyu tatlıdır.
+> Dışarıya akıntısı olmayan (kapalı havzadaki) göllerin suyu genellikle tuzlu ya da sodalıdır. Tuz Gölü ve Van Gölü örnektir.
+# COĞ.11.3.2
+? Van Gölü’nün suyunun sulamada ve içmede kullanılmamasının nedeni nedir?
+= Sodalı ve tuzlu olması | Her mevsim donmuş olması | Çok sığ olması | Yer altında bulunması
+> Göl, volkanik set gölüdür ve dışarıya akıntısı yoktur. Bu yüzden suyunda tuz ve soda birikmiştir.
+? Fırat ve Dicle’nin Türkiye’den doğup Suriye ve Irak’a geçmesi hangi sonucu doğurur?
+= Ülkeler arasında su paylaşımının önem kazanması | Bu akarsuların suyunun tuzlanması | Türkiye’nin deniz sınırının genişlemesi | Bu akarsularda ulaşımın gelişmesi
+> Birden fazla ülkeden geçen akarsulara sınır aşan sular denir. Kullanımları politik öneme sahiptir.
+? Baraj yapımının aşağıdaki sonuçlarından hangisi sosyokültürel bir etkidir?
+= Su altında kalan köylerin taşınması | Elektrik üretiminin artması | Havadaki nemin artması | Akarsuyun taşıdığı alüvyonun azalması
+> Yerleşmelerin taşınması insanların yaşam biçimini ve kültürel bağlarını etkiler.
+T Türkiye’deki akarsuların çoğunun rejimi düzensizdir.
+> Yağış rejimi ve kar erimeleri nedeniyle akarsuların akımı yıl içinde büyük değişiklik gösterir.
+# COĞ.11.4.1
+? Dağınık yerleşmelerin Doğu Karadeniz’de yaygın olmasının nedeni nedir?
+= Suyun bol, arazinin engebeli olması | Arazinin geniş ve düz olması | Su kaynaklarının çok az olması | Yağışın yalnızca kışın düşmesi
+> Her yerde su bulunması ve tarım arazilerinin küçük, parçalı olması evlerin dağılmasına yol açar.
+? Yolun ya da akarsuyun iki yanı boyunca uzanan yerleşme tipi hangisidir?
+= Çizgisel yerleşme | Dairesel yerleşme | Dağınık yerleşme | Küme yerleşme
+> Evler ulaşım kolaylığı nedeniyle yol, vadi ya da kıyı boyunca sıralanır.
+? Şehrin gelişme yönünü planlayan bir uzman sanayi alanını seçerken hangisine dikkat etmelidir?
+= Hâkim rüzgârın dumanı konutlara taşımamasına | Alanın şehir merkezinin tam ortasında olmasına | Verimli tarım toprağının üzerinde olmasına | Ulaşım yollarından uzak olmasına
+> Sanayi alanları ulaşımı kolay, konutlardan ayrı ve verimli tarım arazisi dışında seçilmelidir.
+F Şehirlerde bütün fonksiyonlar her zaman aynı alanda, iç içe bulunur.
+> Şehirlerde ticaret, konut, sanayi ve yeşil alanlar çoğunlukla ayrı fonksiyon alanları oluşturur.
+# COĞ.11.4.2
+? Aşağıdaki şehirlerden hangisinin etki alanı küreseldir?
+= New York | Kırıkkale | Edremit | Çorum
+> New York; finans, medya ve Birleşmiş Milletler merkeziyle bütün dünyayı etkiler.
+? Bir yerleşmenin etki alanını genişleten en önemli özellik hangisidir?
+= Hizmetlerinin çeşitli olması | Yükseltisinin çok fazla olması | Eski çağlarda kurulmuş olması | Halkının yalnızca tarımla uğraşması
+> Üniversite, büyük hastane, havalimanı ve finans kurumları uzak yerlerden de insan çeker.
+? Haftada bir kurulan pazarıyla yalnızca çevre köylere hizmet veren bir kasabanın etki alanı nasıldır?
+= Yerel | Bölgesel | Ulusal | Küresel
+> Hizmet verdiği alan yakın çevresiyle sınırlıdır.
+T Nüfusu az olan bir yerleşmenin de etki alanı geniş olabilir.
+> Vatikan’ın nüfusu çok azdır ama dinî işleviyle dünyanın birçok yerini etkiler.
+# COĞ.11.5.1
+? Gıda güvencesi neyi ifade eder?
+= Herkesin yeterli ve sağlıklı gıdaya her zaman ulaşabilmesini | Bütün gıdaların yurt dışından alınmasını | Yalnızca paketli gıda tüketilmesini | Gıda fiyatlarının sürekli artmasını
+> Gıdanın bulunması yetmez; insanların onu alabilmesi ve bunun sürekli olması gerekir.
+? Hasattan sofraya kadar gıda kaybını azaltmak için hangisi yapılmalıdır?
+= Depolama ve soğuk taşıma koşullarının iyileştirilmesi | Ürünlerin tarlada uzun süre bekletilmesi | İhtiyaçtan çok yiyecek satın alınması | Şekli bozuk ürünlerin atılması
+> Kayıpların önemli bölümü depolama, taşıma ve tüketim aşamalarında olur.
+? Bir ülkenin temel gıdasını tek bir ülkeden alması gıda güvencesi açısından neden risklidir?
+= O ülkede kriz olunca gıdaya ulaşmak zorlaşır. | İthal gıdalar hiçbir zaman besleyici değildir. | Tarım arazileri kendiliğinden yok olur. | Ülkenin iklimi değişir.
+> Savaş, kuraklık ya da ihracat yasağı tedariki kesebilir. Yerli üretim ve farklı kaynaklar riski azaltır.
+F Kuraklık gıda güvencesini etkilemez.
+> Kuraklık verimi düşürür, fiyatları artırır ve özellikle yoksul kesimlerin gıdaya erişimini zorlaştırır.
+# COĞ.11.5.2
+? Aynı tarlaya her yıl farklı ürün ekilmesine ne ad verilir?
+= Nöbetleşe ekim | Nadas | Monokültür | Seracılık
+> Nöbetleşe ekim (münavebe) toprağın besin dengesini korur ve zararlıları azaltır.
+? Aşağıdaki uygulamalardan hangisi sürdürülebilir tarıma uygun değildir?
+= Tarlayı anız yakarak temizlemek | Toprak analizine göre gübre vermek | Damla sulama yapmak | Yağmur suyu biriktirmek
+> Anız yakmak topraktaki canlıları ve organik maddeyi yok eder, erozyonu ve hava kirliliğini artırır.
+? Aşırı ve yanlış sulamanın kurak bölgelerde yol açtığı en önemli toprak sorunu nedir?
+= Tuzlanma | Buzullaşma | Podzollaşma | Volkanik birikim
+> Su buharlaşınca içindeki tuzlar toprak yüzeyinde birikir ve verim düşer.
+T İyi tarım uygulamalarında ürünün tarladan sofraya izlenebilir olması amaçlanır.
+> Üretim aşamaları kayıt altına alınır; insan sağlığı ve çevre korunur.
+# COĞ.11.5.3
+? Türkiye’de bor yataklarının yoğunlaştığı yerler hangileridir?
+= Eskişehir, Kütahya ve Balıkesir | Zonguldak, Bartın ve Karabük | Batman, Siirt ve Adıyaman | Artvin, Rize ve Trabzon
+> Kırka, Emet ve Bigadiç başlıca bor sahalarıdır. Zonguldak taş kömürü, Batman petrolle tanınır.
+? Aşağıdakilerden hangisi bir madenin “kritik” sayılmasında temel ölçüttür?
+= Ekonomik önemi ve tedarik riskinin yüksek olması | Renginin parlak olması | Yalnızca süs eşyasında kullanılması | Dünyanın her yerinde bol bulunması
+> Sanayi için gerekli olan ve az sayıda ülkeden sağlanan madenler kritik kabul edilir.
+? Rüzgâr türbini ve elektrikli araç motorlarının güçlü mıknatıslarında hangi grup kullanılır?
+= Nadir toprak elementleri | Soy gazlar | Kaya tuzu ve jips | Linyit ve turba
+> Neodimyum gibi elementler güçlü mıknatıslarda kullanılır. Üretimin birkaç ülkede toplanması tedarik riskini artırır.
+F Bir ülkede zengin maden yatağı bulunması, o ülkenin gelişmesi için tek başına yeterlidir.
+> Madeni işleyecek teknoloji, sermaye ve iyi bir planlama da gerekir. Ham satılan maden daha az gelir getirir.

@@ -35,9 +35,15 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   Texts too long for the board are left out unless their outcome would have no question. First option = correct; mixed per game.
 - Grade 8 follows the earlier programs (units, no outcome codes). English 10–11 has only B1 grammar and vocabulary, not themes.
   Grade 12 is not included (the Maarif program has not reached it). Doğru/Yanlış questions: `scripts/true-false.ts`.
+- Questions written only for this app: `scripts/own/<grade>-<subject>.txt` (format in `scripts/own-questions.ts`), joined by the import. Grades 10
+  and 11, first term of the MEB 2026-2027 frame plans: 3 multiple choice + 1 Doğru/Yanlış per outcome, Edebiyat and İngilizce 10 per theme.
+  Din Kültürü has no frame plan on the MEB page: units 1-3 are an estimate. Grade 11 İngilizce follows the plan's own themes (Future Jobs …).
+  After a change: import again, run the tests. `node scripts/make-review.mjs <folder>` makes a PDF per subject for a teacher to check;
+  codes such as KİM10-5 = the 5th question in the file. Never "MEB onaylı".
 
 ## Where we are
 - 1 sample screens: approved. 2A live game with 30 virtual students in the emulators: built and tested.
-- 2B Firebase project made by the teacher, app connected and published: waiting for the teacher's tablet test.
-- Next: 2C trial in class; new grade 10 and 11 questions for the second written exams (teacher chose this next; samples first); then own
+- 2B Firebase project made by the teacher, app connected and published; the teacher signs in and opens the game screen.
+- First-term questions for grades 10 and 11 (746 new, samples approved): done, subject teachers' check still open (PDFs from make-review).
+- Next: 2C trial in class; second-term questions for grades 10 and 11; then own
   questions, more question types, team mode and teacher reports. Each needs approval.

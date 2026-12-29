@@ -497,6 +497,678 @@
     "Düz, cisimden küçük ve sanal"
    ],
    "explanation": "Cisim 2F’nin dışındayken görüntü merceğin arkasında F ile 2F arasında, ters, küçük ve gerçek oluşur. Fotoğraf makinesi bu ilkeyle çalışır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.1",
+   "prompt": "Hava direncinin önemsenmediği ortamda durgun hâlden serbest bırakılan bir cisim 3 s sonra yere çarpıyor. Çarpma hızı kaç m/s’dir? (g = 10 m/s²)",
+   "options": [
+    "30",
+    "45",
+    "10",
+    "90"
+   ],
+   "explanation": "v = g·t = 10 · 3 = 30 m/s. 45, cismin metre olarak düştüğü yüksekliktir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.1",
+   "prompt": "Durgun hâlden serbest bırakılan bir cisim ilk 2 saniyede kaç metre düşer? (g = 10 m/s², hava direnci yok)",
+   "options": [
+    "20",
+    "40",
+    "10",
+    "5"
+   ],
+   "explanation": "h = ½ · g · t² = ½ · 10 · 4 = 20 m. ½ çarpanını unutan 40 bulur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.1",
+   "prompt": "80 m yükseklikten serbest bırakılan bir taş kaç saniyede yere düşer? (g = 10 m/s², hava direnci yok)",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "2"
+   ],
+   "explanation": "80 = ½ · 10 · t² olduğundan t² = 16 ve t = 4 s."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.1",
+   "type": "tf",
+   "prompt": "Hava direnci yokken ağır cisimler hafif cisimlerden daha büyük ivmeyle düşer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Serbest düşmede ivme kütleye bağlı değildir. Aynı yerde bütün cisimler aynı çekim ivmesiyle düşer."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.2",
+   "prompt": "Havası boşaltılmış bir tüpte tüy ile metal bilye aynı anda bırakılınca birlikte düşüyor. Bu deney neyi kanıtlar?",
+   "options": [
+    "Düşme ivmesinin kütleye bağlı olmadığını",
+    "Tüyün kütlesinin olmadığını",
+    "Boşlukta yer çekiminin olmadığını",
+    "Ağır cismin daha hızlı düştüğünü"
+   ],
+   "explanation": "Hava direnci ortadan kalkınca iki cisim de aynı ivmeyle düşer."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.2",
+   "prompt": "Serbest düşen bir cismin hız-zaman grafiğinde eğim 9,8 ölçülüyor. Bu değer neyi gösterir?",
+   "options": [
+    "Çekim ivmesini",
+    "Düşme yüksekliğini",
+    "Cismin kütlesini",
+    "Cismin son hızını"
+   ],
+   "explanation": "Hız-zaman grafiğinin eğimi ivmedir. Yer yüzeyine yakın yerde bu değer yaklaşık 9,8 m/s²’dir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.2",
+   "prompt": "Durgun hâlden serbest düşen bir cismin 1. saniyede aldığı yol 5 m’dir. 2. saniyede (1 s ile 2 s arasında) kaç metre yol alır? (g = 10 m/s²)",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "20"
+   ],
+   "explanation": "2 s sonunda toplam yol 20 m’dir. 20 − 5 = 15 m yalnızca ikinci saniyede alınır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.2",
+   "type": "tf",
+   "prompt": "Ay’da bırakılan bir çekiç ile kuş tüyünün aynı anda yere düşmesi, Ay’da hava direncinin ihmal edilecek kadar az olmasıyla açıklanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Apollo 15 görevinde bu deney yapılmıştır. İki cisim aynı ivmeyle düşmüştür."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "prompt": "Yerden eğik olarak atılan bir top için hava direnci yoksa hangisi hareket boyunca sabit kalır?",
+   "options": [
+    "Hızın yatay bileşeni",
+    "Hızın düşey bileşeni",
+    "Topun sürati",
+    "Topun yüksekliği"
+   ],
+   "explanation": "Yatayda kuvvet yoktur, bu yüzden yatay hız değişmez. Düşeyde ise yer çekimi ivmesi etkilidir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "prompt": "45 m yükseklikten 20 m/s hızla yatay atılan bir top, atıldığı yerin düşeyinden kaç metre uzağa düşer? (g = 10 m/s², hava direnci yok)",
+   "options": [
+    "60",
+    "45",
+    "90",
+    "20"
+   ],
+   "explanation": "45 = ½ · 10 · t² olduğundan t = 3 s. Yatay uzaklık 20 · 3 = 60 m."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "prompt": "Eğik atılan bir top en yüksek noktadayken hızı için hangisi doğrudur? (hava direnci yok)",
+   "options": [
+    "Yalnızca yatay bileşeni vardır.",
+    "Yalnızca düşey bileşeni vardır.",
+    "Hızı tamamen sıfırdır.",
+    "İlk hızına eşittir."
+   ],
+   "explanation": "Tepe noktasında düşey hız sıfırlanır, yatay hız değişmeden sürer."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "type": "tf",
+   "prompt": "Yatay atılan bir topun ilk hızı artırılırsa yere düşme süresi uzar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Düşme süresini yalnızca yükseklik ve çekim ivmesi belirler. İlk hız artınca top daha uzağa düşer."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.4",
+   "prompt": "Kayıktaki bir kişi küreği suyu geriye itecek biçimde çekince kayık ileri gidiyor. Bu olay en iyi hangi yasayla açıklanır?",
+   "options": [
+    "Etki-tepki yasası",
+    "Eylemsizlik yasası",
+    "Ohm yasası",
+    "Coulomb yasası"
+   ],
+   "explanation": "Kürek suya, su da küreğe eşit büyüklükte ve zıt yönde kuvvet uygular."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.4",
+   "prompt": "Kütlesi 2 katına çıkarılan bir cisme aynı net kuvvet uygulanıyor. Cismin ivmesi nasıl değişir?",
+   "options": [
+    "Yarıya iner",
+    "2 katına çıkar",
+    "Değişmez",
+    "4 katına çıkar"
+   ],
+   "explanation": "a = F / m olduğundan kuvvet sabitken ivme kütleyle ters orantılıdır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.4",
+   "prompt": "1000 kg kütleli bir araca etki eden net kuvvet 3000 N’dır. Aracın ivmesi kaç m/s²’dir?",
+   "options": [
+    "3",
+    "0,3",
+    "30",
+    "4000"
+   ],
+   "explanation": "a = F / m = 3000 / 1000 = 3 m/s²."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.4",
+   "type": "tf",
+   "prompt": "Etki ve tepki kuvvetleri aynı cisme uygulandığı için birbirini yok eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Etki ve tepki farklı cisimlere uygulanır. Bu yüzden birbirini dengelemezler."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "prompt": "Sürtünmesiz yatay düzlemde 3 kg’lık bir cisme aynı doğrultuda, sağa 18 N ve sola 6 N kuvvet uygulanıyor. İvmesi nedir?",
+   "options": [
+    "4 m/s², sağa",
+    "8 m/s², sağa",
+    "4 m/s², sola",
+    "6 m/s², sağa"
+   ],
+   "explanation": "Net kuvvet 18 − 6 = 12 N sağa doğrudur. a = 12 / 3 = 4 m/s²."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "prompt": "Eğik düzlemde duran bir kutunun serbest cisim diyagramında yüzeyin uyguladığı normal kuvvet hangi yöndedir?",
+   "options": [
+    "Yüzeye dik ve yüzeyden dışarı",
+    "Düşey yukarı",
+    "Eğik düzlem boyunca aşağı",
+    "Yatay"
+   ],
+   "explanation": "Normal kuvvet her zaman temas yüzeyine diktir. Ağırlık ise düşey aşağı yöndedir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "prompt": "60 kg kütleli bir kişi, 2 m/s² ivmeyle yukarı doğru hızlanan asansördeki tartıya basıyor. Tartının uyguladığı kuvvet kaç N’dır? (g = 10 m/s²)",
+   "options": [
+    "720",
+    "600",
+    "480",
+    "120"
+   ],
+   "explanation": "N − mg = ma olduğundan N = 60 · (10 + 2) = 720 N."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "type": "tf",
+   "prompt": "Sabit hızla ilerleyen bir cisme etki eden net kuvvet sıfırdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hız değişmiyorsa ivme sıfırdır. Newton’ın ikinci yasasına göre net kuvvet de sıfır olur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.6",
+   "prompt": "Yatay zeminde duran bir kutu 20 N’luk yatay kuvvetle itiliyor ama hareket etmiyor. Kutuya etki eden sürtünme kuvveti kaç N’dır?",
+   "options": [
+    "20",
+    "0",
+    "10",
+    "40"
+   ],
+   "explanation": "Kutu duruyorsa net kuvvet sıfırdır. Statik sürtünme, uygulanan kuvvete eşit ve zıt yönlüdür."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.6",
+   "prompt": "Yürürken ayağımızın yere tutunup kaymamasını sağlayan kuvvet hangisidir?",
+   "options": [
+    "Statik sürtünme kuvveti",
+    "Kinetik sürtünme kuvveti",
+    "Hava direnci",
+    "Merkezcil kuvvet"
+   ],
+   "explanation": "Ayak yere bastığı anda zemine göre kaymaz, bu yüzden etkili olan statik sürtünmedir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.6",
+   "prompt": "Duran bir kutuya uygulanan yatay kuvvet yavaş yavaş artırılıyor. Kutu hareket edene kadar sürtünme kuvveti nasıl değişir?",
+   "options": [
+    "Uygulanan kuvvetle birlikte artar",
+    "Hep en büyük değerindedir",
+    "Hep sıfırdır",
+    "Giderek azalır"
+   ],
+   "explanation": "Statik sürtünme, en büyük değerine ulaşana kadar uygulanan kuvvete eşit olur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.6",
+   "type": "tf",
+   "prompt": "Aynı yüzeyler arasında kinetik sürtünme katsayısı, genellikle statik sürtünme katsayısından küçüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden cismi harekete başlatmak, hareketini sürdürmekten daha zordur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.7",
+   "prompt": "Yatay zeminde kayan 5 kg’lık kutu ile zemin arasındaki kinetik sürtünme katsayısı 0,2’dir. Sürtünme kuvveti kaç N’dır? (g = 10 m/s²)",
+   "options": [
+    "10",
+    "1",
+    "50",
+    "25"
+   ],
+   "explanation": "f = k · N = 0,2 · 50 = 10 N."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.7",
+   "prompt": "Aynı kutu, aynı zeminde önce geniş, sonra dar yüzü üzerinde kaydırılıyor. Sürtünme kuvveti için hangisi doğrudur?",
+   "options": [
+    "Değişmez",
+    "Dar yüzde azalır",
+    "Dar yüzde artar",
+    "Dar yüzde sıfır olur"
+   ],
+   "explanation": "Sürtünme kuvveti normal kuvvete ve yüzeylerin cinsine bağlıdır; bu modelde temas alanına bağlı değildir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.7",
+   "prompt": "Yatay zeminde kayan bir kutuya yukarıdan bastırılırsa sürtünme kuvveti nasıl değişir?",
+   "options": [
+    "Artar, çünkü normal kuvvet artar",
+    "Azalır, çünkü normal kuvvet azalır",
+    "Değişmez, çünkü kütle aynıdır",
+    "Sıfır olur, çünkü kuvvet diktir"
+   ],
+   "explanation": "f = k · N bağıntısında N arttığı için sürtünme kuvveti de artar."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.7",
+   "type": "tf",
+   "prompt": "Sürtünme katsayısının birimi newtondur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sürtünme katsayısı iki kuvvetin oranıdır (k = f / N). Bu yüzden birimi yoktur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.8",
+   "prompt": "Limit hıza ulaşan bir yağmur damlasının ivmesi kaç m/s²’dir?",
+   "options": [
+    "0",
+    "9,8",
+    "4,9",
+    "19,6"
+   ],
+   "explanation": "Hava direnci ağırlığa eşitlenmiştir. Net kuvvet sıfır olduğundan damla sabit hızla düşer."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.8",
+   "prompt": "Biçimi ve büyüklüğü aynı iki küreden biri tahta, öbürü demirdir. Yeterince yüksekten bırakılınca hangisinin limit hızı daha büyüktür?",
+   "options": [
+    "Demirin, çünkü ağırlığı daha fazladır",
+    "Tahtanın, çünkü daha hafiftir",
+    "İkisininki eşittir",
+    "Hiçbiri limit hıza ulaşamaz"
+   ],
+   "explanation": "Ağır kürede hava direncinin ağırlığa eşitlenmesi için daha büyük hız gerekir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.8",
+   "prompt": "Havada düşen bir cismin hızı artarken cisme etki eden hava direnci nasıl değişir?",
+   "options": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Önce artar, sonra sıfırlanır"
+   ],
+   "explanation": "Hava direnci süratle birlikte artar. Ağırlığa eşit olduğunda cisim limit hıza ulaşır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.8",
+   "type": "tf",
+   "prompt": "Limit hıza ulaşan paraşütçünün üzerindeki yer çekimi kuvveti ortadan kalkar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yer çekimi kuvveti sürer. Hava direnci onu dengelediği için net kuvvet sıfırdır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.9",
+   "prompt": "Düzgün çembersel hareket yapan bir cismin hız vektörü hangi yöndedir?",
+   "options": [
+    "Yörüngeye teğet",
+    "Çemberin merkezine doğru",
+    "Merkezden dışarı doğru",
+    "Her zaman düşey"
+   ],
+   "explanation": "Hız vektörü her noktada yörüngeye teğettir. Merkeze doğru olan, ivme vektörüdür."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.9",
+   "prompt": "Düzgün çembersel harekette aşağıdakilerden hangisi sürekli değişir?",
+   "options": [
+    "Hızın yönü",
+    "Süratin büyüklüğü",
+    "Periyot",
+    "Yörüngenin yarıçapı"
+   ],
+   "explanation": "Sürat sabittir ama yön sürekli değişir. Bu yüzden cismin ivmesi vardır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.9",
+   "prompt": "Atlıkarıncada merkeze farklı uzaklıkta oturan iki çocuktan dıştaki için hangisi doğrudur?",
+   "options": [
+    "Çizgisel sürati daha büyüktür.",
+    "Periyodu daha büyüktür.",
+    "Açısal sürati daha küçüktür.",
+    "Çizgisel sürati daha küçüktür."
+   ],
+   "explanation": "İkisi de bir turu aynı sürede atar. Dıştaki aynı sürede daha uzun yol aldığı için çizgisel sürati büyüktür."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.9",
+   "type": "tf",
+   "prompt": "Düzgün çembersel hareket yapan bir cismin sürati sabit olduğu için ivmesi sıfırdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hızın yönü değiştiği için merkeze doğru bir ivme vardır. Buna merkezcil ivme denir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.10",
+   "prompt": "Bir çark dakikada 120 devir yapıyor. Çarkın frekansı kaç Hz’dir?",
+   "options": [
+    "2",
+    "120",
+    "0,5",
+    "60"
+   ],
+   "explanation": "Frekans, saniyedeki devir sayısıdır: 120 / 60 = 2 Hz."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.10",
+   "prompt": "2 kg’lık bir cisim, 4 m yarıçaplı çemberde 6 m/s sabit süratle dönüyor. Merkezcil kuvvet kaç N’dır?",
+   "options": [
+    "18",
+    "3",
+    "12",
+    "72"
+   ],
+   "explanation": "F = m · v² / r = 2 · 36 / 4 = 18 N."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.10",
+   "prompt": "Yatay bir virajı güvenle dönen otomobile gereken merkezcil kuvveti ne sağlar?",
+   "options": [
+    "Lastiklerle yol arasındaki sürtünme",
+    "Otomobilin yere uyguladığı ağırlık",
+    "Motorun çalışırken ürettiği ısı",
+    "Otomobile etki eden hava direnci"
+   ],
+   "explanation": "Yol buzluysa sürtünme azalır. Merkezcil kuvvet yetmeyince araç dışa doğru kayar."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.10",
+   "type": "tf",
+   "prompt": "Bir cismin periyodu ile frekansının çarpımı 1’dir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Periyot bir devrin süresi, frekans saniyedeki devir sayısıdır: f = 1 / T."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.1",
+   "prompt": "Aralarında sabit uzaklık bulunan iki noktasal yükten her birinin yük miktarı 2 katına çıkarılırsa aralarındaki elektriksel kuvvet nasıl değişir?",
+   "options": [
+    "4 katına çıkar",
+    "2 katına çıkar",
+    "Yarıya iner",
+    "Değişmez"
+   ],
+   "explanation": "Coulomb yasasında kuvvet, yüklerin çarpımıyla doğru orantılıdır: 2 · 2 = 4."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.1",
+   "prompt": "+2q ve +8q yüklü iki kürenin birbirine uyguladığı elektriksel kuvvetler için hangisi doğrudur?",
+   "options": [
+    "Büyüklükleri eşittir, küreler birbirini iter.",
+    "Yükü büyük olan daha büyük kuvvet uygular.",
+    "Yükü küçük olan daha büyük kuvvet uygular.",
+    "Büyüklükleri eşittir, küreler birbirini çeker."
+   ],
+   "explanation": "Etki-tepki gereği kuvvetler eşit büyüklüktedir. Aynı işaretli yükler birbirini iter."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.1",
+   "prompt": "İki noktasal yük arasındaki uzaklık yarıya indirilirse elektriksel kuvvet kaç katına çıkar?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "explanation": "Kuvvet uzaklığın karesiyle ters orantılıdır. Uzaklık ½ olunca kuvvet 4 katına çıkar."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.1",
+   "type": "tf",
+   "prompt": "Zıt işaretli iki elektrik yükü birbirini iter.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Zıt işaretli yükler birbirini çeker, aynı işaretli yükler iter."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.2",
+   "prompt": "2 μC’luk pozitif bir yüke, bulunduğu noktada 0,006 N elektriksel kuvvet etki ediyor. Bu noktadaki elektrik alanın büyüklüğü kaç N/C’dur?",
+   "options": [
+    "3000",
+    "300",
+    "12 000",
+    "0,003"
+   ],
+   "explanation": "E = F / q = 6·10⁻³ / 2·10⁻⁶ = 3·10³ N/C."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.2",
+   "prompt": "Pozitif noktasal bir yükün elektrik alan çizgileri nasıl çizilir?",
+   "options": [
+    "Yükten dışarı doğru",
+    "Yüke doğru",
+    "Yükün çevresinde kapalı çemberler hâlinde",
+    "Birbirini kesecek biçimde"
+   ],
+   "explanation": "Alan yönü, pozitif deneme yüküne etki eden kuvvetin yönüdür. Negatif yükte çizgiler yüke doğrudur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.2",
+   "prompt": "Elektrik alan çizgilerinin sık olduğu yer için hangisi söylenir?",
+   "options": [
+    "Elektrik alan daha şiddetlidir.",
+    "Elektrik alan daha zayıftır.",
+    "Elektrik alan sıfırdır.",
+    "Orada yalnızca nötr cisim vardır."
+   ],
+   "explanation": "Çizgiler sıklaştıkça alanın büyüklüğü artar. Yüke yaklaştıkça da çizgiler sıklaşır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.2",
+   "type": "tf",
+   "prompt": "Bir elektrik alanda negatif yüke etki eden kuvvet, alanın yönüne zıttır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "F = q · E bağıntısında q negatif olduğunda kuvvet alanla zıt yönlü olur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.3",
+   "prompt": "Dış elektrik alandaki içi boş metal bir kutunun içinde, yük bulunmuyorsa elektrik alan nasıldır?",
+   "options": [
+    "Sıfırdır",
+    "Dışarıdakiyle aynıdır",
+    "Dışarıdakinin iki katıdır",
+    "Merkezde en büyüktür"
+   ],
+   "explanation": "İletkendeki serbest yükler, içteki alanı sıfırlayacak biçimde yüzeye dağılır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.3",
+   "prompt": "Aşağıdakilerden hangisi Faraday kafesinin kullanıldığı bir yer değildir?",
+   "options": [
+    "Ahşap kitaplık",
+    "Mikrodalga fırının metal gövdesi",
+    "MR odasının metal kaplaması",
+    "Koaksiyel kablonun metal örgüsü"
+   ],
+   "explanation": "Faraday kafesi iletken bir yüzey gerektirir. Ahşap yalıtkandır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.3",
+   "prompt": "Metal kaplı bir asansörde telefonun çekmemesinin temel nedeni nedir?",
+   "options": [
+    "Metalin dalgaları zayıflatması",
+    "Asansörün hareket etmesi",
+    "Asansörde havanın az olması",
+    "Telefonun kabinde ısınması"
+   ],
+   "explanation": "Metal kabin Faraday kafesi gibi davranır ve dış sinyallerin içeri girmesini zorlaştırır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.3",
+   "type": "tf",
+   "prompt": "Faraday kafesinin yalıtkan maddeden yapılması gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Koruma, iletkendeki serbest yüklerin hareketiyle sağlanır. Bu yüzden kafes iletken olmalıdır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.4",
+   "prompt": "Bir çubuk mıknatısın çekme etkisi en çok neresinde görülür?",
+   "options": [
+    "Kutuplarında",
+    "Tam ortasında",
+    "Her yerinde eşit",
+    "Yalnızca N kutbunda"
+   ],
+   "explanation": "Demir tozları en çok uçlarda, yani kutuplarda toplanır."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.4",
+   "prompt": "İki mıknatısın aynı kutupları karşı karşıya getirilince birbirini itiyor. Aralarındaki uzaklık artırılırsa itme kuvveti nasıl değişir?",
+   "options": [
+    "Azalır",
+    "Artar",
+    "Değişmez",
+    "Çekme kuvvetine dönüşür"
+   ],
+   "explanation": "Mıknatıslar uzaklaştıkça manyetik kuvvet zayıflar ama yönü değişmez."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.4",
+   "prompt": "Mıknatısın dışında manyetik alan çizgilerinin yönü nasıldır?",
+   "options": [
+    "N kutbundan S kutbuna",
+    "S kutbundan N kutbuna",
+    "Her iki kutuptan dışarı",
+    "Her iki kutba doğru"
+   ],
+   "explanation": "Çizgiler dışarıda N’den S’ye, mıknatısın içinde S’den N’ye doğrudur ve kapalı eğriler oluşturur."
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.4",
+   "type": "tf",
+   "prompt": "İki mıknatısın birbirine uyguladığı manyetik kuvvetler eşit büyüklükte ve zıt yöndedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Mıknatıslardan biri daha güçlü olsa bile etki-tepki yasası geçerlidir."
   }
  ]
 }

@@ -383,6 +383,390 @@
     "5"
    ],
    "explanation": "(f + g)(2) = f(2) + g(2) = 4 + 6 = 10. 24, iki değerin çarpımı olan (f · g)(2)’dir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "prompt": "İki nicel değişkenin serpme diyagramında noktalar soldan sağa doğru genellikle alçalıyor. Bu iki değişken için hangisi söylenebilir?",
+   "options": [
+    "Aralarında negatif yönlü bir ilişki vardır.",
+    "Aralarında pozitif yönlü bir ilişki vardır.",
+    "Aralarında ilişki yoktur.",
+    "İki değişken birbirine eşittir."
+   ],
+   "explanation": "Bir değişken artarken öbürü azalma eğilimindeyse ilişki negatif yönlüdür."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "prompt": "Serpme diyagramına çizilen en uygun doğrunun denklemi y = 5x + 40’tır. x çalışma saati, y puan ise 8 saat çalışan bir öğrenci için tahmin edilen puan kaçtır?",
+   "options": [
+    "80",
+    "45",
+    "85",
+    "53"
+   ],
+   "explanation": "x yerine 8 yazılır: 5 · 8 + 40 = 80. Bu bir tahmindir, kesin sonuç değildir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "prompt": "İki nicel değişken arasındaki korelasyon katsayısı r = 0,95 bulunuyor. Bu değer neyi gösterir?",
+   "options": [
+    "Pozitif yönlü, güçlü bir ilişkiyi",
+    "Negatif yönlü, güçlü bir ilişkiyi",
+    "Pozitif yönlü, zayıf bir ilişkiyi",
+    "İlişki olmadığını"
+   ],
+   "explanation": "r değeri −1 ile 1 arasındadır. 1’e yakın değerler güçlü ve pozitif yönlü doğrusal ilişki gösterir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "type": "tf",
+   "prompt": "Korelasyon katsayısı −0,9 olan iki değişken arasındaki ilişki, 0,3 olandan daha zayıftır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İlişkinin gücüne işarete bakmadan, mutlak değerle karar verilir. 0,9 değeri 0,3’ten daha güçlü bir ilişki gösterir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "prompt": "“Çok kitap okuyanların kelime bilgisi yüksek çıktı.” sonucuna bakıp “Bunun nedeni kesinlikle okumaktır.” diyen birine yapılacak en doğru itiraz hangisidir?",
+   "options": [
+    "İlişki bulunması tek başına nedenselliği kanıtlamaz.",
+    "Kelime bilgisi hiçbir yolla ölçülemez.",
+    "İki değişken arasında ilişki bulunamaz.",
+    "Veriler mutlaka yanlış toplanmıştır."
+   ],
+   "explanation": "Kelime bilgisi yüksek olanlar okumayı daha çok seviyor da olabilir. Neden-sonuç için kontrollü araştırma gerekir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "prompt": "10-20 °C arasındaki verilerden elde edilen bir doğru ile 45 °C’deki satış tahmin ediliyor. Bu yorumun sakıncası nedir?",
+   "options": [
+    "Verilerin dışındaki bir aralık için tahmin yapılması",
+    "Sıcaklığın nicel bir değişken olması",
+    "Tahminde doğru denkleminin kullanılması",
+    "Satışların sayıyla ifade edilmesi"
+   ],
+   "explanation": "İlişkinin gözlenen aralığın dışında da aynı biçimde sürdüğü bilinemez."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "prompt": "Bir serpme diyagramında öbür noktalardan çok uzakta kalan tek bir noktaya ne ad verilir?",
+   "options": [
+    "Aykırı (uç) değer",
+    "Medyan",
+    "Tepe değer",
+    "Eğim"
+   ],
+   "explanation": "Aykırı değer, uygun doğruyu ve korelasyonu belirgin biçimde değiştirebilir. Bu yüzden ayrıca incelenmelidir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "type": "tf",
+   "prompt": "Bir grafiğin dikey ekseninin sıfırdan başlamaması, küçük farkların olduğundan büyük görünmesine yol açabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Haberlerdeki grafikler yorumlanırken önce eksenlerin başlangıcına ve ölçeğine bakılmalıdır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "Bir dörtgenin iç açılarından üçü 80°, 95° ve 110°’dir. Dördüncü iç açı kaç derecedir?",
+   "options": [
+    "75",
+    "85",
+    "65",
+    "105"
+   ],
+   "explanation": "Dörtgenin iç açıları toplamı 360°’dir: 360 − 285 = 75°."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "Köşegen uzunlukları 6 cm ve 10 cm olan bir eşkenar dörtgenin alanı kaç cm²’dir?",
+   "options": [
+    "30",
+    "60",
+    "16",
+    "15"
+   ],
+   "explanation": "Köşegenler dik kesiştiği için alan, köşegenler çarpımının yarısıdır: 6 · 10 / 2 = 30."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "Taban uzunlukları 8 cm ve 14 cm olan bir yamuğun orta tabanı kaç cm’dir?",
+   "options": [
+    "11",
+    "22",
+    "6",
+    "3"
+   ],
+   "explanation": "Orta taban, tabanların toplamının yarısıdır: (8 + 14) / 2 = 11 cm."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "type": "tf",
+   "prompt": "Bir paralelkenarın köşegenleri birbirini ortalar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Köşegenlerin oluşturduğu karşılıklı üçgenler eştir. Bu yüzden kesişim noktası her iki köşegenin ortasıdır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "Aşağıdaki özelliklerden hangisi her dikdörtgende bulunur ama her eşkenar dörtgende bulunmaz?",
+   "options": [
+    "Köşegenlerin eşit uzunlukta olması",
+    "Karşılıklı kenarların paralel olması",
+    "Karşılıklı açıların eşit olması",
+    "Köşegenlerin birbirini ortalaması"
+   ],
+   "explanation": "Öbür üç özellik bütün paralelkenarlarda vardır. Köşegenlerin eşitliği dikdörtgene özgüdür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "Bir açısı 90° olan eşkenar dörtgene ne ad verilir?",
+   "options": [
+    "Kare",
+    "Yamuk",
+    "Deltoid",
+    "Paralelkenar olmayan dörtgen"
+   ],
+   "explanation": "Bir açı 90° ise bütün açılar 90° olur. Kenarlar da eşit olduğundan şekil karedir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "Aşağıdaki dörtgenlerden hangisinin tam olarak 4 simetri doğrusu vardır?",
+   "options": [
+    "Kare",
+    "Dikdörtgen",
+    "Eşkenar dörtgen",
+    "İkizkenar yamuk"
+   ],
+   "explanation": "Karenin iki köşegeni ve iki orta dikmesi simetri doğrusudur. Dikdörtgen ve eşkenar dörtgenin 2, ikizkenar yamuğun 1 simetri doğrusu vardır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "type": "tf",
+   "prompt": "Her eşkenar dörtgen bir karedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tersi doğrudur: her kare bir eşkenar dörtgendir. Eşkenar dörtgenin açıları 90° olmak zorunda değildir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "prompt": "Aşağıdakilerden hangisi bir çokgenin içbükey olduğunu gösterir?",
+   "options": [
+    "Bir iç açısının 180°’den büyük olması",
+    "Bütün kenarlarının farklı uzunlukta olması",
+    "Kenar sayısının tek olması",
+    "İki kenarının paralel olması"
+   ],
+   "explanation": "İçbükey çokgende en az bir köşe içeri doğrudur ve o köşedeki iç açı 180°’den büyüktür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "prompt": "Aşağıdaki şekillerden hangisi içbükey bir çokgendir?",
+   "options": [
+    "Beş köşeli yıldızın dış çizgisi",
+    "Düzgün sekizgen",
+    "Eşkenar üçgen",
+    "İkizkenar yamuk"
+   ],
+   "explanation": "Yıldızın içeri giren köşelerinde iç açılar 180°’den büyüktür. Öbür şekiller dışbükeydir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "prompt": "Bir çokgenin bazı köşegenleri çokgenin dışında kalıyorsa bu çokgen için ne söylenebilir?",
+   "options": [
+    "İçbükeydir.",
+    "Düzgün çokgendir.",
+    "Dışbükeydir.",
+    "Üçgendir."
+   ],
+   "explanation": "Dışbükey çokgenlerin bütün köşegenleri çokgenin içindedir. Üçgenin ise köşegeni yoktur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "type": "tf",
+   "prompt": "Bütün üçgenler dışbükeydir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İç açıların toplamı 180° olduğu için hiçbir iç açı 180° ya da daha büyük olamaz."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Dışbükey bir yedigenin iç açılarının toplamı kaç derecedir?",
+   "options": [
+    "900",
+    "1260",
+    "720",
+    "1080"
+   ],
+   "explanation": "İç açılar toplamı (n − 2) · 180°’dir: 5 · 180 = 900°."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Bir iç açısı 135° olan düzgün çokgen kaç kenarlıdır?",
+   "options": [
+    "8",
+    "6",
+    "9",
+    "10"
+   ],
+   "explanation": "Dış açı 180 − 135 = 45°’dir. 360 / 45 = 8 kenar."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Dışbükey bir altıgenin kaç köşegeni vardır?",
+   "options": [
+    "9",
+    "6",
+    "12",
+    "18"
+   ],
+   "explanation": "n(n − 3)/2 = 6 · 3 / 2 = 9. İkiye bölmeyi unutan, her köşegeni iki kez saymış olur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "type": "tf",
+   "prompt": "Dışbükey bir çokgenin kenar sayısı arttıkça dış açılarının toplamı da artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Her köşede bir dış açı alındığında dışbükey çokgenlerin dış açıları toplamı her zaman 360°’dir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "prompt": "Bir yanına 12 m’lik duvar gelen dikdörtgen bahçenin alanı 84 m²’dir. 12 m’lik kenarlardan biri duvar olduğuna göre öbür üç kenara kaç metre tel gerekir?",
+   "options": [
+    "26",
+    "38",
+    "19",
+    "31"
+   ],
+   "explanation": "Öbür kenar 84 / 12 = 7 m’dir. Tel: 12 + 7 + 7 = 26 m."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "prompt": "Bir köşesinde yalnızca eş düzgün altıgenler buluşan bir zemin döşemesinde, bu köşede kaç altıgen bulunur?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "explanation": "Düzgün altıgenin iç açısı 120°’dir. 360 / 120 = 3 altıgen köşeyi boşluksuz doldurur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "prompt": "Kenarı 10 m olan kare biçimli bir parkın içine, kenarlarına paralel 1 m genişliğinde yol çepeçevre yapılıyor. Yolun alanı kaç m²’dir?",
+   "options": [
+    "36",
+    "40",
+    "64",
+    "19"
+   ],
+   "explanation": "İçte kalan karenin kenarı 8 m’dir. 100 − 64 = 36 m². Köşeleri iki kez sayan 40 bulur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "type": "tf",
+   "prompt": "Bir zemin, yalnızca eş düzgün beşgenlerle boşluksuz ve üst üste gelmeden döşenebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Düzgün beşgenin iç açısı 108°’dir ve 360, 108’e tam bölünmez. Bu yüzden köşelerde boşluk kalır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "f(x) = 3sin x − 1 fonksiyonunun en küçük değeri kaçtır?",
+   "options": [
+    "−4",
+    "−3",
+    "−1",
+    "2"
+   ],
+   "explanation": "sin x en az −1 olur: 3 · (−1) − 1 = −4. En büyük değer ise 2’dir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "f(x) = cos(2x) fonksiyonunun esas periyodu kaçtır?",
+   "options": [
+    "π",
+    "2π",
+    "4π",
+    "π/2"
+   ],
+   "explanation": "cos(mx) fonksiyonunun periyodu 2π/|m|’dir: 2π/2 = π."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "y = sin x grafiği 2 birim yukarı ötelenirse görüntü kümesi hangisi olur?",
+   "options": [
+    "[1, 3]",
+    "[−1, 1]",
+    "[0, 2]",
+    "[2, 3]"
+   ],
+   "explanation": "sin x’in değerleri −1 ile 1 arasındadır. 2 eklenince değerler 1 ile 3 arasında olur."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "type": "tf",
+   "prompt": "tan x fonksiyonunun esas periyodu π’dir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Tanjant değerleri her π radyanda bir tekrar eder. Sinüs ve kosinüsün periyodu ise 2π’dir."
   }
  ]
 }

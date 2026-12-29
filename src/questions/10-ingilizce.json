@@ -2,6 +2,10 @@
  "grade": "10",
  "subject": "İngilizce",
  "themes": [
+  "1. Okul Hayatı ve Eğitim",
+  "2. Sınıf Hayatı ve Öğrenme",
+  "3. Kişisel Yaşam ve İyi Oluş",
+  "4. Aile Hayatı ve Ev",
   "B1 · Dilbilgisi",
   "B1 · Kelime"
  ],
@@ -556,6 +560,446 @@
     "buys"
    ],
    "explanation": "Bir şeye para harcamak “spend money on” ile söylenir. “pay” ödemektir ve “for” alır (pay for)."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "Which school do students live at during the school year?",
+   "options": [
+    "A boarding school",
+    "A nursery",
+    "A primary school",
+    "A preschool"
+   ],
+   "explanation": "“Boarding school” yatılı okuldur. “Nursery” ve “preschool” okul öncesi kurumlardır."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "Choose the correct words: “Look! The students ____ a project in the seminar room right now.”",
+   "options": [
+    "are discussing",
+    "discuss",
+    "discusses",
+    "discussed"
+   ],
+   "explanation": "“Look!” ve “right now” şu anda olan bir eylemi gösterir, bu yüzden şimdiki zaman kullanılır."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "Choose the correct question tag: “The canteen isn’t serving lunch now, ____?”",
+   "options": [
+    "is it",
+    "isn’t it",
+    "does it",
+    "doesn’t it"
+   ],
+   "explanation": "Cümle olumsuzsa soru eki olumlu olur: isn’t → is it."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "“There is ____ in the locker room. It is completely empty.” Which word is correct?",
+   "options": [
+    "nothing",
+    "something",
+    "anything",
+    "everything"
+   ],
+   "explanation": "Oda tamamen boş olduğu için “nothing” (hiçbir şey) kullanılır."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "Which one is an extracurricular activity?",
+   "options": [
+    "Joining the robotics club after school",
+    "Taking a maths exam",
+    "Listening to a history lesson",
+    "Doing classwork"
+   ],
+   "explanation": "“Extracurricular activity” ders dışı etkinliktir. Okuldan sonraki kulüpler buna örnektir."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "Choose the correct sentence.",
+   "options": [
+    "The pupils always arrive on time.",
+    "The pupils arrive always on time.",
+    "Always the pupils arrives on time.",
+    "The pupils always arrives on time."
+   ],
+   "explanation": "Sıklık zarfı ana fiilden önce gelir. Özne çoğul olduğu için fiil -s almaz."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "prompt": "“I will ____ from high school in 2029 and get my diploma.” Which verb is correct?",
+   "options": [
+    "graduate",
+    "succeed",
+    "attend",
+    "join"
+   ],
+   "explanation": "“Graduate from” mezun olmak demektir."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "type": "tf",
+   "prompt": "A staffroom is a room where teachers can rest and prepare for lessons.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Staffroom” öğretmenler odasıdır."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "type": "tf",
+   "prompt": "“Primary school” is the last school before university.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Primary school” ilkokuldur. Üniversiteden önceki okul “upper secondary school / high school”dur."
+  },
+  {
+   "theme": "1. Okul Hayatı ve Eğitim",
+   "type": "tf",
+   "prompt": "We use the Simple Present Tense for daily routines: “The teacher explains the lesson every morning.”",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Every morning” gibi ifadeler düzenli tekrarı gösterir, bu yüzden geniş zaman kullanılır."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "“I have already bought the tickets. We ____ visit the science museum tomorrow.” Which one is best?",
+   "options": [
+    "are going to",
+    "will probably",
+    "would",
+    "could"
+   ],
+   "explanation": "Önceden yapılmış bir plan olduğu için “be going to” kullanılır."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "“You ____ share your password with anyone. It isn’t safe!” Which one is correct?",
+   "options": [
+    "must not",
+    "have to",
+    "should",
+    "ought to"
+   ],
+   "explanation": "“Must not” yasak bildirir."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "Choose the correct reflexive pronoun: “The students taught ____ how to use the program.”",
+   "options": [
+    "themselves",
+    "himself",
+    "yourself",
+    "ourselves"
+   ],
+   "explanation": "Özne “the students” (they) olduğu için “themselves” kullanılır."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "What do you do when you “summarise” a text?",
+   "options": [
+    "You write its main points in a short way.",
+    "You copy every sentence.",
+    "You translate it into Turkish.",
+    "You read it aloud."
+   ],
+   "explanation": "“Summarise” özetlemek demektir."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "What is the opposite of “log in”?",
+   "options": [
+    "log out",
+    "switch on",
+    "upload",
+    "click"
+   ],
+   "explanation": "“Log in” oturum açmak, “log out” oturumu kapatmaktır."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "Choose the correct question tag: “We should take notes in class, ____?”",
+   "options": [
+    "shouldn’t we",
+    "should we",
+    "don’t we",
+    "aren’t we"
+   ],
+   "explanation": "Cümle olumlu ve “should” ile kurulduğu için soru eki “shouldn’t we” olur."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "prompt": "You want to send your homework file to the school website. What do you need to do?",
+   "options": [
+    "Upload it",
+    "Delete it",
+    "Switch it off",
+    "Define it"
+   ],
+   "explanation": "“Upload” bir dosyayı internete yüklemek demektir."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "type": "tf",
+   "prompt": "“You ought to take notes” means nearly the same as “You should take notes”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Ought to” ve “should” tavsiye ve sorumluluk bildirir, anlamları birbirine çok yakındır."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "type": "tf",
+   "prompt": "In “brainstorming”, only one student gives ideas and the others are silent.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Brainstorming” beyin fırtınasıdır. Herkes aklına gelen fikirleri söyler."
+  },
+  {
+   "theme": "2. Sınıf Hayatı ve Öğrenme",
+   "type": "tf",
+   "prompt": "“Self-assessment” means checking and judging your own work.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Self-assessment” öz değerlendirmedir."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "Your friend has a sore throat. What is the best advice?",
+   "options": [
+    "You should drink warm tea.",
+    "You should shout loudly.",
+    "You should eat ice cream all day.",
+    "You should sing at a concert."
+   ],
+   "explanation": "“Sore throat” boğaz ağrısıdır. “Should” ile tavsiye verilir."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "Which word means “the hair above your eye”?",
+   "options": [
+    "eyebrow",
+    "eyelash",
+    "chin",
+    "forehead"
+   ],
+   "explanation": "“Eyebrow” kaş, “eyelash” kirpik, “chin” çene, “forehead” alındır."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "Choose the correct word: “Her new haircut looks ____ than the old one.”",
+   "options": [
+    "better",
+    "good",
+    "best",
+    "more good"
+   ],
+   "explanation": "“Good” sıfatının karşılaştırma biçimi düzensizdir: better."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "“I’m not using my phone or social media this weekend.” What is this person doing?",
+   "options": [
+    "A digital detox",
+    "An allergy test",
+    "A fashion show",
+    "A phone repair"
+   ],
+   "explanation": "“Digital detox” bir süre ekranlardan uzak durmaktır."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "What do you take when you have a bad headache?",
+   "options": [
+    "A painkiller",
+    "A bracelet",
+    "A fever",
+    "A scarf"
+   ],
+   "explanation": "“Painkiller” ağrı kesicidir."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "“By next year, she ____ her health by running every day.” Which one is correct?",
+   "options": [
+    "will have improved",
+    "improves",
+    "improved",
+    "is improving"
+   ],
+   "explanation": "“By next year” gelecekte belirli bir zamana kadar tamamlanacak eylemi gösterir: will have + V3."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "prompt": "Which of these is an accessory that you wear around your neck?",
+   "options": [
+    "A necklace",
+    "A ring",
+    "A belt",
+    "An earring"
+   ],
+   "explanation": "“Necklace” kolyedir. “Ring” yüzük, “belt” kemer, “earring” küpedir."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "type": "tf",
+   "prompt": "A person with empathy tries to understand how other people feel.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Empathy” başkalarının duygularını anlayabilmektir."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "type": "tf",
+   "prompt": "“Courageous” people are always afraid of trying new things.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Courageous” cesur demektir. Cesur insanlar zor durumlarla yüzleşebilir."
+  },
+  {
+   "theme": "3. Kişisel Yaşam ve İyi Oluş",
+   "type": "tf",
+   "prompt": "If you “feel dizzy”, you feel that everything around you is turning.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Feel dizzy” başı dönmek demektir."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "“When I was a child, we ____ live in a small village.” Which one is correct?",
+   "options": [
+    "used to",
+    "use to",
+    "are used to",
+    "using to"
+   ],
+   "explanation": "Geçmişte olup bugün devam etmeyen durumlar için “used to + fiil” kullanılır."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "Your brother or sister is your ____.",
+   "options": [
+    "sibling",
+    "cousin",
+    "nephew",
+    "distant relative"
+   ],
+   "explanation": "“Sibling” kardeş demektir, kız ve erkek kardeşi birlikte anlatır."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "Which household chore do you do with clean clothes after washing them?",
+   "options": [
+    "Doing the ironing",
+    "Setting the table",
+    "Doing the dusting",
+    "Emptying the dishwasher"
+   ],
+   "explanation": "“Do the ironing” ütü yapmaktır."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "“Yesterday, there ____ a lot of guests at our house.” Which one is correct?",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "are"
+   ],
+   "explanation": "“Yesterday” geçmişi gösterir, “guests” çoğuldur: there were."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "Which type of home is made of blocks of snow or ice?",
+   "options": [
+    "An igloo",
+    "A houseboat",
+    "A treehouse",
+    "A farmhouse"
+   ],
+   "explanation": "“Igloo” kar ve buz bloklarından yapılan evdir."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "“My father ____ ride a horse very well when he was young.” Which one is correct?",
+   "options": [
+    "could",
+    "can",
+    "must",
+    "should"
+   ],
+   "explanation": "Geçmişteki yetenek için “could” kullanılır."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "prompt": "“My mother ____ to work by bus every day. It takes an hour.” Which verb is correct?",
+   "options": [
+    "commutes",
+    "tidies",
+    "borrows",
+    "empties"
+   ],
+   "explanation": "“Commute” ev ile iş arasında düzenli gidip gelmektir."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "type": "tf",
+   "prompt": "A nuclear family is usually two parents and their children.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Nuclear family” çekirdek ailedir."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "type": "tf",
+   "prompt": "Your great-grandmother is your mother’s sister.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Great-grandmother” büyük büyükannedir. Annenin kız kardeşi “aunt”tur."
+  },
+  {
+   "theme": "4. Aile Hayatı ve Ev",
+   "type": "tf",
+   "prompt": "The past form of “eat” is “eated”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Eat” düzensiz bir fiildir, geçmiş zaman biçimi “ate”tir."
   }
  ]
 }

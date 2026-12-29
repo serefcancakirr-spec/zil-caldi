@@ -1,0 +1,120 @@
+# FİZ.10.1.1
+? 72 km/h sabit hızla giden bir otomobil 10 saniyede kaç metre yol alır?
+= 200 | 720 | 72 | 100
+> 72 km/h = 20 m/s’dir. Yol = 20 · 10 = 200 m. Birimi çevirmeden çarpan 720 bulur.
+? Aralarında 100 m olan iki koşucu 4 m/s ve 6 m/s sabit hızlarla birbirine doğru koşuyor. Kaç saniye sonra karşılaşırlar?
+= 10 | 20 | 25 | 50
+> Birbirine her saniye 4 + 6 = 10 m yaklaşırlar: 100 / 10 = 10 s.
+? Bir öğrenci düz bir yolda önce 40 m doğuya, sonra 30 m batıya yürüyor. Öğrencinin yer değiştirmesi nedir?
+= 10 m, doğuya | 70 m, doğuya | 10 m, batıya | 70 m, batıya
+> Yer değiştirme, ilk ve son konum arasındaki farktır: 40 − 30 = 10 m doğuya. 70 m, alınan yoldur.
+T Düz bir yolda sabit hızla giden bir aracın ivmesi sıfırdır.
+> İvme, hızın birim zamandaki değişimidir. Hız değişmiyorsa ivme sıfırdır.
+# FİZ.10.1.2
+? 4 m/s hızla giden bir bisikletli 3 m/s² sabit ivmeyle hızlanıyor. 5 saniye sonra hızı kaç m/s olur?
+= 19 | 15 | 12 | 23
+> v = v₀ + a·t = 4 + 3 · 5 = 19 m/s. 15, yalnızca hızdaki artıştır.
+? 20 m/s hızla giden bir araç frene basıp 5 saniyede düzgün yavaşlayarak duruyor. İvmesinin büyüklüğü kaç m/s²’dir?
+= 4 | 5 | 25 | 100
+> a = hız değişimi / süre = 20 / 5 = 4 m/s². İvmenin yönü harekete terstir.
+? Bir cismin hızı birer saniye arayla 2, 5, 8 ve 11 m/s ölçülüyor. Cismin ivmesi kaç m/s²’dir?
+= 3 | 2 | 9 | 11
+> Hız her saniye 3 m/s artıyor. İvme 3 m/s²’dir.
+F Bir cismin ivmesi sıfırsa cisim kesinlikle duruyordur.
+> İvmesi sıfır olan cisim durabilir ya da sabit hızla hareket edebilir.
+# FİZ.10.1.3
+? Hız-zaman grafiğinin eğimi hangi büyüklüğü verir?
+= İvmeyi | Konumu | Yer değiştirmeyi | Ortalama hızı
+> Eğim = hız değişimi / zaman değişimi = ivme. Yer değiştirmeyi grafiğin altındaki alan verir.
+? Bir araç 4 s boyunca 6 m/s sabit hızla gidiyor, sonra 2 s’de düzgün yavaşlayıp duruyor. Toplam kaç metre yol alır?
+= 30 | 24 | 36 | 27
+> Hız-zaman grafiğinin alanı: 6 · 4 = 24 m ve 6 · 2 / 2 = 6 m, toplam 30 m.
+? İvme-zaman grafiğinin altındaki alan neyi verir?
+= Hız değişimini | Yer değiştirmeyi | İlk konumu | Alınan yolu
+> Alan = ivme · zaman = hız değişimi.
+F Konum-zaman grafiği zaman eksenine paralelse cisim sabit hızla hareket ediyordur.
+> Konum değişmiyorsa cisim duruyordur. Sabit hızda konum-zaman grafiği eğik bir doğru olur.
+# FİZ.10.2.1
+? Bir cisme ilk 4 m boyunca 20 N, sonraki 2 m boyunca 10 N kuvvet, hareket yönünde uygulanıyor. Yapılan toplam iş kaç J’dür?
+= 100 | 180 | 120 | 80
+> Kuvvet-yer değiştirme grafiğinin alanı: 20 · 4 + 10 · 2 = 100 J.
+? Bir cisme hareket yönünde uygulanan kuvvet, 5 m boyunca 0’dan 12 N’a düzgün artıyor. Yapılan iş kaç J’dür?
+= 30 | 60 | 17 | 12
+> Grafiğin altındaki alan bir üçgendir: 5 · 12 / 2 = 30 J.
+? Kuvvet-yer değiştirme grafiğinin altındaki alan neyi verir?
+= Yapılan işi | Gücü | İvmeyi | Sürati
+> İş = kuvvet · yer değiştirme olduğundan alan, yapılan işe eşittir.
+T Cismin hareket doğrultusuna dik uygulanan bir kuvvet fiziksel anlamda iş yapmaz.
+> İş için kuvvetin hareket doğrultusunda bileşeni olmalıdır. Çantayı yatay taşırken yukarı doğru kuvvet iş yapmaz.
+# FİZ.10.2.2
+? 600 J’lük işi 20 saniyede yapan bir motorun gücü kaç W’tır?
+= 30 | 300 | 120 | 12 000
+> Güç = iş / zaman = 600 / 20 = 30 W.
+? 2 kg kütleli bir top 3 m/s hızla yuvarlanıyor. Öteleme kinetik enerjisi kaç J’dür?
+= 9 | 6 | 18 | 3
+> Ek = ½ · m · v² = ½ · 2 · 9 = 9 J.
+? Elektrik faturasında görülen kilowatt-saat (kWh) hangi büyüklüğün birimidir?
+= Enerji | Güç | Kuvvet | Elektrik akımı
+> Enerji = güç · zaman. kW güç birimi, saat zaman birimidir; çarpımları enerji birimi olur.
+T Bir cisim üzerinde yapılan net iş, cismin kinetik enerjisindeki değişime eşittir.
+> Buna iş-kinetik enerji teoremi denir. Net iş pozitifse cisim hızlanır.
+# FİZ.10.2.3
+? Gerilmiş bir okun yayında depolanan enerji hangisidir?
+= Potansiyel enerji | Kinetik enerji | Kimyasal enerji | Isı enerjisi
+> Bu, esneklik potansiyel enerjisidir. Şekli değiştirilen esnek cisimler enerji depolar. Ok fırlayınca bu enerji kinetik enerjiye dönüşür.
+? Pille çalışan bir el fenerinde enerji hangi sırayla dönüşür?
+= Kimyasal → elektrik → ışık | Elektrik → kimyasal → ışık | Işık → elektrik → kimyasal | Kimyasal → ışık → elektrik
+> Pildeki kimyasal enerji elektrik enerjisine, o da lambada ışık ve ısı enerjisine dönüşür.
+? Uranyum çekirdeklerinin bölünmesiyle açığa çıkan enerji hangisidir?
+= Nükleer enerji | Kimyasal enerji | Mekanik enerji | Jeotermal enerji
+> Atom çekirdeğinin bölünmesi (fisyon) ya da birleşmesi (füzyon) nükleer enerji açığa çıkarır.
+F Enerji bir biçimden başka bir biçime dönüşürken toplam enerji azalır.
+> Toplam enerji korunur. Bir kısmı ısı gibi yararlanamadığımız biçimlere dönüşebilir ama yok olmaz.
+# FİZ.10.2.4
+? 2 kg kütleli bir saksı yerden 10 m yüksekteki balkonda duruyor. Yere göre çekim potansiyel enerjisi kaç J’dür? (g = 10 m/s²)
+= 200 | 20 | 100 | 2000
+> Ep = m · g · h = 2 · 10 · 10 = 200 J.
+? Sürtünmesiz ortamda salınan bir sarkaç en alt noktadan geçerken hangisi doğrudur?
+= Kinetik enerjisi en büyüktür. | Potansiyel enerjisi en büyüktür. | Kinetik enerjisi sıfırdır. | Mekanik enerjisi sıfırdır.
+> En alt noktada yükseklik en az, sürat en fazladır. Mekanik enerji her noktada aynıdır.
+? Mekanik enerjisi 50 J olan bir kızak kayarken sürtünme nedeniyle 8 J ısı açığa çıkıyor. Kızağın son mekanik enerjisi kaç J’dür?
+= 42 | 58 | 50 | 8
+> Isıya dönüşen kısım mekanik enerjiden azalır: 50 − 8 = 42 J.
+F Sürtünmeli bir yüzeyde kayan cismin mekanik enerjisi korunur.
+> Sürtünme, mekanik enerjinin bir kısmını ısıya dönüştürür. Mekanik enerji sürtünme yoksa korunur.
+# FİZ.10.2.5
+? Aşağıdakilerden hangisi yenilenemeyen bir enerji kaynağıdır?
+= Doğal gaz | Jeotermal | Biyokütle | Dalga
+> Doğal gaz bir fosil yakıttır. Öbür kaynaklar doğal süreçlerle kısa sürede yenilenir.
+? Jeotermal enerjinin kaynağı nedir?
+= Yer’in iç ısısı | Güneş ışınları | Rüzgârın hareketi | Akarsuların akışı
+> Yer’in derinliklerindeki ısı, sıcak su ve buhar olarak yüzeye çıkar ya da çıkarılır.
+? Petrol ve kömürün yenilenemeyen kaynak sayılmasının temel nedeni nedir?
+= Oluşumlarının milyonlarca yıl sürmesi | Yandıklarında az enerji vermeleri | Yalnızca denizlerde bulunmaları | Elektrik üretiminde kullanılmamaları
+> Tüketim hızı, oluşma hızından çok daha fazladır. Bu yüzden insan ömrü ölçeğinde yenilenemezler.
+T Barajlı hidroelektrik santrallerde yüksekte biriken suyun potansiyel enerjisinden yararlanılır.
+> Su aşağı akarken potansiyel enerjisi kinetik enerjiye, türbin ve jeneratörle de elektrik enerjisine dönüşür.
+# FİZ.10.3.1
+? Elektrik devresi su tesisatına benzetilirse, borunun daralıp suyun akışını zorlaştıran kısmı neye karşılık gelir?
+= Dirence | Potansiyel farka | Elektrik akımına | Elektrik yüküne
+> Direnç, elektrik yüklerinin akışına karşı gösterilen zorluktur.
+? Uçları arasında 12 V potansiyel fark bulunan 4 Ω’luk bir dirençten kaç amper akım geçer?
+= 3 | 48 | 8 | 16
+> Ohm yasası: I = V / R = 12 / 4 = 3 A.
+? Su tesisatı benzetmesinde, borunun bir kesitinden birim zamanda geçen su miktarı elektrik devresinde neye karşılık gelir?
+= Elektrik akımına | Dirence | Potansiyel farka | Pile
+> Elektrik akımı, iletkenin kesitinden birim zamanda geçen yük miktarıdır.
+F Direnci sabit bir iletkenin uçları arasındaki potansiyel fark 2 katına çıkarılırsa akım yarıya iner.
+> I = V / R olduğundan akım da 2 katına çıkar.
+# FİZ.10.3.2
+? 0,5 A akım geçen bir telin kesitinden 1 dakikada kaç coulomb yük geçer?
+= 30 | 0,5 | 60 | 120
+> q = I · t = 0,5 · 60 = 30 C. Süre saniyeye çevrilmelidir.
+? Bakır bir telde elektrik akımını oluşturan hareketli yükler hangileridir?
+= Serbest elektronlar | Protonlar | Nötronlar | Bakır çekirdekleri
+> Metallerde çekirdekler yerlerinde titreşir, akımı serbest elektronlar taşır.
+? Tuzlu suda elektrik akımını hangi tanecikler taşır?
+= Pozitif ve negatif iyonlar | Yalnızca serbest elektronlar | Yalnızca protonlar | Su molekülleri
+> Tuz suda Na⁺ ve Cl⁻ iyonlarına ayrılır. Akımı bu iyonların hareketi oluşturur.
+T Elektrik akımının yönü, metal telde elektronların hareket yönünün tersi kabul edilir.
+> Akım yönü, pozitif yüklerin hareket edeceği yön olarak tanımlanır: üretecin + kutbundan − kutbuna.

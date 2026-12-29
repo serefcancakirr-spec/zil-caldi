@@ -1,0 +1,112 @@
+# @ 1. Okul Hayatı ve Eğitim
+? Which school do students live at during the school year?
+= A boarding school | A nursery | A primary school | A preschool
+> “Boarding school” yatılı okuldur. “Nursery” ve “preschool” okul öncesi kurumlardır.
+? Choose the correct words: “Look! The students ____ a project in the seminar room right now.”
+= are discussing | discuss | discusses | discussed
+> “Look!” ve “right now” şu anda olan bir eylemi gösterir, bu yüzden şimdiki zaman kullanılır.
+? Choose the correct question tag: “The canteen isn’t serving lunch now, ____?”
+= is it | isn’t it | does it | doesn’t it
+> Cümle olumsuzsa soru eki olumlu olur: isn’t → is it.
+? “There is ____ in the locker room. It is completely empty.” Which word is correct?
+= nothing | something | anything | everything
+> Oda tamamen boş olduğu için “nothing” (hiçbir şey) kullanılır.
+? Which one is an extracurricular activity?
+= Joining the robotics club after school | Taking a maths exam | Listening to a history lesson | Doing classwork
+> “Extracurricular activity” ders dışı etkinliktir. Okuldan sonraki kulüpler buna örnektir.
+? Choose the correct sentence.
+= The pupils always arrive on time. | The pupils arrive always on time. | Always the pupils arrives on time. | The pupils always arrives on time.
+> Sıklık zarfı ana fiilden önce gelir. Özne çoğul olduğu için fiil -s almaz.
+? “I will ____ from high school in 2029 and get my diploma.” Which verb is correct?
+= graduate | succeed | attend | join
+> “Graduate from” mezun olmak demektir.
+T A staffroom is a room where teachers can rest and prepare for lessons.
+> “Staffroom” öğretmenler odasıdır.
+F “Primary school” is the last school before university.
+> “Primary school” ilkokuldur. Üniversiteden önceki okul “upper secondary school / high school”dur.
+T We use the Simple Present Tense for daily routines: “The teacher explains the lesson every morning.”
+> “Every morning” gibi ifadeler düzenli tekrarı gösterir, bu yüzden geniş zaman kullanılır.
+# @ 2. Sınıf Hayatı ve Öğrenme
+? “I have already bought the tickets. We ____ visit the science museum tomorrow.” Which one is best?
+= are going to | will probably | would | could
+> Önceden yapılmış bir plan olduğu için “be going to” kullanılır.
+? “You ____ share your password with anyone. It isn’t safe!” Which one is correct?
+= must not | have to | should | ought to
+> “Must not” yasak bildirir.
+? Choose the correct reflexive pronoun: “The students taught ____ how to use the program.”
+= themselves | himself | yourself | ourselves
+> Özne “the students” (they) olduğu için “themselves” kullanılır.
+? What do you do when you “summarise” a text?
+= You write its main points in a short way. | You copy every sentence. | You translate it into Turkish. | You read it aloud.
+> “Summarise” özetlemek demektir.
+? What is the opposite of “log in”?
+= log out | switch on | upload | click
+> “Log in” oturum açmak, “log out” oturumu kapatmaktır.
+? Choose the correct question tag: “We should take notes in class, ____?”
+= shouldn’t we | should we | don’t we | aren’t we
+> Cümle olumlu ve “should” ile kurulduğu için soru eki “shouldn’t we” olur.
+? You want to send your homework file to the school website. What do you need to do?
+= Upload it | Delete it | Switch it off | Define it
+> “Upload” bir dosyayı internete yüklemek demektir.
+T “You ought to take notes” means nearly the same as “You should take notes”.
+> “Ought to” ve “should” tavsiye ve sorumluluk bildirir, anlamları birbirine çok yakındır.
+F In “brainstorming”, only one student gives ideas and the others are silent.
+> “Brainstorming” beyin fırtınasıdır. Herkes aklına gelen fikirleri söyler.
+T “Self-assessment” means checking and judging your own work.
+> “Self-assessment” öz değerlendirmedir.
+# @ 3. Kişisel Yaşam ve İyi Oluş
+? Your friend has a sore throat. What is the best advice?
+= You should drink warm tea. | You should shout loudly. | You should eat ice cream all day. | You should sing at a concert.
+> “Sore throat” boğaz ağrısıdır. “Should” ile tavsiye verilir.
+? Which word means “the hair above your eye”?
+= eyebrow | eyelash | chin | forehead
+> “Eyebrow” kaş, “eyelash” kirpik, “chin” çene, “forehead” alındır.
+? Choose the correct word: “Her new haircut looks ____ than the old one.”
+= better | good | best | more good
+> “Good” sıfatının karşılaştırma biçimi düzensizdir: better.
+? “I’m not using my phone or social media this weekend.” What is this person doing?
+= A digital detox | An allergy test | A fashion show | A phone repair
+> “Digital detox” bir süre ekranlardan uzak durmaktır.
+? What do you take when you have a bad headache?
+= A painkiller | A bracelet | A fever | A scarf
+> “Painkiller” ağrı kesicidir.
+? “By next year, she ____ her health by running every day.” Which one is correct?
+= will have improved | improves | improved | is improving
+> “By next year” gelecekte belirli bir zamana kadar tamamlanacak eylemi gösterir: will have + V3.
+? Which of these is an accessory that you wear around your neck?
+= A necklace | A ring | A belt | An earring
+> “Necklace” kolyedir. “Ring” yüzük, “belt” kemer, “earring” küpedir.
+T A person with empathy tries to understand how other people feel.
+> “Empathy” başkalarının duygularını anlayabilmektir.
+F “Courageous” people are always afraid of trying new things.
+> “Courageous” cesur demektir. Cesur insanlar zor durumlarla yüzleşebilir.
+T If you “feel dizzy”, you feel that everything around you is turning.
+> “Feel dizzy” başı dönmek demektir.
+# @ 4. Aile Hayatı ve Ev
+? “When I was a child, we ____ live in a small village.” Which one is correct?
+= used to | use to | are used to | using to
+> Geçmişte olup bugün devam etmeyen durumlar için “used to + fiil” kullanılır.
+? Your brother or sister is your ____.
+= sibling | cousin | nephew | distant relative
+> “Sibling” kardeş demektir, kız ve erkek kardeşi birlikte anlatır.
+? Which household chore do you do with clean clothes after washing them?
+= Doing the ironing | Setting the table | Doing the dusting | Emptying the dishwasher
+> “Do the ironing” ütü yapmaktır.
+? “Yesterday, there ____ a lot of guests at our house.” Which one is correct?
+= were | was | is | are
+> “Yesterday” geçmişi gösterir, “guests” çoğuldur: there were.
+? Which type of home is made of blocks of snow or ice?
+= An igloo | A houseboat | A treehouse | A farmhouse
+> “Igloo” kar ve buz bloklarından yapılan evdir.
+? “My father ____ ride a horse very well when he was young.” Which one is correct?
+= could | can | must | should
+> Geçmişteki yetenek için “could” kullanılır.
+? “My mother ____ to work by bus every day. It takes an hour.” Which verb is correct?
+= commutes | tidies | borrows | empties
+> “Commute” ev ile iş arasında düzenli gidip gelmektir.
+T A nuclear family is usually two parents and their children.
+> “Nuclear family” çekirdek ailedir.
+F Your great-grandmother is your mother’s sister.
+> “Great-grandmother” büyük büyükannedir. Annenin kız kardeşi “aunt”tur.
+F The past form of “eat” is “eated”.
+> “Eat” düzensiz bir fiildir, geçmiş zaman biçimi “ate”tir.

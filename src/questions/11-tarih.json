@@ -319,6 +319,294 @@
     "Yabancıların girmesinin yasak olduğu çarşılar"
    ],
    "explanation": "Vakıflar aracılığıyla yoksullara yemek veren imaretler, hastaları ücretsiz tedavi eden darüşşifalar ve çeşmeler toplumun her kesimine hizmet etti."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "Osmanlı Devleti’nin Batı’da büyük çapta toprak kaybettiği ilk antlaşma hangisidir?",
+   "options": [
+    "Karlofça Antlaşması",
+    "Pasarofça Antlaşması",
+    "Prut Antlaşması",
+    "Küçük Kaynarca Antlaşması"
+   ],
+   "explanation": "1699’da imzalanmıştır. Osmanlı Macaristan’ın büyük kısmını Avusturya’ya bırakmıştır."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "1711 Prut Savaşı’nın sonunda Osmanlı Devleti Rusya’dan hangi kaleyi geri almıştır?",
+   "options": [
+    "Azak",
+    "Belgrad",
+    "Bağdat",
+    "Kandiye"
+   ],
+   "explanation": "Azak, 1700 İstanbul Antlaşması ile Rusya’ya bırakılmıştı. Prut Antlaşması ile geri alındı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "1739 Belgrad Antlaşması’nın Osmanlı Devleti açısından önemi nedir?",
+   "options": [
+    "Batı’daki son kazançlı antlaşmalardan olması",
+    "Kırım’ın Rusya’ya bırakılmasını sağlaması",
+    "Lale Devri olarak bilinen dönemi başlatması",
+    "Mora’nın Venedik’e verilmesini sağlaması"
+   ],
+   "explanation": "Osmanlı, Avusturya’dan Belgrad’ı geri aldı ve Karadeniz’in bir Türk gölü olma özelliğini korudu."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "type": "tf",
+   "prompt": "1774 Küçük Kaynarca Antlaşması’ndan sonra Rusya, 1783’te Kırım’ı topraklarına kattı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Antlaşmayla Kırım önce bağımsız olmuştu. Osmanlı bu ilhakı 1792 Yaş Antlaşması ile kabul etti."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale Devri hangi antlaşmayla başlamış kabul edilir?",
+   "options": [
+    "Pasarofça (1718)",
+    "Karlofça (1699)",
+    "Belgrad (1739)",
+    "Yaş (1792)"
+   ],
+   "explanation": "Pasarofça’dan sonra barış politikası izlendi. Dönem 1730’da Patrona Halil İsyanı ile sona erdi."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale Devri’nde Paris’e elçi olarak giden ve gözlemlerini sefaretnamesinde anlatan devlet adamı kimdir?",
+   "options": [
+    "Yirmisekiz Mehmed Çelebi",
+    "Kâtip Çelebi",
+    "Evliya Çelebi",
+    "Koçi Bey"
+   ],
+   "explanation": "Sefaretname, Osmanlı yöneticilerinin Fransa’daki yaşamı ve kurumları tanımasını sağladı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale Devri’nde kâğıt ihtiyacını karşılamak için kâğıt imalathanesi hangi şehirde açılmıştır?",
+   "options": [
+    "Yalova",
+    "Selanik",
+    "Trabzon",
+    "Erzurum"
+   ],
+   "explanation": "Matbaanın kurulmasıyla artan kâğıt ihtiyacı için Yalova’da bir imalathane kuruldu."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "type": "tf",
+   "prompt": "Lale Devri’nde itfaiye işleri için kurulan ocağın adı Humbaracı Ocağı’dır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yangınlar için Tulumbacı Ocağı kuruldu. Humbaracılar top ve humbara kullanan askerlerdi."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "1755 Lizbon depreminde şehirdeki yıkımı artıran öbür olaylar hangileridir?",
+   "options": [
+    "Tsunami ve yangınlar",
+    "Volkan ve kuraklık",
+    "Heyelan ve kum fırtınası",
+    "Kıtlık ve çığ"
+   ],
+   "explanation": "Deprem Azizler Günü’nde oldu. Ardından gelen dev dalgalar ve günlerce süren yangınlar kaybı artırdı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "Lizbon’un deprem sonrasında geniş caddeli ve planlı biçimde yeniden kurulmasını yöneten devlet adamı kimdir?",
+   "options": [
+    "Pombal Markisi",
+    "Kardinal Richelieu",
+    "Napolyon Bonapart",
+    "Otto von Bismarck"
+   ],
+   "explanation": "Pombal, depreme dayanıklı yapı düzeninin geliştirilmesini de desteklemiştir."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "1766 İstanbul depreminde büyük zarar gören ve sonradan yeniden inşa edilen selatin camisi hangisidir?",
+   "options": [
+    "Fatih Camii",
+    "Selimiye Camii",
+    "Sultanahmet Camii",
+    "Dolmabahçe Camii"
+   ],
+   "explanation": "III. Mustafa döneminde cami büyük ölçüde yeniden yapıldı. Selimiye Camii Edirne’dedir."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "type": "tf",
+   "prompt": "1766 İstanbul depreminden sonra Osmanlı Devleti, zarar gören yapıların onarımı için harekete geçmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Camiler, surlar, Kapalıçarşı ve saray gibi birçok yapı onarılmış ya da yeniden yapılmıştır."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "Sanayi Devrimi’nin simgesi sayılan, James Watt’ın geliştirdiği makine hangisidir?",
+   "options": [
+    "Buhar makinesi",
+    "Elektrik motoru",
+    "Telgraf",
+    "Matbaa"
+   ],
+   "explanation": "Buhar gücü önce madenlerde ve dokumada, sonra tren ve gemilerde kullanıldı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "Sanayi Devrimi’yle birlikte fabrikalarda ücret karşılığı çalışan geniş kitle hangi toplumsal sınıfı oluşturdu?",
+   "options": [
+    "İşçi sınıfı",
+    "Soylular",
+    "Ruhban sınıfı",
+    "Derebeyler"
+   ],
+   "explanation": "Ağır çalışma koşulları işçilerin sendikalaşmasına ve sosyal hak mücadelelerine yol açtı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "Sanayileşen Avrupa devletlerinin sömürgecilik yarışını hızlandırmasının temel nedeni nedir?",
+   "options": [
+    "Ham madde ve pazar ihtiyacı",
+    "Nüfuslarının hızla azalması",
+    "Tarımı tamamen bırakmak istemeleri",
+    "Deniz yollarını kapatmak istemeleri"
+   ],
+   "explanation": "Fabrikaların ham maddeye, üretilen malların da satılacak pazarlara ihtiyacı vardı."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "type": "tf",
+   "prompt": "Sanayi Devrimi’nden sonra Avrupa’da şehirlerin nüfusu azalmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Fabrikaların açıldığı şehirlere köylerden büyük göç oldu ve şehirler hızla kalabalıklaştı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "Fransız İhtilali’nin başlangıcı sayılan olay hangisidir?",
+   "options": [
+    "Bastille Hapishanesi’nin basılması",
+    "Waterloo Savaşı",
+    "Viyana Kongresi’nin toplanması",
+    "Magna Carta’nın imzalanması"
+   ],
+   "explanation": "Halk 14 Temmuz 1789’da mutlak krallığın simgesi sayılan Bastille’i ele geçirdi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "1789’da Fransa’da ilan edilen, insanların özgür ve eşit doğduğunu bildiren belge hangisidir?",
+   "options": [
+    "İnsan ve Yurttaş Hakları Bildirisi",
+    "Sened-i İttifak",
+    "Westphalia Antlaşması",
+    "Islahat Fermanı"
+   ],
+   "explanation": "Bildiri, egemenliğin kaynağının millet olduğunu da vurgular."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "İhtilal öncesinde Fransa’da vergi yükünü en çok taşıyan kesim hangisiydi?",
+   "options": [
+    "Üçüncü tabaka",
+    "Soylular",
+    "Din adamları",
+    "Kraliyet ailesi"
+   ],
+   "explanation": "Üçüncü tabaka burjuva, köylü ve işçilerden oluşurdu. Soylular ve din adamları birçok vergiden muaftı. Bu eşitsizlik ihtilalin nedenlerindendir."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "type": "tf",
+   "prompt": "Fransız İhtilali’nin yaydığı düşünceler, çok uluslu imparatorlukları olumsuz etkilemiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Milliyetçilik; Osmanlı, Avusturya ve Rusya gibi devletlerde bağımsızlık hareketlerini güçlendirdi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "III. Selim döneminde kurulan, Avrupa tarzında eğitilen ordu hangisidir?",
+   "options": [
+    "Nizam-ı Cedid",
+    "Asakir-i Mansure-i Muhammediye",
+    "Sekban-ı Cedid",
+    "Eşkinci Ocağı"
+   ],
+   "explanation": "Giderleri için İrad-ı Cedid hazinesi kuruldu. Ordu, 1807 Kabakçı Mustafa İsyanı sürecinde kaldırıldı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "1808’de padişah ile ayanlar arasında imzalanan belge hangisidir?",
+   "options": [
+    "Sened-i İttifak",
+    "Tanzimat Fermanı",
+    "Islahat Fermanı",
+    "Kanun-ı Esasi"
+   ],
+   "explanation": "II. Mahmud döneminde imzalandı. Padişahın yetkilerinin ayanlarla ilgili olarak sınırlanması bakımından önemlidir."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "1856 Islahat Fermanı özellikle hangi kesimin haklarını genişletmiştir?",
+   "options": [
+    "Gayrimüslim halkın",
+    "Yeniçerilerin",
+    "Ayanların",
+    "Saray görevlilerinin"
+   ],
+   "explanation": "Ferman, gayrimüslimlere devlet memurluğu ve eğitim gibi alanlarda eşit haklar tanımayı amaçladı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "type": "tf",
+   "prompt": "Osmanlı Devleti’nde ilk anayasa olan Kanun-ı Esasi, 1839’da ilan edilmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "1839 Tanzimat Fermanı’nın yılıdır. Kanun-ı Esasi 1876’da, II. Abdülhamid döneminde ilan edildi."
   }
  ]
 }

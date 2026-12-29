@@ -242,6 +242,246 @@
     "Belgeselin Adı “Kayıp Şehirler” Olarak Belirlendi."
    ],
    "explanation": "Eser adlarının her kelimesi büyük harfle başlar ve tırnak içinde yazılabilir. Cümlenin diğer kelimeleri küçük harfle yazılır; ad ile yüklem arasına virgül konmaz."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.3",
+   "prompt": "Karagöz oyununun asıl olayın geçtiği bölümü hangisidir?",
+   "options": [
+    "Fasıl",
+    "Mukaddime (giriş)",
+    "Muhavere (söyleşme)",
+    "Bitiş"
+   ],
+   "explanation": "Muhavere, Karagöz ile Hacivat’ın karşılıklı konuşmasıdır. Asıl olay fasılda gelişir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.3",
+   "prompt": "Karagöz oyununda perdenin arkasındaki bütün tasvirleri oynatan ve seslendiren kişiye ne ad verilir?",
+   "options": [
+    "Hayalî",
+    "Meddah",
+    "Pişekâr",
+    "Kavuklu"
+   ],
+   "explanation": "Meddah tek başına hikâye anlatır. Pişekâr ve Kavuklu ise orta oyununun kişileridir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.3",
+   "prompt": "Karagöz ile orta oyununun ortak özelliği hangisidir?",
+   "options": [
+    "Yazılı bir metne bağlı kalmadan oynanması",
+    "Perdede tasvirlerle oynatılması",
+    "Tek kişiyle oynanması",
+    "Batı tiyatrosundan alınması"
+   ],
+   "explanation": "İkisi de doğaçlamaya ve söz komiğine dayanan geleneksel Türk tiyatrosu ürünleridir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.3",
+   "prompt": "Aşağıdakilerden hangisi özel mektubun bölümlerinden biri değildir?",
+   "options": [
+    "Kaynakça",
+    "Hitap",
+    "Tarih",
+    "İmza"
+   ],
+   "explanation": "Mektup tarih, hitap, giriş, gelişme, sonuç ve imzadan oluşur. Kaynakça bilimsel yazılarda bulunur."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.3",
+   "prompt": "Dramda konuşma metinlerinin yanında yer alan, oyuncunun hareketini belirten açıklamalar ne işe yarar?",
+   "options": [
+    "Oyunun nasıl canlandırılacağını gösterir.",
+    "Oyunun yazarını tanıtır.",
+    "Seyircinin alkış zamanını belirler.",
+    "Oyunun ölçüsünü ve uyağını düzenler."
+   ],
+   "explanation": "Bu açıklamalara sahne yönergesi (parantez içi bilgi) denir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE4.3",
+   "prompt": "Öğretmene gönderilecek bir e-postada “konu” satırına yazılacak en uygun ifade hangisidir?",
+   "options": [
+    "Tarih ödevi – 11/B",
+    "ACİL!!!",
+    "Merhaba hocam nasılsınız",
+    "(boş bırakılır)"
+   ],
+   "explanation": "Konu satırı kısa ve açıklayıcı olmalıdır. Böylece alıcı iletiyi açmadan ne hakkında olduğunu anlar."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE4.3",
+   "prompt": "Bir üst makama yazılan dilekçe hangi ifadeyle bitirilmelidir?",
+   "options": [
+    "arz ederim",
+    "rica ederim",
+    "emrederim",
+    "selam söylerim"
+   ],
+   "explanation": "Alt makamdan üst makama “arz ederim”, üst makamdan alt makama “rica ederim” kullanılır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "Dilekçede tarih ve imza bulunması zorunlu değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Dilekçede tarih, ad soyad, imza ve adres bulunmalıdır. İmzasız dilekçe işleme alınmayabilir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "Resmî bir e-postada kısaltmalar ve emojiler yerine açık ve kurallı cümleler kullanılmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Resmî iletişimde anlaşılırlık ve nezaket önemlidir. “slm, nbr” gibi yazımlar uygun değildir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "Karagöz oyununda Karagöz okumuş, süslü konuşan kişiyi; Hacivat ise halktan, sözünü sakınmayan kişiyi temsil eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tam tersidir: Hacivat okumuş kesimi, Karagöz halkı temsil eder."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.3",
+   "prompt": "Türk edebiyatının bilinen ilk yazılı ürünlerinden sayılan Orhun Abideleri hangi devlet döneminde dikilmiştir?",
+   "options": [
+    "II. Göktürk Devleti",
+    "Uygur Devleti",
+    "Karahanlı Devleti",
+    "Büyük Selçuklu Devleti"
+   ],
+   "explanation": "Abideler 8. yüzyılda Bilge Kağan, Kül Tigin ve Vezir Tonyukuk adına dikilmiştir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.3",
+   "prompt": "Bir kişinin yaşadığı ya da tanık olduğu olayları, aradan zaman geçtikten sonra anlattığı metin türü hangisidir?",
+   "options": [
+    "Anı",
+    "Günlük",
+    "Biyografi",
+    "Makale"
+   ],
+   "explanation": "Günlük olaylar yaşanırken, günü gününe yazılır. Biyografide ise başkasının hayatı anlatılır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.3",
+   "prompt": "Âşıkların belirli bir ayakla (uyakla), karşılıklı olarak doğaçlama söyledikleri şiir geleneğine ne ad verilir?",
+   "options": [
+    "Atışma",
+    "Gazel",
+    "Münazara",
+    "Taşlama"
+   ],
+   "explanation": "Atışma saz eşliğinde yapılır. Âşıkların söz ustalığını ve hazırcevaplığını gösterir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.3",
+   "prompt": "Dîvânu Lugâti’t-Türk’ün yalnızca bir sözlük sayılmamasının nedeni nedir?",
+   "options": [
+    "Atasözü, şiir ve kültür bilgileri de içermesi",
+    "Bütünüyle manzum yazılması",
+    "Yalnızca coğrafi haritalardan oluşması",
+    "Bir romanın bölümlerini içermesi"
+   ],
+   "explanation": "Eserdeki savlar (atasözleri), koşuklar ve harita, dönemin kültürünü tanıtan önemli kaynaklardır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.3",
+   "prompt": "“Toprak Ana” ve “Gün Olur Asra Bedel” gibi eserleriyle Türk dünyası edebiyatının önemli temsilcisi olan yazar kimdir?",
+   "options": [
+    "Cengiz Aytmatov",
+    "Şehriyar",
+    "Bahtiyar Vahapzade",
+    "Abdullah Tukay"
+   ],
+   "explanation": "Aytmatov Kırgız yazardır. Şehriyar ve Vahapzade Azerbaycan, Tukay ise Tatar edebiyatının şairleridir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "Orhun Abideleri’nde Bilge Kağan milletine “Titre ve kendine dön!” der. Bu sözle ne amaçlanır?",
+   "options": [
+    "Benliğine sahip çıkmaya çağırmak",
+    "Göç etmekten korkutup vazgeçirmek",
+    "Komşu devletlerin gücünü övmek",
+    "Yeni bir verginin alınacağını duyurmak"
+   ],
+   "explanation": "Kağan, Çin’in etkisine kapılan milletini uyarır ve birliğe çağırır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "Çevrim içi müze gezisinin en önemli yararı nedir?",
+   "options": [
+    "Uzaktaki eserlere kolayca ulaşılabilmesi",
+    "Eserlerin gerçeğine elle dokunulabilmesi",
+    "Eserlerle ilgili bilgiye gerek kalmaması",
+    "Müzelerin tamamen gereksiz hâle gelmesi"
+   ],
+   "explanation": "Sanal gezi ayrıntıları yakından incelemeyi sağlar ama gerçek müze gezisinin yerini tamamen tutmaz."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Anı yazarken yazar, olayları kendi bakış açısıyla ve öznel duygularıyla anlatabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden anı, tarihçi için yararlı bir kaynaktır ama başka belgelerle karşılaştırılmalıdır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Orhun Abideleri’ndeki yazı, Uygur alfabesiyle yazılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Abideler Göktürk (Orhun) alfabesiyle yazılmıştır. Yazıyı 1893’te Vilhelm Thomsen çözmüştür."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Dîvânu Lugâti’t-Türk, Araplara Farsça öğretmek amacıyla yazılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Eserin amacı Araplara Türkçe öğretmek ve Türkçenin zengin bir dil olduğunu göstermektir."
   }
  ]
 }

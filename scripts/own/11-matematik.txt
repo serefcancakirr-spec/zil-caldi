@@ -1,0 +1,96 @@
+# MAT.11.1.1
+? İki nicel değişkenin serpme diyagramında noktalar soldan sağa doğru genellikle alçalıyor. Bu iki değişken için hangisi söylenebilir?
+= Aralarında negatif yönlü bir ilişki vardır. | Aralarında pozitif yönlü bir ilişki vardır. | Aralarında ilişki yoktur. | İki değişken birbirine eşittir.
+> Bir değişken artarken öbürü azalma eğilimindeyse ilişki negatif yönlüdür.
+? Serpme diyagramına çizilen en uygun doğrunun denklemi y = 5x + 40’tır. x çalışma saati, y puan ise 8 saat çalışan bir öğrenci için tahmin edilen puan kaçtır?
+= 80 | 45 | 85 | 53
+> x yerine 8 yazılır: 5 · 8 + 40 = 80. Bu bir tahmindir, kesin sonuç değildir.
+? İki nicel değişken arasındaki korelasyon katsayısı r = 0,95 bulunuyor. Bu değer neyi gösterir?
+= Pozitif yönlü, güçlü bir ilişkiyi | Negatif yönlü, güçlü bir ilişkiyi | Pozitif yönlü, zayıf bir ilişkiyi | İlişki olmadığını
+> r değeri −1 ile 1 arasındadır. 1’e yakın değerler güçlü ve pozitif yönlü doğrusal ilişki gösterir.
+F Korelasyon katsayısı −0,9 olan iki değişken arasındaki ilişki, 0,3 olandan daha zayıftır.
+> İlişkinin gücüne işarete bakmadan, mutlak değerle karar verilir. 0,9 değeri 0,3’ten daha güçlü bir ilişki gösterir.
+# MAT.11.1.2
+? “Çok kitap okuyanların kelime bilgisi yüksek çıktı.” sonucuna bakıp “Bunun nedeni kesinlikle okumaktır.” diyen birine yapılacak en doğru itiraz hangisidir?
+= İlişki bulunması tek başına nedenselliği kanıtlamaz. | Kelime bilgisi hiçbir yolla ölçülemez. | İki değişken arasında ilişki bulunamaz. | Veriler mutlaka yanlış toplanmıştır.
+> Kelime bilgisi yüksek olanlar okumayı daha çok seviyor da olabilir. Neden-sonuç için kontrollü araştırma gerekir.
+? 10-20 °C arasındaki verilerden elde edilen bir doğru ile 45 °C’deki satış tahmin ediliyor. Bu yorumun sakıncası nedir?
+= Verilerin dışındaki bir aralık için tahmin yapılması | Sıcaklığın nicel bir değişken olması | Tahminde doğru denkleminin kullanılması | Satışların sayıyla ifade edilmesi
+> İlişkinin gözlenen aralığın dışında da aynı biçimde sürdüğü bilinemez.
+? Bir serpme diyagramında öbür noktalardan çok uzakta kalan tek bir noktaya ne ad verilir?
+= Aykırı (uç) değer | Medyan | Tepe değer | Eğim
+> Aykırı değer, uygun doğruyu ve korelasyonu belirgin biçimde değiştirebilir. Bu yüzden ayrıca incelenmelidir.
+T Bir grafiğin dikey ekseninin sıfırdan başlamaması, küçük farkların olduğundan büyük görünmesine yol açabilir.
+> Haberlerdeki grafikler yorumlanırken önce eksenlerin başlangıcına ve ölçeğine bakılmalıdır.
+# MAT.11.2.1
+? Bir dörtgenin iç açılarından üçü 80°, 95° ve 110°’dir. Dördüncü iç açı kaç derecedir?
+= 75 | 85 | 65 | 105
+> Dörtgenin iç açıları toplamı 360°’dir: 360 − 285 = 75°.
+? Köşegen uzunlukları 6 cm ve 10 cm olan bir eşkenar dörtgenin alanı kaç cm²’dir?
+= 30 | 60 | 16 | 15
+> Köşegenler dik kesiştiği için alan, köşegenler çarpımının yarısıdır: 6 · 10 / 2 = 30.
+? Taban uzunlukları 8 cm ve 14 cm olan bir yamuğun orta tabanı kaç cm’dir?
+= 11 | 22 | 6 | 3
+> Orta taban, tabanların toplamının yarısıdır: (8 + 14) / 2 = 11 cm.
+T Bir paralelkenarın köşegenleri birbirini ortalar.
+> Köşegenlerin oluşturduğu karşılıklı üçgenler eştir. Bu yüzden kesişim noktası her iki köşegenin ortasıdır.
+# MAT.11.2.2
+? Aşağıdaki özelliklerden hangisi her dikdörtgende bulunur ama her eşkenar dörtgende bulunmaz?
+= Köşegenlerin eşit uzunlukta olması | Karşılıklı kenarların paralel olması | Karşılıklı açıların eşit olması | Köşegenlerin birbirini ortalaması
+> Öbür üç özellik bütün paralelkenarlarda vardır. Köşegenlerin eşitliği dikdörtgene özgüdür.
+? Bir açısı 90° olan eşkenar dörtgene ne ad verilir?
+= Kare | Yamuk | Deltoid | Paralelkenar olmayan dörtgen
+> Bir açı 90° ise bütün açılar 90° olur. Kenarlar da eşit olduğundan şekil karedir.
+? Aşağıdaki dörtgenlerden hangisinin tam olarak 4 simetri doğrusu vardır?
+= Kare | Dikdörtgen | Eşkenar dörtgen | İkizkenar yamuk
+> Karenin iki köşegeni ve iki orta dikmesi simetri doğrusudur. Dikdörtgen ve eşkenar dörtgenin 2, ikizkenar yamuğun 1 simetri doğrusu vardır.
+F Her eşkenar dörtgen bir karedir.
+> Tersi doğrudur: her kare bir eşkenar dörtgendir. Eşkenar dörtgenin açıları 90° olmak zorunda değildir.
+# MAT.11.2.3
+? Aşağıdakilerden hangisi bir çokgenin içbükey olduğunu gösterir?
+= Bir iç açısının 180°’den büyük olması | Bütün kenarlarının farklı uzunlukta olması | Kenar sayısının tek olması | İki kenarının paralel olması
+> İçbükey çokgende en az bir köşe içeri doğrudur ve o köşedeki iç açı 180°’den büyüktür.
+? Aşağıdaki şekillerden hangisi içbükey bir çokgendir?
+= Beş köşeli yıldızın dış çizgisi | Düzgün sekizgen | Eşkenar üçgen | İkizkenar yamuk
+> Yıldızın içeri giren köşelerinde iç açılar 180°’den büyüktür. Öbür şekiller dışbükeydir.
+? Bir çokgenin bazı köşegenleri çokgenin dışında kalıyorsa bu çokgen için ne söylenebilir?
+= İçbükeydir. | Düzgün çokgendir. | Dışbükeydir. | Üçgendir.
+> Dışbükey çokgenlerin bütün köşegenleri çokgenin içindedir. Üçgenin ise köşegeni yoktur.
+T Bütün üçgenler dışbükeydir.
+> İç açıların toplamı 180° olduğu için hiçbir iç açı 180° ya da daha büyük olamaz.
+# MAT.11.2.4
+? Dışbükey bir yedigenin iç açılarının toplamı kaç derecedir?
+= 900 | 1260 | 720 | 1080
+> İç açılar toplamı (n − 2) · 180°’dir: 5 · 180 = 900°.
+? Bir iç açısı 135° olan düzgün çokgen kaç kenarlıdır?
+= 8 | 6 | 9 | 10
+> Dış açı 180 − 135 = 45°’dir. 360 / 45 = 8 kenar.
+? Dışbükey bir altıgenin kaç köşegeni vardır?
+= 9 | 6 | 12 | 18
+> n(n − 3)/2 = 6 · 3 / 2 = 9. İkiye bölmeyi unutan, her köşegeni iki kez saymış olur.
+F Dışbükey bir çokgenin kenar sayısı arttıkça dış açılarının toplamı da artar.
+> Her köşede bir dış açı alındığında dışbükey çokgenlerin dış açıları toplamı her zaman 360°’dir.
+# MAT.11.2.5
+? Bir yanına 12 m’lik duvar gelen dikdörtgen bahçenin alanı 84 m²’dir. 12 m’lik kenarlardan biri duvar olduğuna göre öbür üç kenara kaç metre tel gerekir?
+= 26 | 38 | 19 | 31
+> Öbür kenar 84 / 12 = 7 m’dir. Tel: 12 + 7 + 7 = 26 m.
+? Bir köşesinde yalnızca eş düzgün altıgenler buluşan bir zemin döşemesinde, bu köşede kaç altıgen bulunur?
+= 3 | 2 | 4 | 6
+> Düzgün altıgenin iç açısı 120°’dir. 360 / 120 = 3 altıgen köşeyi boşluksuz doldurur.
+? Kenarı 10 m olan kare biçimli bir parkın içine, kenarlarına paralel 1 m genişliğinde yol çepeçevre yapılıyor. Yolun alanı kaç m²’dir?
+= 36 | 40 | 64 | 19
+> İçte kalan karenin kenarı 8 m’dir. 100 − 64 = 36 m². Köşeleri iki kez sayan 40 bulur.
+F Bir zemin, yalnızca eş düzgün beşgenlerle boşluksuz ve üst üste gelmeden döşenebilir.
+> Düzgün beşgenin iç açısı 108°’dir ve 360, 108’e tam bölünmez. Bu yüzden köşelerde boşluk kalır.
+# MAT.11.3.1
+? f(x) = 3sin x − 1 fonksiyonunun en küçük değeri kaçtır?
+= −4 | −3 | −1 | 2
+> sin x en az −1 olur: 3 · (−1) − 1 = −4. En büyük değer ise 2’dir.
+? f(x) = cos(2x) fonksiyonunun esas periyodu kaçtır?
+= π | 2π | 4π | π/2
+> cos(mx) fonksiyonunun periyodu 2π/|m|’dir: 2π/2 = π.
+? y = sin x grafiği 2 birim yukarı ötelenirse görüntü kümesi hangisi olur?
+= [1, 3] | [−1, 1] | [0, 2] | [2, 3]
+> sin x’in değerleri −1 ile 1 arasındadır. 2 eklenince değerler 1 ile 3 arasında olur.
+T tan x fonksiyonunun esas periyodu π’dir.
+> Tanjant değerleri her π radyanda bir tekrar eder. Sinüs ve kosinüsün periyodu ise 2π’dir.

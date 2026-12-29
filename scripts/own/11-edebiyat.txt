@@ -1,0 +1,58 @@
+# TDE2.3 @ Bir Diyeceğim Var!
+? Karagöz oyununun asıl olayın geçtiği bölümü hangisidir?
+= Fasıl | Mukaddime (giriş) | Muhavere (söyleşme) | Bitiş
+> Muhavere, Karagöz ile Hacivat’ın karşılıklı konuşmasıdır. Asıl olay fasılda gelişir.
+? Karagöz oyununda perdenin arkasındaki bütün tasvirleri oynatan ve seslendiren kişiye ne ad verilir?
+= Hayalî | Meddah | Pişekâr | Kavuklu
+> Meddah tek başına hikâye anlatır. Pişekâr ve Kavuklu ise orta oyununun kişileridir.
+? Karagöz ile orta oyununun ortak özelliği hangisidir?
+= Yazılı bir metne bağlı kalmadan oynanması | Perdede tasvirlerle oynatılması | Tek kişiyle oynanması | Batı tiyatrosundan alınması
+> İkisi de doğaçlamaya ve söz komiğine dayanan geleneksel Türk tiyatrosu ürünleridir.
+? Aşağıdakilerden hangisi özel mektubun bölümlerinden biri değildir?
+= Kaynakça | Hitap | Tarih | İmza
+> Mektup tarih, hitap, giriş, gelişme, sonuç ve imzadan oluşur. Kaynakça bilimsel yazılarda bulunur.
+? Dramda konuşma metinlerinin yanında yer alan, oyuncunun hareketini belirten açıklamalar ne işe yarar?
+= Oyunun nasıl canlandırılacağını gösterir. | Oyunun yazarını tanıtır. | Seyircinin alkış zamanını belirler. | Oyunun ölçüsünü ve uyağını düzenler.
+> Bu açıklamalara sahne yönergesi (parantez içi bilgi) denir.
+# TDE4.3 @ Bir Diyeceğim Var!
+? Öğretmene gönderilecek bir e-postada “konu” satırına yazılacak en uygun ifade hangisidir?
+= Tarih ödevi – 11/B | ACİL!!! | Merhaba hocam nasılsınız | (boş bırakılır)
+> Konu satırı kısa ve açıklayıcı olmalıdır. Böylece alıcı iletiyi açmadan ne hakkında olduğunu anlar.
+? Bir üst makama yazılan dilekçe hangi ifadeyle bitirilmelidir?
+= arz ederim | rica ederim | emrederim | selam söylerim
+> Alt makamdan üst makama “arz ederim”, üst makamdan alt makama “rica ederim” kullanılır.
+F Dilekçede tarih ve imza bulunması zorunlu değildir.
+> Dilekçede tarih, ad soyad, imza ve adres bulunmalıdır. İmzasız dilekçe işleme alınmayabilir.
+T Resmî bir e-postada kısaltmalar ve emojiler yerine açık ve kurallı cümleler kullanılmalıdır.
+> Resmî iletişimde anlaşılırlık ve nezaket önemlidir. “slm, nbr” gibi yazımlar uygun değildir.
+F Karagöz oyununda Karagöz okumuş, süslü konuşan kişiyi; Hacivat ise halktan, sözünü sakınmayan kişiyi temsil eder.
+> Tam tersidir: Hacivat okumuş kesimi, Karagöz halkı temsil eder.
+# TDE2.3 @ Kültür Yolculuğu
+? Türk edebiyatının bilinen ilk yazılı ürünlerinden sayılan Orhun Abideleri hangi devlet döneminde dikilmiştir?
+= II. Göktürk Devleti | Uygur Devleti | Karahanlı Devleti | Büyük Selçuklu Devleti
+> Abideler 8. yüzyılda Bilge Kağan, Kül Tigin ve Vezir Tonyukuk adına dikilmiştir.
+? Bir kişinin yaşadığı ya da tanık olduğu olayları, aradan zaman geçtikten sonra anlattığı metin türü hangisidir?
+= Anı | Günlük | Biyografi | Makale
+> Günlük olaylar yaşanırken, günü gününe yazılır. Biyografide ise başkasının hayatı anlatılır.
+? Âşıkların belirli bir ayakla (uyakla), karşılıklı olarak doğaçlama söyledikleri şiir geleneğine ne ad verilir?
+= Atışma | Gazel | Münazara | Taşlama
+> Atışma saz eşliğinde yapılır. Âşıkların söz ustalığını ve hazırcevaplığını gösterir.
+? Dîvânu Lugâti’t-Türk’ün yalnızca bir sözlük sayılmamasının nedeni nedir?
+= Atasözü, şiir ve kültür bilgileri de içermesi | Bütünüyle manzum yazılması | Yalnızca coğrafi haritalardan oluşması | Bir romanın bölümlerini içermesi
+> Eserdeki savlar (atasözleri), koşuklar ve harita, dönemin kültürünü tanıtan önemli kaynaklardır.
+? “Toprak Ana” ve “Gün Olur Asra Bedel” gibi eserleriyle Türk dünyası edebiyatının önemli temsilcisi olan yazar kimdir?
+= Cengiz Aytmatov | Şehriyar | Bahtiyar Vahapzade | Abdullah Tukay
+> Aytmatov Kırgız yazardır. Şehriyar ve Vahapzade Azerbaycan, Tukay ise Tatar edebiyatının şairleridir.
+# TDE2.2 @ Kültür Yolculuğu
+? Orhun Abideleri’nde Bilge Kağan milletine “Titre ve kendine dön!” der. Bu sözle ne amaçlanır?
+= Benliğine sahip çıkmaya çağırmak | Göç etmekten korkutup vazgeçirmek | Komşu devletlerin gücünü övmek | Yeni bir verginin alınacağını duyurmak
+> Kağan, Çin’in etkisine kapılan milletini uyarır ve birliğe çağırır.
+? Çevrim içi müze gezisinin en önemli yararı nedir?
+= Uzaktaki eserlere kolayca ulaşılabilmesi | Eserlerin gerçeğine elle dokunulabilmesi | Eserlerle ilgili bilgiye gerek kalmaması | Müzelerin tamamen gereksiz hâle gelmesi
+> Sanal gezi ayrıntıları yakından incelemeyi sağlar ama gerçek müze gezisinin yerini tamamen tutmaz.
+T Anı yazarken yazar, olayları kendi bakış açısıyla ve öznel duygularıyla anlatabilir.
+> Bu yüzden anı, tarihçi için yararlı bir kaynaktır ama başka belgelerle karşılaştırılmalıdır.
+F Orhun Abideleri’ndeki yazı, Uygur alfabesiyle yazılmıştır.
+> Abideler Göktürk (Orhun) alfabesiyle yazılmıştır. Yazıyı 1893’te Vilhelm Thomsen çözmüştür.
+F Dîvânu Lugâti’t-Türk, Araplara Farsça öğretmek amacıyla yazılmıştır.
+> Eserin amacı Araplara Türkçe öğretmek ve Türkçenin zengin bir dil olduğunu göstermektir.

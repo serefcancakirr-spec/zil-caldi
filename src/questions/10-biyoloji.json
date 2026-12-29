@@ -338,6 +338,486 @@
     "Yeniden kullanma → bertaraf → azaltma → geri dönüşüm"
    ],
    "explanation": "En iyi atık hiç oluşmayan atıktır. Önce atık azaltılır, sonra eşyalar yeniden kullanılır, ardından geri dönüştürülür; geriye kalanlar güvenle bertaraf edilir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.1",
+   "prompt": "ATP molekülünün yapısında hangi şeker bulunur?",
+   "options": [
+    "Riboz",
+    "Deoksiriboz",
+    "Glikoz",
+    "Fruktoz"
+   ],
+   "explanation": "ATP; adenin bazı, riboz şekeri ve üç fosfat grubundan oluşur. Deoksiriboz DNA’nın yapısındadır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.1",
+   "prompt": "Hücrede ATP, ADP ve fosfata ayrıldığında ne olur?",
+   "options": [
+    "Kullanılabilir enerji açığa çıkar.",
+    "Işık enerjisi soğurulup depolanır.",
+    "Glikoz sentezlenip depolanır.",
+    "Sudan oksijen açığa çıkar."
+   ],
+   "explanation": "ATP’nin hidroliziyle açığa çıkan enerji; kas kasılması, aktif taşıma ve sentez gibi işlerde kullanılır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.1",
+   "prompt": "ADP’ye bir fosfat eklenerek ATP oluşturulmasına ne ad verilir?",
+   "options": [
+    "Fosforilasyon",
+    "Hidroliz",
+    "Fermantasyon",
+    "Difüzyon"
+   ],
+   "explanation": "Fosforilasyon enerji gerektirir. ATP’nin su ile parçalanması ise hidrolizdir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.1",
+   "type": "tf",
+   "prompt": "ATP, hücrede büyük miktarda depolanıp günlerce saklanan bir moleküldür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "ATP üretildikçe kullanılır. Uzun süreli enerji deposu glikojen, nişasta ve yağdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.2",
+   "prompt": "Fotosentezin ışığa bağımlı tepkimeleri kloroplastın neresinde gerçekleşir?",
+   "options": [
+    "Tilakoit zarda",
+    "Stromada",
+    "Dış zarda",
+    "Kloroplast DNA’sında"
+   ],
+   "explanation": "Klorofil tilakoit zarda bulunur ve ışığı burada soğurur. Işıktan bağımsız tepkimeler stromada gerçekleşir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.2",
+   "prompt": "Fotosentezin ışıktan bağımsız tepkimelerinde kullanılan ATP ve NADPH nereden sağlanır?",
+   "options": [
+    "Işığa bağımlı tepkimelerden",
+    "Sitoplazmadaki glikoliz evresinden",
+    "Topraktaki minerallerden",
+    "Karbondioksitin parçalanmasından"
+   ],
+   "explanation": "Işığa bağımlı tepkimelerde üretilen ATP ve NADPH, stromada organik besin sentezinde harcanır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.2",
+   "prompt": "Fotosentezde karbondioksit hangi evrede kullanılır?",
+   "options": [
+    "Işıktan bağımsız tepkimelerde",
+    "Suyun parçalanması sırasında",
+    "Klorofilin ışığı soğurması sırasında",
+    "Oksijenin açığa çıkması sırasında"
+   ],
+   "explanation": "CO₂ stromada Calvin döngüsüyle organik bileşiğe dönüştürülür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.2",
+   "type": "tf",
+   "prompt": "Bitkilerin fotosentezde açığa çıkardığı oksijenin kaynağı karbondioksittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Oksijenin kaynağı, ışığa bağımlı tepkimelerde parçalanan sudur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.3",
+   "prompt": "Işık alan bir yaprağa, klorofili uzaklaştırıldıktan sonra iyot çözeltisi damlatılıyor ve mavi-mor renk görülüyor. Bu renk neyin varlığını gösterir?",
+   "options": [
+    "Nişastanın",
+    "Proteinin",
+    "Yağın",
+    "Oksijenin"
+   ],
+   "explanation": "İyot, nişastanın ayıracıdır. Fotosentezde üretilen glikozun bir kısmı yaprakta nişastaya dönüşür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.3",
+   "prompt": "Işık alan su bitkisinin çıkardığı gaz bir tüpte toplanıyor. Tüpe yaklaştırılan kor hâlindeki çöp yeniden alevleniyor. Toplanan gaz hangisidir?",
+   "options": [
+    "Oksijen",
+    "Karbondioksit",
+    "Azot",
+    "Hidrojen"
+   ],
+   "explanation": "Oksijen yakıcı bir gazdır, kor hâlindeki çöpü alevlendirir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.3",
+   "prompt": "Karbondioksit miktarı artırıldıkça fotosentez hızı önce artıyor, sonra sabit kalıyor. Sabit kalmasının nedeni ne olabilir?",
+   "options": [
+    "Işık gibi başka bir etkenin sınırlaması",
+    "Karbondioksitin artık havada bulunmaması",
+    "Bitkinin fotosentezi tamamen durdurması",
+    "Oksijen üretiminin sona ermesi"
+   ],
+   "explanation": "Fotosentez hızını en az düzeyde olan etken belirler. CO₂ yeterliyse ışık ya da sıcaklık sınırlayıcı olur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.3",
+   "type": "tf",
+   "prompt": "Yapraklar, klorofil yeşil ışığın önemli bir kısmını yansıttığı için yeşil görünür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Klorofil en çok mor-mavi ve kırmızı ışığı soğurur, yeşil ışığı ise daha çok yansıtır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.4",
+   "prompt": "Aşağıdaki canlılardan hangisi kemosentez yapar?",
+   "options": [
+    "Nitrit bakterisi",
+    "Eğrelti otu",
+    "Şapkalı mantar",
+    "Amip"
+   ],
+   "explanation": "Nitrit bakterileri amonyağı oksitleyerek elde ettiği enerjiyle besinini üretir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.4",
+   "prompt": "Fotosentez ile kemosentezin ortak özelliği hangisidir?",
+   "options": [
+    "İnorganik maddeden organik madde üretilmesi",
+    "Enerji kaynağı olarak ışığın kullanılması",
+    "Klorofil pigmentinin mutlaka görev alması",
+    "Suyun parçalanıp oksijenin açığa çıkması"
+   ],
+   "explanation": "Her ikisinde de CO₂ kullanılarak organik besin üretilir. Farkları enerji kaynağıdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.4",
+   "prompt": "Topraktaki nitrifikasyon bakterileri azot döngüsüne nasıl katkı sağlar?",
+   "options": [
+    "Amonyağı nitrit ve nitrata dönüştürerek",
+    "Nitratı havadaki azota çevirerek",
+    "Proteinleri amonyağa parçalayarak",
+    "Havadaki azotu proteine çevirerek"
+   ],
+   "explanation": "Bitkiler azotu çoğunlukla nitrat hâlinde alır. Bu dönüşüm toprağın verimini artırır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.4",
+   "type": "tf",
+   "prompt": "Kemosentez yapan bakterilerin besin üretebilmesi için klorofile ihtiyacı vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kemosentezde ışık ve klorofil kullanılmaz. Enerji, inorganik maddelerin oksitlenmesinden sağlanır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.5",
+   "prompt": "Hidrada sindirim boşluğunun tek açıklığı vardır. Sindirilemeyen atıklar vücuttan nasıl atılır?",
+   "options": [
+    "Besinin alındığı açıklıktan",
+    "Vücudun altındaki anüsten",
+    "Solungaçların yüzeyinden",
+    "Böbreklerdeki kanallardan"
+   ],
+   "explanation": "Tek açıklıklı sindirim boşluğunda ağız, hem besin alınmasını hem atık atılmasını sağlar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.5",
+   "prompt": "Kuşların taşlığı sindirimde hangi işi yapar?",
+   "options": [
+    "Besinleri öğütür.",
+    "Besinleri kana emer.",
+    "Safra üretir.",
+    "Suyu geri emer."
+   ],
+   "explanation": "Kuşların dişi yoktur. Kaslı taşlık, yutulan küçük taşların da yardımıyla besini öğütür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.5",
+   "prompt": "İnekler selülozu nasıl sindirebilir?",
+   "options": [
+    "Midelerindeki mikroorganizmaların enzimleriyle",
+    "Tükürüklerindeki pepsinle",
+    "Karaciğerlerinde üretilen selülazla",
+    "İnce bağırsaktaki safra tuzlarıyla"
+   ],
+   "explanation": "Geviş getirenlerin selülaz enzimi yoktur. Selülozu midelerinde yaşayan mikroorganizmalar parçalar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.5",
+   "type": "tf",
+   "prompt": "Çürükçül mantarlar, enzimlerini dış ortama salgılayıp besinlerini hücre dışında sindirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Oluşan küçük moleküller daha sonra hücre içine alınır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.6",
+   "prompt": "Safra hangi organda üretilir?",
+   "options": [
+    "Karaciğer",
+    "Safra kesesi",
+    "Pankreas",
+    "Mide"
+   ],
+   "explanation": "Safra karaciğerde üretilir, safra kesesinde depolanır ve ince bağırsağa boşaltılır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.6",
+   "prompt": "İnsanda proteinlerin kimyasal sindirimi hangi organda başlar?",
+   "options": [
+    "Mide",
+    "Ağız",
+    "İnce bağırsak",
+    "Yemek borusu"
+   ],
+   "explanation": "Midede pepsin enzimi proteinleri daha küçük parçalara ayırır. Sindirim ince bağırsakta tamamlanır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.6",
+   "prompt": "Yağların sindirim ürünleri villusta yeniden yağa dönüştürülür. Bu yağlar önce hangi yapıya geçer?",
+   "options": [
+    "Lenf kılcalına",
+    "Kan kılcalına",
+    "Safra kanalına",
+    "Kapı toplardamarına"
+   ],
+   "explanation": "Yağlar lenf yoluyla dolaşıma katılır. Glikoz ve amino asitler ise kan kılcallarına geçer."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.6",
+   "type": "tf",
+   "prompt": "Safra, yağları kimyasal olarak sindiren bir enzimdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Safrada sindirim enzimi yoktur. Safra yağları küçük damlacıklara ayırır, böylece lipazın işi kolaylaşır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.7",
+   "prompt": "Ökaryot hücrelerde sitrik asit döngüsü nerede gerçekleşir?",
+   "options": [
+    "Mitokondri matriksinde",
+    "Sitoplazmada",
+    "Kloroplastta",
+    "Ribozomda"
+   ],
+   "explanation": "Glikoliz sitoplazmada, sitrik asit döngüsü mitokondri matriksinde, elektron taşıma sistemi iç zarda gerçekleşir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.7",
+   "prompt": "Oksijenli solunumda ATP’nin büyük kısmı hangi evrede üretilir?",
+   "options": [
+    "Elektron taşıma sisteminde",
+    "Glikolizde",
+    "Sitrik asit döngüsünde",
+    "Pirüvik asitten asetil-CoA oluşurken"
+   ],
+   "explanation": "NADH ve FADH₂’nin taşıdığı elektronlar, elektron taşıma sisteminde bol ATP üretilmesini sağlar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.7",
+   "prompt": "Oksijenli solunumda oksijenin görevi nedir?",
+   "options": [
+    "Son elektron alıcısı olmak",
+    "Glikozu sitoplazmada parçalamak",
+    "Karbondioksite doğrudan dönüşmek",
+    "Hücre zarından ATP taşımak"
+   ],
+   "explanation": "Oksijen elektron ve protonlarla birleşerek su oluşturur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.7",
+   "type": "tf",
+   "prompt": "Glikoliz için oksijen gerekmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Glikoliz sitoplazmada gerçekleşir; hem oksijenli solunumun hem de fermantasyonun ilk aşamasıdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.8",
+   "prompt": "Aşağıdaki besinlerden hangisi solunumda kullanılınca azotlu atık (amonyak) oluşur?",
+   "options": [
+    "Protein",
+    "Glikoz",
+    "Yağ",
+    "Nişasta"
+   ],
+   "explanation": "Amino asitlerin yapısında azot vardır. Solunuma katılmadan önce ayrılan amino grubu amonyağa dönüşür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.8",
+   "prompt": "Vücudun besinleri enerji için kullanma sırası genellikle nasıldır?",
+   "options": [
+    "Karbonhidrat, yağ, protein",
+    "Yağ, karbonhidrat, protein",
+    "Protein, yağ, karbonhidrat",
+    "Karbonhidrat, protein, yağ"
+   ],
+   "explanation": "Önce karbonhidratlar, sonra yağlar kullanılır. Yapıya katılan proteinler en son enerji için harcanır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.8",
+   "prompt": "Yağ asitleri solunum tepkimelerine hangi moleküle dönüşerek katılır?",
+   "options": [
+    "Asetil-CoA",
+    "Laktik asit",
+    "Glikojen",
+    "Etil alkol"
+   ],
+   "explanation": "Yağ asitleri parçalanıp asetil-CoA oluşturur ve sitrik asit döngüsüne katılır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.8",
+   "type": "tf",
+   "prompt": "Vitaminler, hücresel solunumda parçalanarak enerji veren besinlerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Vitaminler enerji vermez, düzenleyicidir. Birçoğu enzimlerin çalışmasına yardım eder."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.9",
+   "prompt": "Etil alkol fermantasyonunun son ürünleri hangileridir?",
+   "options": [
+    "Etil alkol ve karbondioksit",
+    "Laktik asit ve oksijen",
+    "Etil alkol ve oksijen",
+    "Glikoz ve su"
+   ],
+   "explanation": "Mayalar glikozu etil alkol ve CO₂’ye dönüştürür. Hamuru kabartan CO₂’dir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.9",
+   "prompt": "Sütün yoğurda dönüşmesini hangi canlılar sağlar?",
+   "options": [
+    "Laktik asit bakterileri",
+    "Bira mayaları",
+    "Nitrit bakterileri",
+    "Küf mantarları"
+   ],
+   "explanation": "Bu bakteriler süt şekerinden laktik asit üretir. Asitlik artınca süt proteinleri pıhtılaşır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.9",
+   "prompt": "Eşit miktarda maya, farklı miktarlarda şekerle ılık suya konuyor ve balonların şişmesi ölçülüyor. Bu deneyin bağımsız değişkeni hangisidir?",
+   "options": [
+    "Şeker miktarı",
+    "Balonun hacmi",
+    "Suyun sıcaklığı",
+    "Maya miktarı"
+   ],
+   "explanation": "Araştırmacının değiştirdiği etken bağımsız değişkendir. Balonun hacmi bağımlı, öbürleri kontrol edilen değişkendir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.9",
+   "type": "tf",
+   "prompt": "Fermantasyonda bir glikozdan net 2 ATP kazanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "ATP yalnızca glikolizde üretilir. Bu yüzden kazanç oksijenli solunumdan çok daha azdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.10",
+   "prompt": "Bazal metabolizma hızı neyi ifade eder?",
+   "options": [
+    "Dinlenirken yaşamsal olaylara harcanan enerjiyi",
+    "Spor yaparken harcanan en yüksek enerjiyi",
+    "Bir öğünde alınan toplam enerjiyi",
+    "Yalnızca sindirim için harcanan enerjiyi"
+   ],
+   "explanation": "Solunum, dolaşım ve vücut sıcaklığının korunması gibi olaylar dinlenirken de enerji harcar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.10",
+   "prompt": "Aşağıdakilerden hangisi yapım (anabolizma) olayıdır?",
+   "options": [
+    "Amino asitlerden protein sentezlenmesi",
+    "Glikojenin glikoza parçalanması",
+    "Glikozun solunumda yıkılması",
+    "Yağın yağ asidi ve gliserole ayrılması"
+   ],
+   "explanation": "Küçük moleküllerden büyük molekül üretilmesi anabolizmadır ve enerji harcar."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.10",
+   "prompt": "Soğukta istemsizce titrememizin vücuda yararı nedir?",
+   "options": [
+    "Kas çalışmasıyla ısı üretilmesi",
+    "Enerji harcamasının durması",
+    "Terlemenin artması",
+    "Kan şekerinin depolanması"
+   ],
+   "explanation": "Kasılan kaslar ATP harcar, bu sırada açığa çıkan ısı vücut sıcaklığını korumaya yardım eder."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "BİY.10.1.10",
+   "type": "tf",
+   "prompt": "Harcadığından daha fazla enerji alan bir kişinin vücut yağı zamanla azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Fazla enerji vücutta yağ olarak depolanır. Yağın azalması için harcanan enerji alınandan fazla olmalıdır."
   }
  ]
 }

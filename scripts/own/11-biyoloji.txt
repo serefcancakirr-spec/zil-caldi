@@ -1,0 +1,132 @@
+# BİY.11.1.1
+? Aşağıdakilerden hangisi iç uyarana örnektir?
+= Kandaki glikozun azalması | Yüksek bir ses | Işığın artması | Bir yiyeceğin kokusu
+> İç uyaranlar vücudun içindeki değişimlerdir. Glikoz azalınca açlık hissi oluşur.
+? Öglenanın ışığa doğru yüzmesi hangi davranışa örnektir?
+= Pozitif fototaksi | Negatif fototaksi | Pozitif fototropizma | Fotonasti
+> Bir hücrelilerin uyarana doğru yer değiştirmesine pozitif taksi denir. Tropizma ve nasti bitkilere özgüdür.
+? Canlıların uyaranlara tepki vermesinin en temel yararı nedir?
+= Değişen koşullarda yaşamını sürdürebilmesi | Enerji harcamadan yaşaması | Çevresini hiç değiştirmemesi | Bütün uyaranlardan kaçabilmesi
+> Tepkiler besine ulaşmayı, tehlikeden korunmayı ve iç dengeyi sağlar.
+F Bitkiler hareket etmedikleri için uyaranlara tepki veremez.
+> Bitkiler yer değiştirmez ama ışığa, yer çekimine ve dokunmaya yönelerek ya da hareket ederek tepki verir.
+# BİY.11.1.2
+? Kuraklıkta stomaların kapanmasını sağlayarak su kaybını azaltan bitkisel hormon hangisidir?
+= Absisik asit | Giberellin | Sitokinin | Etilen
+> Absisik asit stres koşullarında artar ve tohumun uyku hâlini (dormansi) de sürdürür.
+? Tohumun çimlenmesini uyaran, gövde uzamasını sağlayan ve üzüm tanelerini büyütmek için de kullanılan hormon hangisidir?
+= Giberellin | Absisik asit | Etilen | Adrenalin
+> Giberellin tohumdaki depo besinlerin parçalanmasını başlatarak çimlenmeyi uyarır.
+? Bitkide hücre bölünmesini uyaran ve yaprakların yaşlanmasını geciktiren hormon hangisidir?
+= Sitokinin | Etilen | Absisik asit | Tiroksin
+> Sitokininler çoğunlukla kökte üretilir. Kesme çiçeklerin taze kalmasına da yardım eder.
+T Bir bitkinin tepe tomurcuğu kesilirse yan dallanma artar.
+> Tepe tomurcuğunun ürettiği oksin yan tomurcukların gelişimini baskılar. Kesilince bu etki azalır; buna budama örnektir.
+# BİY.11.1.3
+? Sarmaşığın bir çubuğa değince çevresine sarılması hangi harekettir?
+= Tigmotropizma | Fototropizma | Termonasti | Kemotaksi
+> Dokunmaya bağlı, uyaranın yönüne göre gerçekleşen yönelme tigmotropizmadır.
+? Köklerin suyun bulunduğu yöne doğru uzaması hangi yönelmedir?
+= Hidrotropizma | Kemotropizma | Fototropizma | Sismonasti
+> Uyaran su olduğunda yönelme hidrotropizma adını alır.
+? Akşamsefası çiçeklerinin karanlıkta açılıp gündüz kapanması hangi tür harekete örnektir?
+= Fotonasti | Fototropizma | Geotropizma | Fototaksi
+> Hareket ışık şiddetine bağlıdır ama uyaranın yönüne bağlı değildir.
+T Tropizmada hareketin yönü uyaranın yönüne bağlıdır, nastide bağlı değildir.
+> Gövdenin ışığa yönelmesi tropizma, küstüm otunun dokununca kapanması nastidir.
+# BİY.11.1.4
+? Fototropizma deneyinde bir yanı delikli karanlık kutuya konan fidenin gövdesinin nasıl büyümesi beklenir?
+= Deliğe doğru | Deliğin ters yönüne | Yalnızca aşağıya | Hiç büyümeden kalması
+> Işık yalnızca delikten girer. Gövde ışığa doğru pozitif fototropizma gösterir.
+? Bu deneyde kontrol grubu nasıl olmalıdır?
+= Aynı tür fide, her yönden ışık alacak biçimde | Farklı tür fide, karanlıkta | Aynı tür fide, hiç sulanmadan | Aynı tür fide, daha büyük saksıda
+> Kontrol grubunda yalnızca incelenen etken, yani ışığın tek yönden gelmesi farklı olmalıdır.
+? Yan yatırılan saksıdaki bitkinin gövdesi birkaç gün sonra yukarı kıvrılıyor. Gövde yer çekimine karşı hangi yönelmeyi göstermiştir?
+= Negatif gravitropizma | Pozitif gravitropizma | Negatif hidrotropizma | Pozitif kemotropizma
+> Gövde yer çekiminin tersi yönde, kök ise yer çekimi yönünde büyür.
+F Tropizma deneyinin sonucu güvenilir olsun diye yalnızca bir tohum kullanmak yeterlidir.
+> Tek tohumun gelişimi rastlantısal nedenlerle farklı olabilir. Çok sayıda tohumla çalışmak güvenilirliği artırır.
+# BİY.11.1.5
+? Gözde renkleri algılayan reseptörler hangileridir?
+= Koni hücreleri | Çubuk hücreleri | Kirpikli hücreler | Tat tomurcukları
+> Çubuk hücreleri az ışıkta siyah-beyaz görmeyi sağlar. Koniler renkli ve ayrıntılı görmede görevlidir.
+? Burun ve dildeki reseptörler hangi gruptadır?
+= Kemoreseptör | Mekanoreseptör | Fotoreseptör | Termoreseptör
+> Koku ve tat reseptörleri, çözünmüş kimyasal maddelerle uyarılır.
+? İşitme reseptörleri kulağın neresinde bulunur?
+= Salyangozda | Kulak zarında | Östaki borusunda | Örs kemiğinde
+> Titreşimler salyangozdaki sıvıyı hareket ettirir ve korti organındaki tüylü hücreleri uyarır.
+T Vücudun dengesiyle ilgili reseptörler iç kulakta da bulunur.
+> Yarım daire kanalları ile tulumcuk ve kesecik, başın hareketini ve konumunu algılar.
+# BİY.11.1.6
+? Aşağıdaki canlılardan hangisinde ağsı (diffüz) sinir sistemi bulunur?
+= Hidra | Toprak solucanı | Çekirge | Kurbağa
+> Hidrada sinir hücreleri vücuda ağ gibi yayılmıştır, beyin bulunmaz.
+? Planaryada iki sinir kordonunun arada bağlantılarla uzandığı sinir sistemine ne ad verilir?
+= İp merdiven sinir sistemi | Ağsı sinir sistemi | Sırtta sinir kordonu | Işınsal sinir sistemi
+> Baş bölgesinde sinir düğümlerinin toplanması, merkezîleşmenin ilk örneklerindendir.
+? Omurgalıların sinir kordonunun konumu için hangisi doğrudur?
+= Sırt tarafında bulunur. | Karın tarafında bulunur. | Yalnızca baş bölgesindedir. | Vücuda ağ gibi yayılmıştır.
+> Omurgalılarda sinir kordonu (omurilik) sırtta, böcek ve toprak solucanında karın tarafındadır.
+F Süngerlerin gelişmiş bir beyni vardır.
+> Süngerlerde sinir hücresi ve sinir sistemi bulunmaz.
+# BİY.11.1.7
+? Solunum, kalp atışı ve yutma gibi yaşamsal olayları denetleyen beyin bölümü hangisidir?
+= Omurilik soğanı | Beyincik | Uç beyin | Talamus
+> Omurilik soğanının zedelenmesi solunumun durmasına yol açabilir.
+? Vücut sıcaklığı, açlık ve susama gibi iç dengeyle ilgili olayları düzenleyen merkez hangisidir?
+= Hipotalamus | Beyincik | Orta beyin | Beyin kabuğu
+> Hipotalamus ayrıca hipofiz bezini denetleyerek hormon salgılanmasını etkiler.
+? Tehlike anında kalp atışını hızlandıran, sindirimi yavaşlatan sinirler hangileridir?
+= Sempatik sinirler | Parasempatik sinirler | Duyu sinirleri | Somatik sinirler
+> Parasempatik sinirler ise vücudu dinlenme durumuna döndürür.
+T Miyelin kılıf, uyarının akson boyunca daha hızlı iletilmesini sağlar.
+> Miyelinli nöronlarda uyarı, Ranvier boğumları arasında atlamalı olarak iletilir.
+# BİY.11.1.8
+? Refleks yayında uyarının izlediği sıra hangisidir?
+= Reseptör – duyu nöronu – ara nöron – motor nöron – efektör | Efektör – motor nöron – ara nöron – duyu nöronu – reseptör | Reseptör – motor nöron – ara nöron – duyu nöronu – efektör | Reseptör – ara nöron – duyu nöronu – efektör – motor nöron
+> Uyarı reseptörde alınır, merkezde değerlendirilir, tepkiyi kas ya da bez (efektör) verir.
+? Aşağıdakilerden hangisi sonradan kazanılan (şartlı) reflekstir?
+= Limon görünce ağzın sulanması | Bebeğin emmesi | Işıkta göz bebeğinin küçülmesi | Dize vurulunca bacağın kalkması
+> Limonun ekşi olduğu daha önce öğrenilmiştir. Öbürleri doğuştan gelen reflekslerdir.
+? Diz kapağı refleksinin beyin yerine omurilikten yönetilmesinin yararı nedir?
+= Tepkinin daha hızlı verilmesi | Tepkinin daha uzun sürmesi | Tepkinin isteyerek seçilmesi | Uyarının hiç alınmaması
+> Uyarı beyne gidip dönmeden omurilikte değerlendirildiği için süre kısalır.
+F Refleks sırasında uyarı hiçbir zaman beyne iletilmez.
+> Tepkiyi omurilik başlatır ama bilgi beyne de gider. Bu yüzden acıyı biraz sonra hissederiz.
+# BİY.11.1.9
+? Kası kemiğe bağlayan yapı hangisidir?
+= Tendon | Bağ (ligament) | Kıkırdak | Periost
+> Ligament kemiği kemiğe bağlar. Tendon (kas kirişi) kasın çekme kuvvetini kemiğe aktarır.
+? Omuz ekleminin dizden daha çok yöne hareket edebilmesinin nedeni nedir?
+= Topuz biçimli eklem olması | Eklem sıvısının bulunmaması | Yarı oynar bir eklem olması | Kemiklerinin kaynaşmış olması
+> Diz menteşe tipi bir eklemdir ve temelde bükülüp açılır. Omuz ise birçok yöne hareket edebilir.
+? Eklem sıvısının (sinovyal sıvı) temel görevi nedir?
+= Sürtünmeyi azaltmak | Kan hücresi üretmek | Kası kasmak | Kemiği boyuna uzatmak
+> Sıvı, oynar eklemlerde kemik uçlarının aşınmadan hareket etmesini kolaylaştırır.
+T Antagonist çalışan kaslardan biri kasılırken öbürü gevşer.
+> Kaslar kemiği yalnızca çekebilir, itemez. Bu yüzden zıt yöndeki hareket için ikinci bir kas gerekir.
+# BİY.11.1.10
+? İskelet kasının kasılmasını başlatan nörotransmitter hangisidir?
+= Asetilkolin | İnsülin | Hemoglobin | Adrenokortikotropin
+> Motor nöronun ucundan salınan asetilkolin, kas hücresi zarında uyarı oluşturur.
+? Kasılma sırasında sarkoplazmik retikulumdan salınıp aktin ile miyozinin etkileşmesini sağlayan iyon hangisidir?
+= Kalsiyum | Demir | Klor | İyot
+> Kas gevşerken kalsiyum iyonları ATP harcanarak yeniden sarkoplazmik retikuluma pompalanır.
+? İskelet kası kasılırken hangisinin boyu değişmez?
+= A bandının | I bandının | H bölgesinin | Sarkomerin
+> A bandı, miyozin ipliklerinin boyuna eşittir. İplikler kısalmaz, yalnızca birbiri üzerinde kayar.
+F Kasın gevşemesi sırasında ATP hiç kullanılmaz.
+> Kalsiyumun geri pompalanması ve miyozinin aktinden ayrılması için ATP gerekir.
+# BİY.11.1.11
+? Aşağıdakilerden hangisi doğal (doğuştan gelen) bağışıklığa örnektir?
+= Derinin mikropları engellemesi | Aşıyla antikor üretilmesi | Hafıza hücrelerinin oluşması | Serumla antikor verilmesi
+> Deri, mukus, mide asidi ve fagositoz mikrop türüne özgü olmayan savunmadır.
+? Yılan sokan bir kişiye serum verilmesinin nedeni nedir?
+= Hazır antikorla hemen koruma sağlanması | Hafıza hücresi oluşmasının sağlanması | Yıllarca sürecek bağışıklık kazandırılması | Vücudun antikor üretiminin durdurulması
+> Serum pasif bağışıklık sağlar: hızlı etki eder ama kısa sürer.
+? Antikor üreten hücreler hangi lenfositlerden gelişir?
+= B lenfositleri | T lenfositleri | Alyuvarlar | Kan pulcukları
+> B lenfositleri plazma hücrelerine dönüşerek antikor üretir. Bir kısmı da hafıza hücresi olur.
+F Alerji, bağışıklık sisteminin zararlı bir mikrobu hiç tanıyamaması sonucu oluşur.
+> Alerji, bağışıklık sisteminin polen gibi aslında zararsız maddelere aşırı tepki vermesidir.

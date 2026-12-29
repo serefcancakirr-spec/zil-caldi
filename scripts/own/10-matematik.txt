@@ -1,0 +1,144 @@
+# MAT.10.1.1
+? Bir dik üçgende α dar açısının karşısındaki kenar 5 cm, komşu dik kenar 12 cm’dir. cos α kaçtır?
+= 12/13 | 5/13 | 5/12 | 12/5
+> Hipotenüs √(25 + 144) = 13 cm’dir. Kosinüs = komşu dik kenar / hipotenüs = 12/13.
+? α dar açısı için sin α = 3/5 ise tan α kaçtır?
+= 3/4 | 4/3 | 4/5 | 5/3
+> Karşı kenar 3, hipotenüs 5 birim alınırsa komşu kenar 4 birim olur. tan α = karşı / komşu = 3/4.
+? 10 m uzunluğundaki bir merdiven yerle 60° açı yapacak şekilde duvara dayanıyor. Merdivenin üst ucu yerden kaç metre yüksektedir?
+= 5√3 | 5 | 10√3 | 5√2
+> Yükseklik = 10 · sin 60° = 10 · √3/2 = 5√3 m. 5 m, merdivenin alt ucunun duvara uzaklığıdır.
+T Bir dar açının sinüsü, onu 90°’ye tamamlayan açının kosinüsüne eşittir.
+> Dik üçgende bir dar açının karşı kenarı, öbür dar açının komşu kenarıdır. Örneğin sin 30° = cos 60°.
+# MAT.10.1.2
+? Hipotenüsü 10 cm olan bir dik üçgende, dik köşeden hipotenüse çizilen kenarortay kaç cm’dir?
+= 5 | 10 | 2,5 | 20/3
+> Dik üçgende hipotenüse ait kenarortay, hipotenüsün yarısına eşittir: 10 / 2 = 5 cm.
+? Bir üçgenin iç açıortaylarının kesiştiği nokta aşağıdakilerden hangisidir?
+= İç teğet çemberin merkezi | Çevrel çemberin merkezi | Ağırlık merkezi | Diklik merkezi
+> İç açıortaylar üzerindeki noktalar kenarlara eşit uzaklıktadır. Bu yüzden kesiştikleri nokta iç teğet çemberin merkezidir.
+? ABC üçgeninde [AD] iç açıortaydır ve D noktası [BC] üzerindedir. |AB| = 6, |AC| = 9, |BD| = 4 cm ise |DC| kaç cm’dir?
+= 6 | 5 | 7 | 8
+> İç açıortay teoremi: |AB| / |AC| = |BD| / |DC|. 6/9 = 4/|DC| olduğundan |DC| = 6 cm.
+F Bir üçgenin yüksekliklerinin kesiştiği nokta her zaman üçgenin iç bölgesindedir.
+> Dik üçgende bu nokta dik köşededir, geniş açılı üçgende ise üçgenin dışındadır.
+# MAT.10.1.3
+? Bir üçgenin tabanı yarıya indiriliyor, bu tabana ait yüksekliği 4 katına çıkarılıyor. Üçgenin alanı nasıl değişir?
+= 2 katına çıkar | 4 katına çıkar | Değişmez | Yarıya iner
+> Alan, taban ile yüksekliğin çarpımıyla doğru orantılıdır: ½ · 4 = 2 kat.
+? ABC üçgeninde D noktası [BC] üzerindedir. |BD| = 3 cm, |DC| = 6 cm ve ABD üçgeninin alanı 12 cm² ise ADC üçgeninin alanı kaç cm²’dir?
+= 24 | 18 | 36 | 15
+> İki üçgenin A köşesinden inen yüksekliği ortaktır, alanları tabanlarıyla orantılıdır. Taban 2 katı olduğundan alan 24 cm²’dir.
+? Alanı 30 cm² olan bir üçgenin bir kenarı 12 cm’dir. Bu kenara ait yükseklik kaç cm’dir?
+= 5 | 2,5 | 10 | 6
+> Alan = taban · yükseklik / 2. 30 = 12 · h / 2 olduğundan h = 5 cm. 2’ye bölmeyi unutan 2,5 bulur.
+F Bir üçgenin hem tabanı hem de bu tabana ait yüksekliği 2 katına çıkarılırsa alanı da 2 katına çıkar.
+> Alan 2 · 2 = 4 katına çıkar.
+# MAT.10.1.4
+? Bir üçgenin iki kenarı 5 cm ve 8 cm, aralarındaki açı 60°’dir. Üçüncü kenar kaç cm’dir?
+= 7 | √89 | √129 | 13
+> Kosinüs teoremi: 25 + 64 − 2 · 5 · 8 · ½ = 49, kenar 7 cm’dir.
+? Bir ABC üçgeninde A açısı 30°, B açısı 45° ve A açısının karşısındaki kenar 6 cm’dir. B açısının karşısındaki kenar kaç cm’dir?
+= 6√2 | 3√2 | 6√3 | 12
+> Sinüs teoremi: 6 / sin 30° = b / sin 45°. 12 = b / (√2/2) olduğundan b = 6√2 cm.
+? Bir üçgende 30°’lik açının karşısındaki kenar 10 cm’dir. Bu üçgenin çevrel çemberinin yarıçapı kaç cm’dir?
+= 10 | 5 | 20 | 10√3
+> a / sin A = 2R olduğundan 10 / ½ = 20 = 2R ve R = 10 cm. 20 cm çemberin çapıdır.
+T Kosinüs teoreminde iki kenar arasındaki açı 90° alınırsa Pisagor teoremi elde edilir.
+> cos 90° = 0 olduğundan a² = b² + c² − 0 kalır. Bu, Pisagor teoremidir.
+# MAT.10.2.1
+? Servisle gelen 40 öğrencinin 10’u, yürüyerek gelen 60 öğrencinin 6’sı okula geç kalmıştır. Bu verilere göre hangisi doğrudur?
+= Geç kalma oranı servisle gelenlerde daha yüksektir. | Geç kalma oranı yürüyerek gelenlerde daha yüksektir. | İki grubun geç kalma oranı eşittir. | Yürüyenlerin yarısı geç kalmıştır.
+> Servisle gelenlerde oran 10/40 = %25, yürüyenlerde 6/60 = %10’dur.
+? Aşağıdaki değişken çiftlerinden hangisinin ikisi de kategoriktir?
+= Ulaşım aracı ve en sevilen ders | Boy uzunluğu ve kütle | Sınav puanı ve uyku süresi | Yaş ve günlük adım sayısı
+> Kategorik değişkenler sayıyla ölçülmez, gruplara ayrılır. Öbür seçeneklerdeki değişkenler sayısaldır.
+? 50 kız öğrencinin 20’si, 30 erkek öğrencinin 12’si gözlük kullanıyor. Bu verilere göre hangisi söylenebilir?
+= İki grupta oran eşittir, ilişki görülmüyor. | Kızlarda gözlük kullanma oranı daha yüksektir. | Erkeklerde gözlük kullanma oranı daha yüksektir. | Gruplar eşit olmadığı için oran bulunamaz.
+> 20/50 = %40 ve 12/30 = %40’tır. Oranlar eşit olduğundan cinsiyet ile gözlük kullanma arasında ilişki görülmez.
+F Kişi sayıları farklı iki grubu karşılaştırırken yalnızca sıklıklara bakmak yeterlidir.
+> Grupların büyüklüğü farklıysa göreli sıklıklar, yani oranlar karşılaştırılmalıdır.
+# MAT.10.2.2
+? Bir haberde “A kursundan 90, B kursundan 30 kişi sınavı kazandı; A kursu daha başarılı.” deniyor. Bu yorumu değerlendirmek için önce hangi bilgi gerekir?
+= Her kursa giden toplam kişi sayısı | Kursların açıldığı yıllar | Kazananların yaş ortalaması | Kursların bulunduğu ilçeler
+> Başarıyı karşılaştırmak için kazananların oranı gerekir. Bunun için kurslara giden toplam kişi sayısı bilinmelidir.
+? A kursuna giden 300 kişinin 90’ı, B kursuna giden 50 kişinin 30’u sınavı kazanmıştır. Hangi yorum doğrudur?
+= B kursunda kazanma oranı A’nın iki katıdır. | A kursunda kazanma oranı daha yüksektir. | İki kursta kazanma oranı eşittir. | A kursunda kazanma oranı B’nin üç katıdır.
+> A’da oran 90/300 = %30, B’de 30/50 = %60’tır.
+? “Diş hekimlerinin %80’i bu macunu öneriyor.” diyen bir reklamda yalnızca 5 hekime sorulduğu anlaşılıyor. Bu araştırmanın temel sorunu nedir?
+= Örneklemin çok küçük olması | Sonucun yüzdeyle verilmesi | Kategorik veri kullanılması | Hekimlere soru sorulması
+> 5 kişi bütün diş hekimlerini temsil etmez. Bir kişinin cevabı bile sonucu %20 değiştirir.
+T İki kategorik değişken arasında görülen ilişki, hesaba katılmayan üçüncü bir değişkenden kaynaklanabilir.
+> İlişki, neden-sonuç anlamına gelmez. Yaş ya da gelir gibi başka bir değişken ikisini birden etkilemiş olabilir.
+# MAT.10.3.1
+? 360 = 2³ · 3² · 5 sayısının kaç tane pozitif böleni vardır?
+= 24 | 12 | 18 | 6
+> Üsler birer artırılıp çarpılır: (3 + 1) · (2 + 1) · (1 + 1) = 24. 6, üslerin toplamıdır.
+? 2ᵃ · 3² sayısının 15 tane pozitif böleni olduğuna göre a kaçtır?
+= 4 | 3 | 5 | 7
+> (a + 1) · (2 + 1) = 15 olduğundan a + 1 = 5 ve a = 4.
+? 84 sayısının farklı asal bölenlerinin toplamı kaçtır?
+= 12 | 14 | 10 | 9
+> 84 = 2² · 3 · 7. Farklı asal bölenler 2, 3 ve 7’dir, toplamları 12’dir. 2’yi iki kez toplayan 14 bulur.
+F En küçük asal sayı 1’dir.
+> 1’in tek pozitif böleni kendisidir, bu yüzden asal değildir. En küçük asal sayı 2’dir.
+# MAT.10.3.2
+? 48 kalem ve 60 defter, hiç artmadan özdeş paketlere dağıtılacaktır. En çok kaç paket yapılabilir?
+= 12 | 6 | 4 | 24
+> Paket sayısı EBOB(48, 60) = 12’dir. Her pakette 4 kalem ve 5 defter olur.
+? Bir hemşire 8 günde bir, öbürü 12 günde bir nöbet tutuyor. Bugün birlikte nöbet tuttular. En erken kaç gün sonra yine birlikte nöbet tutarlar?
+= 24 | 20 | 48 | 96
+> EKOK(8, 12) = 24 gündür. 96 da ortak kattır ama en küçüğü değildir.
+? İki doğal sayının EBOB’u 6, EKOK’u 72’dir. Sayılardan biri 18 ise öbürü kaçtır?
+= 24 | 12 | 36 | 54
+> İki sayının çarpımı EBOB · EKOK’a eşittir: 6 · 72 / 18 = 24.
+T Aralarında asal iki sayının EKOK’u, bu sayıların çarpımına eşittir.
+> Aralarında asal sayıların EBOB’u 1’dir. EBOB · EKOK = sayıların çarpımı olduğundan EKOK çarpıma eşit olur.
+# MAT.10.3.3
+? Dört basamaklı 52a4 sayısı 3 ile tam bölünüyor. a rakamı kaç farklı değer alabilir?
+= 3 | 4 | 2 | 1
+> Rakamlar toplamı 11 + a, 3’ün katı olmalıdır. a = 1, 4 ve 7 olabilir.
+? Saat şimdi 10.00’dur. 50 saat sonra saat kaçı gösterir?
+= 12.00 | 10.00 | 14.00 | 20.00
+> 50 = 2 · 24 + 2 olduğundan iki tam gün geçer, 2 saat artar: 12.00.
+? 7 ile bölümünden kalan 5 olan bir sayının 3 katının 7 ile bölümünden kalan kaçtır?
+= 1 | 5 | 2 | 3
+> Kalan da 3 ile çarpılır: 5 · 3 = 15. 15’in 7 ile bölümünden kalan 1’dir.
+F 3 ile tam bölünen her sayı 9 ile de tam bölünür.
+> 12 sayısı 3 ile bölünür ama 9 ile bölünmez. Tersi doğrudur: 9 ile bölünen her sayı 3 ile bölünür.
+# MAT.10.4.1
+? A = {1, 2, 3} kümesinden B = {a, b} kümesine tanımlı aşağıdaki bağıntılardan hangisi fonksiyon değildir?
+= {(1, a), (1, b), (2, a), (3, b)} | {(1, a), (2, a), (3, a)} | {(1, a), (2, b), (3, b)} | {(1, b), (2, a), (3, b)}
+> Fonksiyonda tanım kümesindeki her elemanın tek bir görüntüsü olmalıdır. İlk bağıntıda 1’in iki görüntüsü vardır.
+? Bir grafiğe çizilen düşey doğrulardan biri grafiği iki noktada kesiyor. Bu grafik için hangisi söylenebilir?
+= Fonksiyon grafiği değildir. | Artan bir fonksiyonun grafiğidir. | Sabit bir fonksiyonun grafiğidir. | Doğrusal bir fonksiyonun grafiğidir.
+> Düşey doğru grafiği iki noktada kesiyorsa bir x değerinin iki görüntüsü var demektir.
+? f(x) = 1 / (x − 4) fonksiyonunun gerçek sayılardaki en geniş tanım kümesi hangisidir?
+= ℝ − {4} | ℝ − {0} | ℝ − {−4} | ℝ
+> Payda sıfır olamaz: x − 4 ≠ 0, yani x ≠ 4.
+T Bir fonksiyonda farklı iki elemanın görüntüsü aynı olabilir.
+> Fonksiyon olmak için her elemanın tek görüntüsü olması yeter. Örneğin f(x) = x² için f(2) = f(−2) = 4.
+# MAT.10.4.2
+? f(x) = (x − 3)² + 2 fonksiyonunun grafiğinin tepe noktası hangisidir?
+= (3, 2) | (−3, 2) | (3, −2) | (2, 3)
+> y = x² grafiği 3 birim sağa, 2 birim yukarı ötelenmiştir. Tepe noktası (3, 2) olur.
+? y = x² grafiği 4 birim sola ve 1 birim aşağı öteleniyor. Yeni fonksiyon hangisidir?
+= y = (x + 4)² − 1 | y = (x − 4)² − 1 | y = (x + 4)² + 1 | y = (x − 1)² + 4
+> Sola öteleme parantez içinde + ile, aşağı öteleme dışarıda − ile gösterilir.
+? f(x) = −2(x − 1)² + 5 fonksiyonunun alabileceği en büyük değer kaçtır?
+= 5 | 1 | 3 | 7
+> −2(x − 1)² en çok 0 olabilir. Bu yüzden en büyük değer x = 1 için 5’tir.
+F f(x) = a·x² fonksiyonunda a negatifse grafiğin kolları yukarı doğrudur.
+> a negatifse kollar aşağı, a pozitifse yukarı doğrudur.
+# MAT.10.4.3
+? f(x) = √(x + 2) − 1 olduğuna göre f(7) kaçtır?
+= 2 | 3 | 4 | 8
+> f(7) = √9 − 1 = 3 − 1 = 2.
+? y = √x grafiği 3 birim sağa ve 2 birim yukarı öteleniyor. Yeni fonksiyon hangisidir?
+= y = √(x − 3) + 2 | y = √(x + 3) + 2 | y = √(x − 2) + 3 | y = √(x − 3) − 2
+> Sağa öteleme kök içinde −3, yukarı öteleme kök dışında +2 ile gösterilir.
+? f(x) = √(x − 1) + 4 fonksiyonunun alabileceği en küçük değer kaçtır?
+= 4 | 1 | 5 | 0
+> √(x − 1) en az 0 olabilir. Bu yüzden en küçük değer x = 1 için 4’tür.
+T f(x) = √x fonksiyonunda x arttıkça f(x) de artar.
+> Karekök fonksiyonu x ≥ 0 için artandır: f(4) = 2, f(9) = 3.

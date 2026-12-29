@@ -331,6 +331,486 @@
     "Elektromanyetik dalgalar"
    ],
    "explanation": "P dalgaları boyuna dalgalardır, en hızlı deprem dalgalarıdır ve her ortamda yayılabilir. S dalgaları eninedir ve sıvılarda yayılamaz."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.1",
+   "prompt": "72 km/h sabit hızla giden bir otomobil 10 saniyede kaç metre yol alır?",
+   "options": [
+    "200",
+    "720",
+    "72",
+    "100"
+   ],
+   "explanation": "72 km/h = 20 m/s’dir. Yol = 20 · 10 = 200 m. Birimi çevirmeden çarpan 720 bulur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.1",
+   "prompt": "Aralarında 100 m olan iki koşucu 4 m/s ve 6 m/s sabit hızlarla birbirine doğru koşuyor. Kaç saniye sonra karşılaşırlar?",
+   "options": [
+    "10",
+    "20",
+    "25",
+    "50"
+   ],
+   "explanation": "Birbirine her saniye 4 + 6 = 10 m yaklaşırlar: 100 / 10 = 10 s."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.1",
+   "prompt": "Bir öğrenci düz bir yolda önce 40 m doğuya, sonra 30 m batıya yürüyor. Öğrencinin yer değiştirmesi nedir?",
+   "options": [
+    "10 m, doğuya",
+    "70 m, doğuya",
+    "10 m, batıya",
+    "70 m, batıya"
+   ],
+   "explanation": "Yer değiştirme, ilk ve son konum arasındaki farktır: 40 − 30 = 10 m doğuya. 70 m, alınan yoldur."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.1",
+   "type": "tf",
+   "prompt": "Düz bir yolda sabit hızla giden bir aracın ivmesi sıfırdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İvme, hızın birim zamandaki değişimidir. Hız değişmiyorsa ivme sıfırdır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.2",
+   "prompt": "4 m/s hızla giden bir bisikletli 3 m/s² sabit ivmeyle hızlanıyor. 5 saniye sonra hızı kaç m/s olur?",
+   "options": [
+    "19",
+    "15",
+    "12",
+    "23"
+   ],
+   "explanation": "v = v₀ + a·t = 4 + 3 · 5 = 19 m/s. 15, yalnızca hızdaki artıştır."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.2",
+   "prompt": "20 m/s hızla giden bir araç frene basıp 5 saniyede düzgün yavaşlayarak duruyor. İvmesinin büyüklüğü kaç m/s²’dir?",
+   "options": [
+    "4",
+    "5",
+    "25",
+    "100"
+   ],
+   "explanation": "a = hız değişimi / süre = 20 / 5 = 4 m/s². İvmenin yönü harekete terstir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.2",
+   "prompt": "Bir cismin hızı birer saniye arayla 2, 5, 8 ve 11 m/s ölçülüyor. Cismin ivmesi kaç m/s²’dir?",
+   "options": [
+    "3",
+    "2",
+    "9",
+    "11"
+   ],
+   "explanation": "Hız her saniye 3 m/s artıyor. İvme 3 m/s²’dir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.2",
+   "type": "tf",
+   "prompt": "Bir cismin ivmesi sıfırsa cisim kesinlikle duruyordur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İvmesi sıfır olan cisim durabilir ya da sabit hızla hareket edebilir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "prompt": "Hız-zaman grafiğinin eğimi hangi büyüklüğü verir?",
+   "options": [
+    "İvmeyi",
+    "Konumu",
+    "Yer değiştirmeyi",
+    "Ortalama hızı"
+   ],
+   "explanation": "Eğim = hız değişimi / zaman değişimi = ivme. Yer değiştirmeyi grafiğin altındaki alan verir."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "prompt": "Bir araç 4 s boyunca 6 m/s sabit hızla gidiyor, sonra 2 s’de düzgün yavaşlayıp duruyor. Toplam kaç metre yol alır?",
+   "options": [
+    "30",
+    "24",
+    "36",
+    "27"
+   ],
+   "explanation": "Hız-zaman grafiğinin alanı: 6 · 4 = 24 m ve 6 · 2 / 2 = 6 m, toplam 30 m."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "prompt": "İvme-zaman grafiğinin altındaki alan neyi verir?",
+   "options": [
+    "Hız değişimini",
+    "Yer değiştirmeyi",
+    "İlk konumu",
+    "Alınan yolu"
+   ],
+   "explanation": "Alan = ivme · zaman = hız değişimi."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "type": "tf",
+   "prompt": "Konum-zaman grafiği zaman eksenine paralelse cisim sabit hızla hareket ediyordur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Konum değişmiyorsa cisim duruyordur. Sabit hızda konum-zaman grafiği eğik bir doğru olur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.1",
+   "prompt": "Bir cisme ilk 4 m boyunca 20 N, sonraki 2 m boyunca 10 N kuvvet, hareket yönünde uygulanıyor. Yapılan toplam iş kaç J’dür?",
+   "options": [
+    "100",
+    "180",
+    "120",
+    "80"
+   ],
+   "explanation": "Kuvvet-yer değiştirme grafiğinin alanı: 20 · 4 + 10 · 2 = 100 J."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.1",
+   "prompt": "Bir cisme hareket yönünde uygulanan kuvvet, 5 m boyunca 0’dan 12 N’a düzgün artıyor. Yapılan iş kaç J’dür?",
+   "options": [
+    "30",
+    "60",
+    "17",
+    "12"
+   ],
+   "explanation": "Grafiğin altındaki alan bir üçgendir: 5 · 12 / 2 = 30 J."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.1",
+   "prompt": "Kuvvet-yer değiştirme grafiğinin altındaki alan neyi verir?",
+   "options": [
+    "Yapılan işi",
+    "Gücü",
+    "İvmeyi",
+    "Sürati"
+   ],
+   "explanation": "İş = kuvvet · yer değiştirme olduğundan alan, yapılan işe eşittir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.1",
+   "type": "tf",
+   "prompt": "Cismin hareket doğrultusuna dik uygulanan bir kuvvet fiziksel anlamda iş yapmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İş için kuvvetin hareket doğrultusunda bileşeni olmalıdır. Çantayı yatay taşırken yukarı doğru kuvvet iş yapmaz."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.2",
+   "prompt": "600 J’lük işi 20 saniyede yapan bir motorun gücü kaç W’tır?",
+   "options": [
+    "30",
+    "300",
+    "120",
+    "12 000"
+   ],
+   "explanation": "Güç = iş / zaman = 600 / 20 = 30 W."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.2",
+   "prompt": "2 kg kütleli bir top 3 m/s hızla yuvarlanıyor. Öteleme kinetik enerjisi kaç J’dür?",
+   "options": [
+    "9",
+    "6",
+    "18",
+    "3"
+   ],
+   "explanation": "Ek = ½ · m · v² = ½ · 2 · 9 = 9 J."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.2",
+   "prompt": "Elektrik faturasında görülen kilowatt-saat (kWh) hangi büyüklüğün birimidir?",
+   "options": [
+    "Enerji",
+    "Güç",
+    "Kuvvet",
+    "Elektrik akımı"
+   ],
+   "explanation": "Enerji = güç · zaman. kW güç birimi, saat zaman birimidir; çarpımları enerji birimi olur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.2",
+   "type": "tf",
+   "prompt": "Bir cisim üzerinde yapılan net iş, cismin kinetik enerjisindeki değişime eşittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Buna iş-kinetik enerji teoremi denir. Net iş pozitifse cisim hızlanır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.3",
+   "prompt": "Gerilmiş bir okun yayında depolanan enerji hangisidir?",
+   "options": [
+    "Potansiyel enerji",
+    "Kinetik enerji",
+    "Kimyasal enerji",
+    "Isı enerjisi"
+   ],
+   "explanation": "Bu, esneklik potansiyel enerjisidir. Şekli değiştirilen esnek cisimler enerji depolar. Ok fırlayınca bu enerji kinetik enerjiye dönüşür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.3",
+   "prompt": "Pille çalışan bir el fenerinde enerji hangi sırayla dönüşür?",
+   "options": [
+    "Kimyasal → elektrik → ışık",
+    "Elektrik → kimyasal → ışık",
+    "Işık → elektrik → kimyasal",
+    "Kimyasal → ışık → elektrik"
+   ],
+   "explanation": "Pildeki kimyasal enerji elektrik enerjisine, o da lambada ışık ve ısı enerjisine dönüşür."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.3",
+   "prompt": "Uranyum çekirdeklerinin bölünmesiyle açığa çıkan enerji hangisidir?",
+   "options": [
+    "Nükleer enerji",
+    "Kimyasal enerji",
+    "Mekanik enerji",
+    "Jeotermal enerji"
+   ],
+   "explanation": "Atom çekirdeğinin bölünmesi (fisyon) ya da birleşmesi (füzyon) nükleer enerji açığa çıkarır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.3",
+   "type": "tf",
+   "prompt": "Enerji bir biçimden başka bir biçime dönüşürken toplam enerji azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Toplam enerji korunur. Bir kısmı ısı gibi yararlanamadığımız biçimlere dönüşebilir ama yok olmaz."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "prompt": "2 kg kütleli bir saksı yerden 10 m yüksekteki balkonda duruyor. Yere göre çekim potansiyel enerjisi kaç J’dür? (g = 10 m/s²)",
+   "options": [
+    "200",
+    "20",
+    "100",
+    "2000"
+   ],
+   "explanation": "Ep = m · g · h = 2 · 10 · 10 = 200 J."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "prompt": "Sürtünmesiz ortamda salınan bir sarkaç en alt noktadan geçerken hangisi doğrudur?",
+   "options": [
+    "Kinetik enerjisi en büyüktür.",
+    "Potansiyel enerjisi en büyüktür.",
+    "Kinetik enerjisi sıfırdır.",
+    "Mekanik enerjisi sıfırdır."
+   ],
+   "explanation": "En alt noktada yükseklik en az, sürat en fazladır. Mekanik enerji her noktada aynıdır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "prompt": "Mekanik enerjisi 50 J olan bir kızak kayarken sürtünme nedeniyle 8 J ısı açığa çıkıyor. Kızağın son mekanik enerjisi kaç J’dür?",
+   "options": [
+    "42",
+    "58",
+    "50",
+    "8"
+   ],
+   "explanation": "Isıya dönüşen kısım mekanik enerjiden azalır: 50 − 8 = 42 J."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "type": "tf",
+   "prompt": "Sürtünmeli bir yüzeyde kayan cismin mekanik enerjisi korunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sürtünme, mekanik enerjinin bir kısmını ısıya dönüştürür. Mekanik enerji sürtünme yoksa korunur."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.5",
+   "prompt": "Aşağıdakilerden hangisi yenilenemeyen bir enerji kaynağıdır?",
+   "options": [
+    "Doğal gaz",
+    "Jeotermal",
+    "Biyokütle",
+    "Dalga"
+   ],
+   "explanation": "Doğal gaz bir fosil yakıttır. Öbür kaynaklar doğal süreçlerle kısa sürede yenilenir."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.5",
+   "prompt": "Jeotermal enerjinin kaynağı nedir?",
+   "options": [
+    "Yer’in iç ısısı",
+    "Güneş ışınları",
+    "Rüzgârın hareketi",
+    "Akarsuların akışı"
+   ],
+   "explanation": "Yer’in derinliklerindeki ısı, sıcak su ve buhar olarak yüzeye çıkar ya da çıkarılır."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.5",
+   "prompt": "Petrol ve kömürün yenilenemeyen kaynak sayılmasının temel nedeni nedir?",
+   "options": [
+    "Oluşumlarının milyonlarca yıl sürmesi",
+    "Yandıklarında az enerji vermeleri",
+    "Yalnızca denizlerde bulunmaları",
+    "Elektrik üretiminde kullanılmamaları"
+   ],
+   "explanation": "Tüketim hızı, oluşma hızından çok daha fazladır. Bu yüzden insan ömrü ölçeğinde yenilenemezler."
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.5",
+   "type": "tf",
+   "prompt": "Barajlı hidroelektrik santrallerde yüksekte biriken suyun potansiyel enerjisinden yararlanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Su aşağı akarken potansiyel enerjisi kinetik enerjiye, türbin ve jeneratörle de elektrik enerjisine dönüşür."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.1",
+   "prompt": "Elektrik devresi su tesisatına benzetilirse, borunun daralıp suyun akışını zorlaştıran kısmı neye karşılık gelir?",
+   "options": [
+    "Dirence",
+    "Potansiyel farka",
+    "Elektrik akımına",
+    "Elektrik yüküne"
+   ],
+   "explanation": "Direnç, elektrik yüklerinin akışına karşı gösterilen zorluktur."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.1",
+   "prompt": "Uçları arasında 12 V potansiyel fark bulunan 4 Ω’luk bir dirençten kaç amper akım geçer?",
+   "options": [
+    "3",
+    "48",
+    "8",
+    "16"
+   ],
+   "explanation": "Ohm yasası: I = V / R = 12 / 4 = 3 A."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.1",
+   "prompt": "Su tesisatı benzetmesinde, borunun bir kesitinden birim zamanda geçen su miktarı elektrik devresinde neye karşılık gelir?",
+   "options": [
+    "Elektrik akımına",
+    "Dirence",
+    "Potansiyel farka",
+    "Pile"
+   ],
+   "explanation": "Elektrik akımı, iletkenin kesitinden birim zamanda geçen yük miktarıdır."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.1",
+   "type": "tf",
+   "prompt": "Direnci sabit bir iletkenin uçları arasındaki potansiyel fark 2 katına çıkarılırsa akım yarıya iner.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "I = V / R olduğundan akım da 2 katına çıkar."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.2",
+   "prompt": "0,5 A akım geçen bir telin kesitinden 1 dakikada kaç coulomb yük geçer?",
+   "options": [
+    "30",
+    "0,5",
+    "60",
+    "120"
+   ],
+   "explanation": "q = I · t = 0,5 · 60 = 30 C. Süre saniyeye çevrilmelidir."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.2",
+   "prompt": "Bakır bir telde elektrik akımını oluşturan hareketli yükler hangileridir?",
+   "options": [
+    "Serbest elektronlar",
+    "Protonlar",
+    "Nötronlar",
+    "Bakır çekirdekleri"
+   ],
+   "explanation": "Metallerde çekirdekler yerlerinde titreşir, akımı serbest elektronlar taşır."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.2",
+   "prompt": "Tuzlu suda elektrik akımını hangi tanecikler taşır?",
+   "options": [
+    "Pozitif ve negatif iyonlar",
+    "Yalnızca serbest elektronlar",
+    "Yalnızca protonlar",
+    "Su molekülleri"
+   ],
+   "explanation": "Tuz suda Na⁺ ve Cl⁻ iyonlarına ayrılır. Akımı bu iyonların hareketi oluşturur."
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.2",
+   "type": "tf",
+   "prompt": "Elektrik akımının yönü, metal telde elektronların hareket yönünün tersi kabul edilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Akım yönü, pozitif yüklerin hareket edeceği yön olarak tanımlanır: üretecin + kutbundan − kutbuna."
   }
  ]
 }

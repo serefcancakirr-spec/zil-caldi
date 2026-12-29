@@ -417,6 +417,630 @@
     "Plastik ürünler hiçbir koşulda mikroplastik oluşturmaz."
    ],
    "explanation": "Mikroplastikler doğada çok uzun süre kalır, sudan ve besinlerden canlıların vücuduna geçebilir. Daha küçük olanlarına nanoplastik denir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "prompt": "Aşağıdaki olaylardan hangisi ekzotermiktir?",
+   "options": [
+    "Doğal gazın yanması",
+    "Buzun erimesi",
+    "Suyun elektrolizi",
+    "Suyun buharlaşması"
+   ],
+   "explanation": "Yanma çevreye ısı verir. Erime, buharlaşma ve elektroliz ise enerji alarak gerçekleşir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "prompt": "Kalorimetre kabında bir madde suda çözününce suyun sıcaklığı 20 °C’tan 28 °C’a çıkıyor. Bu çözünme için hangisi doğrudur?",
+   "options": [
+    "Ekzotermiktir, çevreye ısı verir.",
+    "Endotermiktir, çevreden ısı alır.",
+    "Isı alışverişi yoktur.",
+    "Kütle enerjiye dönüşmüştür."
+   ],
+   "explanation": "Suyun ısınması, çözünme sırasında çevreye ısı verildiğini gösterir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "prompt": "Endotermik bir tepkimede entalpi değişiminin (ΔH) işareti nasıldır?",
+   "options": [
+    "Pozitif",
+    "Negatif",
+    "Sıfır",
+    "Sıcaklığa göre her an değişir"
+   ],
+   "explanation": "Sistem ısı aldığı için ürünlerin entalpisi girenlerden büyüktür: ΔH > 0."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "type": "tf",
+   "prompt": "Suyun donması endotermik bir olaydır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Su donarken çevreye ısı verir, yani olay ekzotermiktir. Erime ise endotermiktir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.2",
+   "prompt": "1 g hidrojen yaklaşık 142 kJ, 1 g metan yaklaşık 55 kJ ısı veriyor. Bu verilerle hangi hipotez desteklenir?",
+   "options": [
+    "Eşit kütlede hidrojen metandan daha çok enerji verir.",
+    "Eşit hacimde metan hidrojenden daha az enerji verir.",
+    "Hidrojenin depolanması metandan daha kolaydır.",
+    "Metan hiçbir zaman yakıt olarak kullanılmaz."
+   ],
+   "explanation": "Veriler 1 gram için verilmiştir. Hacim ya da depolama hakkında bilgi içermez."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.2",
+   "prompt": "Hidrojenin temiz bir yakıt sayılmasının nedeni nedir?",
+   "options": [
+    "Yanınca temel ürün olarak su oluşturması",
+    "Doğada element hâlinde bol bulunması",
+    "Yanarken ısı vermemesi",
+    "Taşınmasının tehlikesiz olması"
+   ],
+   "explanation": "2H₂ + O₂ → 2H₂O. Kullanım sırasında karbondioksit oluşmaz. Üretim yöntemi ise ayrıca değerlendirilmelidir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.2",
+   "prompt": "“Yağ, eşit kütledeki şekerden daha fazla ısı verir.” hipotezini sınayan deneyde hangisi sabit tutulmalıdır?",
+   "options": [
+    "Yakılan besinlerin kütlesi",
+    "Besinin türü",
+    "Suyun sıcaklık artışı",
+    "Ölçülen ısı miktarı"
+   ],
+   "explanation": "Besin türü bağımsız, ısı ise bağımlı değişkendir. Adil karşılaştırma için kütleler eşit olmalıdır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.2",
+   "type": "tf",
+   "prompt": "Bir yakıtın birim kütlesinin yanmasıyla verdiği enerji, o yakıtın enerji kaynağı olma potansiyelini değerlendirmede kullanılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bunun yanında maliyet, depolama ve çevreye etkisi gibi ölçütler de göz önünde bulundurulur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.3",
+   "prompt": "Bir tepkimede kırılan bağların toplam enerjisi 900 kJ, oluşan bağların toplam enerjisi 1100 kJ’dür. ΔH kaç kJ’dür?",
+   "options": [
+    "−200",
+    "+200",
+    "+2000",
+    "−2000"
+   ],
+   "explanation": "ΔH = kırılan bağlar − oluşan bağlar = 900 − 1100 = −200 kJ. Tepkime ekzotermiktir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.3",
+   "prompt": "H₂ + F₂ → 2HF tepkimesinde bağ enerjileri H–H 436, F–F 158, H–F 568 kJ/mol’dür. ΔH kaç kJ’dür?",
+   "options": [
+    "−542",
+    "+542",
+    "+26",
+    "−1162"
+   ],
+   "explanation": "Kırılan: 436 + 158 = 594. Oluşan: 2 · 568 = 1136. ΔH = 594 − 1136 = −542 kJ."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.3",
+   "prompt": "Aynı iki atom arasındaki bağlardan hangisini koparmak için genellikle en çok enerji gerekir?",
+   "options": [
+    "Üçlü bağ",
+    "İkili bağ",
+    "Tekli bağ",
+    "Hepsi için eşit enerji gerekir"
+   ],
+   "explanation": "Bağ sayısı arttıkça bağ kısalır ve kuvvetlenir, bağ enerjisi artar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.3",
+   "type": "tf",
+   "prompt": "Kimyasal bağlar kırılırken enerji açığa çıkar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bağ kırmak için enerji gerekir. Enerji, yeni bağlar oluşurken açığa çıkar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.4",
+   "prompt": "Standart koşullarda O₂(g) elementinin standart oluşum entalpisi kaç kJ/mol kabul edilir?",
+   "options": [
+    "0",
+    "1",
+    "−286",
+    "100"
+   ],
+   "explanation": "Elementlerin standart koşullardaki en kararlı hâllerinin oluşum entalpisi sıfır kabul edilir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.4",
+   "prompt": "CaCO₃ → CaO + CO₂ tepkimesinde standart oluşum entalpileri sırasıyla −1207, −635 ve −394 kJ/mol’dür. ΔH° kaç kJ’dür?",
+   "options": [
+    "+178",
+    "−178",
+    "−2236",
+    "+1029"
+   ],
+   "explanation": "ΔH° = (−635 − 394) − (−1207) = −1029 + 1207 = +178 kJ. Tepkime endotermiktir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.4",
+   "prompt": "Standart tepkime entalpisi oluşum entalpilerinden nasıl hesaplanır?",
+   "options": [
+    "Ürünlerin toplamından girenlerin toplamı çıkarılır.",
+    "Girenlerin toplamından ürünlerin toplamı çıkarılır.",
+    "Ürünler ve girenlerin toplamı alınır.",
+    "Ürünlerin toplamı girenlere bölünür."
+   ],
+   "explanation": "Her maddenin oluşum entalpisi önce denklemdeki katsayısıyla çarpılır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.4",
+   "type": "tf",
+   "prompt": "Bir tepkime ters çevrilirse entalpi değişiminin yalnızca işareti değişir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Oluşurken 286 kJ ısı veren 1 mol suyu elementlerine ayırmak için 286 kJ enerji gerekir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.5",
+   "prompt": "Taneciklerin çarpışmasının ürün oluşturması için hangi iki koşul gerekir?",
+   "options": [
+    "Uygun yön ve yeterli enerji",
+    "Düşük sıcaklık ve büyük kütle",
+    "Eşit kütle ve eşit hacim",
+    "Aynı renk ve aynı fiziksel hâl"
+   ],
+   "explanation": "Bu koşulları sağlayan çarpışmaya etkin çarpışma denir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.5",
+   "prompt": "Tepkime sırasında oluşan, enerjisi en yüksek ve kararsız geçiş yapısına ne ad verilir?",
+   "options": [
+    "Aktifleşmiş kompleks",
+    "Katalizör",
+    "Çökelek",
+    "Ara ürün"
+   ],
+   "explanation": "Girenler ürünlere dönüşürken bu yüksek enerjili geçiş durumundan geçer. Ara ürün ise tek başına var olabilen bir maddedir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.5",
+   "prompt": "Oda sıcaklığında hidrojen ve oksijen karışımı uzun süre değişmeden kalabilir, bir kıvılcımla patlayarak suya dönüşür. Kıvılcım ne sağlar?",
+   "options": [
+    "Gerekli aktivasyon enerjisini",
+    "Eksik olan oksijeni",
+    "Tepkimenin ürününü",
+    "Taneciklerin kütlesini"
+   ],
+   "explanation": "Tepkime ekzotermik olsa bile başlaması için aktivasyon enerjisi gerekir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.5",
+   "type": "tf",
+   "prompt": "Aktivasyon enerjisi büyük olan bir tepkime, aynı koşullarda küçük olandan daha hızlı gerçekleşir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Aktivasyon enerjisi büyüdükçe bu engeli aşabilen tanecik sayısı azalır ve tepkime yavaşlar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "prompt": "N₂ + 3H₂ → 2NH₃ tepkimesinde N₂’nin harcanma hızı 0,2 M/s ise H₂’nin harcanma hızı kaç M/s’dir?",
+   "options": [
+    "0,6",
+    "0,2",
+    "0,4",
+    "0,1"
+   ],
+   "explanation": "1 mol N₂ harcanırken 3 mol H₂ harcanır: 0,2 · 3 = 0,6 M/s."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "prompt": "Bir ürünün derişimi 20 saniyede 0’dan 0,8 M’a çıkıyor. Ürünün ortalama oluşma hızı kaç M/s’dir?",
+   "options": [
+    "0,04",
+    "16",
+    "0,4",
+    "25"
+   ],
+   "explanation": "Hız = derişim değişimi / süre = 0,8 / 20 = 0,04 M/s."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "prompt": "2A → B tepkimesinde B’nin oluşma hızı 0,1 M/s ise A’nın harcanma hızı kaç M/s’dir?",
+   "options": [
+    "0,2",
+    "0,1",
+    "0,05",
+    "0,4"
+   ],
+   "explanation": "1 mol B oluşurken 2 mol A harcanır: 0,1 · 2 = 0,2 M/s."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "type": "tf",
+   "prompt": "Derişim-zaman grafiğinde ürünün derişimi zamanla artar, tepkenin derişimi azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Tepkenler harcanıp ürünlere dönüşür. Eğrinin dikliği tepkimenin hızını gösterir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Yiyeceklerin buzdolabında daha geç bozulmasının nedeni nedir?",
+   "options": [
+    "Düşük sıcaklığın bozunma tepkimelerini yavaşlatması",
+    "Soğuğun aktivasyon enerjisini sıfırlaması",
+    "Buzdolabında oksijen bulunmaması",
+    "Soğuğun yiyeceğin kütlesini artırması"
+   ],
+   "explanation": "Sıcaklık azalınca aktivasyon enerjisini aşan tanecik sayısı azalır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Mg metalinin 1 M ve 3 M HCl çözeltilerindeki tepkimeleri karşılaştırılıyor. Hangisi beklenir?",
+   "options": [
+    "3 M HCl’de gaz çıkışı daha hızlıdır.",
+    "1 M HCl’de gaz çıkışı daha hızlıdır.",
+    "İkisinde de gaz çıkışı olmaz.",
+    "Hız yalnızca kabın biçimine bağlıdır."
+   ],
+   "explanation": "Derişim arttıkça birim hacimdeki tanecik sayısı ve etkin çarpışma sayısı artar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Katalizör bir tepkimede hangisini değiştirir?",
+   "options": [
+    "Aktivasyon enerjisini",
+    "Tepkimenin ΔH değerini",
+    "Oluşan ürünün türünü",
+    "Girenlerin toplam enerjisini"
+   ],
+   "explanation": "Katalizör, aktivasyon enerjisi daha düşük başka bir yol sağlar. Tepkime sonunda harcanmamış olarak kalır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "type": "tf",
+   "prompt": "Bir tepkimede katalizör kullanılırsa daha fazla ürün elde edilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Katalizör yalnızca tepkimeyi hızlandırır. Ürün miktarını girenlerin miktarı belirler."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.8",
+   "prompt": "Hız denklemi r = k·[A]·[B]² olan bir tepkimenin toplam derecesi kaçtır?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "4"
+   ],
+   "explanation": "Toplam derece, derişimlerin üslerinin toplamıdır: 1 + 2 = 3."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.8",
+   "prompt": "Hız denklemi r = k·[A]² olan tepkimede A’nın derişimi 3 katına çıkarılırsa hız kaç katına çıkar?",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "27"
+   ],
+   "explanation": "3² = 9 katına çıkar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.8",
+   "prompt": "Deneyde [A] sabitken [B] 2 katına çıkarılıyor ve hız değişmiyor. Tepkimenin B’ye göre derecesi kaçtır?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "explanation": "Hız B’nin derişimine bağlı değildir, yani [B]’nin üssü 0’dır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.8",
+   "type": "tf",
+   "prompt": "Hız sabiti k, sıcaklık değiştiğinde değişmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "k sıcaklığa bağlıdır; sıcaklık artınca büyür. Derişim değişikliğinden ise etkilenmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.1",
+   "prompt": "Tersinir tepkimeler denklemde hangi işaretle gösterilir?",
+   "options": [
+    "⇌",
+    "→",
+    "=",
+    "+"
+   ],
+   "explanation": "Çift yönlü ok, tepkimenin hem ileri hem geri yönde gerçekleştiğini anlatır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.1",
+   "prompt": "Mavi renkli CuSO₄·5H₂O ısıtılınca beyazlaşıyor, beyaz katıya su damlatılınca yeniden mavi oluyor. Bu gözlem neyi gösterir?",
+   "options": [
+    "Olayın tersinir olduğunu",
+    "Maddenin yok olduğunu",
+    "Olayın bir yanma tepkimesi olduğunu",
+    "Bakırın başka elemente dönüştüğünü"
+   ],
+   "explanation": "Kristal suyu uzaklaştırılıp geri verilebiliyor, yani değişim iki yönde de gerçekleşiyor."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.1",
+   "prompt": "Aşağıdaki değişimlerden hangisi günlük koşullarda tersinmez kabul edilir?",
+   "options": [
+    "Kâğıdın yanması",
+    "Buzun erimesi",
+    "Suyun buharlaşması",
+    "İyot katısının süblimleşmesi"
+   ],
+   "explanation": "Kül ve gazlardan yeniden kâğıt elde edilemez. Hâl değişimleri ise tersinirdir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.1",
+   "type": "tf",
+   "prompt": "Tersinir bir tepkimede ürünler birbiriyle tepkimeye girerek yeniden girenleri oluşturabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden kapalı kapta girenler tamamen tükenmez, ürünlerle birlikte bulunur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.2",
+   "prompt": "Kimyasal dengede ileri ve geri tepkimelerin hızları için hangisi doğrudur?",
+   "options": [
+    "Birbirine eşittir.",
+    "İkisi de sıfırdır.",
+    "İleri tepkime daha hızlıdır.",
+    "Geri tepkime daha hızlıdır."
+   ],
+   "explanation": "Denge dinamiktir: iki tepkime de eşit hızla sürer, bu yüzden derişimler sabit kalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.2",
+   "prompt": "Kapalı kaptaki bir tepkimede gazın rengi önce koyulaşıyor, sonra hiç değişmiyor. Sabit sıcaklıkta bu neyi düşündürür?",
+   "options": [
+    "Sistemin dengeye ulaştığını",
+    "Taneciklerin hareketinin bittiğini",
+    "Kaptaki maddelerin tükendiğini",
+    "Gazın sıvıya dönüştüğünü"
+   ],
+   "explanation": "Gözlenebilir özelliklerin sabit kalması dengeye ulaşıldığını gösterir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.2",
+   "prompt": "Doymuş tuzlu suyun dibinde katı tuz bulunuyor. Dengede hangi olaylar eşit hızda gerçekleşir?",
+   "options": [
+    "Çözünme ve çökelme",
+    "Buharlaşma ve donma",
+    "Erime ve süblimleşme",
+    "Yanma ve ayrışma"
+   ],
+   "explanation": "Birim zamanda çözünen tuz kadar tuz çökelir. Katı miktarı değişmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.2",
+   "type": "tf",
+   "prompt": "Kimyasal dengede girenlerin ve ürünlerin derişimleri birbirine eşit olmak zorundadır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Eşit olan derişimler değil, ileri ve geri tepkime hızlarıdır. Derişimler yalnızca sabit kalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "prompt": "H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesinde dengede [H₂] = 1 M, [I₂] = 2 M, [HI] = 4 M’dir. Kc kaçtır?",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "0,125"
+   ],
+   "explanation": "Kc = [HI]² / ([H₂]·[I₂]) = 16 / 2 = 8."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "prompt": "Bir tepkimenin denge sabiti Kc = 5 ise aynı sıcaklıkta ters tepkimenin denge sabiti kaçtır?",
+   "options": [
+    "0,2",
+    "5",
+    "−5",
+    "25"
+   ],
+   "explanation": "Tepkime ters çevrilince denge sabiti 1/Kc olur: 1/5 = 0,2."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "prompt": "Denge sabitinin çok büyük olması (örneğin Kc = 10¹⁰) neyi gösterir?",
+   "options": [
+    "Dengede ürünlerin çok daha fazla olduğunu",
+    "Tepkimenin çok hızlı olduğunu",
+    "Girenlerin çok daha fazla olduğunu",
+    "Tepkimenin hiç gerçekleşmediğini"
+   ],
+   "explanation": "Kc, dengedeki ürün ve giren derişimlerini karşılaştırır. Tepkimenin hızı hakkında bilgi vermez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "type": "tf",
+   "prompt": "Saf katı ve saf sıvılar denge sabiti ifadesine yazılmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu maddelerin derişimi sabit kabul edilir. İfadeye gazlar ve suda çözünenler yazılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.4",
+   "prompt": "Qc > Kc ise tepkime dengeye ulaşmak için hangi yönde ilerler?",
+   "options": [
+    "Girenler yönünde",
+    "Ürünler yönünde",
+    "İki yönde de ilerlemez",
+    "Yalnızca sıcaklık artarsa ilerler"
+   ],
+   "explanation": "Ürün oranı dengedekinden fazladır. Geri tepkime baskın olur ve oran azalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.4",
+   "prompt": "A(g) ⇌ B(g) tepkimesinde Kc = 3’tür. Bir anda [A] = 0,5 M ve [B] = 1,5 M ölçülüyor. Bu an için hangisi doğrudur?",
+   "options": [
+    "Sistem dengededir.",
+    "Tepkime ürünler yönüne ilerler.",
+    "Tepkime girenler yönüne ilerler.",
+    "Dengeyi anlamak için ΔH gerekir."
+   ],
+   "explanation": "Qc = 1,5 / 0,5 = 3’tür ve Kc’ye eşittir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.4",
+   "prompt": "Tepkime oranı Qc ile denge sabiti Kc arasındaki temel fark nedir?",
+   "options": [
+    "Qc herhangi bir andaki, Kc dengedeki derişimlerle bulunur.",
+    "Qc yalnızca katılarla, Kc yalnızca gazlarla bulunur.",
+    "Qc hızı, Kc enerjiyi gösterir.",
+    "Qc yalnızca ürünleri, Kc yalnızca girenleri içerir."
+   ],
+   "explanation": "İkisinin matematiksel ifadesi aynıdır. Karşılaştırınca tepkimenin yönü anlaşılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.4",
+   "type": "tf",
+   "prompt": "Qc < Kc ise sistem dengededir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Denge için Qc = Kc olmalıdır. Qc < Kc ise tepkime ürünler yönüne ilerler."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.5",
+   "prompt": "Ekzotermik bir tepkime dengedeyken sıcaklık artırılırsa denge hangi yöne kayar?",
+   "options": [
+    "Girenler yönüne",
+    "Ürünler yönüne",
+    "Kaymaz",
+    "Önce ürünlere, sonra girenlere"
+   ],
+   "explanation": "Isı, ekzotermik tepkimede ürün gibi düşünülebilir. Le Châtelier ilkesine göre sistem fazla ısıyı harcayan yöne kayar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.5",
+   "prompt": "H₂(g) + I₂(g) ⇌ 2HI(g) dengesinde kabın hacmi küçültülürse denge için ne söylenir?",
+   "options": [
+    "Kaymaz, çünkü gaz mol sayıları eşittir.",
+    "Ürünler yönüne kayar.",
+    "Girenler yönüne kayar.",
+    "Denge sabiti büyür."
+   ],
+   "explanation": "Girenlerde 2 mol, ürünlerde 2 mol gaz vardır. Basınç değişimi dengeyi bir yöne kaydırmaz."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.5",
+   "prompt": "N₂ + 3H₂ ⇌ 2NH₃ dengesindeki sistemden NH₃ uzaklaştırılırsa ne olur?",
+   "options": [
+    "Denge ürünler yönüne kayar.",
+    "Denge girenler yönüne kayar.",
+    "Denge sabiti küçülür.",
+    "Tepkime tamamen durur."
+   ],
+   "explanation": "Sistem, azalan ürünü yerine koyacak yönde ilerler."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.5",
+   "type": "tf",
+   "prompt": "Dengedeki bir tepkimeye katalizör eklenmesi, dengedeki madde miktarlarını değiştirmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Katalizör ileri ve geri tepkimeyi aynı oranda hızlandırır. Yalnızca dengeye daha çabuk ulaşılmasını sağlar."
   }
  ]
 }

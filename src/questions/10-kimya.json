@@ -317,6 +317,582 @@
     "Azot ve argon gazları"
    ],
    "explanation": "CFC’ler üst atmosfere ulaşınca açığa çıkan klor atomları ozon moleküllerini parçalar. Montreal Protokolü ile bu maddelerin kullanımı aşamalı olarak durdurulmuştur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.1",
+   "prompt": "Aşağıdakilerden hangisi kimyasal bir değişimdir?",
+   "options": [
+    "Demir çivinin paslanması",
+    "Buzun erimesi",
+    "Şekerin çayda çözünmesi",
+    "Camın kırılması"
+   ],
+   "explanation": "Paslanmada demir, oksijen ve nemle tepkimeye girip yeni bir madde oluşturur. Öbürlerinde maddenin kimliği değişmez."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.1",
+   "prompt": "İki berrak çözelti karıştırılınca sarı renkli bir katı oluşup dibe iniyor. Bu, kimyasal değişimin hangi göstergesidir?",
+   "options": [
+    "Çökelek oluşumu",
+    "Gaz çıkışı",
+    "Işık yayılması",
+    "Buharlaşma"
+   ],
+   "explanation": "Çözeltilerin tepkimesiyle oluşan, suda çözünmeyen katıya çökelek denir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.1",
+   "prompt": "Su kaynarken kabarcıklar çıkmasına rağmen bu olay fiziksel bir değişimdir. Bunun nedeni nedir?",
+   "options": [
+    "Taneciklerin hâlâ H₂O molekülü olması",
+    "Suyun ısı almış olması",
+    "Suyun hacminin artması",
+    "Suyun sıcaklığının sabit kalması"
+   ],
+   "explanation": "Kaynamada H₂O molekülleri birbirinden uzaklaşır ama yapıları değişmez. Yeni bir madde oluşmaz."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.1",
+   "type": "tf",
+   "prompt": "Bir karışımda renk değişimi görülmesi, tek başına kimyasal tepkime olduğunu kesin olarak gösterir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mürekkebin suda dağılması da renk değişimidir ama fiziksel bir olaydır. Başka kanıtlar da aranmalıdır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.2",
+   "prompt": "Bir kimyasal tepkimede aşağıdakilerden hangisi her zaman korunur?",
+   "options": [
+    "Atom türü ve sayısı",
+    "Molekül sayısı",
+    "Maddelerin kimliği",
+    "Atomların bağlanma düzeni"
+   ],
+   "explanation": "Tepkimede atomlar yeniden düzenlenir; türleri ve sayıları değişmez. Bu yüzden kütle de korunur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.2",
+   "prompt": "Aktifleşme enerjisi nedir?",
+   "options": [
+    "Tepkimenin başlaması için gereken en az enerji",
+    "Tepkime bittiğinde ortama verilen enerji",
+    "Ürünlerin toplam enerjisi",
+    "Taneciklerin ortalama enerjisi"
+   ],
+   "explanation": "Çarpışan taneciklerin ürüne dönüşebilmesi için en az aktifleşme enerjisi kadar enerjiye sahip olması gerekir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.2",
+   "prompt": "Kimyasal bir tepkime sırasında maddelerin bağlarında ne olur?",
+   "options": [
+    "Eski bağlar kopar, yeni bağlar oluşur.",
+    "Yalnızca yeni bağlar oluşur.",
+    "Yalnızca eski bağlar kopar.",
+    "Bağlarda değişiklik olmaz."
+   ],
+   "explanation": "Girenlerdeki bağlar kopar, atomlar yeni bağlarla ürünleri oluşturur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.2",
+   "type": "tf",
+   "prompt": "Çarpışma teorisine göre birbiriyle çarpışan bütün tanecikler tepkime verir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çarpışmanın uygun yönde olması ve yeterli enerji taşıması gerekir. Çarpışmaların çoğu tepkimeyle sonuçlanmaz."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "prompt": "2KClO₃ → 2KCl + 3O₂ tepkimesinin türü nedir?",
+   "options": [
+    "Ayrışma (analiz)",
+    "Sentez",
+    "Nötrleşme",
+    "Çökelme"
+   ],
+   "explanation": "Tek bir bileşik, daha basit maddelere ayrılmıştır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "prompt": "AgNO₃ ve NaCl çözeltileri karıştırılınca suda çözünmeyen beyaz AgCl katısı oluşuyor. Bu tepkimenin türü nedir?",
+   "options": [
+    "Çökelme",
+    "Yanma",
+    "Sentez",
+    "Nötrleşme"
+   ],
+   "explanation": "Ag⁺ ve Cl⁻ iyonları birleşip suda çözünmeyen AgCl katısını, yani çökeleği oluşturur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "prompt": "Çinko metali bakır(II) sülfat çözeltisine daldırılınca Zn atomları elektron verip Zn²⁺ iyonuna dönüşüyor. Çinko için hangisi doğrudur?",
+   "options": [
+    "Yükseltgenir.",
+    "İndirgenir.",
+    "Nötrleşir.",
+    "Çökelir."
+   ],
+   "explanation": "Elektron veren madde yükseltgenir. Elektron alan Cu²⁺ iyonu ise indirgenir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "type": "tf",
+   "prompt": "Metan gazının yanması aynı zamanda bir indirgenme-yükseltgenme (redoks) tepkimesidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yanmada oksijen elektron alarak indirgenir, yakıt yükseltgenir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.4",
+   "prompt": "3,01 · 10²³ tane atom içeren bir demir parçası kaç moldür?",
+   "options": [
+    "0,5",
+    "1",
+    "2",
+    "5"
+   ],
+   "explanation": "1 mol 6,02 · 10²³ taneciktir. 3,01 · 10²³ bunun yarısıdır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.4",
+   "prompt": "1 mol CO₂ molekülünde kaç mol oksijen atomu bulunur?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "explanation": "Her CO₂ molekülünde 2 oksijen atomu vardır. 3 mol, toplam atom sayısıdır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.4",
+   "prompt": "12 g karbon-12 izotopunda yaklaşık kaç tane atom vardır?",
+   "options": [
+    "6,02 · 10²³",
+    "12",
+    "1,2 · 10²⁴",
+    "3,01 · 10²³"
+   ],
+   "explanation": "Karbon-12’nin 12 gramı 1 moldür ve Avogadro sayısı kadar atom içerir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.4",
+   "type": "tf",
+   "prompt": "1 mol demir ile 1 mol altının kütlesi aynıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tanecik sayıları aynıdır ama atomların kütlesi farklıdır. 1 mol demir yaklaşık 56 g, 1 mol altın yaklaşık 197 g’dır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.5",
+   "prompt": "CaCO₃ bileşiğinin mol kütlesi kaç g/mol’dür? (Ca: 40, C: 12, O: 16)",
+   "options": [
+    "100",
+    "68",
+    "84",
+    "124"
+   ],
+   "explanation": "40 + 12 + 3 · 16 = 100 g/mol. Oksijeni bir kez toplayan 68 bulur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.5",
+   "prompt": "22 g CO₂ kaç moldür? (CO₂: 44 g/mol)",
+   "options": [
+    "0,5",
+    "2",
+    "1",
+    "0,25"
+   ],
+   "explanation": "n = m / M = 22 / 44 = 0,5 mol."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.5",
+   "prompt": "0,25 mol CH₄ gazı kaç gramdır? (CH₄: 16 g/mol)",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "64"
+   ],
+   "explanation": "m = n · M = 0,25 · 16 = 4 g."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.5",
+   "type": "tf",
+   "prompt": "0 °C sıcaklık ve 1 atm basınçta ideal davranan 1 mol gaz yaklaşık 22,4 litre hacim kaplar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu koşullarda gazın türü ne olursa olsun mol hacmi yaklaşık 22,4 L’dir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.6",
+   "prompt": "N₂ + H₂ → NH₃ denklemi en küçük tam sayılarla denkleştirilirse katsayılar sırasıyla ne olur?",
+   "options": [
+    "1, 3, 2",
+    "1, 2, 3",
+    "2, 3, 1",
+    "1, 1, 2"
+   ],
+   "explanation": "N₂ + 3H₂ → 2NH₃. Her iki yanda 2 azot ve 6 hidrojen atomu vardır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.6",
+   "prompt": "CH₄ + O₂ → CO₂ + H₂O denklemi en küçük tam sayılarla denkleştirilince O₂’nin katsayısı kaç olur?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O. Sağda 2 + 2 = 4 oksijen atomu vardır, bu da 2 mol O₂ eder."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.6",
+   "prompt": "Fe + O₂ → Fe₂O₃ denklemi en küçük tam sayılarla denkleştirilirse katsayılar sırasıyla ne olur?",
+   "options": [
+    "4, 3, 2",
+    "2, 3, 1",
+    "2, 1, 1",
+    "1, 3, 2"
+   ],
+   "explanation": "4Fe + 3O₂ → 2Fe₂O₃. Her iki yanda 4 demir ve 6 oksijen atomu vardır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.6",
+   "type": "tf",
+   "prompt": "Bir denklem denkleştirilirken formüllerdeki alt sayılar değiştirilebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Alt sayı değişirse madde değişir: H₂O su, H₂O₂ hidrojen peroksittir. Yalnızca baştaki katsayılar değiştirilir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.7",
+   "prompt": "N₂ + 3H₂ → 2NH₃ tepkimesinde 6 mol H₂ yeterli azotla tamamen tepkimeye girerse kaç mol NH₃ oluşur?",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "9"
+   ],
+   "explanation": "3 mol H₂’den 2 mol NH₃ oluşur. 6 mol H₂’den 4 mol oluşur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.7",
+   "prompt": "2Mg + O₂ → 2MgO tepkimesinde 48 g magnezyum tamamen yanarsa kaç g MgO oluşur? (Mg: 24, O: 16)",
+   "options": [
+    "80",
+    "40",
+    "64",
+    "160"
+   ],
+   "explanation": "48 g Mg 2 moldür ve 2 mol MgO oluşturur: 2 · 40 = 80 g."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.7",
+   "prompt": "2H₂ + O₂ → 2H₂O tepkimesi için 4 mol H₂ ve 1 mol O₂ alınıyor. En çok kaç mol su oluşur?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "1"
+   ],
+   "explanation": "1 mol O₂ en çok 2 mol H₂ ile tepkimeye girer ve 2 mol su oluşur. O₂ sınırlayıcı bileşendir, 2 mol H₂ artar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.7",
+   "type": "tf",
+   "prompt": "Sınırlayıcı bileşen, tepkimede önce tükenen maddedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu madde bitince tepkime durur. Oluşan ürün miktarını sınırlayıcı bileşen belirler."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.8",
+   "prompt": "İdeal bir gazda taneciklerin ortalama kinetik enerjisi neye bağlıdır?",
+   "options": [
+    "Mutlak sıcaklığa",
+    "Gazın türüne",
+    "Kabın hacmine",
+    "Tanecik sayısına"
+   ],
+   "explanation": "Aynı sıcaklıktaki bütün gazların ortalama kinetik enerjisi eşittir. Sıcaklık artınca bu enerji de artar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.8",
+   "prompt": "Kapalı bir kaptaki gazın basınç oluşturmasının nedeni nedir?",
+   "options": [
+    "Taneciklerin kabın iç yüzeyine çarpması",
+    "Taneciklerin birbirini kuvvetle çekmesi",
+    "Taneciklerin kabın dibine çökmesi",
+    "Taneciklerin büyüyüp kabı doldurması"
+   ],
+   "explanation": "Hareketli tanecikler kabın yüzeyine sürekli çarpar. Birim yüzeye etki eden bu kuvvet basınçtır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.8",
+   "prompt": "Odanın bir köşesinde açılan kolonyanın kokusu bir süre sonra her yerden duyulur. Bu gözlem gazların hangi özelliğini gösterir?",
+   "options": [
+    "Taneciklerinin sürekli ve rastgele hareket etmesi",
+    "Belirli bir hacimlerinin olması",
+    "Taneciklerinin düzenli dizilmesi",
+    "Sıkıştırılamamaları"
+   ],
+   "explanation": "Gaz tanecikleri her yöne rastgele hareket ettiği için bulundukları ortama yayılır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.8",
+   "type": "tf",
+   "prompt": "Kinetik moleküler teoriye göre ideal gaz tanecikleri arasında güçlü çekim kuvvetleri vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İdeal gazda tanecikler arasındaki çekim kuvveti yok sayılır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "2 atm basınçta 6 L hacim kaplayan bir gaz, sıcaklık sabitken 3 L’ye sıkıştırılıyor. Yeni basınç kaç atm’dir?",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "12"
+   ],
+   "explanation": "Sabit sıcaklıkta P₁V₁ = P₂V₂: 2 · 6 = P₂ · 3 olduğundan P₂ = 4 atm."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "300 K’de 3 L hacim kaplayan bir gaz, basınç sabitken 400 K’e ısıtılıyor. Yeni hacim kaç litre olur?",
+   "options": [
+    "4",
+    "2,25",
+    "3,5",
+    "6"
+   ],
+   "explanation": "Sabit basınçta V/T sabittir: 3/300 = V/400 olduğundan V = 4 L."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "Gaz yasalarında sıcaklık kelvin olarak kullanılır. 27 °C kaç kelvindir?",
+   "options": [
+    "300",
+    "246",
+    "273",
+    "327"
+   ],
+   "explanation": "K = °C + 273 = 27 + 273 = 300."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "type": "tf",
+   "prompt": "Aynı sıcaklık ve basınçta eşit hacimdeki ideal gazlar eşit sayıda tanecik içerir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu, Avogadro yasasıdır. Gazın türü sonucu değiştirmez."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.10",
+   "prompt": "Hacmi ve sıcaklığı sabit bir kaptaki gazın mol sayısı 3 katına çıkarılırsa basıncı nasıl değişir?",
+   "options": [
+    "3 katına çıkar",
+    "Üçte birine iner",
+    "Değişmez",
+    "9 katına çıkar"
+   ],
+   "explanation": "PV = nRT’de V ve T sabitse basınç mol sayısıyla doğru orantılıdır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.10",
+   "prompt": "273 K sıcaklık ve 1 atm basınçtaki 0,5 mol ideal gaz yaklaşık kaç litre hacim kaplar?",
+   "options": [
+    "11,2",
+    "22,4",
+    "5,6",
+    "44,8"
+   ],
+   "explanation": "Bu koşullarda 1 mol gaz 22,4 L’dir. 0,5 mol gaz 11,2 L kaplar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.10",
+   "prompt": "İdeal gaz denkleminde (PV = nRT) sıcaklık hangi birimle yazılmalıdır?",
+   "options": [
+    "Kelvin",
+    "Santigrat derece",
+    "Fahrenhayt",
+    "Joule"
+   ],
+   "explanation": "Denklem mutlak sıcaklıkla geçerlidir. Santigrat değer önce kelvine çevrilir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.10",
+   "type": "tf",
+   "prompt": "Gerçek gazlar yüksek basınç ve düşük sıcaklıkta ideal gaza en çok yaklaşır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tam tersi: düşük basınç ve yüksek sıcaklıkta tanecikler uzaklaşır, çekim etkisi azalır ve gaz ideale yaklaşır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.11",
+   "prompt": "Aynı sıcaklıkta aşağıdaki gazlardan hangisi en hızlı yayılır? (H₂: 2, N₂: 28, O₂: 32, CO₂: 44 g/mol)",
+   "options": [
+    "H₂",
+    "N₂",
+    "O₂",
+    "CO₂"
+   ],
+   "explanation": "Yayılma hızı mol kütlesinin kareköküyle ters orantılıdır. Mol kütlesi en küçük gaz en hızlı yayılır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.11",
+   "prompt": "Aynı sıcaklıkta helyum (4 g/mol), metandan (16 g/mol) kaç kat hızlı yayılır?",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "explanation": "Graham yasası: hızların oranı √(16/4) = √4 = 2."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.11",
+   "prompt": "Efüzyon hangi olaya verilen addır?",
+   "options": [
+    "Gazın çok küçük bir delikten boşluğa geçmesi",
+    "Gazın soğuyarak sıvıya dönüşmesi",
+    "Gazın bir sıvıda çözünmesi",
+    "Gazın başka bir gaz içinde yayılması"
+   ],
+   "explanation": "Bir gazın başka bir gaz içinde yayılması ise difüzyondur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.11",
+   "type": "tf",
+   "prompt": "Bir gazın sıcaklığı artırılırsa yayılma hızı da artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sıcaklık arttıkça taneciklerin ortalama hızı artar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.1",
+   "prompt": "“Benzer benzeri çözer.” ilkesine göre aşağıdakilerden hangisi suda iyi çözünmez?",
+   "options": [
+    "Zeytinyağı",
+    "Sofra tuzu",
+    "Etil alkol",
+    "Çay şekeri"
+   ],
+   "explanation": "Su polardır, zeytinyağı ise apolar moleküllerden oluşur. Bu yüzden iki ayrı faz oluşur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.1",
+   "prompt": "Etil alkolün suda her oranda çözünmesini en çok hangi etkileşim sağlar?",
+   "options": [
+    "Hidrojen bağı",
+    "İyonik bağ",
+    "Metalik bağ",
+    "Apolar kovalent bağ"
+   ],
+   "explanation": "Etil alkoldeki O–H grubu su molekülleriyle hidrojen bağı kurar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.1",
+   "prompt": "Sofra tuzu suda çözünürken Na⁺ ve Cl⁻ iyonları ile su molekülleri arasında hangi etkileşim oluşur?",
+   "options": [
+    "İyon-dipol etkileşimi",
+    "İyonik bağ",
+    "Metalik bağ",
+    "London kuvveti"
+   ],
+   "explanation": "Polar su moleküllerinin zıt yüklü uçları iyonları çevreler. Buna hidratasyon denir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.1",
+   "type": "tf",
+   "prompt": "Çay şekeri suda çözününce iyonlarına ayrışır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Şeker moleküler olarak çözünür; moleküller bütün hâlde suya dağılır. Bu yüzden şekerli su elektriği iyi iletmez."
   }
  ]
 }

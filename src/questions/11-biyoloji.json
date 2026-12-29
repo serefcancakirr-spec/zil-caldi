@@ -341,6 +341,534 @@
     "İnsülin eksikliği vücut sıcaklığını düşürerek hastalık yapar."
    ],
    "explanation": "İnsülin glikozun hücrelere girmesini sağlar. İnsülin yetersizse glikoz kanda birikir; uzun süre yüksek kalması damarlara ve organlara zarar verebilir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.1",
+   "prompt": "Aşağıdakilerden hangisi iç uyarana örnektir?",
+   "options": [
+    "Kandaki glikozun azalması",
+    "Yüksek bir ses",
+    "Işığın artması",
+    "Bir yiyeceğin kokusu"
+   ],
+   "explanation": "İç uyaranlar vücudun içindeki değişimlerdir. Glikoz azalınca açlık hissi oluşur."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.1",
+   "prompt": "Öglenanın ışığa doğru yüzmesi hangi davranışa örnektir?",
+   "options": [
+    "Pozitif fototaksi",
+    "Negatif fototaksi",
+    "Pozitif fototropizma",
+    "Fotonasti"
+   ],
+   "explanation": "Bir hücrelilerin uyarana doğru yer değiştirmesine pozitif taksi denir. Tropizma ve nasti bitkilere özgüdür."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.1",
+   "prompt": "Canlıların uyaranlara tepki vermesinin en temel yararı nedir?",
+   "options": [
+    "Değişen koşullarda yaşamını sürdürebilmesi",
+    "Enerji harcamadan yaşaması",
+    "Çevresini hiç değiştirmemesi",
+    "Bütün uyaranlardan kaçabilmesi"
+   ],
+   "explanation": "Tepkiler besine ulaşmayı, tehlikeden korunmayı ve iç dengeyi sağlar."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.1",
+   "type": "tf",
+   "prompt": "Bitkiler hareket etmedikleri için uyaranlara tepki veremez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bitkiler yer değiştirmez ama ışığa, yer çekimine ve dokunmaya yönelerek ya da hareket ederek tepki verir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.2",
+   "prompt": "Kuraklıkta stomaların kapanmasını sağlayarak su kaybını azaltan bitkisel hormon hangisidir?",
+   "options": [
+    "Absisik asit",
+    "Giberellin",
+    "Sitokinin",
+    "Etilen"
+   ],
+   "explanation": "Absisik asit stres koşullarında artar ve tohumun uyku hâlini (dormansi) de sürdürür."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.2",
+   "prompt": "Tohumun çimlenmesini uyaran, gövde uzamasını sağlayan ve üzüm tanelerini büyütmek için de kullanılan hormon hangisidir?",
+   "options": [
+    "Giberellin",
+    "Absisik asit",
+    "Etilen",
+    "Adrenalin"
+   ],
+   "explanation": "Giberellin tohumdaki depo besinlerin parçalanmasını başlatarak çimlenmeyi uyarır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.2",
+   "prompt": "Bitkide hücre bölünmesini uyaran ve yaprakların yaşlanmasını geciktiren hormon hangisidir?",
+   "options": [
+    "Sitokinin",
+    "Etilen",
+    "Absisik asit",
+    "Tiroksin"
+   ],
+   "explanation": "Sitokininler çoğunlukla kökte üretilir. Kesme çiçeklerin taze kalmasına da yardım eder."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.2",
+   "type": "tf",
+   "prompt": "Bir bitkinin tepe tomurcuğu kesilirse yan dallanma artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Tepe tomurcuğunun ürettiği oksin yan tomurcukların gelişimini baskılar. Kesilince bu etki azalır; buna budama örnektir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.3",
+   "prompt": "Sarmaşığın bir çubuğa değince çevresine sarılması hangi harekettir?",
+   "options": [
+    "Tigmotropizma",
+    "Fototropizma",
+    "Termonasti",
+    "Kemotaksi"
+   ],
+   "explanation": "Dokunmaya bağlı, uyaranın yönüne göre gerçekleşen yönelme tigmotropizmadır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.3",
+   "prompt": "Köklerin suyun bulunduğu yöne doğru uzaması hangi yönelmedir?",
+   "options": [
+    "Hidrotropizma",
+    "Kemotropizma",
+    "Fototropizma",
+    "Sismonasti"
+   ],
+   "explanation": "Uyaran su olduğunda yönelme hidrotropizma adını alır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.3",
+   "prompt": "Akşamsefası çiçeklerinin karanlıkta açılıp gündüz kapanması hangi tür harekete örnektir?",
+   "options": [
+    "Fotonasti",
+    "Fototropizma",
+    "Geotropizma",
+    "Fototaksi"
+   ],
+   "explanation": "Hareket ışık şiddetine bağlıdır ama uyaranın yönüne bağlı değildir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.3",
+   "type": "tf",
+   "prompt": "Tropizmada hareketin yönü uyaranın yönüne bağlıdır, nastide bağlı değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Gövdenin ışığa yönelmesi tropizma, küstüm otunun dokununca kapanması nastidir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.4",
+   "prompt": "Fototropizma deneyinde bir yanı delikli karanlık kutuya konan fidenin gövdesinin nasıl büyümesi beklenir?",
+   "options": [
+    "Deliğe doğru",
+    "Deliğin ters yönüne",
+    "Yalnızca aşağıya",
+    "Hiç büyümeden kalması"
+   ],
+   "explanation": "Işık yalnızca delikten girer. Gövde ışığa doğru pozitif fototropizma gösterir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.4",
+   "prompt": "Bu deneyde kontrol grubu nasıl olmalıdır?",
+   "options": [
+    "Aynı tür fide, her yönden ışık alacak biçimde",
+    "Farklı tür fide, karanlıkta",
+    "Aynı tür fide, hiç sulanmadan",
+    "Aynı tür fide, daha büyük saksıda"
+   ],
+   "explanation": "Kontrol grubunda yalnızca incelenen etken, yani ışığın tek yönden gelmesi farklı olmalıdır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.4",
+   "prompt": "Yan yatırılan saksıdaki bitkinin gövdesi birkaç gün sonra yukarı kıvrılıyor. Gövde yer çekimine karşı hangi yönelmeyi göstermiştir?",
+   "options": [
+    "Negatif gravitropizma",
+    "Pozitif gravitropizma",
+    "Negatif hidrotropizma",
+    "Pozitif kemotropizma"
+   ],
+   "explanation": "Gövde yer çekiminin tersi yönde, kök ise yer çekimi yönünde büyür."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.4",
+   "type": "tf",
+   "prompt": "Tropizma deneyinin sonucu güvenilir olsun diye yalnızca bir tohum kullanmak yeterlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tek tohumun gelişimi rastlantısal nedenlerle farklı olabilir. Çok sayıda tohumla çalışmak güvenilirliği artırır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.5",
+   "prompt": "Gözde renkleri algılayan reseptörler hangileridir?",
+   "options": [
+    "Koni hücreleri",
+    "Çubuk hücreleri",
+    "Kirpikli hücreler",
+    "Tat tomurcukları"
+   ],
+   "explanation": "Çubuk hücreleri az ışıkta siyah-beyaz görmeyi sağlar. Koniler renkli ve ayrıntılı görmede görevlidir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.5",
+   "prompt": "Burun ve dildeki reseptörler hangi gruptadır?",
+   "options": [
+    "Kemoreseptör",
+    "Mekanoreseptör",
+    "Fotoreseptör",
+    "Termoreseptör"
+   ],
+   "explanation": "Koku ve tat reseptörleri, çözünmüş kimyasal maddelerle uyarılır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.5",
+   "prompt": "İşitme reseptörleri kulağın neresinde bulunur?",
+   "options": [
+    "Salyangozda",
+    "Kulak zarında",
+    "Östaki borusunda",
+    "Örs kemiğinde"
+   ],
+   "explanation": "Titreşimler salyangozdaki sıvıyı hareket ettirir ve korti organındaki tüylü hücreleri uyarır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.5",
+   "type": "tf",
+   "prompt": "Vücudun dengesiyle ilgili reseptörler iç kulakta da bulunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yarım daire kanalları ile tulumcuk ve kesecik, başın hareketini ve konumunu algılar."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.6",
+   "prompt": "Aşağıdaki canlılardan hangisinde ağsı (diffüz) sinir sistemi bulunur?",
+   "options": [
+    "Hidra",
+    "Toprak solucanı",
+    "Çekirge",
+    "Kurbağa"
+   ],
+   "explanation": "Hidrada sinir hücreleri vücuda ağ gibi yayılmıştır, beyin bulunmaz."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.6",
+   "prompt": "Planaryada iki sinir kordonunun arada bağlantılarla uzandığı sinir sistemine ne ad verilir?",
+   "options": [
+    "İp merdiven sinir sistemi",
+    "Ağsı sinir sistemi",
+    "Sırtta sinir kordonu",
+    "Işınsal sinir sistemi"
+   ],
+   "explanation": "Baş bölgesinde sinir düğümlerinin toplanması, merkezîleşmenin ilk örneklerindendir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.6",
+   "prompt": "Omurgalıların sinir kordonunun konumu için hangisi doğrudur?",
+   "options": [
+    "Sırt tarafında bulunur.",
+    "Karın tarafında bulunur.",
+    "Yalnızca baş bölgesindedir.",
+    "Vücuda ağ gibi yayılmıştır."
+   ],
+   "explanation": "Omurgalılarda sinir kordonu (omurilik) sırtta, böcek ve toprak solucanında karın tarafındadır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.6",
+   "type": "tf",
+   "prompt": "Süngerlerin gelişmiş bir beyni vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Süngerlerde sinir hücresi ve sinir sistemi bulunmaz."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.7",
+   "prompt": "Solunum, kalp atışı ve yutma gibi yaşamsal olayları denetleyen beyin bölümü hangisidir?",
+   "options": [
+    "Omurilik soğanı",
+    "Beyincik",
+    "Uç beyin",
+    "Talamus"
+   ],
+   "explanation": "Omurilik soğanının zedelenmesi solunumun durmasına yol açabilir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.7",
+   "prompt": "Vücut sıcaklığı, açlık ve susama gibi iç dengeyle ilgili olayları düzenleyen merkez hangisidir?",
+   "options": [
+    "Hipotalamus",
+    "Beyincik",
+    "Orta beyin",
+    "Beyin kabuğu"
+   ],
+   "explanation": "Hipotalamus ayrıca hipofiz bezini denetleyerek hormon salgılanmasını etkiler."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.7",
+   "prompt": "Tehlike anında kalp atışını hızlandıran, sindirimi yavaşlatan sinirler hangileridir?",
+   "options": [
+    "Sempatik sinirler",
+    "Parasempatik sinirler",
+    "Duyu sinirleri",
+    "Somatik sinirler"
+   ],
+   "explanation": "Parasempatik sinirler ise vücudu dinlenme durumuna döndürür."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.7",
+   "type": "tf",
+   "prompt": "Miyelin kılıf, uyarının akson boyunca daha hızlı iletilmesini sağlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Miyelinli nöronlarda uyarı, Ranvier boğumları arasında atlamalı olarak iletilir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.8",
+   "prompt": "Refleks yayında uyarının izlediği sıra hangisidir?",
+   "options": [
+    "Reseptör – duyu nöronu – ara nöron – motor nöron – efektör",
+    "Efektör – motor nöron – ara nöron – duyu nöronu – reseptör",
+    "Reseptör – motor nöron – ara nöron – duyu nöronu – efektör",
+    "Reseptör – ara nöron – duyu nöronu – efektör – motor nöron"
+   ],
+   "explanation": "Uyarı reseptörde alınır, merkezde değerlendirilir, tepkiyi kas ya da bez (efektör) verir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.8",
+   "prompt": "Aşağıdakilerden hangisi sonradan kazanılan (şartlı) reflekstir?",
+   "options": [
+    "Limon görünce ağzın sulanması",
+    "Bebeğin emmesi",
+    "Işıkta göz bebeğinin küçülmesi",
+    "Dize vurulunca bacağın kalkması"
+   ],
+   "explanation": "Limonun ekşi olduğu daha önce öğrenilmiştir. Öbürleri doğuştan gelen reflekslerdir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.8",
+   "prompt": "Diz kapağı refleksinin beyin yerine omurilikten yönetilmesinin yararı nedir?",
+   "options": [
+    "Tepkinin daha hızlı verilmesi",
+    "Tepkinin daha uzun sürmesi",
+    "Tepkinin isteyerek seçilmesi",
+    "Uyarının hiç alınmaması"
+   ],
+   "explanation": "Uyarı beyne gidip dönmeden omurilikte değerlendirildiği için süre kısalır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.8",
+   "type": "tf",
+   "prompt": "Refleks sırasında uyarı hiçbir zaman beyne iletilmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tepkiyi omurilik başlatır ama bilgi beyne de gider. Bu yüzden acıyı biraz sonra hissederiz."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.9",
+   "prompt": "Kası kemiğe bağlayan yapı hangisidir?",
+   "options": [
+    "Tendon",
+    "Bağ (ligament)",
+    "Kıkırdak",
+    "Periost"
+   ],
+   "explanation": "Ligament kemiği kemiğe bağlar. Tendon (kas kirişi) kasın çekme kuvvetini kemiğe aktarır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.9",
+   "prompt": "Omuz ekleminin dizden daha çok yöne hareket edebilmesinin nedeni nedir?",
+   "options": [
+    "Topuz biçimli eklem olması",
+    "Eklem sıvısının bulunmaması",
+    "Yarı oynar bir eklem olması",
+    "Kemiklerinin kaynaşmış olması"
+   ],
+   "explanation": "Diz menteşe tipi bir eklemdir ve temelde bükülüp açılır. Omuz ise birçok yöne hareket edebilir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.9",
+   "prompt": "Eklem sıvısının (sinovyal sıvı) temel görevi nedir?",
+   "options": [
+    "Sürtünmeyi azaltmak",
+    "Kan hücresi üretmek",
+    "Kası kasmak",
+    "Kemiği boyuna uzatmak"
+   ],
+   "explanation": "Sıvı, oynar eklemlerde kemik uçlarının aşınmadan hareket etmesini kolaylaştırır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.9",
+   "type": "tf",
+   "prompt": "Antagonist çalışan kaslardan biri kasılırken öbürü gevşer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kaslar kemiği yalnızca çekebilir, itemez. Bu yüzden zıt yöndeki hareket için ikinci bir kas gerekir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.10",
+   "prompt": "İskelet kasının kasılmasını başlatan nörotransmitter hangisidir?",
+   "options": [
+    "Asetilkolin",
+    "İnsülin",
+    "Hemoglobin",
+    "Adrenokortikotropin"
+   ],
+   "explanation": "Motor nöronun ucundan salınan asetilkolin, kas hücresi zarında uyarı oluşturur."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.10",
+   "prompt": "Kasılma sırasında sarkoplazmik retikulumdan salınıp aktin ile miyozinin etkileşmesini sağlayan iyon hangisidir?",
+   "options": [
+    "Kalsiyum",
+    "Demir",
+    "Klor",
+    "İyot"
+   ],
+   "explanation": "Kas gevşerken kalsiyum iyonları ATP harcanarak yeniden sarkoplazmik retikuluma pompalanır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.10",
+   "prompt": "İskelet kası kasılırken hangisinin boyu değişmez?",
+   "options": [
+    "A bandının",
+    "I bandının",
+    "H bölgesinin",
+    "Sarkomerin"
+   ],
+   "explanation": "A bandı, miyozin ipliklerinin boyuna eşittir. İplikler kısalmaz, yalnızca birbiri üzerinde kayar."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.10",
+   "type": "tf",
+   "prompt": "Kasın gevşemesi sırasında ATP hiç kullanılmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kalsiyumun geri pompalanması ve miyozinin aktinden ayrılması için ATP gerekir."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.11",
+   "prompt": "Aşağıdakilerden hangisi doğal (doğuştan gelen) bağışıklığa örnektir?",
+   "options": [
+    "Derinin mikropları engellemesi",
+    "Aşıyla antikor üretilmesi",
+    "Hafıza hücrelerinin oluşması",
+    "Serumla antikor verilmesi"
+   ],
+   "explanation": "Deri, mukus, mide asidi ve fagositoz mikrop türüne özgü olmayan savunmadır."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.11",
+   "prompt": "Yılan sokan bir kişiye serum verilmesinin nedeni nedir?",
+   "options": [
+    "Hazır antikorla hemen koruma sağlanması",
+    "Hafıza hücresi oluşmasının sağlanması",
+    "Yıllarca sürecek bağışıklık kazandırılması",
+    "Vücudun antikor üretiminin durdurulması"
+   ],
+   "explanation": "Serum pasif bağışıklık sağlar: hızlı etki eder ama kısa sürer."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.11",
+   "prompt": "Antikor üreten hücreler hangi lenfositlerden gelişir?",
+   "options": [
+    "B lenfositleri",
+    "T lenfositleri",
+    "Alyuvarlar",
+    "Kan pulcukları"
+   ],
+   "explanation": "B lenfositleri plazma hücrelerine dönüşerek antikor üretir. Bir kısmı da hafıza hücresi olur."
+  },
+  {
+   "theme": "Tepki",
+   "outcome": "BİY.11.1.11",
+   "type": "tf",
+   "prompt": "Alerji, bağışıklık sisteminin zararlı bir mikrobu hiç tanıyamaması sonucu oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Alerji, bağışıklık sisteminin polen gibi aslında zararsız maddelere aşırı tepki vermesidir."
   }
  ]
 }
