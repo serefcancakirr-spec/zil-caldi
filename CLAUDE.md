@@ -23,7 +23,9 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   under `games/<code>/host`, readable only by the teacher, and reaches `state` only after the time is over.
 - `src/game-data.ts` shape of `games/<code>`; `database.rules.json` is the real protection (tested in `tests/rules.test.ts`).
   Teachers = `teachers/<uid>: true`, added by hand in the Firebase console.
-- `src/firebase-config.ts` is empty until stage 2B; then the site shows "Hazırlanıyor". `VITE_EMULATOR=1` builds use the emulators.
+- `src/firebase-config.ts` holds the public address of the Firebase project (free Spark plan, europe-west1; not a secret). `VITE_EMULATOR=1`
+  builds use the emulators. After changing `database.rules.json` the teacher must paste it into the console (Realtime Database → Rules).
+- `.github/workflows/deploy.yml` publishes every push to `main`: https://serefcancakirr-spec.github.io/zil-caldi/
 - Closing a game deletes it; opening a new one deletes the teacher's old one. A game left open stays until then.
 - On the teacher's tablet only: `zil-caldi:played:v1` = questions already played (new ones come first).
 
@@ -36,5 +38,6 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 
 ## Where we are
 - 1 sample screens: approved. 2A live game with 30 virtual students in the emulators: built and tested.
-- Next: 2B Firebase account (made by the teacher) and the public address; 2C trial in class; then own questions, more question types,
-  team mode and teacher reports. Each needs approval.
+- 2B Firebase project made by the teacher, app connected and published: waiting for the teacher's tablet test.
+- Next: 2C trial in class; new grade 10 and 11 questions for the second written exams (teacher chose this next; samples first); then own
+  questions, more question types, team mode and teacher reports. Each needs approval.
