@@ -184,7 +184,7 @@
    "options": [
     "What do you do after school?",
     "Where do you study?",
-    "Who do you study with?",
+    "Who do you usually study with?",
     "When do you wake up?"
    ],
    "explanation": "Mert okul sonrasında yaptıklarını sırayla anlatıyor (ders çalışıyor, mesajlarına bakıyor, dinleniyor). Bu cevap “Okuldan sonra ne yaparsın?” sorusuna uyar."
@@ -293,7 +293,7 @@
    "prompt": "Can: Who is that man next to your father?\nEce: ___\nWhich of the following best completes the dialogue?",
    "options": [
     "That’s my uncle. He’s middle-aged and well-built.",
-    "He is cooking dinner now.",
+    "He is cooking dinner in the kitchen right now.",
     "Yes, he is my father.",
     "He lives in İzmir."
    ],
@@ -326,7 +326,7 @@
    "prompt": "Read: “My best friend Leyla is cheerful and generous. She always shares her lunch and makes everyone laugh. But she is a little forgetful; she often loses her keys.”\nWhich of the following is NOT true about Leyla?",
    "options": [
     "She never forgets anything.",
-    "She is a happy person.",
+    "She is a very happy person.",
     "She likes sharing.",
     "She is funny."
    ],
@@ -403,7 +403,7 @@
    "prompt": "Aylin: What does your sister do?\nDeniz: ___\nWhich of the following best completes the dialogue?",
    "options": [
     "She’s a computer programmer. She develops software.",
-    "She’s doing her homework now.",
+    "She’s doing her homework in her room at the moment.",
     "She does it every day.",
     "She is twenty-five."
    ],
@@ -723,7 +723,7 @@
    "options": [
     "There were about forty, but now there are only fifteen.",
     "There is a cheetah near the river.",
-    "Cheetahs are very fast animals.",
+    "Cheetahs are very fast animals and they can run well.",
     "Yes, there were."
    ],
    "explanation": "Muhabir 2010 yılındaki çita sayısını soruyor. Uygun cevap “There were …” ile o yıldaki sayıyı verir."
@@ -744,7 +744,7 @@
    "prompt": "Which sentence gives advice?",
    "options": [
     "You should support a wildlife charity.",
-    "There was a tiger in the zoo.",
+    "There was an old tiger in the zoo last year.",
     "Elephants were at risk.",
     "Penguins live in the south."
    ],
@@ -833,7 +833,7 @@
    "options": [
     "No, thanks. I’m not brave enough to watch it!",
     "Yes, it was a great film yesterday.",
-    "I watch films with my family.",
+    "I usually watch films with my family at home.",
     "It is a documentary about pandas."
    ],
    "explanation": "Ece bu akşam korku filmi izlemeyi teklif ediyor. Bora kibarca reddediyor ve nedenini söylüyor: “Onu izleyecek kadar cesur değilim!”"
@@ -975,7 +975,7 @@
    "prompt": "Read the notice:\n“School Drama Club: Meetings are on Wednesdays after school. You can join if you are in grade 9 or 10. You can’t bring food into the hall.”\n\nWhich sentence is TRUE according to the notice?",
    "options": [
     "A grade 10 student can join the club.",
-    "The club meets every morning.",
+    "The club meets every morning at nine.",
     "Students can eat in the hall.",
     "Only grade 11 students can join."
    ],
@@ -1173,7 +1173,7 @@
    "prompt": "Ayşe: What does your cousin look like?\nKerem: ---- .\n\nWhich option best completes the dialogue?",
    "options": [
     "She's slim and has green eyes",
-    "She likes reading books",
+    "She likes reading books and comics",
     "She's fine, thanks",
     "She lives in İzmir"
    ],
@@ -1218,7 +1218,7 @@
    "options": [
     "She sometimes doesn't speak in class because she is shy.",
     "She has short blonde hair.",
-    "She speaks a lot in every lesson.",
+    "She speaks a lot and answers every question in the lesson.",
     "She isn't clever enough for her lessons."
    ],
    "explanation": "Metne göre Selin bazen konuşamayacak kadar utangaçtır (“too shy to speak”); bu yüzden derste bazen konuşmaz. Saçı uzun ve koyu renklidir, çok zekidir."
@@ -1284,7 +1284,7 @@
    "options": [
     "She's a lawyer at a law firm",
     "She's fine",
-    "She's at home now",
+    "She's at home with her family now",
     "She likes cooking"
    ],
    "explanation": "“What does she do?” meslek sorar; uygun cevap mesleği söyler: “Bir hukuk bürosunda avukat.”"
@@ -1327,7 +1327,7 @@
    "prompt": "Which option describes a “firefighter”?",
    "options": [
     "A person who puts out fires and saves people",
-    "A person who repairs cars",
+    "A person who repairs cars and motorbikes at a garage",
     "A person who teaches students",
     "A person who sells medicine"
    ],
@@ -1437,7 +1437,7 @@
    "prompt": "Which sentence describes an action happening at the moment of speaking?",
    "options": [
     "My cousin is painting the fence at the moment.",
-    "My cousin paints the fence every summer.",
+    "My cousin usually paints the fence in the summer.",
     "My cousin never paints the fence.",
     "My cousin paints fences for his job."
    ],
@@ -1505,7 +1505,7 @@
     "Take bus number 5 and get off at the second stop",
     "It opens at nine",
     "I live in this city",
-    "The museum is very old"
+    "The museum is very old and it has two big floors"
    ],
    "explanation": "Turist müzeye nasıl gideceğini soruyor; uygun cevap yol tarifidir: “5 numaralı otobüse binip ikinci durakta inin.”"
   },
@@ -1525,7 +1525,7 @@
    "prompt": "Read the text:\n“Kaan lives in a big city. He usually goes to school by metro. But this week the metro is closed, so he is walking to school.”\n\nWhich sentence is TRUE?",
    "options": [
     "Kaan is walking to school this week because the metro is closed.",
-    "Kaan always walks to school.",
+    "Kaan always walks to school because he never takes the metro.",
     "Kaan lives in a small village.",
     "Kaan never uses the metro."
    ],
@@ -1635,7 +1635,7 @@
    "prompt": "Read the text:\n“Last summer there were forest fires near our town. The air was smoky and there was no electricity for two days. Now people are planting new trees.”\n\nWhich sentence is TRUE?",
    "options": [
     "There was no electricity for two days after the fires.",
-    "There weren't any fires last summer.",
+    "There weren't any fires in the forest last summer.",
     "The air was clean during the fires.",
     "People are cutting down trees now."
    ],
@@ -1758,7 +1758,7 @@
     "I believe we will discover a new planet soon.",
     "I discovered a new hobby last year.",
     "I am looking at the stars now.",
-    "I usually look at the stars on Fridays."
+    "I usually look at the stars with my dad on Fridays."
    ],
    "explanation": "Gelecek tahmini “will” ile anlatılır: “we will discover”. Diğerleri geçmiş, şimdiki an ve alışkanlık anlatır."
   },

@@ -1,0 +1,102 @@
+# COĞ.9.1.1
+F Coğrafya yalnızca ülkelerin başkentlerini ve dağların adlarını öğretir.
+> Coğrafya, insan ile doğal çevre arasındaki etkileşimi nedenleri ve sonuçlarıyla inceler.
+# COĞ.9.1.2
+? “Bu market neden burada açılmış?” sorusunu ulaşım, nüfus ve rakiplere bakarak yanıtlamak hangi beceriyi gerektirir?
+= Mekânsal düşünme | Ezberleme | El becerisi | Yabancı dil
+> Mekânsal düşünme, bir şeyin neden orada olduğunu çevresiyle ilişkisine bakarak anlamaktır.
+T Harita okuyabilen biri, afet anında güvenli toplanma alanına daha kolay ulaşabilir.
+> Coğrafi beceriler günlük hayatta ve acil durumlarda işe yarar.
+# COĞ.9.1.3
+? Orta Çağ’da Akdeniz çevresini anlatan ayrıntılı bir dünya haritası hazırlayan ve Sicilya’da çalışan coğrafyacı kimdir?
+= İdrisi | Evliya Çelebi | Strabon | Humboldt
+> İdrisi, 12. yüzyılda Sicilya kralı II. Roger için bir dünya haritası hazırlamıştır.
+F Coğrafya bilimi ilk kez 20. yüzyılda ortaya çıkmıştır.
+> Coğrafi bilgiler Antik Çağ’a uzanır. Eratosthenes ve Strabon bu dönemin coğrafyacılarındandır.
+# COĞ.9.2.2
+T Türkiye’de öğle vakti gölgeler yıl boyunca kuzeye düşer.
+> Türkiye Yengeç Dönencesi’nin kuzeyindedir. Güneş öğle vakti hep güneyde olduğu için gölge kuzeye düşer.
+# COĞ.9.2.3
+? Telefonun haritada konumunu bulması hangi sistem sayesinde olur?
+= Küresel konumlama uyduları | Hava tahmin balonları | Deprem ölçüm istasyonları | Deniz fenerleri
+> Telefon, birkaç uydudan gelen sinyalleri karşılaştırarak yerini hesaplar.
+T Uydu görüntüsüyle orman alanını ölçmek uzaktan algılamaya örnektir.
+> Uzaktan algılamada uydu, uçak veya drone gibi araçlarla yeryüzüne dokunmadan veri toplanır.
+# COĞ.9.3.1
+? Meteoroloji “kuvvetli buzlanma ve don” uyarısı yapıyor. Bu uyarıya en uygun davranış hangisidir?
+= Yola kış lastiğiyle çıkmak | Balkondaki çiçekleri sulamak | Arabayla hızlı gitmek | Denize girmek
+> Buzlanma yolda kaymaya neden olur. Yavaş gidilmeli ve kış lastiği kullanılmalıdır.
+F İklim, bir yerdeki bir günlük hava olaylarının adıdır.
+> Bir günlük durum hava durumudur. İklim, geniş bir alanda uzun yılların ortalamasıdır.
+# COĞ.9.3.2
+? Yükseldikçe sıcaklık nasıl değişir?
+= Her 200 m’de yaklaşık 1 °C azalır. | Her 200 m’de yaklaşık 1 °C artar. | Her 100 m’de yaklaşık 5 °C azalır. | Yükseltiye göre hiç değişmez.
+> Troposferde sıcaklık yükseldikçe düşer. Dağların zirvelerinin karlı olması bundandır.
+? Kıyıdaki şehirlerde yaz ile kış arasındaki sıcaklık farkının az olmasının nedeni nedir?
+= Denizin geç ısınıp geç soğuması | Denizin çok çabuk ısınması | Kıyıların yüksekte bulunması | Kıyılarda hiç rüzgâr esmemesi
+> Suyun öz ısısı büyüktür. Deniz, kışın çevresini ılıtır, yazın serinletir.
+T Türkiye’de dağların güneye bakan yamaçları kuzeye bakanlardan daha çok güneş alır.
+> Kuzey Yarım Küre’de güney yamaçlar Güneş ışınlarını daha dik alır ve daha sıcak olur.
+# COĞ.9.3.3
+T Ekvatoral iklimde sıcaklık yıl boyunca yüksektir ve her mevsim yağış görülür.
+> Amazon ve Kongo havzaları bu iklimin görüldüğü yerlerdir.
+# COĞ.9.3.4
+? Atmosferdeki hangi gazın artması küresel ısınmada en önemli paya sahiptir?
+= Karbondioksit | Oksijen | Azot | Helyum
+> Kömür, petrol ve doğal gaz yakıldığında atmosfere karbondioksit salınır.
+? Buzulların erimesi en çok hangi yerleri doğrudan tehdit eder?
+= Alçak kıyı şehirlerini | Yüksek dağ köylerini | Çöl ortası vahalarını | Karasal platoları
+> Karadaki buzulların erimesi ve suyun genleşmesi deniz seviyesini yükseltir.
+F İklimler yeryüzünün geçmişinde hiç değişmemiştir.
+> Buzul çağları gibi doğal değişimler yaşanmıştır. Bugünkü ısınma ise büyük ölçüde insan etkisiyle hızlanmıştır.
+# COĞ.9.4.1
+? Bir ülkede bir yılda 900 000 doğum, 400 000 ölüm oluyor. Doğal nüfus artışı kaç kişidir?
+= 500 000 | 400 000 | 900 000 | 1 300 000
+> Doğal artış, doğumlar ile ölümler arasındaki farktır.
+F Göç almayan bir ülkede ölümler doğumlardan fazlaysa nüfus artar.
+> Bu durumda nüfus azalır.
+# COĞ.9.4.2
+? Çok kurak çöllerde nüfus genellikle nerelerde toplanmıştır?
+= Vahalarda | Kumulların üstünde | Tuz göllerinde | Taşlık düzlüklerde
+> Su kaynağı bulunan vahalar tarıma ve yerleşmeye uygundur.
+F Türkiye’de nüfus bütün illere eşit olarak dağılmıştır.
+> Marmara gibi sanayisi gelişmiş yerlerde nüfus yoğun, dağlık yerlerde seyrektir.
+# COĞ.9.4.3
+? Bir ülkenin nüfus piramidinin tabanı 30 yıldır giderek daralıyor. Bu durum neyi gösterir?
+= Doğum oranının azaldığını | Yaşlı nüfusun azaldığını | Çocuk sayısının arttığını | Ortalama ömrün kısaldığını
+> Piramidin tabanında 0-4 yaş grubu yer alır. Doğumlar azaldıkça taban daralır.
+? Nüfus piramidinde yatay çubukların uzunluğu neyi gösterir?
+= O yaş grubundaki nüfusu | O yaş grubunun gelirini | Ülkenin yüz ölçümünü | Göç edenlerin sayısını
+> Piramidin bir yanı erkek, öteki yanı kadın nüfusu gösterir. Yaş grupları dikey eksendedir.
+? Piramidinde 20–40 yaş erkek nüfusu çok fazla olan bir şehir için hangi yorum en uygundur?
+= İş için çok göç almıştır. | Çok sayıda çocuk doğmuştur. | Yaşlı nüfusu çok artmıştır. | Bütün gençler göç etmiştir.
+> Sanayi şehirlerine çalışmak için genellikle genç yetişkin nüfus gelir.
+T Demografik dönüşümün ilk aşamasında hem doğum hem ölüm oranı yüksektir.
+> Bu yüzden nüfus çok yavaş artar. Sonra önce ölüm, ardından doğum oranı düşer.
+# COĞ.9.4.4
+? Genç nüfusun fazla olması bir ülke için ne zaman fırsata dönüşür?
+= Gençlere eğitim ve iş sağlanırsa | Okul sayısı giderek azaltılırsa | Gençler başka ülkelere giderse | Yatırımlar tamamen durdurulursa
+> Nitelikli genç nüfus üretimi ve ekonomiyi güçlendirir.
+? Nüfusu hızla yaşlanan bir ülkede hangi harcamanın artması beklenir?
+= Sağlık ve emeklilik | Anaokulu yapımı | Oyuncak üretimi | Doğum hastanesi
+> Yaşlı nüfus arttıkça emekli maaşı ve sağlık hizmeti ihtiyacı büyür.
+F Bütün ülkeler nüfus artışını azaltmaya yönelik politika uygular.
+> Nüfusu azalan veya yaşlanan bazı ülkeler doğumları özendirir.
+# COĞ.9.6.1
+? Boş bir çölde büyük bir deprem oluyor ve kimse zarar görmüyor. Bu olay için hangisi doğrudur?
+= Doğa olayıdır, afet değildir. | Büyük bir afettir. | İnsan kaynaklı bir olaydır. | Risk düzeyi çok yüksektir.
+> Bir olayın afet sayılması için insanlara, yapılara ya da yaşama zarar vermesi gerekir.
+T Aynı şiddetteki deprem, binaları sağlam olan bir şehirde daha az zarara yol açar.
+> Risk yalnızca tehlikeye değil, zarar görebilirliğe de bağlıdır.
+# COĞ.9.6.2
+F Kuraklık, birkaç dakika içinde ortaya çıkan ani bir afettir.
+> Kuraklık aylar hatta yıllar içinde yavaş gelişen, meteorolojik kökenli bir afettir.
+# COĞ.9.6.3
+? Depremden hemen sonra arama kurtarma ekiplerinin çalışması afet yönetiminin hangi aşamasıdır?
+= Müdahale | Hazırlık | Zarar azaltma | Yeniden yapım
+> Müdahale aşamasında can kurtarma, ilk yardım ve barınma öne çıkar.
+? Bir afet döngüsü şemasında “zarar azaltma” aşamasına en uygun örnek hangisidir?
+= Dere yatağını yapılaşmaya kapatmak | Sel sırasında insanları kurtarmak | Selden sonra çadır kurmak | Sel sonrası yıkıntıları temizlemek
+> Zarar azaltma, afet olmadan önce riski kalıcı biçimde küçülten çalışmalardır.
+F Afet yönetimi yalnızca afet olduktan sonra yapılan yardımlardan oluşur.
+> Bütüncül afet yönetimi; afet öncesini, sırasını ve sonrasını kapsar.

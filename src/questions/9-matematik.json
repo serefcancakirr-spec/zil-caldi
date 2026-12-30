@@ -422,10 +422,10 @@
    "outcome": "MAT.9.2.2",
    "prompt": "f(x) = x² fonksiyonunun grafiği için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Kolları yukarı doğru olan bir paraboldür ve tepe noktası orijindir.",
+    "Tepe noktası orijinde olan bir paraboldür.",
     "Orijinden geçen bir doğrudur.",
     "Kolları aşağı doğru olan bir paraboldür.",
-    "x eksenini iki farklı noktada keser."
+    "x eksenini iki farklı noktada kesen bir paraboldür."
    ],
    "explanation": "x² hiçbir zaman negatif olmadığı için grafik orijinden başlayıp iki yana yukarı açılır; en küçük değer 0’dır ve tepe noktası (0, 0)’dır. Grafik x eksenine yalnızca orijinde değer."
   },
@@ -686,7 +686,7 @@
    "outcome": "MAT.9.4.2",
    "prompt": "Ayşe: “İki üçgenin karşılıklı üç açısı eşitse bu üçgenler eştir.” diyor.\nBu iddia için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Yanlıştır; açıları eşit üçgenler yalnızca benzerdir, kenarları farklı olabilir.",
+    "Yanlıştır; bu üçgenler yalnızca benzerdir.",
     "Doğrudur; AAA bir eşlik kuralıdır.",
     "Yalnızca dik üçgenlerde yanlıştır.",
     "Doğrudur; açıların toplamı her üçgende aynıdır."
@@ -806,7 +806,7 @@
    "outcome": "MAT.9.5.1",
    "prompt": "Bir algoritma bir sayının rakamlarını tek tek alıp toplamaktadır. Girdi 5083 olduğunda adımlarda toplam sırasıyla 3, 11, 11, 16 oluyor.\nAlgoritmanın çıktısı ve rakamları alma sırası için hangisi doğrudur?",
    "options": [
-    "Çıktı 16’dır; rakamlar sondan başa (birler basamağından) alınmıştır.",
+    "Çıktı 16’dır; rakamlar sondan başa alınmıştır.",
     "Çıktı 16’dır; rakamlar baştan sona alınmıştır.",
     "Çıktı 5083’tür; sayı değişmemiştir.",
     "Çıktı 11’dir; sıfır rakamında algoritma durmuştur."
@@ -844,7 +844,7 @@
    "options": [
     "Ödevini teslim etmeyen en az bir öğrenci vardır.",
     "Hiçbir öğrenci ödevini teslim etmedi.",
-    "Her öğrenci ödevini teslim etmedi.",
+    "Her öğrenci ödevini zamanında ve eksiksiz teslim etti.",
     "Bazı öğrenciler ödevini teslim etti."
    ],
    "explanation": "“Her … etti” önermesinin değili “En az biri … etmedi” olur: ∀’nin değili ∃ ile kurulur. “Hiçbiri teslim etmedi” çok güçlü bir iddiadır; değil değildir."
@@ -914,7 +914,7 @@
    "outcome": "MAT.9.6.1",
    "prompt": "Bir sınıftaki öğrencilerin harçlıkları (TL): 100, 120, 110, 130, 900. Sınıfın “tipik” harçlığını anlatmak için hangisi daha uygundur ve neden?",
    "options": [
-    "Medyan (120 TL); çünkü 900 gibi uç bir değerden etkilenmez.",
+    "Medyan (120 TL); çünkü uç değerden etkilenmez.",
     "Ortalama (252 TL); çünkü bütün verileri kullanır.",
     "Açıklık (800 TL); çünkü en büyük farkı gösterir.",
     "Ortalama (120 TL); çünkü ortadaki değerdir."
@@ -1058,7 +1058,7 @@
    "outcome": "MAT.9.7.1",
    "prompt": "Bir öğrenci aynı deneyi önce 20, sonra 2000 kez yapıyor. Hangi deneyin sonucu teorik olasılığa daha yakın olmayı bekler ve neden?",
    "options": [
-    "2000 denemelik; deneme sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşır.",
+    "2000 denemelik; deneme arttıkça yaklaşır.",
     "20 denemelik; az denemede hata daha azdır.",
     "İkisi de aynı sonucu verir; çünkü deney aynıdır.",
     "20 denemelik; çünkü ilk deneme daha dikkatli yapılır."
@@ -1112,6 +1112,462 @@
     "5/6"
    ],
    "explanation": "A = {2, 4, 6}, B = {4, 5, 6}; A ∪ B = {2, 4, 5, 6}, 4 sonuçtur: 4/6 = 2/3. Olasılıkları doğrudan toplayan öğrenci (1/2 + 1/2 = 1) ortak sonuçları iki kez sayar."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.1",
+   "type": "tf",
+   "prompt": "√9 + √16 işleminin sonucu √25’tir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "√9 + √16 = 3 + 4 = 7’dir. √25 ise 5’tir."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.2",
+   "prompt": "A = [−2, 5) ve B = (1, 8] aralıkları veriliyor. A ∪ B hangisidir?",
+   "options": [
+    "[−2, 8]",
+    "(1, 5)",
+    "[−2, 5)",
+    "(−2, 8)"
+   ],
+   "explanation": "Birleşim, iki aralıktaki bütün sayıları içerir: −2’den 8’e kadar, uçlar dâhil."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.2",
+   "type": "tf",
+   "prompt": "(3, 7) aralığında yalnızca 4, 5 ve 6 sayıları bulunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Aralıkta 3 ile 7 arasındaki bütün gerçek sayılar vardır. Örneğin 3,5 ve √10 da bu aralıktadır."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.3",
+   "prompt": "0,333… devirli ondalık sayısı hangi sayı kümesinin elemanıdır?",
+   "options": [
+    "Rasyonel sayılar",
+    "Doğal sayılar",
+    "Tam sayılar",
+    "İrrasyonel sayılar"
+   ],
+   "explanation": "0,333… = 1/3 olarak yazılabildiği için rasyoneldir."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.3",
+   "prompt": "Hangi küme çıkarma işlemine göre kapalı değildir?",
+   "options": [
+    "Doğal sayılar",
+    "Tam sayılar",
+    "Rasyonel sayılar",
+    "Gerçek sayılar"
+   ],
+   "explanation": "Örneğin 3 − 5 = −2 bir doğal sayı değildir."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.3",
+   "type": "tf",
+   "prompt": "Her tam sayı aynı zamanda bir rasyonel sayıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Her tam sayı, paydası 1 olan kesir olarak yazılabilir: 7 = 7/1."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.4",
+   "prompt": "Elif 18 · 7 + 18 · 3 işlemini zihinden 18 · (7 + 3) = 180 diye yapıyor. Hangi özelliği kullanmıştır?",
+   "options": [
+    "Dağılma özelliği",
+    "Değişme özelliği",
+    "Birleşme özelliği",
+    "Yutan eleman özelliği"
+   ],
+   "explanation": "a · b + a · c = a · (b + c) eşitliği, çarpmanın toplama üzerine dağılma özelliğidir."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.4",
+   "prompt": "Toplama işleminin etkisiz elemanı kaçtır?",
+   "options": [
+    "0",
+    "1",
+    "−1",
+    "10"
+   ],
+   "explanation": "Her a gerçek sayısı için a + 0 = a olur."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.4",
+   "prompt": "4/5 sayısının çarpma işlemine göre tersi hangisidir?",
+   "options": [
+    "5/4",
+    "−4/5",
+    "−5/4",
+    "1/5"
+   ],
+   "explanation": "Bir sayı ile çarpmaya göre tersinin çarpımı 1’dir: 4/5 · 5/4 = 1."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.4",
+   "type": "tf",
+   "prompt": "Çıkarma işleminin değişme özelliği vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "8 − 3 = 5 iken 3 − 8 = −5’tir. Sonuçlar farklıdır."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.1",
+   "type": "tf",
+   "prompt": "g(x) = 4x doğrusu, f(x) = x doğrusundan daha diktir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "x’in katsayısı eğimi gösterir. 4 > 1 olduğu için g’nin eğimi daha büyüktür."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.2",
+   "prompt": "m(x) = |x − 3| + 2 fonksiyonunun alabileceği en küçük değer kaçtır?",
+   "options": [
+    "2",
+    "0",
+    "3",
+    "5"
+   ],
+   "explanation": "Mutlak değer en az 0 olur (x = 3 için). O zaman m(3) = 2’dir."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.2",
+   "type": "tf",
+   "prompt": "|x| = −4 denkleminin iki çözümü vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mutlak değer negatif olamaz. Bu denklemin gerçek sayılarda çözümü yoktur."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.3",
+   "prompt": "Deposunda 60 litre su olan bir bahçede her saat 4 litre su kullanılıyor. Kaç saat sonra 20 litre su kalır?",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "20"
+   ],
+   "explanation": "60 − 4x = 20 denkleminden 4x = 40, x = 10 bulunur."
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.3",
+   "type": "tf",
+   "prompt": "2x − 3 < 7 eşitsizliğini sağlayan en büyük tam sayı 4’tür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "2x < 10, x < 5 olur. 5’ten küçük en büyük tam sayı 4’tür."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.1",
+   "prompt": "P(−2, 3) noktası 5 birim sağa ve 4 birim aşağı öteleniyor. Yeni nokta hangisidir?",
+   "options": [
+    "(3, −1)",
+    "(3, 7)",
+    "(−7, −1)",
+    "(2, −2)"
+   ],
+   "explanation": "Sağa öteleme x’i 5 artırır, aşağı öteleme y’yi 4 azaltır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.1",
+   "prompt": "A(4, 1) noktası orijin etrafında saat yönünün tersine 90° döndürülüyor. Yeni nokta hangisidir?",
+   "options": [
+    "(−1, 4)",
+    "(1, −4)",
+    "(−4, −1)",
+    "(4, −1)"
+   ],
+   "explanation": "Bu dönmede (x, y) noktası (−y, x) noktasına gider."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.1",
+   "type": "tf",
+   "prompt": "Bir üçgen ötelenince açılarının ölçüleri değişir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Öteleme, yansıma ve dönmede uzunluklar ve açılar korunur. Şekil, görüntüsüyle eştir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.2",
+   "prompt": "İki üçgenin ikişer kenarı ve bu kenarların arasındaki açıları eşittir. Üçgenlerin eş olduğunu hangi kural söyler?",
+   "options": [
+    "Kenar-Açı-Kenar",
+    "Kenar-Kenar-Kenar",
+    "Açı-Kenar-Açı",
+    "Açı-Açı"
+   ],
+   "explanation": "Eşit açı, eşit iki kenarın arasında olduğu için K.A.K. eşliği kullanılır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.2",
+   "prompt": "İki üçgenin benzer olması için hangi bilgi yeterlidir?",
+   "options": [
+    "İki açılarının eşit olması",
+    "Birer kenarlarının eşit olması",
+    "Alanlarının eşit olması",
+    "Çevrelerinin eşit olması"
+   ],
+   "explanation": "İki açı eşitse üçüncü açılar da eşittir. Bu Açı-Açı benzerliğidir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.2",
+   "type": "tf",
+   "prompt": "Alanları eşit olan iki üçgen her zaman eştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tabanı 6, yüksekliği 4 olan üçgenle tabanı 8, yüksekliği 3 olanın alanı 12’dir ama üçgenler eş değildir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.3",
+   "prompt": "Kenarları 6, 8 ve 12 cm olan üçgene benzer bir üçgenin en kısa kenarı 9 cm’dir. En uzun kenarı kaç cm’dir?",
+   "options": [
+    "18",
+    "12",
+    "15",
+    "24"
+   ],
+   "explanation": "Benzerlik oranı 9/6 = 3/2’dir. 12 · 3/2 = 18 cm."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.3",
+   "prompt": "Bir üçgenin iki kenarının orta noktalarını birleştiren doğru parçası için hangisi doğrudur?",
+   "options": [
+    "Üçüncü kenarın yarısı kadardır.",
+    "Üçüncü kenara eşit uzunluktadır.",
+    "Üçüncü kenara her zaman diktir.",
+    "Üçüncü kenarın iki katıdır."
+   ],
+   "explanation": "Bu parça (orta taban) üçüncü kenara paraleldir ve uzunluğu onun yarısıdır."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.3",
+   "type": "tf",
+   "prompt": "Benzerlik oranı 3 olan iki üçgenin çevrelerinin oranı da 3’tür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çevre bir uzunluktur, benzerlik oranıyla aynı oranda değişir. Alanların oranı ise 9’dur."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.4",
+   "prompt": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm’dir?",
+   "options": [
+    "15",
+    "13",
+    "18",
+    "21"
+   ],
+   "explanation": "9² + 12² = 81 + 144 = 225 = 15²."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.4",
+   "prompt": "ABC üçgeninde [DE] // [BC]’dir. |AD| = 3, |DB| = 6 ve |AE| = 4 birimdir. |EC| kaç birimdir?",
+   "options": [
+    "8",
+    "2",
+    "6",
+    "12"
+   ],
+   "explanation": "Tales teoremine göre 3/6 = 4/|EC| olur. Buradan |EC| = 8’dir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.4",
+   "type": "tf",
+   "prompt": "Kenarları 5, 6 ve 8 birim olan üçgen dik üçgendir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "5² + 6² = 61, 8² = 64’tür. Eşit olmadıkları için üçgen dik değildir."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.5",
+   "prompt": "10 m uzunluğundaki bir direk, tepesinden yere 26 m’lik gergin bir telle bağlanıyor. Telin yerdeki ucu direğin dibinden kaç m uzaktadır?",
+   "options": [
+    "24",
+    "16",
+    "20",
+    "36"
+   ],
+   "explanation": "26² − 10² = 676 − 100 = 576 = 24²."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.5",
+   "prompt": "1,8 m boyundaki bir kişi, sokak lambasının dibinden 6 m uzakta dururken gölgesi 3 m oluyor. Lambanın yüksekliği kaç m’dir?",
+   "options": [
+    "5,4",
+    "3,6",
+    "4,8",
+    "9"
+   ],
+   "explanation": "Büyük üçgenin tabanı 6 + 3 = 9 m’dir. h / 9 = 1,8 / 3 eşitliğinden h = 5,4 m bulunur."
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.5",
+   "type": "tf",
+   "prompt": "1/50 ölçekli bir maket evde 6 cm olan duvar, gerçekte 3 metredir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "6 · 50 = 300 cm = 3 m."
+  },
+  {
+   "theme": "Algoritma ve Bilişim",
+   "outcome": "MAT.9.5.1",
+   "prompt": "Algoritma: 1) x = 20 al. 2) x’ten 6 çıkar. 3) x, 6’dan büyükse 2. adıma dön. 4) x’i yaz. Ekrana hangi sayı yazılır?",
+   "options": [
+    "2",
+    "6",
+    "8",
+    "14"
+   ],
+   "explanation": "20 → 14 → 8 → 2. Sayı 2 olunca 6’dan büyük değildir ve yazılır."
+  },
+  {
+   "theme": "Algoritma ve Bilişim",
+   "outcome": "MAT.9.5.1",
+   "type": "tf",
+   "prompt": "Bir algoritmanın adımlarının sırası değiştirilirse sonuç hiçbir zaman değişmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Önce 3 ekle, sonra 2 ile çarp” ile “önce 2 ile çarp, sonra 3 ekle” çoğu zaman farklı sonuç verir."
+  },
+  {
+   "theme": "Algoritma ve Bilişim",
+   "outcome": "MAT.9.5.2",
+   "type": "tf",
+   "prompt": "“p veya q” önermesinin doğru olması için ikisinin de doğru olması gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Veya” bağlacında önermelerden en az birinin doğru olması yeterlidir."
+  },
+  {
+   "theme": "Algoritma ve Bilişim",
+   "outcome": "MAT.9.5.3",
+   "prompt": "“Bazı asal sayılar çifttir.” önermesinin doğru olduğunu göstermek için ne yapmak yeterlidir?",
+   "options": [
+    "Çift olan bir asal sayı bulmak",
+    "Bütün asal sayıları incelemek",
+    "Çift olmayan bir asal bulmak",
+    "Bütün çift sayıları toplamak"
+   ],
+   "explanation": "“Bazı” için tek bir örnek yeterlidir. 2 hem asal hem çifttir."
+  },
+  {
+   "theme": "Algoritma ve Bilişim",
+   "outcome": "MAT.9.5.3",
+   "type": "tf",
+   "prompt": "Bir algoritmadaki “sayı > 10 VE sayı < 20” koşulunu 15 sayısı sağlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "15 hem 10’dan büyük hem 20’den küçüktür. “Ve” bağlacında iki koşul da sağlanmalıdır."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.9.6.2",
+   "prompt": "Bir haberde sütun grafiğinin dikey ekseni 0 yerine 95’ten başlatılmış. Bunun etkisi ne olabilir?",
+   "options": [
+    "Farkları olduğundan büyük gösterir.",
+    "Farkları olduğundan küçük gösterir.",
+    "Verilerin gerçek değerini değiştirir.",
+    "Grafiğin okunmasını olanaksız kılar."
+   ],
+   "explanation": "96 ile 98 arasındaki küçük fark, kısaltılmış eksende çok büyük görünür. Eksene dikkat edilmelidir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.9.6.2",
+   "type": "tf",
+   "prompt": "Ortalaması aynı olan iki sınıfın notlarının dağılımı da kesinlikle aynıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "50-50-50 ile 0-50-100 notlarının ortalaması 50’dir ama dağılımları çok farklıdır."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.9.7.1",
+   "type": "tf",
+   "prompt": "Bir para art arda 5 kez tura geldiyse altıncı atışta yazı gelme olasılığı %50’den fazladır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Atışlar birbirini etkilemez. Hilesiz parada her atışta yazı gelme olasılığı %50’dir."
   }
  ]
 }

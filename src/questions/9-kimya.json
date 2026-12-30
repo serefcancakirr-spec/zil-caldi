@@ -61,7 +61,7 @@
    "outcome": "KİM.9.1.3",
    "prompt": "Bohr modeline göre elektronlar çekirdek etrafında belirli enerji düzeylerinde dolaşır. Modern atom teorisi bu görüşü nasıl değiştirmiştir?",
    "options": [
-    "Elektronun yeri, bulunma olasılığı yüksek bölgelerle (orbitallerle) açıklanır.",
+    "Elektronun yeri orbital denen bölgelerle açıklanır.",
     "Elektronların çekirdeğin içinde bulunduğu kabul edilir.",
     "Atomun bölünemeyen, içi dolu bir küre olduğu kabul edilir.",
     "Elektronların enerjisinin her değeri alabildiği gösterilir."
@@ -229,7 +229,7 @@
    "outcome": "KİM.9.2.9",
    "prompt": "Aynı sıcaklıkta, aynı genişlikteki iki kaba eşit miktarda kolonya (büyük ölçüde etil alkol) ve su konuyor. Kolonya çok daha çabuk buharlaşıyor. Bu gözleme dayanan en uygun hipotez hangisidir?",
    "options": [
-    "Moleküller arası etkileşimi zayıf olan sıvının buhar basıncı daha yüksektir.",
+    "Çekimi zayıf olan sıvının buhar basıncı yüksektir.",
     "Bir sıvının buhar basıncı, miktarı arttıkça artar.",
     "Bir sıvının buhar basıncı, konduğu kabın şekline bağlıdır.",
     "Öz kütlesi büyük olan sıvının buhar basıncı daha yüksektir."
@@ -289,7 +289,7 @@
    "outcome": "KİM.9.3.1",
    "prompt": "Bazı spor çoraplarında koku önleyici olarak gümüş nanoparçacıklar kullanılır. Nanoparçacıklarla ilgili hangisi doğrudur?",
    "options": [
-    "Boyutları 1–100 nanometre arasındadır ve büyük parçalardan farklı özellik gösterebilir.",
+    "Boyutları 1–100 nanometre arasındadır.",
     "Boyutları 1–100 milimetre arasındadır ve çıplak gözle kolayca görülür.",
     "Her zaman aynı maddenin büyük parçasıyla tamamen aynı özellikleri gösterir.",
     "Yalnızca laboratuvarda yapılabilir, atıklardan asla elde edilemez."
@@ -313,7 +313,7 @@
    "outcome": "KİM.9.3.2",
    "prompt": "Bir fabrika, ürününü üretirken çok miktarda atık oluşturuyor. Yeşil kimyanın “atık önleme” ilkesine en uygun çözüm hangisidir?",
    "options": [
-    "Atığı baştan daha az oluşturan bir üretim yöntemine geçmek",
+    "Daha az atık oluşturan yönteme geçmek",
     "Oluşan atığı daha büyük bir depoda bekletmek",
     "Oluşan atığı uzaktaki bir araziye taşımak",
     "Üretimi artırıp atığı aynı oranda sürdürmek"
@@ -361,7 +361,7 @@
    "outcome": "KİM.9.1.3",
    "prompt": "Rutherford, çok ince altın levhaya gönderdiği alfa taneciklerinin çoğunun doğrudan geçtiğini, çok azının geri saptığını gözlemliyor.\nBu gözleme göre aşağıdaki sonuçlardan hangisine ulaşılır?",
    "options": [
-    "Atomun büyük kısmı boşluktur; kütlesi küçük ve pozitif yüklü bir çekirdekte toplanmıştır.",
+    "Atomun büyük bölümü boşluktur.",
     "Atom içi dolu, bölünemez bir küredir.",
     "Elektronlar çekirdeğin içindedir.",
     "Atomun pozitif yükü atoma eşit dağılmıştır."
@@ -421,9 +421,9 @@
    "outcome": "KİM.9.1.8",
    "prompt": "₁₁Na, ₁₂Mg ve ₁₇Cl atomları için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Atom yarıçapı en büyük olan Na, birinci iyonlaşma enerjisi en büyük olan Cl’dir.",
+    "Birinci iyonlaşma enerjisi en büyük olan Cl’dir.",
     "Atom yarıçapı en büyük olan Cl’dir.",
-    "Birinci iyonlaşma enerjisi en büyük olan Na’dır.",
+    "Birinci iyonlaşma enerjisi en küçük olan Cl’dir.",
     "Üçünün de atom yarıçapı eşittir."
    ],
    "explanation": "Üçü de 3. periyottadır. Periyotta soldan sağa proton sayısı artar, elektronlar daha çok çekilir: yarıçap küçülür, iyonlaşma enerjisi artar. En solda Na, en sağda Cl vardır."
@@ -457,7 +457,7 @@
    "outcome": "KİM.9.2.1",
    "prompt": "Metallerin elektriği iyi iletmesi en çok hangisiyle açıklanır?",
    "options": [
-    "Serbestçe hareket edebilen elektronlarla (elektron denizi)",
+    "Serbest hareket eden elektronlarla",
     "Metallerin sıvı olmasıyla",
     "Metallerin iyonlarının yüksüz olmasıyla",
     "Metal atomlarının elektron almasıyla"
@@ -469,7 +469,7 @@
    "outcome": "KİM.9.2.11",
    "prompt": "Bal, sudan çok daha yavaş akar. Bu, balın hangi özelliğinin daha büyük olduğunu gösterir?",
    "options": [
-    "Viskozite (akmaya karşı direnç)",
+    "Viskozite",
     "Buhar basıncı",
     "Yoğunlaşma",
     "Uçuculuk"
@@ -505,8 +505,8 @@
    "outcome": "KİM.9.2.12",
    "prompt": "Cam bir tüpte suyun yüzeyi çukur (içbükey), cıvanın yüzeyi tümsek (dışbükey) görünüyor.\nBunun nedeni hangisidir?",
    "options": [
-    "Suda adezyon kohezyondan büyük, cıvada kohezyon adezyondan büyüktür.",
-    "Suda kohezyon adezyondan büyüktür.",
+    "Suda adezyon, cıvada kohezyon daha büyüktür.",
+    "Suda kohezyon, cıvada adezyon daha büyüktür.",
     "Cıva cama suyunkinden daha çok yapışır.",
     "İki sıvının yoğunlukları eşittir."
    ],
@@ -517,7 +517,7 @@
    "outcome": "KİM.9.2.10",
    "prompt": "Yüksek bir dağda yemek pişirmek, deniz kıyısında pişirmekten daha uzun sürüyor.\nBunun nedeni hangisidir?",
    "options": [
-    "Dağda açık hava basıncı düşük olduğu için su daha düşük sıcaklıkta kaynar.",
+    "Dağda su daha düşük sıcaklıkta kaynar.",
     "Dağda su daha yüksek sıcaklıkta kaynar.",
     "Dağda ocak daha az ısı verir.",
     "Dağda suyun kütlesi azalır."
@@ -529,7 +529,7 @@
    "outcome": "KİM.9.2.5",
    "prompt": "CO₂ molekülündeki bağlar polar olduğu hâlde molekül apolardır. Bunun nedeni hangisidir?",
    "options": [
-    "Molekül doğrusaldır; iki bağın kutupları birbirini dengeler.",
+    "Molekül doğrusaldır, kutuplar dengelenir.",
     "C ile O arasında elektron paylaşımı olmaz.",
     "Molekül kırık doğru (açısal) biçimindedir.",
     "Oksijen ve karbonun elektronegatiflikleri eşittir."
@@ -553,7 +553,7 @@
    "outcome": "KİM.9.3.1",
    "prompt": "Nanoparçacık için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Boyutu yaklaşık 1–100 nanometre olan çok küçük taneciklerdir.",
+    "1–100 nanometre boyutunda taneciktir.",
     "Gözle rahatça görülebilen taneciklerdir.",
     "Yalnızca canlılarda bulunan moleküllerdir.",
     "Boyutu metrelerle ölçülen yapılardır."
@@ -565,7 +565,7 @@
    "outcome": "KİM.9.3.1",
    "prompt": "Aşağıdakilerden hangisi “yeşil kimya” anlayışına uygun bir uygulamadır?",
    "options": [
-    "Zararsız ve geri dönüştürülebilir maddelerle üretim yapmak",
+    "Geri dönüştürülebilir madde kullanmak",
     "Atıkları akarsulara boşaltmak",
     "Daha çok enerji harcayan yöntemleri seçmek",
     "Zehirli çözücüleri artırmak"
@@ -577,8 +577,8 @@
    "outcome": "KİM.9.3.2",
    "prompt": "Bir fabrika, ürettiği metal nanoparçacık atıklarını arıtmadan doğaya bırakıyor.\nBu durumun en olası sonucu hangisidir?",
    "options": [
-    "Su ve topraktaki canlılara zarar verebilir.",
-    "Toprağın verimini kesinlikle artırır.",
+    "Su ve topraktaki canlılara zarar verir.",
+    "Toprağın verimini her durumda artırır.",
     "Havayı temizler.",
     "Hiçbir etkisi olmaz."
    ],
@@ -601,7 +601,7 @@
    "outcome": "KİM.9.3.2",
    "prompt": "Gümüş nanoparçacıklı çorapların çok yıkanması sonucu atık suya karışan gümüşün en olası zararı hangisidir?",
    "options": [
-    "Arıtma tesislerindeki ve doğadaki yararlı bakterileri öldürebilir.",
+    "Doğadaki yararlı bakterileri öldürebilir.",
     "Suyu tatlandırır.",
     "Suyun kaynama noktasını belirgin biçimde artırır.",
     "Çorapların rengini değiştirir."
@@ -613,7 +613,7 @@
    "outcome": "KİM.9.3.1",
    "prompt": "Aynı malzemenin nanoparçacık hâli, büyük parçasına göre kimyasal tepkimelerde çok daha etkin oluyor.\nBunun en önemli nedeni hangisidir?",
    "options": [
-    "Nanoparçacıkların kütlesine göre yüzey alanı çok büyüktür.",
+    "Kütlelerine göre yüzeyleri çok büyüktür.",
     "Nanoparçacıkların atomları farklı bir elementtir.",
     "Nanoparçacıklar daha ağırdır.",
     "Nanoparçacıklar ısı iletmez."
@@ -625,8 +625,8 @@
    "outcome": "KİM.9.3.2",
    "prompt": "Nanoteknoloji ürünlerinin zararlarını azaltmak için bir tüketicinin yapabileceği en uygun davranış hangisidir?",
    "options": [
-    "Ürün etiketini okuyup gereksiz nano katkılı ürünleri tercih etmemek",
-    "Bu ürünleri lavaboya dökmek",
+    "Gereksiz nano katkılı ürünü almamak",
+    "Bu ürünlerin artanını lavaboya dökmek",
     "Ürünleri daha sık yıkamak",
     "Atıkları evsel çöple yakmak"
    ],
@@ -637,12 +637,1056 @@
    "outcome": "KİM.9.3.2",
    "prompt": "Bir belediye, nano katkılı ürün atıkları için ayrı toplama kutuları koyuyor ve üreticilerden ürünlere uyarı etiketi eklemelerini istiyor.\nBu önlemler en çok hangi amaca hizmet eder?",
    "options": [
-    "Nanoparçacıkların kontrolsüz biçimde doğaya karışmasını önlemek",
+    "Nanoparçacığın doğaya karışmasını önlemek",
     "Ürünlerin satışını artırmak",
     "Ürünlerin fiyatını düşürmek",
     "Nanoteknolojinin kullanımını tamamen yasaklamak"
    ],
    "explanation": "Ayrı toplama ve uyarı etiketi, atıkların doğru yere gitmesini ve tüketicinin bilinçlenmesini sağlar. Amaç teknolojiyi yasaklamak değil, zararını azaltmaktır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.1",
+   "prompt": "İlaçlardaki etken maddelerin nasıl hazırlanacağını araştıran bir kimyager en çok hangi alt dalda çalışır?",
+   "options": [
+    "Organik kimya",
+    "Fizikokimya",
+    "Polimer kimyası",
+    "Elektrokimya"
+   ],
+   "explanation": "Pek çok ilacın etken maddesi karbon içeren organik bileşiklerdir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.1",
+   "prompt": "Plastik şişe ve naylon ipliğin yapısını inceleyen kimya alt dalı hangisidir?",
+   "options": [
+    "Polimer kimyası",
+    "Biyokimya",
+    "Analitik kimya",
+    "Anorganik kimya"
+   ],
+   "explanation": "Plastik ve naylon, küçük birimlerin uzun zincirler oluşturmasıyla elde edilen polimerlerdir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.1",
+   "prompt": "Vücutta besinlerin enerjiye dönüşürken geçirdiği tepkimeleri hangi alt dal inceler?",
+   "options": [
+    "Biyokimya",
+    "Polimer kimyası",
+    "Fizikokimya",
+    "Endüstriyel kimya"
+   ],
+   "explanation": "Biyokimya, canlılardaki kimyasal maddeleri ve tepkimeleri inceler."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.1",
+   "type": "tf",
+   "prompt": "Gübre üretimi, kimyanın tarıma sağladığı katkılardan biridir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Azotlu gübreler bitkilerin gelişimini destekler. Ancak fazlası toprağa ve suya zarar verir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.1",
+   "type": "tf",
+   "prompt": "Günlük hayatta kullanılan doğal ürünlerin içinde kimyasal madde bulunmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Su, tuz ve limondaki sitrik asit dâhil bütün maddeler kimyasaldır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.2",
+   "prompt": "Bir temizlik ürününün üzerinde alev resmi bulunan uyarı işareti vardır. Bu ürün nasıl saklanmalıdır?",
+   "options": [
+    "Ateşten ve ısıdan uzakta",
+    "Güneş gören pencere önünde",
+    "Çalışan fırının yanında",
+    "Kapağı açık hâlde ocakta"
+   ],
+   "explanation": "Alev işareti ürünün yanıcı olduğunu gösterir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.2",
+   "prompt": "Üzerinde bir eli ve metali aşındıran damla resmi olan ürünü kullanırken ne yapılmalıdır?",
+   "options": [
+    "Eldiven ve gözlük takılmalı",
+    "Ürün koklanarak denenmeli",
+    "Ürün çıplak elle sürülmeli",
+    "Ürün su şişesine boşaltılmalı"
+   ],
+   "explanation": "Bu işaret maddenin aşındırıcı olduğunu gösterir. Deri ve göz korunmalıdır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.2",
+   "prompt": "Laboratuvarda koluna seyreltik asit sıçrayan bir öğrenci ilk olarak ne yapmalıdır?",
+   "options": [
+    "Kolunu bol suyla yıkamalı",
+    "Üzerine krem sürmeli",
+    "Bezle sıkıca sarmalı",
+    "Kurumasını beklemeli"
+   ],
+   "explanation": "Bol su asidi uzaklaştırır. Ardından öğretmene haber verilir ve gerekirse sağlık kuruluşuna gidilir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.2",
+   "type": "tf",
+   "prompt": "Bilinmeyen bir kimyasalı tanımanın en güvenli yolu tadına bakmaktır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kimyasallar asla tadılmaz ve doğrudan koklanmaz. Etiketi ve güvenlik bilgi formu okunur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.3",
+   "prompt": "Atomu “içi dolu, bölünemeyen küre” olarak tanımlayan bilim insanı kimdir?",
+   "options": [
+    "Dalton",
+    "Thomson",
+    "Rutherford",
+    "Bohr"
+   ],
+   "explanation": "Elektronun ve çekirdeğin bulunması, atomun bölünebilir olduğunu gösterdi."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.3",
+   "prompt": "Thomson’ın üzümlü kek modeli hangi keşfe dayanır?",
+   "options": [
+    "Elektronun bulunmasına",
+    "Nötronun bulunmasına",
+    "Çekirdeğin bulunmasına",
+    "Orbitallerin bulunmasına"
+   ],
+   "explanation": "Thomson elektronu keşfetti ve onu pozitif yüklü kürenin içinde düşündü."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.3",
+   "prompt": "Atom modellerinin zamanla değişmesi bilim hakkında neyi gösterir?",
+   "options": [
+    "Yeni kanıtlarla bilginin gelişebildiğini",
+    "Eski bilim insanlarının hiç çalışmadığını",
+    "Bilimsel bilginin güvenilmez olduğunu",
+    "Modellerin deneye gerek duymadığını"
+   ],
+   "explanation": "Her model, o günkü kanıtları açıklar. Yeni deneyler modeli geliştirir veya değiştirir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.3",
+   "type": "tf",
+   "prompt": "Modern atom modelinde elektronun yeri kesin bir yörüngeyle değil, bulunma olasılığıyla anlatılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Elektronun bulunma olasılığının yüksek olduğu bölgelere orbital denir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.4",
+   "prompt": "Çok elektronlu bir atomda 2s, 2p, 3s ve 1s orbitallerinden enerjisi en yüksek olan hangisidir?",
+   "options": [
+    "3s",
+    "2p",
+    "2s",
+    "1s"
+   ],
+   "explanation": "Enerji sıralaması 1s < 2s < 2p < 3s şeklindedir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.4",
+   "prompt": "4s orbitalinin n + l değeri kaçtır? (s için l = 0)",
+   "options": [
+    "4",
+    "0",
+    "3",
+    "5"
+   ],
+   "explanation": "n = 4, l = 0 olduğu için n + l = 4 olur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.4",
+   "prompt": "3d orbitalinin enerjisi neden 4s’ten yüksektir?",
+   "options": [
+    "n + l değeri daha büyüktür.",
+    "n değeri daha büyüktür.",
+    "l değeri sıfıra eşittir.",
+    "Daha az elektron alır."
+   ],
+   "explanation": "3d için 3 + 2 = 5, 4s için 4 + 0 = 4’tür. n + l büyüdükçe enerji artar."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.4",
+   "type": "tf",
+   "prompt": "n + l değerleri eşit olan iki orbitalden n değeri büyük olanın enerjisi daha düşüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Eşitlikte n değeri büyük olanın enerjisi daha yüksektir. Örneğin 4p’nin enerjisi 3d’den yüksektir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.5",
+   "prompt": "₇N atomunun temel hâlinde 2p orbitallerinde kaç eşleşmemiş elektron vardır?",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "5"
+   ],
+   "explanation": "1s² 2s² 2p³ dizilimindeki üç elektron, Hund kuralına göre üç 2p orbitaline tek tek yerleşir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.5",
+   "prompt": "Bir orbitalde en çok kaç elektron bulunabilir?",
+   "options": [
+    "2",
+    "1",
+    "6",
+    "8"
+   ],
+   "explanation": "Pauli ilkesine göre bir orbitalde zıt spinli en çok iki elektron bulunur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.5",
+   "type": "tf",
+   "prompt": "₁₂Mg atomunun elektron dizilimi 1s² 2s² 2p⁸ şeklindedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "p orbitalleri en çok 6 elektron alır. Doğrusu 1s² 2s² 2p⁶ 3s²’dir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.6",
+   "prompt": "Elektron dizilimi 1s² 2s² 2p⁴ ile biten element hangi periyot ve gruptadır?",
+   "options": [
+    "2. periyot, 6A grubu",
+    "2. periyot, 4A grubu",
+    "4. periyot, 2A grubu",
+    "6. periyot, 2A grubu"
+   ],
+   "explanation": "En büyük katman numarası 2, değerlik elektron sayısı 2 + 4 = 6’dır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.6",
+   "prompt": "Kararlı oldukları için tepkimeye girme eğilimi çok düşük olan 8A grubu elementlerine ne ad verilir?",
+   "options": [
+    "Soy gazlar",
+    "Halojenler",
+    "Alkali metaller",
+    "Toprak alkali metaller"
+   ],
+   "explanation": "Helyum, neon ve argon soy gazlardır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.6",
+   "type": "tf",
+   "prompt": "Aynı gruptaki A grubu elementlerinin değerlik elektron sayıları genellikle aynıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden kimyasal özellikleri de benzerdir. 8A’daki helyum bir istisnadır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.7",
+   "prompt": "₁₇Cl atomu kararlı bir iyon oluştururken ne yapar?",
+   "options": [
+    "1 elektron alır.",
+    "1 elektron verir.",
+    "7 elektron alır.",
+    "7 elektron verir."
+   ],
+   "explanation": "Klorun son katmanında 7 elektron vardır. Bir elektron alarak Cl⁻ iyonunu oluşturur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.7",
+   "prompt": "₁₃Al³⁺ iyonunun kaç elektronu vardır?",
+   "options": [
+    "10",
+    "3",
+    "13",
+    "16"
+   ],
+   "explanation": "Atom 13 elektronun 3’ünü verir: 13 − 3 = 10."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.7",
+   "prompt": "Pozitif yüklü iyonlara ne ad verilir?",
+   "options": [
+    "Katyon",
+    "Anyon",
+    "Nötron",
+    "İzotop"
+   ],
+   "explanation": "Katyon elektron vererek, anyon ise elektron alarak oluşur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.7",
+   "type": "tf",
+   "prompt": "Bir atom iyon oluştururken çekirdeğindeki proton sayısı değişir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İyon oluşurken yalnızca elektron sayısı değişir. Proton sayısı elementin kimliğidir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.8",
+   "prompt": "Aynı periyotta soldan sağa gidildikçe genel olarak hangisi artar?",
+   "options": [
+    "Elektronegatiflik",
+    "Atom yarıçapı",
+    "Metalik özellik",
+    "Katman sayısı"
+   ],
+   "explanation": "Çekirdek yükü arttıkça bağ elektronlarını çekme gücü artar, yarıçap ise azalır."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.8",
+   "prompt": "Bir atomdan elektron koparmak için gereken enerjiye ne ad verilir?",
+   "options": [
+    "İyonlaşma enerjisi",
+    "Elektron ilgisi",
+    "Bağ enerjisi",
+    "Kafes enerjisi"
+   ],
+   "explanation": "Gaz hâlindeki nötr bir atomdan bir elektron koparmak için gereken enerji birinci iyonlaşma enerjisidir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.9.1.8",
+   "type": "tf",
+   "prompt": "Flor (F), periyodik tablonun elektronegatifliği en düşük elementidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Flor, elektronegatifliği en yüksek olan elementtir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.1",
+   "prompt": "Metalik bağ hangisiyle açıklanır?",
+   "options": [
+    "Metal iyonları ile elektron denizi arasındaki çekim",
+    "İki ametal arasında ortaklaşa kullanılan elektronlar",
+    "Katyon ile anyon arasındaki güçlü çekim kuvveti",
+    "Moleküller arasında oluşan geçici zayıf çekimler"
+   ],
+   "explanation": "Metallerin değerlik elektronları serbestçe hareket eder ve pozitif iyonları bir arada tutar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.1",
+   "prompt": "Altının çok ince levhalar hâline getirilebilmesinin nedeni nedir?",
+   "options": [
+    "Atom katmanlarının kopmadan kayabilmesi",
+    "Atomların arasında hiç çekim olmaması",
+    "Altının oda sıcaklığında sıvı olması",
+    "Altının moleküllerden oluşmuş olması"
+   ],
+   "explanation": "Katmanlar kayarken elektron denizi atomları bir arada tutmayı sürdürür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.1",
+   "prompt": "Hangi maddede atomlar metalik bağla bir arada durur?",
+   "options": [
+    "Demir çivi",
+    "Şeker",
+    "Sofra tuzu",
+    "Kuru buz"
+   ],
+   "explanation": "Demir bir metaldir. Şeker ve kuru buz kovalent, sofra tuzu ise iyonik bağlıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.1",
+   "type": "tf",
+   "prompt": "Metalik bağda her elektron yalnızca tek bir atoma aittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Değerlik elektronları metalin bütününe yayılmıştır ve serbest dolaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.2",
+   "prompt": "₁₁Na ile ₉F arasında bağ oluşurken ne olur?",
+   "options": [
+    "Na elektron verir, F elektron alır.",
+    "F elektron verir, Na elektron alır.",
+    "İkisi de birer elektron verir.",
+    "İkisi elektronları ortaklaşa kullanır."
+   ],
+   "explanation": "Oluşan Na⁺ ve F⁻ iyonları birbirini çeker. Bu iyonik bağdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.2",
+   "prompt": "₁₂Mg ile ₁₇Cl arasında oluşan iyonik bileşiğin formülü hangisidir?",
+   "options": [
+    "MgCl₂",
+    "MgCl",
+    "Mg₂Cl",
+    "Mg₂Cl₃"
+   ],
+   "explanation": "Mg²⁺ iyonunun yükünü iki Cl⁻ iyonu dengeler."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.2",
+   "prompt": "İyonik bileşiklerin erime noktalarının yüksek olmasının nedeni nedir?",
+   "options": [
+    "Zıt yüklü iyonların güçlü çekimi",
+    "Moleküllerin çok hafif olması",
+    "Elektronların serbest dolaşması",
+    "İyonların birbirini hep itmesi"
+   ],
+   "explanation": "Kristaldeki güçlü elektrostatik çekimi yenmek için çok enerji gerekir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.2",
+   "type": "tf",
+   "prompt": "İyonik bağ genellikle bir metal ile bir ametal arasında oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Metal elektron verir, ametal elektron alır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.3",
+   "prompt": "Kovalent bağ nasıl oluşur?",
+   "options": [
+    "Elektronların ortaklaşa kullanılmasıyla",
+    "Elektronların tamamen verilmesiyle",
+    "Serbest elektronların akmasıyla",
+    "Protonların alınıp verilmesiyle"
+   ],
+   "explanation": "Kovalent bağda atomlar elektron çiftlerini paylaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.3",
+   "prompt": "O₂ molekülündeki bağ için hangisi doğrudur?",
+   "options": [
+    "Apolar kovalent bağdır.",
+    "Polar kovalent bağdır.",
+    "İyonik bağdır.",
+    "Metalik bağdır."
+   ],
+   "explanation": "Aynı iki atom elektronları eşit çeker. Bu nedenle bağ apolardır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.3",
+   "prompt": "HCl molekülünde bağ elektronları klora daha yakındır. Bunun nedeni nedir?",
+   "options": [
+    "Klorun elektronegatifliği büyüktür.",
+    "Klorun kütlesi hidrojenden küçüktür.",
+    "Hidrojenin elektronu hiç yoktur.",
+    "Klor elektronunu tamamen verir."
+   ],
+   "explanation": "Elektronegatifliği büyük olan atom bağ elektronlarını kendine daha çok çeker."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.3",
+   "type": "tf",
+   "prompt": "Suyun hidrojen ve oksijen atomları arasındaki bağ iyonik bağdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hidrojen ve oksijen ametaldir. Aralarında polar kovalent bağ vardır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.4",
+   "prompt": "Su (H₂O) molekülünün Lewis yapısında oksijen atomunda kaç ortaklanmamış elektron çifti bulunur? (₁H, ₈O)",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "4"
+   ],
+   "explanation": "Oksijenin 6 değerlik elektronunun 2’si bağlara katılır. Kalan 4 elektron 2 çift oluşturur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.4",
+   "prompt": "N₂ molekülünde iki azot atomu arasında kaç bağ vardır? (₇N)",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "5"
+   ],
+   "explanation": "Azotun 5 değerlik elektronu vardır. Sekize tamamlamak için üç elektron çifti ortaklaşılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.4",
+   "prompt": "Lewis nokta yapısında bir element sembolünün çevresindeki noktalar neyi gösterir?",
+   "options": [
+    "Değerlik elektronlarını",
+    "Çekirdekteki protonları",
+    "Toplam nötron sayısını",
+    "Boş orbital sayısını"
+   ],
+   "explanation": "Yalnızca son katmandaki elektronlar nokta ile gösterilir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.4",
+   "prompt": "CH₄ molekülünün Lewis yapısında kaç ortaklanmış elektron çifti vardır? (₁H, ₆C)",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "8"
+   ],
+   "explanation": "Karbon dört hidrojenin her biriyle birer çift paylaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.4",
+   "type": "tf",
+   "prompt": "CO₂ molekülünde karbon atomu ile her bir oksijen arasında tekli bağ vardır. (₆C, ₈O)",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Karbon her oksijenle ikili bağ yapar: O=C=O."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.5",
+   "prompt": "Aşağıdaki moleküllerden hangisi polardır?",
+   "options": [
+    "NH₃",
+    "N₂",
+    "CH₄",
+    "CO₂"
+   ],
+   "explanation": "NH₃’te azot üzerindeki ortaklanmamış çift nedeniyle yük dağılımı simetrik değildir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.5",
+   "prompt": "Su molekülünün polar olmasının nedeni nedir?",
+   "options": [
+    "Polar bağlar ve açısal şekil",
+    "Apolar bağlar ve doğrusal şekil",
+    "Aynı tür atomlardan oluşması",
+    "Hiç ortaklanmamış çift olmaması"
+   ],
+   "explanation": "Açısal şekil nedeniyle bağların etkileri birbirini yok etmez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.5",
+   "prompt": "Yağın suyla karışmaması nasıl açıklanır?",
+   "options": [
+    "Yağ apolar, su polardır.",
+    "Yağ polar, su apolardır.",
+    "İkisi de apolardır.",
+    "İkisi de iyoniktir."
+   ],
+   "explanation": "Benzer benzeri çözer: Polar maddeler polar, apolar maddeler apolar çözücülerde daha iyi çözünür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.5",
+   "type": "tf",
+   "prompt": "CCl₄ molekülünde bağlar polar olduğu hâlde molekül apolardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dört özdeş bağ düzgün dörtyüzlü biçimde yerleşir ve etkileri birbirini yok eder."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.6",
+   "prompt": "CO bileşiğinin adı hangisidir?",
+   "options": [
+    "Karbon monoksit",
+    "Karbon dioksit",
+    "Kalsiyum oksit",
+    "Karbür"
+   ],
+   "explanation": "Ametal bileşiklerinde atom sayıları Yunanca ön eklerle belirtilir. “Mono” bir demektir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.6",
+   "prompt": "Demir(III) oksit bileşiğinin formülü hangisidir?",
+   "options": [
+    "Fe₂O₃",
+    "FeO",
+    "Fe₃O₂",
+    "FeO₃"
+   ],
+   "explanation": "Fe³⁺ ve O²⁻ iyonlarının yükleri 2 · 3 = 3 · 2 olacak biçimde dengelenir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.6",
+   "prompt": "Kabartma tozunun içindeki NaHCO₃ bileşiğinin adı hangisidir?",
+   "options": [
+    "Sodyum bikarbonat",
+    "Sodyum karbonat",
+    "Sodyum hidroksit",
+    "Sodyum nitrat"
+   ],
+   "explanation": "HCO₃⁻ iyonunun adı bikarbonattır (hidrojen karbonat)."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.6",
+   "type": "tf",
+   "prompt": "N₂O₅ bileşiğinin adı azot dioksittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Adı diazot pentaoksittir: iki azot (di), beş oksijen (penta)."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.7",
+   "prompt": "Etil alkol (C₂H₅OH) molekülleri arasındaki en güçlü etkileşim hangisidir?",
+   "options": [
+    "Hidrojen bağı",
+    "London kuvvetleri",
+    "İyonik bağ",
+    "Metalik bağ"
+   ],
+   "explanation": "Oksijene bağlı hidrojen, komşu molekülün oksijeniyle hidrojen bağı kurar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.7",
+   "prompt": "HCl molekülleri arasında London kuvvetlerinin yanında hangi etkileşim bulunur?",
+   "options": [
+    "Dipol-dipol",
+    "Hidrojen bağı",
+    "İyon-dipol",
+    "Metalik bağ"
+   ],
+   "explanation": "HCl polardır. Hidrojen bağı için hidrojenin F, O veya N’ye bağlı olması gerekir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.7",
+   "prompt": "Sofra tuzu suda çözündüğünde iyonlarla su molekülleri arasında hangi etkileşim oluşur?",
+   "options": [
+    "İyon-dipol",
+    "London",
+    "Dipol-dipol",
+    "Metalik bağ"
+   ],
+   "explanation": "Su molekülünün kısmi yüklü uçları Na⁺ ve Cl⁻ iyonlarını çevreler."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.7",
+   "type": "tf",
+   "prompt": "Hidrojen bağı, bir su molekülünün içindeki H ile O atomları arasındaki bağdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Molekül içindeki bağ kovalenttir. Hidrojen bağı ayrı moleküller arasında oluşur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.8",
+   "prompt": "Kurşun kalemin ucundaki grafit, kâğıda sürtülünce iz bırakır. Bunun nedeni nedir?",
+   "options": [
+    "Katmanları arasındaki etkileşimin zayıf olması",
+    "Kâğıttaki oksijenle hızla tepkimeye girmesi",
+    "Sürtünmenin etkisiyle eriyip sıvılaşması",
+    "Atomları arasında hiç bağ bulunmaması"
+   ],
+   "explanation": "Grafitin katmanları birbiri üzerinden kolayca kayar ve kâğıtta kalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.8",
+   "prompt": "Elmasın çok sert olmasının nedeni nedir?",
+   "options": [
+    "Atomların güçlü kovalent ağ kurması",
+    "Moleküllerin zayıf kuvvetle durması",
+    "İçinde serbest metal iyonu olması",
+    "Katmanlarının kolayca kayması"
+   ],
+   "explanation": "Her karbon atomu dört karbon atomuna güçlü kovalent bağla bağlanır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.8",
+   "prompt": "Aşağıdakilerden hangisi amorf bir katıdır?",
+   "options": [
+    "Cam",
+    "Elmas",
+    "Sofra tuzu",
+    "Buz"
+   ],
+   "explanation": "Amorf katılarda tanecikler düzenli bir sıralanma göstermez."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.8",
+   "prompt": "Kuru buz (katı CO₂) oda koşullarında neden kolayca süblimleşir?",
+   "options": [
+    "Moleküller arası çekim zayıftır.",
+    "İyonlar arası çekim güçlüdür.",
+    "Atomları arasında bağ yoktur.",
+    "Yapısı elektron denizidir."
+   ],
+   "explanation": "Moleküler katılarda moleküller zayıf kuvvetlerle bir arada durur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.8",
+   "type": "tf",
+   "prompt": "İyonik katılar, çekiçle vurulduğunda metaller gibi levha hâline gelir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Katman kayınca aynı yüklü iyonlar karşı karşıya gelir ve birbirini iter. Kristal kırılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.9",
+   "prompt": "Kapalı kaptaki suyun sıcaklığı artırılıyor. Suyun denge buhar basıncı nasıl değişir?",
+   "options": [
+    "Artar.",
+    "Azalır.",
+    "Değişmez.",
+    "Sıfır olur."
+   ],
+   "explanation": "Sıcaklık arttıkça daha çok molekül gaz hâline geçer."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.9",
+   "prompt": "Aynı sıcaklıkta hangi sıvının buhar basıncı en büyüktür?",
+   "options": [
+    "Tanecikleri arası çekimi en zayıf olan",
+    "Tanecikleri arası çekimi en güçlü olan",
+    "Kaynama noktası en yüksek olan",
+    "Kaptaki miktarı en fazla olan"
+   ],
+   "explanation": "Çekim zayıfsa moleküller sıvıdan daha kolay ayrılır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.9",
+   "prompt": "“Suya tuz eklenirse buhar basıncı düşer.” hipotezini sınamak için hangi iki kap karşılaştırılmalıdır?",
+   "options": [
+    "Aynı sıcaklıkta saf su ve tuzlu su",
+    "Farklı sıcaklıkta iki saf su",
+    "Aynı sıcaklıkta iki saf su",
+    "Farklı sıcaklıkta tuzlu su ve yağ"
+   ],
+   "explanation": "Yalnızca araştırılan değişken (tuz) farklı olmalı, sıcaklık aynı tutulmalıdır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.9",
+   "type": "tf",
+   "prompt": "Kapalı bir kapta sıvının miktarı iki katına çıkarılırsa aynı sıcaklıkta denge buhar basıncı da iki katına çıkar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Denge buhar basıncı sıvının cinsine ve sıcaklığa bağlıdır, miktarına bağlı değildir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.9",
+   "type": "tf",
+   "prompt": "Eter gibi uçucu sıvıların buhar basıncı, aynı sıcaklıktaki suyunkinden büyüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Eter molekülleri arasındaki çekim, sudaki hidrojen bağlarından zayıftır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.10",
+   "prompt": "Bir sıvı ne zaman kaynar?",
+   "options": [
+    "Buhar basıncı dış basınca eşit olunca",
+    "Buhar basıncı tamamen sıfır olunca",
+    "Sıcaklığı her zaman 100 °C olunca",
+    "Kaptaki sıvının yarısı bitince"
+   ],
+   "explanation": "Dış basınç değişirse kaynama sıcaklığı da değişir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.10",
+   "prompt": "Saf suya tuz eklenirse kaynamaya başlama sıcaklığı nasıl değişir?",
+   "options": [
+    "Yükselir.",
+    "Düşer.",
+    "Değişmez.",
+    "Sıfıra iner."
+   ],
+   "explanation": "Uçucu olmayan madde buhar basıncını düşürür. Suyun kaynaması için daha yüksek sıcaklık gerekir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.10",
+   "prompt": "Üç sıvının kaynama noktaları 35 °C, 78 °C ve 100 °C’dir. Tanecikleri arası çekimin en zayıf olduğu sıvı hangisidir?",
+   "options": [
+    "35 °C’de kaynayan",
+    "78 °C’de kaynayan",
+    "100 °C’de kaynayan",
+    "Üçü de aynıdır."
+   ],
+   "explanation": "Çekim zayıfsa sıvı daha düşük sıcaklıkta kaynar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.10",
+   "type": "tf",
+   "prompt": "Ocağın altı daha çok açılırsa kaynayan saf suyun sıcaklığı 100 °C’nin çok üstüne çıkar. (Deniz seviyesi)",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kaynama sürerken sıcaklık sabit kalır. Yalnızca buharlaşma hızlanır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.11",
+   "prompt": "Bir sıvının akmaya karşı gösterdiği dirence ne ad verilir?",
+   "options": [
+    "Viskozite",
+    "Yüzey gerilimi",
+    "Buhar basıncı",
+    "Yoğunluk"
+   ],
+   "explanation": "Viskozitesi büyük olan sıvılar yavaş akar."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.11",
+   "prompt": "Aynı eğimli camdan aynı anda bırakılan damlalardan en önce hangisi aşağı iner? (Hepsi oda sıcaklığında)",
+   "options": [
+    "Su",
+    "Bal",
+    "Zeytinyağı",
+    "Pekmez"
+   ],
+   "explanation": "Suyun viskozitesi ötekilerden küçüktür."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.11",
+   "prompt": "Motor yağının ısınınca daha kolay akması neyi gösterir?",
+   "options": [
+    "Sıcaklık artınca viskozite azalır.",
+    "Sıcaklık artınca viskozite artar.",
+    "Viskozite yalnızca kütleye bağlıdır.",
+    "Viskozite sıcaklıktan etkilenmez."
+   ],
+   "explanation": "Isınan taneciklerin hareketi artar ve aralarındaki çekimi yenmeleri kolaylaşır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.11",
+   "type": "tf",
+   "prompt": "Tanecikleri arasındaki çekim kuvveti büyük olan sıvıların viskozitesi genellikle büyüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Gliserindeki çok sayıda hidrojen bağı bu sıvının yavaş akmasına neden olur."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.12",
+   "prompt": "Su damlalarının pencere camına tutunmasını sağlayan kuvvet hangisidir?",
+   "options": [
+    "Adezyon",
+    "Kohezyon",
+    "Kaldırma",
+    "Sürtünme"
+   ],
+   "explanation": "Adezyon, farklı cins tanecikler arasındaki çekimdir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.12",
+   "prompt": "Yağmur damlasının dağılmadan bir arada durmasını hangi kuvvet sağlar?",
+   "options": [
+    "Kohezyon",
+    "Adezyon",
+    "Kaldırma",
+    "Metalik bağ"
+   ],
+   "explanation": "Kohezyon, aynı cins tanecikler arasındaki çekimdir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.12",
+   "prompt": "Mum sürülmüş yüzeyde su yayılmayıp boncuk gibi toplanıyor. Bunun nedeni nedir?",
+   "options": [
+    "Kohezyon adezyondan büyüktür.",
+    "Adezyon kohezyondan büyüktür.",
+    "Su mumu hızla çözmektedir.",
+    "Mum suyu buharlaştırmaktadır."
+   ],
+   "explanation": "Su molekülleri birbirini, mumun çektiğinden daha güçlü çeker."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.12",
+   "type": "tf",
+   "prompt": "Kâğıt havlunun suyu yukarı çekmesinde kılcallık etkilidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Su, liflere adezyonla tutunur ve ince boşluklarda yükselir."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.13",
+   "prompt": "Bazı böcekler suyun üstünde batmadan yürür. Bunu sağlayan özellik hangisidir?",
+   "options": [
+    "Yüzey gerilimi",
+    "Viskozite",
+    "Buhar basıncı",
+    "Öz ısı"
+   ],
+   "explanation": "Yüzeydeki moleküller içeriye doğru çekilir ve yüzey gergin bir zar gibi davranır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.13",
+   "prompt": "Su ısıtılırsa yüzey gerilimi nasıl değişir?",
+   "options": [
+    "Azalır.",
+    "Artar.",
+    "Değişmez.",
+    "Önce artar, sonra azalır."
+   ],
+   "explanation": "Sıcaklık arttıkça moleküller arası çekimin etkisi azalır."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.13",
+   "prompt": "Çamaşır yıkarken deterjan kullanmanın yüzey gerilimiyle ilgisi nedir?",
+   "options": [
+    "Düşürerek suyun kumaşa girmesini kolaylaştırır.",
+    "Yükselterek suyun kumaşta kalmasını önler.",
+    "Hiç değiştirmeyip yalnızca suyu ısıtır.",
+    "Yükselterek kirin kumaşa yapışmasını sağlar."
+   ],
+   "explanation": "Yüzey gerilimi düşen su liflerin arasına daha kolay girer."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.13",
+   "prompt": "Deterjanın etkisini araştıran öğrenci, bir madeni paranın üstüne damla damla su koyup sayıyor. Kontrol grubu hangisi olmalıdır?",
+   "options": [
+    "Deterjansız su",
+    "Çok deterjanlı su",
+    "Az deterjanlı su",
+    "Sıcak deterjanlı su"
+   ],
+   "explanation": "Kontrol grubunda araştırılan etken bulunmaz."
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.9.2.13",
+   "type": "tf",
+   "prompt": "Su damlasının küreye yakın olması, yüzey geriliminin yüzeyi olabildiğince büyütmesindendir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yüzey gerilimi yüzeyi küçültür. Aynı hacimde en küçük yüzeyi olan şekil küredir."
+  },
+  {
+   "theme": "Sürdürülebilirlik",
+   "outcome": "KİM.9.3.1",
+   "type": "tf",
+   "prompt": "Bir nanometre, metrenin milyarda biridir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "1 nm = 10⁻⁹ m’dir. Nanoparçacıkların boyutu yaklaşık 1–100 nm arasındadır."
   }
  ]
 }

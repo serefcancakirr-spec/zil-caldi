@@ -27,7 +27,7 @@
    "outcome": "TAR.9.1.1",
    "prompt": "Bir belediye, şehrin eski çarşısını onarmadan önce çarşının geçmişte nasıl kullanıldığını, hangi esnafın nerede çalıştığını araştırıyor. Bu durum tarih öğrenmenin hangi faydasını gösterir?",
    "options": [
-    "Geçmişten edinilen bilgilerin bugünkü kararlara ışık tutmasını",
+    "Geçmiş bilgisinin bugünkü kararlara ışık tutmasını",
     "Gelecekte olacak olayların kesin olarak bilinmesini",
     "Geçmişteki olayların aynen yeniden yaşanmasını",
     "Tarihsel olayların yalnızca tek bir yorumunun olmasını"
@@ -75,10 +75,10 @@
    "outcome": "TAR.9.1.3",
    "prompt": "Bir tarihçi araştırmasında şu aşamaları izliyor: konuyu seçiyor, kaynakları tarıyor, topladığı verileri sınıflandırıyor, kaynakların güvenilirliğini sınıyor ve sonunda bilgileri birleştirip yazıya döküyor. Kaynakların güvenilirliğini sınadığı aşamaya ne ad verilir?",
    "options": [
-    "Tahlil ve tenkit (kaynak eleştirisi)",
+    "Tenkit (kaynak eleştirisi)",
     "Terkip (sentez)",
     "Tasnif (sınıflandırma)",
-    "Tarama (kaynak toplama)"
+    "Tarama (kaynakları toplama)"
    ],
    "explanation": "Tarih yönteminde kaynakların doğruluğunun ve güvenilirliğinin sınanması tahlil ve tenkittir. Terkip, sınanmış bilgilerin birleştirilerek yorumlanmasıdır."
   },
@@ -87,7 +87,7 @@
    "outcome": "TAR.9.1.4",
    "prompt": "Bir arşivdeki eski belgeler taranarak çevrim içi bir veri tabanına yükleniyor. Bu dijitalleşmenin tarih araştırmalarına etkisi hangisidir?",
    "options": [
-    "Farklı yerlerdeki araştırmacılar belgelere daha kolay ulaşabilir.",
+    "Araştırmacılar belgelere uzaktan ulaşabilir.",
     "Belgelerin yorumlanmasına artık hiç gerek kalmaz.",
     "Belgeler üzerinde kaynak eleştirisi yapılamaz hâle gelir.",
     "Belgelerin içeriği otomatik olarak doğrulanmış olur."
@@ -147,7 +147,7 @@
    "outcome": "TAR.9.2.2",
    "prompt": "Eski Mısır’da firavun hem devletin yöneticisi hem de tanrı-kral olarak kabul edilirdi. Bu durum Mısır’daki yönetim anlayışıyla ilgili neyi gösterir?",
    "options": [
-    "Dinî temelli (teokratik) bir yönetim anlayışını",
+    "Dinî temelli (teokratik) bir yönetimi",
     "Halkın seçtiği temsilcilerle yönetilmeyi",
     "Yönetimin şehir meclislerine ait olmasını",
     "Dinin yönetimden tamamen ayrı tutulmasını"
@@ -184,7 +184,7 @@
    "prompt": "Eski Mısırlılar ölümden sonra hayata inandıkları için ölülerin bedenlerini mumyalayarak korumaya çalışmışlardır. Bu inanç en çok hangi alanda bilgi birikimine katkı sağlamıştır?",
    "options": [
     "Tıp ve anatomi",
-    "Denizcilik",
+    "Denizcilik ve ticaret",
     "Felsefe",
     "Matbaacılık"
    ],
@@ -219,7 +219,7 @@
    "outcome": "TAR.9.3.1",
    "prompt": "Hunların 375 yılında batıya ilerlemesiyle Avrupa’da Kavimler Göçü başladı. Bu göçlerin Avrupa’daki sonuçlarından biri hangisidir?",
    "options": [
-    "Batı Roma İmparatorluğu’nun yıkılma sürecinin hızlanması",
+    "Batı Roma’nın yıkılışının hızlanması",
     "Roma İmparatorluğu’nun Asya’ya kadar genişlemesi",
     "Avrupa’da tek ve güçlü bir devletin kurulması",
     "Hunların hemen geri dönüp Çin’e yerleşmesi"
@@ -255,7 +255,7 @@
    "outcome": "TAR.9.3.3",
    "prompt": "Orta Çağ’da İpek Yolu üzerindeki şehirlerde kervansaraylar, pazarlar ve hanlar çoğalmıştır. Bu durum ticaret yollarının çevresine etkisi hakkında neyi gösterir?",
    "options": [
-    "Yol üzerindeki yerlerde ekonomik ve kültürel hareketliliğin arttığını",
+    "Çevrede ekonomik ve kültürel canlılık doğduğunu",
     "Ticaret yollarının şehirleri her zaman küçülttüğünü",
     "İpek Yolu’nda yalnızca askerî seferler yapıldığını",
     "Kervanların hiçbir şehirde konaklamadığını"
@@ -267,7 +267,7 @@
    "outcome": "TAR.9.3.4",
    "prompt": "Orta Çağ’da Bağdat’ta kurulan Beytülhikme’de (Bilgelik Evi) Yunanca, Farsça ve Hintçe birçok eser Arapçaya çevrilmiştir. Bu çalışmaların sonucu hangisidir?",
    "options": [
-    "Eski bilgi birikiminin korunup geliştirilerek sonraki dönemlere aktarılması",
+    "Eski bilgi birikiminin korunup geliştirilmesi",
     "Bilimsel çalışmaların İslam dünyasında tamamen durması",
     "Yalnızca tek bir dilde yazılmış eserlerin okunabilmesi",
     "Çevrilen eserlerin hepsinin yok edilmesi"
@@ -279,7 +279,7 @@
    "outcome": "TAR.9.3.4",
    "prompt": "İbn-i Sina’nın tıp alanındaki “El-Kanun fi’t-Tıb” adlı eseri Latinceye çevrilmiş ve Avrupa üniversitelerinde yüzyıllarca ders kitabı olarak okutulmuştur. Bu durum neyi gösterir?",
    "options": [
-    "Medeniyet havzaları arasında bilgi aktarımı olduğunu",
+    "Medeniyetler arasında bilgi aktarıldığını",
     "Avrupa’da tıp alanında hiç eser yazılmadığını",
     "Eserin yalnızca Arapça okunabildiğini",
     "Orta Çağ’da bilimin tek bir merkezde kaldığını"
@@ -303,9 +303,9 @@
    "outcome": "TAR.9.1.1",
    "prompt": "Tarih öğrenmenin bir bireye sağladığı katkı aşağıdakilerden hangisidir?",
    "options": [
-    "Bugünkü olayları geçmişle ilişkilendirerek daha iyi anlamasını sağlar.",
+    "Bugünkü olayları daha iyi anlamasını sağlar.",
     "Geleceği kesin olarak bilmesini sağlar.",
-    "Matematik problemlerini çözmesini kolaylaştırır.",
+    "Matematik problemlerini hızlı çözmesini sağlar.",
     "Hava durumunu tahmin etmesini sağlar."
    ],
    "explanation": "Tarih, bugünün olaylarının geçmişteki nedenlerini anlamaya yardım eder. Geleceği kesin olarak bilmek mümkün değildir."
@@ -329,7 +329,7 @@
    "options": [
     "Kaynak eleştirisi",
     "Kronoloji",
-    "Tasnif",
+    "Tasnif (sınıflandırma)",
     "Arkeoloji"
    ],
    "explanation": "Kaynakların doğruluğunu ve güvenilirliğini sınamaya kaynak eleştirisi denir. Kronoloji olayları zaman sırasına koymaktır; tasnif sınıflandırmadır."
@@ -339,7 +339,7 @@
    "outcome": "TAR.9.1.1",
    "prompt": "“Tarih, insan topluluklarının geçmişteki faaliyetlerini yer ve zaman göstererek, sebep-sonuç ilişkisi içinde inceleyen bilimdir.”\nBu tanıma göre aşağıdakilerden hangisi bir tarih çalışması değildir?",
    "options": [
-    "Bir yanardağın son patlamasının yerbilim yöntemleriyle incelenmesi",
+    "Bir yanardağın kayaçlarının incelenmesi",
     "Anadolu’daki ilk yerleşmelerin nedenlerinin araştırılması",
     "Bir kentin kuruluşunun belgelerle incelenmesi",
     "Bir savaşın sonuçlarının kaynaklarla açıklanması"
@@ -351,8 +351,8 @@
    "outcome": "TAR.9.1.3",
    "prompt": "İki tarihçi aynı olayı farklı yorumluyor. Bunun en önemli nedeni hangisi olabilir?",
    "options": [
-    "Farklı kaynaklara dayanmaları ve olayı farklı bakış açılarıyla değerlendirmeleri",
-    "Olayın hiç yaşanmamış olması",
+    "Kaynaklarının ve bakış açılarının farklı olması",
+    "Olayın gerçekte hiçbir zaman yaşanmamış olması",
     "Tarihin bir bilim olmaması",
     "Kaynakların tamamının sahte olması"
    ],
@@ -363,10 +363,10 @@
    "outcome": "TAR.9.1.4",
    "prompt": "Bir öğrenci, sosyal medyada “tarihî bir belge” diye paylaşılan bir fotoğrafı ödevinde kullanmak istiyor.\nÖğrencinin önce yapması gereken nedir?",
    "options": [
-    "Fotoğrafın kaynağını, tarihini ve güvenilir bir arşivde bulunup bulunmadığını araştırmak",
+    "Fotoğrafın kaynağını ve tarihini araştırmak",
     "Paylaşım çok beğenildiyse doğru kabul etmek",
     "Fotoğrafı kaynak göstermeden kullanmak",
-    "Fotoğrafı bilgisayarda düzenleyip daha net hâle getirmek"
+    "Fotoğrafı bilgisayarda düzenleyip netleştirmek"
    ],
    "explanation": "İnternetteki görseller değiştirilmiş ya da yanlış tarihlendirilmiş olabilir. Önce kaynağı ve güvenilir bir arşivde bulunup bulunmadığı araştırılmalıdır; beğeni sayısı doğruluk göstermez."
   },
@@ -375,7 +375,7 @@
    "outcome": "TAR.9.1.2",
    "prompt": "Bir araştırmacı, 15. yüzyılda yaşamış bir şehir hakkında bilgi toplarken o döneme ait bir mahkeme kaydı, bir seyyahın gezi notları ve 2020’de yayımlanmış bir makale buluyor.\nBu kaynaklarla ilgili hangisi doğrudur?",
    "options": [
-    "Mahkeme kaydı ve gezi notları birinci el, makale ikinci el kaynaktır.",
+    "Kayıt ve gezi notları birinci el, makale ikinci eldir.",
     "Üçü de birinci el kaynaktır.",
     "Yalnızca makale güvenilirdir; çünkü yenidir.",
     "Gezi notları ikinci el, makale birinci el kaynaktır."
@@ -387,7 +387,7 @@
    "outcome": "TAR.9.1.1",
    "prompt": "Bir belediye, ilçenin tarihî çarşısını yıkıp yerine alışveriş merkezi yapmayı düşünüyor. Halk, “Çarşı ilçenin hafızasıdır.” diyerek karşı çıkıyor.\nHalkın bu tutumu tarih bilincinin hangi işlevini gösterir?",
    "options": [
-    "Toplumun ortak geçmişini ve kimliğini koruma",
+    "Ortak geçmişi ve kimliği koruma",
     "Ekonomik büyümeyi hızlandırma",
     "Geleceği kesin olarak tahmin etme",
     "Yeni yapılara karşı çıkma alışkanlığı"
@@ -447,7 +447,7 @@
    "outcome": "TAR.9.2.3",
    "prompt": "Hititlerin kanunlarında suçlara genellikle tazminat (para cezası) verilirken Hammurabi Kanunları’nda “göze göz, dişe diş” anlayışı öne çıkar.\nBu karşılaştırmadan hangi sonuca ulaşılır?",
    "options": [
-    "Eski Çağ medeniyetlerinin adalet anlayışları birbirinden farklıdır.",
+    "Adalet anlayışları birbirinden farklıdır.",
     "Bütün Eski Çağ kanunları aynıdır.",
     "Hititlerin yazılı kanunu yoktur.",
     "Hammurabi Kanunları yalnızca para cezası içerir."
@@ -471,8 +471,8 @@
    "outcome": "TAR.9.2.1",
    "prompt": "Çatalhöyük’te evlerin bitişik yapıldığı ve kapıların çatıda olduğu, evlere merdivenle girildiği anlaşılmıştır.\nBu bilgi aşağıdakilerden hangisine örnektir?",
    "options": [
-    "İlk yerleşmelerde güvenlik ve yaşam koşullarına göre şekillenen yapı anlayışına",
-    "Şehir devletlerinin surlarla çevrili olmasına",
+    "Güvenliğe göre şekillenen yapı anlayışına",
+    "Şehir devletlerini çevreleyen surların yapımına",
     "Konargöçer yaşamın çadırlarına",
     "Orta Çağ şatolarının yapısına"
    ],
@@ -495,9 +495,9 @@
    "outcome": "TAR.9.2.2",
    "prompt": "Atina’da yurttaşlar halk meclisinde oy kullanabiliyordu; ancak kadınlar, köleler ve yabancılar yurttaş sayılmıyordu.\nBu bilgiye göre Atina demokrasisi için hangisi söylenebilir?",
    "options": [
-    "Halkın yönetime katılımını sağlamıştır ama toplumun yalnızca bir bölümünü kapsamıştır.",
+    "Halkın yalnızca bir bölümü katılabilmiştir.",
     "Bugünkü demokrasilerle tamamen aynıdır.",
-    "Bütün halk yönetime eşit katılmıştır.",
+    "Bütün halk yönetime eşit olarak katılmıştır.",
     "Yönetim tek bir kişinin elindedir."
    ],
    "explanation": "Atina’da yurttaşlar karar alma sürecine katılmıştır; ancak kadınlar, köleler ve yabancılar dışarıda kaldığı için katılım sınırlıdır. Bu yüzden günümüz demokrasisinden farklıdır."
@@ -507,10 +507,10 @@
    "outcome": "TAR.9.2.3",
    "prompt": "Eski Çağ’da bazı hükümdarlar kanunlarını taş dikilitaşlara yazdırıp şehrin meydanlarına koydurmuştur.\nBu uygulamanın en önemli amacı hangisidir?",
    "options": [
-    "Kanunların herkes tarafından bilinmesini ve keyfî uygulamaların önlenmesini sağlamak",
+    "Kanunları herkese duyurup keyfîliği önlemek",
     "Taş işçiliğini geliştirmek",
     "Kanunların gizli kalmasını sağlamak",
-    "Yalnızca hükümdarın kanunları bilmesini sağlamak"
+    "Kanunları yalnızca hükümdarın bilmesini sağlamak"
    ],
    "explanation": "Kanunların yazılı ve herkesin görebileceği bir yerde olması, kuralların bilinmesini ve herkese aynı şekilde uygulanmasını kolaylaştırır; yöneticilerin keyfî karar vermesini zorlaştırır."
   },
@@ -519,7 +519,7 @@
    "outcome": "TAR.9.3.1",
    "prompt": "Kavimler Göçü (375) sonucunda Avrupa’da yaşanan önemli gelişme hangisidir?",
    "options": [
-    "Batı Roma İmparatorluğu’nun yıkılması",
+    "Batı Roma’nın yıkılması",
     "Amerika’nın keşfedilmesi",
     "Matbaanın icat edilmesi",
     "Fransız İhtilali’nin başlaması"
@@ -567,7 +567,7 @@
    "outcome": "TAR.9.3.3",
    "prompt": "İpek Yolu üzerindeki şehirlerde kervansaraylar, çarşılar ve hanlar kurulmuştur.\nBu durum İpek Yolu’nun hangi etkisini gösterir?",
    "options": [
-    "Geçtiği bölgelerde ticaretin ve şehirleşmenin gelişmesini",
+    "Ticaretin ve şehirleşmenin gelişmesini",
     "Tarımın tamamen terk edilmesini",
     "Bölgeler arasındaki bağların kopmasını",
     "Kültürel etkileşimin azalmasını"
@@ -579,7 +579,7 @@
    "outcome": "TAR.9.3.4",
    "prompt": "İbn Sina’nın “El-Kanun fi’t-Tıb” adlı eseri yüzyıllarca Avrupa üniversitelerinde ders kitabı olarak okutulmuştur.\nBu bilgi aşağıdakilerden hangisini gösterir?",
    "options": [
-    "Orta Çağ İslam medeniyetinin bilimsel birikiminin Avrupa’yı etkilediğini",
+    "İslam biliminin Avrupa’yı etkilediğini",
     "Avrupa’da hiç üniversite olmadığını",
     "İbn Sina’nın yalnızca şiir yazdığını",
     "İslam dünyasında tıbbın gelişmediğini"
@@ -591,7 +591,7 @@
    "outcome": "TAR.9.3.1",
    "prompt": "Kavimler Göçü’nün nedenleri arasında aşağıdakilerden hangisi yer alır?",
    "options": [
-    "Hunların batıya doğru ilerleyerek diğer kavimleri yerinden etmesi",
+    "Hunların batıya doğru ilerlemesi",
     "Avrupa’da sanayinin gelişmesi",
     "Coğrafi keşiflerin başlaması",
     "Haçlı Seferleri’nin düzenlenmesi"
@@ -603,7 +603,7 @@
    "outcome": "TAR.9.3.2",
    "prompt": "Bir Orta Çağ Avrupa köyünde köylüler toprağa bağlıydı, senyörün izni olmadan köyden ayrılamıyor ve ürünlerinin bir kısmını ona veriyordu.\nBu durum feodal toplum yapısıyla ilgili neyi gösterir?",
    "options": [
-    "Toplumda katı bir hiyerarşi ve bağımlılık ilişkisi olduğunu",
+    "Katı bir hiyerarşi bulunduğunu",
     "Köylülerin özgürce yer değiştirebildiğini",
     "Toprağın devlete ait olduğunu",
     "Senyörlerin hiçbir hakkı olmadığını"
@@ -615,12 +615,348 @@
    "outcome": "TAR.9.3.3",
    "prompt": "İpek Yolu ile kâğıt yapımı Çin’den İslam dünyasına, oradan da Avrupa’ya ulaşmıştır.\nBu örnek İpek Yolu’nun hangi rolünü en iyi açıklar?",
    "options": [
-    "Yalnızca malların değil, bilgi ve teknolojinin de yayılmasını sağlamıştır.",
-    "Yalnızca savaş amacıyla kullanılmıştır.",
+    "Bilgi ve teknolojinin yayılmasını sağlamıştır.",
+    "Yalnızca orduların savaş yolu olarak kullanılmıştır.",
     "Sadece Çin içinde kullanılan bir yoldur.",
     "Teknolojinin yayılmasını engellemiştir."
    ],
    "explanation": "İpek Yolu’nda tüccarlarla birlikte bilgi, teknoloji, inanç ve sanat da taşınmıştır. Kâğıdın batıya yayılması bunun en bilinen örneklerindendir."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.1",
+   "type": "tf",
+   "prompt": "Tarih öğrenmek yalnızca geçmişteki savaşların tarihlerini ezberlemektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tarih, olayların neden ve sonuçlarını anlamayı ve bugünü daha iyi yorumlamayı sağlar."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.2",
+   "prompt": "Bir öğrenci köyünün geçmişini öğrenmek için yaşlılarla konuşup anlatılanları kaydediyor. Hangi tür kaynak kullanmaktadır?",
+   "options": [
+    "Sözlü kaynak",
+    "Yazılı kaynak",
+    "Arkeolojik buluntu",
+    "Görsel sanat eseri"
+   ],
+   "explanation": "Anılar, destanlar ve ağıtlar gibi dilden dile aktarılan bilgiler sözlü kaynaktır."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.2",
+   "prompt": "Kazılarda çıkan çanak çömlek ve mezarları inceleyerek tarihe yardımcı olan bilim dalı hangisidir?",
+   "options": [
+    "Arkeoloji",
+    "Nümizmatik",
+    "Paleografya",
+    "Kronoloji"
+   ],
+   "explanation": "Nümizmatik eski paraları, paleografya eski yazıları, kronoloji olayların zaman sırasını inceler."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.2",
+   "type": "tf",
+   "prompt": "Tarihî olaylar, laboratuvardaki deneyler gibi tekrarlanamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Tarihî olaylar bir kez yaşanır. Bu yüzden tarihçi deneye değil, kaynaklara dayanır."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.3",
+   "prompt": "Tarihçinin, bir belgenin gerçek mi sahte mi olduğunu incelediği aşama hangisidir?",
+   "options": [
+    "Tenkit (eleştiri)",
+    "Tasnif (sınıflandırma)",
+    "Terkip (birleştirme)",
+    "Kaynak arama"
+   ],
+   "explanation": "Tenkit aşamasında kaynağın güvenilirliği sorgulanır."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.3",
+   "type": "tf",
+   "prompt": "Tarihçi, bir olayı bugünün değil, olayın yaşandığı dönemin koşullarına göre değerlendirmelidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bugünün ölçüleriyle geçmişi yargılamak yanlış sonuçlara götürür. Buna anakronizm denir."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.4",
+   "prompt": "Bir müze, kırılgan bir vazonun üç boyutlu dijital modelini internette paylaşıyor. Bunun en önemli yararı nedir?",
+   "options": [
+    "Esere zarar vermeden incelenebilmesi",
+    "Eserin asıl yaşının değiştirilebilmesi",
+    "Asıl esere artık gerek kalmaması",
+    "Eserin kazı yerinin gizlenebilmesi"
+   ],
+   "explanation": "Araştırmacılar eseri yerinden oynatmadan ayrıntılarıyla inceleyebilir."
+  },
+  {
+   "theme": "Geçmişin İnşa Sürecinde Tarih",
+   "outcome": "TAR.9.1.4",
+   "type": "tf",
+   "prompt": "İnternette çok paylaşılan bir tarih bilgisi kesinlikle doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Paylaşım sayısı kanıt değildir. Bilginin kaynağı kontrol edilmelidir."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.1",
+   "prompt": "İnsanların tarıma başladığında ilk evcilleştirdiği bitkilerden biri hangisidir?",
+   "options": [
+    "Buğday",
+    "Patates",
+    "Domates",
+    "Mısır"
+   ],
+   "explanation": "Buğday ve arpa Bereketli Hilal’de evcilleştirildi. Ötekilerin ana yurdu Amerika’dır."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.1",
+   "type": "tf",
+   "prompt": "Yerleşik yaşam ve ürün fazlası, farklı mesleklerin ortaya çıkmasını kolaylaştırmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Herkesin yiyecek üretmesi gerekmeyince çömlekçilik, dokumacılık gibi uğraşlar gelişmiştir."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.2",
+   "prompt": "Pers hükümdarları geniş ülkelerini satraplık denen bölgelere ayırmıştır. Bunun amacı nedir?",
+   "options": [
+    "Ülkeyi daha kolay yönetmek",
+    "Orduyu tamamen dağıtmak",
+    "Halkı yönetime seçtirmek",
+    "Ticareti yasaklamak"
+   ],
+   "explanation": "Her satraplığın başında merkeze bağlı bir vali (satrap) bulunurdu."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.2",
+   "type": "tf",
+   "prompt": "Sparta, Eski Yunan’da askerlikten çok sanata önem veren şehir devletiydi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sparta’da erkek çocuklar küçük yaşta askerî eğitime alınırdı."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.3",
+   "prompt": "Eski Çağ’da kanunların yazılı hâle getirilmesi en çok neyi sağlamıştır?",
+   "options": [
+    "Kuralların herkesçe bilinmesini",
+    "Bütün suçların ortadan kalkmasını",
+    "Kölelerin tamamen özgür olmasını",
+    "Kralların yetkisinin son bulmasını"
+   ],
+   "explanation": "Yazılı kurallar keyfî uygulamaları azaltır ve toplumsal düzeni güçlendirir."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.3",
+   "type": "tf",
+   "prompt": "Hammurabi Kanunları’nda bütün insanlara, toplumsal sınıflarına bakılmadan aynı ceza verilirdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ceza; suçu işleyenin ve zarar görenin özgür, yarı özgür veya köle olmasına göre değişebiliyordu."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.4",
+   "prompt": "Sümerlerde zigguratlar tapınak olmanın yanında gökyüzünü gözlemek için de kullanılmıştır. Bu bilgi neyi gösterir?",
+   "options": [
+    "İnancın bilimsel gözleme katkısını",
+    "Dinin günlük hayattan ayrıldığını",
+    "Yapıların yalnız savaş için kurulduğunu",
+    "Astronominin Avrupa’da başladığını"
+   ],
+   "explanation": "Tanrıların gökte olduğu düşüncesi, gök cisimlerinin düzenli olarak izlenmesini desteklemiştir."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.4",
+   "prompt": "Mısır piramitleri hangi amaçla yapılmıştır?",
+   "options": [
+    "Firavun mezarı olması için",
+    "Tahıl deposu olması için",
+    "Liman feneri olması için",
+    "Halk meclisi olması için"
+   ],
+   "explanation": "Firavunun ölümden sonraki yaşama hazırlandığına inanılırdı. Bu inanç mimariyi etkilemiştir."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.4",
+   "type": "tf",
+   "prompt": "Yunan mitolojisi, Eski Yunan heykel sanatını etkilemiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Tanrı ve kahraman heykelleri mitolojiden esinlenerek yapılmıştır."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.5",
+   "prompt": "Atın evcilleştirilmesi konargöçer Türklere en çok ne kazandırmıştır?",
+   "options": [
+    "Hızlı hareket edebilmeyi",
+    "Sürekli aynı yerde kalmayı",
+    "Denizlerde ticaret yapmayı",
+    "Büyük taş saraylar kurmayı"
+   ],
+   "explanation": "At; göçte, sürü otlatmada ve savaşta büyük bir üstünlük sağlamıştır."
+  },
+  {
+   "theme": "Eski Çağ Medeniyetleri",
+   "outcome": "TAR.9.2.5",
+   "type": "tf",
+   "prompt": "Konargöçer Türklerin yazılı olmayan hukuk kuralları (töre) yoktu.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Töre, konargöçer Türklerde toplum düzenini sağlayan ve kağanın da uyduğu kurallardı."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.1",
+   "prompt": "Oğuzların 11. yüzyılda batıya göçü en çok hangi sonucu doğurmuştur?",
+   "options": [
+    "Anadolu’nun Türkleşmesini",
+    "Çin Seddi’nin yapılmasını",
+    "Roma’nın ikiye ayrılmasını",
+    "Mısır’da firavunluğun bitmesini"
+   ],
+   "explanation": "1071 Malazgirt Savaşı’ndan sonra Oğuzlar Anadolu’ya yoğun olarak yerleşmiştir."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.1",
+   "prompt": "Göçlerin toplumlar üzerindeki etkisi için hangisi söylenebilir?",
+   "options": [
+    "Kültürlerin birbirini etkilemesini sağlar.",
+    "Toplumların dilini hiç değiştirmez.",
+    "Yalnızca göç edenleri etkiler.",
+    "Devlet sınırlarını hiç etkilemez."
+   ],
+   "explanation": "Göç eden ve göç alan topluluklar dil, inanç, sanat ve yaşam biçimi bakımından etkileşir."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.1",
+   "type": "tf",
+   "prompt": "Kavimler Göçü’nden sonra Batı Roma İmparatorluğu güçlenmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Göçlerin baskısıyla zayıflayan Batı Roma 476’da yıkılmıştır."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.2",
+   "prompt": "Selçuklularda hükümdarın çocuklarını yönetim işlerine hazırlayan deneyimli devlet adamına ne ad verilirdi?",
+   "options": [
+    "Atabey",
+    "Senyör",
+    "Şövalye",
+    "Satrap"
+   ],
+   "explanation": "Atabeyler, melik denen hükümdar çocuklarının eğitiminden sorumluydu."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.2",
+   "type": "tf",
+   "prompt": "Orta Çağ Avrupa’sında şövalyeler köylülerin seçtiği yöneticilerdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Şövalyeler, senyöre veya krala bağlı atlı savaşçılardı."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.3",
+   "prompt": "Orta Çağ’da Hindistan’dan başlayan Baharat Yolu en çok hangi ürünlerle tanınırdı?",
+   "options": [
+    "Karabiber ve tarçın",
+    "Kömür ve demir",
+    "Pamuk ve patates",
+    "Kürk ve balmumu"
+   ],
+   "explanation": "Hindistan ve çevresinin baharatları deniz ve kara yoluyla Akdeniz’e taşınırdı."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.3",
+   "type": "tf",
+   "prompt": "Kervansaraylar, tüccarların konaklama ve güvenlik ihtiyacını karşılardı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Selçuklular ticareti canlandırmak için yollar üzerine kervansaraylar yaptırmıştır."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.4",
+   "prompt": "Selçuklu veziri Nizamülmülk’ün kurdurduğu ünlü eğitim kurumu hangisidir?",
+   "options": [
+    "Nizamiye Medresesi",
+    "Beytülhikme",
+    "Enderun",
+    "Sahn-ı Seman"
+   ],
+   "explanation": "Bağdat’taki Nizamiye Medresesi 11. yüzyılda açılmıştır."
+  },
+  {
+   "theme": "Orta Çağ Medeniyetleri",
+   "outcome": "TAR.9.3.4",
+   "type": "tf",
+   "prompt": "Orta Çağ’da İslam dünyasında bilimsel çalışma yapılmamıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Harizmi matematikte, İbn Sina tıpta, Biruni ise gök biliminde önemli eserler vermiştir."
   }
  ]
 }

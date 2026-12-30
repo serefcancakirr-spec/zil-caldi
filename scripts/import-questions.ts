@@ -36,6 +36,15 @@ const walk = (x: unknown): void => {
 };
 for (const f of readdirSync(DATA).filter((f) => f.endsWith('outcomes.json'))) walk(JSON.parse(readFileSync(`${DATA}/${f}`, 'utf8')));
 
+// Options of the site's questions made equally long here (the right one stood out as the longest); the site itself stays unchanged.
+type Fix = { prompt: string; was: string[]; now: string[]; used?: boolean };
+const fixes: Fix[] = Object.values(JSON.parse(readFileSync(`${process.env.OWN_DIR}/../option-fixes-9.json`, 'utf8')) as Record<string, Fix[]>).flat();
+const balanced = (prompt: string, options: string[]): string[] => {
+  const fix = fixes.find((f) => f.prompt === prompt && f.was.join('|') === options.join('|'));
+  if (fix) fix.used = true;
+  return fix ? fix.now : options;
+};
+
 const wanted = (q: QuizQuestion): boolean => {
   if (q.grade === '8') return !(q.subject === 'English') || q.topic.startsWith('A2 · LGS · ');
   if (!['9', '10', '11'].includes(q.grade)) return false;
@@ -56,7 +65,7 @@ for (const grade of ['8', '9', '10', '11'])
     const questions = mine.flatMap((q) => {
       const outcome = mebOutcome(q);
       const right = q.options.find((o) => o.id === q.correctOptionId)!;
-      const row = { theme: topicName(q.topic), ...(outcome ? { outcome } : {}), prompt: q.prompt, options: [right.text, ...q.options.filter((o) => o !== right).map((o) => o.text)], explanation: q.explanation };
+      const row = { theme: topicName(q.topic), ...(outcome ? { outcome } : {}), prompt: q.prompt, options: balanced(q.prompt, [right.text, ...q.options.filter((o) => o !== right).map((o) => o.text)]), explanation: q.explanation };
       const fits = row.prompt.length <= MAX_PROMPT && row.options.every((o) => o.length <= MAX_OPTION) && row.explanation.length <= MAX_EXPLANATION;
       return [{ row, fits }];
     }).filter(({ row, fits }, _, rows) => {
@@ -95,4 +104,5 @@ index.unshift(...MIDDLE.map(([slug, subject]) => {
 }));
 }
 writeFileSync(`${OUT}/index.json`, JSON.stringify(index, null, 1) + '\n');
+for (const f of fixes) if (!f.used) throw new Error(`option fix not used: ${f.prompt}`);
 console.log('total', index.reduce((n, r) => n + r.count, 0), 'left out', left.length);

@@ -1,0 +1,84 @@
+# TAR.9.1.1
+F Tarih öğrenmek yalnızca geçmişteki savaşların tarihlerini ezberlemektir.
+> Tarih, olayların neden ve sonuçlarını anlamayı ve bugünü daha iyi yorumlamayı sağlar.
+# TAR.9.1.2
+? Bir öğrenci köyünün geçmişini öğrenmek için yaşlılarla konuşup anlatılanları kaydediyor. Hangi tür kaynak kullanmaktadır?
+= Sözlü kaynak | Yazılı kaynak | Arkeolojik buluntu | Görsel sanat eseri
+> Anılar, destanlar ve ağıtlar gibi dilden dile aktarılan bilgiler sözlü kaynaktır.
+? Kazılarda çıkan çanak çömlek ve mezarları inceleyerek tarihe yardımcı olan bilim dalı hangisidir?
+= Arkeoloji | Nümizmatik | Paleografya | Kronoloji
+> Nümizmatik eski paraları, paleografya eski yazıları, kronoloji olayların zaman sırasını inceler.
+T Tarihî olaylar, laboratuvardaki deneyler gibi tekrarlanamaz.
+> Tarihî olaylar bir kez yaşanır. Bu yüzden tarihçi deneye değil, kaynaklara dayanır.
+# TAR.9.1.3
+? Tarihçinin, bir belgenin gerçek mi sahte mi olduğunu incelediği aşama hangisidir?
+= Tenkit (eleştiri) | Tasnif (sınıflandırma) | Terkip (birleştirme) | Kaynak arama
+> Tenkit aşamasında kaynağın güvenilirliği sorgulanır.
+T Tarihçi, bir olayı bugünün değil, olayın yaşandığı dönemin koşullarına göre değerlendirmelidir.
+> Bugünün ölçüleriyle geçmişi yargılamak yanlış sonuçlara götürür. Buna anakronizm denir.
+# TAR.9.1.4
+? Bir müze, kırılgan bir vazonun üç boyutlu dijital modelini internette paylaşıyor. Bunun en önemli yararı nedir?
+= Esere zarar vermeden incelenebilmesi | Eserin asıl yaşının değiştirilebilmesi | Asıl esere artık gerek kalmaması | Eserin kazı yerinin gizlenebilmesi
+> Araştırmacılar eseri yerinden oynatmadan ayrıntılarıyla inceleyebilir.
+F İnternette çok paylaşılan bir tarih bilgisi kesinlikle doğrudur.
+> Paylaşım sayısı kanıt değildir. Bilginin kaynağı kontrol edilmelidir.
+# TAR.9.2.1
+? İnsanların tarıma başladığında ilk evcilleştirdiği bitkilerden biri hangisidir?
+= Buğday | Patates | Domates | Mısır
+> Buğday ve arpa Bereketli Hilal’de evcilleştirildi. Ötekilerin ana yurdu Amerika’dır.
+T Yerleşik yaşam ve ürün fazlası, farklı mesleklerin ortaya çıkmasını kolaylaştırmıştır.
+> Herkesin yiyecek üretmesi gerekmeyince çömlekçilik, dokumacılık gibi uğraşlar gelişmiştir.
+# TAR.9.2.2
+? Pers hükümdarları geniş ülkelerini satraplık denen bölgelere ayırmıştır. Bunun amacı nedir?
+= Ülkeyi daha kolay yönetmek | Orduyu tamamen dağıtmak | Halkı yönetime seçtirmek | Ticareti yasaklamak
+> Her satraplığın başında merkeze bağlı bir vali (satrap) bulunurdu.
+F Sparta, Eski Yunan’da askerlikten çok sanata önem veren şehir devletiydi.
+> Sparta’da erkek çocuklar küçük yaşta askerî eğitime alınırdı.
+# TAR.9.2.3
+? Eski Çağ’da kanunların yazılı hâle getirilmesi en çok neyi sağlamıştır?
+= Kuralların herkesçe bilinmesini | Bütün suçların ortadan kalkmasını | Kölelerin tamamen özgür olmasını | Kralların yetkisinin son bulmasını
+> Yazılı kurallar keyfî uygulamaları azaltır ve toplumsal düzeni güçlendirir.
+F Hammurabi Kanunları’nda bütün insanlara, toplumsal sınıflarına bakılmadan aynı ceza verilirdi.
+> Ceza; suçu işleyenin ve zarar görenin özgür, yarı özgür veya köle olmasına göre değişebiliyordu.
+# TAR.9.2.4
+? Sümerlerde zigguratlar tapınak olmanın yanında gökyüzünü gözlemek için de kullanılmıştır. Bu bilgi neyi gösterir?
+= İnancın bilimsel gözleme katkısını | Dinin günlük hayattan ayrıldığını | Yapıların yalnız savaş için kurulduğunu | Astronominin Avrupa’da başladığını
+> Tanrıların gökte olduğu düşüncesi, gök cisimlerinin düzenli olarak izlenmesini desteklemiştir.
+? Mısır piramitleri hangi amaçla yapılmıştır?
+= Firavun mezarı olması için | Tahıl deposu olması için | Liman feneri olması için | Halk meclisi olması için
+> Firavunun ölümden sonraki yaşama hazırlandığına inanılırdı. Bu inanç mimariyi etkilemiştir.
+T Yunan mitolojisi, Eski Yunan heykel sanatını etkilemiştir.
+> Tanrı ve kahraman heykelleri mitolojiden esinlenerek yapılmıştır.
+# TAR.9.2.5
+? Atın evcilleştirilmesi konargöçer Türklere en çok ne kazandırmıştır?
+= Hızlı hareket edebilmeyi | Sürekli aynı yerde kalmayı | Denizlerde ticaret yapmayı | Büyük taş saraylar kurmayı
+> At; göçte, sürü otlatmada ve savaşta büyük bir üstünlük sağlamıştır.
+F Konargöçer Türklerin yazılı olmayan hukuk kuralları (töre) yoktu.
+> Töre, konargöçer Türklerde toplum düzenini sağlayan ve kağanın da uyduğu kurallardı.
+# TAR.9.3.1
+? Oğuzların 11. yüzyılda batıya göçü en çok hangi sonucu doğurmuştur?
+= Anadolu’nun Türkleşmesini | Çin Seddi’nin yapılmasını | Roma’nın ikiye ayrılmasını | Mısır’da firavunluğun bitmesini
+> 1071 Malazgirt Savaşı’ndan sonra Oğuzlar Anadolu’ya yoğun olarak yerleşmiştir.
+? Göçlerin toplumlar üzerindeki etkisi için hangisi söylenebilir?
+= Kültürlerin birbirini etkilemesini sağlar. | Toplumların dilini hiç değiştirmez. | Yalnızca göç edenleri etkiler. | Devlet sınırlarını hiç etkilemez.
+> Göç eden ve göç alan topluluklar dil, inanç, sanat ve yaşam biçimi bakımından etkileşir.
+F Kavimler Göçü’nden sonra Batı Roma İmparatorluğu güçlenmiştir.
+> Göçlerin baskısıyla zayıflayan Batı Roma 476’da yıkılmıştır.
+# TAR.9.3.2
+? Selçuklularda hükümdarın çocuklarını yönetim işlerine hazırlayan deneyimli devlet adamına ne ad verilirdi?
+= Atabey | Senyör | Şövalye | Satrap
+> Atabeyler, melik denen hükümdar çocuklarının eğitiminden sorumluydu.
+F Orta Çağ Avrupa’sında şövalyeler köylülerin seçtiği yöneticilerdi.
+> Şövalyeler, senyöre veya krala bağlı atlı savaşçılardı.
+# TAR.9.3.3
+? Orta Çağ’da Hindistan’dan başlayan Baharat Yolu en çok hangi ürünlerle tanınırdı?
+= Karabiber ve tarçın | Kömür ve demir | Pamuk ve patates | Kürk ve balmumu
+> Hindistan ve çevresinin baharatları deniz ve kara yoluyla Akdeniz’e taşınırdı.
+T Kervansaraylar, tüccarların konaklama ve güvenlik ihtiyacını karşılardı.
+> Selçuklular ticareti canlandırmak için yollar üzerine kervansaraylar yaptırmıştır.
+# TAR.9.3.4
+? Selçuklu veziri Nizamülmülk’ün kurdurduğu ünlü eğitim kurumu hangisidir?
+= Nizamiye Medresesi | Beytülhikme | Enderun | Sahn-ı Seman
+> Bağdat’taki Nizamiye Medresesi 11. yüzyılda açılmıştır.
+F Orta Çağ’da İslam dünyasında bilimsel çalışma yapılmamıştır.
+> Harizmi matematikte, İbn Sina tıpta, Biruni ise gök biliminde önemli eserler vermiştir.

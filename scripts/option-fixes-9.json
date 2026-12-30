@@ -1,0 +1,2855 @@
+{
+ "tarih": [
+  {
+   "prompt": "Bir belediye, şehrin eski çarşısını onarmadan önce çarşının geçmişte nasıl kullanıldığını, hangi esnafın nerede çalıştığını araştırıyor. Bu durum tarih öğrenmenin hangi faydasını gösterir?",
+   "was": [
+    "Geçmişten edinilen bilgilerin bugünkü kararlara ışık tutmasını",
+    "Gelecekte olacak olayların kesin olarak bilinmesini",
+    "Geçmişteki olayların aynen yeniden yaşanmasını",
+    "Tarihsel olayların yalnızca tek bir yorumunun olmasını"
+   ],
+   "now": [
+    "Geçmiş bilgisinin bugünkü kararlara ışık tutmasını",
+    "Gelecekte olacak olayların kesin olarak bilinmesini",
+    "Geçmişteki olayların aynen yeniden yaşanmasını",
+    "Tarihsel olayların yalnızca tek bir yorumunun olmasını"
+   ]
+  },
+  {
+   "prompt": "Bir tarihçi araştırmasında şu aşamaları izliyor: konuyu seçiyor, kaynakları tarıyor, topladığı verileri sınıflandırıyor, kaynakların güvenilirliğini sınıyor ve sonunda bilgileri birleştirip yazıya döküyor. Kaynakların güvenilirliğini sınadığı aşamaya ne ad verilir?",
+   "was": [
+    "Tahlil ve tenkit (kaynak eleştirisi)",
+    "Terkip (sentez)",
+    "Tasnif (sınıflandırma)",
+    "Tarama (kaynak toplama)"
+   ],
+   "now": [
+    "Tenkit (kaynak eleştirisi)",
+    "Terkip (sentez)",
+    "Tasnif (sınıflandırma)",
+    "Tarama (kaynakları toplama)"
+   ]
+  },
+  {
+   "prompt": "Bir arşivdeki eski belgeler taranarak çevrim içi bir veri tabanına yükleniyor. Bu dijitalleşmenin tarih araştırmalarına etkisi hangisidir?",
+   "was": [
+    "Farklı yerlerdeki araştırmacılar belgelere daha kolay ulaşabilir.",
+    "Belgelerin yorumlanmasına artık hiç gerek kalmaz.",
+    "Belgeler üzerinde kaynak eleştirisi yapılamaz hâle gelir.",
+    "Belgelerin içeriği otomatik olarak doğrulanmış olur."
+   ],
+   "now": [
+    "Araştırmacılar belgelere uzaktan ulaşabilir.",
+    "Belgelerin yorumlanmasına artık hiç gerek kalmaz.",
+    "Belgeler üzerinde kaynak eleştirisi yapılamaz hâle gelir.",
+    "Belgelerin içeriği otomatik olarak doğrulanmış olur."
+   ]
+  },
+  {
+   "prompt": "Eski Mısır’da firavun hem devletin yöneticisi hem de tanrı-kral olarak kabul edilirdi. Bu durum Mısır’daki yönetim anlayışıyla ilgili neyi gösterir?",
+   "was": [
+    "Dinî temelli (teokratik) bir yönetim anlayışını",
+    "Halkın seçtiği temsilcilerle yönetilmeyi",
+    "Yönetimin şehir meclislerine ait olmasını",
+    "Dinin yönetimden tamamen ayrı tutulmasını"
+   ],
+   "now": [
+    "Dinî temelli (teokratik) bir yönetimi",
+    "Halkın seçtiği temsilcilerle yönetilmeyi",
+    "Yönetimin şehir meclislerine ait olmasını",
+    "Dinin yönetimden tamamen ayrı tutulmasını"
+   ]
+  },
+  {
+   "prompt": "Eski Mısırlılar ölümden sonra hayata inandıkları için ölülerin bedenlerini mumyalayarak korumaya çalışmışlardır. Bu inanç en çok hangi alanda bilgi birikimine katkı sağlamıştır?",
+   "was": [
+    "Tıp ve anatomi",
+    "Denizcilik",
+    "Felsefe",
+    "Matbaacılık"
+   ],
+   "now": [
+    "Tıp ve anatomi",
+    "Denizcilik ve ticaret",
+    "Felsefe",
+    "Matbaacılık"
+   ]
+  },
+  {
+   "prompt": "Hunların 375 yılında batıya ilerlemesiyle Avrupa’da Kavimler Göçü başladı. Bu göçlerin Avrupa’daki sonuçlarından biri hangisidir?",
+   "was": [
+    "Batı Roma İmparatorluğu’nun yıkılma sürecinin hızlanması",
+    "Roma İmparatorluğu’nun Asya’ya kadar genişlemesi",
+    "Avrupa’da tek ve güçlü bir devletin kurulması",
+    "Hunların hemen geri dönüp Çin’e yerleşmesi"
+   ],
+   "now": [
+    "Batı Roma’nın yıkılışının hızlanması",
+    "Roma İmparatorluğu’nun Asya’ya kadar genişlemesi",
+    "Avrupa’da tek ve güçlü bir devletin kurulması",
+    "Hunların hemen geri dönüp Çin’e yerleşmesi"
+   ]
+  },
+  {
+   "prompt": "Orta Çağ’da İpek Yolu üzerindeki şehirlerde kervansaraylar, pazarlar ve hanlar çoğalmıştır. Bu durum ticaret yollarının çevresine etkisi hakkında neyi gösterir?",
+   "was": [
+    "Yol üzerindeki yerlerde ekonomik ve kültürel hareketliliğin arttığını",
+    "Ticaret yollarının şehirleri her zaman küçülttüğünü",
+    "İpek Yolu’nda yalnızca askerî seferler yapıldığını",
+    "Kervanların hiçbir şehirde konaklamadığını"
+   ],
+   "now": [
+    "Çevrede ekonomik ve kültürel canlılık doğduğunu",
+    "Ticaret yollarının şehirleri her zaman küçülttüğünü",
+    "İpek Yolu’nda yalnızca askerî seferler yapıldığını",
+    "Kervanların hiçbir şehirde konaklamadığını"
+   ]
+  },
+  {
+   "prompt": "Orta Çağ’da Bağdat’ta kurulan Beytülhikme’de (Bilgelik Evi) Yunanca, Farsça ve Hintçe birçok eser Arapçaya çevrilmiştir. Bu çalışmaların sonucu hangisidir?",
+   "was": [
+    "Eski bilgi birikiminin korunup geliştirilerek sonraki dönemlere aktarılması",
+    "Bilimsel çalışmaların İslam dünyasında tamamen durması",
+    "Yalnızca tek bir dilde yazılmış eserlerin okunabilmesi",
+    "Çevrilen eserlerin hepsinin yok edilmesi"
+   ],
+   "now": [
+    "Eski bilgi birikiminin korunup geliştirilmesi",
+    "Bilimsel çalışmaların İslam dünyasında tamamen durması",
+    "Yalnızca tek bir dilde yazılmış eserlerin okunabilmesi",
+    "Çevrilen eserlerin hepsinin yok edilmesi"
+   ]
+  },
+  {
+   "prompt": "İbn-i Sina’nın tıp alanındaki “El-Kanun fi’t-Tıb” adlı eseri Latinceye çevrilmiş ve Avrupa üniversitelerinde yüzyıllarca ders kitabı olarak okutulmuştur. Bu durum neyi gösterir?",
+   "was": [
+    "Medeniyet havzaları arasında bilgi aktarımı olduğunu",
+    "Avrupa’da tıp alanında hiç eser yazılmadığını",
+    "Eserin yalnızca Arapça okunabildiğini",
+    "Orta Çağ’da bilimin tek bir merkezde kaldığını"
+   ],
+   "now": [
+    "Medeniyetler arasında bilgi aktarıldığını",
+    "Avrupa’da tıp alanında hiç eser yazılmadığını",
+    "Eserin yalnızca Arapça okunabildiğini",
+    "Orta Çağ’da bilimin tek bir merkezde kaldığını"
+   ]
+  },
+  {
+   "prompt": "Tarih öğrenmenin bir bireye sağladığı katkı aşağıdakilerden hangisidir?",
+   "was": [
+    "Bugünkü olayları geçmişle ilişkilendirerek daha iyi anlamasını sağlar.",
+    "Geleceği kesin olarak bilmesini sağlar.",
+    "Matematik problemlerini çözmesini kolaylaştırır.",
+    "Hava durumunu tahmin etmesini sağlar."
+   ],
+   "now": [
+    "Bugünkü olayları daha iyi anlamasını sağlar.",
+    "Geleceği kesin olarak bilmesini sağlar.",
+    "Matematik problemlerini hızlı çözmesini sağlar.",
+    "Hava durumunu tahmin etmesini sağlar."
+   ]
+  },
+  {
+   "prompt": "Bir tarihçi bir olayı araştırırken şu aşamaları izliyor:\nI. Kaynakları toplamak\nII. Kaynakların güvenilirliğini sınamak\nIII. Bulguları yorumlayıp yazmak\nII. aşamanın adı nedir?",
+   "was": [
+    "Kaynak eleştirisi",
+    "Kronoloji",
+    "Tasnif",
+    "Arkeoloji"
+   ],
+   "now": [
+    "Kaynak eleştirisi",
+    "Kronoloji",
+    "Tasnif (sınıflandırma)",
+    "Arkeoloji"
+   ]
+  },
+  {
+   "prompt": "“Tarih, insan topluluklarının geçmişteki faaliyetlerini yer ve zaman göstererek, sebep-sonuç ilişkisi içinde inceleyen bilimdir.”\nBu tanıma göre aşağıdakilerden hangisi bir tarih çalışması değildir?",
+   "was": [
+    "Bir yanardağın son patlamasının yerbilim yöntemleriyle incelenmesi",
+    "Anadolu’daki ilk yerleşmelerin nedenlerinin araştırılması",
+    "Bir kentin kuruluşunun belgelerle incelenmesi",
+    "Bir savaşın sonuçlarının kaynaklarla açıklanması"
+   ],
+   "now": [
+    "Bir yanardağın kayaçlarının incelenmesi",
+    "Anadolu’daki ilk yerleşmelerin nedenlerinin araştırılması",
+    "Bir kentin kuruluşunun belgelerle incelenmesi",
+    "Bir savaşın sonuçlarının kaynaklarla açıklanması"
+   ]
+  },
+  {
+   "prompt": "İki tarihçi aynı olayı farklı yorumluyor. Bunun en önemli nedeni hangisi olabilir?",
+   "was": [
+    "Farklı kaynaklara dayanmaları ve olayı farklı bakış açılarıyla değerlendirmeleri",
+    "Olayın hiç yaşanmamış olması",
+    "Tarihin bir bilim olmaması",
+    "Kaynakların tamamının sahte olması"
+   ],
+   "now": [
+    "Kaynaklarının ve bakış açılarının farklı olması",
+    "Olayın gerçekte hiçbir zaman yaşanmamış olması",
+    "Tarihin bir bilim olmaması",
+    "Kaynakların tamamının sahte olması"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci, sosyal medyada “tarihî bir belge” diye paylaşılan bir fotoğrafı ödevinde kullanmak istiyor.\nÖğrencinin önce yapması gereken nedir?",
+   "was": [
+    "Fotoğrafın kaynağını, tarihini ve güvenilir bir arşivde bulunup bulunmadığını araştırmak",
+    "Paylaşım çok beğenildiyse doğru kabul etmek",
+    "Fotoğrafı kaynak göstermeden kullanmak",
+    "Fotoğrafı bilgisayarda düzenleyip daha net hâle getirmek"
+   ],
+   "now": [
+    "Fotoğrafın kaynağını ve tarihini araştırmak",
+    "Paylaşım çok beğenildiyse doğru kabul etmek",
+    "Fotoğrafı kaynak göstermeden kullanmak",
+    "Fotoğrafı bilgisayarda düzenleyip netleştirmek"
+   ]
+  },
+  {
+   "prompt": "Bir araştırmacı, 15. yüzyılda yaşamış bir şehir hakkında bilgi toplarken o döneme ait bir mahkeme kaydı, bir seyyahın gezi notları ve 2020’de yayımlanmış bir makale buluyor.\nBu kaynaklarla ilgili hangisi doğrudur?",
+   "was": [
+    "Mahkeme kaydı ve gezi notları birinci el, makale ikinci el kaynaktır.",
+    "Üçü de birinci el kaynaktır.",
+    "Yalnızca makale güvenilirdir; çünkü yenidir.",
+    "Gezi notları ikinci el, makale birinci el kaynaktır."
+   ],
+   "now": [
+    "Kayıt ve gezi notları birinci el, makale ikinci eldir.",
+    "Üçü de birinci el kaynaktır.",
+    "Yalnızca makale güvenilirdir; çünkü yenidir.",
+    "Gezi notları ikinci el, makale birinci el kaynaktır."
+   ]
+  },
+  {
+   "prompt": "Bir belediye, ilçenin tarihî çarşısını yıkıp yerine alışveriş merkezi yapmayı düşünüyor. Halk, “Çarşı ilçenin hafızasıdır.” diyerek karşı çıkıyor.\nHalkın bu tutumu tarih bilincinin hangi işlevini gösterir?",
+   "was": [
+    "Toplumun ortak geçmişini ve kimliğini koruma",
+    "Ekonomik büyümeyi hızlandırma",
+    "Geleceği kesin olarak tahmin etme",
+    "Yeni yapılara karşı çıkma alışkanlığı"
+   ],
+   "now": [
+    "Ortak geçmişi ve kimliği koruma",
+    "Ekonomik büyümeyi hızlandırma",
+    "Geleceği kesin olarak tahmin etme",
+    "Yeni yapılara karşı çıkma alışkanlığı"
+   ]
+  },
+  {
+   "prompt": "Hititlerin kanunlarında suçlara genellikle tazminat (para cezası) verilirken Hammurabi Kanunları’nda “göze göz, dişe diş” anlayışı öne çıkar.\nBu karşılaştırmadan hangi sonuca ulaşılır?",
+   "was": [
+    "Eski Çağ medeniyetlerinin adalet anlayışları birbirinden farklıdır.",
+    "Bütün Eski Çağ kanunları aynıdır.",
+    "Hititlerin yazılı kanunu yoktur.",
+    "Hammurabi Kanunları yalnızca para cezası içerir."
+   ],
+   "now": [
+    "Adalet anlayışları birbirinden farklıdır.",
+    "Bütün Eski Çağ kanunları aynıdır.",
+    "Hititlerin yazılı kanunu yoktur.",
+    "Hammurabi Kanunları yalnızca para cezası içerir."
+   ]
+  },
+  {
+   "prompt": "Çatalhöyük’te evlerin bitişik yapıldığı ve kapıların çatıda olduğu, evlere merdivenle girildiği anlaşılmıştır.\nBu bilgi aşağıdakilerden hangisine örnektir?",
+   "was": [
+    "İlk yerleşmelerde güvenlik ve yaşam koşullarına göre şekillenen yapı anlayışına",
+    "Şehir devletlerinin surlarla çevrili olmasına",
+    "Konargöçer yaşamın çadırlarına",
+    "Orta Çağ şatolarının yapısına"
+   ],
+   "now": [
+    "Güvenliğe göre şekillenen yapı anlayışına",
+    "Şehir devletlerini çevreleyen surların yapımına",
+    "Konargöçer yaşamın çadırlarına",
+    "Orta Çağ şatolarının yapısına"
+   ]
+  },
+  {
+   "prompt": "Atina’da yurttaşlar halk meclisinde oy kullanabiliyordu; ancak kadınlar, köleler ve yabancılar yurttaş sayılmıyordu.\nBu bilgiye göre Atina demokrasisi için hangisi söylenebilir?",
+   "was": [
+    "Halkın yönetime katılımını sağlamıştır ama toplumun yalnızca bir bölümünü kapsamıştır.",
+    "Bugünkü demokrasilerle tamamen aynıdır.",
+    "Bütün halk yönetime eşit katılmıştır.",
+    "Yönetim tek bir kişinin elindedir."
+   ],
+   "now": [
+    "Halkın yalnızca bir bölümü katılabilmiştir.",
+    "Bugünkü demokrasilerle tamamen aynıdır.",
+    "Bütün halk yönetime eşit olarak katılmıştır.",
+    "Yönetim tek bir kişinin elindedir."
+   ]
+  },
+  {
+   "prompt": "Eski Çağ’da bazı hükümdarlar kanunlarını taş dikilitaşlara yazdırıp şehrin meydanlarına koydurmuştur.\nBu uygulamanın en önemli amacı hangisidir?",
+   "was": [
+    "Kanunların herkes tarafından bilinmesini ve keyfî uygulamaların önlenmesini sağlamak",
+    "Taş işçiliğini geliştirmek",
+    "Kanunların gizli kalmasını sağlamak",
+    "Yalnızca hükümdarın kanunları bilmesini sağlamak"
+   ],
+   "now": [
+    "Kanunları herkese duyurup keyfîliği önlemek",
+    "Taş işçiliğini geliştirmek",
+    "Kanunların gizli kalmasını sağlamak",
+    "Kanunları yalnızca hükümdarın bilmesini sağlamak"
+   ]
+  },
+  {
+   "prompt": "Kavimler Göçü (375) sonucunda Avrupa’da yaşanan önemli gelişme hangisidir?",
+   "was": [
+    "Batı Roma İmparatorluğu’nun yıkılması",
+    "Amerika’nın keşfedilmesi",
+    "Matbaanın icat edilmesi",
+    "Fransız İhtilali’nin başlaması"
+   ],
+   "now": [
+    "Batı Roma’nın yıkılması",
+    "Amerika’nın keşfedilmesi",
+    "Matbaanın icat edilmesi",
+    "Fransız İhtilali’nin başlaması"
+   ]
+  },
+  {
+   "prompt": "İpek Yolu üzerindeki şehirlerde kervansaraylar, çarşılar ve hanlar kurulmuştur.\nBu durum İpek Yolu’nun hangi etkisini gösterir?",
+   "was": [
+    "Geçtiği bölgelerde ticaretin ve şehirleşmenin gelişmesini",
+    "Tarımın tamamen terk edilmesini",
+    "Bölgeler arasındaki bağların kopmasını",
+    "Kültürel etkileşimin azalmasını"
+   ],
+   "now": [
+    "Ticaretin ve şehirleşmenin gelişmesini",
+    "Tarımın tamamen terk edilmesini",
+    "Bölgeler arasındaki bağların kopmasını",
+    "Kültürel etkileşimin azalmasını"
+   ]
+  },
+  {
+   "prompt": "İbn Sina’nın “El-Kanun fi’t-Tıb” adlı eseri yüzyıllarca Avrupa üniversitelerinde ders kitabı olarak okutulmuştur.\nBu bilgi aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Orta Çağ İslam medeniyetinin bilimsel birikiminin Avrupa’yı etkilediğini",
+    "Avrupa’da hiç üniversite olmadığını",
+    "İbn Sina’nın yalnızca şiir yazdığını",
+    "İslam dünyasında tıbbın gelişmediğini"
+   ],
+   "now": [
+    "İslam biliminin Avrupa’yı etkilediğini",
+    "Avrupa’da hiç üniversite olmadığını",
+    "İbn Sina’nın yalnızca şiir yazdığını",
+    "İslam dünyasında tıbbın gelişmediğini"
+   ]
+  },
+  {
+   "prompt": "Kavimler Göçü’nün nedenleri arasında aşağıdakilerden hangisi yer alır?",
+   "was": [
+    "Hunların batıya doğru ilerleyerek diğer kavimleri yerinden etmesi",
+    "Avrupa’da sanayinin gelişmesi",
+    "Coğrafi keşiflerin başlaması",
+    "Haçlı Seferleri’nin düzenlenmesi"
+   ],
+   "now": [
+    "Hunların batıya doğru ilerlemesi",
+    "Avrupa’da sanayinin gelişmesi",
+    "Coğrafi keşiflerin başlaması",
+    "Haçlı Seferleri’nin düzenlenmesi"
+   ]
+  },
+  {
+   "prompt": "Bir Orta Çağ Avrupa köyünde köylüler toprağa bağlıydı, senyörün izni olmadan köyden ayrılamıyor ve ürünlerinin bir kısmını ona veriyordu.\nBu durum feodal toplum yapısıyla ilgili neyi gösterir?",
+   "was": [
+    "Toplumda katı bir hiyerarşi ve bağımlılık ilişkisi olduğunu",
+    "Köylülerin özgürce yer değiştirebildiğini",
+    "Toprağın devlete ait olduğunu",
+    "Senyörlerin hiçbir hakkı olmadığını"
+   ],
+   "now": [
+    "Katı bir hiyerarşi bulunduğunu",
+    "Köylülerin özgürce yer değiştirebildiğini",
+    "Toprağın devlete ait olduğunu",
+    "Senyörlerin hiçbir hakkı olmadığını"
+   ]
+  },
+  {
+   "prompt": "İpek Yolu ile kâğıt yapımı Çin’den İslam dünyasına, oradan da Avrupa’ya ulaşmıştır.\nBu örnek İpek Yolu’nun hangi rolünü en iyi açıklar?",
+   "was": [
+    "Yalnızca malların değil, bilgi ve teknolojinin de yayılmasını sağlamıştır.",
+    "Yalnızca savaş amacıyla kullanılmıştır.",
+    "Sadece Çin içinde kullanılan bir yoldur.",
+    "Teknolojinin yayılmasını engellemiştir."
+   ],
+   "now": [
+    "Bilgi ve teknolojinin yayılmasını sağlamıştır.",
+    "Yalnızca orduların savaş yolu olarak kullanılmıştır.",
+    "Sadece Çin içinde kullanılan bir yoldur.",
+    "Teknolojinin yayılmasını engellemiştir."
+   ]
+  }
+ ],
+ "cografya": [
+  {
+   "prompt": "Türkiye yaklaşık 36° ile 42° kuzey enlemleri arasında yer alır. Bu matematik konumun bir sonucu hangisidir?",
+   "was": [
+    "Güneş ışınları yıl boyunca hiçbir yere dik açıyla gelmez.",
+    "Yıl boyunca gece ve gündüz süreleri hep eşittir.",
+    "Kutup ışıkları her gece görülebilir.",
+    "Her yerde bütün yıl tropikal iklim görülür."
+   ],
+   "now": [
+    "Güneş ışınları hiçbir zaman dik gelmez.",
+    "Yıl boyunca gece ve gündüz süreleri hep eşittir.",
+    "Kutup ışıkları her gece görülebilir.",
+    "Her yerde bütün yıl tropikal iklim görülür."
+   ]
+  },
+  {
+   "prompt": "Doğum oranı çok düşmüş ve yaşlı nüfus oranı hızla artan bir ülke, çalışma çağındaki nüfusun azalmasından endişe ediyor. Bu ülkenin izleyebileceği en uygun nüfus politikası hangisidir?",
+   "was": [
+    "Çocuklu ailelere destek vererek doğumu teşvik etmek",
+    "Ailelerin çocuk sayısını yasalarla sınırlamak",
+    "Okulların ve kreşlerin sayısını azaltmak",
+    "Emeklilik yaşını daha da düşürmek"
+   ],
+   "now": [
+    "Çocuklu ailelere destek vererek doğumu teşvik etmek",
+    "Ailelerin çocuk sayısını yasalarla sınırlayıp azaltmak",
+    "Okulların ve kreşlerin sayısını azaltmak",
+    "Emeklilik yaşını daha da düşürmek"
+   ]
+  },
+  {
+   "prompt": "Türkiye’de çay tarımı en çok Rize ve çevresinde yapılır. Bunun en önemli doğal nedeni hangisidir?",
+   "was": [
+    "Her mevsim yağışlı ve ılıman bir iklimin görülmesi",
+    "Yazların çok sıcak ve kurak geçmesi",
+    "Geniş ve düz ovaların bulunması",
+    "Yer altı kaynaklarının çok zengin olması"
+   ],
+   "now": [
+    "Her mevsim yağışlı, ılıman iklim",
+    "Yazların çok sıcak ve kurak geçmesi",
+    "Geniş ve düz ovaların bulunması",
+    "Yer altı kaynaklarının çok zengin olması"
+   ]
+  },
+  {
+   "prompt": "1941 yılında Ankara’da toplanan Birinci Coğrafya Kongresi’nde Türkiye yedi coğrafi bölgeye ayrılmıştır. Bu ayırımda esas alınan kriterler hangileridir?",
+   "was": [
+    "İklim, yer şekilleri, bitki örtüsü ve ekonomik faaliyet benzerlikleri",
+    "Yalnızca illerin idari sınırları",
+    "Yalnızca şehirlerin nüfus büyüklükleri",
+    "Yalnızca denizlere kıyısı olup olmama durumu"
+   ],
+   "now": [
+    "İklim, yer şekilleri ve ekonomik benzerlikler",
+    "Yalnızca illerin idari sınırları",
+    "Yalnızca şehirlerin nüfus büyüklükleri",
+    "Yalnızca denizlere kıyısının bulunup bulunmaması"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki konulardan hangisi fiziki coğrafyanın inceleme alanına girer?",
+   "was": [
+    "Akarsuların yeryüzünü aşındırması",
+    "Şehirlerdeki nüfus artışı",
+    "Bir ülkenin dış ticareti",
+    "Köyden kente göç"
+   ],
+   "now": [
+    "Akarsuların yeryüzünü aşındırması",
+    "Şehirlerdeki nüfusun hızla artması",
+    "Bir ülkenin dış ticareti",
+    "Köyden kente göç"
+   ]
+  },
+  {
+   "prompt": "“Karadeniz kıyısında yağış fazla olduğu için çay tarımı yapılır.”\nBu cümle coğrafyanın hangi temel özelliğini gösterir?",
+   "was": [
+    "İnsan ile doğal ortam arasındaki etkileşimi inceleme",
+    "Yalnızca doğal olayları inceleme",
+    "Yalnızca tarihî olayları inceleme",
+    "Sayısal verilerden kaçınma"
+   ],
+   "now": [
+    "İnsan-doğa etkileşimini inceleme",
+    "Yalnızca doğal olayları inceleme",
+    "Yalnızca tarihî olayları inceleme",
+    "Sayısal verilerden kaçınma"
+   ]
+  },
+  {
+   "prompt": "Bir belediye yeni bir park için en uygun yeri ararken haritalar üzerinde nüfusun yoğun olduğu, yeşil alanın az olduğu ve ulaşımın kolay olduğu yerleri karşılaştırıyor.\nBu çalışmada coğrafyanın hangi yaklaşımı kullanılmıştır?",
+   "was": [
+    "Farklı mekânsal verileri bir arada değerlendirme",
+    "Yalnızca geçmiş olayları inceleme",
+    "Rastgele yer seçme",
+    "Yalnızca tek bir veriye dayanma"
+   ],
+   "now": [
+    "Farklı verileri birlikte değerlendirme",
+    "Yalnızca geçmişteki olayları inceleme",
+    "Rastgele yer seçme",
+    "Yalnızca tek bir veriye dayanma"
+   ]
+  },
+  {
+   "prompt": "Günümüzde coğrafya biliminin hızla gelişmesini sağlayan en önemli etken hangisidir?",
+   "was": [
+    "Uydu görüntüleri ve bilgisayar teknolojilerindeki gelişmeler",
+    "Haritaların yalnızca elle çizilmesi",
+    "Yolculukların azalması",
+    "Gözlemin bırakılması"
+   ],
+   "now": [
+    "Uydu ve bilgisayar teknolojisi",
+    "Haritaların yalnızca elle çizilmesi",
+    "Yolculukların azalması",
+    "Gözlemin bırakılması"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki çalışmalardan hangisi beşerî ve ekonomik coğrafyanın konusudur?",
+   "was": [
+    "Bir ilçedeki sanayi tesislerinin dağılımının incelenmesi",
+    "Bir gölün oluşumunun incelenmesi",
+    "Bir dağın yükseltisinin ölçülmesi",
+    "Rüzgârın aşındırma şekillerinin incelenmesi"
+   ],
+   "now": [
+    "Sanayi tesislerinin dağılımı",
+    "Bir gölün oluşumunun incelenmesi",
+    "Bir dağın yükseltisinin ölçülmesi",
+    "Rüzgârın aşındırma şekillerinin incelenmesi"
+   ]
+  },
+  {
+   "prompt": "Kâtip Çelebi’nin “Cihannüma” adlı eseri ve Piri Reis’in haritası Osmanlı coğrafya çalışmaları için neyi gösterir?",
+   "was": [
+    "Osmanlı’da coğrafya ve haritacılığın önemli eserler verdiğini",
+    "Osmanlı’da hiç harita kullanılmadığını",
+    "Coğrafyanın yalnızca Avrupa’da geliştiğini",
+    "Bu eserlerin yalnızca edebî olduğunu"
+   ],
+   "now": [
+    "Haritacılıkta önemli eserler verildiğini",
+    "Osmanlı’da hiç harita kullanılmadığını",
+    "Coğrafyanın yalnızca Avrupa’da geliştiğini",
+    "Bu eserlerin yalnızca edebî olduğunu"
+   ]
+  },
+  {
+   "prompt": "Bilgisayarda katmanlar hâlinde harita verilerini saklayan, inceleyen ve gösteren sisteme ne ad verilir?",
+   "was": [
+    "Coğrafi Bilgi Sistemleri (CBS)",
+    "Pusula",
+    "Barometre",
+    "Termometre"
+   ],
+   "now": [
+    "Coğrafi Bilgi Sistemleri (CBS)",
+    "Sismograf (deprem ölçüm aracı)",
+    "Barometre",
+    "Termometre"
+   ]
+  },
+  {
+   "prompt": "Türkiye’nin Asya ile Avrupa arasında köprü konumunda olması hangi konum türüne örnektir ve hangi sonucu doğurur?",
+   "was": [
+    "Özel konum; ülkenin ticaret ve ulaşımda önem kazanmasına",
+    "Matematik konum; mevsimlerin oluşmasına",
+    "Matematik konum; yerel saat farklarına",
+    "Özel konum; gece-gündüz süresinin değişmesine"
+   ],
+   "now": [
+    "Özel konum; ticarette önem kazanmasına",
+    "Matematik konum; mevsimlerin oluşmasına",
+    "Matematik konum; yerel saat farklarına",
+    "Özel konum; gece-gündüz süresinin değişmesine"
+   ]
+  },
+  {
+   "prompt": "Bir belediye, sel riski olan alanları belirlemek için CBS’de yükselti, akarsu ve yağış katmanlarını üst üste koyuyor.\nBu çalışmada CBS’nin hangi özelliğinden yararlanılmıştır?",
+   "was": [
+    "Farklı veri katmanlarının birlikte incelenebilmesi",
+    "Yalnızca kâğıt harita çizebilmesi",
+    "Sıcaklığı ölçebilmesi",
+    "Hava durumunu değiştirebilmesi"
+   ],
+   "now": [
+    "Veri katmanlarını birlikte inceleme",
+    "Yalnızca kâğıda basılı harita çizme",
+    "Havanın sıcaklığını ölçme",
+    "Hava durumunu değiştirme"
+   ]
+  },
+  {
+   "prompt": "Bir orman yangınından sonra yanan alanın büyüklüğünü kısa sürede ve doğru biçimde belirlemenin en uygun yolu hangisidir?",
+   "was": [
+    "Uydu görüntülerinden uzaktan algılama ile ölçmek",
+    "Bölgeyi yürüyerek dolaşıp tahmin etmek",
+    "Eski bir haritaya bakmak",
+    "Yangını gören kişilere sormak"
+   ],
+   "now": [
+    "Uydu görüntüsü üzerinden ölçmek",
+    "Bölgeyi yürüyerek dolaşıp tahmin etmek",
+    "Eski bir haritaya bakmak",
+    "Yangını gören kişilere sormak"
+   ]
+  },
+  {
+   "prompt": "İklim sisteminin bileşenlerinden “hidrosfer” neyi kapsar?",
+   "was": [
+    "Okyanuslar, denizler, göller ve akarsular gibi su kütlelerini",
+    "Yalnızca atmosferdeki gazları",
+    "Yalnızca kayaları",
+    "Yalnızca canlıları"
+   ],
+   "now": [
+    "Okyanus, göl ve akarsuları",
+    "Atmosferi oluşturan bütün gazları",
+    "Yalnızca kayaları",
+    "Yalnızca canlıları"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi küresel iklim değişikliğinin nedenlerinden biridir?",
+   "was": [
+    "Fosil yakıt kullanımıyla atmosferdeki karbondioksidin artması",
+    "Ağaçlandırma çalışmaları",
+    "Toplu taşımanın yaygınlaşması",
+    "Güneş enerjisinin kullanılması"
+   ],
+   "now": [
+    "Fosil yakıtların çok kullanılması",
+    "Ağaçlandırma çalışmaları",
+    "Toplu taşımanın yaygınlaşması",
+    "Güneş enerjisinin kullanılması"
+   ]
+  },
+  {
+   "prompt": "Antalya ile aynı enlemde bulunan Kayseri’de kışların daha soğuk geçmesinin en önemli nedeni hangisidir?",
+   "was": [
+    "Kayseri’nin denizden uzak ve yükseltisinin fazla olması",
+    "Kayseri’nin Ekvator’a daha yakın olması",
+    "Antalya’nın daha yüksekte olması",
+    "Kayseri’nin güneş ışınlarını dik alması"
+   ],
+   "now": [
+    "Denizden uzak ve yüksekte olması",
+    "Kayseri’nin Ekvator’a daha yakın olması",
+    "Antalya’nın daha yüksekte olması",
+    "Güneş ışınlarını yıl boyu dik alması"
+   ]
+  },
+  {
+   "prompt": "Küresel iklim değişikliğinin Türkiye’ye olası etkilerinden hangisi beklenir?",
+   "was": [
+    "Kuraklığın artması ve su kaynaklarının azalması",
+    "Bütün buzulların büyümesi",
+    "Yağışların her yerde düzenli artması",
+    "Deniz seviyesinin düşmesi"
+   ],
+   "now": [
+    "Kuraklığın artıp suyun azalması",
+    "Bütün buzulların büyümesi",
+    "Yağışların her yerde düzenli artması",
+    "Deniz seviyesinin düşmesi"
+   ]
+  },
+  {
+   "prompt": "Bir çiftçi, ürününü ekeceği zamanı belirlemek için yarınki hava tahminine değil, yörenin uzun yıllar ortalamasına bakıyor.\nÇiftçinin bu tercihinin nedeni hangisidir?",
+   "was": [
+    "Ekim zamanı için iklim, yani uzun süreli ortalama koşullar belirleyicidir.",
+    "Hava tahminleri hiçbir zaman doğru değildir.",
+    "İklim günlük olarak değişir.",
+    "Hava durumu tarımı etkilemez."
+   ],
+   "now": [
+    "Ekim için uzun yılların iklimi belirleyicidir.",
+    "Hava tahminleri hiçbir zaman doğru değildir.",
+    "İklim günlük olarak değişir.",
+    "Hava durumu tarımı etkilemez."
+   ]
+  },
+  {
+   "prompt": "Doğu Anadolu’nun yüksek kesimlerinde nüfusun seyrek olmasının doğal nedenleri hangileridir?",
+   "was": [
+    "Yükseltinin fazla ve kışların uzun ve sert olması",
+    "Sanayinin çok gelişmiş olması",
+    "Denize kıyısının olması",
+    "Ulaşımın çok kolay olması"
+   ],
+   "now": [
+    "Yükseltinin fazla, kışların sert olması",
+    "Sanayi ve ticaretin çok gelişmiş olması",
+    "Denize kıyısının olması",
+    "Ulaşımın çok kolay olması"
+   ]
+  },
+  {
+   "prompt": "Türkiye’de nüfus artış hızının son yıllarda azalmasının nedenlerinden biri hangisidir?",
+   "was": [
+    "Kentleşme ve kadınların eğitim düzeyinin artması",
+    "Bebek ölümlerinin artması",
+    "Ortalama yaşam süresinin kısalması",
+    "Tarımda çalışanların artması"
+   ],
+   "now": [
+    "Kentleşmenin ve eğitimin artması",
+    "Bebek ölümlerinin artması",
+    "Ortalama yaşam süresinin kısalması",
+    "Tarımda çalışanların artması"
+   ]
+  },
+  {
+   "prompt": "Türkiye’de 1960’lardan sonra nüfus artışını yavaşlatan politikalar uygulanmasının nedeni hangisidir?",
+   "was": [
+    "Nüfusun ekonomik büyümeden daha hızlı artması",
+    "Nüfusun azalması",
+    "İş gücüne ihtiyaç duyulması",
+    "Savaşlarda nüfus kaybı yaşanması"
+   ],
+   "now": [
+    "Nüfusun ekonomik büyümeden daha hızlı artması",
+    "Nüfusun azalması",
+    "İş gücüne ihtiyaç duyulması",
+    "Savaşlar yüzünden büyük nüfus kaybı yaşanması"
+   ]
+  },
+  {
+   "prompt": "Kırsal kesimden büyük şehirlere olan iç göçün en önemli nedeni hangisidir?",
+   "was": [
+    "Şehirlerde iş, eğitim ve sağlık olanaklarının fazla olması",
+    "Şehirlerde hava kirliliğinin az olması",
+    "Köylerde iş olanaklarının çok fazla olması",
+    "Şehirlerde konutların ucuz olması"
+   ],
+   "now": [
+    "Şehirlerde iş ve eğitim olanağının fazla olması",
+    "Şehirlerde hava kirliliğinin az olması",
+    "Köylerde iş olanaklarının çok fazla olması",
+    "Şehirlerde konutların ucuz olması"
+   ]
+  },
+  {
+   "prompt": "Bazı Avrupa ülkeleri, aile başına çocuk sayısını artırmak için ailelere maddi destek veriyor.\nBu politikanın en olası nedeni hangisidir?",
+   "was": [
+    "Nüfusun yaşlanması ve iş gücünün azalması",
+    "Nüfusun çok hızlı artması",
+    "Konut sayısının çok fazla olması",
+    "Genç nüfusun çok fazla olması"
+   ],
+   "now": [
+    "Nüfusun yaşlanması ve iş gücünün azalması",
+    "Nüfusun çok hızlı artması",
+    "Konut sayısının çok fazla olması",
+    "Genç nüfusun gereğinden çok fazla olması"
+   ]
+  },
+  {
+   "prompt": "Bir şeker fabrikasının şeker pancarı üretilen bir ovanın yakınına kurulmasının nedeni hangisidir?",
+   "was": [
+    "Hammaddeye yakın olarak taşıma maliyetini azaltmak",
+    "Denize yakın olmak",
+    "Turist çekmek",
+    "Hava kirliliğini artırmak"
+   ],
+   "now": [
+    "Hammaddeyi az masrafla taşımak",
+    "Denize yakın olmak",
+    "Turist çekmek",
+    "Ovadaki hava kirliliğini artırmak"
+   ]
+  },
+  {
+   "prompt": "Kapadokya’da turizmin gelişmesinde aşağıdaki etkenlerden hangisi en etkilidir?",
+   "was": [
+    "Peri bacaları gibi doğal güzellikler ve tarihî yerleşmeler",
+    "Geniş ovalarda tahıl tarımı yapılması",
+    "Bölgede maden çıkarılması",
+    "Bölgenin denize kıyısının olması"
+   ],
+   "now": [
+    "Peri bacaları ve tarihî yerleşmeler",
+    "Geniş ovalarda tahıl tarımı yapılması",
+    "Bölgede maden çıkarılması",
+    "Bölgenin denize kıyısının olması"
+   ]
+  },
+  {
+   "prompt": "Bir ülkede çalışanların çoğunun hizmet sektöründe, çok azının tarımda olması neyi gösterir?",
+   "was": [
+    "Ülkenin gelişmiş bir ekonomiye sahip olma ihtimalinin yüksek olduğunu",
+    "Ülkede hiç tarım yapılmadığını",
+    "Ülkenin sanayisinin hiç olmadığını",
+    "Ülkenin nüfusunun çok az olduğunu"
+   ],
+   "now": [
+    "Ekonomisinin gelişmiş olabileceğini",
+    "Ülkede hiç tarım yapılmadığını",
+    "Ülkenin sanayisinin hiç olmadığını",
+    "Ülkenin nüfusunun çok az olduğunu"
+   ]
+  },
+  {
+   "prompt": "Bir bölgede önce madencilik başlıyor, ardından madeni işleyen fabrikalar kuruluyor, sonra bu fabrikalar için bankalar, okullar ve hastaneler açılıyor.\nBu süreç neyi gösterir?",
+   "was": [
+    "Bir ekonomik faaliyetin diğer faaliyetlerin gelişmesine yol açtığını",
+    "Ekonomik faaliyetlerin birbirinden bağımsız olduğunu",
+    "Madenciliğin yalnızca birincil faaliyetleri etkilediğini",
+    "Hizmet sektörünün sanayiden önce geliştiğini"
+   ],
+   "now": [
+    "Bir faaliyetin başka faaliyetleri geliştirdiğini",
+    "Ekonomik faaliyetlerin birbirinden bağımsız olduğunu",
+    "Madenciliğin yalnızca birincil faaliyetleri etkilediğini",
+    "Hizmet sektörünün sanayiden önce geliştiğini"
+   ]
+  },
+  {
+   "prompt": "Türkiye’de demir-çelik fabrikalarından bazılarının Karabük ve Ereğli gibi Karadeniz’e yakın yerlerde kurulmasının en önemli nedeni hangisidir?",
+   "was": [
+    "Zonguldak kömür havzasına yakınlık ve deniz yoluyla taşıma kolaylığı",
+    "Turizmin gelişmiş olması",
+    "Bölgede pamuk tarımının yaygın olması",
+    "Bölgenin kurak olması"
+   ],
+   "now": [
+    "Kömür havzasına ve limana yakınlık",
+    "Turizmin gelişmiş olması",
+    "Bölgede pamuk tarımının yaygın olması",
+    "Bölgenin kurak olması"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi insan kaynaklı bir afettir?",
+   "was": [
+    "Endüstriyel kaza sonucu kimyasal madde sızıntısı",
+    "Deprem",
+    "Volkan patlaması",
+    "Tsunami"
+   ],
+   "now": [
+    "Fabrikadan kimyasal sızması",
+    "Deprem",
+    "Volkanın patlayıp lav püskürtmesi",
+    "Tsunami"
+   ]
+  },
+  {
+   "prompt": "Bir fay hattı üzerinde bulunan ama binaların depreme dayanıklı olduğu bir şehir ile aynı fay üzerinde dayanıksız binaları olan bir şehir karşılaştırılıyor.\nHangisi doğrudur?",
+   "was": [
+    "Tehlike iki şehirde aynıdır; ancak dayanıksız binaları olan şehrin riski daha büyüktür.",
+    "İki şehrin riski aynıdır.",
+    "Dayanıklı binaları olan şehirde tehlike yoktur.",
+    "Risk yalnızca fay hattına bağlıdır."
+   ],
+   "now": [
+    "Tehlike aynıdır, dayanıksız olanda risk büyüktür.",
+    "İki şehrin riski aynıdır.",
+    "Dayanıklı binaları olan şehirde deprem tehlikesi yoktur.",
+    "Risk yalnızca fay hattına bağlıdır."
+   ]
+  },
+  {
+   "prompt": "Bir depremden sonra yıkılan okulların yerine depreme dayanıklı yeni okullar yapılıyor.\nBu çalışma afet yönetiminin hangi aşamasıdır ve neden önemlidir?",
+   "was": [
+    "Yeniden yapılanma; gelecekteki afetlere karşı daha güvenli bir çevre oluşturur.",
+    "Müdahale; yaralılara ilk yardım yapılır.",
+    "Hazırlık; afet çantası hazırlanır.",
+    "Uyarı; halka deprem haberi verilir."
+   ],
+   "now": [
+    "Yeniden yapılanma; daha güvenli çevre oluşturur.",
+    "Müdahale; yaralılara ilk yardım yapılır.",
+    "Hazırlık; afet çantası ve toplanma planı hazırlanır.",
+    "Uyarı; halka deprem haberi verilir."
+   ]
+  },
+  {
+   "prompt": "Bölge sınırlarının çoğu zaman kesin çizgilerle değil, geçiş alanlarıyla ayrılmasının nedeni hangisidir?",
+   "was": [
+    "Doğal ve beşerî özelliklerin yavaş yavaş değişmesi",
+    "Bölgelerin sürekli yer değiştirmesi",
+    "Haritaların yanlış çizilmesi",
+    "Bölgelerin hiçbir ortak özelliği olmaması"
+   ],
+   "now": [
+    "Özelliklerin yavaş yavaş değişmesi",
+    "Bölgelerin sürekli yer değiştirmesi",
+    "Haritaların yanlış çizilmesi",
+    "Bölgelerin hiçbir ortak özelliği olmaması"
+   ]
+  },
+  {
+   "prompt": "Türkiye’nin Avrupa, Asya ve Orta Doğu arasındaki enerji boru hatlarının geçtiği bir ülke olması hangi sonucu doğurur?",
+   "was": [
+    "Bölgeler arası bağlantılarda önemli bir yer edinmesini",
+    "Hiçbir ülkeyle ilişki kuramamasını",
+    "Enerji ihtiyacının hiç olmamasını",
+    "Ticaretin tamamen durmasını"
+   ],
+   "now": [
+    "Bağlantılarda önemli yer edinmesini",
+    "Hiçbir ülkeyle ilişki kuramamasını",
+    "Enerji ihtiyacının hiç olmamasını",
+    "Ticaretin tamamen durmasını"
+   ]
+  },
+  {
+   "prompt": "Bir ülkede yaşanan kuraklık nedeniyle buğday üretimi azalınca dünyada ekmeğin fiyatı artıyor.\nBu durum neyi gösterir?",
+   "was": [
+    "Küresel bağlantılar nedeniyle bir bölgedeki olayın başka bölgeleri de etkilediğini",
+    "Her ülkenin yalnızca kendi ürününü tükettiğini",
+    "İklimin ekonomiyi hiç etkilemediğini",
+    "Ticaretin yalnızca komşu ülkeler arasında yapıldığını"
+   ],
+   "now": [
+    "Bölgelerin birbirini etkilediğini",
+    "Her ülkenin yalnızca kendi ürününü tükettiğini",
+    "İklimin ekonomiyi hiç etkilemediğini",
+    "Ticaretin yalnızca komşu ülkeler arasında yapıldığını"
+   ]
+  },
+  {
+   "prompt": "Avrupa Birliği gibi ülke birliklerinin kurulmasının temel amaçlarından biri hangisidir?",
+   "was": [
+    "Üye ülkeler arasında ekonomik ve siyasi iş birliğini artırmak",
+    "Ülkelerin sınırlarını tamamen kaldırıp tek ülke olmak",
+    "Ülkeler arasındaki ticareti durdurmak",
+    "Üye ülkelerin dillerini yasaklamak"
+   ],
+   "now": [
+    "Ekonomik ve siyasi iş birliğini artırmak",
+    "Ülkelerin sınırlarını tamamen kaldırıp tek ülke olmak",
+    "Ülkeler arasındaki ticareti durdurmak",
+    "Üye ülkelerin dillerini yasaklamak"
+   ]
+  },
+  {
+   "prompt": "Bir bölgenin “fonksiyonel bölge” olarak tanımlanması için o bölgedeki yerlerin bir merkezle güçlü bağlantılarının olması gerekir.\nAşağıdakilerden hangisi fonksiyonel bölgeye örnektir?",
+   "was": [
+    "İstanbul’a her gün işe gidip gelinen çevre ilçeler",
+    "Bozkır bitki örtüsünün görüldüğü alan",
+    "Akdeniz iklim bölgesi",
+    "Kuzey Anadolu fay hattı"
+   ],
+   "now": [
+    "İstanbul’a her gün işe gidilen ilçeler",
+    "Bozkır bitki örtüsünün görüldüğü alan",
+    "Akdeniz iklim bölgesi",
+    "Kuzey Anadolu fay hattı"
+   ]
+  }
+ ],
+ "din": [
+  {
+   "prompt": "Zariyat suresinin 56. ayetinde “Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım.”, Hicr suresinin 99. ayetinde ise “Sana ölüm gelinceye kadar Rabbine ibadet et.” buyrulur. Bu iki ayetten birlikte çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
+   "was": [
+    "Kulluk, insanın yaratılış amacıyla ilgilidir ve hayat boyu süren bir görevdir.",
+    "İbadet, yalnızca yaşlılık döneminde yapılması gereken bir görevdir.",
+    "İbadet görevi, belli bir yaşa gelindiğinde tamamen sona erer.",
+    "Kulluk görevi insanlar için değil, yalnızca cinler için geçerlidir."
+   ],
+   "now": [
+    "Kulluk, insanın hayat boyu süren görevidir.",
+    "İbadet, yalnızca yaşlılık döneminde yapılması gereken bir görevdir.",
+    "İbadet görevi, belli bir yaşa gelindiğinde tamamen sona erer.",
+    "Kulluk görevi insanlar için değil, yalnızca cinler için geçerlidir."
+   ]
+  },
+  {
+   "prompt": "İsra suresinin 23-24. ayetlerinde anne babaya iyilik yapılması, onlardan biri ya da ikisi yaşlanınca onlara “öf” bile denmemesi, onlara güzel söz söylenmesi ve merhamet kanatlarının indirilmesi istenir. Bu ayetlerin temel mesajı aşağıdakilerden hangisidir?",
+   "was": [
+    "Anne babaya, özellikle yaşlandıklarında, saygı ve şefkatle davranmak gerekir.",
+    "Anne babayla ilgilenmek yalnızca zengin çocukların görevidir.",
+    "Anne babaya karşı söylenen kırıcı sözler önemsizdir.",
+    "Yaşlanan anne babaların bakımı yalnızca devletin görevidir."
+   ],
+   "now": [
+    "Anne babaya saygı ve şefkatle davranmak gerekir.",
+    "Anne babayla ilgilenmek yalnızca zengin çocukların görevidir.",
+    "Anne babaya karşı söylenen kırıcı sözler önemsizdir.",
+    "Yaşlanan anne babaların bakımı yalnızca devletin görevidir."
+   ]
+  },
+  {
+   "prompt": "Kültürümüzde Hz. Muhammed’in (sav) sevgisini anlatmak için yazılan şiirlere “naat”, onun dış görünüşünü ve güzel ahlakını anlatan eserlere “hilye” denir. Ehlibeyt sevgisi de Muharrem ayında aşure pişirip komşularla paylaşmak gibi geleneklerle yaşatılır. Bu örnekler neyi gösterir?",
+   "was": [
+    "Hz. Muhammed (sav) ve Ehlibeyt sevgisinin kültürümüze derinden yansıdığını",
+    "Bu sevginin yalnızca belli bir şehirde ve dönemde yaşandığını",
+    "Kültürümüzde dinî konulu sanat eserlerinin hiç yer almadığını",
+    "Ehlibeyt sevgisinin gündelik hayata hiç yansımadığını"
+   ],
+   "now": [
+    "Bu sevginin kültürümüze derinden yansıdığını",
+    "Bu sevginin yalnızca belli bir şehirde ve dönemde yaşandığını",
+    "Kültürümüzde dinî konulu sanat eserlerinin hiç yer almadığını",
+    "Ehlibeyt sevgisinin gündelik hayata hiç yansımadığını"
+   ]
+  },
+  {
+   "prompt": "İslam’a göre insanı diğer varlıklardan ayıran en önemli özellik hangisidir?",
+   "was": [
+    "Akıl ve irade sahibi olması",
+    "Beslenmesi",
+    "Büyüyüp gelişmesi",
+    "Nefes alması"
+   ],
+   "now": [
+    "Akıl ve irade sahibi olması",
+    "Beslenip gücünü koruması",
+    "Büyüyüp gelişmesi",
+    "Nefes alması"
+   ]
+  },
+  {
+   "prompt": "Sınavı için düzenli ders çalışıp ardından başarı için Allah’a dua eden bir öğrencinin davranışı için hangisi doğrudur?",
+   "was": [
+    "Hem fiilî duayı (çalışmak) hem sözlü duayı yerine getirmiştir.",
+    "Yalnızca sözlü dua etmiştir.",
+    "Dua etmesine gerek yoktur; çalışmak yeterlidir.",
+    "Çalışmasına gerek yoktur; dua yeterlidir."
+   ],
+   "now": [
+    "Hem fiilî hem sözlü dua etmiştir.",
+    "Yalnızca sözlü dua etmiştir.",
+    "Dua etmesine gerek yoktur; çalışmak yeterlidir.",
+    "Çalışmasına gerek yoktur; dua yeterlidir."
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci, suyun 100 °C’de kaynadığını deneyle öğreniyor; namazın nasıl kılınacağını ise Kur’an ve sünnetten öğreniyor.\nÖğrencinin kullandığı bilgi kaynakları sırasıyla hangileridir?",
+   "was": [
+    "Duyular ve akıl – vahiy",
+    "Vahiy – sezgi",
+    "Sezgi – duyular",
+    "Vahiy – vahiy"
+   ],
+   "now": [
+    "Duyular ve akıl – vahiy",
+    "Vahiy – sezgi ve rüya",
+    "Sezgi – duyular",
+    "Vahiy – vahiy"
+   ]
+  },
+  {
+   "prompt": "Kur’an’da insanların farklı dil ve renklerde yaratılması, “bilenler için” bir ayet (delil) olarak anlatılır.\nBu anlatımdan çıkarılabilecek en doğru sonuç hangisidir?",
+   "was": [
+    "Farklılıklar bir zenginliktir ve üzerinde düşünülmesi gereken bir işarettir.",
+    "Bazı diller ve renkler diğerlerinden üstündür.",
+    "İnsanlar yalnızca kendi dilini konuşanlarla iletişim kurmalıdır.",
+    "Farklılıklar insanlar arasında düşmanlık sebebidir."
+   ],
+   "now": [
+    "Farklılıklar üzerinde düşünülecek bir işarettir.",
+    "Bazı diller ve renkler diğerlerinden üstündür.",
+    "İnsanlar yalnızca kendi dilini konuşanlarla iletişim kurmalıdır.",
+    "Farklılıklar insanlar arasında düşmanlık sebebidir."
+   ]
+  },
+  {
+   "prompt": "İbadet ve duanın Allah ile insan arasındaki ilişkiye katkısı için aşağıdakilerden hangisi söylenebilir?",
+   "was": [
+    "İnsanın Allah’a yakınlık duymasını ve manevi olarak güçlenmesini sağlar.",
+    "Yalnızca belirli günlerde yapıldığında anlam taşır.",
+    "İnsanı sorumluluklarından kurtarır.",
+    "Allah’ın insana ihtiyaç duymasından kaynaklanır."
+   ],
+   "now": [
+    "Allah’a yakınlık duymasını sağlar.",
+    "Yalnızca belirli günlerde yapıldığında anlam taşır.",
+    "İnsanı sorumluluklarından kurtarır.",
+    "Allah’ın insana ihtiyaç duymasından kaynaklanır."
+   ]
+  },
+  {
+   "prompt": "İmanın tanımında yer alan “tasdik” kavramı neyi ifade eder?",
+   "was": [
+    "İman esaslarını kalben doğrulamayı",
+    "İnancını dille söylemeyi",
+    "İbadetleri yerine getirmeyi",
+    "Başkalarına yardım etmeyi"
+   ],
+   "now": [
+    "İman esaslarını kalben doğrulamayı",
+    "İman esaslarını yalnızca dille söylemeyi",
+    "İbadetleri yerine getirmeyi",
+    "Başkalarına yardım etmeyi"
+   ]
+  },
+  {
+   "prompt": "Allah’a güvenen ve ahirete inanan bir insanın zorluklar karşısındaki tutumu genellikle nasıldır?",
+   "was": [
+    "Umudunu kaybetmez ve sabırla çaba gösterir.",
+    "Hemen pes eder.",
+    "Başkalarını suçlar.",
+    "Hiçbir çaba göstermez."
+   ],
+   "now": [
+    "Umudunu kaybetmez ve sabırla çaba gösterir.",
+    "Zorluk karşısında çabucak umudunu yitirir.",
+    "Başkalarını suçlar.",
+    "Hiçbir çaba göstermez."
+   ]
+  },
+  {
+   "prompt": "İslam’a göre iman ile amel (davranış) arasındaki ilişki için hangisi doğrudur?",
+   "was": [
+    "İman, güzel davranışlarla (amel) desteklenmeli ve hayata yansımalıdır.",
+    "İman ile davranışlar arasında hiçbir ilişki yoktur.",
+    "Yalnızca davranışlar önemlidir; inanca gerek yoktur.",
+    "İman yalnızca dille söylemekten ibarettir."
+   ],
+   "now": [
+    "İman, güzel davranışlarla desteklenmelidir.",
+    "İman ile davranışlar arasında hiçbir ilişki yoktur.",
+    "Yalnızca davranışlar önemlidir; inanca gerek yoktur.",
+    "İman yalnızca dille söylemekten ibarettir."
+   ]
+  },
+  {
+   "prompt": "Kur’an’a göre gerçek iyilik yalnızca yüzü doğuya ya da batıya çevirmek değildir; Allah’a inanmak, yakınlara, yetimlere ve yoksullara yardım etmek, sözünü tutmak ve sabretmektir.\nBu anlatım iyiliğin hangi yönünü vurgular?",
+   "was": [
+    "İyiliğin inanç, ibadet, ahlak ve sosyal sorumluluğu birlikte kapsadığını",
+    "İyiliğin yalnızca bir yöne dönmekten ibaret olduğunu",
+    "İyiliğin yalnızca maddi yardım olduğunu",
+    "İyiliğin yalnızca kişinin kendisini ilgilendirdiğini"
+   ],
+   "now": [
+    "İnanç, ibadet ve ahlakı birlikte kapsadığını",
+    "İyiliğin yalnızca bir yöne dönmekten ibaret olduğunu",
+    "İyiliğin yalnızca maddi yardım olduğunu",
+    "İyiliğin yalnızca kişinin kendisini ilgilendirdiğini"
+   ]
+  },
+  {
+   "prompt": "Ahirete inanan bir kişinin, kimse görmese bile bulduğu cüzdanı sahibine geri vermesi imanın hangi katkısını gösterir?",
+   "was": [
+    "Kişinin davranışlarında sorumluluk ve dürüstlük duygusunu güçlendirmesini",
+    "Kişinin yalnızca başkaları görünce dürüst olmasını",
+    "Kişinin ödül beklemeden hiçbir şey yapmamasını",
+    "İmanın davranışları etkilememesini"
+   ],
+   "now": [
+    "Sorumluluk ve dürüstlük duygusunu güçlendirmesini",
+    "Kişinin yalnızca başkaları görünce dürüst olmasını",
+    "Yalnızca ödül alacağı zaman iyilik yapmasını sağlamasını",
+    "İmanın davranışları etkilememesini"
+   ]
+  },
+  {
+   "prompt": "Bir kişi iman esaslarını dille söylüyor ama kalben kabul etmiyor.\nİslam’a göre bu durum için hangisi söylenebilir?",
+   "was": [
+    "İmanın temeli olan kalben tasdik gerçekleşmemiştir.",
+    "Dille söylemek imanın tamamı için yeterlidir.",
+    "Kalben kabul etmek imanda önemsizdir.",
+    "Kişi yalnızca ibadet ederse iman tamamlanır."
+   ],
+   "now": [
+    "Kalben tasdik gerçekleşmemiştir.",
+    "Dille söylemek imanın tamamı için yeterlidir.",
+    "Kalben kabul etmek imanda önemsizdir.",
+    "Kişi yalnızca ibadet ederse iman tamamlanır."
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci “İyi insan olmak için yalnızca namaz kılmak yeterlidir.” diyor.\nKur’an’daki iyilik anlayışına göre bu düşünce için hangisi doğrudur?",
+   "was": [
+    "Eksiktir; iyilik ibadetin yanında ahlaki davranışları ve insanlara yardımı da kapsar.",
+    "Tamamen doğrudur; iyilik yalnızca ibadettir.",
+    "Eksiktir; iyilik yalnızca maddi yardımdan ibarettir.",
+    "Doğrudur; ahlakın dinle ilgisi yoktur."
+   ],
+   "now": [
+    "Eksiktir; iyilik ahlakı ve yardımı da kapsar.",
+    "Tamamen doğrudur; iyilik yalnızca ibadettir.",
+    "Eksiktir; iyilik yalnızca maddi yardımdan ibarettir.",
+    "Doğrudur; ahlakın dinle ilgisi yoktur."
+   ]
+  },
+  {
+   "prompt": "Bir toplumda insanların çoğu kul hakkına dikkat ediyor, verdiği sözü tutuyor ve ihtiyaç sahiplerine yardım ediyor.\nBu durum imanın hangi yönünü gösterir?",
+   "was": [
+    "İmanın topluma güven, huzur ve dayanışma olarak yansıdığını",
+    "İmanın yalnızca bireyi ilgilendirdiğini",
+    "İmanın toplumsal hayatta hiçbir etkisi olmadığını",
+    "Toplumların dinden bağımsız geliştiğini"
+   ],
+   "now": [
+    "Topluma güven ve dayanışma kazandırdığını",
+    "İmanın yalnızca bireyi ilgilendirdiğini",
+    "İmanın toplumsal hayatta hiçbir etkisi olmadığını",
+    "Toplumların dinden bağımsız geliştiğini"
+   ]
+  },
+  {
+   "prompt": "İbadetin temel ilkelerinden biri olan “ihlas” ne demektir?",
+   "was": [
+    "İbadeti yalnızca Allah rızası için samimiyetle yapmak",
+    "İbadeti başkaları görsün diye yapmak",
+    "İbadeti her zaman toplu yapmak",
+    "İbadeti yüksek sesle yapmak"
+   ],
+   "now": [
+    "İbadeti yalnızca Allah rızası için yapmak",
+    "İbadeti başkaları görüp övsün diye yapmak",
+    "İbadeti her zaman toplu yapmak",
+    "İbadeti yüksek sesle yapmak"
+   ]
+  },
+  {
+   "prompt": "Ramazan ayında oruç tutan bir kişi açlığı bizzat yaşayarak yoksulların durumunu daha iyi anlıyor.\nBu durum orucun hangi etkisini gösterir?",
+   "was": [
+    "Empati ve yardımlaşma duygusunu güçlendirmesini",
+    "Yalnızca beden sağlığına yararlı olmasını",
+    "İnsanları birbirinden uzaklaştırmasını",
+    "Toplumsal hayatı etkilememesini"
+   ],
+   "now": [
+    "Empati ve yardımlaşmayı güçlendirmesini",
+    "Yalnızca beden sağlığına yararlı olmasını",
+    "İnsanları birbirinden uzaklaştırmasını",
+    "Toplumsal hayatı etkilememesini"
+   ]
+  },
+  {
+   "prompt": "Günde beş vakit namaz kılan bir kişinin zamanını daha iyi planlaması namazın hangi etkisine örnektir?",
+   "was": [
+    "Düzenli ve disiplinli bir hayat alışkanlığı kazandırmasına",
+    "İnsanı tembelleştirmesine",
+    "Toplumsal ilişkileri azaltmasına",
+    "Zamanın önemsiz olduğunu göstermesine"
+   ],
+   "now": [
+    "Düzenli yaşama alışkanlığı kazandırmasına",
+    "İnsanı tembelleştirip işten uzaklaştırmasına",
+    "Toplumsal ilişkileri azaltmasına",
+    "Zamanın önemsiz olduğunu göstermesine"
+   ]
+  },
+  {
+   "prompt": "Kur’an’da “Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.” anlamındaki ayet ibadet ile ilgili hangi mesajı verir?",
+   "was": [
+    "İbadetin insanın davranışlarını güzelleştirmesi gerektiğini",
+    "İbadetin yalnızca bir alışkanlık olduğunu",
+    "Namaz kılanın hiç hata yapmayacağını",
+    "İbadetin davranışlarla ilgisi olmadığını"
+   ],
+   "now": [
+    "İbadetin davranışları güzelleştirdiğini",
+    "İbadetin yalnızca bir alışkanlık olduğunu",
+    "Namaz kılanın hiç hata yapmayacağını",
+    "İbadetin davranışlarla ilgisi olmadığını"
+   ]
+  },
+  {
+   "prompt": "Bir kişi hem zekâtını veriyor hem de Ramazan sonunda fitresini ödüyor. Ayrıca bayramda kurban kesip etini paylaşıyor.\nBu ibadetlerin ortak yönü hangisidir?",
+   "was": [
+    "Mal ile yapılan ve toplumsal dayanışmayı güçlendiren ibadetler olmaları",
+    "Yalnızca bedenle yapılmaları",
+    "Günde beş kez yapılmaları",
+    "Yalnızca camide yapılmaları"
+   ],
+   "now": [
+    "Mal ile yapılıp dayanışmayı güçlendirmeleri",
+    "Yalnızca bedenle ve tek başına yapılmaları",
+    "Günde beş kez yapılmaları",
+    "Yalnızca camide yapılmaları"
+   ]
+  },
+  {
+   "prompt": "Kur’an’da “Allah size kolaylık diler, zorluk dilemez.” anlamındaki ifade oruçla ilgili ayette geçmektedir.\nBu ifadeden ibadetler hakkında hangi sonuç çıkarılabilir?",
+   "was": [
+    "İbadetler insanın gücüne göre düzenlenmiştir; özel durumlarda kolaylıklar tanınmıştır.",
+    "İbadetler insanın gücünü aşacak biçimde yapılmalıdır.",
+    "Oruç hiç kimse için zorunlu değildir.",
+    "İbadetlerde hiçbir kural yoktur."
+   ],
+   "now": [
+    "İnsanın gücüne göre kolaylıklar tanınmıştır.",
+    "İbadetler insanın gücünü aşacak biçimde yapılmalıdır.",
+    "Oruç hiç kimse için zorunlu değildir.",
+    "İbadetlerde hiçbir kural yoktur."
+   ]
+  },
+  {
+   "prompt": "Kur’an’da harcamalarda “ne cimri ne de savurgan olmak” öğütlenir.\nBu ilkeye en uygun davranış hangisidir?",
+   "was": [
+    "Harçlığını ihtiyaçlarına göre planlayıp bir kısmını biriktirmek",
+    "Harçlığının tamamını ilk gün harcamak",
+    "İhtiyacı olduğu hâlde hiç harcama yapmamak",
+    "Gereksiz ürünler alıp atmak"
+   ],
+   "now": [
+    "Harçlığını planlayıp bir kısmını biriktirmek",
+    "Harçlığının tamamını ilk gün harcamak",
+    "İhtiyacı olduğu hâlde hiç harcama yapmamak",
+    "Gereksiz ürünler alıp atmak"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci arkadaşının kalemini izinsiz alıp kullanıyor ve geri vermiyor.\nBu davranış hangi ahlaki ilkeye aykırıdır?",
+   "was": [
+    "Kul hakkına saygı",
+    "Sabır",
+    "Tevazu",
+    "Cömertlik"
+   ],
+   "now": [
+    "Kul hakkına saygı",
+    "Sabır ve kararlılık",
+    "Tevazu",
+    "Cömertlik"
+   ]
+  },
+  {
+   "prompt": "Ahlakın eğitimle kazanılabileceğini gösteren en uygun örnek hangisidir?",
+   "was": [
+    "Ailesinden ve öğretmenlerinden dürüstlüğü öğrenen bir çocuğun bunu davranışa dönüştürmesi",
+    "İnsanın boyunun uzaması",
+    "İnsanın acıkması",
+    "Göz renginin değişmemesi"
+   ],
+   "now": [
+    "Çocuğun dürüstlüğü ailesinden öğrenmesi",
+    "İnsanın boyunun uzaması",
+    "İnsanın acıkması",
+    "Çocuğun göz renginin annesine benzemesi"
+   ]
+  },
+  {
+   "prompt": "Kur’an’da insanlara karşı “büyüklük taslayarak yüz çevirmemek” ve “yeryüzünde böbürlenerek yürümemek” öğütlenir.\nBu öğütlerle desteklenen ahlaki ilke hangisidir?",
+   "was": [
+    "Tevazu (alçak gönüllülük)",
+    "Cömertlik",
+    "Sabır",
+    "Adalet"
+   ],
+   "now": [
+    "Tevazu",
+    "Cömertlik",
+    "Sabır",
+    "Adalet"
+   ]
+  },
+  {
+   "prompt": "Bir kişi kimseye zarar vermediğini düşünerek yolda gördüğü bir hayvana eziyet ediyor.\nİslam ahlakına göre bu davranış için hangisi doğrudur?",
+   "was": [
+    "Yanlıştır; merhamet ve sorumluluk yalnızca insanlara değil bütün canlılara karşıdır.",
+    "Doğrudur; ahlak yalnızca insanlarla ilgilidir.",
+    "Doğrudur; hayvanların hakkı yoktur.",
+    "Kimse görmediyse ahlaki bir sorun yoktur."
+   ],
+   "now": [
+    "Yanlıştır; merhamet bütün canlılara gösterilir.",
+    "Doğrudur; ahlak yalnızca insanlarla ilgilidir.",
+    "Doğrudur; hayvanların hakkı yoktur.",
+    "Kimse görmediyse ahlaki bir sorun yoktur."
+   ]
+  },
+  {
+   "prompt": "Dürüstlük, merhamet, adalet ve sorumluluk gibi değerleri hayatında birlikte uygulayan bir insan için ne söylenebilir?",
+   "was": [
+    "Bu değerler bir arada güzel ahlaklı, dengeli bir kişilik oluşturur.",
+    "Bu değerlerin yalnızca biri yeterlidir.",
+    "Bu değerler birbirleriyle çatışır.",
+    "Bu değerlerin topluma bir etkisi yoktur."
+   ],
+   "now": [
+    "Güzel ahlaklı, dengeli bir kişiliği vardır.",
+    "Bu değerlerin yalnızca biri yeterlidir.",
+    "Bu değerler birbirleriyle çatışır.",
+    "Bu değerlerin topluma hiçbir etkisi yoktur."
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in (sav) pazara gitmesi, ticaret yapması, evlenip çocuk sahibi olması onun hangi yönünü gösterir?",
+   "was": [
+    "Beşerî (insani) yönünü",
+    "Peygamberlik yönünü",
+    "Melek olduğunu",
+    "Doğaüstü güçlerini"
+   ],
+   "now": [
+    "Beşerî yönünü",
+    "Peygamberlik yönünü",
+    "Melek olduğunu",
+    "Doğaüstü güçlerini"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed (sav) peygamberlikten önce de dürüstlüğüyle tanındığı için Mekkeliler ona hangi lakabı vermiştir?",
+   "was": [
+    "Muhammedü’l-Emin (güvenilir Muhammed)",
+    "Halil",
+    "Kelim",
+    "Seyfullah"
+   ],
+   "now": [
+    "Muhammedü’l-Emin",
+    "Halil",
+    "Kelim",
+    "Seyfullah (Allah’ın kılıcı)"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in (sav) Taif’te kendisini taşlayanlar için beddua etmeyip hidayet dilemesi onun hangi özelliğini gösterir?",
+   "was": [
+    "Merhamet ve affediciliğini",
+    "Öfkesini",
+    "Cimriliğini",
+    "Kibrini"
+   ],
+   "now": [
+    "Merhametini",
+    "Öfkesini",
+    "Cimriliğini",
+    "Kibrini"
+   ]
+  },
+  {
+   "prompt": "Kültürümüzde Hz. Muhammed (sav) sevgisinin yansımalarından biri hangisidir?",
+   "was": [
+    "Mevlid geleneği ve naat şiirleri",
+    "Yılbaşı kutlamaları",
+    "Olimpiyat oyunları",
+    "Bilimsel kongreler"
+   ],
+   "now": [
+    "Mevlit ve naat okunması",
+    "Yılbaşı gecesi kutlamaları",
+    "Olimpiyat oyunları",
+    "Bilimsel kongreler"
+   ]
+  },
+  {
+   "prompt": "Kur’an’da Hz. Muhammed’in (sav) “alemlere rahmet” olarak gönderildiği bildirilir.\nBu ifadeden çıkarılabilecek en doğru sonuç hangisidir?",
+   "was": [
+    "Peygamberin mesajı yalnızca bir topluma değil bütün insanlığa yöneliktir.",
+    "Peygamber yalnızca Mekkelilere gönderilmiştir.",
+    "Peygamberin mesajı yalnızca kendi dönemi içindir.",
+    "Peygamber yalnızca Müslümanlara merhamet etmiştir."
+   ],
+   "now": [
+    "Mesajı bütün insanlığa yöneliktir.",
+    "Peygamber yalnızca Mekkelilere gönderilmiştir.",
+    "Peygamberin mesajı yalnızca kendi dönemi içindir.",
+    "Peygamber yalnızca Müslümanlara merhamet etmiştir."
+   ]
+  },
+  {
+   "prompt": "Peygamberlerin insanlar arasından seçilmesinin en önemli nedeni hangisidir?",
+   "was": [
+    "İnsanların onları örnek alabilmesi ve anlayabilmesi",
+    "Peygamberlerin melek olması",
+    "Peygamberlerin insanlardan daha güçlü olması",
+    "İnsanların peygamberleri hiç görmemesi"
+   ],
+   "now": [
+    "İnsanların onları örnek alabilmesi",
+    "Peygamberlerin melek olması",
+    "Peygamberlerin insanlardan daha güçlü olması",
+    "İnsanların peygamberleri hiç görmemesi"
+   ]
+  }
+ ],
+ "ingilizce": [
+  {
+   "prompt": "Selin: ___\nMert: I usually study for two hours. Then I check my messages and relax.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "What do you do after school?",
+    "Where do you study?",
+    "Who do you study with?",
+    "When do you wake up?"
+   ],
+   "now": [
+    "What do you do after school?",
+    "Where do you study?",
+    "Who do you usually study with?",
+    "When do you wake up?"
+   ]
+  },
+  {
+   "prompt": "Can: Who is that man next to your father?\nEce: ___\nWhich of the following best completes the dialogue?",
+   "was": [
+    "That’s my uncle. He’s middle-aged and well-built.",
+    "He is cooking dinner now.",
+    "Yes, he is my father.",
+    "He lives in İzmir."
+   ],
+   "now": [
+    "That’s my uncle. He’s middle-aged and well-built.",
+    "He is cooking dinner in the kitchen right now.",
+    "Yes, he is my father.",
+    "He lives in İzmir."
+   ]
+  },
+  {
+   "prompt": "Read: “My best friend Leyla is cheerful and generous. She always shares her lunch and makes everyone laugh. But she is a little forgetful; she often loses her keys.”\nWhich of the following is NOT true about Leyla?",
+   "was": [
+    "She never forgets anything.",
+    "She is a happy person.",
+    "She likes sharing.",
+    "She is funny."
+   ],
+   "now": [
+    "She never forgets anything.",
+    "She is a very happy person.",
+    "She likes sharing.",
+    "She is funny."
+   ]
+  },
+  {
+   "prompt": "Aylin: What does your sister do?\nDeniz: ___\nWhich of the following best completes the dialogue?",
+   "was": [
+    "She’s a computer programmer. She develops software.",
+    "She’s doing her homework now.",
+    "She does it every day.",
+    "She is twenty-five."
+   ],
+   "now": [
+    "She’s a computer programmer. She develops software.",
+    "She’s doing her homework in her room at the moment.",
+    "She does it every day.",
+    "She is twenty-five."
+   ]
+  },
+  {
+   "prompt": "Reporter: How many cheetahs were there in the park in 2010?\nRanger: ___\nWhich of the following best completes the dialogue?",
+   "was": [
+    "There were about forty, but now there are only fifteen.",
+    "There is a cheetah near the river.",
+    "Cheetahs are very fast animals.",
+    "Yes, there were."
+   ],
+   "now": [
+    "There were about forty, but now there are only fifteen.",
+    "There is a cheetah near the river.",
+    "Cheetahs are very fast animals and they can run well.",
+    "Yes, there were."
+   ]
+  },
+  {
+   "prompt": "Which sentence gives advice?",
+   "was": [
+    "You should support a wildlife charity.",
+    "There was a tiger in the zoo.",
+    "Elephants were at risk.",
+    "Penguins live in the south."
+   ],
+   "now": [
+    "You should support a wildlife charity.",
+    "There was an old tiger in the zoo last year.",
+    "Elephants were at risk.",
+    "Penguins live in the south."
+   ]
+  },
+  {
+   "prompt": "Ece: Do you want to watch the new horror film tonight?\nBora: ___\nWhich of the following best completes the dialogue?",
+   "was": [
+    "No, thanks. I’m not brave enough to watch it!",
+    "Yes, it was a great film yesterday.",
+    "I watch films with my family.",
+    "It is a documentary about pandas."
+   ],
+   "now": [
+    "No, thanks. I’m not brave enough to watch it!",
+    "Yes, it was a great film yesterday.",
+    "I usually watch films with my family at home.",
+    "It is a documentary about pandas."
+   ]
+  },
+  {
+   "prompt": "Read the notice:\n“School Drama Club: Meetings are on Wednesdays after school. You can join if you are in grade 9 or 10. You can’t bring food into the hall.”\n\nWhich sentence is TRUE according to the notice?",
+   "was": [
+    "A grade 10 student can join the club.",
+    "The club meets every morning.",
+    "Students can eat in the hall.",
+    "Only grade 11 students can join."
+   ],
+   "now": [
+    "A grade 10 student can join the club.",
+    "The club meets every morning at nine.",
+    "Students can eat in the hall.",
+    "Only grade 11 students can join."
+   ]
+  },
+  {
+   "prompt": "Ayşe: What does your cousin look like?\nKerem: ---- .\n\nWhich option best completes the dialogue?",
+   "was": [
+    "She's slim and has green eyes",
+    "She likes reading books",
+    "She's fine, thanks",
+    "She lives in İzmir"
+   ],
+   "now": [
+    "She's slim and has green eyes",
+    "She likes reading books and comics",
+    "She's fine, thanks",
+    "She lives in İzmir"
+   ]
+  },
+  {
+   "prompt": "Read the text:\n“Selin is tall and has long dark hair. She is very clever, but sometimes she is too shy to speak in class.”\n\nWhich sentence is TRUE about Selin?",
+   "was": [
+    "She sometimes doesn't speak in class because she is shy.",
+    "She has short blonde hair.",
+    "She speaks a lot in every lesson.",
+    "She isn't clever enough for her lessons."
+   ],
+   "now": [
+    "She sometimes doesn't speak in class because she is shy.",
+    "She has short blonde hair.",
+    "She speaks a lot and answers every question in the lesson.",
+    "She isn't clever enough for her lessons."
+   ]
+  },
+  {
+   "prompt": "Leyla: What does your mother do?\nHasan: ---- .\n\nWhich option best completes the dialogue?",
+   "was": [
+    "She's a lawyer at a law firm",
+    "She's fine",
+    "She's at home now",
+    "She likes cooking"
+   ],
+   "now": [
+    "She's a lawyer at a law firm",
+    "She's fine",
+    "She's at home with her family now",
+    "She likes cooking"
+   ]
+  },
+  {
+   "prompt": "Which option describes a “firefighter”?",
+   "was": [
+    "A person who puts out fires and saves people",
+    "A person who repairs cars",
+    "A person who teaches students",
+    "A person who sells medicine"
+   ],
+   "now": [
+    "A person who puts out fires and saves people",
+    "A person who repairs cars and motorbikes at a garage",
+    "A person who teaches students",
+    "A person who sells medicine"
+   ]
+  },
+  {
+   "prompt": "Which sentence describes an action happening at the moment of speaking?",
+   "was": [
+    "My cousin is painting the fence at the moment.",
+    "My cousin paints the fence every summer.",
+    "My cousin never paints the fence.",
+    "My cousin paints fences for his job."
+   ],
+   "now": [
+    "My cousin is painting the fence at the moment.",
+    "My cousin usually paints the fence in the summer.",
+    "My cousin never paints the fence.",
+    "My cousin paints fences for his job."
+   ]
+  },
+  {
+   "prompt": "Tourist: Excuse me, how can I get to the museum?\nLocal: ---- .\n\nWhich option best completes the dialogue?",
+   "was": [
+    "Take bus number 5 and get off at the second stop",
+    "It opens at nine",
+    "I live in this city",
+    "The museum is very old"
+   ],
+   "now": [
+    "Take bus number 5 and get off at the second stop",
+    "It opens at nine",
+    "I live in this city",
+    "The museum is very old and it has two big floors"
+   ]
+  },
+  {
+   "prompt": "Read the text:\n“Kaan lives in a big city. He usually goes to school by metro. But this week the metro is closed, so he is walking to school.”\n\nWhich sentence is TRUE?",
+   "was": [
+    "Kaan is walking to school this week because the metro is closed.",
+    "Kaan always walks to school.",
+    "Kaan lives in a small village.",
+    "Kaan never uses the metro."
+   ],
+   "now": [
+    "Kaan is walking to school this week because the metro is closed.",
+    "Kaan always walks to school because he never takes the metro.",
+    "Kaan lives in a small village.",
+    "Kaan never uses the metro."
+   ]
+  },
+  {
+   "prompt": "Read the text:\n“Last summer there were forest fires near our town. The air was smoky and there was no electricity for two days. Now people are planting new trees.”\n\nWhich sentence is TRUE?",
+   "was": [
+    "There was no electricity for two days after the fires.",
+    "There weren't any fires last summer.",
+    "The air was clean during the fires.",
+    "People are cutting down trees now."
+   ],
+   "now": [
+    "There was no electricity for two days after the fires.",
+    "There weren't any fires in the forest last summer.",
+    "The air was clean during the fires.",
+    "People are cutting down trees now."
+   ]
+  },
+  {
+   "prompt": "Which sentence makes a guess about what will happen later?",
+   "was": [
+    "I believe we will discover a new planet soon.",
+    "I discovered a new hobby last year.",
+    "I am looking at the stars now.",
+    "I usually look at the stars on Fridays."
+   ],
+   "now": [
+    "I believe we will discover a new planet soon.",
+    "I discovered a new hobby last year.",
+    "I am looking at the stars now.",
+    "I usually look at the stars with my dad on Fridays."
+   ]
+  }
+ ],
+ "matematik": [
+  {
+   "prompt": "f(x) = x² fonksiyonunun grafiği için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Kolları yukarı doğru olan bir paraboldür ve tepe noktası orijindir.",
+    "Orijinden geçen bir doğrudur.",
+    "Kolları aşağı doğru olan bir paraboldür.",
+    "x eksenini iki farklı noktada keser."
+   ],
+   "now": [
+    "Tepe noktası orijinde olan bir paraboldür.",
+    "Orijinden geçen bir doğrudur.",
+    "Kolları aşağı doğru olan bir paraboldür.",
+    "x eksenini iki farklı noktada kesen bir paraboldür."
+   ]
+  },
+  {
+   "prompt": "Ayşe: “İki üçgenin karşılıklı üç açısı eşitse bu üçgenler eştir.” diyor.\nBu iddia için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Yanlıştır; açıları eşit üçgenler yalnızca benzerdir, kenarları farklı olabilir.",
+    "Doğrudur; AAA bir eşlik kuralıdır.",
+    "Yalnızca dik üçgenlerde yanlıştır.",
+    "Doğrudur; açıların toplamı her üçgende aynıdır."
+   ],
+   "now": [
+    "Yanlıştır; bu üçgenler yalnızca benzerdir.",
+    "Doğrudur; AAA bir eşlik kuralıdır.",
+    "Yalnızca dik üçgenlerde yanlıştır.",
+    "Doğrudur; açıların toplamı her üçgende aynıdır."
+   ]
+  },
+  {
+   "prompt": "Bir algoritma bir sayının rakamlarını tek tek alıp toplamaktadır. Girdi 5083 olduğunda adımlarda toplam sırasıyla 3, 11, 11, 16 oluyor.\nAlgoritmanın çıktısı ve rakamları alma sırası için hangisi doğrudur?",
+   "was": [
+    "Çıktı 16’dır; rakamlar sondan başa (birler basamağından) alınmıştır.",
+    "Çıktı 16’dır; rakamlar baştan sona alınmıştır.",
+    "Çıktı 5083’tür; sayı değişmemiştir.",
+    "Çıktı 11’dir; sıfır rakamında algoritma durmuştur."
+   ],
+   "now": [
+    "Çıktı 16’dır; rakamlar sondan başa alınmıştır.",
+    "Çıktı 16’dır; rakamlar baştan sona alınmıştır.",
+    "Çıktı 5083’tür; sayı değişmemiştir.",
+    "Çıktı 11’dir; sıfır rakamında algoritma durmuştur."
+   ]
+  },
+  {
+   "prompt": "“Her öğrenci ödevini teslim etti.” önermesinin olumsuzu (değili) aşağıdakilerden hangisidir?",
+   "was": [
+    "Ödevini teslim etmeyen en az bir öğrenci vardır.",
+    "Hiçbir öğrenci ödevini teslim etmedi.",
+    "Her öğrenci ödevini teslim etmedi.",
+    "Bazı öğrenciler ödevini teslim etti."
+   ],
+   "now": [
+    "Ödevini teslim etmeyen en az bir öğrenci vardır.",
+    "Hiçbir öğrenci ödevini teslim etmedi.",
+    "Her öğrenci ödevini zamanında ve eksiksiz teslim etti.",
+    "Bazı öğrenciler ödevini teslim etti."
+   ]
+  },
+  {
+   "prompt": "Bir sınıftaki öğrencilerin harçlıkları (TL): 100, 120, 110, 130, 900. Sınıfın “tipik” harçlığını anlatmak için hangisi daha uygundur ve neden?",
+   "was": [
+    "Medyan (120 TL); çünkü 900 gibi uç bir değerden etkilenmez.",
+    "Ortalama (252 TL); çünkü bütün verileri kullanır.",
+    "Açıklık (800 TL); çünkü en büyük farkı gösterir.",
+    "Ortalama (120 TL); çünkü ortadaki değerdir."
+   ],
+   "now": [
+    "Medyan (120 TL); çünkü uç değerden etkilenmez.",
+    "Ortalama (252 TL); çünkü bütün verileri kullanır.",
+    "Açıklık (800 TL); çünkü en büyük farkı gösterir.",
+    "Ortalama (120 TL); çünkü ortadaki değerdir."
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci aynı deneyi önce 20, sonra 2000 kez yapıyor. Hangi deneyin sonucu teorik olasılığa daha yakın olmayı bekler ve neden?",
+   "was": [
+    "2000 denemelik; deneme sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşır.",
+    "20 denemelik; az denemede hata daha azdır.",
+    "İkisi de aynı sonucu verir; çünkü deney aynıdır.",
+    "20 denemelik; çünkü ilk deneme daha dikkatli yapılır."
+   ],
+   "now": [
+    "2000 denemelik; deneme arttıkça yaklaşır.",
+    "20 denemelik; az denemede hata daha azdır.",
+    "İkisi de aynı sonucu verir; çünkü deney aynıdır.",
+    "20 denemelik; çünkü ilk deneme daha dikkatli yapılır."
+   ]
+  }
+ ],
+ "fizik": [
+  {
+   "prompt": "Bir navigasyon uygulaması “Hedefiniz bulunduğunuz yerden kuzeydoğu yönünde 5 km uzaklıkta.” diyor. Uygulamanın verdiği bilgi hangi niceliği ve türünü anlatır?",
+   "was": [
+    "Yer değiştirme; vektörel nicelik",
+    "Alınan yol; skaler nicelik",
+    "Sürat; skaler nicelik",
+    "Zaman; vektörel nicelik"
+   ],
+   "now": [
+    "Yer değiştirme; vektörel",
+    "Alınan yol; skaler nicelik",
+    "Sürat; skaler nicelik",
+    "Zaman; vektörel nicelik"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci hacimleri aynı olan demir ve alüminyum küpleri suya tamamen batırıyor ve dinamometreyle ölçtüğü kaldırma kuvvetlerini eşit buluyor. Bu deneyden hangi sonuç çıkarılabilir?",
+   "was": [
+    "Kaldırma kuvveti cismin yapıldığı maddeye bağlı değildir.",
+    "Kaldırma kuvveti cismin kütlesi arttıkça artar.",
+    "Kaldırma kuvveti suyun derinliği arttıkça artar.",
+    "Ağır cisimlere kaldırma kuvveti etki etmez."
+   ],
+   "now": [
+    "Kaldırma kuvveti maddenin cinsine bağlı değildir.",
+    "Kaldırma kuvveti cismin kütlesi arttıkça artar.",
+    "Kaldırma kuvveti suyun derinliği arttıkça artar.",
+    "Ağır cisimlere kaldırma kuvveti etki etmez."
+   ]
+  },
+  {
+   "prompt": "Aynı sıcaklıktaki bir bardak çay ile dolu bir demlik çay karşılaştırılıyor. Hangisinin iç enerjisi daha fazladır?",
+   "was": [
+    "Demlikteki çayın, tanecik sayısı daha fazla olduğu için",
+    "Bardaktaki çayın, daha çabuk soğuduğu için",
+    "İkisi eşittir, çünkü sıcaklıkları aynıdır",
+    "Bardaktaki çayın, hacmi daha küçük olduğu için"
+   ],
+   "now": [
+    "Demliktekinin, taneciği daha çoktur",
+    "Bardaktakinin, daha çabuk soğumaktadır",
+    "İkisi eşittir, çünkü sıcaklıkları aynıdır",
+    "Bardaktakinin, hacmi daha küçüktür"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi fizik biliminin inceleme alanına girer?",
+   "was": [
+    "Gök gürültüsünün şimşekten sonra duyulması",
+    "Bir şiirin ölçüsünün belirlenmesi",
+    "Bir ülkenin nüfus artış hızı",
+    "Bir hastalığın tedavi yöntemi"
+   ],
+   "now": [
+    "Gök gürültüsünün geç duyulması",
+    "Bir şiirin ölçüsünün belirlenmesi",
+    "Bir ülkenin nüfus artış hızı",
+    "Bir hastalığın tedavi yöntemi"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki mesleklerden hangisi fizik bilgisinin en doğrudan kullanıldığı meslektir?",
+   "was": [
+    "Radyoloji teknisyeni",
+    "Muhasebeci",
+    "Avukat",
+    "Tarihçi"
+   ],
+   "now": [
+    "Radyoloji teknisyeni",
+    "Muhasebe uzmanı ve danışmanı",
+    "Avukat",
+    "Tarihçi"
+   ]
+  },
+  {
+   "prompt": "Güneş panellerinin verimini artırmak için çalışan bir ekipte aşağıdaki meslek gruplarından hangisinin bulunması en gereklidir?",
+   "was": [
+    "Fizik mühendisi ve malzeme bilimci",
+    "Grafik tasarımcı ve fotoğrafçı",
+    "Diyetisyen ve aşçı",
+    "Rehber öğretmen ve psikolog"
+   ],
+   "now": [
+    "Fizik mühendisi ve malzeme bilimci",
+    "Grafik tasarımcı ve fotoğrafçı",
+    "Diyetisyen ve aşçı",
+    "Rehber öğretmen ve klinik psikolog"
+   ]
+  },
+  {
+   "prompt": "Bir hastanede MR cihazı, güçlü mıknatıslar ve radyo dalgalarıyla vücudun içini görüntülüyor.\nBu cihazın çalışmasıyla en çok ilgili fizik alt dalları hangileridir?",
+   "was": [
+    "Elektromanyetizma ve dalgalar",
+    "Mekanik ve termodinamik",
+    "Optik ve nükleer fizik",
+    "Termodinamik ve optik"
+   ],
+   "now": [
+    "Elektromanyetizma ve dalgalar",
+    "Mekanik ve termodinamik",
+    "Optik ve nükleer fizik",
+    "Termodinamik ve geometrik optik"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi bilimsel bilginin değişebilir olduğunu gösteren bir örnektir?",
+   "was": [
+    "Atom modelinin yeni deneylerle yıllar içinde değişmesi",
+    "Bir deneyin her seferinde aynı sonucu vermesi",
+    "Bir bilim insanının deney sonuçlarını kaydetmesi",
+    "Ölçümlerde SI birimlerinin kullanılması"
+   ],
+   "now": [
+    "Atom modelinin yıllar içinde değişmesi",
+    "Bir deneyin her seferinde aynı sonucu vermesi",
+    "Bir bilim insanının deney sonuçlarını kaydetmesi",
+    "Ölçümlerde SI birimlerinin kullanılması"
+   ]
+  },
+  {
+   "prompt": "Yokuş aşağı yuvarlanan bir topun hareketi için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Öteleme ve dönme hareketlerinin birleşimidir.",
+    "Yalnızca titreşim hareketidir.",
+    "Yalnızca dönme hareketidir.",
+    "Yalnızca öteleme hareketidir."
+   ],
+   "now": [
+    "Öteleme ve dönmenin birleşimidir.",
+    "Yalnızca titreşim hareketidir.",
+    "Yalnızca dönme hareketidir.",
+    "Yalnızca öteleme hareketidir, dönme yoktur."
+   ]
+  },
+  {
+   "prompt": "Atom çekirdeğindeki protonlar aynı yüklü oldukları hâlde çekirdek dağılmıyor.\nBunu sağlayan kuvvet ve özelliği hangisidir?",
+   "was": [
+    "Güçlü nükleer kuvvet; çok kısa mesafede etkili ve en şiddetli temel kuvvettir.",
+    "Kütle çekim kuvveti; en şiddetli temel kuvvettir.",
+    "Elektromanyetik kuvvet; protonları birbirine çeker.",
+    "Zayıf nükleer kuvvet; uzun mesafelerde etkilidir."
+   ],
+   "now": [
+    "Güçlü nükleer kuvvet; kısa mesafede etkilidir.",
+    "Kütle çekim kuvveti; en şiddetli temel kuvvettir.",
+    "Elektromanyetik kuvvet; protonları birbirine çeker.",
+    "Zayıf nükleer kuvvet; uzun mesafelerde etkilidir."
+   ]
+  },
+  {
+   "prompt": "Araçların hidrolik fren sisteminde pedala uygulanan küçük bir kuvvet tekerleklerde büyük bir kuvvete dönüşüyor.\nBu sistem sıvıların hangi özelliğinden yararlanır?",
+   "was": [
+    "Sıvıların, üzerlerine uygulanan basıncı her yöne aynı büyüklükte iletmesi",
+    "Sıvıların kolayca sıkıştırılabilmesi",
+    "Sıvıların ısıyı iyi iletmesi",
+    "Sıvıların buharlaşabilmesi"
+   ],
+   "now": [
+    "Basıncı her yöne aynen iletmesi",
+    "Kolayca sıkıştırılabilmesi",
+    "Isıyı çok iyi iletebilmesi",
+    "Her sıcaklıkta buharlaşabilmesi"
+   ]
+  },
+  {
+   "prompt": "Bir nehrin geniş kısmında yavaş akan su, dar bir boğazdan geçerken hızlanıyor.\nBu durumun nedeni hangisidir?",
+   "was": [
+    "Kesit alanı küçülünce aynı sürede aynı miktar suyun geçebilmesi için akış hızı artar.",
+    "Dar boğazda suyun yoğunluğu azalır.",
+    "Dar boğazda yer çekimi daha fazladır.",
+    "Dar boğazda suyun basıncı artar ve suyu iter."
+   ],
+   "now": [
+    "Dar yerden aynı sürede aynı miktar su geçer.",
+    "Dar boğazda suyun yoğunluğu azalır.",
+    "Dar boğazda yer çekimi daha fazladır.",
+    "Dar boğazda suyun basıncı artar ve suyu iter."
+   ]
+  },
+  {
+   "prompt": "Bir dalgıç tatlı suda (1000 kg/m³) 12 m derinlikte, deniz suyunda (1030 kg/m³) aynı derinlikte bulunuyor. (g = 10 m/s²; açık hava basıncını hesaba katmayınız.)\nİki durumdaki sıvı basınçları için hangisi doğrudur?",
+   "was": [
+    "Deniz suyunda 123 600 Pa, tatlı suda 120 000 Pa’dır.",
+    "İkisi de 120 000 Pa’dır.",
+    "Tatlı suda daha büyüktür.",
+    "Deniz suyunda 1236 Pa, tatlı suda 1200 Pa’dır."
+   ],
+   "now": [
+    "Deniz suyunda 123 600 Pa, tatlı suda 120 000 Pa’dır.",
+    "İkisi de 120 000 Pa’dır.",
+    "Tatlı suda daha büyüktür.",
+    "Deniz suyunda 1236 Pa, tatlı suda ise yalnızca 1200 Pa’dır."
+   ]
+  },
+  {
+   "prompt": "Sıcak bir çay bardağı oda sıcaklığında bir masada bekletiliyor.\nBir süre sonra ne olur?",
+   "was": [
+    "Çay ile oda aynı sıcaklığa ulaşınca ısı alışverişi durur.",
+    "Çay sürekli soğur ve oda sıcaklığının altına iner.",
+    "Oda çaydan daha sıcak hâle gelir.",
+    "Çayın sıcaklığı hiç değişmez."
+   ],
+   "now": [
+    "Oda sıcaklığına ulaşınca ısı alışverişi durur.",
+    "Çay sürekli soğur ve oda sıcaklığının altına iner.",
+    "Oda çaydan daha sıcak hâle gelir.",
+    "Çayın sıcaklığı hiç değişmez."
+   ]
+  },
+  {
+   "prompt": "Buz eriyip su olurken termometrede sıcaklık bir süre 0 °C’de sabit kalıyor.\nBunun nedeni hangisidir?",
+   "was": [
+    "Verilen ısı tanecikler arasındaki bağları zayıflatmak için harcanır.",
+    "Buz hiç ısı almaz.",
+    "Termometre bozulmuştur.",
+    "Buzun kütlesi artar."
+   ],
+   "now": [
+    "Isı, tanecikler arası çekimi yenmeye harcanır.",
+    "Buz erirken çevresinden hiç ısı almamaktadır.",
+    "Termometre bozulmuştur.",
+    "Buzun kütlesi artar."
+   ]
+  },
+  {
+   "prompt": "Kışın aynı odadaki metal bir kapı kolu, tahta kapıdan daha soğuk hissettiriyor.\nBunun nedeni hangisidir?",
+   "was": [
+    "Metal ısıyı elimizden tahtadan daha hızlı iletir.",
+    "Metalin sıcaklığı tahtadan daha düşüktür.",
+    "Tahta ısı üretir.",
+    "Metal soğuğu yayar."
+   ],
+   "now": [
+    "Metal ısıyı elimizden daha hızlı iletir.",
+    "Metalin sıcaklığı tahtadan daha düşüktür.",
+    "Tahta ısı üretir.",
+    "Metal soğuğu yayar."
+   ]
+  }
+ ],
+ "kimya": [
+  {
+   "prompt": "Bohr modeline göre elektronlar çekirdek etrafında belirli enerji düzeylerinde dolaşır. Modern atom teorisi bu görüşü nasıl değiştirmiştir?",
+   "was": [
+    "Elektronun yeri, bulunma olasılığı yüksek bölgelerle (orbitallerle) açıklanır.",
+    "Elektronların çekirdeğin içinde bulunduğu kabul edilir.",
+    "Atomun bölünemeyen, içi dolu bir küre olduğu kabul edilir.",
+    "Elektronların enerjisinin her değeri alabildiği gösterilir."
+   ],
+   "now": [
+    "Elektronun yeri orbital denen bölgelerle açıklanır.",
+    "Elektronların çekirdeğin içinde bulunduğu kabul edilir.",
+    "Atomun bölünemeyen, içi dolu bir küre olduğu kabul edilir.",
+    "Elektronların enerjisinin her değeri alabildiği gösterilir."
+   ]
+  },
+  {
+   "prompt": "Aynı sıcaklıkta, aynı genişlikteki iki kaba eşit miktarda kolonya (büyük ölçüde etil alkol) ve su konuyor. Kolonya çok daha çabuk buharlaşıyor. Bu gözleme dayanan en uygun hipotez hangisidir?",
+   "was": [
+    "Moleküller arası etkileşimi zayıf olan sıvının buhar basıncı daha yüksektir.",
+    "Bir sıvının buhar basıncı, miktarı arttıkça artar.",
+    "Bir sıvının buhar basıncı, konduğu kabın şekline bağlıdır.",
+    "Öz kütlesi büyük olan sıvının buhar basıncı daha yüksektir."
+   ],
+   "now": [
+    "Çekimi zayıf olan sıvının buhar basıncı yüksektir.",
+    "Bir sıvının buhar basıncı, miktarı arttıkça artar.",
+    "Bir sıvının buhar basıncı, konduğu kabın şekline bağlıdır.",
+    "Öz kütlesi büyük olan sıvının buhar basıncı daha yüksektir."
+   ]
+  },
+  {
+   "prompt": "Bazı spor çoraplarında koku önleyici olarak gümüş nanoparçacıklar kullanılır. Nanoparçacıklarla ilgili hangisi doğrudur?",
+   "was": [
+    "Boyutları 1–100 nanometre arasındadır ve büyük parçalardan farklı özellik gösterebilir.",
+    "Boyutları 1–100 milimetre arasındadır ve çıplak gözle kolayca görülür.",
+    "Her zaman aynı maddenin büyük parçasıyla tamamen aynı özellikleri gösterir.",
+    "Yalnızca laboratuvarda yapılabilir, atıklardan asla elde edilemez."
+   ],
+   "now": [
+    "Boyutları 1–100 nanometre arasındadır.",
+    "Boyutları 1–100 milimetre arasındadır ve çıplak gözle kolayca görülür.",
+    "Her zaman aynı maddenin büyük parçasıyla tamamen aynı özellikleri gösterir.",
+    "Yalnızca laboratuvarda yapılabilir, atıklardan asla elde edilemez."
+   ]
+  },
+  {
+   "prompt": "Bir fabrika, ürününü üretirken çok miktarda atık oluşturuyor. Yeşil kimyanın “atık önleme” ilkesine en uygun çözüm hangisidir?",
+   "was": [
+    "Atığı baştan daha az oluşturan bir üretim yöntemine geçmek",
+    "Oluşan atığı daha büyük bir depoda bekletmek",
+    "Oluşan atığı uzaktaki bir araziye taşımak",
+    "Üretimi artırıp atığı aynı oranda sürdürmek"
+   ],
+   "now": [
+    "Daha az atık oluşturan yönteme geçmek",
+    "Oluşan atığı daha büyük bir depoda bekletmek",
+    "Oluşan atığı uzaktaki bir araziye taşımak",
+    "Üretimi artırıp atığı aynı oranda sürdürmek"
+   ]
+  },
+  {
+   "prompt": "Rutherford, çok ince altın levhaya gönderdiği alfa taneciklerinin çoğunun doğrudan geçtiğini, çok azının geri saptığını gözlemliyor.\nBu gözleme göre aşağıdaki sonuçlardan hangisine ulaşılır?",
+   "was": [
+    "Atomun büyük kısmı boşluktur; kütlesi küçük ve pozitif yüklü bir çekirdekte toplanmıştır.",
+    "Atom içi dolu, bölünemez bir küredir.",
+    "Elektronlar çekirdeğin içindedir.",
+    "Atomun pozitif yükü atoma eşit dağılmıştır."
+   ],
+   "now": [
+    "Atomun büyük bölümü boşluktur.",
+    "Atom içi dolu, bölünemez bir küredir.",
+    "Elektronlar çekirdeğin içindedir.",
+    "Atomun pozitif yükü atoma eşit dağılmıştır."
+   ]
+  },
+  {
+   "prompt": "₁₁Na, ₁₂Mg ve ₁₇Cl atomları için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Atom yarıçapı en büyük olan Na, birinci iyonlaşma enerjisi en büyük olan Cl’dir.",
+    "Atom yarıçapı en büyük olan Cl’dir.",
+    "Birinci iyonlaşma enerjisi en büyük olan Na’dır.",
+    "Üçünün de atom yarıçapı eşittir."
+   ],
+   "now": [
+    "Birinci iyonlaşma enerjisi en büyük olan Cl’dir.",
+    "Atom yarıçapı en büyük olan Cl’dir.",
+    "Birinci iyonlaşma enerjisi en küçük olan Cl’dir.",
+    "Üçünün de atom yarıçapı eşittir."
+   ]
+  },
+  {
+   "prompt": "Metallerin elektriği iyi iletmesi en çok hangisiyle açıklanır?",
+   "was": [
+    "Serbestçe hareket edebilen elektronlarla (elektron denizi)",
+    "Metallerin sıvı olmasıyla",
+    "Metallerin iyonlarının yüksüz olmasıyla",
+    "Metal atomlarının elektron almasıyla"
+   ],
+   "now": [
+    "Serbest hareket eden elektronlarla",
+    "Metallerin sıvı olmasıyla",
+    "Metallerin iyonlarının yüksüz olmasıyla",
+    "Metal atomlarının elektron almasıyla"
+   ]
+  },
+  {
+   "prompt": "Bal, sudan çok daha yavaş akar. Bu, balın hangi özelliğinin daha büyük olduğunu gösterir?",
+   "was": [
+    "Viskozite (akmaya karşı direnç)",
+    "Buhar basıncı",
+    "Yoğunlaşma",
+    "Uçuculuk"
+   ],
+   "now": [
+    "Viskozite",
+    "Buhar basıncı",
+    "Yoğunlaşma",
+    "Uçuculuk"
+   ]
+  },
+  {
+   "prompt": "Cam bir tüpte suyun yüzeyi çukur (içbükey), cıvanın yüzeyi tümsek (dışbükey) görünüyor.\nBunun nedeni hangisidir?",
+   "was": [
+    "Suda adezyon kohezyondan büyük, cıvada kohezyon adezyondan büyüktür.",
+    "Suda kohezyon adezyondan büyüktür.",
+    "Cıva cama suyunkinden daha çok yapışır.",
+    "İki sıvının yoğunlukları eşittir."
+   ],
+   "now": [
+    "Suda adezyon, cıvada kohezyon daha büyüktür.",
+    "Suda kohezyon, cıvada adezyon daha büyüktür.",
+    "Cıva cama suyunkinden daha çok yapışır.",
+    "İki sıvının yoğunlukları eşittir."
+   ]
+  },
+  {
+   "prompt": "Yüksek bir dağda yemek pişirmek, deniz kıyısında pişirmekten daha uzun sürüyor.\nBunun nedeni hangisidir?",
+   "was": [
+    "Dağda açık hava basıncı düşük olduğu için su daha düşük sıcaklıkta kaynar.",
+    "Dağda su daha yüksek sıcaklıkta kaynar.",
+    "Dağda ocak daha az ısı verir.",
+    "Dağda suyun kütlesi azalır."
+   ],
+   "now": [
+    "Dağda su daha düşük sıcaklıkta kaynar.",
+    "Dağda su daha yüksek sıcaklıkta kaynar.",
+    "Dağda ocak daha az ısı verir.",
+    "Dağda suyun kütlesi azalır."
+   ]
+  },
+  {
+   "prompt": "CO₂ molekülündeki bağlar polar olduğu hâlde molekül apolardır. Bunun nedeni hangisidir?",
+   "was": [
+    "Molekül doğrusaldır; iki bağın kutupları birbirini dengeler.",
+    "C ile O arasında elektron paylaşımı olmaz.",
+    "Molekül kırık doğru (açısal) biçimindedir.",
+    "Oksijen ve karbonun elektronegatiflikleri eşittir."
+   ],
+   "now": [
+    "Molekül doğrusaldır, kutuplar dengelenir.",
+    "C ile O arasında elektron paylaşımı olmaz.",
+    "Molekül kırık doğru (açısal) biçimindedir.",
+    "Oksijen ve karbonun elektronegatiflikleri eşittir."
+   ]
+  },
+  {
+   "prompt": "Nanoparçacık için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Boyutu yaklaşık 1–100 nanometre olan çok küçük taneciklerdir.",
+    "Gözle rahatça görülebilen taneciklerdir.",
+    "Yalnızca canlılarda bulunan moleküllerdir.",
+    "Boyutu metrelerle ölçülen yapılardır."
+   ],
+   "now": [
+    "1–100 nanometre boyutunda taneciktir.",
+    "Gözle rahatça görülebilen taneciklerdir.",
+    "Yalnızca canlılarda bulunan moleküllerdir.",
+    "Boyutu metrelerle ölçülen yapılardır."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi “yeşil kimya” anlayışına uygun bir uygulamadır?",
+   "was": [
+    "Zararsız ve geri dönüştürülebilir maddelerle üretim yapmak",
+    "Atıkları akarsulara boşaltmak",
+    "Daha çok enerji harcayan yöntemleri seçmek",
+    "Zehirli çözücüleri artırmak"
+   ],
+   "now": [
+    "Geri dönüştürülebilir madde kullanmak",
+    "Atıkları akarsulara boşaltmak",
+    "Daha çok enerji harcayan yöntemleri seçmek",
+    "Zehirli çözücüleri artırmak"
+   ]
+  },
+  {
+   "prompt": "Bir fabrika, ürettiği metal nanoparçacık atıklarını arıtmadan doğaya bırakıyor.\nBu durumun en olası sonucu hangisidir?",
+   "was": [
+    "Su ve topraktaki canlılara zarar verebilir.",
+    "Toprağın verimini kesinlikle artırır.",
+    "Havayı temizler.",
+    "Hiçbir etkisi olmaz."
+   ],
+   "now": [
+    "Su ve topraktaki canlılara zarar verir.",
+    "Toprağın verimini her durumda artırır.",
+    "Havayı temizler.",
+    "Hiçbir etkisi olmaz."
+   ]
+  },
+  {
+   "prompt": "Gümüş nanoparçacıklı çorapların çok yıkanması sonucu atık suya karışan gümüşün en olası zararı hangisidir?",
+   "was": [
+    "Arıtma tesislerindeki ve doğadaki yararlı bakterileri öldürebilir.",
+    "Suyu tatlandırır.",
+    "Suyun kaynama noktasını belirgin biçimde artırır.",
+    "Çorapların rengini değiştirir."
+   ],
+   "now": [
+    "Doğadaki yararlı bakterileri öldürebilir.",
+    "Suyu tatlandırır.",
+    "Suyun kaynama noktasını belirgin biçimde artırır.",
+    "Çorapların rengini değiştirir."
+   ]
+  },
+  {
+   "prompt": "Aynı malzemenin nanoparçacık hâli, büyük parçasına göre kimyasal tepkimelerde çok daha etkin oluyor.\nBunun en önemli nedeni hangisidir?",
+   "was": [
+    "Nanoparçacıkların kütlesine göre yüzey alanı çok büyüktür.",
+    "Nanoparçacıkların atomları farklı bir elementtir.",
+    "Nanoparçacıklar daha ağırdır.",
+    "Nanoparçacıklar ısı iletmez."
+   ],
+   "now": [
+    "Kütlelerine göre yüzeyleri çok büyüktür.",
+    "Nanoparçacıkların atomları farklı bir elementtir.",
+    "Nanoparçacıklar daha ağırdır.",
+    "Nanoparçacıklar ısı iletmez."
+   ]
+  },
+  {
+   "prompt": "Nanoteknoloji ürünlerinin zararlarını azaltmak için bir tüketicinin yapabileceği en uygun davranış hangisidir?",
+   "was": [
+    "Ürün etiketini okuyup gereksiz nano katkılı ürünleri tercih etmemek",
+    "Bu ürünleri lavaboya dökmek",
+    "Ürünleri daha sık yıkamak",
+    "Atıkları evsel çöple yakmak"
+   ],
+   "now": [
+    "Gereksiz nano katkılı ürünü almamak",
+    "Bu ürünlerin artanını lavaboya dökmek",
+    "Ürünleri daha sık yıkamak",
+    "Atıkları evsel çöple yakmak"
+   ]
+  },
+  {
+   "prompt": "Bir belediye, nano katkılı ürün atıkları için ayrı toplama kutuları koyuyor ve üreticilerden ürünlere uyarı etiketi eklemelerini istiyor.\nBu önlemler en çok hangi amaca hizmet eder?",
+   "was": [
+    "Nanoparçacıkların kontrolsüz biçimde doğaya karışmasını önlemek",
+    "Ürünlerin satışını artırmak",
+    "Ürünlerin fiyatını düşürmek",
+    "Nanoteknolojinin kullanımını tamamen yasaklamak"
+   ],
+   "now": [
+    "Nanoparçacığın doğaya karışmasını önlemek",
+    "Ürünlerin satışını artırmak",
+    "Ürünlerin fiyatını düşürmek",
+    "Nanoteknolojinin kullanımını tamamen yasaklamak"
+   ]
+  }
+ ],
+ "biyoloji": [
+  {
+   "prompt": "Robert Hooke 1665’te mantar (şişe mantarı) dokusunu mikroskopla inceleyip küçük odacıklar gördü ve bunlara “hücre” adını verdi. Bu çalışma hangi gelişmenin temelini oluşturmuştur?",
+   "was": [
+    "Canlıların hücrelerden oluştuğu fikrinin",
+    "DNA’nın yapısının çözülmesinin",
+    "Penisilinin keşfedilmesinin",
+    "Kan dolaşımının keşfedilmesinin"
+   ],
+   "now": [
+    "Canlıların hücreli yapıda olduğu fikrinin",
+    "DNA’nın çift sarmal yapısının çözülmesinin",
+    "Penisilinin keşfedilmesinin",
+    "Kan dolaşımının keşfedilmesinin"
+   ]
+  },
+  {
+   "prompt": "Küstüm otu (mimoza) bitkisinin yapraklarına dokunulduğunda yapraklar birkaç saniye içinde kapanır. Bu gözlem canlıların hangi ortak özelliğine örnektir?",
+   "was": [
+    "Uyarılara tepki",
+    "Boşaltım",
+    "Üreme",
+    "Beslenme"
+   ],
+   "now": [
+    "Uyarılara tepki",
+    "Zararlı atıkları boşaltma",
+    "Üreme",
+    "Beslenme"
+   ]
+  },
+  {
+   "prompt": "Uzun süre terleyerek antrenman yapan sporculara yalnızca su değil, mineral içeren içecekler de önerilir. Bunun nedeni nedir?",
+   "was": [
+    "Terle kaybedilen mineraller vücudun dengesi için gereklidir.",
+    "Mineraller vücuda enerji vererek yorgunluğu giderir.",
+    "Mineraller sindirilerek vücutta glikoza dönüşür.",
+    "Su tek başına vücut tarafından emilemez."
+   ],
+   "now": [
+    "Terle kaybedilen mineraller vücudun dengesi için gereklidir.",
+    "Mineraller vücuda enerji vererek yorgunluğu tamamen giderir.",
+    "Mineraller sindirilerek vücutta glikoza dönüşür.",
+    "Su tek başına vücut tarafından emilemez."
+   ]
+  },
+  {
+   "prompt": "A, D, E ve K vitaminleri yağda çözünen vitaminlerdir. Bu özellikleri nedeniyle hangisi söylenebilir?",
+   "was": [
+    "Vücutta depolanabilir; aşırı alınmaları zararlı olabilir.",
+    "Vücutta hiç depolanamaz; fazlası hemen atılır.",
+    "Yalnızca bol suyla birlikte alındıklarında emilir.",
+    "Vücuda enerji vermek için parçalanırlar."
+   ],
+   "now": [
+    "Vücutta depolanır; aşırısı zararlı olabilir.",
+    "Vücutta hiç depolanamaz; fazlası hemen atılır.",
+    "Yalnızca bol suyla birlikte alındıklarında emilir.",
+    "Vücuda enerji vermek için parçalanırlar."
+   ]
+  },
+  {
+   "prompt": "Akyuvarlar, vücuda giren bakterileri hücre zarlarıyla sararak hücrelerinin içine alır ve yok eder. Bu madde geçişi hangisidir?",
+   "was": [
+    "Endositoz (fagositoz)",
+    "Ekzositoz",
+    "Basit difüzyon",
+    "Ozmoz"
+   ],
+   "now": [
+    "Endositoz",
+    "Ekzositoz",
+    "Basit difüzyon",
+    "Ozmoz"
+   ]
+  },
+  {
+   "prompt": "Türkiye, yüzölçümüne göre çok sayıda bitki ve hayvan türüne ev sahipliği yapar. Bunun nedenlerinden biri hangisidir?",
+   "was": [
+    "Farklı iklim tiplerinin ve yer şekillerinin bir arada bulunması",
+    "Ülkenin her yerinde aynı iklimin görülmesi",
+    "Yüzölçümünün tamamının ormanlarla kaplı olması",
+    "Ülkede hiç dağlık alan bulunmaması"
+   ],
+   "now": [
+    "Farklı iklim ve yer şekillerinin bulunması",
+    "Ülkenin her yerinde aynı iklimin görülmesi",
+    "Yüzölçümünün tamamının ormanlarla kaplı olması",
+    "Ülkede hiç dağlık alan bulunmaması"
+   ]
+  },
+  {
+   "prompt": "Ekmek, makarna ve patateste en çok bulunan organik molekül hangisidir?",
+   "was": [
+    "Karbohidrat (nişasta)",
+    "Protein",
+    "Yağ",
+    "Vitamin"
+   ],
+   "now": [
+    "Karbohidrat",
+    "Protein",
+    "Yağ (lipit)",
+    "C vitamini"
+   ]
+  },
+  {
+   "prompt": "Bir enzim 37 °C’de en hızlı çalışıyor; 70 °C’ye ısıtıldıktan sonra soğutulsa bile artık çalışmıyor.\nBunun nedeni hangisidir?",
+   "was": [
+    "Yüksek sıcaklıkta enzimin yapısı kalıcı olarak bozulmuştur.",
+    "Enzim soğukta çalışmaz.",
+    "Enzim tepkimede harcanıp bitmiştir.",
+    "Enzimin yapısı yağdan oluşur ve erimiştir."
+   ],
+   "now": [
+    "Enzimin yapısı kalıcı olarak bozulmuştur.",
+    "Enzim soğukta çalışmaz.",
+    "Enzim tepkimede harcanıp bitmiştir.",
+    "Enzimin yapısı yağdan oluştuğu için erimiştir."
+   ]
+  },
+  {
+   "prompt": "Bir araştırmacı, ilaç deneyine katılan kişilere deneyin risklerini anlatmadan onların izni olmadan ilaç veriyor.\nBu davranış hangi bilim etiği ilkesine aykırıdır?",
+   "was": [
+    "Katılımcıların bilgilendirilmiş onayının alınması",
+    "Sonuçların tekrarlanabilir olması",
+    "Deneyin kontrol grubu içermesi",
+    "Verilerin grafikle gösterilmesi"
+   ],
+   "now": [
+    "Katılımcıların onayının alınması",
+    "Sonuçların tekrarlanabilir olması",
+    "Deneyin kontrol grubu içermesi",
+    "Verilerin grafikle gösterilmesi"
+   ]
+  },
+  {
+   "prompt": "Sıcak bir günde uzun süre koşan bir sporcu çok terliyor ve yalnızca saf su içiyor. Bir süre sonra kas krampları yaşıyor.\nBu durumun en olası açıklaması hangisidir?",
+   "was": [
+    "Terle kaybedilen sodyum ve potasyum gibi mineraller yerine konmamıştır.",
+    "Sporcu fazla protein almıştır.",
+    "Saf su vücutta enerjiye dönüşmüştür.",
+    "Kaslarda nişasta birikmiştir."
+   ],
+   "now": [
+    "Kaybettiği mineraller yerine konmamıştır.",
+    "Sporcu gereğinden çok fazla protein almıştır.",
+    "Saf su vücutta enerjiye dönüşmüştür.",
+    "Kaslarda nişasta birikmiştir."
+   ]
+  },
+  {
+   "prompt": "Bir deneyde iki grup bitkiden birine gübre verilmiş, diğerine verilmemiştir. Gübre verilen grup daha çok büyümüştür.\nBu deneyin güvenilir olması için en çok neye dikkat edilmelidir?",
+   "was": [
+    "Gübre dışındaki bütün koşulların iki grupta aynı tutulmasına",
+    "Gübre verilen grubun daha güneşli yere konmasına",
+    "Her grupta yalnızca bir bitki kullanılmasına",
+    "Sonuçların tahmin edilerek yazılmasına"
+   ],
+   "now": [
+    "Öteki koşulların iki grupta aynı olmasına",
+    "Gübre verilen grubun daha güneşli yere konmasına",
+    "Her grupta yalnızca bir bitki kullanılmasına",
+    "Sonuçların tahmin edilerek yazılmasına"
+   ]
+  },
+  {
+   "prompt": "Taze bir havuç dilimi çok tuzlu suya konuyor. Birkaç saat sonra dilim yumuşayıp küçülüyor.\nBunun nedeni hangisidir?",
+   "was": [
+    "Havuç hücrelerinden tuzlu suya osmozla su çıkmıştır.",
+    "Tuz hücrelere girip hücreleri büyütmüştür.",
+    "Hücreler tuzlu suyu emmiştir.",
+    "Hücre duvarı erimiştir."
+   ],
+   "now": [
+    "Hücrelerden dışarıya osmozla su çıkmıştır.",
+    "Tuz hücrelere girip hücreleri büyütmüştür.",
+    "Hücreler tuzlu suyu emmiştir.",
+    "Hücre duvarı erimiştir."
+   ]
+  },
+  {
+   "prompt": "Bir hücre, büyük bir bakteriyi zarıyla sararak içine alıyor ve kesecik içinde parçalıyor.\nBu olayla ilgili hangisi doğrudur?",
+   "was": [
+    "Endositozdur (fagositoz); ATP harcanır ve lizozomlar sindirimde görev alır.",
+    "Osmozdur; enerji harcanmaz.",
+    "Ekzositozdur; madde hücre dışına atılır.",
+    "Basit difüzyondur; bakteri zardan kendiliğinden geçer."
+   ],
+   "now": [
+    "Endositozdur; ATP harcanır.",
+    "Osmozdur; enerji harcanmaz.",
+    "Ekzositozdur; madde hücre dışına atılır.",
+    "Basit difüzyondur; bakteri zardan kendiliğinden geçer."
+   ]
+  }
+ ],
+ "edebiyat": [
+  {
+   "prompt": "Aşağıdaki dörtlüğü okuyunuz: “Bir kuş konar dalıma her sabah, / Kanadında getirir maviyi; / Ben pencereyi açmayı unutsam da / O unutmaz beni selamlamayı.” Bu dörtlükte “Kanadında getirir maviyi” sözüyle anlatılmak istenen en uygun anlam hangisidir?",
+   "was": [
+    "Kuşun her sabah ferahlık ve umut getirmesi",
+    "Kuşun kanatlarının mavi renkte olması",
+    "Kuşun her sabah dala boya taşıması",
+    "Havanın her sabah yağmurlu olması"
+   ],
+   "now": [
+    "Kuşun her sabah ferahlık ve umut getirmesi",
+    "Kuşun kanatlarının ve gagasının mavi olması",
+    "Kuşun her sabah dala boya taşıması",
+    "Havanın her sabah yağmurlu olması"
+   ]
+  },
+  {
+   "prompt": "Romanın bir bölümünde “Sınav sonuçları açıklanırken Elif’in yüreği ağzına geldi.” cümlesi geçiyor. Bu cümledeki deyim hangi duyguyu anlatmaktadır?",
+   "was": [
+    "Büyük bir heyecan ve korku duymayı",
+    "Çok sevinip kahkaha atmayı",
+    "Çok öfkelenip bağırmayı",
+    "Hiçbir şey hissetmemeyi"
+   ],
+   "now": [
+    "Heyecan ve korku duymayı",
+    "Çok sevinip kahkaha atmayı",
+    "Çok öfkelenip bağırmayı",
+    "Hiçbir şey hissetmemeyi"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci sosyal medyada arkadaşına “slm nbr yrn okl var mı” yazıyor. Bu mesaj, dilin zenginliği ve yazım kuralları açısından değerlendirildiğinde en uygun yorum hangisidir?",
+   "was": [
+    "Kısaltmalar yüzünden yazım kuralları ve anlatım zenginliği göz ardı edilmiştir.",
+    "Mesaj, edebî dilin bütün özelliklerini başarıyla taşımaktadır.",
+    "Mesajda çok sayıda deyim ve söz sanatı kullanılmıştır.",
+    "Mesaj, resmî bir dilekçe için en uygun biçimde yazılmıştır."
+   ],
+   "now": [
+    "Kısaltmalar anlatım zenginliğini yok saymıştır.",
+    "Mesaj, edebî dilin bütün özelliklerini başarıyla taşımaktadır.",
+    "Mesajda çok sayıda deyim ve söz sanatı kullanılmıştır.",
+    "Mesaj, resmî bir dilekçe için en uygun biçimde yazılmıştır."
+   ]
+  },
+  {
+   "prompt": "“Annemin sesi, kış gecesinde yanan bir soba gibi ısıtırdı içimi.”\nBu cümlede hangi söz sanatı kullanılmıştır?",
+   "was": [
+    "Benzetme (teşbih)",
+    "Kişileştirme",
+    "Abartma",
+    "Konuşturma"
+   ],
+   "now": [
+    "Benzetme",
+    "Kişileştirme",
+    "Abartma",
+    "Konuşturma"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki dizelerin hangisinde kişileştirme vardır?",
+   "was": [
+    "Rüzgâr pencereme vurup adımı sordu",
+    "Gökyüzü masmavi, deniz durgun",
+    "Bahçede güller açmış yine",
+    "Yollar uzun, akşam yakın"
+   ],
+   "now": [
+    "Rüzgâr pencereme vurup adımı sordu",
+    "Gökyüzü masmavi, deniz bugün durgun",
+    "Bahçede güller açmış yine",
+    "Yollar uzun, akşam yakın"
+   ]
+  },
+  {
+   "prompt": "“Bin kere söyledim, yine dinlemedin.”\nBu cümlede hangi söz sanatı kullanılmıştır?",
+   "was": [
+    "Abartma (mübalağa)",
+    "Benzetme",
+    "Konuşturma",
+    "Karşıtlık"
+   ],
+   "now": [
+    "Abartma",
+    "Benzetme",
+    "Konuşturma",
+    "Karşıtlık"
+   ]
+  },
+  {
+   "prompt": "Bir şiirde ahenk (ses uyumu) sağlayan unsurlar hangileridir?",
+   "was": [
+    "Uyak, redif, ölçü ve ses tekrarları",
+    "Yalnızca şairin adı",
+    "Şiirin yazıldığı kâğıt",
+    "Yalnızca başlık"
+   ],
+   "now": [
+    "Uyak, redif ve ölçü",
+    "Yalnızca şairin adı",
+    "Şiirin yazıldığı kâğıt",
+    "Yalnızca başlık"
+   ]
+  },
+  {
+   "prompt": "“Kitap okumak, insanın kendi hayatında yaşayamayacağı deneyimleri yaşamasını sağlar. Okur, bir romanla başka bir yüzyıla, bir şiirle başka bir yüreğe yolculuk eder. Bu yüzden okumak, hayatı çoğaltmaktır.”\nBu paragrafın ana düşüncesi hangisidir?",
+   "was": [
+    "Okumak, insanın yaşadığı deneyimleri çoğaltır.",
+    "Romanlar yalnızca geçmişi anlatır.",
+    "Şiir okumak romandan daha zordur.",
+    "Okuma alışkanlığı küçük yaşta kazanılır."
+   ],
+   "now": [
+    "Okumak, insanın deneyimini çoğaltır.",
+    "Romanlar yalnızca geçmişi anlatır.",
+    "Şiir okumak romandan daha zordur.",
+    "Okuma alışkanlığı küçük yaşta kazanılır."
+   ]
+  },
+  {
+   "prompt": "Bir paragraf yazmadan önce yapılması gereken ilk hazırlık hangisidir?",
+   "was": [
+    "Konuyu ve ana düşünceyi belirlemek",
+    "Paragrafın sonucunu yazmak",
+    "Paragrafı başkasına okutmak",
+    "Paragrafın başlığını süslemek"
+   ],
+   "now": [
+    "Konuyu ve ana düşünceyi belirlemek",
+    "Paragrafın sonucunu yazmak",
+    "Paragrafı bir başkasına yüksek sesle okutmak",
+    "Paragrafın başlığını süslemek"
+   ]
+  },
+  {
+   "prompt": "“Teknoloji hayatımızı kolaylaştırdı. Ancak ekran başında geçen saatler arttıkça yüz yüze konuşmalar azaldı. Aynı evde yaşayan aileler bile akşam yemeğinde birbirine değil, telefonlarına bakıyor.”\nBu paragrafta asıl vurgulanan düşünce hangisidir?",
+   "was": [
+    "Teknolojinin artan kullanımı yüz yüze iletişimi azaltmıştır.",
+    "Teknoloji hayatı zorlaştırmıştır.",
+    "Aileler akşam yemeğini birlikte yemez.",
+    "Telefonlar çok pahalıdır."
+   ],
+   "now": [
+    "Teknoloji yüz yüze iletişimi azaltmıştır.",
+    "Teknoloji hayatı zorlaştırmıştır.",
+    "Aileler artık akşam yemeğini birlikte yemez.",
+    "Telefonlar çok pahalıdır."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerden hangisi “Düzenli spor yapmak sağlığı korur.” ana düşüncesini destekleyen bir yardımcı düşüncedir?",
+   "was": [
+    "Spor yapan kişilerin kalp ve damar hastalıklarına yakalanma riski daha düşüktür.",
+    "Futbol dünyada en çok izlenen spordur.",
+    "Spor ayakkabıları pahalı olabilir.",
+    "Bazı sporlar takım hâlinde yapılır."
+   ],
+   "now": [
+    "Spor yapanlarda kalp hastalığı daha azdır.",
+    "Futbol dünyada en çok izlenen spordur.",
+    "Futbol dünyada en çok izlenen spor dalıdır.",
+    "Bazı sporlar takım hâlinde yapılır."
+   ]
+  },
+  {
+   "prompt": "“Annem bana, ‘Yemeğini bitirmeden kalkma.’ dedi.”\nBu cümlenin dolaylı aktarmaya çevrilmiş biçimi hangisidir?",
+   "was": [
+    "Annem bana yemeğimi bitirmeden kalkmamamı söyledi.",
+    "Annem bana “Yemeğini bitir.” dedi.",
+    "Annem, “Kalkma.” diye bağırdı.",
+    "Annem yemeğini bitirmeden kalktı."
+   ],
+   "now": [
+    "Annem bana yemeğimi bitirmeden kalkmamamı söyledi.",
+    "Annem bana “Yemeğini bitirmeden kalkma.” dedi.",
+    "Annem, “Kalkma.” diye bağırdı.",
+    "Annem yemeğini bitirmeden kalktı."
+   ]
+  },
+  {
+   "prompt": "“Bir şehri tanımak için yalnızca müzelerini gezmek yetmez. Pazar yerlerinde dolaşmalı, mahalle kahvelerinde oturmalı, sokaklarındaki çocukların oyunlarını izlemelisiniz. Şehrin ruhu, gündelik hayatın küçük ayrıntılarında saklıdır.”\nBu paragrafa göre bir şehri tanımanın en doğru yolu hangisidir?",
+   "was": [
+    "Şehrin gündelik hayatına karışmak",
+    "Yalnızca müzeleri gezmek",
+    "Şehir hakkında kitap okumak",
+    "Şehrin haritasını incelemek"
+   ],
+   "now": [
+    "Gündelik hayatına karışmak",
+    "Yalnızca müzeleri gezmek",
+    "Şehir hakkında kitap okumak",
+    "Şehrin haritasını incelemek"
+   ]
+  },
+  {
+   "prompt": "“Eskiden mektup yazanlar, bir cevap için haftalarca beklerdi. Bu bekleyiş sözcüklerin değerini artırır, her cümle özenle seçilirdi. Bugün saniyeler içinde giden mesajlarda ise sözcükler hızla tükeniyor.”\nBu paragrafın yazarı hangi düşünceyi savunmaktadır?",
+   "was": [
+    "İletişimin hızlanması sözcüklere verilen özeni azaltmıştır.",
+    "Mektup yazmak hiçbir zaman önemli olmamıştır.",
+    "Mesajlaşmak mektuptan daha özenlidir.",
+    "İnsanlar eskiden daha az konuşurdu."
+   ],
+   "now": [
+    "Hızlanan iletişim sözcüklere özeni azaltmıştır.",
+    "Mektup yazmak hiçbir zaman önemli olmamıştır.",
+    "Mesajlaşmak mektuptan daha özenlidir.",
+    "İnsanlar eskiden daha az konuşurdu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki metin parçalarından hangisi edebî (sanatsal) bir metinden alınmış olabilir?",
+   "was": [
+    "“Ay, gölün üstüne gümüş bir yorgan örtmüştü; sazlar uykularında fısıldaşıyordu.”",
+    "“Göller, karalar üzerindeki çukurlarda biriken durgun su kütleleridir.”",
+    "“Toplantı saat 14.00’te ikinci katta yapılacaktır.”",
+    "“Ürünü kullanmadan önce kutudaki kılavuzu okuyunuz.”"
+   ],
+   "now": [
+    "“Ay, göle yorgan örtmüştü; sazlar fısıldaşıyordu.”",
+    "“Göller, karalar üzerindeki çukurlarda biriken durgun su kütleleridir.”",
+    "“Toplantı saat 14.00’te ikinci katta yapılacaktır.”",
+    "“Ürünü kullanmadan önce kutudaki kılavuzu okuyunuz.”"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde virgül eş görevli sözcükleri ayırmak için kullanılmıştır?",
+   "was": [
+    "Pazardan elma, armut ve portakal aldık.",
+    "Ali, buraya gel.",
+    "Evet, seninle geleceğim.",
+    "Ders bitince, bahçeye çıktık."
+   ],
+   "now": [
+    "Pazardan elma, armut ve portakal aldık.",
+    "Ali, buraya gel.",
+    "Evet, seninle geleceğim.",
+    "Ders bitince, hepimiz bahçeye çıktık."
+   ]
+  },
+  {
+   "prompt": "“Kış çok sert geçti. Bu yüzden köydeki yollar aylarca kapalı kaldı ve çocuklar okula gidemedi.”\nBu metinde sonuç bildiren bölüm hangisidir?",
+   "was": [
+    "Yolların kapanması ve çocukların okula gidememesi",
+    "Kışın sert geçmesi",
+    "Köyün küçük olması",
+    "Çocukların sayısı"
+   ],
+   "now": [
+    "Yolların kapanması",
+    "Kışın çok sert geçmesi",
+    "Köyün küçük olması",
+    "Çocukların sayısı"
+   ]
+  },
+  {
+   "prompt": "Okul kütüphanesini tanıtan bilgilendirici bir metin yazacak öğrencinin aşağıdakilerden hangisini metne almaması gerekir?",
+   "was": [
+    "Kütüphanenin en sevdiği köşesi hakkındaki şiirsel duygularını",
+    "Kütüphanenin açık olduğu saatleri",
+    "Ödünç kitap alma kurallarını",
+    "Kütüphanedeki kitap ve bölüm sayısını"
+   ],
+   "now": [
+    "Kütüphaneye dair şiirsel duygularını",
+    "Kütüphanenin açık olduğu saatleri",
+    "Ödünç kitap alma kurallarını",
+    "Kütüphanedeki kitap ve bölüm sayısını"
+   ]
+  },
+  {
+   "prompt": "“Kutup ayıları denizdeki buzlar üzerinde avlanır. Buzlar eridikçe av alanları daralıyor. Bilim insanlarına göre bu durum sürerse yüzyılın sonunda kutup ayılarının sayısı yarıya düşebilir.”\nBu paragrafla ilgili hangisi doğrudur?",
+   "was": [
+    "Bilgi vermek amacıyla yazılmış, neden-sonuç ilişkisine dayanan öğretici bir metindir.",
+    "Duyguları ön plana çıkaran edebî bir metindir.",
+    "Bir olayı kişiler ve zamanla anlatan bir hikâyedir.",
+    "Söz sanatlarıyla süslenmiş bir şiirdir."
+   ],
+   "now": [
+    "Neden-sonuç ilişkisine dayanan öğretici bir metindir.",
+    "Duyguları ön plana çıkaran edebî bir metindir.",
+    "Bir olayı kişiler ve zamanla birlikte anlatan bir hikâyedir.",
+    "Söz sanatlarıyla süslenmiş bir şiirdir."
+   ]
+  },
+  {
+   "prompt": "“Kulak asmak” deyiminin anlamı hangisidir?",
+   "was": [
+    "Söylenen söze önem vermek, dinlemek",
+    "Bir şeyi duvara asmak",
+    "Kulağı ağrımak",
+    "Çok yüksek sesle konuşmak"
+   ],
+   "now": [
+    "Söylenen söze önem vermek",
+    "Bir şeyi duvara asmak",
+    "Kulağı ağrımak",
+    "Çok yüksek sesle konuşmak"
+   ]
+  },
+  {
+   "prompt": "Bir kişinin kendi hayatını kendisinin anlattığı eser türüne ne ad verilir?",
+   "was": [
+    "Otobiyografi",
+    "Biyografi",
+    "Masal",
+    "Fabl"
+   ],
+   "now": [
+    "Otobiyografi",
+    "Biyografi (yaşam öyküsü)",
+    "Masal",
+    "Fabl"
+   ]
+  },
+  {
+   "prompt": "“Damlaya damlaya göl olur.” atasözü hangi durumu en iyi anlatır?",
+   "was": [
+    "Her gün biraz para biriktirerek bisiklet almak",
+    "Bir günde bütün ödevleri bitirmek",
+    "Yağmurda ıslanmak",
+    "Bir işi yarım bırakmak"
+   ],
+   "now": [
+    "Her gün biraz para biriktirerek bisiklet almak",
+    "Bir günde bütün ödevleri bitirmek",
+    "Yağmurda ıslanmak",
+    "Başladığı bütün işleri hep yarım bırakmak"
+   ]
+  }
+ ]
+}

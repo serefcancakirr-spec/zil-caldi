@@ -97,7 +97,7 @@
    "outcome": "COĞ.9.2.2",
    "prompt": "Türkiye yaklaşık 36° ile 42° kuzey enlemleri arasında yer alır. Bu matematik konumun bir sonucu hangisidir?",
    "options": [
-    "Güneş ışınları yıl boyunca hiçbir yere dik açıyla gelmez.",
+    "Güneş ışınları hiçbir zaman dik gelmez.",
     "Yıl boyunca gece ve gündüz süreleri hep eşittir.",
     "Kutup ışıkları her gece görülebilir.",
     "Her yerde bütün yıl tropikal iklim görülür."
@@ -242,7 +242,7 @@
    "prompt": "Doğum oranı çok düşmüş ve yaşlı nüfus oranı hızla artan bir ülke, çalışma çağındaki nüfusun azalmasından endişe ediyor. Bu ülkenin izleyebileceği en uygun nüfus politikası hangisidir?",
    "options": [
     "Çocuklu ailelere destek vererek doğumu teşvik etmek",
-    "Ailelerin çocuk sayısını yasalarla sınırlamak",
+    "Ailelerin çocuk sayısını yasalarla sınırlayıp azaltmak",
     "Okulların ve kreşlerin sayısını azaltmak",
     "Emeklilik yaşını daha da düşürmek"
    ],
@@ -253,7 +253,7 @@
    "outcome": "COĞ.9.5.1",
    "prompt": "Türkiye’de çay tarımı en çok Rize ve çevresinde yapılır. Bunun en önemli doğal nedeni hangisidir?",
    "options": [
-    "Her mevsim yağışlı ve ılıman bir iklimin görülmesi",
+    "Her mevsim yağışlı, ılıman iklim",
     "Yazların çok sıcak ve kurak geçmesi",
     "Geniş ve düz ovaların bulunması",
     "Yer altı kaynaklarının çok zengin olması"
@@ -301,10 +301,10 @@
    "outcome": "COĞ.9.7.1",
    "prompt": "1941 yılında Ankara’da toplanan Birinci Coğrafya Kongresi’nde Türkiye yedi coğrafi bölgeye ayrılmıştır. Bu ayırımda esas alınan kriterler hangileridir?",
    "options": [
-    "İklim, yer şekilleri, bitki örtüsü ve ekonomik faaliyet benzerlikleri",
+    "İklim, yer şekilleri ve ekonomik benzerlikler",
     "Yalnızca illerin idari sınırları",
     "Yalnızca şehirlerin nüfus büyüklükleri",
-    "Yalnızca denizlere kıyısı olup olmama durumu"
+    "Yalnızca denizlere kıyısının bulunup bulunmaması"
    ],
    "explanation": "Bölgeler, birbirine benzeyen özellikleriyle çevresinden ayrılan alanlardır. Coğrafi bölgeler belirlenirken iklim, yer şekilleri, bitki örtüsü ve ekonomik faaliyetler gibi birden çok kriter kullanılmıştır."
   },
@@ -314,7 +314,7 @@
    "prompt": "Aşağıdaki konulardan hangisi fiziki coğrafyanın inceleme alanına girer?",
    "options": [
     "Akarsuların yeryüzünü aşındırması",
-    "Şehirlerdeki nüfus artışı",
+    "Şehirlerdeki nüfusun hızla artması",
     "Bir ülkenin dış ticareti",
     "Köyden kente göç"
    ],
@@ -349,7 +349,7 @@
    "outcome": "COĞ.9.1.1",
    "prompt": "“Karadeniz kıyısında yağış fazla olduğu için çay tarımı yapılır.”\nBu cümle coğrafyanın hangi temel özelliğini gösterir?",
    "options": [
-    "İnsan ile doğal ortam arasındaki etkileşimi inceleme",
+    "İnsan-doğa etkileşimini inceleme",
     "Yalnızca doğal olayları inceleme",
     "Yalnızca tarihî olayları inceleme",
     "Sayısal verilerden kaçınma"
@@ -361,8 +361,8 @@
    "outcome": "COĞ.9.1.2",
    "prompt": "Bir belediye yeni bir park için en uygun yeri ararken haritalar üzerinde nüfusun yoğun olduğu, yeşil alanın az olduğu ve ulaşımın kolay olduğu yerleri karşılaştırıyor.\nBu çalışmada coğrafyanın hangi yaklaşımı kullanılmıştır?",
    "options": [
-    "Farklı mekânsal verileri bir arada değerlendirme",
-    "Yalnızca geçmiş olayları inceleme",
+    "Farklı verileri birlikte değerlendirme",
+    "Yalnızca geçmişteki olayları inceleme",
     "Rastgele yer seçme",
     "Yalnızca tek bir veriye dayanma"
    ],
@@ -373,7 +373,7 @@
    "outcome": "COĞ.9.1.3",
    "prompt": "Günümüzde coğrafya biliminin hızla gelişmesini sağlayan en önemli etken hangisidir?",
    "options": [
-    "Uydu görüntüleri ve bilgisayar teknolojilerindeki gelişmeler",
+    "Uydu ve bilgisayar teknolojisi",
     "Haritaların yalnızca elle çizilmesi",
     "Yolculukların azalması",
     "Gözlemin bırakılması"
@@ -385,7 +385,7 @@
    "outcome": "COĞ.9.1.1",
    "prompt": "Aşağıdaki çalışmalardan hangisi beşerî ve ekonomik coğrafyanın konusudur?",
    "options": [
-    "Bir ilçedeki sanayi tesislerinin dağılımının incelenmesi",
+    "Sanayi tesislerinin dağılımı",
     "Bir gölün oluşumunun incelenmesi",
     "Bir dağın yükseltisinin ölçülmesi",
     "Rüzgârın aşındırma şekillerinin incelenmesi"
@@ -397,7 +397,7 @@
    "outcome": "COĞ.9.1.3",
    "prompt": "Kâtip Çelebi’nin “Cihannüma” adlı eseri ve Piri Reis’in haritası Osmanlı coğrafya çalışmaları için neyi gösterir?",
    "options": [
-    "Osmanlı’da coğrafya ve haritacılığın önemli eserler verdiğini",
+    "Haritacılıkta önemli eserler verildiğini",
     "Osmanlı’da hiç harita kullanılmadığını",
     "Coğrafyanın yalnızca Avrupa’da geliştiğini",
     "Bu eserlerin yalnızca edebî olduğunu"
@@ -458,7 +458,7 @@
    "prompt": "Bilgisayarda katmanlar hâlinde harita verilerini saklayan, inceleyen ve gösteren sisteme ne ad verilir?",
    "options": [
     "Coğrafi Bilgi Sistemleri (CBS)",
-    "Pusula",
+    "Sismograf (deprem ölçüm aracı)",
     "Barometre",
     "Termometre"
    ],
@@ -493,7 +493,7 @@
    "outcome": "COĞ.9.2.2",
    "prompt": "Türkiye’nin Asya ile Avrupa arasında köprü konumunda olması hangi konum türüne örnektir ve hangi sonucu doğurur?",
    "options": [
-    "Özel konum; ülkenin ticaret ve ulaşımda önem kazanmasına",
+    "Özel konum; ticarette önem kazanmasına",
     "Matematik konum; mevsimlerin oluşmasına",
     "Matematik konum; yerel saat farklarına",
     "Özel konum; gece-gündüz süresinin değişmesine"
@@ -505,10 +505,10 @@
    "outcome": "COĞ.9.2.3",
    "prompt": "Bir belediye, sel riski olan alanları belirlemek için CBS’de yükselti, akarsu ve yağış katmanlarını üst üste koyuyor.\nBu çalışmada CBS’nin hangi özelliğinden yararlanılmıştır?",
    "options": [
-    "Farklı veri katmanlarının birlikte incelenebilmesi",
-    "Yalnızca kâğıt harita çizebilmesi",
-    "Sıcaklığı ölçebilmesi",
-    "Hava durumunu değiştirebilmesi"
+    "Veri katmanlarını birlikte inceleme",
+    "Yalnızca kâğıda basılı harita çizme",
+    "Havanın sıcaklığını ölçme",
+    "Hava durumunu değiştirme"
    ],
    "explanation": "CBS’de farklı veri katmanları üst üste konarak aralarındaki ilişkiler incelenebilir. Sel riski de yükselti, akarsu ve yağış birlikte değerlendirilerek bulunur."
   },
@@ -541,7 +541,7 @@
    "outcome": "COĞ.9.2.3",
    "prompt": "Bir orman yangınından sonra yanan alanın büyüklüğünü kısa sürede ve doğru biçimde belirlemenin en uygun yolu hangisidir?",
    "options": [
-    "Uydu görüntülerinden uzaktan algılama ile ölçmek",
+    "Uydu görüntüsü üzerinden ölçmek",
     "Bölgeyi yürüyerek dolaşıp tahmin etmek",
     "Eski bir haritaya bakmak",
     "Yangını gören kişilere sormak"
@@ -565,8 +565,8 @@
    "outcome": "COĞ.9.3.2",
    "prompt": "İklim sisteminin bileşenlerinden “hidrosfer” neyi kapsar?",
    "options": [
-    "Okyanuslar, denizler, göller ve akarsular gibi su kütlelerini",
-    "Yalnızca atmosferdeki gazları",
+    "Okyanus, göl ve akarsuları",
+    "Atmosferi oluşturan bütün gazları",
     "Yalnızca kayaları",
     "Yalnızca canlıları"
    ],
@@ -577,7 +577,7 @@
    "outcome": "COĞ.9.3.4",
    "prompt": "Aşağıdakilerden hangisi küresel iklim değişikliğinin nedenlerinden biridir?",
    "options": [
-    "Fosil yakıt kullanımıyla atmosferdeki karbondioksidin artması",
+    "Fosil yakıtların çok kullanılması",
     "Ağaçlandırma çalışmaları",
     "Toplu taşımanın yaygınlaşması",
     "Güneş enerjisinin kullanılması"
@@ -601,10 +601,10 @@
    "outcome": "COĞ.9.3.2",
    "prompt": "Antalya ile aynı enlemde bulunan Kayseri’de kışların daha soğuk geçmesinin en önemli nedeni hangisidir?",
    "options": [
-    "Kayseri’nin denizden uzak ve yükseltisinin fazla olması",
+    "Denizden uzak ve yüksekte olması",
     "Kayseri’nin Ekvator’a daha yakın olması",
     "Antalya’nın daha yüksekte olması",
-    "Kayseri’nin güneş ışınlarını dik alması"
+    "Güneş ışınlarını yıl boyu dik alması"
    ],
    "explanation": "Denizler ılıtıcı etki yapar; Kayseri denizden uzaktır ve yükseltisi fazladır. Yükselti arttıkça sıcaklık azalır; bu yüzden kışlar daha soğuk geçer."
   },
@@ -625,7 +625,7 @@
    "outcome": "COĞ.9.3.4",
    "prompt": "Küresel iklim değişikliğinin Türkiye’ye olası etkilerinden hangisi beklenir?",
    "options": [
-    "Kuraklığın artması ve su kaynaklarının azalması",
+    "Kuraklığın artıp suyun azalması",
     "Bütün buzulların büyümesi",
     "Yağışların her yerde düzenli artması",
     "Deniz seviyesinin düşmesi"
@@ -637,7 +637,7 @@
    "outcome": "COĞ.9.3.1",
    "prompt": "Bir çiftçi, ürününü ekeceği zamanı belirlemek için yarınki hava tahminine değil, yörenin uzun yıllar ortalamasına bakıyor.\nÇiftçinin bu tercihinin nedeni hangisidir?",
    "options": [
-    "Ekim zamanı için iklim, yani uzun süreli ortalama koşullar belirleyicidir.",
+    "Ekim için uzun yılların iklimi belirleyicidir.",
     "Hava tahminleri hiçbir zaman doğru değildir.",
     "İklim günlük olarak değişir.",
     "Hava durumu tarımı etkilemez."
@@ -697,8 +697,8 @@
    "outcome": "COĞ.9.4.2",
    "prompt": "Doğu Anadolu’nun yüksek kesimlerinde nüfusun seyrek olmasının doğal nedenleri hangileridir?",
    "options": [
-    "Yükseltinin fazla ve kışların uzun ve sert olması",
-    "Sanayinin çok gelişmiş olması",
+    "Yükseltinin fazla, kışların sert olması",
+    "Sanayi ve ticaretin çok gelişmiş olması",
     "Denize kıyısının olması",
     "Ulaşımın çok kolay olması"
    ],
@@ -709,7 +709,7 @@
    "outcome": "COĞ.9.4.1",
    "prompt": "Türkiye’de nüfus artış hızının son yıllarda azalmasının nedenlerinden biri hangisidir?",
    "options": [
-    "Kentleşme ve kadınların eğitim düzeyinin artması",
+    "Kentleşmenin ve eğitimin artması",
     "Bebek ölümlerinin artması",
     "Ortalama yaşam süresinin kısalması",
     "Tarımda çalışanların artması"
@@ -724,7 +724,7 @@
     "Nüfusun ekonomik büyümeden daha hızlı artması",
     "Nüfusun azalması",
     "İş gücüne ihtiyaç duyulması",
-    "Savaşlarda nüfus kaybı yaşanması"
+    "Savaşlar yüzünden büyük nüfus kaybı yaşanması"
    ],
    "explanation": "1960’lardan sonra nüfus hızla artıyor, iş, konut ve eğitim ihtiyaçları karşılanamıyordu. Bu yüzden nüfus artışını yavaşlatan politikalara geçildi."
   },
@@ -733,7 +733,7 @@
    "outcome": "COĞ.9.4.2",
    "prompt": "Kırsal kesimden büyük şehirlere olan iç göçün en önemli nedeni hangisidir?",
    "options": [
-    "Şehirlerde iş, eğitim ve sağlık olanaklarının fazla olması",
+    "Şehirlerde iş ve eğitim olanağının fazla olması",
     "Şehirlerde hava kirliliğinin az olması",
     "Köylerde iş olanaklarının çok fazla olması",
     "Şehirlerde konutların ucuz olması"
@@ -748,7 +748,7 @@
     "Nüfusun yaşlanması ve iş gücünün azalması",
     "Nüfusun çok hızlı artması",
     "Konut sayısının çok fazla olması",
-    "Genç nüfusun çok fazla olması"
+    "Genç nüfusun gereğinden çok fazla olması"
    ],
    "explanation": "Doğum oranı düşen ve nüfusu yaşlanan ülkeler gelecekte iş gücü azalmasından endişe eder; bu yüzden doğumu teşvik eden politikalar uygular."
   },
@@ -805,10 +805,10 @@
    "outcome": "COĞ.9.5.1",
    "prompt": "Bir şeker fabrikasının şeker pancarı üretilen bir ovanın yakınına kurulmasının nedeni hangisidir?",
    "options": [
-    "Hammaddeye yakın olarak taşıma maliyetini azaltmak",
+    "Hammaddeyi az masrafla taşımak",
     "Denize yakın olmak",
     "Turist çekmek",
-    "Hava kirliliğini artırmak"
+    "Ovadaki hava kirliliğini artırmak"
    ],
    "explanation": "Şeker pancarı çabuk bozulan ve taşınması pahalı bir hammaddedir. Fabrikanın üretim alanına yakın kurulması taşıma maliyetini azaltır."
   },
@@ -817,7 +817,7 @@
    "outcome": "COĞ.9.5.1",
    "prompt": "Kapadokya’da turizmin gelişmesinde aşağıdaki etkenlerden hangisi en etkilidir?",
    "options": [
-    "Peri bacaları gibi doğal güzellikler ve tarihî yerleşmeler",
+    "Peri bacaları ve tarihî yerleşmeler",
     "Geniş ovalarda tahıl tarımı yapılması",
     "Bölgede maden çıkarılması",
     "Bölgenin denize kıyısının olması"
@@ -841,7 +841,7 @@
    "outcome": "COĞ.9.5.1",
    "prompt": "Bir ülkede çalışanların çoğunun hizmet sektöründe, çok azının tarımda olması neyi gösterir?",
    "options": [
-    "Ülkenin gelişmiş bir ekonomiye sahip olma ihtimalinin yüksek olduğunu",
+    "Ekonomisinin gelişmiş olabileceğini",
     "Ülkede hiç tarım yapılmadığını",
     "Ülkenin sanayisinin hiç olmadığını",
     "Ülkenin nüfusunun çok az olduğunu"
@@ -853,7 +853,7 @@
    "outcome": "COĞ.9.5.1",
    "prompt": "Bir bölgede önce madencilik başlıyor, ardından madeni işleyen fabrikalar kuruluyor, sonra bu fabrikalar için bankalar, okullar ve hastaneler açılıyor.\nBu süreç neyi gösterir?",
    "options": [
-    "Bir ekonomik faaliyetin diğer faaliyetlerin gelişmesine yol açtığını",
+    "Bir faaliyetin başka faaliyetleri geliştirdiğini",
     "Ekonomik faaliyetlerin birbirinden bağımsız olduğunu",
     "Madenciliğin yalnızca birincil faaliyetleri etkilediğini",
     "Hizmet sektörünün sanayiden önce geliştiğini"
@@ -877,7 +877,7 @@
    "outcome": "COĞ.9.5.1",
    "prompt": "Türkiye’de demir-çelik fabrikalarından bazılarının Karabük ve Ereğli gibi Karadeniz’e yakın yerlerde kurulmasının en önemli nedeni hangisidir?",
    "options": [
-    "Zonguldak kömür havzasına yakınlık ve deniz yoluyla taşıma kolaylığı",
+    "Kömür havzasına ve limana yakınlık",
     "Turizmin gelişmiş olması",
     "Bölgede pamuk tarımının yaygın olması",
     "Bölgenin kurak olması"
@@ -889,9 +889,9 @@
    "outcome": "COĞ.9.6.2",
    "prompt": "Aşağıdakilerden hangisi insan kaynaklı bir afettir?",
    "options": [
-    "Endüstriyel kaza sonucu kimyasal madde sızıntısı",
+    "Fabrikadan kimyasal sızması",
     "Deprem",
-    "Volkan patlaması",
+    "Volkanın patlayıp lav püskürtmesi",
     "Tsunami"
    ],
    "explanation": "Kimyasal sızıntı insan faaliyetinden kaynaklanır. Deprem, volkan patlaması ve tsunami doğal afetlerdir."
@@ -925,9 +925,9 @@
    "outcome": "COĞ.9.6.1",
    "prompt": "Bir fay hattı üzerinde bulunan ama binaların depreme dayanıklı olduğu bir şehir ile aynı fay üzerinde dayanıksız binaları olan bir şehir karşılaştırılıyor.\nHangisi doğrudur?",
    "options": [
-    "Tehlike iki şehirde aynıdır; ancak dayanıksız binaları olan şehrin riski daha büyüktür.",
+    "Tehlike aynıdır, dayanıksız olanda risk büyüktür.",
     "İki şehrin riski aynıdır.",
-    "Dayanıklı binaları olan şehirde tehlike yoktur.",
+    "Dayanıklı binaları olan şehirde deprem tehlikesi yoktur.",
     "Risk yalnızca fay hattına bağlıdır."
    ],
    "explanation": "Tehlike, zarar verebilecek doğa olayının (deprem) kendisidir; iki şehir için aynıdır. Risk ise tehlike ile kırılganlığın birleşimidir; dayanıksız binalar riski artırır."
@@ -961,9 +961,9 @@
    "outcome": "COĞ.9.6.3",
    "prompt": "Bir depremden sonra yıkılan okulların yerine depreme dayanıklı yeni okullar yapılıyor.\nBu çalışma afet yönetiminin hangi aşamasıdır ve neden önemlidir?",
    "options": [
-    "Yeniden yapılanma; gelecekteki afetlere karşı daha güvenli bir çevre oluşturur.",
+    "Yeniden yapılanma; daha güvenli çevre oluşturur.",
     "Müdahale; yaralılara ilk yardım yapılır.",
-    "Hazırlık; afet çantası hazırlanır.",
+    "Hazırlık; afet çantası ve toplanma planı hazırlanır.",
     "Uyarı; halka deprem haberi verilir."
    ],
    "explanation": "Afet sonrasında yaşamın yeniden kurulması ve yapıların daha dayanıklı yapılması yeniden yapılanmadır. Böylece bir sonraki afette zarar azalır."
@@ -1033,7 +1033,7 @@
    "outcome": "COĞ.9.7.1",
    "prompt": "Bölge sınırlarının çoğu zaman kesin çizgilerle değil, geçiş alanlarıyla ayrılmasının nedeni hangisidir?",
    "options": [
-    "Doğal ve beşerî özelliklerin yavaş yavaş değişmesi",
+    "Özelliklerin yavaş yavaş değişmesi",
     "Bölgelerin sürekli yer değiştirmesi",
     "Haritaların yanlış çizilmesi",
     "Bölgelerin hiçbir ortak özelliği olmaması"
@@ -1057,7 +1057,7 @@
    "outcome": "COĞ.9.7.1",
    "prompt": "Türkiye’nin Avrupa, Asya ve Orta Doğu arasındaki enerji boru hatlarının geçtiği bir ülke olması hangi sonucu doğurur?",
    "options": [
-    "Bölgeler arası bağlantılarda önemli bir yer edinmesini",
+    "Bağlantılarda önemli yer edinmesini",
     "Hiçbir ülkeyle ilişki kuramamasını",
     "Enerji ihtiyacının hiç olmamasını",
     "Ticaretin tamamen durmasını"
@@ -1069,7 +1069,7 @@
    "outcome": "COĞ.9.7.1",
    "prompt": "Bir ülkede yaşanan kuraklık nedeniyle buğday üretimi azalınca dünyada ekmeğin fiyatı artıyor.\nBu durum neyi gösterir?",
    "options": [
-    "Küresel bağlantılar nedeniyle bir bölgedeki olayın başka bölgeleri de etkilediğini",
+    "Bölgelerin birbirini etkilediğini",
     "Her ülkenin yalnızca kendi ürününü tükettiğini",
     "İklimin ekonomiyi hiç etkilemediğini",
     "Ticaretin yalnızca komşu ülkeler arasında yapıldığını"
@@ -1081,7 +1081,7 @@
    "outcome": "COĞ.9.7.1",
    "prompt": "Avrupa Birliği gibi ülke birliklerinin kurulmasının temel amaçlarından biri hangisidir?",
    "options": [
-    "Üye ülkeler arasında ekonomik ve siyasi iş birliğini artırmak",
+    "Ekonomik ve siyasi iş birliğini artırmak",
     "Ülkelerin sınırlarını tamamen kaldırıp tek ülke olmak",
     "Ülkeler arasındaki ticareti durdurmak",
     "Üye ülkelerin dillerini yasaklamak"
@@ -1093,12 +1093,420 @@
    "outcome": "COĞ.9.7.1",
    "prompt": "Bir bölgenin “fonksiyonel bölge” olarak tanımlanması için o bölgedeki yerlerin bir merkezle güçlü bağlantılarının olması gerekir.\nAşağıdakilerden hangisi fonksiyonel bölgeye örnektir?",
    "options": [
-    "İstanbul’a her gün işe gidip gelinen çevre ilçeler",
+    "İstanbul’a her gün işe gidilen ilçeler",
     "Bozkır bitki örtüsünün görüldüğü alan",
     "Akdeniz iklim bölgesi",
     "Kuzey Anadolu fay hattı"
    ],
    "explanation": "Fonksiyonel bölge, bir merkez ve ona ulaşım, iş, ticaret gibi bağlarla bağlı çevredeki alanlardan oluşur. İstanbul ve her gün oraya işe gidilen ilçeler böyledir. Diğerleri doğal ölçütlerle belirlenmiş bölgelerdir."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.1",
+   "type": "tf",
+   "prompt": "Coğrafya yalnızca ülkelerin başkentlerini ve dağların adlarını öğretir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Coğrafya, insan ile doğal çevre arasındaki etkileşimi nedenleri ve sonuçlarıyla inceler."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.2",
+   "prompt": "“Bu market neden burada açılmış?” sorusunu ulaşım, nüfus ve rakiplere bakarak yanıtlamak hangi beceriyi gerektirir?",
+   "options": [
+    "Mekânsal düşünme",
+    "Ezberleme",
+    "El becerisi",
+    "Yabancı dil"
+   ],
+   "explanation": "Mekânsal düşünme, bir şeyin neden orada olduğunu çevresiyle ilişkisine bakarak anlamaktır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.2",
+   "type": "tf",
+   "prompt": "Harita okuyabilen biri, afet anında güvenli toplanma alanına daha kolay ulaşabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Coğrafi beceriler günlük hayatta ve acil durumlarda işe yarar."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.3",
+   "prompt": "Orta Çağ’da Akdeniz çevresini anlatan ayrıntılı bir dünya haritası hazırlayan ve Sicilya’da çalışan coğrafyacı kimdir?",
+   "options": [
+    "İdrisi",
+    "Evliya Çelebi",
+    "Strabon",
+    "Humboldt"
+   ],
+   "explanation": "İdrisi, 12. yüzyılda Sicilya kralı II. Roger için bir dünya haritası hazırlamıştır."
+  },
+  {
+   "theme": "Coğrafyanın Doğası",
+   "outcome": "COĞ.9.1.3",
+   "type": "tf",
+   "prompt": "Coğrafya bilimi ilk kez 20. yüzyılda ortaya çıkmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Coğrafi bilgiler Antik Çağ’a uzanır. Eratosthenes ve Strabon bu dönemin coğrafyacılarındandır."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "type": "tf",
+   "prompt": "Türkiye’de öğle vakti gölgeler yıl boyunca kuzeye düşer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Türkiye Yengeç Dönencesi’nin kuzeyindedir. Güneş öğle vakti hep güneyde olduğu için gölge kuzeye düşer."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.3",
+   "prompt": "Telefonun haritada konumunu bulması hangi sistem sayesinde olur?",
+   "options": [
+    "Küresel konumlama uyduları",
+    "Hava tahmin balonları",
+    "Deprem ölçüm istasyonları",
+    "Deniz fenerleri"
+   ],
+   "explanation": "Telefon, birkaç uydudan gelen sinyalleri karşılaştırarak yerini hesaplar."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.3",
+   "type": "tf",
+   "prompt": "Uydu görüntüsüyle orman alanını ölçmek uzaktan algılamaya örnektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Uzaktan algılamada uydu, uçak veya drone gibi araçlarla yeryüzüne dokunmadan veri toplanır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "prompt": "Meteoroloji “kuvvetli buzlanma ve don” uyarısı yapıyor. Bu uyarıya en uygun davranış hangisidir?",
+   "options": [
+    "Yola kış lastiğiyle çıkmak",
+    "Balkondaki çiçekleri sulamak",
+    "Arabayla hızlı gitmek",
+    "Denize girmek"
+   ],
+   "explanation": "Buzlanma yolda kaymaya neden olur. Yavaş gidilmeli ve kış lastiği kullanılmalıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "type": "tf",
+   "prompt": "İklim, bir yerdeki bir günlük hava olaylarının adıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bir günlük durum hava durumudur. İklim, geniş bir alanda uzun yılların ortalamasıdır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.2",
+   "prompt": "Yükseldikçe sıcaklık nasıl değişir?",
+   "options": [
+    "Her 200 m’de yaklaşık 1 °C azalır.",
+    "Her 200 m’de yaklaşık 1 °C artar.",
+    "Her 100 m’de yaklaşık 5 °C azalır.",
+    "Yükseltiye göre hiç değişmez."
+   ],
+   "explanation": "Troposferde sıcaklık yükseldikçe düşer. Dağların zirvelerinin karlı olması bundandır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.2",
+   "prompt": "Kıyıdaki şehirlerde yaz ile kış arasındaki sıcaklık farkının az olmasının nedeni nedir?",
+   "options": [
+    "Denizin geç ısınıp geç soğuması",
+    "Denizin çok çabuk ısınması",
+    "Kıyıların yüksekte bulunması",
+    "Kıyılarda hiç rüzgâr esmemesi"
+   ],
+   "explanation": "Suyun öz ısısı büyüktür. Deniz, kışın çevresini ılıtır, yazın serinletir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.2",
+   "type": "tf",
+   "prompt": "Türkiye’de dağların güneye bakan yamaçları kuzeye bakanlardan daha çok güneş alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kuzey Yarım Küre’de güney yamaçlar Güneş ışınlarını daha dik alır ve daha sıcak olur."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "type": "tf",
+   "prompt": "Ekvatoral iklimde sıcaklık yıl boyunca yüksektir ve her mevsim yağış görülür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Amazon ve Kongo havzaları bu iklimin görüldüğü yerlerdir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.4",
+   "prompt": "Atmosferdeki hangi gazın artması küresel ısınmada en önemli paya sahiptir?",
+   "options": [
+    "Karbondioksit",
+    "Oksijen",
+    "Azot",
+    "Helyum"
+   ],
+   "explanation": "Kömür, petrol ve doğal gaz yakıldığında atmosfere karbondioksit salınır."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.4",
+   "prompt": "Buzulların erimesi en çok hangi yerleri doğrudan tehdit eder?",
+   "options": [
+    "Alçak kıyı şehirlerini",
+    "Yüksek dağ köylerini",
+    "Çöl ortası vahalarını",
+    "Karasal platoları"
+   ],
+   "explanation": "Karadaki buzulların erimesi ve suyun genleşmesi deniz seviyesini yükseltir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.4",
+   "type": "tf",
+   "prompt": "İklimler yeryüzünün geçmişinde hiç değişmemiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Buzul çağları gibi doğal değişimler yaşanmıştır. Bugünkü ısınma ise büyük ölçüde insan etkisiyle hızlanmıştır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "prompt": "Bir ülkede bir yılda 900 000 doğum, 400 000 ölüm oluyor. Doğal nüfus artışı kaç kişidir?",
+   "options": [
+    "500 000",
+    "400 000",
+    "900 000",
+    "1 300 000"
+   ],
+   "explanation": "Doğal artış, doğumlar ile ölümler arasındaki farktır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "type": "tf",
+   "prompt": "Göç almayan bir ülkede ölümler doğumlardan fazlaysa nüfus artar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu durumda nüfus azalır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "prompt": "Çok kurak çöllerde nüfus genellikle nerelerde toplanmıştır?",
+   "options": [
+    "Vahalarda",
+    "Kumulların üstünde",
+    "Tuz göllerinde",
+    "Taşlık düzlüklerde"
+   ],
+   "explanation": "Su kaynağı bulunan vahalar tarıma ve yerleşmeye uygundur."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "type": "tf",
+   "prompt": "Türkiye’de nüfus bütün illere eşit olarak dağılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Marmara gibi sanayisi gelişmiş yerlerde nüfus yoğun, dağlık yerlerde seyrektir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "Bir ülkenin nüfus piramidinin tabanı 30 yıldır giderek daralıyor. Bu durum neyi gösterir?",
+   "options": [
+    "Doğum oranının azaldığını",
+    "Yaşlı nüfusun azaldığını",
+    "Çocuk sayısının arttığını",
+    "Ortalama ömrün kısaldığını"
+   ],
+   "explanation": "Piramidin tabanında 0-4 yaş grubu yer alır. Doğumlar azaldıkça taban daralır."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "Nüfus piramidinde yatay çubukların uzunluğu neyi gösterir?",
+   "options": [
+    "O yaş grubundaki nüfusu",
+    "O yaş grubunun gelirini",
+    "Ülkenin yüz ölçümünü",
+    "Göç edenlerin sayısını"
+   ],
+   "explanation": "Piramidin bir yanı erkek, öteki yanı kadın nüfusu gösterir. Yaş grupları dikey eksendedir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "Piramidinde 20–40 yaş erkek nüfusu çok fazla olan bir şehir için hangi yorum en uygundur?",
+   "options": [
+    "İş için çok göç almıştır.",
+    "Çok sayıda çocuk doğmuştur.",
+    "Yaşlı nüfusu çok artmıştır.",
+    "Bütün gençler göç etmiştir."
+   ],
+   "explanation": "Sanayi şehirlerine çalışmak için genellikle genç yetişkin nüfus gelir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "type": "tf",
+   "prompt": "Demografik dönüşümün ilk aşamasında hem doğum hem ölüm oranı yüksektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden nüfus çok yavaş artar. Sonra önce ölüm, ardından doğum oranı düşer."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.4",
+   "prompt": "Genç nüfusun fazla olması bir ülke için ne zaman fırsata dönüşür?",
+   "options": [
+    "Gençlere eğitim ve iş sağlanırsa",
+    "Okul sayısı giderek azaltılırsa",
+    "Gençler başka ülkelere giderse",
+    "Yatırımlar tamamen durdurulursa"
+   ],
+   "explanation": "Nitelikli genç nüfus üretimi ve ekonomiyi güçlendirir."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.4",
+   "prompt": "Nüfusu hızla yaşlanan bir ülkede hangi harcamanın artması beklenir?",
+   "options": [
+    "Sağlık ve emeklilik",
+    "Anaokulu yapımı",
+    "Oyuncak üretimi",
+    "Doğum hastanesi"
+   ],
+   "explanation": "Yaşlı nüfus arttıkça emekli maaşı ve sağlık hizmeti ihtiyacı büyür."
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.4",
+   "type": "tf",
+   "prompt": "Bütün ülkeler nüfus artışını azaltmaya yönelik politika uygular.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Nüfusu azalan veya yaşlanan bazı ülkeler doğumları özendirir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.1",
+   "prompt": "Boş bir çölde büyük bir deprem oluyor ve kimse zarar görmüyor. Bu olay için hangisi doğrudur?",
+   "options": [
+    "Doğa olayıdır, afet değildir.",
+    "Büyük bir afettir.",
+    "İnsan kaynaklı bir olaydır.",
+    "Risk düzeyi çok yüksektir."
+   ],
+   "explanation": "Bir olayın afet sayılması için insanlara, yapılara ya da yaşama zarar vermesi gerekir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.1",
+   "type": "tf",
+   "prompt": "Aynı şiddetteki deprem, binaları sağlam olan bir şehirde daha az zarara yol açar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Risk yalnızca tehlikeye değil, zarar görebilirliğe de bağlıdır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.2",
+   "type": "tf",
+   "prompt": "Kuraklık, birkaç dakika içinde ortaya çıkan ani bir afettir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kuraklık aylar hatta yıllar içinde yavaş gelişen, meteorolojik kökenli bir afettir."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "prompt": "Depremden hemen sonra arama kurtarma ekiplerinin çalışması afet yönetiminin hangi aşamasıdır?",
+   "options": [
+    "Müdahale",
+    "Hazırlık",
+    "Zarar azaltma",
+    "Yeniden yapım"
+   ],
+   "explanation": "Müdahale aşamasında can kurtarma, ilk yardım ve barınma öne çıkar."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "prompt": "Bir afet döngüsü şemasında “zarar azaltma” aşamasına en uygun örnek hangisidir?",
+   "options": [
+    "Dere yatağını yapılaşmaya kapatmak",
+    "Sel sırasında insanları kurtarmak",
+    "Selden sonra çadır kurmak",
+    "Sel sonrası yıkıntıları temizlemek"
+   ],
+   "explanation": "Zarar azaltma, afet olmadan önce riski kalıcı biçimde küçülten çalışmalardır."
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "type": "tf",
+   "prompt": "Afet yönetimi yalnızca afet olduktan sonra yapılan yardımlardan oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bütüncül afet yönetimi; afet öncesini, sırasını ve sonrasını kapsar."
   }
  ]
 }

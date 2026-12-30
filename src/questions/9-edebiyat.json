@@ -23,7 +23,7 @@
    "prompt": "Aşağıdaki dörtlüğü okuyunuz: “Bir kuş konar dalıma her sabah, / Kanadında getirir maviyi; / Ben pencereyi açmayı unutsam da / O unutmaz beni selamlamayı.” Bu dörtlükte “Kanadında getirir maviyi” sözüyle anlatılmak istenen en uygun anlam hangisidir?",
    "options": [
     "Kuşun her sabah ferahlık ve umut getirmesi",
-    "Kuşun kanatlarının mavi renkte olması",
+    "Kuşun kanatlarının ve gagasının mavi olması",
     "Kuşun her sabah dala boya taşıması",
     "Havanın her sabah yağmurlu olması"
    ],
@@ -118,7 +118,7 @@
    "outcome": "TDE2.2",
    "prompt": "Romanın bir bölümünde “Sınav sonuçları açıklanırken Elif’in yüreği ağzına geldi.” cümlesi geçiyor. Bu cümledeki deyim hangi duyguyu anlatmaktadır?",
    "options": [
-    "Büyük bir heyecan ve korku duymayı",
+    "Heyecan ve korku duymayı",
     "Çok sevinip kahkaha atmayı",
     "Çok öfkelenip bağırmayı",
     "Hiçbir şey hissetmemeyi"
@@ -154,7 +154,7 @@
    "outcome": "TDE2.4",
    "prompt": "Bir öğrenci sosyal medyada arkadaşına “slm nbr yrn okl var mı” yazıyor. Bu mesaj, dilin zenginliği ve yazım kuralları açısından değerlendirildiğinde en uygun yorum hangisidir?",
    "options": [
-    "Kısaltmalar yüzünden yazım kuralları ve anlatım zenginliği göz ardı edilmiştir.",
+    "Kısaltmalar anlatım zenginliğini yok saymıştır.",
     "Mesaj, edebî dilin bütün özelliklerini başarıyla taşımaktadır.",
     "Mesajda çok sayıda deyim ve söz sanatı kullanılmıştır.",
     "Mesaj, resmî bir dilekçe için en uygun biçimde yazılmıştır."
@@ -178,7 +178,7 @@
    "outcome": "TDE4.2",
    "prompt": "“Annemin sesi, kış gecesinde yanan bir soba gibi ısıtırdı içimi.”\nBu cümlede hangi söz sanatı kullanılmıştır?",
    "options": [
-    "Benzetme (teşbih)",
+    "Benzetme",
     "Kişileştirme",
     "Abartma",
     "Konuşturma"
@@ -191,7 +191,7 @@
    "prompt": "Aşağıdaki dizelerin hangisinde kişileştirme vardır?",
    "options": [
     "Rüzgâr pencereme vurup adımı sordu",
-    "Gökyüzü masmavi, deniz durgun",
+    "Gökyüzü masmavi, deniz bugün durgun",
     "Bahçede güller açmış yine",
     "Yollar uzun, akşam yakın"
    ],
@@ -226,7 +226,7 @@
    "outcome": "TDE4.2",
    "prompt": "“Bin kere söyledim, yine dinlemedin.”\nBu cümlede hangi söz sanatı kullanılmıştır?",
    "options": [
-    "Abartma (mübalağa)",
+    "Abartma",
     "Benzetme",
     "Konuşturma",
     "Karşıtlık"
@@ -274,7 +274,7 @@
    "outcome": "TDE2.1",
    "prompt": "Bir şiirde ahenk (ses uyumu) sağlayan unsurlar hangileridir?",
    "options": [
-    "Uyak, redif, ölçü ve ses tekrarları",
+    "Uyak, redif ve ölçü",
     "Yalnızca şairin adı",
     "Şiirin yazıldığı kâğıt",
     "Yalnızca başlık"
@@ -298,7 +298,7 @@
    "outcome": "TDE2.2",
    "prompt": "“Kitap okumak, insanın kendi hayatında yaşayamayacağı deneyimleri yaşamasını sağlar. Okur, bir romanla başka bir yüzyıla, bir şiirle başka bir yüreğe yolculuk eder. Bu yüzden okumak, hayatı çoğaltmaktır.”\nBu paragrafın ana düşüncesi hangisidir?",
    "options": [
-    "Okumak, insanın yaşadığı deneyimleri çoğaltır.",
+    "Okumak, insanın deneyimini çoğaltır.",
     "Romanlar yalnızca geçmişi anlatır.",
     "Şiir okumak romandan daha zordur.",
     "Okuma alışkanlığı küçük yaşta kazanılır."
@@ -324,7 +324,7 @@
    "options": [
     "Konuyu ve ana düşünceyi belirlemek",
     "Paragrafın sonucunu yazmak",
-    "Paragrafı başkasına okutmak",
+    "Paragrafı bir başkasına yüksek sesle okutmak",
     "Paragrafın başlığını süslemek"
    ],
    "explanation": "Yazmaya başlamadan önce ne anlatılacağı, yani konu ve ana düşünce belirlenir. Ardından düşünceler sıralanır ve yazılır."
@@ -334,9 +334,9 @@
    "outcome": "TDE2.2",
    "prompt": "“Teknoloji hayatımızı kolaylaştırdı. Ancak ekran başında geçen saatler arttıkça yüz yüze konuşmalar azaldı. Aynı evde yaşayan aileler bile akşam yemeğinde birbirine değil, telefonlarına bakıyor.”\nBu paragrafta asıl vurgulanan düşünce hangisidir?",
    "options": [
-    "Teknolojinin artan kullanımı yüz yüze iletişimi azaltmıştır.",
+    "Teknoloji yüz yüze iletişimi azaltmıştır.",
     "Teknoloji hayatı zorlaştırmıştır.",
-    "Aileler akşam yemeğini birlikte yemez.",
+    "Aileler artık akşam yemeğini birlikte yemez.",
     "Telefonlar çok pahalıdır."
    ],
    "explanation": "Paragraf “Ancak” sözcüğüyle asıl düşünceye geçer: ekran süresi arttıkça yüz yüze iletişim azalmıştır. İlk cümledeki kolaylık asıl vurgu değildir."
@@ -346,9 +346,9 @@
    "outcome": "TDE2.2",
    "prompt": "Aşağıdaki cümlelerden hangisi “Düzenli spor yapmak sağlığı korur.” ana düşüncesini destekleyen bir yardımcı düşüncedir?",
    "options": [
-    "Spor yapan kişilerin kalp ve damar hastalıklarına yakalanma riski daha düşüktür.",
+    "Spor yapanlarda kalp hastalığı daha azdır.",
     "Futbol dünyada en çok izlenen spordur.",
-    "Spor ayakkabıları pahalı olabilir.",
+    "Futbol dünyada en çok izlenen spor dalıdır.",
     "Bazı sporlar takım hâlinde yapılır."
    ],
    "explanation": "Yardımcı düşünce ana düşünceyi açıklar ve destekler. Spor yapanların hastalık riskinin düşük olması sporun sağlığı koruduğunu destekler."
@@ -359,7 +359,7 @@
    "prompt": "“Annem bana, ‘Yemeğini bitirmeden kalkma.’ dedi.”\nBu cümlenin dolaylı aktarmaya çevrilmiş biçimi hangisidir?",
    "options": [
     "Annem bana yemeğimi bitirmeden kalkmamamı söyledi.",
-    "Annem bana “Yemeğini bitir.” dedi.",
+    "Annem bana “Yemeğini bitirmeden kalkma.” dedi.",
     "Annem, “Kalkma.” diye bağırdı.",
     "Annem yemeğini bitirmeden kalktı."
    ],
@@ -382,7 +382,7 @@
    "outcome": "TDE2.2",
    "prompt": "“Bir şehri tanımak için yalnızca müzelerini gezmek yetmez. Pazar yerlerinde dolaşmalı, mahalle kahvelerinde oturmalı, sokaklarındaki çocukların oyunlarını izlemelisiniz. Şehrin ruhu, gündelik hayatın küçük ayrıntılarında saklıdır.”\nBu paragrafa göre bir şehri tanımanın en doğru yolu hangisidir?",
    "options": [
-    "Şehrin gündelik hayatına karışmak",
+    "Gündelik hayatına karışmak",
     "Yalnızca müzeleri gezmek",
     "Şehir hakkında kitap okumak",
     "Şehrin haritasını incelemek"
@@ -394,7 +394,7 @@
    "outcome": "TDE2.2",
    "prompt": "“Eskiden mektup yazanlar, bir cevap için haftalarca beklerdi. Bu bekleyiş sözcüklerin değerini artırır, her cümle özenle seçilirdi. Bugün saniyeler içinde giden mesajlarda ise sözcükler hızla tükeniyor.”\nBu paragrafın yazarı hangi düşünceyi savunmaktadır?",
    "options": [
-    "İletişimin hızlanması sözcüklere verilen özeni azaltmıştır.",
+    "Hızlanan iletişim sözcüklere özeni azaltmıştır.",
     "Mektup yazmak hiçbir zaman önemli olmamıştır.",
     "Mesajlaşmak mektuptan daha özenlidir.",
     "İnsanlar eskiden daha az konuşurdu."
@@ -442,7 +442,7 @@
    "outcome": "TDE2.3",
    "prompt": "Aşağıdaki metin parçalarından hangisi edebî (sanatsal) bir metinden alınmış olabilir?",
    "options": [
-    "“Ay, gölün üstüne gümüş bir yorgan örtmüştü; sazlar uykularında fısıldaşıyordu.”",
+    "“Ay, göle yorgan örtmüştü; sazlar fısıldaşıyordu.”",
     "“Göller, karalar üzerindeki çukurlarda biriken durgun su kütleleridir.”",
     "“Toplantı saat 14.00’te ikinci katta yapılacaktır.”",
     "“Ürünü kullanmadan önce kutudaki kılavuzu okuyunuz.”"
@@ -469,7 +469,7 @@
     "Pazardan elma, armut ve portakal aldık.",
     "Ali, buraya gel.",
     "Evet, seninle geleceğim.",
-    "Ders bitince, bahçeye çıktık."
+    "Ders bitince, hepimiz bahçeye çıktık."
    ],
    "explanation": "Elma, armut ve portakal aynı görevde (nesne) kullanılmış sözcüklerdir; aralarına virgül konmuştur. Diğerlerinde virgül seslenmeden, cevap sözcüğünden ve zarf öbeğinden sonra kullanılmıştır."
   },
@@ -478,8 +478,8 @@
    "outcome": "TDE2.2",
    "prompt": "“Kış çok sert geçti. Bu yüzden köydeki yollar aylarca kapalı kaldı ve çocuklar okula gidemedi.”\nBu metinde sonuç bildiren bölüm hangisidir?",
    "options": [
-    "Yolların kapanması ve çocukların okula gidememesi",
-    "Kışın sert geçmesi",
+    "Yolların kapanması",
+    "Kışın çok sert geçmesi",
     "Köyün küçük olması",
     "Çocukların sayısı"
    ],
@@ -490,7 +490,7 @@
    "outcome": "TDE4.2",
    "prompt": "Okul kütüphanesini tanıtan bilgilendirici bir metin yazacak öğrencinin aşağıdakilerden hangisini metne almaması gerekir?",
    "options": [
-    "Kütüphanenin en sevdiği köşesi hakkındaki şiirsel duygularını",
+    "Kütüphaneye dair şiirsel duygularını",
     "Kütüphanenin açık olduğu saatleri",
     "Ödünç kitap alma kurallarını",
     "Kütüphanedeki kitap ve bölüm sayısını"
@@ -502,9 +502,9 @@
    "outcome": "TDE2.3",
    "prompt": "“Kutup ayıları denizdeki buzlar üzerinde avlanır. Buzlar eridikçe av alanları daralıyor. Bilim insanlarına göre bu durum sürerse yüzyılın sonunda kutup ayılarının sayısı yarıya düşebilir.”\nBu paragrafla ilgili hangisi doğrudur?",
    "options": [
-    "Bilgi vermek amacıyla yazılmış, neden-sonuç ilişkisine dayanan öğretici bir metindir.",
+    "Neden-sonuç ilişkisine dayanan öğretici bir metindir.",
     "Duyguları ön plana çıkaran edebî bir metindir.",
-    "Bir olayı kişiler ve zamanla anlatan bir hikâyedir.",
+    "Bir olayı kişiler ve zamanla birlikte anlatan bir hikâyedir.",
     "Söz sanatlarıyla süslenmiş bir şiirdir."
    ],
    "explanation": "Metin, buzların erimesi (neden) ile kutup ayılarının azalması (sonuç) arasındaki ilişkiyi bilimsel bilgilerle anlatır; amacı bilgi vermektir."
@@ -526,7 +526,7 @@
    "outcome": "TDE2.2",
    "prompt": "“Kulak asmak” deyiminin anlamı hangisidir?",
    "options": [
-    "Söylenen söze önem vermek, dinlemek",
+    "Söylenen söze önem vermek",
     "Bir şeyi duvara asmak",
     "Kulağı ağrımak",
     "Çok yüksek sesle konuşmak"
@@ -551,7 +551,7 @@
    "prompt": "Bir kişinin kendi hayatını kendisinin anlattığı eser türüne ne ad verilir?",
    "options": [
     "Otobiyografi",
-    "Biyografi",
+    "Biyografi (yaşam öyküsü)",
     "Masal",
     "Fabl"
    ],
@@ -565,7 +565,7 @@
     "Her gün biraz para biriktirerek bisiklet almak",
     "Bir günde bütün ödevleri bitirmek",
     "Yağmurda ıslanmak",
-    "Bir işi yarım bırakmak"
+    "Başladığı bütün işleri hep yarım bırakmak"
    ],
    "explanation": "Atasözü, küçük birikimlerin zamanla büyük bir sonuca ulaştığını anlatır. Her gün biraz para biriktirip bisiklet almak bunun örneğidir."
   },
@@ -640,6 +640,582 @@
     "Seninki bu kalem mi?"
    ],
    "explanation": "“Öyle ki” bağlaç olan “ki” ile kurulur ve ayrı yazılır. Bahçedeki (sıfat yapan ek) ve seninki (zamir yapan ek) bitişik, “Duydum ki” ayrı yazılır."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.3",
+   "prompt": "“Rüzgâr kapımızı çaldı, içeri buyur ettik.” Bu cümlede hangi söz sanatı vardır?",
+   "options": [
+    "Kişileştirme",
+    "Tezat",
+    "Tekrir",
+    "Telmih"
+   ],
+   "explanation": "Kapı çalmak insana özgü bir davranıştır ve rüzgâra yüklenmiştir."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.3",
+   "prompt": "“Gülmek de ağlamak da bu evin iki çocuğu.” Bu dizede hangi söz sanatı öne çıkar?",
+   "options": [
+    "Tezat",
+    "Abartma",
+    "Telmih",
+    "Tekrir"
+   ],
+   "explanation": "Gülmek ve ağlamak karşıt kavramlardır. Birlikte kullanılmaları tezattır."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.3",
+   "prompt": "“Yağmur yağdı, dam aktı / Bahçede güller baktı” dizelerindeki “aktı – baktı” uyumuna ne denir?",
+   "options": [
+    "Kafiye",
+    "Nakarat",
+    "Mısra",
+    "Mahlas"
+   ],
+   "explanation": "Dize sonlarındaki ses benzerliğine kafiye (uyak) denir."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.3",
+   "prompt": "Bir şiirde aynı dizenin her bentten sonra tekrar edilmesi en çok neyi sağlar?",
+   "options": [
+    "Ahengi ve vurguyu",
+    "Olay sırasını",
+    "Bilimsel kanıtı",
+    "Dekor bilgisini"
+   ],
+   "explanation": "Tekrar edilen dizelere nakarat denir. Duyguyu güçlendirir ve ses uyumu sağlar."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.3",
+   "type": "tf",
+   "prompt": "Şiirde duygu ve düşünceyi dile getiren sese “şiirdeki konuşan” (söyleyici) denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Söyleyici, şairin kendisi olmak zorunda değildir."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.2",
+   "prompt": "“Saatler geçmek bilmiyor, sokakta her ayak sesine kulak kesiliyorum.” Bu sözleri söyleyen kişi hangi durumdadır?",
+   "options": [
+    "Merakla birini bekliyor",
+    "Neşeyle oyun oynuyor",
+    "Derin bir uykuya dalıyor",
+    "Birine öfkeyle bağırıyor"
+   ],
+   "explanation": "Zamanın yavaş geçmesi ve seslere dikkat edilmesi bekleyişi gösterir."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.2",
+   "prompt": "“Annem mutfakta türkü söylerken ev biraz daha büyürdü.” Cümlede evin “büyümesi” ne anlatır?",
+   "options": [
+    "Evdeki huzurun arttığını",
+    "Eve yeni oda yapıldığını",
+    "Evin ses geçirdiğini",
+    "Evin satılığa çıktığını"
+   ],
+   "explanation": "Büyümek burada gerçek anlamıyla değil, duyguyu anlatmak için kullanılmıştır."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Şiirde sözcükler yalnızca gerçek anlamlarıyla kullanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Şiirde mecaz anlam, çağrışım ve söz sanatları önemli yer tutar."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE4.3",
+   "prompt": "Hangi cümlede “mi” soru eki doğru yazılmıştır?",
+   "options": [
+    "Şiiri okudun mu?",
+    "Şiiri okudunmu?",
+    "Şiiri beğendin mı?",
+    "Şiiri sevdinmi?"
+   ],
+   "explanation": "Soru eki ayrı yazılır ve kendinden önceki sözcüğe ünlü uyumuyla uyar."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE4.3",
+   "prompt": "“Eyvah( ) defterimi okulda unuttum.” cümlesinde ayraçla gösterilen yere hangi işaret gelmelidir?",
+   "options": [
+    "Ünlem işareti",
+    "Soru işareti",
+    "İki nokta",
+    "Kısa çizgi"
+   ],
+   "explanation": "Ünlemden sonra ünlem işareti konabilir. Virgül koyup ünlemi cümle sonuna almak da doğrudur."
+  },
+  {
+   "theme": "Sözün İnceliği",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "Şiirde her dize küçük harfle başlamak zorundadır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Dizeler genellikle büyük harfle başlar. Şair isterse farklı bir seçim yapabilir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "prompt": "“Dedemin saati yıllar önce durmuştu. Yine de kimse onu duvardan indirmedi, annem her sabah camını silerdi.” Aile bu saate nasıl bakmaktadır?",
+   "options": [
+    "Değerli bir hatıra olarak",
+    "Gereksiz bir eşya olarak",
+    "Pahalı bir yatırım olarak",
+    "Onarılacak bir alet olarak"
+   ],
+   "explanation": "Saat çalışmadığı hâlde özenle korunuyor. Bu, dedenin anısına verilen değeri sezdirir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "prompt": "“Yürümek, bir şehri ağır ağır okumaktır.” sözüyle ne anlatılmak istenmiştir?",
+   "options": [
+    "Yürürken şehrin ayrıntıları fark edilir.",
+    "Yürürken mutlaka kitap okunmalıdır.",
+    "Şehirde araç kullanmak yasaklanmalıdır.",
+    "Şehir tabelaları daha büyük yazılmalıdır."
+   ],
+   "explanation": "“Okumak” sözcüğü burada dikkatle inceleyip anlamak anlamındadır."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "prompt": "“Az konuşur, çok dinlerdi. Bir söz söylediğinde herkes susar, onu beklerdi.” Bu kişi için hangisi çıkarılır?",
+   "options": [
+    "Sözüne değer verilen biridir.",
+    "Kimsenin sevmediği biridir.",
+    "Sürekli şaka yapan biridir.",
+    "Konuşmayı bilmeyen biridir."
+   ],
+   "explanation": "Herkesin susup beklemesi, söylediklerine önem verildiğini gösterir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "prompt": "“Uzun süre yağmur yağmadı, bu yüzden göl kurudu.” cümlesindeki anlam ilişkisi hangisidir?",
+   "options": [
+    "Neden-sonuç",
+    "Amaç-sonuç",
+    "Koşul-sonuç",
+    "Karşılaştırma"
+   ],
+   "explanation": "Gölün kurumasının nedeni yağmurun yağmamasıdır."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "prompt": "“Erken yatarsan sabah dinç kalkarsın.” cümlesindeki anlam ilişkisi hangisidir?",
+   "options": [
+    "Koşul-sonuç",
+    "Neden-sonuç",
+    "Karşılaştırma",
+    "Tahmin"
+   ],
+   "explanation": "Dinç kalkmak, erken yatma koşuluna bağlanmıştır."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Bu roman 320 sayfadır.” cümlesi öznel bir yargıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sayfa sayısı ölçülebilir ve kişiden kişiye değişmez. Bu, nesnel bir yargıdır."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Bence en güzel mevsim sonbahardır.” cümlesi öznel bir yargı içerir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“En güzel” değerlendirmesi kişiden kişiye değişir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.3",
+   "prompt": "Yazarın bir konudaki düşüncelerini kesin yargılara varmadan, samimi bir dille anlattığı yazı türü hangisidir?",
+   "options": [
+    "Deneme",
+    "Biyografi",
+    "Tiyatro",
+    "Destan"
+   ],
+   "explanation": "Denemede yazar kendisiyle konuşur gibi yazar ve düşüncesini kanıtlama amacı gütmez."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.3",
+   "prompt": "Bir paragrafta öteki cümlelerin açıklayıp desteklediği temel yargıya ne ad verilir?",
+   "options": [
+    "Ana düşünce",
+    "Yardımcı düşünce",
+    "Konu başlığı",
+    "Dipnot"
+   ],
+   "explanation": "Yardımcı düşünceler, ana düşünceyi örnek ve açıklamalarla destekler."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.3",
+   "prompt": "“Mutluluk nedir? Bence küçük şeylerin farkına varmaktır.” Yazar ilk cümlede hangi yola başvurmuştur?",
+   "options": [
+    "Soru sorup kendisi yanıtlamak",
+    "Sayısal veri kullanmak",
+    "Bir uzmandan alıntı yapmak",
+    "İki varlığı karşılaştırmak"
+   ],
+   "explanation": "Yazar soruyla okurun dikkatini çekmiş, yanıtı da kendisi vermiştir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE2.3",
+   "type": "tf",
+   "prompt": "Yazarın, görüşünü güçlendirmek için alanında tanınmış birinin sözünü aktarmasına tanık gösterme denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Tanık göstermede hem kişinin sözü hem de adı verilir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.2",
+   "prompt": "“Ekran süresi azaltılmalıdır.” düşüncesini savunan bir paragrafa hangi cümle katkı sağlamaz?",
+   "options": [
+    "Bazı ekranlar siyah renkte üretilir.",
+    "Uzun süre ekrana bakmak gözü yorar.",
+    "Ekran karşısında hareket azalır.",
+    "Geç saatte ekran uykuyu etkiler."
+   ],
+   "explanation": "Ekranın rengi, savunulan düşünceyi desteklemez."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.2",
+   "prompt": "Bir paragrafta “ama, ancak, oysa” sözcüklerini kullanan öğrenci neyi göstermek ister?",
+   "options": [
+    "Düşünceler arasındaki karşıtlığı",
+    "Olayların zaman sırasını",
+    "Verilen örneklerin sayısını",
+    "Yazının bittiği yeri"
+   ],
+   "explanation": "Bu bağlaçlar önceki yargıya zıt veya onu sınırlayan bir düşünce getirir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.3",
+   "prompt": "Hangi cümlede doğrudan aktarma noktalama açısından doğru yazılmıştır?",
+   "options": [
+    "Öğretmen, “Yarın geziye gidiyoruz.” dedi.",
+    "Öğretmen, yarın geziye gidiyoruz.” dedi.",
+    "Öğretmen “yarın geziye gidiyoruz dedi.",
+    "Öğretmen, (Yarın geziye gidiyoruz.) dedi."
+   ],
+   "explanation": "Aktarılan söz tırnak içine alınır, büyük harfle başlar ve noktası tırnağın içinde kalır."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "Bir düşünceyi dolaylı aktarırken tırnak işareti kullanmak zorunludur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tırnak, söz olduğu gibi aktarıldığında kullanılır. “Geleceğini söyledi.” cümlesinde gerekmez."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "prompt": "“Dar bir koridordan geçtim. Solda tozlu bir dolap, karşıda mavi bir kapı vardı.” Bu parçada hangi anlatım biçimi ağır basar?",
+   "options": [
+    "Betimleme",
+    "Tartışma",
+    "Açıklama",
+    "Öyküleme"
+   ],
+   "explanation": "Görünenler ayrıntılarıyla anlatılıp okurun gözünde canlandırılmıştır."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "prompt": "“Kapıyı açtı, merdivenlerden indi, koşarak durağa vardı.” Bu cümlede hangi anlatım biçimi vardır?",
+   "options": [
+    "Öyküleme",
+    "Betimleme",
+    "Tartışma",
+    "Tanımlama"
+   ],
+   "explanation": "Olaylar zaman içinde art arda anlatılmıştır."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "prompt": "“Fotosentez, bitkilerin ışık yardımıyla besin üretmesidir.” cümlesinde hangi yol kullanılmıştır?",
+   "options": [
+    "Tanımlama",
+    "Benzetme",
+    "Karşılaştırma",
+    "Tanık gösterme"
+   ],
+   "explanation": "“Fotosentez nedir?” sorusuna yanıt veren bir tanım yapılmıştır."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "prompt": "“Türkiye’de her yıl kişi başına 100 kilogramdan fazla yiyecek çöpe gidiyor.” cümlesinde hangi yol kullanılmıştır?",
+   "options": [
+    "Sayısal veri kullanma",
+    "Kişileştirme",
+    "Tanık gösterme",
+    "Tanımlama"
+   ],
+   "explanation": "Yazar düşüncesini sayı vererek inandırıcı kılmıştır."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "prompt": "Hikâyede olayları yaşayan kişinin “ben” diyerek anlattığı bakış açısı hangisidir?",
+   "options": [
+    "Kahraman anlatıcı",
+    "Gözlemci anlatıcı",
+    "İlahi anlatıcı",
+    "Tarafsız sunucu"
+   ],
+   "explanation": "Kahraman anlatıcı yalnızca kendi gördüğünü, duyduğunu ve hissettiğini anlatabilir."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "type": "tf",
+   "prompt": "Bilgilendirici bir metnin temel amacı okurda sanatsal bir etki uyandırmaktır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bilgilendirici metnin temel amacı bilgi vermektir. Dili açık ve sadedir."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.3",
+   "type": "tf",
+   "prompt": "Hikâyede olayın geçtiği yer ve zaman, metnin yapı unsurlarındandır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Olay, kişiler, yer ve zaman hikâyenin yapı unsurlarıdır."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.2",
+   "prompt": "“Arı yalnızca bal yapmaz. Çiçekten çiçeğe gezerken bitkilerin çoğalmasını da sağlar.” Bu parçadan hangisi çıkarılır?",
+   "options": [
+    "Arıların doğaya katkısı bal ile sınırlı değildir.",
+    "Arılar yalnızca bal üretmek için yaşar.",
+    "Bitkiler arılar olmadan daha hızlı çoğalır.",
+    "Bal üretimi son yıllarda giderek artmıştır."
+   ],
+   "explanation": "“Yalnızca bal yapmaz” ifadesi arıların başka bir katkısı olduğunu bildirir."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.2",
+   "prompt": "Bir metinde “örneğin” sözcüğünden sonra ne gelmesi beklenir?",
+   "options": [
+    "Düşünceyi somutlaştıran bir durum",
+    "Önceki düşünceye karşıt bir yargı",
+    "Metnin tamamını özetleyen sonuç",
+    "Konuyla ilgisi olmayan bir bilgi"
+   ],
+   "explanation": "“Örneğin” sözcüğü, söyleneni somut bir durumla açıklayacağımızı gösterir."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE4.3",
+   "prompt": "Hangi cümlede özel ada gelen ek doğru yazılmıştır?",
+   "options": [
+    "Ankara’da yağmur başladı.",
+    "Ankarada yağmur başladı.",
+    "ankara’da yağmur başladı.",
+    "Ankara da yağmur başladı."
+   ],
+   "explanation": "Özel adlar büyük harfle başlar, gelen çekim ekleri kesme işaretiyle ayrılır."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE4.3",
+   "prompt": "“Çantamda şunlar vardı( ) defter, kalem, silgi.” cümlesindeki boşluğa hangi işaret gelmelidir?",
+   "options": [
+    "İki nokta",
+    "Noktalı virgül",
+    "Üç nokta",
+    "Ünlem işareti"
+   ],
+   "explanation": "Kendisinden sonra örnek veya açıklama gelecek cümlenin sonuna iki nokta konur."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Türk dil kurumu” yazımı doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kurum adlarının her sözcüğü büyük harfle başlar: Türk Dil Kurumu."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "prompt": "“Sınavı kazanınca etekleri zil çaldı.” cümlesindeki deyim hangi duyguyu anlatır?",
+   "options": [
+    "Büyük sevinç",
+    "Derin üzüntü",
+    "Utanma",
+    "Kararsızlık"
+   ],
+   "explanation": "“Etekleri zil çalmak” çok sevinmek demektir."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "prompt": "“İnce” sözcüğü hangi cümlede mecaz anlamda kullanılmıştır?",
+   "options": [
+    "Bize karşı çok ince davrandı.",
+    "Üstünde ince bir ceket vardı.",
+    "Ekmeği ince ince dilimledi.",
+    "Duvarda ince bir çatlak gördük."
+   ],
+   "explanation": "Burada “ince”, nazik ve düşünceli anlamındadır."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "prompt": "“Sakla samanı, gelir zamanı.” atasözü neyi öğütler?",
+   "options": [
+    "Tutumlu olmayı",
+    "Çok konuşmayı",
+    "Hızlı karar vermeyi",
+    "Misafir ağırlamayı"
+   ],
+   "explanation": "Gereksiz görünen şeylerin bir gün işe yarayabileceğini anlatır."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "prompt": "Hangi sözcük çifti eş anlamlıdır?",
+   "options": [
+    "Öykü – hikâye",
+    "Uzun – kısa",
+    "Gelmek – gitmek",
+    "Kalem – defter"
+   ],
+   "explanation": "Eş anlamlı sözcüklerin yazılışları farklı, anlamları aynıdır."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "prompt": "“Göz” sözcüğü hangi cümlede yan anlamıyla kullanılmıştır?",
+   "options": [
+    "Dolabın üst gözünü boşalttı.",
+    "Gözüne toz kaçtı.",
+    "Gözlerini yavaşça kapattı.",
+    "Doktor gözünü muayene etti."
+   ],
+   "explanation": "Dolabın bölmesi, göze benzetilerek “göz” diye adlandırılmıştır."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Deyimler, atasözleri gibi her zaman bir öğüt verir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Deyimler bir durumu veya duyguyu anlatır. Öğüt vermek atasözlerinin özelliğidir."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Aynı sözcüğün farklı cümlelerde farklı anlamlara gelmesi dilin anlatım gücünü artırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çok anlamlılık, az sözcükle çok şey anlatmayı sağlar."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.3",
+   "prompt": "Tanınmış bir kişinin hayatını başka birinin belgelere dayanarak anlattığı yazı türü hangisidir?",
+   "options": [
+    "Biyografi",
+    "Otobiyografi",
+    "Günlük",
+    "Deneme"
+   ],
+   "explanation": "Otobiyografide kişi kendi hayatını kendisi anlatır."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE4.3",
+   "prompt": "Hangi cümlede yazım yanlışı yoktur?",
+   "options": [
+    "Herkes birbirine yardım etti.",
+    "Herkez birbirine yardım etti.",
+    "Herkes bir birine yardım etti.",
+    "Herkes birbirine yardımetti."
+   ],
+   "explanation": "Doğru yazımlar “herkes”, “birbirine” ve “yardım etti” biçimindedir."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Hiç bir” sözcüğü ayrı yazılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Hiçbir” bitişik yazılır: “Hiçbir kitabı yarım bırakmam.”"
   }
  ]
 }

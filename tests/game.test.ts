@@ -109,7 +109,7 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   // The teacher's tablet is refreshed in the middle: the game goes on.
   await teacher.reload();
   await teacher.getByRole('button', { name: 'Süreyi bitir' }).waitFor();
-  await p2.locator('.tile').nth((keys[0].correct + 1) % 4).click();
+  await p2.locator('.tile').nth((keys[0].correct + 1) % keys[0].options.length).click();
   // Everybody has answered: the time ends by itself.
   await p1.getByText('Doğru!').waitFor({ timeout: 10000 });
   await p2.getByText('Bu sefer olmadı').waitFor();

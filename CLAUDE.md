@@ -66,6 +66,11 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   After a change: import again, run the tests. `node scripts/make-review.mjs <folder>` makes a PDF per subject for a teacher to check;
   codes such as KİM10-5 = the 5th question in the file. Never "MEB onaylı".
 
+- Grade 9 (30 Dec 2026, plan 1A 2A, 10 samples approved): 416 own questions fill the site's up to at least 6 per outcome (Edebiyat 25 per theme; FİZ.9.3.6 had
+  none before; İngilizce already has 20 per theme). `scripts/option-fixes-9.json`: options of the site's grade 9 questions made equally long at import (the
+  site is unchanged; the import stops if a fix no longer fits). Next steps approved in principle: 10–11 Edebiyat, Felsefe, Tarih, then grade 8 (Din, İnkılap, Fen, Paragraf),
+  each with samples first and the same option balancing.
+
 ## Fun questions between lesson questions (30 Dec 2026; plan 1A 2A 3A and 12 samples approved)
 - Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first
   (`zil-caldi:fun:v1` on the teacher's tablet). Level by grade (5–6 Kolay, 7–8 Orta, 9–11 Zor, `levelFor`), can be changed.

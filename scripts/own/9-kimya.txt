@@ -1,0 +1,259 @@
+# KİM.9.1.1
+? İlaçlardaki etken maddelerin nasıl hazırlanacağını araştıran bir kimyager en çok hangi alt dalda çalışır?
+= Organik kimya | Fizikokimya | Polimer kimyası | Elektrokimya
+> Pek çok ilacın etken maddesi karbon içeren organik bileşiklerdir.
+? Plastik şişe ve naylon ipliğin yapısını inceleyen kimya alt dalı hangisidir?
+= Polimer kimyası | Biyokimya | Analitik kimya | Anorganik kimya
+> Plastik ve naylon, küçük birimlerin uzun zincirler oluşturmasıyla elde edilen polimerlerdir.
+? Vücutta besinlerin enerjiye dönüşürken geçirdiği tepkimeleri hangi alt dal inceler?
+= Biyokimya | Polimer kimyası | Fizikokimya | Endüstriyel kimya
+> Biyokimya, canlılardaki kimyasal maddeleri ve tepkimeleri inceler.
+T Gübre üretimi, kimyanın tarıma sağladığı katkılardan biridir.
+> Azotlu gübreler bitkilerin gelişimini destekler. Ancak fazlası toprağa ve suya zarar verir.
+F Günlük hayatta kullanılan doğal ürünlerin içinde kimyasal madde bulunmaz.
+> Su, tuz ve limondaki sitrik asit dâhil bütün maddeler kimyasaldır.
+# KİM.9.1.2
+? Bir temizlik ürününün üzerinde alev resmi bulunan uyarı işareti vardır. Bu ürün nasıl saklanmalıdır?
+= Ateşten ve ısıdan uzakta | Güneş gören pencere önünde | Çalışan fırının yanında | Kapağı açık hâlde ocakta
+> Alev işareti ürünün yanıcı olduğunu gösterir.
+? Üzerinde bir eli ve metali aşındıran damla resmi olan ürünü kullanırken ne yapılmalıdır?
+= Eldiven ve gözlük takılmalı | Ürün koklanarak denenmeli | Ürün çıplak elle sürülmeli | Ürün su şişesine boşaltılmalı
+> Bu işaret maddenin aşındırıcı olduğunu gösterir. Deri ve göz korunmalıdır.
+? Laboratuvarda koluna seyreltik asit sıçrayan bir öğrenci ilk olarak ne yapmalıdır?
+= Kolunu bol suyla yıkamalı | Üzerine krem sürmeli | Bezle sıkıca sarmalı | Kurumasını beklemeli
+> Bol su asidi uzaklaştırır. Ardından öğretmene haber verilir ve gerekirse sağlık kuruluşuna gidilir.
+F Bilinmeyen bir kimyasalı tanımanın en güvenli yolu tadına bakmaktır.
+> Kimyasallar asla tadılmaz ve doğrudan koklanmaz. Etiketi ve güvenlik bilgi formu okunur.
+# KİM.9.1.3
+? Atomu “içi dolu, bölünemeyen küre” olarak tanımlayan bilim insanı kimdir?
+= Dalton | Thomson | Rutherford | Bohr
+> Elektronun ve çekirdeğin bulunması, atomun bölünebilir olduğunu gösterdi.
+? Thomson’ın üzümlü kek modeli hangi keşfe dayanır?
+= Elektronun bulunmasına | Nötronun bulunmasına | Çekirdeğin bulunmasına | Orbitallerin bulunmasına
+> Thomson elektronu keşfetti ve onu pozitif yüklü kürenin içinde düşündü.
+? Atom modellerinin zamanla değişmesi bilim hakkında neyi gösterir?
+= Yeni kanıtlarla bilginin gelişebildiğini | Eski bilim insanlarının hiç çalışmadığını | Bilimsel bilginin güvenilmez olduğunu | Modellerin deneye gerek duymadığını
+> Her model, o günkü kanıtları açıklar. Yeni deneyler modeli geliştirir veya değiştirir.
+T Modern atom modelinde elektronun yeri kesin bir yörüngeyle değil, bulunma olasılığıyla anlatılır.
+> Elektronun bulunma olasılığının yüksek olduğu bölgelere orbital denir.
+# KİM.9.1.4
+? Çok elektronlu bir atomda 2s, 2p, 3s ve 1s orbitallerinden enerjisi en yüksek olan hangisidir?
+= 3s | 2p | 2s | 1s
+> Enerji sıralaması 1s < 2s < 2p < 3s şeklindedir.
+? 4s orbitalinin n + l değeri kaçtır? (s için l = 0)
+= 4 | 0 | 3 | 5
+> n = 4, l = 0 olduğu için n + l = 4 olur.
+? 3d orbitalinin enerjisi neden 4s’ten yüksektir?
+= n + l değeri daha büyüktür. | n değeri daha büyüktür. | l değeri sıfıra eşittir. | Daha az elektron alır.
+> 3d için 3 + 2 = 5, 4s için 4 + 0 = 4’tür. n + l büyüdükçe enerji artar.
+F n + l değerleri eşit olan iki orbitalden n değeri büyük olanın enerjisi daha düşüktür.
+> Eşitlikte n değeri büyük olanın enerjisi daha yüksektir. Örneğin 4p’nin enerjisi 3d’den yüksektir.
+# KİM.9.1.5
+? ₇N atomunun temel hâlinde 2p orbitallerinde kaç eşleşmemiş elektron vardır?
+= 3 | 0 | 1 | 5
+> 1s² 2s² 2p³ dizilimindeki üç elektron, Hund kuralına göre üç 2p orbitaline tek tek yerleşir.
+? Bir orbitalde en çok kaç elektron bulunabilir?
+= 2 | 1 | 6 | 8
+> Pauli ilkesine göre bir orbitalde zıt spinli en çok iki elektron bulunur.
+F ₁₂Mg atomunun elektron dizilimi 1s² 2s² 2p⁸ şeklindedir.
+> p orbitalleri en çok 6 elektron alır. Doğrusu 1s² 2s² 2p⁶ 3s²’dir.
+# KİM.9.1.6
+? Elektron dizilimi 1s² 2s² 2p⁴ ile biten element hangi periyot ve gruptadır?
+= 2. periyot, 6A grubu | 2. periyot, 4A grubu | 4. periyot, 2A grubu | 6. periyot, 2A grubu
+> En büyük katman numarası 2, değerlik elektron sayısı 2 + 4 = 6’dır.
+? Kararlı oldukları için tepkimeye girme eğilimi çok düşük olan 8A grubu elementlerine ne ad verilir?
+= Soy gazlar | Halojenler | Alkali metaller | Toprak alkali metaller
+> Helyum, neon ve argon soy gazlardır.
+T Aynı gruptaki A grubu elementlerinin değerlik elektron sayıları genellikle aynıdır.
+> Bu yüzden kimyasal özellikleri de benzerdir. 8A’daki helyum bir istisnadır.
+# KİM.9.1.7
+? ₁₇Cl atomu kararlı bir iyon oluştururken ne yapar?
+= 1 elektron alır. | 1 elektron verir. | 7 elektron alır. | 7 elektron verir.
+> Klorun son katmanında 7 elektron vardır. Bir elektron alarak Cl⁻ iyonunu oluşturur.
+? ₁₃Al³⁺ iyonunun kaç elektronu vardır?
+= 10 | 3 | 13 | 16
+> Atom 13 elektronun 3’ünü verir: 13 − 3 = 10.
+? Pozitif yüklü iyonlara ne ad verilir?
+= Katyon | Anyon | Nötron | İzotop
+> Katyon elektron vererek, anyon ise elektron alarak oluşur.
+F Bir atom iyon oluştururken çekirdeğindeki proton sayısı değişir.
+> İyon oluşurken yalnızca elektron sayısı değişir. Proton sayısı elementin kimliğidir.
+# KİM.9.1.8
+? Aynı periyotta soldan sağa gidildikçe genel olarak hangisi artar?
+= Elektronegatiflik | Atom yarıçapı | Metalik özellik | Katman sayısı
+> Çekirdek yükü arttıkça bağ elektronlarını çekme gücü artar, yarıçap ise azalır.
+? Bir atomdan elektron koparmak için gereken enerjiye ne ad verilir?
+= İyonlaşma enerjisi | Elektron ilgisi | Bağ enerjisi | Kafes enerjisi
+> Gaz hâlindeki nötr bir atomdan bir elektron koparmak için gereken enerji birinci iyonlaşma enerjisidir.
+F Flor (F), periyodik tablonun elektronegatifliği en düşük elementidir.
+> Flor, elektronegatifliği en yüksek olan elementtir.
+# KİM.9.2.1
+? Metalik bağ hangisiyle açıklanır?
+= Metal iyonları ile elektron denizi arasındaki çekim | İki ametal arasında ortaklaşa kullanılan elektronlar | Katyon ile anyon arasındaki güçlü çekim kuvveti | Moleküller arasında oluşan geçici zayıf çekimler
+> Metallerin değerlik elektronları serbestçe hareket eder ve pozitif iyonları bir arada tutar.
+? Altının çok ince levhalar hâline getirilebilmesinin nedeni nedir?
+= Atom katmanlarının kopmadan kayabilmesi | Atomların arasında hiç çekim olmaması | Altının oda sıcaklığında sıvı olması | Altının moleküllerden oluşmuş olması
+> Katmanlar kayarken elektron denizi atomları bir arada tutmayı sürdürür.
+? Hangi maddede atomlar metalik bağla bir arada durur?
+= Demir çivi | Şeker | Sofra tuzu | Kuru buz
+> Demir bir metaldir. Şeker ve kuru buz kovalent, sofra tuzu ise iyonik bağlıdır.
+F Metalik bağda her elektron yalnızca tek bir atoma aittir.
+> Değerlik elektronları metalin bütününe yayılmıştır ve serbest dolaşır.
+# KİM.9.2.2
+? ₁₁Na ile ₉F arasında bağ oluşurken ne olur?
+= Na elektron verir, F elektron alır. | F elektron verir, Na elektron alır. | İkisi de birer elektron verir. | İkisi elektronları ortaklaşa kullanır.
+> Oluşan Na⁺ ve F⁻ iyonları birbirini çeker. Bu iyonik bağdır.
+? ₁₂Mg ile ₁₇Cl arasında oluşan iyonik bileşiğin formülü hangisidir?
+= MgCl₂ | MgCl | Mg₂Cl | Mg₂Cl₃
+> Mg²⁺ iyonunun yükünü iki Cl⁻ iyonu dengeler.
+? İyonik bileşiklerin erime noktalarının yüksek olmasının nedeni nedir?
+= Zıt yüklü iyonların güçlü çekimi | Moleküllerin çok hafif olması | Elektronların serbest dolaşması | İyonların birbirini hep itmesi
+> Kristaldeki güçlü elektrostatik çekimi yenmek için çok enerji gerekir.
+T İyonik bağ genellikle bir metal ile bir ametal arasında oluşur.
+> Metal elektron verir, ametal elektron alır.
+# KİM.9.2.3
+? Kovalent bağ nasıl oluşur?
+= Elektronların ortaklaşa kullanılmasıyla | Elektronların tamamen verilmesiyle | Serbest elektronların akmasıyla | Protonların alınıp verilmesiyle
+> Kovalent bağda atomlar elektron çiftlerini paylaşır.
+? O₂ molekülündeki bağ için hangisi doğrudur?
+= Apolar kovalent bağdır. | Polar kovalent bağdır. | İyonik bağdır. | Metalik bağdır.
+> Aynı iki atom elektronları eşit çeker. Bu nedenle bağ apolardır.
+? HCl molekülünde bağ elektronları klora daha yakındır. Bunun nedeni nedir?
+= Klorun elektronegatifliği büyüktür. | Klorun kütlesi hidrojenden küçüktür. | Hidrojenin elektronu hiç yoktur. | Klor elektronunu tamamen verir.
+> Elektronegatifliği büyük olan atom bağ elektronlarını kendine daha çok çeker.
+F Suyun hidrojen ve oksijen atomları arasındaki bağ iyonik bağdır.
+> Hidrojen ve oksijen ametaldir. Aralarında polar kovalent bağ vardır.
+# KİM.9.2.4
+? Su (H₂O) molekülünün Lewis yapısında oksijen atomunda kaç ortaklanmamış elektron çifti bulunur? (₁H, ₈O)
+= 2 | 0 | 1 | 4
+> Oksijenin 6 değerlik elektronunun 2’si bağlara katılır. Kalan 4 elektron 2 çift oluşturur.
+? N₂ molekülünde iki azot atomu arasında kaç bağ vardır? (₇N)
+= 3 | 1 | 2 | 5
+> Azotun 5 değerlik elektronu vardır. Sekize tamamlamak için üç elektron çifti ortaklaşılır.
+? Lewis nokta yapısında bir element sembolünün çevresindeki noktalar neyi gösterir?
+= Değerlik elektronlarını | Çekirdekteki protonları | Toplam nötron sayısını | Boş orbital sayısını
+> Yalnızca son katmandaki elektronlar nokta ile gösterilir.
+? CH₄ molekülünün Lewis yapısında kaç ortaklanmış elektron çifti vardır? (₁H, ₆C)
+= 4 | 2 | 5 | 8
+> Karbon dört hidrojenin her biriyle birer çift paylaşır.
+F CO₂ molekülünde karbon atomu ile her bir oksijen arasında tekli bağ vardır. (₆C, ₈O)
+> Karbon her oksijenle ikili bağ yapar: O=C=O.
+# KİM.9.2.5
+? Aşağıdaki moleküllerden hangisi polardır?
+= NH₃ | N₂ | CH₄ | CO₂
+> NH₃’te azot üzerindeki ortaklanmamış çift nedeniyle yük dağılımı simetrik değildir.
+? Su molekülünün polar olmasının nedeni nedir?
+= Polar bağlar ve açısal şekil | Apolar bağlar ve doğrusal şekil | Aynı tür atomlardan oluşması | Hiç ortaklanmamış çift olmaması
+> Açısal şekil nedeniyle bağların etkileri birbirini yok etmez.
+? Yağın suyla karışmaması nasıl açıklanır?
+= Yağ apolar, su polardır. | Yağ polar, su apolardır. | İkisi de apolardır. | İkisi de iyoniktir.
+> Benzer benzeri çözer: Polar maddeler polar, apolar maddeler apolar çözücülerde daha iyi çözünür.
+T CCl₄ molekülünde bağlar polar olduğu hâlde molekül apolardır.
+> Dört özdeş bağ düzgün dörtyüzlü biçimde yerleşir ve etkileri birbirini yok eder.
+# KİM.9.2.6
+? CO bileşiğinin adı hangisidir?
+= Karbon monoksit | Karbon dioksit | Kalsiyum oksit | Karbür
+> Ametal bileşiklerinde atom sayıları Yunanca ön eklerle belirtilir. “Mono” bir demektir.
+? Demir(III) oksit bileşiğinin formülü hangisidir?
+= Fe₂O₃ | FeO | Fe₃O₂ | FeO₃
+> Fe³⁺ ve O²⁻ iyonlarının yükleri 2 · 3 = 3 · 2 olacak biçimde dengelenir.
+? Kabartma tozunun içindeki NaHCO₃ bileşiğinin adı hangisidir?
+= Sodyum bikarbonat | Sodyum karbonat | Sodyum hidroksit | Sodyum nitrat
+> HCO₃⁻ iyonunun adı bikarbonattır (hidrojen karbonat).
+F N₂O₅ bileşiğinin adı azot dioksittir.
+> Adı diazot pentaoksittir: iki azot (di), beş oksijen (penta).
+# KİM.9.2.7
+? Etil alkol (C₂H₅OH) molekülleri arasındaki en güçlü etkileşim hangisidir?
+= Hidrojen bağı | London kuvvetleri | İyonik bağ | Metalik bağ
+> Oksijene bağlı hidrojen, komşu molekülün oksijeniyle hidrojen bağı kurar.
+? HCl molekülleri arasında London kuvvetlerinin yanında hangi etkileşim bulunur?
+= Dipol-dipol | Hidrojen bağı | İyon-dipol | Metalik bağ
+> HCl polardır. Hidrojen bağı için hidrojenin F, O veya N’ye bağlı olması gerekir.
+? Sofra tuzu suda çözündüğünde iyonlarla su molekülleri arasında hangi etkileşim oluşur?
+= İyon-dipol | London | Dipol-dipol | Metalik bağ
+> Su molekülünün kısmi yüklü uçları Na⁺ ve Cl⁻ iyonlarını çevreler.
+F Hidrojen bağı, bir su molekülünün içindeki H ile O atomları arasındaki bağdır.
+> Molekül içindeki bağ kovalenttir. Hidrojen bağı ayrı moleküller arasında oluşur.
+# KİM.9.2.8
+? Kurşun kalemin ucundaki grafit, kâğıda sürtülünce iz bırakır. Bunun nedeni nedir?
+= Katmanları arasındaki etkileşimin zayıf olması | Kâğıttaki oksijenle hızla tepkimeye girmesi | Sürtünmenin etkisiyle eriyip sıvılaşması | Atomları arasında hiç bağ bulunmaması
+> Grafitin katmanları birbiri üzerinden kolayca kayar ve kâğıtta kalır.
+? Elmasın çok sert olmasının nedeni nedir?
+= Atomların güçlü kovalent ağ kurması | Moleküllerin zayıf kuvvetle durması | İçinde serbest metal iyonu olması | Katmanlarının kolayca kayması
+> Her karbon atomu dört karbon atomuna güçlü kovalent bağla bağlanır.
+? Aşağıdakilerden hangisi amorf bir katıdır?
+= Cam | Elmas | Sofra tuzu | Buz
+> Amorf katılarda tanecikler düzenli bir sıralanma göstermez.
+? Kuru buz (katı CO₂) oda koşullarında neden kolayca süblimleşir?
+= Moleküller arası çekim zayıftır. | İyonlar arası çekim güçlüdür. | Atomları arasında bağ yoktur. | Yapısı elektron denizidir.
+> Moleküler katılarda moleküller zayıf kuvvetlerle bir arada durur.
+F İyonik katılar, çekiçle vurulduğunda metaller gibi levha hâline gelir.
+> Katman kayınca aynı yüklü iyonlar karşı karşıya gelir ve birbirini iter. Kristal kırılır.
+# KİM.9.2.9
+? Kapalı kaptaki suyun sıcaklığı artırılıyor. Suyun denge buhar basıncı nasıl değişir?
+= Artar. | Azalır. | Değişmez. | Sıfır olur.
+> Sıcaklık arttıkça daha çok molekül gaz hâline geçer.
+? Aynı sıcaklıkta hangi sıvının buhar basıncı en büyüktür?
+= Tanecikleri arası çekimi en zayıf olan | Tanecikleri arası çekimi en güçlü olan | Kaynama noktası en yüksek olan | Kaptaki miktarı en fazla olan
+> Çekim zayıfsa moleküller sıvıdan daha kolay ayrılır.
+? “Suya tuz eklenirse buhar basıncı düşer.” hipotezini sınamak için hangi iki kap karşılaştırılmalıdır?
+= Aynı sıcaklıkta saf su ve tuzlu su | Farklı sıcaklıkta iki saf su | Aynı sıcaklıkta iki saf su | Farklı sıcaklıkta tuzlu su ve yağ
+> Yalnızca araştırılan değişken (tuz) farklı olmalı, sıcaklık aynı tutulmalıdır.
+F Kapalı bir kapta sıvının miktarı iki katına çıkarılırsa aynı sıcaklıkta denge buhar basıncı da iki katına çıkar.
+> Denge buhar basıncı sıvının cinsine ve sıcaklığa bağlıdır, miktarına bağlı değildir.
+T Eter gibi uçucu sıvıların buhar basıncı, aynı sıcaklıktaki suyunkinden büyüktür.
+> Eter molekülleri arasındaki çekim, sudaki hidrojen bağlarından zayıftır.
+# KİM.9.2.10
+? Bir sıvı ne zaman kaynar?
+= Buhar basıncı dış basınca eşit olunca | Buhar basıncı tamamen sıfır olunca | Sıcaklığı her zaman 100 °C olunca | Kaptaki sıvının yarısı bitince
+> Dış basınç değişirse kaynama sıcaklığı da değişir.
+? Saf suya tuz eklenirse kaynamaya başlama sıcaklığı nasıl değişir?
+= Yükselir. | Düşer. | Değişmez. | Sıfıra iner.
+> Uçucu olmayan madde buhar basıncını düşürür. Suyun kaynaması için daha yüksek sıcaklık gerekir.
+? Üç sıvının kaynama noktaları 35 °C, 78 °C ve 100 °C’dir. Tanecikleri arası çekimin en zayıf olduğu sıvı hangisidir?
+= 35 °C’de kaynayan | 78 °C’de kaynayan | 100 °C’de kaynayan | Üçü de aynıdır.
+> Çekim zayıfsa sıvı daha düşük sıcaklıkta kaynar.
+F Ocağın altı daha çok açılırsa kaynayan saf suyun sıcaklığı 100 °C’nin çok üstüne çıkar. (Deniz seviyesi)
+> Kaynama sürerken sıcaklık sabit kalır. Yalnızca buharlaşma hızlanır.
+# KİM.9.2.11
+? Bir sıvının akmaya karşı gösterdiği dirence ne ad verilir?
+= Viskozite | Yüzey gerilimi | Buhar basıncı | Yoğunluk
+> Viskozitesi büyük olan sıvılar yavaş akar.
+? Aynı eğimli camdan aynı anda bırakılan damlalardan en önce hangisi aşağı iner? (Hepsi oda sıcaklığında)
+= Su | Bal | Zeytinyağı | Pekmez
+> Suyun viskozitesi ötekilerden küçüktür.
+? Motor yağının ısınınca daha kolay akması neyi gösterir?
+= Sıcaklık artınca viskozite azalır. | Sıcaklık artınca viskozite artar. | Viskozite yalnızca kütleye bağlıdır. | Viskozite sıcaklıktan etkilenmez.
+> Isınan taneciklerin hareketi artar ve aralarındaki çekimi yenmeleri kolaylaşır.
+T Tanecikleri arasındaki çekim kuvveti büyük olan sıvıların viskozitesi genellikle büyüktür.
+> Gliserindeki çok sayıda hidrojen bağı bu sıvının yavaş akmasına neden olur.
+# KİM.9.2.12
+? Su damlalarının pencere camına tutunmasını sağlayan kuvvet hangisidir?
+= Adezyon | Kohezyon | Kaldırma | Sürtünme
+> Adezyon, farklı cins tanecikler arasındaki çekimdir.
+? Yağmur damlasının dağılmadan bir arada durmasını hangi kuvvet sağlar?
+= Kohezyon | Adezyon | Kaldırma | Metalik bağ
+> Kohezyon, aynı cins tanecikler arasındaki çekimdir.
+? Mum sürülmüş yüzeyde su yayılmayıp boncuk gibi toplanıyor. Bunun nedeni nedir?
+= Kohezyon adezyondan büyüktür. | Adezyon kohezyondan büyüktür. | Su mumu hızla çözmektedir. | Mum suyu buharlaştırmaktadır.
+> Su molekülleri birbirini, mumun çektiğinden daha güçlü çeker.
+T Kâğıt havlunun suyu yukarı çekmesinde kılcallık etkilidir.
+> Su, liflere adezyonla tutunur ve ince boşluklarda yükselir.
+# KİM.9.2.13
+? Bazı böcekler suyun üstünde batmadan yürür. Bunu sağlayan özellik hangisidir?
+= Yüzey gerilimi | Viskozite | Buhar basıncı | Öz ısı
+> Yüzeydeki moleküller içeriye doğru çekilir ve yüzey gergin bir zar gibi davranır.
+? Su ısıtılırsa yüzey gerilimi nasıl değişir?
+= Azalır. | Artar. | Değişmez. | Önce artar, sonra azalır.
+> Sıcaklık arttıkça moleküller arası çekimin etkisi azalır.
+? Çamaşır yıkarken deterjan kullanmanın yüzey gerilimiyle ilgisi nedir?
+= Düşürerek suyun kumaşa girmesini kolaylaştırır. | Yükselterek suyun kumaşta kalmasını önler. | Hiç değiştirmeyip yalnızca suyu ısıtır. | Yükselterek kirin kumaşa yapışmasını sağlar.
+> Yüzey gerilimi düşen su liflerin arasına daha kolay girer.
+? Deterjanın etkisini araştıran öğrenci, bir madeni paranın üstüne damla damla su koyup sayıyor. Kontrol grubu hangisi olmalıdır?
+= Deterjansız su | Çok deterjanlı su | Az deterjanlı su | Sıcak deterjanlı su
+> Kontrol grubunda araştırılan etken bulunmaz.
+F Su damlasının küreye yakın olması, yüzey geriliminin yüzeyi olabildiğince büyütmesindendir.
+> Yüzey gerilimi yüzeyi küçültür. Aynı hacimde en küçük yüzeyi olan şekil küredir.
+# KİM.9.3.1
+T Bir nanometre, metrenin milyarda biridir.
+> 1 nm = 10⁻⁹ m’dir. Nanoparçacıkların boyutu yaklaşık 1–100 nm arasındadır.

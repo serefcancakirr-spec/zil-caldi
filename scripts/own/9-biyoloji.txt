@@ -1,0 +1,126 @@
+# BİY.9.1.1
+? DNA’nın çift sarmal yapısının 1953’te açıklanması hangi gelişmenin yolunu açmıştır?
+= Genetik testlerin | İlk mikroskobun | Pastörizasyonun | Kan dolaşımı bilgisinin
+> DNA’nın yapısı anlaşılınca genler incelenebilmiş, genetik testler ve gen teknolojileri gelişmiştir.
+? Edward Jenner’ın çiçek hastalığına karşı yaptığı çalışma hangi uygulamanın başlangıcı sayılır?
+= Aşılama | Organ nakli | Kan nakli | Röntgen çekimi
+> Jenner, sığır çiçeği geçirenlerin çiçek hastalığından korunduğunu göstermiştir.
+? Pasteur’ün sütü belirli bir sıcaklıkta kısa süre ısıtma yöntemi neyi sağlar?
+= Zararlı mikropların azalmasını | Sütteki proteinin artmasını | Sütün hemen peynire dönmesini | Sütteki yağın tamamen yok olmasını
+> Pastörizasyon, hastalık yapan mikroorganizmaları azaltır ve sütün daha uzun dayanmasını sağlar.
+F Mikroskobun geliştirilmesi biyoloji bilimini etkilememiştir.
+> Mikroskop sayesinde hücreler ve mikroorganizmalar keşfedilmiştir.
+# BİY.9.1.2
+? “Tuz, tohumların çimlenmesini yavaşlatır.” cümlesi bilimsel araştırmada neye örnektir?
+= Hipoteze | Kanuna | Gözlem aracına | Kontrol grubuna
+> Hipotez, deneyle sınanabilen geçici bir açıklamadır.
+F Bir bilimsel teori yeterince kanıtlanınca kanuna dönüşür.
+> Teori ile kanun farklı bilgi türleridir. Teori nedenini açıklar, kanun ise düzenli ilişkiyi ifade eder.
+# BİY.9.1.3
+? Bir araştırmacı, başka birinin bulgularını kaynak göstermeden kendi bulgusu gibi yayımlıyor. Bu davranışa ne ad verilir?
+= İntihal | Hipotez | Gözlem | Hakemlik
+> İntihal (aşırma), bilim etiğine aykırıdır. Yararlanılan kaynak mutlaka belirtilmelidir.
+? Hayvanlarla yapılacak bir deney için hangisi etik açıdan gereklidir?
+= Etik kurul izni almak | Hayvan sayısını gizlemek | Acıyı önemsememek | Sonucu önceden yazmak
+> Etik kurul, deneyin gerekli olup olmadığını ve hayvanların korunup korunmadığını değerlendirir.
+? Bir araştırmacı, hipotezine uymayan ölçümleri raporundan siliyor. Bu davranışın sakıncası nedir?
+= Sonuçları yanıltıcı kılar. | Deneyi daha güvenilir yapar. | Raporu daha anlaşılır yapar. | Hipotezi kanuna dönüştürür.
+> Veriler olduğu gibi paylaşılmalıdır. Uymayan sonuçlar da bilim için değerlidir.
+T Bir araştırmaya katılan gönüllü, istediği zaman araştırmadan ayrılabilir.
+> Katılım gönüllüdür. Kişi neden göstermeden vazgeçebilir.
+# BİY.9.1.4
+? Bir tırtılın önce koza örmesi, sonra kelebeğe dönüşmesi hangi ortak özellikle ilgilidir?
+= Büyüme ve gelişme | Boşaltım | Solunum | Beslenme
+> Canlılar yaşamları boyunca büyür ve gelişir. Kelebekteki bu değişime başkalaşım denir.
+? Ayçiçeğinin güneşe doğru yönelmesi canlıların hangi özelliğine örnektir?
+= Uyarıya tepki verme | Üreme | Boşaltım | Hücreli yapı
+> Bitkiler ışık gibi çevresel uyarılara tepki verir.
+T Bitkiler de hayvanlar gibi solunum yapar.
+> Bitkiler besinini kendi üretir ama enerji elde etmek için onlar da solunum yapar.
+# BİY.9.1.5
+? Diş ve kemiklerin sertliğini sağlayan mineral hangisidir?
+= Kalsiyum | İyot | Demir | Çinko
+> Kalsiyum, fosforla birlikte kemik ve dişlerin yapısına katılır.
+F Su, canlılarda yalnızca vücut sıcaklığını düzenlemek için kullanılır.
+> Su aynı zamanda iyi bir çözücüdür, maddeleri taşır ve tepkimelere katılır.
+# BİY.9.1.6
+T DNA ve RNA’nın yapı birimleri nükleotitlerdir.
+> Her nükleotitte bir baz, beş karbonlu bir şeker ve fosfat bulunur.
+# BİY.9.1.7
+? Bir besinde protein olup olmadığını anlamak için hangi ayıraç kullanılır?
+= Biüret | İyot | Sudan III | Turnusol
+> Biüret ayıracı protein varlığında mor renk verir.
+? Üzüm suyuna Benedict çözeltisi eklenip ısıtılıyor ve kiremit kırmızısı renk oluşuyor. Üzüm suyunda ne vardır?
+= Glikoz | Nişasta | Selüloz | Yağ
+> Benedict çözeltisi, glikoz gibi indirgen şekerlerle ısıtılınca renk değiştirir.
+F İyot çözeltisi damlatılan zeytinyağı koyu mavi olur.
+> İyot nişastayla mavi-mor renk verir. Zeytinyağında nişasta bulunmaz.
+# BİY.9.1.8
+? Enzimlerin görevi nedir?
+= Tepkimeyi hızlandırmak | Tepkimeyi durdurmak | Hücreye enerji depolamak | Vücudu mikroptan korumak
+> Enzimler tepkimenin aktivasyon enerjisini düşürür ve tepkimeden değişmeden çıkar.
+? Taze ananas konan jöle katılaşmıyor, haşlanmış ananas konan jöle katılaşıyor. Bunun nedeni nedir?
+= Isı ananastaki enzimi bozmuştur. | Isı ananası daha ekşi yapmıştır. | Haşlanan ananas su kaybetmiştir. | Haşlanan ananas şeker üretmiştir.
+> Taze ananastaki enzim jöledeki proteini parçalar. Yüksek sıcaklık bu enzimin yapısını bozar.
+T Soğukta yavaşlayan enzimler, sıcaklık uygun olunca yeniden çalışır.
+> Düşük sıcaklık enzimlerin yapısını bozmaz. Yapıyı kalıcı olarak bozan yüksek sıcaklıktır.
+# BİY.9.2.1
+? Ribozomda hangi molekül üretilir?
+= Protein | Yağ | Glikoz | Nişasta
+> Ribozom, amino asitleri birleştirerek protein sentezler.
+? Bitki hücresinde fotosentez hangi organelde gerçekleşir?
+= Kloroplast | Mitokondri | Lizozom | Golgi cisimciği
+> Kloroplasttaki klorofil ışık enerjisini soğurur.
+F Hayvan hücrelerinde hücre çeperi bulunur.
+> Hücre çeperi bitki, mantar ve bakteri hücrelerinde vardır. Hayvan hücresini yalnızca hücre zarı sarar.
+# BİY.9.2.2
+? Oksijenin akciğerden kana, çok yoğun ortamdan az yoğun ortama geçmesine ne ad verilir?
+= Difüzyon | Aktif taşıma | Endositoz | Ekzositoz
+> Difüzyonda maddeler çok yoğun ortamdan az yoğun ortama enerji harcanmadan geçer.
+? Bir salgı hücresi, ürettiği hormonu keseciklerle hücre dışına veriyor. Bu olay hangisidir?
+= Ekzositoz | Endositoz | Osmoz | Difüzyon
+> Ekzositozda kesecik hücre zarıyla birleşir ve içindekini dışarı bırakır.
+F Aktif taşımada hücre ATP harcamaz.
+> Aktif taşıma, maddeyi az yoğun ortamdan çok yoğun ortama geçirir ve ATP gerektirir.
+# BİY.9.2.3
+? Kuru üzüm saf suda bekletilince şişiyor. Bunun nedeni nedir?
+= Suyun osmozla içeri girmesi | Şekerin aktif taşınması | Suyun osmozla dışarı çıkması | Üzümün yeni hücre yapması
+> Üzümün içi suya göre daha yoğundur. Su, yarı geçirgen zardan içeri geçer.
+? Bir hayvan hücresi, kendisiyle aynı yoğunluktaki çözeltiye konuyor. Hücrenin hacmi nasıl değişir?
+= Aynı kalır. | Giderek artar. | Giderek azalır. | Önce artar, sonra patlar.
+> İzotonik çözeltide giren ve çıkan su miktarı eşittir.
+F Osmozda su molekülleri zardan yalnızca tek yönde geçer.
+> Su iki yönde de geçer. Net geçiş, çözünen maddenin çok olduğu tarafa doğrudur.
+# BİY.9.2.4
+? Ev kedisinin bilimsel adı Felis catus, yaban kedisininki Felis silvestris’tir. Bu adlara göre hangisi söylenebilir?
+= Cinsleri aynı, türleri farklıdır. | Türleri aynı, cinsleri farklıdır. | Aynı türün iki bireyidirler. | Farklı âlemlerde yer alırlar.
+> İlk sözcük cinsi gösterir. İki sözcük birlikte türün adını oluşturur.
+? Aynı familyada olan iki canlı hangi basamakta da kesinlikle birliktedir?
+= Takım | Cins | Tür | Alt tür
+> Takım, familyadan daha geniş bir basamaktır. Aynı familyadakiler aynı takımda da bulunur.
+? Doğada çiftleşip verimli yavrular oluşturabilen canlılar hangi basamakta yer alır?
+= Aynı türde | Yalnızca aynı takımda | Yalnızca aynı şubede | Farklı âlemlerde
+> Tür, sınıflandırmanın temel birimidir.
+F Mantarlar hareket etmedikleri için bitkiler âleminde yer alır.
+> Mantarlar ayrı bir âlemdir. Klorofilleri yoktur ve besinlerini hazır alırlar.
+# BİY.9.2.5
+? Yoğurt yapımında görev alan canlılar hangi üst âlemdedir?
+= Bakteriler | Arkeler | Ökaryotlar | Virüsler
+> Yoğurdu, sütteki şekeri laktik aside dönüştüren bakteriler oluşturur.
+? Kaplıca suyunda 90 °C’de yaşayabilen, çekirdeksiz tek hücreliler büyük olasılıkla hangi üst âlemdedir?
+= Arkeler | Mantarlar | Ökaryotlar | Bitkiler
+> Arkelerin bir bölümü çok sıcak, çok tuzlu ya da çok asitli ortamlara uyum sağlamıştır.
+? Bitki, hayvan ve mantarların ortak üst âlemi hangisidir?
+= Ökaryotlar | Bakteriler | Arkeler | Prokaryotlar
+> Bu canlıların hücrelerinde zarla çevrili çekirdek vardır.
+T Bakteriler ve arkeler prokaryot hücre yapısındadır.
+> İkisinde de zarla çevrili çekirdek ve zarlı organeller bulunmaz.
+# BİY.9.2.6
+? Bir gölde balıkların, kurbağaların, sazların ve su kuşlarının birlikte yaşaması hangi çeşitliliği gösterir?
+= Tür çeşitliliğini | Genetik çeşitliliği | İklim çeşitliliğini | Kayaç çeşitliliğini
+> Bir alandaki farklı türlerin sayısı tür çeşitliliğini oluşturur.
+? Yalnızca belirli bir bölgede doğal olarak yetişen türlere ne ad verilir?
+= Endemik tür | İstilacı tür | Evcil tür | Göçmen tür
+> Türkiye üç binden fazla endemik bitki türüne ev sahipliği yapar.
+F Bir bölgeye dışarıdan getirilen istilacı türler biyoçeşitliliği her zaman artırır.
+> İstilacı türler yerli türlerin besinini ve yaşam alanını azaltarak onlara zarar verebilir.

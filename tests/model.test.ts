@@ -94,11 +94,19 @@ test('own questions for grades 5, 6, 7, 10 and 11: 3 multiple choice + 1 true/fa
   const words = (x: { prompt: string; options: string[]; type?: string }) =>
     new Set(`${x.prompt} ${x.type === 'tf' ? '' : x.options.join(' ')}`.toLocaleLowerCase('tr').match(/[\p{L}\p{N}]+/gu) ?? []);
   let total = 0;
-  for (const id of [...PER_OUTCOME, ...Object.keys(PER_THEME)]) {
+  // Grade 9: fills up the site's questions to 6 or more per outcome (Edebiyat 25 per theme).
+  const FILLED = ['matematik', 'fizik', 'kimya', 'biyoloji', 'edebiyat', 'tarih', 'cografya', 'din'].map((x) => `9-${x}`);
+  for (const id of [...PER_OUTCOME, ...Object.keys(PER_THEME), ...FILLED]) {
     const pool = pools.find((p) => p.id === id)!.pool;
     const own = parseOwn(readFileSync(new URL(`../scripts/own/${id}.txt`, import.meta.url), 'utf8'), (code) => pool.questions.find((q) => q.outcome === code)?.theme);
     total += own.length;
-    if (!PER_THEME[id]) {
+    if (FILLED.includes(id)) {
+      if (id === '9-edebiyat') for (const t of pool.themes) assert.ok(pool.questions.filter((q) => q.theme === t).length >= 25, t);
+      else for (const code of Object.keys(pool.outcomes)) assert.ok(pool.questions.filter((q) => q.outcome === code).length >= 6, code);
+      const mc = pool.questions.filter((q) => q.type !== 'tf');
+      const longest = mc.filter((q) => q.options.slice(1).every((o) => o.length < q.options[0].length)).length / mc.length;
+      assert.ok(longest <= 0.3, `${id}: the right answer is the longest in ${longest}`);
+    } else if (!PER_THEME[id]) {
       const codes = Object.keys(pool.outcomes);
       assert.deepEqual([...new Set(own.map((q) => q.outcome))], codes, id);
       for (const code of codes) {
@@ -127,7 +135,7 @@ test('own questions for grades 5, 6, 7, 10 and 11: 3 multiple choice + 1 true/fa
       }
     }
   }
-  assert.equal(total, 3128);
+  assert.equal(total, 3544);
   // Every official grade 5, 6 and 7 outcome is covered, and no explanation points at an option by its place (options are mixed).
   for (const [grade, count] of [['5', 87], ['6', 96], ['7', 99]] as const) {
     const official = JSON.parse(readFileSync(new URL(`../scripts/own/outcomes-${grade}.json`, import.meta.url), 'utf8')) as Record<string, [string, string]>;

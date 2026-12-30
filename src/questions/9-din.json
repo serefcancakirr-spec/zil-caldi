@@ -144,7 +144,7 @@
    "outcome": "DKAB.9.3.4",
    "prompt": "Zariyat suresinin 56. ayetinde “Ben cinleri ve insanları ancak bana kulluk etsinler diye yarattım.”, Hicr suresinin 99. ayetinde ise “Sana ölüm gelinceye kadar Rabbine ibadet et.” buyrulur. Bu iki ayetten birlikte çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
    "options": [
-    "Kulluk, insanın yaratılış amacıyla ilgilidir ve hayat boyu süren bir görevdir.",
+    "Kulluk, insanın hayat boyu süren görevidir.",
     "İbadet, yalnızca yaşlılık döneminde yapılması gereken bir görevdir.",
     "İbadet görevi, belli bir yaşa gelindiğinde tamamen sona erer.",
     "Kulluk görevi insanlar için değil, yalnızca cinler için geçerlidir."
@@ -192,7 +192,7 @@
    "outcome": "DKAB.9.4.4",
    "prompt": "İsra suresinin 23-24. ayetlerinde anne babaya iyilik yapılması, onlardan biri ya da ikisi yaşlanınca onlara “öf” bile denmemesi, onlara güzel söz söylenmesi ve merhamet kanatlarının indirilmesi istenir. Bu ayetlerin temel mesajı aşağıdakilerden hangisidir?",
    "options": [
-    "Anne babaya, özellikle yaşlandıklarında, saygı ve şefkatle davranmak gerekir.",
+    "Anne babaya saygı ve şefkatle davranmak gerekir.",
     "Anne babayla ilgilenmek yalnızca zengin çocukların görevidir.",
     "Anne babaya karşı söylenen kırıcı sözler önemsizdir.",
     "Yaşlanan anne babaların bakımı yalnızca devletin görevidir."
@@ -228,7 +228,7 @@
    "outcome": "DKAB.9.5.3",
    "prompt": "Kültürümüzde Hz. Muhammed’in (sav) sevgisini anlatmak için yazılan şiirlere “naat”, onun dış görünüşünü ve güzel ahlakını anlatan eserlere “hilye” denir. Ehlibeyt sevgisi de Muharrem ayında aşure pişirip komşularla paylaşmak gibi geleneklerle yaşatılır. Bu örnekler neyi gösterir?",
    "options": [
-    "Hz. Muhammed (sav) ve Ehlibeyt sevgisinin kültürümüze derinden yansıdığını",
+    "Bu sevginin kültürümüze derinden yansıdığını",
     "Bu sevginin yalnızca belli bir şehirde ve dönemde yaşandığını",
     "Kültürümüzde dinî konulu sanat eserlerinin hiç yer almadığını",
     "Ehlibeyt sevgisinin gündelik hayata hiç yansımadığını"
@@ -253,7 +253,7 @@
    "prompt": "İslam’a göre insanı diğer varlıklardan ayıran en önemli özellik hangisidir?",
    "options": [
     "Akıl ve irade sahibi olması",
-    "Beslenmesi",
+    "Beslenip gücünü koruması",
     "Büyüyüp gelişmesi",
     "Nefes alması"
    ],
@@ -300,7 +300,7 @@
    "outcome": "DKAB.9.1.3",
    "prompt": "Sınavı için düzenli ders çalışıp ardından başarı için Allah’a dua eden bir öğrencinin davranışı için hangisi doğrudur?",
    "options": [
-    "Hem fiilî duayı (çalışmak) hem sözlü duayı yerine getirmiştir.",
+    "Hem fiilî hem sözlü dua etmiştir.",
     "Yalnızca sözlü dua etmiştir.",
     "Dua etmesine gerek yoktur; çalışmak yeterlidir.",
     "Çalışmasına gerek yoktur; dua yeterlidir."
@@ -325,7 +325,7 @@
    "prompt": "Bir öğrenci, suyun 100 °C’de kaynadığını deneyle öğreniyor; namazın nasıl kılınacağını ise Kur’an ve sünnetten öğreniyor.\nÖğrencinin kullandığı bilgi kaynakları sırasıyla hangileridir?",
    "options": [
     "Duyular ve akıl – vahiy",
-    "Vahiy – sezgi",
+    "Vahiy – sezgi ve rüya",
     "Sezgi – duyular",
     "Vahiy – vahiy"
    ],
@@ -336,7 +336,7 @@
    "outcome": "DKAB.9.1.4",
    "prompt": "Kur’an’da insanların farklı dil ve renklerde yaratılması, “bilenler için” bir ayet (delil) olarak anlatılır.\nBu anlatımdan çıkarılabilecek en doğru sonuç hangisidir?",
    "options": [
-    "Farklılıklar bir zenginliktir ve üzerinde düşünülmesi gereken bir işarettir.",
+    "Farklılıklar üzerinde düşünülecek bir işarettir.",
     "Bazı diller ve renkler diğerlerinden üstündür.",
     "İnsanlar yalnızca kendi dilini konuşanlarla iletişim kurmalıdır.",
     "Farklılıklar insanlar arasında düşmanlık sebebidir."
@@ -348,7 +348,7 @@
    "outcome": "DKAB.9.1.3",
    "prompt": "İbadet ve duanın Allah ile insan arasındaki ilişkiye katkısı için aşağıdakilerden hangisi söylenebilir?",
    "options": [
-    "İnsanın Allah’a yakınlık duymasını ve manevi olarak güçlenmesini sağlar.",
+    "Allah’a yakınlık duymasını sağlar.",
     "Yalnızca belirli günlerde yapıldığında anlam taşır.",
     "İnsanı sorumluluklarından kurtarır.",
     "Allah’ın insana ihtiyaç duymasından kaynaklanır."
@@ -373,7 +373,7 @@
    "prompt": "İmanın tanımında yer alan “tasdik” kavramı neyi ifade eder?",
    "options": [
     "İman esaslarını kalben doğrulamayı",
-    "İnancını dille söylemeyi",
+    "İman esaslarını yalnızca dille söylemeyi",
     "İbadetleri yerine getirmeyi",
     "Başkalarına yardım etmeyi"
    ],
@@ -385,7 +385,7 @@
    "prompt": "Allah’a güvenen ve ahirete inanan bir insanın zorluklar karşısındaki tutumu genellikle nasıldır?",
    "options": [
     "Umudunu kaybetmez ve sabırla çaba gösterir.",
-    "Hemen pes eder.",
+    "Zorluk karşısında çabucak umudunu yitirir.",
     "Başkalarını suçlar.",
     "Hiçbir çaba göstermez."
    ],
@@ -396,7 +396,7 @@
    "outcome": "DKAB.9.2.1",
    "prompt": "İslam’a göre iman ile amel (davranış) arasındaki ilişki için hangisi doğrudur?",
    "options": [
-    "İman, güzel davranışlarla (amel) desteklenmeli ve hayata yansımalıdır.",
+    "İman, güzel davranışlarla desteklenmelidir.",
     "İman ile davranışlar arasında hiçbir ilişki yoktur.",
     "Yalnızca davranışlar önemlidir; inanca gerek yoktur.",
     "İman yalnızca dille söylemekten ibarettir."
@@ -420,7 +420,7 @@
    "outcome": "DKAB.9.2.4",
    "prompt": "Kur’an’a göre gerçek iyilik yalnızca yüzü doğuya ya da batıya çevirmek değildir; Allah’a inanmak, yakınlara, yetimlere ve yoksullara yardım etmek, sözünü tutmak ve sabretmektir.\nBu anlatım iyiliğin hangi yönünü vurgular?",
    "options": [
-    "İyiliğin inanç, ibadet, ahlak ve sosyal sorumluluğu birlikte kapsadığını",
+    "İnanç, ibadet ve ahlakı birlikte kapsadığını",
     "İyiliğin yalnızca bir yöne dönmekten ibaret olduğunu",
     "İyiliğin yalnızca maddi yardım olduğunu",
     "İyiliğin yalnızca kişinin kendisini ilgilendirdiğini"
@@ -432,9 +432,9 @@
    "outcome": "DKAB.9.2.3",
    "prompt": "Ahirete inanan bir kişinin, kimse görmese bile bulduğu cüzdanı sahibine geri vermesi imanın hangi katkısını gösterir?",
    "options": [
-    "Kişinin davranışlarında sorumluluk ve dürüstlük duygusunu güçlendirmesini",
+    "Sorumluluk ve dürüstlük duygusunu güçlendirmesini",
     "Kişinin yalnızca başkaları görünce dürüst olmasını",
-    "Kişinin ödül beklemeden hiçbir şey yapmamasını",
+    "Yalnızca ödül alacağı zaman iyilik yapmasını sağlamasını",
     "İmanın davranışları etkilememesini"
    ],
    "explanation": "Ahirete inanan kişi her davranışından hesaba çekileceğini bilir; bu inanç onu kimse görmese bile dürüst ve sorumlu davranmaya yöneltir."
@@ -444,7 +444,7 @@
    "outcome": "DKAB.9.2.1",
    "prompt": "Bir kişi iman esaslarını dille söylüyor ama kalben kabul etmiyor.\nİslam’a göre bu durum için hangisi söylenebilir?",
    "options": [
-    "İmanın temeli olan kalben tasdik gerçekleşmemiştir.",
+    "Kalben tasdik gerçekleşmemiştir.",
     "Dille söylemek imanın tamamı için yeterlidir.",
     "Kalben kabul etmek imanda önemsizdir.",
     "Kişi yalnızca ibadet ederse iman tamamlanır."
@@ -456,7 +456,7 @@
    "outcome": "DKAB.9.2.4",
    "prompt": "Bir öğrenci “İyi insan olmak için yalnızca namaz kılmak yeterlidir.” diyor.\nKur’an’daki iyilik anlayışına göre bu düşünce için hangisi doğrudur?",
    "options": [
-    "Eksiktir; iyilik ibadetin yanında ahlaki davranışları ve insanlara yardımı da kapsar.",
+    "Eksiktir; iyilik ahlakı ve yardımı da kapsar.",
     "Tamamen doğrudur; iyilik yalnızca ibadettir.",
     "Eksiktir; iyilik yalnızca maddi yardımdan ibarettir.",
     "Doğrudur; ahlakın dinle ilgisi yoktur."
@@ -468,7 +468,7 @@
    "outcome": "DKAB.9.2.3",
    "prompt": "Bir toplumda insanların çoğu kul hakkına dikkat ediyor, verdiği sözü tutuyor ve ihtiyaç sahiplerine yardım ediyor.\nBu durum imanın hangi yönünü gösterir?",
    "options": [
-    "İmanın topluma güven, huzur ve dayanışma olarak yansıdığını",
+    "Topluma güven ve dayanışma kazandırdığını",
     "İmanın yalnızca bireyi ilgilendirdiğini",
     "İmanın toplumsal hayatta hiçbir etkisi olmadığını",
     "Toplumların dinden bağımsız geliştiğini"
@@ -492,8 +492,8 @@
    "outcome": "DKAB.9.3.1",
    "prompt": "İbadetin temel ilkelerinden biri olan “ihlas” ne demektir?",
    "options": [
-    "İbadeti yalnızca Allah rızası için samimiyetle yapmak",
-    "İbadeti başkaları görsün diye yapmak",
+    "İbadeti yalnızca Allah rızası için yapmak",
+    "İbadeti başkaları görüp övsün diye yapmak",
     "İbadeti her zaman toplu yapmak",
     "İbadeti yüksek sesle yapmak"
    ],
@@ -516,7 +516,7 @@
    "outcome": "DKAB.9.3.3",
    "prompt": "Ramazan ayında oruç tutan bir kişi açlığı bizzat yaşayarak yoksulların durumunu daha iyi anlıyor.\nBu durum orucun hangi etkisini gösterir?",
    "options": [
-    "Empati ve yardımlaşma duygusunu güçlendirmesini",
+    "Empati ve yardımlaşmayı güçlendirmesini",
     "Yalnızca beden sağlığına yararlı olmasını",
     "İnsanları birbirinden uzaklaştırmasını",
     "Toplumsal hayatı etkilememesini"
@@ -540,8 +540,8 @@
    "outcome": "DKAB.9.3.3",
    "prompt": "Günde beş vakit namaz kılan bir kişinin zamanını daha iyi planlaması namazın hangi etkisine örnektir?",
    "options": [
-    "Düzenli ve disiplinli bir hayat alışkanlığı kazandırmasına",
-    "İnsanı tembelleştirmesine",
+    "Düzenli yaşama alışkanlığı kazandırmasına",
+    "İnsanı tembelleştirip işten uzaklaştırmasına",
     "Toplumsal ilişkileri azaltmasına",
     "Zamanın önemsiz olduğunu göstermesine"
    ],
@@ -552,7 +552,7 @@
    "outcome": "DKAB.9.3.4",
    "prompt": "Kur’an’da “Namaz, insanı hayâsızlıktan ve kötülükten alıkoyar.” anlamındaki ayet ibadet ile ilgili hangi mesajı verir?",
    "options": [
-    "İbadetin insanın davranışlarını güzelleştirmesi gerektiğini",
+    "İbadetin davranışları güzelleştirdiğini",
     "İbadetin yalnızca bir alışkanlık olduğunu",
     "Namaz kılanın hiç hata yapmayacağını",
     "İbadetin davranışlarla ilgisi olmadığını"
@@ -564,8 +564,8 @@
    "outcome": "DKAB.9.3.2",
    "prompt": "Bir kişi hem zekâtını veriyor hem de Ramazan sonunda fitresini ödüyor. Ayrıca bayramda kurban kesip etini paylaşıyor.\nBu ibadetlerin ortak yönü hangisidir?",
    "options": [
-    "Mal ile yapılan ve toplumsal dayanışmayı güçlendiren ibadetler olmaları",
-    "Yalnızca bedenle yapılmaları",
+    "Mal ile yapılıp dayanışmayı güçlendirmeleri",
+    "Yalnızca bedenle ve tek başına yapılmaları",
     "Günde beş kez yapılmaları",
     "Yalnızca camide yapılmaları"
    ],
@@ -588,7 +588,7 @@
    "outcome": "DKAB.9.3.4",
    "prompt": "Kur’an’da “Allah size kolaylık diler, zorluk dilemez.” anlamındaki ifade oruçla ilgili ayette geçmektedir.\nBu ifadeden ibadetler hakkında hangi sonuç çıkarılabilir?",
    "options": [
-    "İbadetler insanın gücüne göre düzenlenmiştir; özel durumlarda kolaylıklar tanınmıştır.",
+    "İnsanın gücüne göre kolaylıklar tanınmıştır.",
     "İbadetler insanın gücünü aşacak biçimde yapılmalıdır.",
     "Oruç hiç kimse için zorunlu değildir.",
     "İbadetlerde hiçbir kural yoktur."
@@ -636,7 +636,7 @@
    "outcome": "DKAB.9.4.4",
    "prompt": "Kur’an’da harcamalarda “ne cimri ne de savurgan olmak” öğütlenir.\nBu ilkeye en uygun davranış hangisidir?",
    "options": [
-    "Harçlığını ihtiyaçlarına göre planlayıp bir kısmını biriktirmek",
+    "Harçlığını planlayıp bir kısmını biriktirmek",
     "Harçlığının tamamını ilk gün harcamak",
     "İhtiyacı olduğu hâlde hiç harcama yapmamak",
     "Gereksiz ürünler alıp atmak"
@@ -649,7 +649,7 @@
    "prompt": "Bir öğrenci arkadaşının kalemini izinsiz alıp kullanıyor ve geri vermiyor.\nBu davranış hangi ahlaki ilkeye aykırıdır?",
    "options": [
     "Kul hakkına saygı",
-    "Sabır",
+    "Sabır ve kararlılık",
     "Tevazu",
     "Cömertlik"
    ],
@@ -660,10 +660,10 @@
    "outcome": "DKAB.9.4.1",
    "prompt": "Ahlakın eğitimle kazanılabileceğini gösteren en uygun örnek hangisidir?",
    "options": [
-    "Ailesinden ve öğretmenlerinden dürüstlüğü öğrenen bir çocuğun bunu davranışa dönüştürmesi",
+    "Çocuğun dürüstlüğü ailesinden öğrenmesi",
     "İnsanın boyunun uzaması",
     "İnsanın acıkması",
-    "Göz renginin değişmemesi"
+    "Çocuğun göz renginin annesine benzemesi"
    ],
    "explanation": "Ahlaki davranışlar örnek alma ve eğitimle kazanılır ve alışkanlığa dönüşür. Boy uzaması, acıkma ve göz rengi ahlakla ilgili değildir."
   },
@@ -684,7 +684,7 @@
    "outcome": "DKAB.9.4.4",
    "prompt": "Kur’an’da insanlara karşı “büyüklük taslayarak yüz çevirmemek” ve “yeryüzünde böbürlenerek yürümemek” öğütlenir.\nBu öğütlerle desteklenen ahlaki ilke hangisidir?",
    "options": [
-    "Tevazu (alçak gönüllülük)",
+    "Tevazu",
     "Cömertlik",
     "Sabır",
     "Adalet"
@@ -696,7 +696,7 @@
    "outcome": "DKAB.9.4.3",
    "prompt": "Bir kişi kimseye zarar vermediğini düşünerek yolda gördüğü bir hayvana eziyet ediyor.\nİslam ahlakına göre bu davranış için hangisi doğrudur?",
    "options": [
-    "Yanlıştır; merhamet ve sorumluluk yalnızca insanlara değil bütün canlılara karşıdır.",
+    "Yanlıştır; merhamet bütün canlılara gösterilir.",
     "Doğrudur; ahlak yalnızca insanlarla ilgilidir.",
     "Doğrudur; hayvanların hakkı yoktur.",
     "Kimse görmediyse ahlaki bir sorun yoktur."
@@ -708,10 +708,10 @@
    "outcome": "DKAB.9.4.2",
    "prompt": "Dürüstlük, merhamet, adalet ve sorumluluk gibi değerleri hayatında birlikte uygulayan bir insan için ne söylenebilir?",
    "options": [
-    "Bu değerler bir arada güzel ahlaklı, dengeli bir kişilik oluşturur.",
+    "Güzel ahlaklı, dengeli bir kişiliği vardır.",
     "Bu değerlerin yalnızca biri yeterlidir.",
     "Bu değerler birbirleriyle çatışır.",
-    "Bu değerlerin topluma bir etkisi yoktur."
+    "Bu değerlerin topluma hiçbir etkisi yoktur."
    ],
    "explanation": "Ahlaki değerler birbirini tamamlar. Bir arada uygulandıklarında hem kişiyi hem toplumu olumlu etkileyen dengeli bir kişilik ortaya çıkar."
   },
@@ -720,7 +720,7 @@
    "outcome": "DKAB.9.5.1",
    "prompt": "Hz. Muhammed’in (sav) pazara gitmesi, ticaret yapması, evlenip çocuk sahibi olması onun hangi yönünü gösterir?",
    "options": [
-    "Beşerî (insani) yönünü",
+    "Beşerî yönünü",
     "Peygamberlik yönünü",
     "Melek olduğunu",
     "Doğaüstü güçlerini"
@@ -732,10 +732,10 @@
    "outcome": "DKAB.9.5.2",
    "prompt": "Hz. Muhammed (sav) peygamberlikten önce de dürüstlüğüyle tanındığı için Mekkeliler ona hangi lakabı vermiştir?",
    "options": [
-    "Muhammedü’l-Emin (güvenilir Muhammed)",
+    "Muhammedü’l-Emin",
     "Halil",
     "Kelim",
-    "Seyfullah"
+    "Seyfullah (Allah’ın kılıcı)"
    ],
    "explanation": "Mekkeliler, dürüstlüğü ve güvenilirliği nedeniyle Hz. Muhammed’e “el-Emin” (güvenilir) lakabını vermiş ve emanetlerini ona bırakmıştır."
   },
@@ -780,7 +780,7 @@
    "outcome": "DKAB.9.5.2",
    "prompt": "Hz. Muhammed’in (sav) Taif’te kendisini taşlayanlar için beddua etmeyip hidayet dilemesi onun hangi özelliğini gösterir?",
    "options": [
-    "Merhamet ve affediciliğini",
+    "Merhametini",
     "Öfkesini",
     "Cimriliğini",
     "Kibrini"
@@ -792,8 +792,8 @@
    "outcome": "DKAB.9.5.3",
    "prompt": "Kültürümüzde Hz. Muhammed (sav) sevgisinin yansımalarından biri hangisidir?",
    "options": [
-    "Mevlid geleneği ve naat şiirleri",
-    "Yılbaşı kutlamaları",
+    "Mevlit ve naat okunması",
+    "Yılbaşı gecesi kutlamaları",
     "Olimpiyat oyunları",
     "Bilimsel kongreler"
    ],
@@ -804,7 +804,7 @@
    "outcome": "DKAB.9.5.4",
    "prompt": "Kur’an’da Hz. Muhammed’in (sav) “alemlere rahmet” olarak gönderildiği bildirilir.\nBu ifadeden çıkarılabilecek en doğru sonuç hangisidir?",
    "options": [
-    "Peygamberin mesajı yalnızca bir topluma değil bütün insanlığa yöneliktir.",
+    "Mesajı bütün insanlığa yöneliktir.",
     "Peygamber yalnızca Mekkelilere gönderilmiştir.",
     "Peygamberin mesajı yalnızca kendi dönemi içindir.",
     "Peygamber yalnızca Müslümanlara merhamet etmiştir."
@@ -828,12 +828,648 @@
    "outcome": "DKAB.9.5.1",
    "prompt": "Peygamberlerin insanlar arasından seçilmesinin en önemli nedeni hangisidir?",
    "options": [
-    "İnsanların onları örnek alabilmesi ve anlayabilmesi",
+    "İnsanların onları örnek alabilmesi",
     "Peygamberlerin melek olması",
     "Peygamberlerin insanlardan daha güçlü olması",
     "İnsanların peygamberleri hiç görmemesi"
    ],
    "explanation": "Peygamberler insan oldukları için insanlar onları anlayabilir ve davranışlarını örnek alabilir. Melekler insan gibi yaşamadığı için örnek olamaz."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.1",
+   "prompt": "Kur’an’da insanın yeryüzünde “halife” kılındığı bildirilir. Bu ifade insana en çok neyi yükler?",
+   "options": [
+    "Yeryüzünü koruma sorumluluğunu",
+    "Doğayı sınırsızca tüketme hakkını",
+    "Hiç hata yapmama özelliğini",
+    "Geleceği kesin olarak bilme gücünü"
+   ],
+   "explanation": "Halife, yeryüzünü imar etmekle ve emaneti korumakla görevli olan demektir."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.1",
+   "prompt": "Kur’an’da insanın hem iyiliğe hem kötülüğe yönelebilecek biçimde yaratıldığı anlatılır. Bu durum en çok hangi kavramla ilgilidir?",
+   "options": [
+    "İrade",
+    "Kıyamet",
+    "Melek",
+    "Vahiy"
+   ],
+   "explanation": "İnsan iradesiyle seçim yapar ve seçiminden sorumlu olur."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.1",
+   "type": "tf",
+   "prompt": "İslam’a göre insan, yaptığı seçimlerden sorumludur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İnsan akıl ve irade sahibidir. Bu yüzden davranışlarından sorumludur."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.2",
+   "prompt": "İslam düşüncesinde bilgi edinme yolları hangileridir?",
+   "options": [
+    "Selim akıl, salim duyular, doğru haber",
+    "Rüya, tahmin ve şans",
+    "Söylenti, gelenek ve alışkanlık",
+    "Fal, burç ve kehanet"
+   ],
+   "explanation": "Doğru haber (haber-i sadık) vahyi ve güvenilir yollarla gelen haberleri kapsar."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.2",
+   "prompt": "Çayın sıcak olduğunu dokunarak anlayan biri hangi bilgi yolunu kullanmıştır?",
+   "options": [
+    "Duyuları",
+    "Vahyi",
+    "Kıyası",
+    "Mütevatir haberi"
+   ],
+   "explanation": "Görme, işitme, dokunma, tatma ve koklama duyularıyla dış dünya hakkında bilgi ediniriz."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.2",
+   "type": "tf",
+   "prompt": "İslam, insandan aklını kullanmadan inanmasını ister.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kur’an’da “Hiç düşünmez misiniz?”, “Akletmez misiniz?” gibi sorularla insan düşünmeye çağrılır."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.3",
+   "prompt": "Fatiha suresindeki “Yalnız sana ibadet eder ve yalnız senden yardım dileriz.” ifadesi hangisini vurgular?",
+   "options": [
+    "Kulun aracısız Allah’a yönelmesini",
+    "Yardımın yalnızca insanlardan geldiğini",
+    "İbadetin belirli kişilere ait olduğunu",
+    "Duanın yalnızca camide yapılacağını"
+   ],
+   "explanation": "Kul, ibadet ve dua ile doğrudan Allah’a yönelir."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.3",
+   "type": "tf",
+   "prompt": "Dua, yalnızca sıkıntılı zamanlarda değil sevinçli zamanlarda da yapılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dua her zaman yapılabilir. Şükür için yapılan dualar da vardır."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.4",
+   "prompt": "Rum suresinin 21. ayetinde eşler arasına hangi duyguların konulduğu bildirilir?",
+   "options": [
+    "Sevgi ve merhamet",
+    "Korku ve kuşku",
+    "Rekabet ve gurur",
+    "Öfke ve kıskançlık"
+   ],
+   "explanation": "Ayette eşlerin birbirinde huzur bulması Allah’ın varlığının delillerinden sayılır."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.4",
+   "prompt": "Rum suresinin 24. ayetinde yağmurla ölü toprağın canlanması anlatılır. Bu örnek hangi inancı destekler?",
+   "options": [
+    "Öldükten sonra dirilmeyi",
+    "Meleklerin görülebildiğini",
+    "Dünyanın hiç bitmeyeceğini",
+    "Yağmurun rastgele yağdığını"
+   ],
+   "explanation": "Kurumuş toprağın yeniden yeşermesi, dirilişi anlamak için bir örnek olarak verilir."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.4",
+   "prompt": "Bir ayeti daha iyi anlamak isteyen öğrenci hangi kaynağa başvurmalıdır?",
+   "options": [
+    "Tefsire",
+    "Romana",
+    "Sözlü söylentiye",
+    "Reklam metnine"
+   ],
+   "explanation": "Tefsir, ayetlerin anlamını ve iniş ortamını açıklayan eserlerdir. Meal ise ayetin başka dildeki anlamıdır."
+  },
+  {
+   "theme": "Allah-İnsan İlişkisi",
+   "outcome": "DKAB.9.1.4",
+   "type": "tf",
+   "prompt": "Rum suresinin 17-27. ayetlerinde evrendeki düzenden hiç söz edilmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Gece ve gündüz, gökler ve yer, yağmur ile diller ve renkler Allah’ın delilleri olarak anlatılır."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.1",
+   "prompt": "Görerek ve düşünerek, delile dayanarak inanmaya ne ad verilir?",
+   "options": [
+    "Tahkiki iman",
+    "Taklidi iman",
+    "Nifak",
+    "İnkâr"
+   ],
+   "explanation": "Taklidi iman, araştırmadan çevreden görerek inanmaktır."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.1",
+   "type": "tf",
+   "prompt": "İslam’a göre iman, zorlamayla değil gönülden kabulle gerçekleşir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İman kalbin tasdikidir. Bakara suresinin 256. ayetinde “Dinde zorlama yoktur.” buyrulur."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.2",
+   "prompt": "Vahiy getirmekle görevli melek hangisidir?",
+   "options": [
+    "Cebrail",
+    "Mikail",
+    "İsrafil",
+    "Azrail"
+   ],
+   "explanation": "Mikail doğa olaylarıyla, İsrafil sura üflemekle, Azrail ise can almakla görevlidir."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.2",
+   "prompt": "Hz. Davud’a verilen ilahi kitap hangisidir?",
+   "options": [
+    "Zebur",
+    "Tevrat",
+    "İncil",
+    "Kur’an-ı Kerim"
+   ],
+   "explanation": "Tevrat Hz. Musa’ya, İncil Hz. İsa’ya, Kur’an-ı Kerim Hz. Muhammed’e (sav) verilmiştir."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.2",
+   "type": "tf",
+   "prompt": "İslam’da yalnızca Hz. Muhammed’in (sav) peygamberliğine inanmak yeterlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Müslümanlar, aralarında ayrım yapmadan bütün peygamberlere inanır."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.3",
+   "prompt": "Allah’ın her şeyi gördüğüne inanan bir esnafın davranışı en çok hangisidir?",
+   "options": [
+    "Tartıda hile yapmaması",
+    "Müşteriye kusuru gizlemesi",
+    "Fiyatı gerçeğinden farklı söylemesi",
+    "Aldığı borcu inkâr etmesi"
+   ],
+   "explanation": "İman, kişinin görülmediği yerde de dürüst olmasını sağlar."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.3",
+   "type": "tf",
+   "prompt": "İman yalnızca bireyi ilgilendirir, toplumsal hayata bir katkısı yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İmanın kazandırdığı dürüstlük, yardımlaşma ve güven toplumu da güçlendirir."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.4",
+   "type": "tf",
+   "prompt": "Bakara suresinin 177. ayetine göre iyilik, yalnız ibadetle ilgilidir; insanlara yardım etmeyi içermez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayet; iman ve ibadetin yanında yakınlara, yetimlere, yoksullara yardımı, sözünde durmayı ve sabrı da sayar."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.4",
+   "prompt": "Bakara suresinin 177. ayetinde “iyilik” hangi kavramla anlatılır?",
+   "options": [
+    "Birr",
+    "Riya",
+    "Gıybet",
+    "İsraf"
+   ],
+   "explanation": "Birr; iman, ibadet ve güzel ahlakı kapsayan geniş anlamlı iyiliktir."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.4",
+   "prompt": "Bakara 177’de malın “sevilmesine rağmen” verilmesi övülür. Bu ifade hangi değeri öne çıkarır?",
+   "options": [
+    "Fedakârlık",
+    "Gösteriş",
+    "Tutumluluk",
+    "Rekabet"
+   ],
+   "explanation": "Kişinin değer verdiği şeyi paylaşması fedakârlıktır."
+  },
+  {
+   "theme": "İslam’da İnanç Esasları",
+   "outcome": "DKAB.9.2.4",
+   "prompt": "Bakara 177’ye göre hangi kişi ayetteki iyilik anlayışına daha uygundur?",
+   "options": [
+    "Sözünde duran ve zorlukta sabreden",
+    "İbadet edip yetimi görmezden gelen",
+    "Yardımını herkese duyurarak övünen",
+    "İyi günde söz verip sonra unutan"
+   ],
+   "explanation": "Ayette sözünde durmak ile sıkıntı ve hastalıkta sabretmek iyilik olarak sayılır."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.1",
+   "prompt": "Hasta olan birinin namazını oturarak kılabilmesi ibadetin hangi ilkesini gösterir?",
+   "options": [
+    "Kolaylığı",
+    "Gösterişi",
+    "Zorlaştırmayı",
+    "Ayrıcalığı"
+   ],
+   "explanation": "İslam’da kimseye gücünün üstünde bir sorumluluk yüklenmez."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.1",
+   "type": "tf",
+   "prompt": "İbadetlerin nasıl yapılacağı Kur’an ve sünnete göre belirlenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İbadetlerin biçimini kişiler kendi isteğine göre değiştiremez."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.2",
+   "prompt": "Hac ibadeti hangi gruba girer?",
+   "options": [
+    "Hem beden hem malla yapılanlara",
+    "Yalnızca bedenle yapılanlara",
+    "Yalnızca malla yapılanlara",
+    "Ramazan’a özgü olanlara"
+   ],
+   "explanation": "Hac yolculuk masrafı gerektirir ve bedenle yapılan görevleri içerir."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.2",
+   "type": "tf",
+   "prompt": "Zekât, bedenle yapılan bir ibadettir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Zekât malla yapılır. Dinen zengin sayılan Müslümanlar yılda bir kez verir."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.3",
+   "prompt": "Bayram namazında farklı meslek ve gelirden insanların aynı safta durması neyi güçlendirir?",
+   "options": [
+    "Eşitlik ve birlik duygusunu",
+    "Zenginlik yarışını",
+    "Yalnızlık duygusunu",
+    "Meslekler arası rekabeti"
+   ],
+   "explanation": "Aynı safta omuz omuza durmak toplumsal kaynaşmayı destekler."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.3",
+   "prompt": "Zekât vermenin kişiye kazandırdığı en önemli özellik hangisidir?",
+   "options": [
+    "Cimrilikten arınmak",
+    "Daha çok övülmek",
+    "Çalışmayı bırakmak",
+    "Başkalarını küçümsemek"
+   ],
+   "explanation": "Zekât, paylaşmayı öğretir ve mal hırsını azaltır."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.3",
+   "type": "tf",
+   "prompt": "İbadetlerin, insanın günlük davranışlarını güzelleştiren bir yönü vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İbadetler sabır, düzen ve yardımseverlik gibi özellikleri geliştirir."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.4",
+   "prompt": "Bakara suresinin 21. ayeti “Ey insanlar! … Rabb’inize kulluk edin.” diye başlar. Bu çağrı kimleredir?",
+   "options": [
+    "Bütün insanlara",
+    "Yalnızca Araplara",
+    "Yalnızca hacılara",
+    "Yalnızca yöneticilere"
+   ],
+   "explanation": "“Ey insanlar!” sözü, mesajın evrensel olduğunu gösterir."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.4",
+   "prompt": "Hicr suresinin 99. ayetine göre ibadet ne zamana kadar sürdürülmelidir?",
+   "options": [
+    "Yaşam sona erene kadar",
+    "Yalnızca Ramazan boyunca",
+    "Kırk yaşına kadar",
+    "İstenen şey elde edilene kadar"
+   ],
+   "explanation": "Kulluk, belirli bir döneme değil bütün hayata yayılır."
+  },
+  {
+   "theme": "İslam’da İbadetler",
+   "outcome": "DKAB.9.3.4",
+   "type": "tf",
+   "prompt": "Zariyat suresinin 56. ayetine göre insan, amaçsız olarak yaratılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette cinlerin ve insanların Allah’a kulluk etmeleri için yaratıldığı bildirilir."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.1",
+   "prompt": "“Müminlerin iman bakımından en olgunu, ahlakı en güzel olanıdır.” hadisi hangi ilişkiyi vurgular?",
+   "options": [
+    "İman ile ahlak",
+    "Bilgi ile zenginlik",
+    "Sağlık ile spor",
+    "Meslek ile gelir"
+   ],
+   "explanation": "İslam’da iman, güzel davranışlarla kendini gösterir."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.1",
+   "prompt": "İslam ahlakının temel kaynakları hangileridir?",
+   "options": [
+    "Kur’an ve sünnet",
+    "Moda ve reklam",
+    "Efsane ve masal",
+    "Kazanç ve ün"
+   ],
+   "explanation": "Ahlaki ilkeler Kur’an’a ve Hz. Muhammed’in (sav) örnek yaşamına dayanır."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.1",
+   "type": "tf",
+   "prompt": "İslam’a göre bir insanın kötü bir huyunu değiştirmesi olanaksızdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İnsan; bilgi, irade ve alıştırmayla kötü huylarını bırakıp güzel huylar kazanabilir."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.2",
+   "prompt": "Kişinin doğru ile yanlışı ayırt etmesini sağlayan, yanlış yapınca rahatsız eden iç sese ne ad verilir?",
+   "options": [
+    "Vicdan",
+    "Gurur",
+    "Heves",
+    "Alışkanlık"
+   ],
+   "explanation": "Vicdan, kişinin davranışlarını içten değerlendirmesini sağlar."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.2",
+   "type": "tf",
+   "prompt": "Bir davranışın ahlaki değeri değerlendirilirken kişinin niyeti de önemlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Ameller niyetlere göredir.” hadisi niyetin önemini gösterir."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.3",
+   "prompt": "Sosyal medyada bir arkadaşı hakkında doğru olmayan bir haber yaymak hangi olumsuz davranıştır?",
+   "options": [
+    "İftira",
+    "Tevazu",
+    "Emanet",
+    "İsraf"
+   ],
+   "explanation": "İftira, bir kişiye yapmadığı bir şeyi yapmış gibi göstermektir."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.3",
+   "type": "tf",
+   "prompt": "Başkasının mesajlarını izinsiz okumak, özel hayata saygıya aykırıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kur’an’da (Hucurat suresi, 12. ayet) insanların gizli hâllerinin araştırılması yasaklanır."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.4",
+   "prompt": "İsra suresinin 23-29. ayetlerine göre yaşlanan anne babaya nasıl davranılmalıdır?",
+   "options": [
+    "Güzel söz ve alçak gönüllülükle",
+    "Kısa ve sert uyarılarla",
+    "İşlerine hiç karışmadan uzakta",
+    "Yalnızca para göndererek"
+   ],
+   "explanation": "Ayetlerde onlara “öf” bile denmemesi, merhametle davranılması istenir."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.4",
+   "prompt": "İsra suresinin 26-27. ayetlerinde malını boş yere harcayanlar için hangi benzetme yapılır?",
+   "options": [
+    "Şeytanların kardeşleri",
+    "Gece yolcuları",
+    "Kuru yapraklar",
+    "Sağır kayalar"
+   ],
+   "explanation": "Bu ifade israfın ne kadar kötü bir davranış olduğunu vurgular."
+  },
+  {
+   "theme": "İslam’da Ahlak İlkeleri",
+   "outcome": "DKAB.9.4.4",
+   "type": "tf",
+   "prompt": "İsra suresinin 26. ayetinde yalnızca anne babaya yardım edilmesi istenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette akrabaya, yoksula ve yolda kalmışa da haklarının verilmesi istenir."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.1",
+   "prompt": "Hz. Muhammed’in (sav) vahyi insanlara eksiksiz ulaştırması hangi peygamberlik özelliğidir?",
+   "options": [
+    "Tebliğ",
+    "Fetanet",
+    "İsmet",
+    "Sıdk"
+   ],
+   "explanation": "Fetanet akıllı olmak, ismet günahtan korunmak, sıdk ise doğru olmaktır."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.1",
+   "type": "tf",
+   "prompt": "Hz. Muhammed (sav) insanüstü bir varlık olduğu için acıkmaz ve üzülmezdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "O da bir insandı: acıkır, yorulur, sevinir ve üzülürdü."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.2",
+   "prompt": "Hz. Muhammed’in (sav) savaş ve barış kararlarında arkadaşlarına danışması hangi ilkeye örnektir?",
+   "options": [
+    "İstişareye",
+    "İsrafa",
+    "İnzivaya",
+    "Taklide"
+   ],
+   "explanation": "İstişare, bir konuda karar vermeden önce başkalarının görüşünü almaktır."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.2",
+   "type": "tf",
+   "prompt": "Hz. Muhammed’in (sav) çocuklarla şakalaşması, onun sevgi dolu ve nazik oluşuna örnektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çocuklara selam verir, onlarla ilgilenir ve hâllerini sorardı."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.3",
+   "prompt": "Süleyman Çelebi’nin Hz. Muhammed’in (sav) doğumunu anlatan “Vesiletü’n-Necat” adlı eseri halk arasında hangi adla bilinir?",
+   "options": [
+    "Mevlit",
+    "Mesnevi",
+    "Safahat",
+    "Divan"
+   ],
+   "explanation": "Mevlit, 15. yüzyılın başında yazılmıştır ve özel günlerde okunur."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.3",
+   "prompt": "Hz. Muhammed’in (sav) torunları Hz. Hasan ve Hz. Hüseyin’in anne ve babası kimdir?",
+   "options": [
+    "Hz. Fatıma ve Hz. Ali",
+    "Hz. Hatice ve Hz. Ömer",
+    "Hz. Ayşe ve Hz. Osman",
+    "Hz. Zeynep ve Hz. Ebu Bekir"
+   ],
+   "explanation": "Hz. Fatıma, Hz. Ali, Hz. Hasan ve Hz. Hüseyin Ehlibeyt’tendir."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.3",
+   "type": "tf",
+   "prompt": "Kültürümüzde çocuklara Hasan, Hüseyin, Ali ve Fatma adlarının verilmesinin Ehlibeyt sevgisiyle ilgisi yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu adların yaygın olması Ehlibeyt’e duyulan sevginin bir yansımasıdır."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.4",
+   "prompt": "Ahzab suresinin 46. ayetinde Hz. Muhammed (sav) neye benzetilir?",
+   "options": [
+    "Aydınlatan bir kandile",
+    "Yüksek bir dağa",
+    "Derin bir denize",
+    "Açan bir çiçeğe"
+   ],
+   "explanation": "Kandil benzetmesi, onun insanlara doğru yolu gösterdiğini anlatır."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.4",
+   "prompt": "Nahl suresinin 43. ayetindeki “Bilmiyorsanız bilenlere sorun.” ifadesi neyi öğütler?",
+   "options": [
+    "Bilgiyi uzmanından öğrenmeyi",
+    "Bilmediği konuda tahmin yapmayı",
+    "Soru sormaktan çekinmeyi",
+    "Yalnızca kendine güvenmeyi"
+   ],
+   "explanation": "Bilgiye güvenilir kaynaktan ulaşmak önemlidir."
+  },
+  {
+   "theme": "Kur’an’a Göre Hz. Muhammed",
+   "outcome": "DKAB.9.5.4",
+   "type": "tf",
+   "prompt": "Nahl suresinin 44. ayetine göre Hz. Muhammed’in (sav) Kur’an’ı insanlara açıklama görevi yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayette Kur’an’ın, insanlara açıklaması için ona indirildiği bildirilir."
   }
  ]
 }

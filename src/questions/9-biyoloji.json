@@ -39,8 +39,8 @@
    "outcome": "BİY.9.1.1",
    "prompt": "Robert Hooke 1665’te mantar (şişe mantarı) dokusunu mikroskopla inceleyip küçük odacıklar gördü ve bunlara “hücre” adını verdi. Bu çalışma hangi gelişmenin temelini oluşturmuştur?",
    "options": [
-    "Canlıların hücrelerden oluştuğu fikrinin",
-    "DNA’nın yapısının çözülmesinin",
+    "Canlıların hücreli yapıda olduğu fikrinin",
+    "DNA’nın çift sarmal yapısının çözülmesinin",
     "Penisilinin keşfedilmesinin",
     "Kan dolaşımının keşfedilmesinin"
    ],
@@ -100,7 +100,7 @@
    "prompt": "Küstüm otu (mimoza) bitkisinin yapraklarına dokunulduğunda yapraklar birkaç saniye içinde kapanır. Bu gözlem canlıların hangi ortak özelliğine örnektir?",
    "options": [
     "Uyarılara tepki",
-    "Boşaltım",
+    "Zararlı atıkları boşaltma",
     "Üreme",
     "Beslenme"
    ],
@@ -112,7 +112,7 @@
    "prompt": "Uzun süre terleyerek antrenman yapan sporculara yalnızca su değil, mineral içeren içecekler de önerilir. Bunun nedeni nedir?",
    "options": [
     "Terle kaybedilen mineraller vücudun dengesi için gereklidir.",
-    "Mineraller vücuda enerji vererek yorgunluğu giderir.",
+    "Mineraller vücuda enerji vererek yorgunluğu tamamen giderir.",
     "Mineraller sindirilerek vücutta glikoza dönüşür.",
     "Su tek başına vücut tarafından emilemez."
    ],
@@ -159,7 +159,7 @@
    "outcome": "BİY.9.1.6",
    "prompt": "A, D, E ve K vitaminleri yağda çözünen vitaminlerdir. Bu özellikleri nedeniyle hangisi söylenebilir?",
    "options": [
-    "Vücutta depolanabilir; aşırı alınmaları zararlı olabilir.",
+    "Vücutta depolanır; aşırısı zararlı olabilir.",
     "Vücutta hiç depolanamaz; fazlası hemen atılır.",
     "Yalnızca bol suyla birlikte alındıklarında emilir.",
     "Vücuda enerji vermek için parçalanırlar."
@@ -231,7 +231,7 @@
    "outcome": "BİY.9.2.2",
    "prompt": "Akyuvarlar, vücuda giren bakterileri hücre zarlarıyla sararak hücrelerinin içine alır ve yok eder. Bu madde geçişi hangisidir?",
    "options": [
-    "Endositoz (fagositoz)",
+    "Endositoz",
     "Ekzositoz",
     "Basit difüzyon",
     "Ozmoz"
@@ -279,7 +279,7 @@
    "outcome": "BİY.9.2.6",
    "prompt": "Türkiye, yüzölçümüne göre çok sayıda bitki ve hayvan türüne ev sahipliği yapar. Bunun nedenlerinden biri hangisidir?",
    "options": [
-    "Farklı iklim tiplerinin ve yer şekillerinin bir arada bulunması",
+    "Farklı iklim ve yer şekillerinin bulunması",
     "Ülkenin her yerinde aynı iklimin görülmesi",
     "Yüzölçümünün tamamının ormanlarla kaplı olması",
     "Ülkede hiç dağlık alan bulunmaması"
@@ -327,10 +327,10 @@
    "outcome": "BİY.9.1.6",
    "prompt": "Ekmek, makarna ve patateste en çok bulunan organik molekül hangisidir?",
    "options": [
-    "Karbohidrat (nişasta)",
+    "Karbohidrat",
     "Protein",
-    "Yağ",
-    "Vitamin"
+    "Yağ (lipit)",
+    "C vitamini"
    ],
    "explanation": "Bu besinler bitkisel nişasta bakımından zengindir; nişasta bir karbohidrattır ve vücudun temel enerji kaynağıdır."
   },
@@ -363,10 +363,10 @@
    "outcome": "BİY.9.1.8",
    "prompt": "Bir enzim 37 °C’de en hızlı çalışıyor; 70 °C’ye ısıtıldıktan sonra soğutulsa bile artık çalışmıyor.\nBunun nedeni hangisidir?",
    "options": [
-    "Yüksek sıcaklıkta enzimin yapısı kalıcı olarak bozulmuştur.",
+    "Enzimin yapısı kalıcı olarak bozulmuştur.",
     "Enzim soğukta çalışmaz.",
     "Enzim tepkimede harcanıp bitmiştir.",
-    "Enzimin yapısı yağdan oluşur ve erimiştir."
+    "Enzimin yapısı yağdan oluştuğu için erimiştir."
    ],
    "explanation": "Enzimler protein yapılıdır. Yüksek sıcaklık protein yapısını kalıcı olarak bozar (denatürasyon). Düşük sıcaklıkta ise enzim yalnızca yavaşlar, sıcaklık uygun olunca yeniden çalışır."
   },
@@ -375,7 +375,7 @@
    "outcome": "BİY.9.1.3",
    "prompt": "Bir araştırmacı, ilaç deneyine katılan kişilere deneyin risklerini anlatmadan onların izni olmadan ilaç veriyor.\nBu davranış hangi bilim etiği ilkesine aykırıdır?",
    "options": [
-    "Katılımcıların bilgilendirilmiş onayının alınması",
+    "Katılımcıların onayının alınması",
     "Sonuçların tekrarlanabilir olması",
     "Deneyin kontrol grubu içermesi",
     "Verilerin grafikle gösterilmesi"
@@ -387,8 +387,8 @@
    "outcome": "BİY.9.1.5",
    "prompt": "Sıcak bir günde uzun süre koşan bir sporcu çok terliyor ve yalnızca saf su içiyor. Bir süre sonra kas krampları yaşıyor.\nBu durumun en olası açıklaması hangisidir?",
    "options": [
-    "Terle kaybedilen sodyum ve potasyum gibi mineraller yerine konmamıştır.",
-    "Sporcu fazla protein almıştır.",
+    "Kaybettiği mineraller yerine konmamıştır.",
+    "Sporcu gereğinden çok fazla protein almıştır.",
     "Saf su vücutta enerjiye dönüşmüştür.",
     "Kaslarda nişasta birikmiştir."
    ],
@@ -411,7 +411,7 @@
    "outcome": "BİY.9.1.2",
    "prompt": "Bir deneyde iki grup bitkiden birine gübre verilmiş, diğerine verilmemiştir. Gübre verilen grup daha çok büyümüştür.\nBu deneyin güvenilir olması için en çok neye dikkat edilmelidir?",
    "options": [
-    "Gübre dışındaki bütün koşulların iki grupta aynı tutulmasına",
+    "Öteki koşulların iki grupta aynı olmasına",
     "Gübre verilen grubun daha güneşli yere konmasına",
     "Her grupta yalnızca bir bitki kullanılmasına",
     "Sonuçların tahmin edilerek yazılmasına"
@@ -471,7 +471,7 @@
    "outcome": "BİY.9.2.3",
    "prompt": "Taze bir havuç dilimi çok tuzlu suya konuyor. Birkaç saat sonra dilim yumuşayıp küçülüyor.\nBunun nedeni hangisidir?",
    "options": [
-    "Havuç hücrelerinden tuzlu suya osmozla su çıkmıştır.",
+    "Hücrelerden dışarıya osmozla su çıkmıştır.",
     "Tuz hücrelere girip hücreleri büyütmüştür.",
     "Hücreler tuzlu suyu emmiştir.",
     "Hücre duvarı erimiştir."
@@ -519,12 +519,516 @@
    "outcome": "BİY.9.2.2",
    "prompt": "Bir hücre, büyük bir bakteriyi zarıyla sararak içine alıyor ve kesecik içinde parçalıyor.\nBu olayla ilgili hangisi doğrudur?",
    "options": [
-    "Endositozdur (fagositoz); ATP harcanır ve lizozomlar sindirimde görev alır.",
+    "Endositozdur; ATP harcanır.",
     "Osmozdur; enerji harcanmaz.",
     "Ekzositozdur; madde hücre dışına atılır.",
     "Basit difüzyondur; bakteri zardan kendiliğinden geçer."
    ],
    "explanation": "Büyük taneciklerin zarla sarılıp hücre içine alınması endositozdur (katı tanecikler için fagositoz); enerji gerektirir. İçeri alınan kesecik lizozomla birleşip sindirilir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.1",
+   "prompt": "DNA’nın çift sarmal yapısının 1953’te açıklanması hangi gelişmenin yolunu açmıştır?",
+   "options": [
+    "Genetik testlerin",
+    "İlk mikroskobun",
+    "Pastörizasyonun",
+    "Kan dolaşımı bilgisinin"
+   ],
+   "explanation": "DNA’nın yapısı anlaşılınca genler incelenebilmiş, genetik testler ve gen teknolojileri gelişmiştir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.1",
+   "prompt": "Edward Jenner’ın çiçek hastalığına karşı yaptığı çalışma hangi uygulamanın başlangıcı sayılır?",
+   "options": [
+    "Aşılama",
+    "Organ nakli",
+    "Kan nakli",
+    "Röntgen çekimi"
+   ],
+   "explanation": "Jenner, sığır çiçeği geçirenlerin çiçek hastalığından korunduğunu göstermiştir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.1",
+   "prompt": "Pasteur’ün sütü belirli bir sıcaklıkta kısa süre ısıtma yöntemi neyi sağlar?",
+   "options": [
+    "Zararlı mikropların azalmasını",
+    "Sütteki proteinin artmasını",
+    "Sütün hemen peynire dönmesini",
+    "Sütteki yağın tamamen yok olmasını"
+   ],
+   "explanation": "Pastörizasyon, hastalık yapan mikroorganizmaları azaltır ve sütün daha uzun dayanmasını sağlar."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.1",
+   "type": "tf",
+   "prompt": "Mikroskobun geliştirilmesi biyoloji bilimini etkilememiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mikroskop sayesinde hücreler ve mikroorganizmalar keşfedilmiştir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.2",
+   "prompt": "“Tuz, tohumların çimlenmesini yavaşlatır.” cümlesi bilimsel araştırmada neye örnektir?",
+   "options": [
+    "Hipoteze",
+    "Kanuna",
+    "Gözlem aracına",
+    "Kontrol grubuna"
+   ],
+   "explanation": "Hipotez, deneyle sınanabilen geçici bir açıklamadır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.2",
+   "type": "tf",
+   "prompt": "Bir bilimsel teori yeterince kanıtlanınca kanuna dönüşür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Teori ile kanun farklı bilgi türleridir. Teori nedenini açıklar, kanun ise düzenli ilişkiyi ifade eder."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.3",
+   "prompt": "Bir araştırmacı, başka birinin bulgularını kaynak göstermeden kendi bulgusu gibi yayımlıyor. Bu davranışa ne ad verilir?",
+   "options": [
+    "İntihal",
+    "Hipotez",
+    "Gözlem",
+    "Hakemlik"
+   ],
+   "explanation": "İntihal (aşırma), bilim etiğine aykırıdır. Yararlanılan kaynak mutlaka belirtilmelidir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.3",
+   "prompt": "Hayvanlarla yapılacak bir deney için hangisi etik açıdan gereklidir?",
+   "options": [
+    "Etik kurul izni almak",
+    "Hayvan sayısını gizlemek",
+    "Acıyı önemsememek",
+    "Sonucu önceden yazmak"
+   ],
+   "explanation": "Etik kurul, deneyin gerekli olup olmadığını ve hayvanların korunup korunmadığını değerlendirir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.3",
+   "prompt": "Bir araştırmacı, hipotezine uymayan ölçümleri raporundan siliyor. Bu davranışın sakıncası nedir?",
+   "options": [
+    "Sonuçları yanıltıcı kılar.",
+    "Deneyi daha güvenilir yapar.",
+    "Raporu daha anlaşılır yapar.",
+    "Hipotezi kanuna dönüştürür."
+   ],
+   "explanation": "Veriler olduğu gibi paylaşılmalıdır. Uymayan sonuçlar da bilim için değerlidir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.3",
+   "type": "tf",
+   "prompt": "Bir araştırmaya katılan gönüllü, istediği zaman araştırmadan ayrılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Katılım gönüllüdür. Kişi neden göstermeden vazgeçebilir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.4",
+   "prompt": "Bir tırtılın önce koza örmesi, sonra kelebeğe dönüşmesi hangi ortak özellikle ilgilidir?",
+   "options": [
+    "Büyüme ve gelişme",
+    "Boşaltım",
+    "Solunum",
+    "Beslenme"
+   ],
+   "explanation": "Canlılar yaşamları boyunca büyür ve gelişir. Kelebekteki bu değişime başkalaşım denir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.4",
+   "prompt": "Ayçiçeğinin güneşe doğru yönelmesi canlıların hangi özelliğine örnektir?",
+   "options": [
+    "Uyarıya tepki verme",
+    "Üreme",
+    "Boşaltım",
+    "Hücreli yapı"
+   ],
+   "explanation": "Bitkiler ışık gibi çevresel uyarılara tepki verir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.4",
+   "type": "tf",
+   "prompt": "Bitkiler de hayvanlar gibi solunum yapar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bitkiler besinini kendi üretir ama enerji elde etmek için onlar da solunum yapar."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.5",
+   "prompt": "Diş ve kemiklerin sertliğini sağlayan mineral hangisidir?",
+   "options": [
+    "Kalsiyum",
+    "İyot",
+    "Demir",
+    "Çinko"
+   ],
+   "explanation": "Kalsiyum, fosforla birlikte kemik ve dişlerin yapısına katılır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.5",
+   "type": "tf",
+   "prompt": "Su, canlılarda yalnızca vücut sıcaklığını düzenlemek için kullanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Su aynı zamanda iyi bir çözücüdür, maddeleri taşır ve tepkimelere katılır."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "type": "tf",
+   "prompt": "DNA ve RNA’nın yapı birimleri nükleotitlerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Her nükleotitte bir baz, beş karbonlu bir şeker ve fosfat bulunur."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.7",
+   "prompt": "Bir besinde protein olup olmadığını anlamak için hangi ayıraç kullanılır?",
+   "options": [
+    "Biüret",
+    "İyot",
+    "Sudan III",
+    "Turnusol"
+   ],
+   "explanation": "Biüret ayıracı protein varlığında mor renk verir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.7",
+   "prompt": "Üzüm suyuna Benedict çözeltisi eklenip ısıtılıyor ve kiremit kırmızısı renk oluşuyor. Üzüm suyunda ne vardır?",
+   "options": [
+    "Glikoz",
+    "Nişasta",
+    "Selüloz",
+    "Yağ"
+   ],
+   "explanation": "Benedict çözeltisi, glikoz gibi indirgen şekerlerle ısıtılınca renk değiştirir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.7",
+   "type": "tf",
+   "prompt": "İyot çözeltisi damlatılan zeytinyağı koyu mavi olur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İyot nişastayla mavi-mor renk verir. Zeytinyağında nişasta bulunmaz."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "Enzimlerin görevi nedir?",
+   "options": [
+    "Tepkimeyi hızlandırmak",
+    "Tepkimeyi durdurmak",
+    "Hücreye enerji depolamak",
+    "Vücudu mikroptan korumak"
+   ],
+   "explanation": "Enzimler tepkimenin aktivasyon enerjisini düşürür ve tepkimeden değişmeden çıkar."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "Taze ananas konan jöle katılaşmıyor, haşlanmış ananas konan jöle katılaşıyor. Bunun nedeni nedir?",
+   "options": [
+    "Isı ananastaki enzimi bozmuştur.",
+    "Isı ananası daha ekşi yapmıştır.",
+    "Haşlanan ananas su kaybetmiştir.",
+    "Haşlanan ananas şeker üretmiştir."
+   ],
+   "explanation": "Taze ananastaki enzim jöledeki proteini parçalar. Yüksek sıcaklık bu enzimin yapısını bozar."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "type": "tf",
+   "prompt": "Soğukta yavaşlayan enzimler, sıcaklık uygun olunca yeniden çalışır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Düşük sıcaklık enzimlerin yapısını bozmaz. Yapıyı kalıcı olarak bozan yüksek sıcaklıktır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Ribozomda hangi molekül üretilir?",
+   "options": [
+    "Protein",
+    "Yağ",
+    "Glikoz",
+    "Nişasta"
+   ],
+   "explanation": "Ribozom, amino asitleri birleştirerek protein sentezler."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Bitki hücresinde fotosentez hangi organelde gerçekleşir?",
+   "options": [
+    "Kloroplast",
+    "Mitokondri",
+    "Lizozom",
+    "Golgi cisimciği"
+   ],
+   "explanation": "Kloroplasttaki klorofil ışık enerjisini soğurur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "type": "tf",
+   "prompt": "Hayvan hücrelerinde hücre çeperi bulunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hücre çeperi bitki, mantar ve bakteri hücrelerinde vardır. Hayvan hücresini yalnızca hücre zarı sarar."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "prompt": "Oksijenin akciğerden kana, çok yoğun ortamdan az yoğun ortama geçmesine ne ad verilir?",
+   "options": [
+    "Difüzyon",
+    "Aktif taşıma",
+    "Endositoz",
+    "Ekzositoz"
+   ],
+   "explanation": "Difüzyonda maddeler çok yoğun ortamdan az yoğun ortama enerji harcanmadan geçer."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "prompt": "Bir salgı hücresi, ürettiği hormonu keseciklerle hücre dışına veriyor. Bu olay hangisidir?",
+   "options": [
+    "Ekzositoz",
+    "Endositoz",
+    "Osmoz",
+    "Difüzyon"
+   ],
+   "explanation": "Ekzositozda kesecik hücre zarıyla birleşir ve içindekini dışarı bırakır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "type": "tf",
+   "prompt": "Aktif taşımada hücre ATP harcamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Aktif taşıma, maddeyi az yoğun ortamdan çok yoğun ortama geçirir ve ATP gerektirir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Kuru üzüm saf suda bekletilince şişiyor. Bunun nedeni nedir?",
+   "options": [
+    "Suyun osmozla içeri girmesi",
+    "Şekerin aktif taşınması",
+    "Suyun osmozla dışarı çıkması",
+    "Üzümün yeni hücre yapması"
+   ],
+   "explanation": "Üzümün içi suya göre daha yoğundur. Su, yarı geçirgen zardan içeri geçer."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Bir hayvan hücresi, kendisiyle aynı yoğunluktaki çözeltiye konuyor. Hücrenin hacmi nasıl değişir?",
+   "options": [
+    "Aynı kalır.",
+    "Giderek artar.",
+    "Giderek azalır.",
+    "Önce artar, sonra patlar."
+   ],
+   "explanation": "İzotonik çözeltide giren ve çıkan su miktarı eşittir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "type": "tf",
+   "prompt": "Osmozda su molekülleri zardan yalnızca tek yönde geçer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Su iki yönde de geçer. Net geçiş, çözünen maddenin çok olduğu tarafa doğrudur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "prompt": "Ev kedisinin bilimsel adı Felis catus, yaban kedisininki Felis silvestris’tir. Bu adlara göre hangisi söylenebilir?",
+   "options": [
+    "Cinsleri aynı, türleri farklıdır.",
+    "Türleri aynı, cinsleri farklıdır.",
+    "Aynı türün iki bireyidirler.",
+    "Farklı âlemlerde yer alırlar."
+   ],
+   "explanation": "İlk sözcük cinsi gösterir. İki sözcük birlikte türün adını oluşturur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "prompt": "Aynı familyada olan iki canlı hangi basamakta da kesinlikle birliktedir?",
+   "options": [
+    "Takım",
+    "Cins",
+    "Tür",
+    "Alt tür"
+   ],
+   "explanation": "Takım, familyadan daha geniş bir basamaktır. Aynı familyadakiler aynı takımda da bulunur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "prompt": "Doğada çiftleşip verimli yavrular oluşturabilen canlılar hangi basamakta yer alır?",
+   "options": [
+    "Aynı türde",
+    "Yalnızca aynı takımda",
+    "Yalnızca aynı şubede",
+    "Farklı âlemlerde"
+   ],
+   "explanation": "Tür, sınıflandırmanın temel birimidir."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "type": "tf",
+   "prompt": "Mantarlar hareket etmedikleri için bitkiler âleminde yer alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mantarlar ayrı bir âlemdir. Klorofilleri yoktur ve besinlerini hazır alırlar."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "prompt": "Yoğurt yapımında görev alan canlılar hangi üst âlemdedir?",
+   "options": [
+    "Bakteriler",
+    "Arkeler",
+    "Ökaryotlar",
+    "Virüsler"
+   ],
+   "explanation": "Yoğurdu, sütteki şekeri laktik aside dönüştüren bakteriler oluşturur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "prompt": "Kaplıca suyunda 90 °C’de yaşayabilen, çekirdeksiz tek hücreliler büyük olasılıkla hangi üst âlemdedir?",
+   "options": [
+    "Arkeler",
+    "Mantarlar",
+    "Ökaryotlar",
+    "Bitkiler"
+   ],
+   "explanation": "Arkelerin bir bölümü çok sıcak, çok tuzlu ya da çok asitli ortamlara uyum sağlamıştır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "prompt": "Bitki, hayvan ve mantarların ortak üst âlemi hangisidir?",
+   "options": [
+    "Ökaryotlar",
+    "Bakteriler",
+    "Arkeler",
+    "Prokaryotlar"
+   ],
+   "explanation": "Bu canlıların hücrelerinde zarla çevrili çekirdek vardır."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "type": "tf",
+   "prompt": "Bakteriler ve arkeler prokaryot hücre yapısındadır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkisinde de zarla çevrili çekirdek ve zarlı organeller bulunmaz."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.6",
+   "prompt": "Bir gölde balıkların, kurbağaların, sazların ve su kuşlarının birlikte yaşaması hangi çeşitliliği gösterir?",
+   "options": [
+    "Tür çeşitliliğini",
+    "Genetik çeşitliliği",
+    "İklim çeşitliliğini",
+    "Kayaç çeşitliliğini"
+   ],
+   "explanation": "Bir alandaki farklı türlerin sayısı tür çeşitliliğini oluşturur."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.6",
+   "prompt": "Yalnızca belirli bir bölgede doğal olarak yetişen türlere ne ad verilir?",
+   "options": [
+    "Endemik tür",
+    "İstilacı tür",
+    "Evcil tür",
+    "Göçmen tür"
+   ],
+   "explanation": "Türkiye üç binden fazla endemik bitki türüne ev sahipliği yapar."
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.6",
+   "type": "tf",
+   "prompt": "Bir bölgeye dışarıdan getirilen istilacı türler biyoçeşitliliği her zaman artırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İstilacı türler yerli türlerin besinini ve yaşam alanını azaltarak onlara zarar verebilir."
   }
  ]
 }
