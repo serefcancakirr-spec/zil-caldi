@@ -1,5 +1,6 @@
 // Practising alone (#/calis): no account, no name, no Firebase. Mistakes are kept only on this device.
 import { useEffect, useRef, useState } from 'react';
+import { Ask, goHome, useBack } from './back.tsx';
 import { mix, pickQuestions, prepare, targetOf, type PlayQuestion, type Pool, type SeedQuestion } from './game-model.ts';
 import { Bell, Brand, LETTERS, Message, Picks, TimeBar } from './look.tsx';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed, SOLO } from './question-pools.ts';
@@ -39,6 +40,7 @@ export function Solo() {
   const [choice, setChoice] = useState({ grade: '', poolId: '', theme: ALL });
   const [failed, setFailed] = useState(false);
   const [saves, setSaves] = useState(true);
+  const [asking, setAsking] = useState(false);
 
   const screen = round ? 'round' : ended ? 'ended' : showMistakes ? 'mistakes' : 'choose';
   useEffect(() => {
@@ -73,12 +75,20 @@ export function Solo() {
     setRound(null);
     setEnded(null);
     setShowMistakes(false);
+    setAsking(false);
   };
+  useBack(screen !== 'choose', () => {
+    if (round) setAsking(true);
+    else home();
+    return round !== null;
+  });
 
   if (round)
     return (
+      <>
       <Practice
         round={round}
+        back={() => setAsking(true)}
         saves={saves}
         answered={(seed, right) => {
           const list = afterAnswer(mistakes, round.poolId, seed, right);
@@ -88,9 +98,15 @@ export function Solo() {
         }}
         finish={(rights) => {
           setRound(null);
-          if (rights) setEnded({ ...round, rights });
+          setEnded({ ...round, rights });
         }}
       />
+      {asking && (
+        <Ask title="Çalışmadan çıkmak istiyor musun?" stay={() => setAsking(false)} leave={home}>
+          Bu turun geri kalanı silinir. Yanlış yaptığın sorular Yanlışlarım bölümünde kalır.
+        </Ask>
+      )}
+      </>
     );
   if (ended)
     return (
@@ -105,7 +121,7 @@ export function Solo() {
   if (showMistakes)
     return (
       <main className="page narrow">
-        <Brand right={<button className="quiet" onClick={home}>Geri</button>} />
+        <Brand back={home} />
         <h1>Yanlışlarım</h1>
         <p className="lead">{mistakes.length > 0 ? 'Doğru çözdüğün soru buradan çıkar.' : 'Tekrar bekleyen sorun yok.'}</p>
         {failed && <p className="error" role="alert">Sorular yüklenemedi. İnterneti kontrol edip yeniden dene.</p>}
@@ -145,7 +161,7 @@ function Choose({ choice, setChoice, waiting, open, start }: { choice: Choice; s
   const subjects = POOLS.filter((p) => p.grade === grade);
   return (
     <main className="page narrow">
-      <Brand right={<a href="#/">Geri</a>} />
+      <Brand back={goHome} />
       <h1>Tek başına çalış</h1>
       {waiting > 0 && (
         <section className="card block">
@@ -186,7 +202,7 @@ function Choose({ choice, setChoice, waiting, open, start }: { choice: Choice; s
   );
 }
 
-function Practice({ round, saves, answered, finish }: { round: Round; saves: boolean; answered: (seed: SeedQuestion, right: boolean) => void; finish: (rights: boolean[] | null) => void }) {
+function Practice({ round, back, saves, answered, finish }: { round: Round; back: () => void; saves: boolean; answered: (seed: SeedQuestion, right: boolean) => void; finish: (rights: boolean[]) => void }) {
   const [questions] = useState<PlayQuestion[]>(() => round.seeds.map((seed) => prepare(seed)));
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<number | null>(null);
@@ -202,7 +218,7 @@ function Practice({ round, saves, answered, finish }: { round: Round; saves: boo
 
   return (
     <main className="page narrow play solo">
-      <Brand right={`Soru ${index + 1} / ${questions.length}`} />
+      <Brand back={back} right={`Soru ${index + 1} / ${questions.length}`} />
       <TimeBar left={index + 1} of={questions.length} />
       <h1 className="card prompt">{q.prompt}</h1>
       <div className="choices">
@@ -230,12 +246,7 @@ function Practice({ round, saves, answered, finish }: { round: Round; saves: boo
         })}
       </div>
       {chosen === null ? (
-        <>
-          <p className="play-note">Acele yok, düşün ve seç.</p>
-          <button className="quiet" onClick={() => finish(rights.length > 0 ? rights : null)}>
-            Çalışmayı bitir
-          </button>
-        </>
+        <p className="play-note">Acele yok, düşün ve seç.</p>
       ) : (
         <>
           <section className={`card fill told ${right ? 'good' : 'calm'}`} role="status" ref={told}>

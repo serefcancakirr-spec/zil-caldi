@@ -75,9 +75,15 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .weak { color: var(--red); } .strong-row { color: var(--green); }
 .two { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 
+/* Back, and the question before leaving. */
+.back { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 3px solid var(--ink); border-radius: 14px; background: #fff; color: var(--ink); }
+.back svg { width: 24px; height: 24px; margin-left: -3px; } .back.float { position: absolute; top: 16px; left: 16px; }
+.back + .brand-name { margin-right: auto; }
+.ask { width: min(420px, calc(100vw - 32px)); padding: 22px 20px 24px; border: 0; color: var(--ink); text-align: left; }
+.ask[open] { display: flex; flex-direction: column; gap: 14px; } .ask::backdrop { background: rgb(26 26 26 / .6); }
+
 /* Practising alone. */
 .wide { width: 100%; }
-.brand-right .quiet, .brand-right a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 800; }
 .solo .choices { flex: none; }
 .solo .time-bar div { background: #45c4b0; }
 .tile.right-one { background: var(--green); } .tile.wrong-one { background: var(--red); }

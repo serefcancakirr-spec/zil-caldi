@@ -74,10 +74,28 @@ test('a student practises alone and clears the mistakes', { timeout: 90000 }, as
   await page.getByText('Soru 1 / 10').waitFor();
   await answer(page, fizik, true);
   await page.getByRole('button', { name: 'Sıradaki soru' }).click();
-  await page.getByRole('button', { name: 'Çalışmayı bitir' }).click();
-  await page.getByText('1 soruda 1 doğru').waitFor();
-  await page.getByRole('button', { name: 'Konu seçimine dön' }).click();
-  await page.getByRole('link', { name: 'Geri' }).click();
+  // Leaving asks first: the arrow on the page and the phone's own back key.
+  await page.getByRole('button', { name: 'Geri' }).click();
+  await shot(page, 's8-cikis-sorusu');
+  await page.getByRole('button', { name: 'Hayır, devam et' }).click();
+  await page.getByText('Soru 2 / 10').waitFor();
+  await page.evaluate(() => history.back());
+  await page.getByText('Çalışmadan çıkmak istiyor musun?').waitFor();
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(150);
+  assert.equal(await page.getByRole('dialog').count(), 0);
+  await page.evaluate(() => history.back());
+  await page.getByRole('button', { name: 'Evet, çık' }).click();
+  await page.getByRole('heading', { name: 'Tek başına çalış' }).waitFor();
+  await page.waitForTimeout(100);
+  // Nothing is open now: the page goes back without asking.
+  await page.getByRole('button', { name: '11', exact: true }).click();
+  await page.getByRole('button', { name: 'Fizik' }).click();
+  await page.getByRole('button', { name: '10 soruya başla' }).click();
+  await page.getByText('Soru 1 / 10').waitFor();
+  await page.getByRole('button', { name: 'Geri' }).click();
+  await page.getByRole('button', { name: 'Evet, çık' }).click();
+  await page.getByRole('button', { name: 'Geri' }).click();
   await page.getByLabel('Oyun kodu').waitFor();
   assert.deepEqual(errors, []);
 });

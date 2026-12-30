@@ -38,6 +38,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - QR codes (`src/qr.tsx`, made on the device): practice page on the teacher's page (download, copy address), the game on the teacher's
   lobby and on the board.
 
+## Back and leaving (`src/back.tsx`)
+- Every page has a "Geri" arrow; the device's back key does the same (a guarded history step). During practice, a live game (student) and a
+  running game (teacher) both ask first ("Evet, çık" / "Hayır, devam et"). A student who leaves a game can come back with the same code.
+
 ## Plan approved by the teacher (each stage still needs samples and approval)
 - 1 practising alone: built. 2 other teachers: sign in with Google, ask to join, the owner approves in the app, short guide.
   3 classes: class code, nickname + personal code (no account), results stored, game mistakes go to "Yanlışlarım", each teacher sees only
@@ -61,5 +65,6 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Own questions for grades 10 and 11: first term (746) and second term (694) done, 1440 in all; tested by the teacher for the first term;
   subject teachers' check still open (PDFs from make-review; with a git ref it prints only the questions added after it). New blocks go at the END
   of a file so the review codes (e.g. KİM10-5) never change.
-- Practising alone and QR codes: built and tested; the teacher's tablet test is open.
-- Next: 2C trial in class, stage 2 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.
+- Practising alone and QR codes: built and tested; tested and approved by the teacher.
+- Wishes of the teacher for later (plan and samples first): more questions, and grades 5-7 (middle school).
+- Next: 2C trial in class, stage 2 of the plan (sample screens shown first); later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

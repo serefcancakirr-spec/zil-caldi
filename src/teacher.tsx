@@ -1,6 +1,7 @@
 import { onAuthStateChanged, signOut, type User } from 'firebase/auth';
 import { onValue, ref } from 'firebase/database';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { Ask, goHome, useBack } from './back.tsx';
 import { auth, db, signInTeacher } from './firebase.ts';
 import { pickQuestions, showCode, targetOf, type Pool } from './game-model.ts';
 import { HostGame, type HostView } from './host-game.ts';
@@ -170,7 +171,7 @@ function Setup({ preset, error, start }: { preset: Preset | null; error: string;
 
   return (
     <main className="page">
-      <Brand right="Öğretmen" />
+      <Brand back={goHome} right="Öğretmen" />
       <h1>Yeni oyun</h1>
       <Picks label="Sınıf" values={GRADES} value={grade} show={(g) => `${g}. sınıf`} choose={(g) => { setGrade(g); choosePool(''); }} />
       {grade && <Picks label="Ders" values={POOLS.filter((p) => p.grade === grade).map((p) => p.id)} value={poolId} show={(id) => POOLS.find((p) => p.id === id)!.subject} choose={choosePool} />}
@@ -249,6 +250,11 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
   const { state, code, names, answered, hard, targets, outcomes } = view;
   const [busy, setBusy] = useState(false);
   const [asking, setAsking] = useState(false);
+  const [leaving, setLeaving] = useState(false);
+  useBack(true, () => {
+    setLeaving(true);
+    return true;
+  });
   const left = useTimeLeft(state.phase === 'question' ? state.startedAt : undefined, state.durationMs);
   const players = Object.entries(names);
   const last = state.index >= state.count - 1;
@@ -265,7 +271,12 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
 
   return (
     <main className="page" data-phase={state.phase}>
-      <Brand right={`Kod ${showCode(code)}`} />
+      <Brand back={() => setLeaving(true)} right={`Kod ${showCode(code)}`} />
+      {leaving && (
+        <Ask title="Oyun ekranından çıkmak istiyor musun?" stay={() => setLeaving(false)} leave={goHome}>
+          Oyun açık kalır ama ilerlemez. Öğretmen girişinden dönünce kaldığın yerden sürer.
+        </Ask>
+      )}
       <Offline />
       {state.phase === 'lobby' && (
         <>

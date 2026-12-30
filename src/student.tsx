@@ -1,5 +1,6 @@
 import { get, ref, serverTimestamp, set } from 'firebase/database';
 import { useEffect, useState } from 'react';
+import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
 import type { GameState, Result } from './game-data.ts';
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
@@ -85,6 +86,19 @@ function InGame({ code, uid }: { code: string; uid: string }) {
     if (player) setWasIn(true);
   }, [player]);
 
+  const [asking, setAsking] = useState(false);
+  const playing = !!state && !!player && state.phase !== 'end';
+  useBack(playing, () => {
+    setAsking(true);
+    return true;
+  });
+  const back = () => (playing ? setAsking(true) : goHome());
+  const ask = asking && playing && (
+    <Ask title="Oyundan çıkmak istiyor musun?" stay={() => setAsking(false)} leave={goHome}>
+      Puanın silinmez. Oyun bitmeden aynı kodla geri dönebilirsin.
+    </Ask>
+  );
+
   const again = (
     <a className="btn" href="#/">
       Başka oyuna katıl
@@ -95,11 +109,12 @@ function InGame({ code, uid }: { code: string; uid: string }) {
   if (player === null) return wasIn ? <Message title="Oyundan çıkarıldın">Öğretmenine sorabilirsin.</Message> : <Join uid={uid} code={code} />;
 
   const name = result?.name ?? player.name;
-  if (state.phase === 'question' && state.question) return <Question key={state.index} code={code} uid={uid} state={state} name={name} total={result?.total ?? 0} />;
+  if (state.phase === 'question' && state.question) return <><Question key={state.index} back={back} code={code} uid={uid} state={state} name={name} total={result?.total ?? 0} />{ask}</>;
   const last = result?.last?.index === state.index ? result.last : undefined;
   if (state.phase === 'end') {
     return (
       <main className="page narrow center">
+        <Back float onClick={back} />
         <Bell size="8rem" />
         <h1>{result?.rank && result.rank <= 3 ? `Harika, ${result.rank}. oldun!` : 'Oyun bitti!'}</h1>
         <p className="lead">Emeğine sağlık, {name}.</p>
@@ -113,6 +128,8 @@ function InGame({ code, uid }: { code: string; uid: string }) {
     return (
       <div className={`fill ${last.right ? 'good' : 'calm'}`} data-testid="feedback">
         <main className="page narrow center">
+          <Back float onClick={back} />
+          {ask}
           <Bell size="7rem" tone="yellow" />
           <h1>{last.right ? 'Doğru!' : last.answered ? 'Bu sefer olmadı' : 'Süre yetmedi'}</h1>
           <p className="gain">{last.right ? `+${showPoints(last.points)} puan` : `Doğrusu: ${right}`}</p>
@@ -125,6 +142,8 @@ function InGame({ code, uid }: { code: string; uid: string }) {
   }
   return (
     <main className="page narrow center" data-testid="waiting">
+      <Back float onClick={back} />
+      {ask}
       <Bell size="8rem" />
       <h1>{state.phase === 'lobby' ? `Hoş geldin, ${name}!` : state.phase === 'closed' ? 'Süre bitti' : `Merhaba, ${name}!`}</h1>
       <p className="lead">{state.phase === 'lobby' ? 'Adın tahtada görünüyor. Zil çalınca başlıyoruz.' : state.phase === 'closed' ? 'Cevaplar sayılıyor…' : 'Sıradaki soruyla oyundasın.'}</p>
@@ -149,7 +168,7 @@ const Score = ({ result }: { result: Result | null | undefined }) =>
     </div>
   ) : null;
 
-function Question({ code, uid, state, name, total }: { code: string; uid: string; state: GameState; name: string; total: number }) {
+function Question({ back, code, uid, state, name, total }: { back: () => void; code: string; uid: string; state: GameState; name: string; total: number }) {
   const path = `games/${code}/answers/${state.index}/${uid}`;
   const answer = useValue<Answer>(path);
   const [error, setError] = useState('');
@@ -163,7 +182,7 @@ function Question({ code, uid, state, name, total }: { code: string; uid: string
 
   return (
     <main className="page narrow play">
-      <Brand right={`Soru ${state.index + 1} / ${state.count}`} />
+      <Brand back={back} right={`Soru ${state.index + 1} / ${state.count}`} />
       <h1 className="card prompt">{question.prompt}</h1>
       <TimeBar left={left} of={state.durationMs ?? 0} />
       <div className="choices">

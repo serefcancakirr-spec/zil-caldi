@@ -32,11 +32,11 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await board.getByRole('button', { name: 'Tahtayı aç' }).click();
   await board.getByText('İlk katılan sen ol!').waitFor();
 
-  const join = async (page: Page, name: string) => {
+  const join = async (page: Page, name: string, then = /Hoş geldin/) => {
     await page.getByLabel('Oyun kodu').fill(code);
     await page.getByLabel('Takma adın').fill(name);
     await page.getByRole('button', { name: 'Katıl' }).click();
-    await page.getByText(/Hoş geldin/).waitFor();
+    await page.getByText(then).waitFor();
   };
   const p1 = await open('', 390, 844), p2 = await open(`oyna/${code}`, 360, 640);
   await p1.getByLabel('Oyun kodu').waitFor();
@@ -85,6 +85,19 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await p1.locator('.tile').nth(keys[0].correct).click();
   await p1.getByText('Cevabın alındı').waitFor();
   assert.ok(await p1.locator('.tile').first().isDisabled());
+
+  // Leaving by mistake: the phone asks first, and a student who leaves comes back with the same name.
+  await p1.evaluate(() => history.back());
+  await p1.getByText('Oyundan çıkmak istiyor musun?').waitFor();
+  await p1.getByRole('button', { name: 'Hayır, devam et' }).click();
+  await p1.getByText('Cevabın alındı').waitFor();
+  await p1.getByRole('button', { name: 'Geri' }).click();
+  await p1.getByRole('button', { name: 'Evet, çık' }).click();
+  await join(p1, 'Papatya', /Cevabın alındı/);
+  // The teacher's arrow asks too, and the game stays.
+  await teacher.getByRole('button', { name: 'Geri' }).click();
+  await shot(teacher, '6b-ogretmen-cikis');
+  await teacher.getByRole('button', { name: 'Hayır, devam et' }).click();
 
   // The phone is refreshed in the middle: same name, answer kept.
   await p1.reload();

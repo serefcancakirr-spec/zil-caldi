@@ -1,5 +1,6 @@
 // Small pieces of the look, without Firebase: the solo practice page uses only these.
 import type { ReactNode } from 'react';
+import { Back } from './back.tsx';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -17,8 +18,9 @@ export const Bell = ({ size, tone = 'red' }: { size: string; tone?: 'red' | 'yel
   );
 };
 
-export const Brand = ({ right }: { right?: ReactNode }) => (
+export const Brand = ({ right, back }: { right?: ReactNode; back?: () => void }) => (
   <header className="brand">
+    {back && <Back onClick={back} />}
     <span className="brand-name">
       <Bell size="1.5em" />
       Zil Çaldı

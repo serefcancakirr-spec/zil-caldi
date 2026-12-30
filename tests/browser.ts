@@ -12,6 +12,7 @@ const browser = await chromium.launch();
 export const errors: string[] = [];
 export const open = async (path: string, width: number, height: number) => {
   const page = await (await browser.newContext({ viewport: { width, height }, locale: 'tr-TR', deviceScaleFactor: 2 })).newPage();
+  page.setDefaultTimeout(15000);
   page.on('pageerror', (e: Error) => errors.push(`${path}: ${e.message}`));
   page.on('console', (m: { type(): string; text(): string }) => m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|WebSocket|unload is not allowed/.test(m.text()) && errors.push(`${path}: ${m.text()}`));
   await page.goto(`${URL}#/${path}`);
