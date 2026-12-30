@@ -4,7 +4,7 @@ import { numberText, type GameState, type Live } from './game-data.ts';
 import { cleanCode, showCode, showPoints } from './game-model.ts';
 import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
-import { Bell, Brand, LETTERS, Message, Offline, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Bell, Brand, Message, Offline, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
 
@@ -75,27 +75,29 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     body = (
       <>
         <Brand right={number} />
-        <div className="card b-question">
-          <div className="b-question-text">
+        <div className="card slate b-question">
+          <div>
+            <h1 style={{ fontSize: sizeOf(q.prompt.length + 20 * (q.prompt.split('\n').length - 1), [[60, '3em'], [110, '2.5em'], [180, '2.1em'], [260, '1.8em'], [9999, '1.55em']]) }}>{q.prompt}</h1>
             <p className="b-label">{q.label}</p>
-            <h1 style={{ fontSize: sizeOf(q.prompt.length, [[60, '3.6em'], [110, '2.9em'], [180, '2.3em'], [260, '1.9em'], [9999, '1.6em']]) }}>{q.prompt}</h1>
           </div>
-          <div className="b-clock" role="timer">
-            <Bell size="10em" />
-            <span>{state.phase === 'closed' ? 0 : Math.ceil(left / 1000)}</span>
+          <div className="b-tiles" style={{ fontSize: sizeOf(longest, [[24, '2.2em'], [45, '1.8em'], [9999, '1.5em']]) }}>
+            {q.options.map((option, i) => (
+              <div key={option} className="tile">
+                <span className="letter">{signOf(q.type, i)}</span>
+                <span>{option}</span>
+              </div>
+            ))}
           </div>
-        </div>
-        <div className="b-tiles" style={{ fontSize: sizeOf(longest, [[24, '2.3em'], [45, '1.7em'], [9999, '1.35em']]) }}>
-          {q.options.map((option, i) => (
-            <div key={option} className={`tile t${i}`}>
-              {q.type === 'mc' && <span className="letter">{LETTERS[i]}</span>}
-              <span>{option}</span>
-            </div>
-          ))}
         </div>
         <div className="b-foot">
           <TimeBar left={state.phase === 'closed' ? 0 : left} of={state.durationMs ?? 0} />
-          <span>{state.phase === 'closed' ? 'Süre bitti' : `${live?.players ?? 0} kişiden ${live?.answered ?? 0} cevap geldi`}</span>
+          {state.phase === 'closed' ? (
+            <span>Süre bitti</span>
+          ) : (
+            <span>
+              <span role="timer">{Math.ceil(left / 1000)} saniye</span> · {live?.players ?? 0} kişiden {live?.answered ?? 0} cevap
+            </span>
+          )}
         </div>
       </>
     );
@@ -105,10 +107,10 @@ function Shown({ code, back }: { code: string; back: () => void }) {
       <>
         <Brand right={number} />
         <h1 style={{ fontSize: sizeOf(q.options[state.correct ?? 0].length, [[24, '3.2em'], [45, '2.3em'], [9999, '1.8em']]) }}>Doğru cevap: {q.options[state.correct ?? 0]}</h1>
-        <div className="card b-bars">
+        <div className="card slate b-bars">
           {q.options.map((option, i) => (
             <div key={option} className={i === state.correct ? 'right' : ''}>
-              <span className="b-option">{q.type === 'mc' ? `${LETTERS[i]} · ${option}` : option}</span>
+              <span className="b-option" style={{ fontSize: sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2em'], [45, '1.7em'], [9999, '1.5em']]) }}>{`${signOf(q.type, i)} ${option}`}</span>
               <span className="b-bar">
                 <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
               </span>
@@ -128,22 +130,19 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     body = (
       <>
         <Brand right={end ? state.title : `${done} soru bitti, ${state.nextFun ? 'sırada eğlence molası' : `${leftOver} soru kaldı`}`} />
-        <div className="b-top">
-          <div className="b-top-title">
-            <Bell size="17em" />
-            <h1>{end ? 'Tebrikler!' : 'İlk beş'}</h1>
-          </div>
+        <div className="card slate b-top">
+          <h1>{end ? 'Tebrikler!' : 'Tahtaya kalkanlar'}</h1>
           <ol>
             {(state.top ?? []).map((row, i) => (
               <li key={row.name} className={row.rank === 1 ? 'first' : ''} data-place={i + 1}>
-                <span>{row.rank}</span>
+                <span>{row.rank}.</span>
                 <span>{row.name}</span>
                 <span>{showPoints(row.total)}</span>
               </li>
             ))}
           </ol>
         </div>
-        <p className="b-explain">{end ? 'Hepinizin emeğine sağlık.' : 'Herkes kendi sırasını yalnızca kendi ekranında görür.'}</p>
+        <p className="b-explain">{end ? 'Hepinizin emeğine sağlık.' : 'Puan eşitse hızlı olan önde. Herkes kendi sırasını yalnızca kendi ekranında görür.'}</p>
       </>
     );
   }
@@ -158,7 +157,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
 function Lobby({ code, state, names }: { code: string; state: GameState; names: string[] }) {
   const [qr, setQr] = useState('');
   useEffect(() => {
-    QRCode.toDataURL(`${siteAddress()}#/oyna/${code}`, { margin: 1, width: 480, color: { dark: '#1A1A1A', light: '#ffffff' } }).then(setQr, () => undefined);
+    QRCode.toDataURL(`${siteAddress()}#/oyna/${code}`, { margin: 1, width: 480, color: { dark: '#1C3D31', light: '#ffffff' } }).then(setQr, () => undefined);
   }, [code]);
   return (
     <>
@@ -171,7 +170,7 @@ function Lobby({ code, state, names }: { code: string; state: GameState; names: 
         </div>
         {qr && <img src={qr} alt="Oyuna katılma karekodu" />}
       </div>
-      <div className={`b-names ${names.length > 32 ? 'many' : ''}`}>
+      <div className={`b-names ${names.length > 24 ? 'many' : ''}`}>
         {names.map((name) => (
           <span key={name}>{name}</span>
         ))}

@@ -8,7 +8,7 @@ export function useQr(address: string, width = 720): string {
   const [qr, setQr] = useState('');
   useEffect(() => {
     let gone = false;
-    QRCode.toDataURL(address, { margin: 2, width, color: { dark: '#1A1A1A', light: '#ffffff' } }).then((made) => !gone && setQr(made), () => undefined);
+    QRCode.toDataURL(address, { margin: 2, width, color: { dark: '#1C3D31', light: '#ffffff' } }).then((made) => !gone && setQr(made), () => undefined);
     return () => {
       gone = true;
     };

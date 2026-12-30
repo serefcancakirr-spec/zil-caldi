@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Ask, goHome, useBack } from './back.tsx';
 import { mix, pickQuestions, prepare, targetOf, type PlayQuestion, type Pool, type SeedQuestion } from './game-model.ts';
-import { Bell, Brand, LETTERS, Message, Picks, TimeBar } from './look.tsx';
+import { Bell, Brand, Message, Picks, signOf, TimeBar } from './look.tsx';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed, SOLO } from './question-pools.ts';
 import { afterAnswer, mistakeGroups, parseMistakes, repeatRound, ROUND, stillAsked, type Mistake } from './solo-model.ts';
 
@@ -220,10 +220,10 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
     <main className="page narrow play solo">
       <Brand back={back} right={`Soru ${index + 1} / ${questions.length}`} />
       <TimeBar left={index + 1} of={questions.length} />
-      <h1 className="card prompt">{q.prompt}</h1>
+      <h1 className="prompt">{q.prompt}</h1>
       <div className="choices">
         {q.options.map((option, i) => {
-          const mark = chosen === null ? `t${i}` : i === q.correct ? 'right-one' : i === chosen ? 'wrong-one' : 'other';
+          const mark = chosen === null ? '' : i === q.correct ? 'right-one' : i === chosen ? 'wrong-one' : 'other';
           return (
             <button
               key={`${index}-${i}`}
@@ -235,7 +235,7 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
                 answered(round.seeds[index], i === q.correct);
               }}
             >
-              <span className="letter">{mark === 'right-one' ? '✓' : mark === 'wrong-one' ? '✕' : LETTERS[i]}</span>
+              <span className="letter">{mark === 'right-one' ? '✓' : mark === 'wrong-one' ? '✕' : signOf(q.type, i)}</span>
               <span>
                 {option}
                 {mark === 'right-one' && <small>{right ? 'Senin cevabın, doğru' : 'Doğru cevap'}</small>}
@@ -249,8 +249,8 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
         <p className="play-note">Acele yok, düşün ve seç.</p>
       ) : (
         <>
-          <section className={`card fill told ${right ? 'good' : 'calm'}`} role="status" ref={told}>
-            <h2>{right ? 'Doğru!' : 'Bu sefer olmadı'}</h2>
+          <section className="card told" role="status" ref={told}>
+            <h2>{right ? 'Doğru ✓' : 'Bu sefer olmadı'}</h2>
             <p>{q.explanation}</p>
             {!right && <p className="small added">{saves ? 'Yanlışlarım bölümünde duruyor.' : 'Tarayıcın kayda izin vermiyor: bu yanlış yalnızca sayfa açıkken durur.'}</p>}
           </section>
@@ -283,8 +283,8 @@ function End({ ended, waiting, retry, more, back }: { ended: Ended; waiting: num
   }).sort((a, b) => a.right / a.of - b.right / b.of || b.of - a.of).slice(0, 3);
   if (repeat && wrong.length === 0)
     return (
-      <div className="fill good done">
-        <Message title="Hepsini çözdün!" tone="yellow">
+      <div className="done">
+        <Message title="Hepsini çözdün!">
           <p className="lead">
             {right === 1 ? 'Yanlış yaptığın soruyu' : `Yanlış yaptığın ${right} sorunun hepsini`} bu kez doğru çözdün. {waiting === 0 ? 'Tekrar bekleyen sorun kalmadı.' : `Tekrar bekleyen ${waiting} sorun daha var.`}
           </p>

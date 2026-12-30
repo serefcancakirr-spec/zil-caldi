@@ -16,7 +16,7 @@ const answer = async (page: Page, from: Pool, right: boolean) => {
   const good = mine[0].type === 'tf' ? mine[0].correct ?? 0 : texts.findIndex((t) => mine.some((q) => q.options[0] === t));
   assert.ok(good >= 0, `${prompt}`);
   await page.locator('.tile').nth(right ? good : (good + 1) % texts.length).click();
-  await page.getByText(right ? 'Doğru!' : 'Bu sefer olmadı', { exact: true }).waitFor();
+  await page.getByText(right ? 'Doğru ✓' : 'Bu sefer olmadı', { exact: true }).waitFor();
 };
 
 test('a student practises alone and clears the mistakes', { timeout: 90000 }, async () => {

@@ -4,7 +4,7 @@ import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
 import { numberText, type GameState, type Result } from './game-data.ts';
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
-import { Bell, Brand, LETTERS, Message, Offline, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Bell, Brand, Message, Offline, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 export function Student({ code }: { code: string }) {
   const { uid, failed } = useUid();
@@ -126,14 +126,16 @@ function InGame({ code, uid }: { code: string; uid: string }) {
   if ((state.phase === 'reveal' || state.phase === 'ranking') && last) {
     const right = state.question && state.correct !== undefined ? state.question.options[state.correct] : '';
     return (
-      <div className={`fill ${last.right ? 'good' : 'calm'}`} data-testid="feedback">
+      <div data-testid="feedback">
         <main className="page narrow center">
           <Back float onClick={back} />
           {ask}
-          <Bell size="7rem" tone="yellow" />
-          <h1>{last.right ? 'Doğru!' : last.answered ? 'Bu sefer olmadı' : 'Süre yetmedi'}</h1>
+          <Bell size="6rem" />
+          <section className="card slate verdict">
+          <h1>{last.right ? 'Doğru ✓' : last.answered ? 'Bu sefer olmadı' : 'Süre yetmedi'}</h1>
           <p className="gain">{last.right ? (state.fun ? 'Bu soru eğlence içindi, puan yok.' : `+${showPoints(last.points)} puan`) : `Doğrusu: ${right}`}</p>
           <p className="lead">{state.explanation}</p>
+          </section>
           <Score result={result} />
           <Offline />
         </main>
@@ -183,12 +185,12 @@ function Question({ back, code, uid, state, name, total }: { back: () => void; c
   return (
     <main className="page narrow play">
       <Brand back={back} right={state.fun ? 'Eğlence' : numberText(state)} />
-      <h1 className="card prompt">{question.prompt}</h1>
+      <h1 className="prompt">{question.prompt}</h1>
       <TimeBar left={left} of={state.durationMs ?? 0} />
       <div className="choices">
         {question.options.map((option, i) => (
-          <button key={option} className={`tile t${i} ${answer ? (answer.choice === i ? 'chosen' : 'faded') : ''}`} disabled={answer !== null || left === 0} aria-pressed={answer?.choice === i} onClick={() => choose(i)}>
-            {question.type === 'mc' && <span className="letter">{LETTERS[i]}</span>}
+          <button key={option} className={`tile ${answer ? (answer.choice === i ? 'chosen' : 'faded') : ''}`} disabled={answer !== null || left === 0} aria-pressed={answer?.choice === i} onClick={() => choose(i)}>
+            <span className="letter">{signOf(question.type, i)}</span>
             <span>{option}</span>
           </button>
         ))}

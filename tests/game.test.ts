@@ -88,6 +88,7 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await shot(board, '6-tahta-soru');
   await p1.locator('.tile').nth(keys[0].correct).click();
   await p1.getByText('Cevabın alındı').waitFor();
+  await shot(p1, '5b-ogrenci-secti');
   assert.ok(await p1.locator('.tile').first().isDisabled());
 
   // Leaving by mistake: the phone asks first, and a student who leaves comes back with the same name.
@@ -95,6 +96,7 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await p1.getByText('Oyundan çıkmak istiyor musun?').waitFor();
   await p1.getByRole('button', { name: 'Hayır, devam et' }).click();
   await p1.getByText('Cevabın alındı').waitFor();
+  await shot(p1, '5b-ogrenci-secti');
   await p1.getByRole('button', { name: 'Geri', exact: true }).click();
   await p1.getByRole('button', { name: 'Evet, çık' }).click();
   await join(p1, 'Papatya', /Cevabın alındı/);
@@ -106,19 +108,20 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   // The phone is refreshed in the middle: same name, answer kept.
   await p1.reload();
   await p1.getByText('Cevabın alındı').waitFor();
+  await shot(p1, '5b-ogrenci-secti');
   // The teacher's tablet is refreshed in the middle: the game goes on.
   await teacher.reload();
   await teacher.getByRole('button', { name: 'Süreyi bitir' }).waitFor();
   await p2.locator('.tile').nth((keys[0].correct + 1) % keys[0].options.length).click();
   // Everybody has answered: the time ends by itself.
-  await p1.getByText('Doğru!').waitFor({ timeout: 10000 });
+  await p1.getByText('Doğru ✓').waitFor({ timeout: 10000 });
   await p2.getByText('Bu sefer olmadı').waitFor();
   await board.getByText(/^Doğru cevap:/).waitFor();
   await shot(p1, '7-ogrenci-dogru');
   await shot(p2, '8-ogrenci-yanlis');
   await shot(board, '9-tahta-dogru-cevap');
   await teacher.getByRole('button', { name: 'Sıralamayı göster' }).click();
-  await board.getByText('İlk beş').waitFor();
+  await board.getByText('Tahtaya kalkanlar').waitFor();
   assert.equal(await board.locator('li').count(), 5);
   await shot(board, '10-tahta-ilk-bes');
 
@@ -138,7 +141,7 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
     await p1.getByText(`Soru ${i + 1} / 5`).waitFor();
     await p1.locator('.tile').nth(keys[i].correct).click();
     await p2.locator('.tile').nth(keys[i].correct).click();
-    await p1.getByText('Doğru!').waitFor({ timeout: 10000 });
+    await p1.getByText('Doğru ✓').waitFor({ timeout: 10000 });
     await teacher.getByRole('button', { name: 'Sıralamayı göster' }).click();
   }
   // After the fifth lesson question comes a fun question: no points, not in the class results.

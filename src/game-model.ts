@@ -21,12 +21,12 @@ export type QuestionSet = { title: string; questions: SeedQuestion[]; outcomes: 
 /** A question as it is played: options in their final order. */
 export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string; fun?: boolean };
 export type Answer = { choice: number; at: number };
-/** One graded answer: chosen option and points. */
-export type Graded = { c: number; p: number };
+/** One graded answer: chosen option, points and, for a right answer, the milliseconds it took. */
+export type Graded = { c: number; p: number; t?: number };
 export type Standing = { uid: string; name: string; total: number; rank: number };
 
-export const CORRECT_POINTS = 800;
-export const SPEED_POINTS = 200;
+export const CORRECT_POINTS = 16;
+export const SPEED_POINTS = 4;
 export const MIN_NAME = 2;
 export const MAX_NAME = 16;
 /** The rules accept answers this long after the time is over; the teacher's tablet waits a little longer. */
@@ -49,11 +49,11 @@ export const prepare = (seed: SeedQuestion, random: () => number = Math.random):
   return { type: 'mc', ...common, options: order.map((i) => seed.options[i]), correct: order.indexOf(0) };
 };
 
-/** 800 for a right answer plus up to 200 for speed (in tens). A wrong answer is 0. */
+/** 16 for a right answer plus up to 4 for speed. A wrong answer is 0. */
 export const pointsFor = (right: boolean, elapsedMs: number, durationMs: number): number => {
   if (!right) return 0;
   const left = Math.min(1, Math.max(0, 1 - elapsedMs / durationMs));
-  return CORRECT_POINTS + Math.round((SPEED_POINTS * left) / 10) * 10;
+  return CORRECT_POINTS + Math.round(SPEED_POINTS * left);
 };
 
 export const gradeAnswers = (question: PlayQuestion, answers: Record<string, Answer>, startedAt: number, durationMs: number) => {
@@ -62,17 +62,19 @@ export const gradeAnswers = (question: PlayQuestion, answers: Record<string, Ans
   for (const [uid, answer] of Object.entries(answers)) {
     if (!(answer.choice in counts)) continue;
     counts[answer.choice]++;
-    graded[uid] = { c: answer.choice, p: question.fun ? 0 : pointsFor(answer.choice === question.correct, answer.at - startedAt, durationMs) };
+    const p = question.fun ? 0 : pointsFor(answer.choice === question.correct, answer.at - startedAt, durationMs);
+    graded[uid] = { c: answer.choice, p, ...(p > 0 ? { t: Math.max(0, answer.at - startedAt) } : {}) };
   }
   return { graded, counts };
 };
 
-/** Everyone in the game, best first; equal points share a rank (1, 2, 2, 4). */
+/** Everyone in the game, best first; with equal points the faster one is ahead. Only a full tie shares a rank (1, 2, 2, 4). */
 export const standings = (names: Record<string, string>, rounds: Array<Record<string, Graded> | undefined>): Standing[] => {
+  const time = Object.fromEntries(Object.keys(names).map((uid) => [uid, rounds.reduce((sum, round) => sum + (round?.[uid]?.t ?? 0), 0)]));
   const rows = Object.entries(names).map(([uid, name]) => ({ uid, name, total: rounds.reduce((sum, round) => sum + (round?.[uid]?.p ?? 0), 0), rank: 0 }));
-  rows.sort((a, b) => b.total - a.total || a.name.localeCompare(b.name, 'tr'));
+  rows.sort((a, b) => b.total - a.total || time[a.uid] - time[b.uid] || a.name.localeCompare(b.name, 'tr'));
   rows.forEach((row, i) => {
-    row.rank = i > 0 && rows[i - 1].total === row.total ? rows[i - 1].rank : i + 1;
+    row.rank = i > 0 && rows[i - 1].total === row.total && time[rows[i - 1].uid] === time[row.uid] ? rows[i - 1].rank : i + 1;
   });
   return rows;
 };

@@ -10,7 +10,11 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Do not use Kahoot's name, colours or shapes. Never write "MEB onaylı".
 
 ## Decisions of the teacher
-- Look "Teneffüs": yellow, dark ink, red bell (Baloo 2, kept in the build). Points: 800 for right + up to 200 for speed.
+- Look "Kara tahta" (30 Dec 2026, teacher's choice B; replaced the yellow "Teneffüs"): green wall `#234a3c`, slate boards in a wooden frame, white and yellow
+  chalk, the red bell on its yellow tile (Baloo 2, kept in the build). Reason: the teacher wants no likeness to Kahoot. So never again: answer boxes in
+  four colours, two by two; shapes as answer signs; purple; 1000 points. Options are chalk lines A) B) C) D) (Doğru/Yanlış: D) Y)), the chosen one
+  is circled in chalk, the best five are "Tahtaya kalkanlar". Old look: tag `backup/before-kara-tahta` (local only) = commit 41f90fb.
+- Points: 16 for right + up to 4 for speed (20 at most). With equal points the faster one is ahead (`Graded.t`); only a full tie shares a rank.
 - The board shows only the best five; students see their own rank on their own screen.
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam

@@ -8,10 +8,15 @@ const dir = new URL('../src/questions/', import.meta.url);
 const pools = readdirSync(dir).filter((f) => f !== 'index.json').map((f) => ({ id: f.replace('.json', ''), pool: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Pool }));
 const q = (over: Partial<PlayQuestion> = {}): PlayQuestion => ({ type: 'mc', prompt: 'p', options: ['a', 'b', 'c', 'd'], correct: 2, explanation: 'e', theme: 'T', outcome: 'X.9.1.1', ...over });
 
-test('points: 800 for right plus up to 200 for speed, 0 for wrong', () => {
-  assert.equal(pointsFor(true, 0, 30000), 1000);
-  assert.equal(pointsFor(true, 15000, 30000), 900);
-  assert.equal(pointsFor(true, 31400, 30000), 800);
+test('equal points: the faster one is ahead, a full tie shares the rank', () => {
+  const rows = standings({ a: 'Ada', b: 'Bulut', c: 'Can', d: 'Deniz' }, [{ a: { c: 0, p: 20, t: 2000 }, b: { c: 0, p: 20, t: 900 }, c: { c: 1, p: 0 }, d: { c: 1, p: 0 } }]);
+  assert.deepEqual(rows.map((r) => [r.name, r.rank]), [['Bulut', 1], ['Ada', 2], ['Can', 3], ['Deniz', 3]]);
+});
+
+test('points: 16 for right plus up to 4 for speed, 0 for wrong', () => {
+  assert.equal(pointsFor(true, 0, 30000), 20);
+  assert.equal(pointsFor(true, 15000, 30000), 18);
+  assert.equal(pointsFor(true, 31400, 30000), 16);
   assert.equal(pointsFor(false, 0, 30000), 0);
 });
 
@@ -30,7 +35,7 @@ test('mixing the options keeps the right answer right', () => {
 test('grading counts every option and ignores impossible choices', () => {
   const { graded, counts } = gradeAnswers(q(), { a: { choice: 2, at: 1000 }, b: { choice: 0, at: 1000 }, c: { choice: 9, at: 1000 } }, 1000, 10000);
   assert.deepEqual(counts, [1, 0, 1, 0]);
-  assert.deepEqual(graded, { a: { c: 2, p: 1000 }, b: { c: 0, p: 0 } });
+  assert.deepEqual(graded, { a: { c: 2, p: 20, t: 0 }, b: { c: 0, p: 0 } });
 });
 
 test('standings: totals over rounds, equal points share a rank', () => {

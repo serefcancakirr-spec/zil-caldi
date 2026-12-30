@@ -62,8 +62,8 @@ function Allowed({ user }: { user: User }) {
   if (allowed !== true) return <AskToJoin user={user} />;
   if (greet)
     return (
-      <div className="fill good done">
-        <Message title="Onaylandın!" tone="yellow">
+      <div className="done">
+        <Message title="Onaylandın!">
           <p className="lead">Artık kendi oyununu açabilirsin. İlk kez kullanıyorsan önce kısa rehbere bak.</p>
           <a className="btn huge" href="#/nasil" onClick={() => noteAsked(false)}>
             Nasıl kullanılır?
@@ -202,7 +202,7 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
     <main className="page">
       <Brand back={goHome} right="Öğretmen" />
       {waiting > 0 && (
-        <section className="card fill calm line">
+        <section className="card line">
           <strong>{waiting} öğretmen katılmak istiyor</strong>
           <button className="btn light small-btn" aria-label="Katılma isteklerini aç" onClick={people}>
             Aç
