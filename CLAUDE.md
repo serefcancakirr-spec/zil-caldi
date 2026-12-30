@@ -66,6 +66,13 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   After a change: import again, run the tests. `node scripts/make-review.mjs <folder>` makes a PDF per subject for a teacher to check;
   codes such as KİM10-5 = the 5th question in the file. Never "MEB onaylı".
 
+## Fun questions between lesson questions (30 Dec 2026; plan 1A 2A 3A and 12 samples approved)
+- Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first
+  (`zil-caldi:fun:v1` on the teacher's tablet). Level by grade (5–6 Kolay, 7–8 Orta, 9–11 Zor, `levelFor`), can be changed.
+- No points, no ranking screen after it, not counted in "Soru n / N", not in the class results. Live games only, not in `#/calis`.
+- 180 questions (6 topics × 3 levels × 10; 8 multiple choice + 2 Doğru/Yanlış): `scripts/fun/*.txt` → `node scripts/make-fun.ts` → `src/fun.json`.
+  Suitable for students, no pictures or recordings (copyright), no facts that change every year.
+
 ## Where we are
 - 1 sample screens: approved. 2A live game with 30 virtual students in the emulators: built and tested.
 - 2B Firebase project made by the teacher, app connected and published; the teacher signs in and opens the game screen.
@@ -86,5 +93,5 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 5 (30 Dec 2026, list and 12 samples approved): 528 own questions, same format and import as grades 6 and 7 (`scripts/own/5-*.txt`,
   `outcomes-5.json`, 87 outcomes): Matematik 92, Fen 108, Sosyal 76, Din 72 (4 per outcome), Türkçe 100 (10 topics), İngilizce 80 (8 themes).
   53 pools, 5,355 questions, own 3,128. Written for the app; subject teachers' check welcome. Never "MEB onaylı".
-- Wishes of the teacher for later (plan and samples first): more questions for grades 8–11; fun questions (films, series ...) between lesson questions, by level.
+- Wishes of the teacher for later (plan and samples first): more questions for grades 8–11.
 - Next: 2C trial in class; proposed order for questions: grade 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

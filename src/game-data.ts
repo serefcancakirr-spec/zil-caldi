@@ -5,6 +5,11 @@ export type GameState = {
   phase: Phase;
   index: number;
   count: number;
+  /** Place among the lesson questions, and whether this is (or the next one will be) a fun question. */
+  no?: number;
+  total?: number;
+  fun?: boolean;
+  nextFun?: boolean;
   title: string;
   question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string };
   startedAt?: number;
@@ -18,3 +23,4 @@ export type GameState = {
 };
 export type Result = { name: string; total?: number; rank?: number; of?: number; last?: { index: number; answered: boolean; right: boolean; points: number } };
 export type Live = { players: number; answered: number };
+export const numberText = (s: GameState): string => (s.fun ? 'Eğlence molası · puan yok' : `Soru ${s.no ?? s.index + 1} / ${s.total ?? s.count}`);

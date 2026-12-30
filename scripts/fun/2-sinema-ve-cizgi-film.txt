@@ -1,0 +1,87 @@
+# @ Kolay
+? Keloğlan’ın dış görünüşündeki en bilinen özellik nedir?
+= Saçının olmaması | Boyunun çok uzun olması | Sakalının uzun olması | Tek gözünün kapalı olması
+> Keloğlan, aklı ve iyi yüreğiyle zorlukları yener.
+? Şirinler ne renktir?
+= Mavi | Yeşil | Sarı | Pembe
+> Mantar biçimindeki evlerde yaşarlar.
+? Şirinlerin peşindeki büyücü kimdir?
+= Gargamel | Merlin | Cafer | Hokus
+> Gargamel’in kedisinin adı Azman’dır.
+? “Tom ve Jerry” çizgi filminde Jerry hangi hayvandır?
+= Fare | Kedi | Köpek | Ördek
+> Tom kedi, Jerry ise ondan hep kaçmayı başaran faredir.
+? Sünger Bob’un evi neye benzer?
+= Ananas | Karpuz | Mantar | Yumurta
+> Komşusu Patrick ise bir taşın altında yaşar.
+? Temel Reis ne yiyince güçlenir?
+= Ispanak | Havuç | Pırasa | Elma
+> Bir konserve ıspanak yer ve pazıları şişer.
+? Gölge oyununda Karagöz’ün arkadaşı kimdir?
+= Hacivat | Keloğlan | Kavuklu | Pişekâr
+> Kavuklu ile Pişekâr orta oyununun kişileridir.
+? Scooby-Doo hangi hayvandır?
+= Köpek | Kedi | Aslan | Tavşan
+> Arkadaşı Shaggy ile gizemleri çözer ve atıştırmalıklara bayılır.
+T “Buz Devri” filmlerinde palamudunun peşinden koşan hayvanın adı Scrat’tır.
+> Sid tembel hayvan, Manny mamut, Diego ise kılıç dişli kaplandır.
+F “Rafadan Tayfa” Japonya’da yapılmış bir çizgi dizidir.
+> “Rafadan Tayfa” bir Türk yapımıdır ve TRT Çocuk’ta yayımlanır.
+# @ Orta
+? “Hababam Sınıfı” filmlerinde Mahmut Hoca’yı kim oynamıştır?
+= Münir Özkul | Kemal Sunal | Tarık Akan | Şener Şen
+> Kemal Sunal, İnek Şaban’ı oynamıştır.
+? “Hababam Sınıfı”nda okulun sevilen görevlisi Hafize Ana’yı kim oynamıştır?
+= Adile Naşit | Ayşen Gruda | Türkan Şoray | Fatma Girik
+> Hafize Ana elindeki zili çalarak da hatırlanır.
+? “Hababam Sınıfı” romanının yazarı kimdir?
+= Rıfat Ilgaz | Aziz Nesin | Kemal Tahir | Orhan Kemal
+> Rıfat Ilgaz aynı zamanda öğretmenlik yapmıştır.
+? Kovboy Red Kit’in atının adı nedir?
+= Düldül | Karabaş | Bozkurt | Yıldırım
+> Red Kit, “gölgesinden hızlı silah çeken kovboy” diye tanıtılır.
+? “Neşeli Günler” filminde aile hangi yiyeceğin yapılışı yüzünden tartışır?
+= Turşu | Reçel | Baklava | Dondurma
+> Soru şudur: Turşu limonla mı, sirkeyle mi yapılır?
+? Asteriks’in köyüne olağanüstü güç veren şey nedir?
+= Büyülü iksir | Altın kılıç | Demir kalkan | Uçan halı
+> İksiri köyün bilgesi Büyüfiks hazırlar.
+? Pokémon dünyasında Pikachu hangi türdendir?
+= Elektrik | Su | Ateş | Buz
+> Pikachu yanaklarında elektrik biriktirir.
+? Bugs Bunny en çok hangi yiyecekle görülür?
+= Havuç | Peynir | Muz | Balık
+> Havucunu kemirirken konuşmasıyla ünlü bir tavşandır.
+T Karagöz bir gölge oyunudur.
+> Deriden yapılmış figürler, ışıklı bir perdenin arkasında oynatılır.
+F “Selvi Boylum Al Yazmalım” bir çizgi filmdir.
+> Türkan Şoray ve Kadir İnanır’ın oynadığı bir Türk filmidir.
+# @ Zor
+? “Selvi Boylum Al Yazmalım” filmi hangi yazarın eserinden uyarlanmıştır?
+= Cengiz Aytmatov | Yaşar Kemal | Sait Faik | Reşat Nuri
+> Kırgız yazar Cengiz Aytmatov’un aynı adlı eserinden uyarlanmıştır.
+? 2014’te Cannes’da Altın Palmiye kazanan “Kış Uykusu”nun yönetmeni kimdir?
+= Nuri Bilge Ceylan | Zeki Demirkubuz | Semih Kaplanoğlu | Ferzan Özpetek
+> Yönetmen, “Bir Zamanlar Anadolu’da” filmiyle de tanınır.
+? “Babam ve Oğlum” filminin yönetmeni kimdir?
+= Çağan Irmak | Ertem Eğilmez | Yavuz Turgul | Fatih Akın
+> Film 2005’te gösterime girmiştir.
+? Altın Portakal Film Festivali hangi ilde yapılır?
+= Antalya | Mersin | Bursa | İzmir
+> Adana’da ise Altın Koza Film Festivali düzenlenir.
+? “Vizontele” filminde kasabaya ilk kez ne gelir?
+= Televizyon | Uçak | Bisiklet | Tren
+> Film, 1970’li yıllarda bir kasabaya televizyonun gelişini anlatır.
+? Türk sinemasında “Sultan” lakabıyla anılan oyuncu kimdir?
+= Türkan Şoray | Filiz Akın | Hülya Koçyiğit | Belgin Doruk
+> Dört Yapraklı Yonca diye anılan dört ünlü oyuncudan biridir.
+? Miki Fare’nin yaratıcılarından olan ve kendi adıyla stüdyo kuran kişi kimdir?
+= Walt Disney | Stan Lee | Charles Schulz | Tex Avery
+> Miki Fare’yi çizer Ub Iwerks ile birlikte yaratmıştır.
+? Çizgi filmin saniyede birçok resimden oluşup hareketli görünmesinin nedeni nedir?
+= Gözün resimleri birleştirmesi | Perdenin sürekli titremesi | Kâğıtların ışık üretmesi | Seslerin resimleri itmesi
+> Resimler çok hızlı değişince beynimiz onları tek bir hareket gibi algılar.
+T Karagöz, UNESCO’nun somut olmayan kültürel miras listesindedir.
+> Karagöz 2009’da listeye alınmıştır.
+F “Şirinler”i Japon bir çizer yaratmıştır.
+> Şirinler’i Belçikalı çizer Peyo yaratmıştır.

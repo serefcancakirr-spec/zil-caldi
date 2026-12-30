@@ -1,0 +1,87 @@
+# @ Kolay
+? Hangisi telli bir çalgıdır?
+= Keman | Flüt | Davul | Trompet
+> Flüt ve trompet üflemeli, davul vurmalı çalgıdır.
+? Piyanonun tuşları genellikle hangi renklerdedir?
+= Siyah ve beyaz | Kırmızı ve mavi | Sarı ve yeşil | Mor ve turuncu
+> Beyaz tuşlar ana sesleri, siyah tuşlar ara sesleri verir.
+? Davul nasıl çalınır?
+= Vurarak | Üfleyerek | Yay sürterek | Teline dokunarak
+> Bu yüzden vurmalı çalgılar arasında yer alır.
+? “Do” notasından sonra hangi nota gelir?
+= Re | Fa | Sol | La
+> Notalar sırasıyla do, re, mi, fa, sol, la ve sidir.
+? Orkestrayı yöneten kişiye ne denir?
+= Şef | Solist | Besteci | Kemancı
+> Şef, elindeki küçük çubukla (baton) tempoyu gösterir.
+? İstiklal Marşı’nın sözlerini kim yazmıştır?
+= Mehmet Âkif Ersoy | Ziya Gökalp | Namık Kemal | Tevfik Fikret
+> Mehmet Âkif, para ödülünü kendisi için almayıp bağışlamıştır.
+? Birlikte şarkı söyleyen kalabalık topluluğa ne denir?
+= Koro | Solo | Beste | Nota
+> Tek kişinin söylediği bölüme ise solo denir.
+? Karadeniz horonunda en çok duyulan telli çalgı hangisidir?
+= Kemençe | Ud | Kanun | Arp
+> Karadeniz kemençesi yayla çalınır.
+T Klasik gitarın altı teli vardır.
+> Kemanda ise dört tel bulunur.
+F Müzikte on farklı ana nota adı vardır.
+> Yedi nota adı vardır: do, re, mi, fa, sol, la, si.
+# @ Orta
+? İstiklal Marşı’nın bugün söylenen bestesi kime aittir?
+= Osman Zeki Üngör | Cemal Reşit Rey | Muammer Sun | Itrî
+> Sözleri Mehmet Âkif Ersoy’undur.
+? Standart bir piyanoda kaç tuş vardır?
+= 88 | 66 | 72 | 100
+> 52’si beyaz, 36’sı siyahtır.
+? Ünlü besteci Beethoven, zamanla hangi duyusunu kaybetmiştir?
+= İşitme | Görme | Koklama | Dokunma
+> Buna karşın 9. Senfoni gibi eserler bestelemiştir.
+? “Gesi Bağları” türküsü hangi ilimizle ilgilidir?
+= Kayseri | Rize | Edirne | Hatay
+> Gesi, Kayseri’de bir yerleşimdir.
+? Âşık Veysel hangi çalgıyla tanınır?
+= Bağlama | Ney | Kanun | Klarnet
+> Âşık Veysel, Sivas’ın Şarkışla ilçesindendir.
+? “Uzun İnce Bir Yoldayım” türküsü kime aittir?
+= Âşık Veysel | Barış Manço | Cem Karaca | Fikret Kızılok
+> Türküde yaşam, uzun bir yola benzetilir.
+? “Bozkırın Tezenesi” diye anılan sanatçı kimdir?
+= Neşet Ertaş | Arif Sağ | Zeki Müren | Kayahan
+> Tezene, bağlama çalmak için kullanılan mızraptır.
+? Ney hangi bitkiden yapılır?
+= Kamış | Çam | Gül | Asma
+> Ney üflemeli bir çalgıdır, tasavvuf müziğinde çok kullanılır.
+T “Arkadaşım Eşek” şarkısını Barış Manço söylemiştir.
+> Barış Manço, çocuklara yaptığı televizyon programıyla da tanınır.
+F Zeybek, Karadeniz yöresinin halk oyunudur.
+> Zeybek Ege yöresinindir. Karadeniz’in halk oyunu horondur.
+# @ Zor
+? “Dört Mevsim” adlı eserin bestecisi kimdir?
+= Vivaldi | Mozart | Bach | Chopin
+> Eserde her mevsim için bir keman konçertosu vardır.
+? “Rondo alla Turca” (Türk Marşı) adlı piyano eseri kime aittir?
+= Mozart | Vivaldi | Verdi | Schubert
+> Mozart bu eserde mehter müziğinden esinlenmiştir.
+? Türkiye’ye 2003’te Eurovision birinciliğini kim kazandırmıştır?
+= Sertab Erener | Ajda Pekkan | Şebnem Paker | Sezen Aksu
+> Şarkının adı “Everyway That I Can”dir.
+? “Popun Kralı” diye anılan şarkıcı kimdir?
+= Michael Jackson | Elvis Presley | Freddie Mercury | Elton John
+> “Ay yürüyüşü” dansıyla da tanınır. Elvis Presley’e ise “rock’n roll’un kralı” denir.
+? “Onuncu Yıl Marşı”nın bestecisi kimdir?
+= Cemal Reşit Rey | Ulvi Cemal Erkin | Osman Zeki Üngör | Hasan Ferit Alnar
+> Marş, 1933’te Cumhuriyet’in onuncu yılı için bestelenmiştir.
+? The Beatles grubu hangi şehirde kurulmuştur?
+= Liverpool | New York | Dublin | Sidney
+> Liverpool, İngiltere’de bir liman şehridir.
+? Ahmed Adnan Saygun’un ünlü oratoryosu hangi şairimizin adını taşır?
+= Yunus Emre | Karacaoğlan | Fuzuli | Nedim
+> Yunus Emre Oratoryosu ilk kez 1946’da Ankara’da seslendirilmiştir.
+? “Kuğu Gölü” balesinin müziğini kim bestelemiştir?
+= Çaykovski | Wagner | Handel | Haydn
+> Çaykovski, “Fındıkkıran” balesinin de bestecisidir.
+T Senfoni orkestrasında en kalabalık grup yaylı çalgılardır.
+> Keman, viyola, çello ve kontrbas bu gruptadır.
+F Müzikte “fortissimo”, çok hafif sesle çalmak demektir.
+> Fortissimo çok kuvvetli demektir. Çok hafif çalmaya pianissimo denir.

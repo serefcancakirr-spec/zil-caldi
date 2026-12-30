@@ -3,7 +3,7 @@
 import { get, onValue, ref, remove, serverTimestamp, set, update, type Unsubscribe } from 'firebase/database';
 import { db, serverNow } from './firebase.ts';
 import type { GameState, Result } from './game-data.ts';
-import { byTarget, cleanName, CLOSE_AFTER_MS, gradeAnswers, hardest, newCode, prepare, standings, uniqueName, type Answer, type Graded, type Hard, type PlayQuestion, type QuestionSet, type TargetRow } from './game-model.ts';
+import { byTarget, cleanName, CLOSE_AFTER_MS, gradeAnswers, hardest, newCode, placeOf, prepare, standings, uniqueName, type Answer, type Graded, type Hard, type PlayQuestion, type QuestionSet, type TargetRow } from './game-model.ts';
 
 export type HostView = { code: string; state: GameState; names: Record<string, string>; answered: number; hard: Hard[]; targets: TargetRow[]; outcomes: Record<string, string>; poolId: string; correctText: string };
 
@@ -34,7 +34,7 @@ export class HostGame {
     const questions = questionSet.questions.map((q) => prepare(q));
     // Codes hold dots, which a database key may not: kept as a list.
     const outcomeList = Object.entries(questionSet.outcomes).map(([code, text]) => ({ code, text }));
-    const state: GameState = { phase: 'lobby', index: -1, count: questions.length, title: questionSet.title, durationMs: seconds * 1000 };
+    const state: GameState = { phase: 'lobby', index: -1, count: questions.length, total: placeOf(questions, 0).total, title: questionSet.title, durationMs: seconds * 1000 };
     for (let attempt = 0; ; attempt++) {
       const code = newCode();
       try {
@@ -174,15 +174,17 @@ export class HostGame {
     if (!state) return;
     if (state.phase === 'question') return this.close();
     const last = state.index >= this.questions.length - 1;
-    if (state.phase === 'reveal') {
+    // No points in a break, so no ranking after it: straight on to the next question.
+    const onward = state.phase === 'reveal' && state.fun && !last;
+    if (state.phase === 'reveal' && !onward) {
       const top = standings(this.names, this.rounds).slice(0, last ? 3 : 5).map(({ name, total, rank }) => ({ name, total, rank }));
-      await update(this.at('state'), { phase: last ? 'end' : 'ranking', top });
+      await update(this.at('state'), { phase: last ? 'end' : 'ranking', top, nextFun: Boolean(this.questions[state.index + 1]?.fun) });
       return;
     }
-    if (state.phase !== 'lobby' && state.phase !== 'ranking') return;
+    if (state.phase !== 'lobby' && state.phase !== 'ranking' && !onward) return;
     const index = state.index + 1;
     const { type, prompt, options, theme, outcome } = this.questions[index];
-    const nextState = { phase: 'question', index, count: state.count, title: state.title, durationMs: state.durationMs, question: { type, prompt, options, label: outcome ? `${theme} · ${outcome}` : theme }, startedAt: serverTimestamp() };
+    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, question: { type, prompt, options, label: outcome ? `${theme} · ${outcome}` : theme }, startedAt: serverTimestamp() };
     await update(this.at(''), { state: nextState, 'live/answered': 0 });
   }
 

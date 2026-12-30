@@ -1,0 +1,87 @@
+# @ Kolay
+? Saklambaçta gözünü yumup sayan kişiye ne denir?
+= Ebe | Hakem | Kaptan | Bekçi
+> Ebe, saydıktan sonra saklananları arar.
+? Satranç tahtasında kaç kare vardır?
+= 64 | 36 | 49 | 100
+> 8 sıra ve 8 sütun vardır: 8 · 8 = 64.
+? Tavlada kaç zar atılır?
+= 2 | 1 | 3 | 4
+> İki zar aynı gelirse oyuncu dört hamle oynar.
+? Tetris’te ne yapılır?
+= Düşen bloklar dizilir. | Balık tutulur. | Araba yarıştırılır. | Yemek pişirilir.
+> Boşluksuz dolan satır silinir ve puan kazandırır.
+? Nintendo oyunlarının kahramanı Süper Mario’nun mesleği nedir?
+= Tesisatçı | Doktor | Pilot | Postacı
+> Kardeşinin adı Luigi’dir.
+? Minecraft dünyası hangi şekillerden oluşur?
+= Küplerden | Toplardan | Halkalardan | Yıldızlardan
+> Neredeyse her şey blok denen küplerle yapılır.
+? Mangala kaç kişiyle oynanır?
+= 2 | 3 | 4 | 5
+> Mangala, taşların kuyulara dağıtıldığı geleneksel bir oyundur.
+? Seksek oyununda çizgilerin üzerinden nasıl geçilir?
+= Tek ayakla sekerek | Yerde yuvarlanarak | Gözler kapalı koşarak | Eller üzerinde yürüyerek
+> Çizgiye basan oyuncu sırasını kaybeder.
+T Taş-kâğıt-makas oyununda kâğıt, taşı yener.
+> Kâğıt taşı sarar, makas kâğıdı keser, taş da makası kırar.
+F Satrançta oyuna siyah taşlar başlar.
+> İlk hamleyi her zaman beyaz yapar.
+# @ Orta
+? Satrançta yalnız çapraz giden taş hangisidir?
+= Fil | At | Kale | Şah
+> Kale düz, at ise L biçiminde gider.
+? Satrançta en güçlü taş hangisidir?
+= Vezir | Kale | At | Piyon
+> Vezir hem düz hem çapraz istediği kadar gidebilir.
+? Pac-Man labirentte kimlerden kaçar?
+= Hayaletlerden | Yılanlardan | Robotlardan | Köpeklerden
+> Büyük noktayı yiyince kısa süre hayaletleri kovalayabilir.
+? Sudoku’da bir rakam aynı satırda en çok kaç kez bulunur?
+= 1 | 2 | 3 | 9
+> Rakamlar satırda, sütunda ve küçük karede tekrar edemez.
+? Türk mangalasında toplam kaç taş kullanılır?
+= 48 | 24 | 36 | 60
+> 12 küçük kuyunun her birine 4 taş konur: 12 · 4 = 48.
+? Jenga oyununda ne yapılır?
+= Kuleden blok çekilir. | Karttan hikâye anlatılır. | Zarla piyon ilerletilir. | Resimden kelime bulunur.
+> Kuleyi yıkan oyuncu kaybeder.
+? Monopoly oyununda en çok ne alınıp satılır?
+= Arsa | Kitap | Hayvan | Yemek
+> Arsasına gelinen oyuncu kira alır.
+? Klasik Rubik küpünün yüzlerinde toplam kaç renk vardır?
+= 6 | 4 | 8 | 9
+> Küpün 6 yüzü vardır ve her yüzün rengi farklıdır.
+T Satrançta şah mat olunca oyun biter.
+> Şah tehdit altındadır ve kurtulacak hamlesi yoktur.
+F Oyun kahramanı Sonic bir tilkidir.
+> Sonic mavi bir kirpidir. Tilki olan, arkadaşı Tails’tir.
+# @ Zor
+? Tetris 1984’te hangi ülkede geliştirilmiştir?
+= Sovyetler Birliği | Amerika Birleşik Devletleri | Güney Kore | Japonya
+> Oyunu Moskova’da yazılımcı Aleksey Pajitnov geliştirmiştir.
+? “Pokémon” sözcüğü hangi iki sözcüğün kısaltmasıdır?
+= Cep canavarı | Güçlü canavar | Küçük dost | Sarı fare
+> İngilizcesi “pocket monster”dır.
+? Siyah ve beyaz taşlarla oynanan Go oyunu nerede doğmuştur?
+= Çin | Mısır | Yunanistan | Meksika
+> Go, dünyanın hâlâ oynanan en eski oyunlarından biridir.
+? Satrançta şah ile kalenin aynı hamlede oynanmasına ne denir?
+= Rok | Pat | Mat | Gambit
+> Rok, şahı güvenli köşeye taşır.
+? Satrançta şahı tehdit altında olmayan oyuncunun hiç yasal hamlesi kalmazsa ne olur?
+= Pat, yani beraberlik | Mat, yani yenilgi | Rok, yani ek hamle | Terfi, yani yeni taş
+> Pat durumunda oyun berabere biter.
+? Rubik küpünün mucidi Ernő Rubik hangi ülkedendir?
+= Macaristan | İtalya | Rusya | İsveç
+> Küpü 1974’te öğrencilerine üç boyutu anlatmak için tasarlamıştır.
+? Mario ilk kez hangi oyunda görünmüştür?
+= Donkey Kong | Pac-Man | Tetris | Space Invaders
+> 1981’de çıkan bu oyunda adı henüz “Jumpman” idi.
+? 1997’de dünya satranç şampiyonu Kasparov’u yenen bilgisayar hangisidir?
+= Deep Blue | AlphaGo | Watson | Stockfish
+> Deep Blue’yu IBM geliştirmiştir.
+T Satrançta karşı kenara ulaşan piyon, başka bir taşa dönüşür.
+> Oyuncular çoğunlukla veziri seçer.
+F Minecraft’ta elmas, taş kazmayla çıkarılabilir.
+> En az demir kazma gerekir. Taş kazmayla kırılırsa elmas düşmez.

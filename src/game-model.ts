@@ -12,12 +12,14 @@ export type SeedQuestion = {
   theme: string;
   /** Learning outcome code of the MEB program, e.g. MAT.9.1.1 (grades 9–11, not English). */
   outcome?: string;
+  /** A break between lesson questions: no points, not in the class results. */
+  fun?: boolean;
 };
 /** One grade and subject: src/questions/<grade>-<subject>.json */
 export type Pool = { grade: string; subject: string; themes: string[]; outcomes: Record<string, string>; questions: SeedQuestion[] };
 export type QuestionSet = { title: string; questions: SeedQuestion[]; outcomes: Record<string, string> };
 /** A question as it is played: options in their final order. */
-export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string };
+export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string; fun?: boolean };
 export type Answer = { choice: number; at: number };
 /** One graded answer: chosen option and points. */
 export type Graded = { c: number; p: number };
@@ -41,7 +43,7 @@ export const mix = <T>(items: T[], random: () => number = Math.random): T[] => {
 };
 
 export const prepare = (seed: SeedQuestion, random: () => number = Math.random): PlayQuestion => {
-  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}) };
+  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}), ...(seed.fun ? { fun: true } : {}) };
   if (seed.type === 'tf') return { type: 'tf', ...common, options: ['Doğru', 'Yanlış'], correct: seed.correct ?? 0 };
   const order = mix(seed.options.map((_, i) => i), random);
   return { type: 'mc', ...common, options: order.map((i) => seed.options[i]), correct: order.indexOf(0) };
@@ -60,7 +62,7 @@ export const gradeAnswers = (question: PlayQuestion, answers: Record<string, Ans
   for (const [uid, answer] of Object.entries(answers)) {
     if (!(answer.choice in counts)) continue;
     counts[answer.choice]++;
-    graded[uid] = { c: answer.choice, p: pointsFor(answer.choice === question.correct, answer.at - startedAt, durationMs) };
+    graded[uid] = { c: answer.choice, p: question.fun ? 0 : pointsFor(answer.choice === question.correct, answer.at - startedAt, durationMs) };
   }
   return { graded, counts };
 };
@@ -79,9 +81,10 @@ export type Hard = { index: number; prompt: string; answer: string; right: numbe
 /** Questions with at least one wrong answer, the lowest share of right answers first. */
 export const hardest = (questions: PlayQuestion[], rounds: Array<Record<string, Graded> | undefined>, limit = 3): Hard[] =>
   questions
-    .map((q, index) => {
+    .flatMap((q, index) => {
+      if (q.fun) return [];
       const all = Object.values(rounds[index] ?? {});
-      return { index, prompt: q.prompt, answer: q.options[q.correct], right: all.filter((g) => g.c === q.correct).length, answered: all.length };
+      return [{ index, prompt: q.prompt, answer: q.options[q.correct], right: all.filter((g) => g.c === q.correct).length, answered: all.length }];
     })
     .filter((row) => row.answered > row.right)
     .sort((a, b) => a.right / a.answered - b.right / b.answered || a.index - b.index)
@@ -132,6 +135,7 @@ export type TargetRow = { target: string; theme: string; outcome?: string; right
 export const byTarget = (questions: PlayQuestion[], rounds: Array<Record<string, Graded> | undefined>): TargetRow[] => {
   const rows = new Map<string, TargetRow>();
   questions.forEach((q, i) => {
+    if (q.fun) return;
     const target = targetOf(q);
     const row = rows.get(target) ?? { target, theme: q.theme, ...(q.outcome ? { outcome: q.outcome } : {}), right: 0, answered: 0 };
     for (const g of Object.values(rounds[i] ?? {})) {
@@ -142,3 +146,19 @@ export const byTarget = (questions: PlayQuestion[], rounds: Array<Record<string,
   });
   return [...rows.values()].filter((r) => r.answered > 0).sort((a, b) => a.right / a.answered - b.right / b.answered);
 };
+
+export const LEVELS = ['Kolay', 'Orta', 'Zor'] as const;
+export type Level = (typeof LEVELS)[number];
+export type FunQuestion = SeedQuestion & { level: string };
+export const FUN_EVERY = 5;
+/** The usual level of the fun questions: grades 5–6 easy, 7–8 medium, 9–11 hard. */
+export const levelFor = (grade: string): Level => (Number(grade) <= 6 ? 'Kolay' : Number(grade) <= 8 ? 'Orta' : 'Zor');
+/** Adds one fun question of this level after every fifth lesson question, each time from another topic. */
+export const withFun = (lesson: SeedQuestion[], fun: readonly FunQuestion[], level: Level, played: ReadonlySet<string> = new Set(), random: () => number = Math.random): SeedQuestion[] => {
+  const mine: SeedQuestion[] = fun.filter((q) => q.level === level).map(({ level: _, ...q }) => q);
+  const pool: Pool = { grade: '', subject: '', themes: [], outcomes: {}, questions: mine };
+  const breaks = pickQuestions(pool, [...new Set(mine.map(targetOf))], Math.floor(lesson.length / FUN_EVERY), played, random);
+  return lesson.flatMap((q, i) => ((i + 1) % FUN_EVERY === 0 ? [q, breaks[(i + 1) / FUN_EVERY - 1]] : [q]));
+};
+/** "Soru 6 / 10": the breaks are not counted. */
+export const placeOf = (questions: ReadonlyArray<{ fun?: boolean }>, index: number) => ({ no: questions.slice(0, index + 1).filter((q) => !q.fun).length, total: questions.filter((q) => !q.fun).length, fun: Boolean(questions[index]?.fun) });

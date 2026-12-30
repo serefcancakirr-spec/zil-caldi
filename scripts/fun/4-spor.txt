@@ -1,0 +1,87 @@
+# @ Kolay
+? Futbolda bir takım maça sahada kaç oyuncuyla başlar?
+= 11 | 9 | 10 | 12
+> Kaleci de bu 11 kişinin içindedir.
+? Basketbolda bir takımın sahada kaç oyuncusu olur?
+= 5 | 6 | 7 | 11
+> Yedekler kenarda bekler, oyun durunca değişiklik yapılır.
+? Voleybolda top neyin üzerinden karşıya atılır?
+= Filenin | Kalenin | Potanın | Duvarın
+> Bir takım topa en çok üç kez vurup karşıya geçirmelidir.
+? Futbolda ceza sahasında topu eliyle tutabilen oyuncu kimdir?
+= Kaleci | Forvet | Stoper | Kaptan
+> Öteki oyuncular topa bilerek elle dokunursa faul olur.
+? Futbolda kırmızı kart gören oyuncuya ne olur?
+= Oyundan çıkar | Penaltı kullanır | Kaleye geçer | Takım kaptanı olur
+> Takımı maçı bir kişi eksik tamamlar.
+? Hangisi suda yapılan bir spordur?
+= Kürek | Güreş | Okçuluk | Eskrim
+> Kürekte takımlar tekneleriyle yarışır.
+? Teniste topa ne ile vurulur?
+= Raket | Eldiven | Sopa | Ayak
+> Badminton ve masa tenisi de raketle oynanır.
+? Yarışlarda birinciye hangi madalya verilir?
+= Altın | Gümüş | Bronz | Bakır
+> İkinciye gümüş, üçüncüye bronz madalya verilir.
+T Basketbolda uzak çizginin gerisinden atılan basket 3 sayıdır.
+> Çizginin içinden atılan basket 2, serbest atış 1 sayıdır.
+F Bir futbol maçı üç devre oynanır.
+> 45’er dakikalık iki devre oynanır.
+# @ Orta
+? “Filenin Sultanları” hangi takımımızın lakabıdır?
+= Kadın voleybol millî takımı | Kadın hentbol millî takımı | Erkek futbol millî takımı | Erkek güreş millî takımı
+> Takım, 2023’te Avrupa şampiyonu olmuştur.
+? “12 Dev Adam” hangi spordaki millî takımımızın adıdır?
+= Basketbol | Voleybol | Futbol | Sutopu
+> Takım, 2010 Dünya Şampiyonası’nda ikinci olmuştur.
+? Olimpiyat bayrağında kaç halka vardır?
+= 5 | 4 | 6 | 7
+> Halkalar, sporla birleşen beş kıtayı simgeler.
+? Maraton koşusu yaklaşık kaç kilometredir?
+= 42 | 10 | 21 | 60
+> Tam uzunluğu 42 kilometre 195 metredir.
+? Voleybolda bir takımın sahada kaç oyuncusu olur?
+= 6 | 5 | 7 | 9
+> Oyuncular servis hakkı kazandıkça saat yönünde yer değiştirir.
+? Kırkpınar Yağlı Güreşleri hangi ilde yapılır?
+= Edirne | Bursa | Samsun | Konya
+> Birinciye “başpehlivan” denir.
+? Türkiye, 2002 FIFA Dünya Kupası’nı kaçıncı bitirmiştir?
+= Üçüncü | Birinci | İkinci | Beşinci
+> Turnuva Güney Kore ve Japonya’da düzenlenmiştir.
+? Araba yarışlarında siyah beyaz damalı bayrak neyi gösterir?
+= Yarışın bittiğini | Yağmur yağdığını | Kaza olduğunu | Yakıtın azaldığını
+> Bayrak, bitiş çizgisinde sallanır.
+T Yaz Olimpiyat Oyunları kural olarak dört yılda bir düzenlenir.
+> 2020 oyunları salgın nedeniyle bir yıl ertelenmişti.
+F Basketbolda topa bilerek ayakla vurmak serbesttir.
+> Bu bir kural ihlalidir, top karşı takıma geçer.
+# @ Zor
+? Naim Süleymanoğlu hangi sporda üç kez olimpiyat şampiyonu olmuştur?
+= Halter | Güreş | Boks | Judo
+> 1988, 1992 ve 1996’da altın madalya kazanmıştır. Lakabı “Cep Herkülü”dür.
+? Wimbledon hangi sporun ünlü turnuvasıdır?
+= Tenis | Golf | Kriket | Binicilik
+> Turnuva Londra’da çim kortlarda oynanır.
+? İlk modern olimpiyat oyunları 1896’da hangi şehirde yapılmıştır?
+= Atina | Paris | Londra | Roma
+> Antik olimpiyatlar da Yunanistan’da, Olympia’da yapılırdı.
+? 2009’da 100 metreyi 9,58 saniyede koşan atlet kimdir?
+= Usain Bolt | Carl Lewis | Tyson Gay | Michael Johnson
+> Jamaikalı atlet bu dereceyi Berlin’de yapmıştır.
+? Mete Gazoz, Tokyo 2020’de hangi sporda altın madalya kazanmıştır?
+= Okçuluk | Yüzme | Atıcılık | Bisiklet
+> Bu, Türkiye’nin okçulukta kazandığı ilk olimpiyat altınıdır.
+? 2000 yılında UEFA Kupası’nı kazanan Türk takımı hangisidir?
+= Galatasaray | Fenerbahçe | Beşiktaş | Trabzonspor
+> Finalde Arsenal’i penaltılarla yenmiştir.
+? Dekatlonda sporcular kaç farklı dalda yarışır?
+= 10 | 5 | 7 | 12
+> “Deka” on demektir. Yarış iki gün sürer.
+? 1976 Olimpiyatları’nda jimnastikte ilk kez tam puan alan sporcu kimdir?
+= Nadia Comaneci | Simone Biles | Olga Korbut | Larisa Latynina
+> Tabela 10,00 gösteremediği için ekranda 1,00 yazmıştır.
+T Cirit, at üstünde oynanan geleneksel bir spordur.
+> Atlılar birbirine değnek atarak puan toplar.
+F Golfte en çok vuruş yapan oyuncu kazanır.
+> Topu deliklere en az vuruşla sokan oyuncu kazanır.

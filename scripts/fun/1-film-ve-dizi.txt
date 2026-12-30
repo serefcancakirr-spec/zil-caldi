@@ -1,0 +1,87 @@
+# @ Kolay
+? “Kayıp Balık Nemo” filminde Nemo hangi tür balıktır?
+= Palyaço balığı | Köpek balığı | Kılıç balığı | Ton balığı
+> Nemo turuncu, beyaz çizgili bir palyaço balığıdır.
+? “Oyuncak Hikâyesi” filmindeki kovboy oyuncağın adı nedir?
+= Woody | Buzz | Rex | Slinky
+> Buzz uzay kahramanı, Rex dinozor, Slinky ise yaylı köpektir.
+? “Aslan Kral” filminde kral Mufasa’nın yavrusu kimdir?
+= Simba | Scar | Timon | Pumbaa
+> Scar, Simba’nın amcasıdır. Timon ve Pumbaa ise dostlarıdır.
+? “Karlar Ülkesi” filmindeki kardan adamın adı nedir?
+= Olaf | Sven | Kristoff | Hans
+> Olaf sıcak sarılmaları sever. Sven bir ren geyiğidir.
+? Örümcek Adam’ın maskesinin altındaki kahraman kimdir?
+= Peter Parker | Bruce Wayne | Clark Kent | Tony Stark
+> Bruce Wayne Batman, Clark Kent Süpermen, Tony Stark ise Demir Adam’dır.
+? “Ratatuy” filminde harika yemekler yapan hayvan hangisidir?
+= Fare | Kedi | Tavşan | Sincap
+> Remy adındaki fare, Paris’te bir restoranın mutfağında yemek yapar.
+? “Arabalar” filmindeki kırmızı yarış arabası kimdir?
+= Şimşek McQueen | Mater | Sally | Luigi
+> Kapısında 95 numarası vardır.
+? Shrek ne renktir?
+= Yeşil | Mavi | Mor | Turuncu
+> Shrek bataklıkta yaşayan yeşil bir devdir.
+T Süpermen’i güçsüz bırakan taşın adı kriptonittir.
+> Kriptonit, Süpermen’in doğduğu Kripton gezegeninden gelir.
+F “Evde Tek Başına” filminin baş kahramanı bir yetişkindir.
+> Kahraman, 8 yaşındaki Kevin’dir. Evi hırsızlara karşı korur.
+# @ Orta
+? Harry Potter büyücülüğü hangi okulda öğrenir?
+= Hogwarts | Narnia | Wakanda | Gondor
+> Narnia, Wakanda ve Gondor başka hikâyelerdeki ülkelerdir.
+? “Yüzüklerin Efendisi” filmlerinde yüzüğü taşıma görevi kime verilir?
+= Frodo | Gandalf | Legolas | Aragorn
+> Frodo bir hobbittir. Yolculukta ona dostu Sam eşlik eder.
+? “Charlie’nin Çikolata Fabrikası” filminde fabrikanın sahibi kimdir?
+= Willy Wonka | Charlie Bucket | Augustus Gloop | Joe Dede
+> Willy Wonka, altın bileti bulan çocukları fabrikasında gezdirir.
+? “Ters Yüz” filminde mavi renkli duygu hangisidir?
+= Üzüntü | Neşe | Öfke | Tiksinti
+> Neşe sarı, Öfke kırmızı, Tiksinti ise yeşildir.
+? “Coco” filmi hangi ülkenin geleneklerini anlatır?
+= Meksika | İtalya | Japonya | Hindistan
+> Film, Meksika’daki Ölüler Günü kutlamasında geçer.
+? Batman hangi şehri korur?
+= Gotham | Metropolis | Asgard | Atlantis
+> Metropolis, Süpermen’in şehridir.
+? Kara Panter hangi hayalî ülkenin kralıdır?
+= Wakanda | Arendelle | Narnia | Orta Dünya
+> Arendelle ise “Karlar Ülkesi” filmindeki krallıktır.
+? “Jurassic Park” filminde dinozor DNA’sı nereden elde edilir?
+= Kehribardaki sivrisinekten | Buzulun içindeki yumurtadan | Müzedeki dev iskeletten | Denizdeki eski bir balıktan
+> Filmde sivrisineğin, dinozorların kanını emdiği anlatılır. Gerçekte DNA o kadar uzun süre bozulmadan kalamaz.
+T “Yıldız Savaşları” filmlerinde Darth Vader, Luke’un babasıdır.
+> Sinema tarihinin en ünlü sürprizlerinden biridir.
+F “VOL·İ” filminin kahramanı bir uzaylıdır.
+> VOL·İ, Dünya’daki çöpleri toplayan küçük bir robottur.
+# @ Zor
+? 1997 yapımı “Titanik” filminin yönetmeni kimdir?
+= James Cameron | Steven Spielberg | Christopher Nolan | Peter Jackson
+> James Cameron, “Avatar” filmini de yönetmiştir.
+? “E.T.” ve “Jurassic Park” filmlerinin yönetmeni kimdir?
+= Steven Spielberg | George Lucas | Tim Burton | Ridley Scott
+> George Lucas ise “Yıldız Savaşları”nı yaratmıştır.
+? “Narnia Günlükleri”nin yazarı kimdir?
+= C. S. Lewis | J. R. R. Tolkien | Roald Dahl | Jules Verne
+> Tolkien “Yüzüklerin Efendisi”ni, Roald Dahl “Charlie’nin Çikolata Fabrikası”nı yazmıştır.
+? Disney’in ilk uzun metrajlı çizgi filmi hangisidir?
+= Pamuk Prenses ve Yedi Cüceler | Uyuyan Güzel ve Üç İyi Peri | Külkedisi ve Cam Ayakkabı | Pinokyo ve Konuşan Çekirge
+> Film ilk kez 1937’de gösterilmiştir.
+? “Ruhların Kaçışı” adlı Japon animasyonunun yönetmeni kimdir?
+= Hayao Miyazaki | Akira Kurosawa | Osamu Tezuka | Isao Takahata
+> Film, 2003’te en iyi animasyon dalında Oscar kazanmıştır.
+? Lumière Kardeşler 1895’teki ünlü film gösterimini hangi şehirde yapmıştır?
+= Paris | Londra | Berlin | Roma
+> Bu gösterim, sinemanın başlangıcı sayılır.
+? Melon şapkası ve bastonuyla tanınan “Şarlo”yu kim oynamıştır?
+= Charlie Chaplin | Buster Keaton | Harold Lloyd | Stan Laurel
+> Chaplin, sessiz sinemanın en ünlü oyuncularındandır.
+? Sinemada “dublaj” ne demektir?
+= Konuşmaları yeniden seslendirmek | Sahneleri siyah beyaza çevirmek | Filmin afişini hazırlamak | Tehlikeli sahnelerde oynamak
+> Tehlikeli sahnelerde oyuncunun yerine geçen kişiye ise dublör denir.
+T “Yüzüklerin Efendisi” filmleri Yeni Zelanda’da çekilmiştir.
+> Yönetmen Peter Jackson da Yeni Zelandalıdır.
+F Harry Potter kitaplarının yazarı J. K. Rowling, Amerikalıdır.
+> Rowling, Birleşik Krallık’tandır.

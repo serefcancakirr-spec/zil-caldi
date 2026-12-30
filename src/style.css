@@ -137,3 +137,4 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .b-top li span:first-child { width: 1.2em; } .b-top li span:nth-child(2) { flex: 1; overflow-wrap: anywhere; }
 .b-top .first { background: var(--red); color: #fff; }
 @media (prefers-reduced-motion: reduce) { .time-bar div { transition: none; } }
+.fun .block { margin-top: 18px; }

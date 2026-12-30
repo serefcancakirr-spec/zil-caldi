@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { parseOwn } from '../scripts/own-questions.ts';
-import { byTarget, cleanCode, cleanName, gradeAnswers, hardest, newCode, pickQuestions, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, type PlayQuestion, type Pool } from '../src/game-model.ts';
+import { byTarget, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
 
 const dir = new URL('../src/questions/', import.meta.url);
 const pools = readdirSync(dir).filter((f) => f !== 'index.json').map((f) => ({ id: f.replace('.json', ''), pool: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Pool }));
@@ -136,4 +136,47 @@ test('own questions for grades 5, 6, 7, 10 and 11: 3 multiple choice + 1 true/fa
     assert.equal(Object.keys(official).length, count);
     for (const { id, pool } of mine) for (const x of pool.questions) assert.doesNotMatch(x.explanation, /(birinci|ikinci|üçüncü|dördüncü|ilk|son) (seçenek|şık)/i, id);
   }
+});
+
+test('fun questions: 6 topics × 3 levels × 10, safe format, up to date', () => {
+  const fun = JSON.parse(readFileSync(new URL('../src/fun.json', import.meta.url), 'utf8')) as FunQuestion[];
+  assert.equal(fun.length, 180);
+  assert.equal(new Set(fun.map((q) => q.prompt)).size, 180);
+  const topics = [...new Set(fun.map((q) => q.theme))];
+  assert.equal(topics.length, 6);
+  for (const t of topics) for (const level of LEVELS) {
+    const mine = fun.filter((q) => q.theme === t && q.level === level);
+    assert.deepEqual([mine.length, mine.filter((q) => q.type === 'tf').length], [10, 2], `${t} ${level}`);
+  }
+  const files = readdirSync(new URL('../scripts/fun/', import.meta.url)).sort();
+  assert.deepEqual(files.flatMap((f) => parseOwn(readFileSync(new URL(`../scripts/fun/${f}`, import.meta.url), 'utf8'), () => undefined).map((q) => [q.theme, q.prompt, q.options, q.explanation])), fun.map((q) => [q.level, q.prompt, q.options, q.explanation]), 'run node scripts/make-fun.ts');
+  const mc = fun.filter((q) => q.type !== 'tf');
+  for (const q of mc) assert.equal(new Set(q.options).size, 4, q.prompt);
+  assert.ok(mc.filter((q) => q.options.slice(1).every((o) => o.length < q.options[0].length)).length / mc.length < 0.35, 'the right answer is too often the longest');
+  for (const q of fun) assert.ok(q.prompt.length <= 320 && q.options.every((o) => o.length <= 90) && q.explanation.length <= 420, q.prompt);
+});
+
+test('fun questions in a game: after every fifth lesson question, by level, new ones first, no points, not in the results', () => {
+  const fun = JSON.parse(readFileSync(new URL('../src/fun.json', import.meta.url), 'utf8')) as FunQuestion[];
+  assert.deepEqual(['5', '6', '7', '8', '9', '11'].map(levelFor), ['Kolay', 'Kolay', 'Orta', 'Orta', 'Zor', 'Zor']);
+  const lesson = pools.find((p) => p.id === '5-fen')!.pool.questions;
+  for (const [n, breaks] of [[4, 0], [5, 1], [10, 2], [12, 2], [20, 4]]) {
+    const all = withFun(lesson.slice(0, n), fun, 'Kolay');
+    assert.deepEqual(all.flatMap((q, i) => (q.fun ? [i] : [])), Array.from({ length: breaks }, (_, i) => 6 * i + 5));
+    assert.deepEqual(all.filter((q) => !q.fun), lesson.slice(0, n));
+    const mine = all.filter((q) => q.fun);
+    assert.equal(new Set(mine.map((q) => q.theme)).size, breaks, 'each from another topic');
+    for (const q of mine) assert.equal(fun.find((f) => f.prompt === q.prompt)!.level, 'Kolay');
+  }
+  const old = new Set(fun.filter((q) => q.level === 'Zor').map((q) => q.prompt).filter((_, i) => i % 10 !== 3));
+  for (const q of withFun(lesson.slice(0, 20), fun, 'Zor', old).filter((x) => x.fun)) assert.ok(!old.has(q.prompt));
+  const played = withFun(lesson.slice(0, 5), fun, 'Orta').map((q) => prepare(q));
+  assert.deepEqual(placeOf(played, 4), { no: 5, total: 5, fun: false });
+  assert.deepEqual(placeOf(played, 5), { no: 5, total: 5, fun: true });
+  const last = played[5], wrong = last.correct === 0 ? 1 : 0;
+  const { graded } = gradeAnswers(last, { a: { choice: last.correct, at: 1 }, b: { choice: wrong, at: 1 } }, 0, 1000);
+  assert.deepEqual([graded.a.p, graded.b.p], [0, 0]);
+  const rounds = [undefined, undefined, undefined, undefined, undefined, graded];
+  assert.deepEqual(hardest(played, rounds), []);
+  assert.deepEqual(byTarget(played, rounds), []);
 });

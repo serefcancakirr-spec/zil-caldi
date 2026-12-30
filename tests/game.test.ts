@@ -23,6 +23,9 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await teacher.getByText('Öğrenme çıktıları (').first().click();
   await shot(teacher, '1-ogretmen-secim');
   await teacher.getByRole('button', { name: '5', exact: true }).click();
+  await teacher.getByRole('checkbox', { name: 'Araya eğlence sorusu koy' }).check();
+  assert.equal(await teacher.getByRole('button', { name: 'Zor', exact: true }).getAttribute('aria-pressed'), 'true', 'grade 9: hard');
+  await shot(teacher, '1b-ogretmen-eglence');
   await teacher.getByRole('button', { name: 'Oyunu aç' }).click();
   const code = (await teacher.locator('.code-big').innerText()).replace(/\D/g, '');
   assert.match(code, /^\d{6}$/);
@@ -136,8 +139,24 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
     await p1.locator('.tile').nth(keys[i].correct).click();
     await p2.locator('.tile').nth(keys[i].correct).click();
     await p1.getByText('Doğru!').waitFor({ timeout: 10000 });
-    await teacher.getByRole('button', { name: i === 4 ? 'Kazananları göster' : 'Sıralamayı göster' }).click();
+    await teacher.getByRole('button', { name: 'Sıralamayı göster' }).click();
   }
+  // After the fifth lesson question comes a fun question: no points, not in the class results.
+  await board.getByText('5 soru bitti, sırada eğlence molası').waitFor();
+  const before = (await peek(`games/${code}/results`)) as Record<string, { total: number }>;
+  await teacher.getByRole('button', { name: 'Eğlence molası' }).click();
+  await p1.getByText('Eğlence molası · puan yok').waitFor();
+  await shot(board, '10b-tahta-eglence');
+  await shot(p1, '10c-ogrenci-eglence');
+  await p2.getByText('Eğlence molası · puan yok').waitFor();
+  await shot(p2, '10e-ogrenci-eglence-dar');
+  await p1.locator('.tile').nth(keys[5].correct).click();
+  await p2.locator('.tile').nth(keys[5].correct).click();
+  await p1.getByText('Bu soru eğlence içindi, puan yok.').waitFor({ timeout: 10000 });
+  await shot(p1, '10d-ogrenci-eglence-dogru');
+  const after = (await peek(`games/${code}/results`)) as Record<string, { total: number }>;
+  for (const who of Object.keys(before)) assert.equal(after[who].total, before[who].total);
+  await teacher.getByRole('button', { name: 'Kazananları göster' }).click();
   await board.getByText('Tebrikler!').waitFor();
   assert.equal(await board.locator('li').count(), 3);
   await shot(board, '11-tahta-kazananlar');
@@ -146,6 +165,7 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await shot(p1, '12-ogrenci-son');
   await teacher.getByText('Öğrenme çıktılarına göre sınıf').waitFor();
   assert.match(await teacher.locator('[data-testid=targets]').innerText(), /MAT\.9\.1\.\d/);
+  assert.equal(await teacher.getByText(/^(Film ve Dizi|Müzik|Spor|Oyunlar|İlginç Bilgiler|Türk Sineması)/).count(), 0);
   await shot(teacher, '13-ogretmen-rapor');
 
   // The database agrees: totals are the sum of the graded rounds, and no answer was refused.

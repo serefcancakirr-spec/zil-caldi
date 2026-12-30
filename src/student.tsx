@@ -2,7 +2,7 @@ import { get, ref, serverTimestamp, set } from 'firebase/database';
 import { useEffect, useState } from 'react';
 import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
-import type { GameState, Result } from './game-data.ts';
+import { numberText, type GameState, type Result } from './game-data.ts';
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
 import { Bell, Brand, LETTERS, Message, Offline, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
 
@@ -132,7 +132,7 @@ function InGame({ code, uid }: { code: string; uid: string }) {
           {ask}
           <Bell size="7rem" tone="yellow" />
           <h1>{last.right ? 'Doğru!' : last.answered ? 'Bu sefer olmadı' : 'Süre yetmedi'}</h1>
-          <p className="gain">{last.right ? `+${showPoints(last.points)} puan` : `Doğrusu: ${right}`}</p>
+          <p className="gain">{last.right ? (state.fun ? 'Bu soru eğlence içindi, puan yok.' : `+${showPoints(last.points)} puan`) : `Doğrusu: ${right}`}</p>
           <p className="lead">{state.explanation}</p>
           <Score result={result} />
           <Offline />
@@ -182,7 +182,7 @@ function Question({ back, code, uid, state, name, total }: { back: () => void; c
 
   return (
     <main className="page narrow play">
-      <Brand back={back} right={`Soru ${state.index + 1} / ${state.count}`} />
+      <Brand back={back} right={state.fun ? 'Eğlence' : numberText(state)} />
       <h1 className="card prompt">{question.prompt}</h1>
       <TimeBar left={left} of={state.durationMs ?? 0} />
       <div className="choices">
@@ -194,7 +194,7 @@ function Question({ back, code, uid, state, name, total }: { back: () => void; c
         ))}
       </div>
       <p className="play-note" role="status">
-        {error || (answer ? 'Cevabın alındı. Süre bitince doğrusunu göreceksin.' : left === 0 ? 'Süre bitti.' : '')}
+        {error || (answer ? 'Cevabın alındı. Süre bitince doğrusunu göreceksin.' : left === 0 ? 'Süre bitti.' : state.fun ? numberText(state) : '')}
       </p>
       <footer className="play-foot">
         <span>{name}</span>

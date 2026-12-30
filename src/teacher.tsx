@@ -3,9 +3,10 @@ import { onValue, ref } from 'firebase/database';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Ask, goHome, useBack } from './back.tsx';
 import { auth, db, signInTeacher } from './firebase.ts';
-import { pickQuestions, showCode, targetOf, type Pool } from './game-model.ts';
+import { LEVELS, levelFor, pickQuestions, showCode, targetOf, withFun, type Level, type Pool } from './game-model.ts';
+import { numberText } from './game-data.ts';
 import { HostGame, type HostView } from './host-game.ts';
-import { addPlayed, GRADES, loadPool, POOLS, readPlayed } from './question-pools.ts';
+import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
 import { SoloQr, JoinQr } from './qr.tsx';
 import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue } from './shared.tsx';
 import { AskToJoin, hasAsked, Invite, noteAsked, TeacherList, type Request } from './teachers.tsx';
@@ -135,12 +136,14 @@ function Desk({ uid }: { uid: string }) {
       key={preset?.poolId ?? ''}
       preset={preset}
       error={error}
-      start={async (poolId, pool, targets, count, seconds) => {
+      start={async (poolId, pool, targets, count, seconds, fun) => {
         setError('');
         try {
-          const questions = pickQuestions(pool, targets, count, readPlayed());
+          const lesson = pickQuestions(pool, targets, count, readPlayed());
+          const questions = fun ? withFun(lesson, await loadFun(), fun, readPlayed(FUN)) : lesson;
           game.current = await HostGame.create(uid, poolId, { title: `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, setView);
-          addPlayed(questions.map((q) => q.prompt));
+          addPlayed(lesson.map((q) => q.prompt));
+          addPlayed(questions.filter((q) => q.fun).map((q) => q.prompt), FUN);
         } catch {
           setError('Oyun açılamadı. İnterneti kontrol edip yeniden dene.');
         }
@@ -149,7 +152,7 @@ function Desk({ uid }: { uid: string }) {
   );
 }
 
-type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number) => Promise<void>;
+type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number, fun: Level | null) => Promise<void>;
 
 function Setup({ owner, waiting, people, preset, error, start }: { owner: boolean; waiting: number; people: () => void; preset: Preset | null; error: string; start: Start }) {
   const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
@@ -158,6 +161,9 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
   const [chosen, setChosen] = useState<Set<string>>(new Set(preset?.targets));
   const [count, setCount] = useState(10);
   const [seconds, setSeconds] = useState(30);
+  const [fun, setFun] = useState(false);
+  /** Empty until the teacher chooses another level than the usual one of the grade. */
+  const [level, setLevel] = useState<Level | null>(null);
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
 
@@ -250,6 +256,14 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
         <>
           <Picks label="Soru sayısı" values={[5, 10, 15, 20]} value={count} show={String} choose={setCount} />
           <Picks label="Soru başına süre" values={[20, 30, 45, 60, 90]} value={seconds} show={(s) => `${s} sn`} choose={setSeconds} />
+          <section className="card fun">
+            <label className="check">
+              <input type="checkbox" checked={fun} onChange={() => setFun(!fun)} />
+              <strong>Araya eğlence sorusu koy</strong>
+            </label>
+            <p className="small">Her 5 ders sorusundan sonra 1 tane gelir: film, müzik, spor, oyun, ilginç bilgi. Puan vermez.</p>
+            {fun && <Picks label="Eğlence seviyesi" values={[...LEVELS]} value={level ?? levelFor(grade)} show={String} choose={setLevel} />}
+          </section>
           <div className="bottom">
             {error && <p className="error">{error}</p>}
             <p className="small">{chosen.size === 0 ? 'Önce en az bir tema seç.' : available < count ? `Seçtiğin yerde ${available} soru var, oyun ${available} soruluk olur.` : `Seçtiğin yerde ${available} soru var. Her çıktıdan sırayla soru gelir.`}</p>
@@ -258,7 +272,7 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
               disabled={busy || available === 0}
               onClick={async () => {
                 setBusy(true);
-                await start(poolId, pool, [...chosen], count, seconds);
+                await start(poolId, pool, [...chosen], count, seconds, fun ? (level ?? levelFor(grade)) : null);
                 setBusy(false);
               }}
             >
@@ -295,7 +309,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
   const left = useTimeLeft(state.phase === 'question' ? state.startedAt : undefined, state.durationMs);
   const players = Object.entries(names);
   const last = state.index >= state.count - 1;
-  const label = { lobby: 'Zili çal, başlat', question: 'Süreyi bitir', closed: 'Cevaplar sayılıyor…', reveal: last ? 'Kazananları göster' : 'Sıralamayı göster', ranking: 'Sonraki soru', end: '' }[state.phase];
+  const label = { lobby: 'Zili çal, başlat', question: 'Süreyi bitir', closed: 'Cevaplar sayılıyor…', reveal: last ? 'Kazananları göster' : state.fun ? 'Derse dön' : 'Sıralamayı göster', ranking: state.nextFun ? 'Eğlence molası' : 'Sonraki soru', end: '' }[state.phase];
   const press = async () => {
     setBusy(true);
     try {
@@ -332,7 +346,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
       {state.question && state.phase !== 'lobby' && state.phase !== 'end' && (
         <>
           <p className="small strong">
-            Soru {state.index + 1} / {state.count} · {state.question.label}
+            {numberText(state)} · {state.question.label}
           </p>
           <h1 className="card prompt">{state.question.prompt}</h1>
           <p className="answer">

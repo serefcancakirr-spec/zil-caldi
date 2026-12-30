@@ -1,6 +1,6 @@
 import QRCode from 'qrcode';
 import { useEffect, useRef, useState } from 'react';
-import type { GameState, Live } from './game-data.ts';
+import { numberText, type GameState, type Live } from './game-data.ts';
 import { cleanCode, showCode, showPoints } from './game-model.ts';
 import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
@@ -67,7 +67,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     );
 
   const q = state.question;
-  const number = `Soru ${state.index + 1} / ${state.count}`;
+  const number = numberText(state);
   let body;
   if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} />;
   else if ((state.phase === 'question' || state.phase === 'closed') && q) {
@@ -123,10 +123,11 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     );
   } else if (state.phase === 'ranking' || state.phase === 'end') {
     const end = state.phase === 'end';
-    const leftOver = state.count - state.index - 1;
+    const done = state.no ?? state.index + 1;
+    const leftOver = (state.total ?? state.count) - done;
     body = (
       <>
-        <Brand right={end ? state.title : `${state.index + 1} soru bitti, ${leftOver} soru kaldı`} />
+        <Brand right={end ? state.title : `${done} soru bitti, ${state.nextFun ? 'sırada eğlence molası' : `${leftOver} soru kaldı`}`} />
         <div className="b-top">
           <div className="b-top-title">
             <Bell size="17em" />
@@ -161,7 +162,7 @@ function Lobby({ code, state, names }: { code: string; state: GameState; names: 
   }, [code]);
   return (
     <>
-      <Brand right={`${state.title} · ${state.count} soru`} />
+      <Brand right={`${state.title} · ${state.total ?? state.count} soru`} />
       <div className="card b-code">
         <div>
           <h1>Karekodu okut ya da siteye girip kodu yaz</h1>

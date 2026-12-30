@@ -1,0 +1,2342 @@
+[
+ {
+  "prompt": "“Kayıp Balık Nemo” filminde Nemo hangi tür balıktır?",
+  "options": [
+   "Palyaço balığı",
+   "Köpek balığı",
+   "Kılıç balığı",
+   "Ton balığı"
+  ],
+  "explanation": "Nemo turuncu, beyaz çizgili bir palyaço balığıdır.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Oyuncak Hikâyesi” filmindeki kovboy oyuncağın adı nedir?",
+  "options": [
+   "Woody",
+   "Buzz",
+   "Rex",
+   "Slinky"
+  ],
+  "explanation": "Buzz uzay kahramanı, Rex dinozor, Slinky ise yaylı köpektir.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Aslan Kral” filminde kral Mufasa’nın yavrusu kimdir?",
+  "options": [
+   "Simba",
+   "Scar",
+   "Timon",
+   "Pumbaa"
+  ],
+  "explanation": "Scar, Simba’nın amcasıdır. Timon ve Pumbaa ise dostlarıdır.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Karlar Ülkesi” filmindeki kardan adamın adı nedir?",
+  "options": [
+   "Olaf",
+   "Sven",
+   "Kristoff",
+   "Hans"
+  ],
+  "explanation": "Olaf sıcak sarılmaları sever. Sven bir ren geyiğidir.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Örümcek Adam’ın maskesinin altındaki kahraman kimdir?",
+  "options": [
+   "Peter Parker",
+   "Bruce Wayne",
+   "Clark Kent",
+   "Tony Stark"
+  ],
+  "explanation": "Bruce Wayne Batman, Clark Kent Süpermen, Tony Stark ise Demir Adam’dır.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Ratatuy” filminde harika yemekler yapan hayvan hangisidir?",
+  "options": [
+   "Fare",
+   "Kedi",
+   "Tavşan",
+   "Sincap"
+  ],
+  "explanation": "Remy adındaki fare, Paris’te bir restoranın mutfağında yemek yapar.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Arabalar” filmindeki kırmızı yarış arabası kimdir?",
+  "options": [
+   "Şimşek McQueen",
+   "Mater",
+   "Sally",
+   "Luigi"
+  ],
+  "explanation": "Kapısında 95 numarası vardır.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Shrek ne renktir?",
+  "options": [
+   "Yeşil",
+   "Mavi",
+   "Mor",
+   "Turuncu"
+  ],
+  "explanation": "Shrek bataklıkta yaşayan yeşil bir devdir.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Süpermen’i güçsüz bırakan taşın adı kriptonittir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Kriptonit, Süpermen’in doğduğu Kripton gezegeninden gelir.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Evde Tek Başına” filminin baş kahramanı bir yetişkindir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Kahraman, 8 yaşındaki Kevin’dir. Evi hırsızlara karşı korur.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Harry Potter büyücülüğü hangi okulda öğrenir?",
+  "options": [
+   "Hogwarts",
+   "Narnia",
+   "Wakanda",
+   "Gondor"
+  ],
+  "explanation": "Narnia, Wakanda ve Gondor başka hikâyelerdeki ülkelerdir.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Yüzüklerin Efendisi” filmlerinde yüzüğü taşıma görevi kime verilir?",
+  "options": [
+   "Frodo",
+   "Gandalf",
+   "Legolas",
+   "Aragorn"
+  ],
+  "explanation": "Frodo bir hobbittir. Yolculukta ona dostu Sam eşlik eder.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Charlie’nin Çikolata Fabrikası” filminde fabrikanın sahibi kimdir?",
+  "options": [
+   "Willy Wonka",
+   "Charlie Bucket",
+   "Augustus Gloop",
+   "Joe Dede"
+  ],
+  "explanation": "Willy Wonka, altın bileti bulan çocukları fabrikasında gezdirir.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Ters Yüz” filminde mavi renkli duygu hangisidir?",
+  "options": [
+   "Üzüntü",
+   "Neşe",
+   "Öfke",
+   "Tiksinti"
+  ],
+  "explanation": "Neşe sarı, Öfke kırmızı, Tiksinti ise yeşildir.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Coco” filmi hangi ülkenin geleneklerini anlatır?",
+  "options": [
+   "Meksika",
+   "İtalya",
+   "Japonya",
+   "Hindistan"
+  ],
+  "explanation": "Film, Meksika’daki Ölüler Günü kutlamasında geçer.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Batman hangi şehri korur?",
+  "options": [
+   "Gotham",
+   "Metropolis",
+   "Asgard",
+   "Atlantis"
+  ],
+  "explanation": "Metropolis, Süpermen’in şehridir.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Kara Panter hangi hayalî ülkenin kralıdır?",
+  "options": [
+   "Wakanda",
+   "Arendelle",
+   "Narnia",
+   "Orta Dünya"
+  ],
+  "explanation": "Arendelle ise “Karlar Ülkesi” filmindeki krallıktır.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Jurassic Park” filminde dinozor DNA’sı nereden elde edilir?",
+  "options": [
+   "Kehribardaki sivrisinekten",
+   "Buzulun içindeki yumurtadan",
+   "Müzedeki dev iskeletten",
+   "Denizdeki eski bir balıktan"
+  ],
+  "explanation": "Filmde sivrisineğin, dinozorların kanını emdiği anlatılır. Gerçekte DNA o kadar uzun süre bozulmadan kalamaz.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Yıldız Savaşları” filmlerinde Darth Vader, Luke’un babasıdır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Sinema tarihinin en ünlü sürprizlerinden biridir.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“VOL·İ” filminin kahramanı bir uzaylıdır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "VOL·İ, Dünya’daki çöpleri toplayan küçük bir robottur.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "1997 yapımı “Titanik” filminin yönetmeni kimdir?",
+  "options": [
+   "James Cameron",
+   "Steven Spielberg",
+   "Christopher Nolan",
+   "Peter Jackson"
+  ],
+  "explanation": "James Cameron, “Avatar” filmini de yönetmiştir.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“E.T.” ve “Jurassic Park” filmlerinin yönetmeni kimdir?",
+  "options": [
+   "Steven Spielberg",
+   "George Lucas",
+   "Tim Burton",
+   "Ridley Scott"
+  ],
+  "explanation": "George Lucas ise “Yıldız Savaşları”nı yaratmıştır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Narnia Günlükleri”nin yazarı kimdir?",
+  "options": [
+   "C. S. Lewis",
+   "J. R. R. Tolkien",
+   "Roald Dahl",
+   "Jules Verne"
+  ],
+  "explanation": "Tolkien “Yüzüklerin Efendisi”ni, Roald Dahl “Charlie’nin Çikolata Fabrikası”nı yazmıştır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Disney’in ilk uzun metrajlı çizgi filmi hangisidir?",
+  "options": [
+   "Pamuk Prenses ve Yedi Cüceler",
+   "Uyuyan Güzel ve Üç İyi Peri",
+   "Külkedisi ve Cam Ayakkabı",
+   "Pinokyo ve Konuşan Çekirge"
+  ],
+  "explanation": "Film ilk kez 1937’de gösterilmiştir.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Ruhların Kaçışı” adlı Japon animasyonunun yönetmeni kimdir?",
+  "options": [
+   "Hayao Miyazaki",
+   "Akira Kurosawa",
+   "Osamu Tezuka",
+   "Isao Takahata"
+  ],
+  "explanation": "Film, 2003’te en iyi animasyon dalında Oscar kazanmıştır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Lumière Kardeşler 1895’teki ünlü film gösterimini hangi şehirde yapmıştır?",
+  "options": [
+   "Paris",
+   "Londra",
+   "Berlin",
+   "Roma"
+  ],
+  "explanation": "Bu gösterim, sinemanın başlangıcı sayılır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Melon şapkası ve bastonuyla tanınan “Şarlo”yu kim oynamıştır?",
+  "options": [
+   "Charlie Chaplin",
+   "Buster Keaton",
+   "Harold Lloyd",
+   "Stan Laurel"
+  ],
+  "explanation": "Chaplin, sessiz sinemanın en ünlü oyuncularındandır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Sinemada “dublaj” ne demektir?",
+  "options": [
+   "Konuşmaları yeniden seslendirmek",
+   "Sahneleri siyah beyaza çevirmek",
+   "Filmin afişini hazırlamak",
+   "Tehlikeli sahnelerde oynamak"
+  ],
+  "explanation": "Tehlikeli sahnelerde oyuncunun yerine geçen kişiye ise dublör denir.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Yüzüklerin Efendisi” filmleri Yeni Zelanda’da çekilmiştir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Yönetmen Peter Jackson da Yeni Zelandalıdır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Harry Potter kitaplarının yazarı J. K. Rowling, Amerikalıdır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Rowling, Birleşik Krallık’tandır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Keloğlan’ın dış görünüşündeki en bilinen özellik nedir?",
+  "options": [
+   "Saçının olmaması",
+   "Boyunun çok uzun olması",
+   "Sakalının uzun olması",
+   "Tek gözünün kapalı olması"
+  ],
+  "explanation": "Keloğlan, aklı ve iyi yüreğiyle zorlukları yener.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Şirinler ne renktir?",
+  "options": [
+   "Mavi",
+   "Yeşil",
+   "Sarı",
+   "Pembe"
+  ],
+  "explanation": "Mantar biçimindeki evlerde yaşarlar.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Şirinlerin peşindeki büyücü kimdir?",
+  "options": [
+   "Gargamel",
+   "Merlin",
+   "Cafer",
+   "Hokus"
+  ],
+  "explanation": "Gargamel’in kedisinin adı Azman’dır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Tom ve Jerry” çizgi filminde Jerry hangi hayvandır?",
+  "options": [
+   "Fare",
+   "Kedi",
+   "Köpek",
+   "Ördek"
+  ],
+  "explanation": "Tom kedi, Jerry ise ondan hep kaçmayı başaran faredir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Sünger Bob’un evi neye benzer?",
+  "options": [
+   "Ananas",
+   "Karpuz",
+   "Mantar",
+   "Yumurta"
+  ],
+  "explanation": "Komşusu Patrick ise bir taşın altında yaşar.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Temel Reis ne yiyince güçlenir?",
+  "options": [
+   "Ispanak",
+   "Havuç",
+   "Pırasa",
+   "Elma"
+  ],
+  "explanation": "Bir konserve ıspanak yer ve pazıları şişer.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Gölge oyununda Karagöz’ün arkadaşı kimdir?",
+  "options": [
+   "Hacivat",
+   "Keloğlan",
+   "Kavuklu",
+   "Pişekâr"
+  ],
+  "explanation": "Kavuklu ile Pişekâr orta oyununun kişileridir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Scooby-Doo hangi hayvandır?",
+  "options": [
+   "Köpek",
+   "Kedi",
+   "Aslan",
+   "Tavşan"
+  ],
+  "explanation": "Arkadaşı Shaggy ile gizemleri çözer ve atıştırmalıklara bayılır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Buz Devri” filmlerinde palamudunun peşinden koşan hayvanın adı Scrat’tır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Sid tembel hayvan, Manny mamut, Diego ise kılıç dişli kaplandır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Rafadan Tayfa” Japonya’da yapılmış bir çizgi dizidir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "“Rafadan Tayfa” bir Türk yapımıdır ve TRT Çocuk’ta yayımlanır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Hababam Sınıfı” filmlerinde Mahmut Hoca’yı kim oynamıştır?",
+  "options": [
+   "Münir Özkul",
+   "Kemal Sunal",
+   "Tarık Akan",
+   "Şener Şen"
+  ],
+  "explanation": "Kemal Sunal, İnek Şaban’ı oynamıştır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Hababam Sınıfı”nda okulun sevilen görevlisi Hafize Ana’yı kim oynamıştır?",
+  "options": [
+   "Adile Naşit",
+   "Ayşen Gruda",
+   "Türkan Şoray",
+   "Fatma Girik"
+  ],
+  "explanation": "Hafize Ana elindeki zili çalarak da hatırlanır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Hababam Sınıfı” romanının yazarı kimdir?",
+  "options": [
+   "Rıfat Ilgaz",
+   "Aziz Nesin",
+   "Kemal Tahir",
+   "Orhan Kemal"
+  ],
+  "explanation": "Rıfat Ilgaz aynı zamanda öğretmenlik yapmıştır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Kovboy Red Kit’in atının adı nedir?",
+  "options": [
+   "Düldül",
+   "Karabaş",
+   "Bozkurt",
+   "Yıldırım"
+  ],
+  "explanation": "Red Kit, “gölgesinden hızlı silah çeken kovboy” diye tanıtılır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Neşeli Günler” filminde aile hangi yiyeceğin yapılışı yüzünden tartışır?",
+  "options": [
+   "Turşu",
+   "Reçel",
+   "Baklava",
+   "Dondurma"
+  ],
+  "explanation": "Soru şudur: Turşu limonla mı, sirkeyle mi yapılır?",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Asteriks’in köyüne olağanüstü güç veren şey nedir?",
+  "options": [
+   "Büyülü iksir",
+   "Altın kılıç",
+   "Demir kalkan",
+   "Uçan halı"
+  ],
+  "explanation": "İksiri köyün bilgesi Büyüfiks hazırlar.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Pokémon dünyasında Pikachu hangi türdendir?",
+  "options": [
+   "Elektrik",
+   "Su",
+   "Ateş",
+   "Buz"
+  ],
+  "explanation": "Pikachu yanaklarında elektrik biriktirir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Bugs Bunny en çok hangi yiyecekle görülür?",
+  "options": [
+   "Havuç",
+   "Peynir",
+   "Muz",
+   "Balık"
+  ],
+  "explanation": "Havucunu kemirirken konuşmasıyla ünlü bir tavşandır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Karagöz bir gölge oyunudur.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Deriden yapılmış figürler, ışıklı bir perdenin arkasında oynatılır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Selvi Boylum Al Yazmalım” bir çizgi filmdir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Türkan Şoray ve Kadir İnanır’ın oynadığı bir Türk filmidir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Selvi Boylum Al Yazmalım” filmi hangi yazarın eserinden uyarlanmıştır?",
+  "options": [
+   "Cengiz Aytmatov",
+   "Yaşar Kemal",
+   "Sait Faik",
+   "Reşat Nuri"
+  ],
+  "explanation": "Kırgız yazar Cengiz Aytmatov’un aynı adlı eserinden uyarlanmıştır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2014’te Cannes’da Altın Palmiye kazanan “Kış Uykusu”nun yönetmeni kimdir?",
+  "options": [
+   "Nuri Bilge Ceylan",
+   "Zeki Demirkubuz",
+   "Semih Kaplanoğlu",
+   "Ferzan Özpetek"
+  ],
+  "explanation": "Yönetmen, “Bir Zamanlar Anadolu’da” filmiyle de tanınır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Babam ve Oğlum” filminin yönetmeni kimdir?",
+  "options": [
+   "Çağan Irmak",
+   "Ertem Eğilmez",
+   "Yavuz Turgul",
+   "Fatih Akın"
+  ],
+  "explanation": "Film 2005’te gösterime girmiştir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Altın Portakal Film Festivali hangi ilde yapılır?",
+  "options": [
+   "Antalya",
+   "Mersin",
+   "Bursa",
+   "İzmir"
+  ],
+  "explanation": "Adana’da ise Altın Koza Film Festivali düzenlenir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Vizontele” filminde kasabaya ilk kez ne gelir?",
+  "options": [
+   "Televizyon",
+   "Uçak",
+   "Bisiklet",
+   "Tren"
+  ],
+  "explanation": "Film, 1970’li yıllarda bir kasabaya televizyonun gelişini anlatır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Türk sinemasında “Sultan” lakabıyla anılan oyuncu kimdir?",
+  "options": [
+   "Türkan Şoray",
+   "Filiz Akın",
+   "Hülya Koçyiğit",
+   "Belgin Doruk"
+  ],
+  "explanation": "Dört Yapraklı Yonca diye anılan dört ünlü oyuncudan biridir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Miki Fare’nin yaratıcılarından olan ve kendi adıyla stüdyo kuran kişi kimdir?",
+  "options": [
+   "Walt Disney",
+   "Stan Lee",
+   "Charles Schulz",
+   "Tex Avery"
+  ],
+  "explanation": "Miki Fare’yi çizer Ub Iwerks ile birlikte yaratmıştır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Çizgi filmin saniyede birçok resimden oluşup hareketli görünmesinin nedeni nedir?",
+  "options": [
+   "Gözün resimleri birleştirmesi",
+   "Perdenin sürekli titremesi",
+   "Kâğıtların ışık üretmesi",
+   "Seslerin resimleri itmesi"
+  ],
+  "explanation": "Resimler çok hızlı değişince beynimiz onları tek bir hareket gibi algılar.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Karagöz, UNESCO’nun somut olmayan kültürel miras listesindedir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Karagöz 2009’da listeye alınmıştır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Şirinler”i Japon bir çizer yaratmıştır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Şirinler’i Belçikalı çizer Peyo yaratmıştır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Hangisi telli bir çalgıdır?",
+  "options": [
+   "Keman",
+   "Flüt",
+   "Davul",
+   "Trompet"
+  ],
+  "explanation": "Flüt ve trompet üflemeli, davul vurmalı çalgıdır.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Piyanonun tuşları genellikle hangi renklerdedir?",
+  "options": [
+   "Siyah ve beyaz",
+   "Kırmızı ve mavi",
+   "Sarı ve yeşil",
+   "Mor ve turuncu"
+  ],
+  "explanation": "Beyaz tuşlar ana sesleri, siyah tuşlar ara sesleri verir.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Davul nasıl çalınır?",
+  "options": [
+   "Vurarak",
+   "Üfleyerek",
+   "Yay sürterek",
+   "Teline dokunarak"
+  ],
+  "explanation": "Bu yüzden vurmalı çalgılar arasında yer alır.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Do” notasından sonra hangi nota gelir?",
+  "options": [
+   "Re",
+   "Fa",
+   "Sol",
+   "La"
+  ],
+  "explanation": "Notalar sırasıyla do, re, mi, fa, sol, la ve sidir.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Orkestrayı yöneten kişiye ne denir?",
+  "options": [
+   "Şef",
+   "Solist",
+   "Besteci",
+   "Kemancı"
+  ],
+  "explanation": "Şef, elindeki küçük çubukla (baton) tempoyu gösterir.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "İstiklal Marşı’nın sözlerini kim yazmıştır?",
+  "options": [
+   "Mehmet Âkif Ersoy",
+   "Ziya Gökalp",
+   "Namık Kemal",
+   "Tevfik Fikret"
+  ],
+  "explanation": "Mehmet Âkif, para ödülünü kendisi için almayıp bağışlamıştır.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Birlikte şarkı söyleyen kalabalık topluluğa ne denir?",
+  "options": [
+   "Koro",
+   "Solo",
+   "Beste",
+   "Nota"
+  ],
+  "explanation": "Tek kişinin söylediği bölüme ise solo denir.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Karadeniz horonunda en çok duyulan telli çalgı hangisidir?",
+  "options": [
+   "Kemençe",
+   "Ud",
+   "Kanun",
+   "Arp"
+  ],
+  "explanation": "Karadeniz kemençesi yayla çalınır.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Klasik gitarın altı teli vardır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Kemanda ise dört tel bulunur.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Müzikte on farklı ana nota adı vardır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Yedi nota adı vardır: do, re, mi, fa, sol, la, si.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "İstiklal Marşı’nın bugün söylenen bestesi kime aittir?",
+  "options": [
+   "Osman Zeki Üngör",
+   "Cemal Reşit Rey",
+   "Muammer Sun",
+   "Itrî"
+  ],
+  "explanation": "Sözleri Mehmet Âkif Ersoy’undur.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Standart bir piyanoda kaç tuş vardır?",
+  "options": [
+   "88",
+   "66",
+   "72",
+   "100"
+  ],
+  "explanation": "52’si beyaz, 36’sı siyahtır.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Ünlü besteci Beethoven, zamanla hangi duyusunu kaybetmiştir?",
+  "options": [
+   "İşitme",
+   "Görme",
+   "Koklama",
+   "Dokunma"
+  ],
+  "explanation": "Buna karşın 9. Senfoni gibi eserler bestelemiştir.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Gesi Bağları” türküsü hangi ilimizle ilgilidir?",
+  "options": [
+   "Kayseri",
+   "Rize",
+   "Edirne",
+   "Hatay"
+  ],
+  "explanation": "Gesi, Kayseri’de bir yerleşimdir.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Âşık Veysel hangi çalgıyla tanınır?",
+  "options": [
+   "Bağlama",
+   "Ney",
+   "Kanun",
+   "Klarnet"
+  ],
+  "explanation": "Âşık Veysel, Sivas’ın Şarkışla ilçesindendir.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Uzun İnce Bir Yoldayım” türküsü kime aittir?",
+  "options": [
+   "Âşık Veysel",
+   "Barış Manço",
+   "Cem Karaca",
+   "Fikret Kızılok"
+  ],
+  "explanation": "Türküde yaşam, uzun bir yola benzetilir.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Bozkırın Tezenesi” diye anılan sanatçı kimdir?",
+  "options": [
+   "Neşet Ertaş",
+   "Arif Sağ",
+   "Zeki Müren",
+   "Kayahan"
+  ],
+  "explanation": "Tezene, bağlama çalmak için kullanılan mızraptır.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Ney hangi bitkiden yapılır?",
+  "options": [
+   "Kamış",
+   "Çam",
+   "Gül",
+   "Asma"
+  ],
+  "explanation": "Ney üflemeli bir çalgıdır, tasavvuf müziğinde çok kullanılır.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Arkadaşım Eşek” şarkısını Barış Manço söylemiştir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Barış Manço, çocuklara yaptığı televizyon programıyla da tanınır.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Zeybek, Karadeniz yöresinin halk oyunudur.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Zeybek Ege yöresinindir. Karadeniz’in halk oyunu horondur.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Dört Mevsim” adlı eserin bestecisi kimdir?",
+  "options": [
+   "Vivaldi",
+   "Mozart",
+   "Bach",
+   "Chopin"
+  ],
+  "explanation": "Eserde her mevsim için bir keman konçertosu vardır.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Rondo alla Turca” (Türk Marşı) adlı piyano eseri kime aittir?",
+  "options": [
+   "Mozart",
+   "Vivaldi",
+   "Verdi",
+   "Schubert"
+  ],
+  "explanation": "Mozart bu eserde mehter müziğinden esinlenmiştir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Türkiye’ye 2003’te Eurovision birinciliğini kim kazandırmıştır?",
+  "options": [
+   "Sertab Erener",
+   "Ajda Pekkan",
+   "Şebnem Paker",
+   "Sezen Aksu"
+  ],
+  "explanation": "Şarkının adı “Everyway That I Can”dir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Popun Kralı” diye anılan şarkıcı kimdir?",
+  "options": [
+   "Michael Jackson",
+   "Elvis Presley",
+   "Freddie Mercury",
+   "Elton John"
+  ],
+  "explanation": "“Ay yürüyüşü” dansıyla da tanınır. Elvis Presley’e ise “rock’n roll’un kralı” denir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Onuncu Yıl Marşı”nın bestecisi kimdir?",
+  "options": [
+   "Cemal Reşit Rey",
+   "Ulvi Cemal Erkin",
+   "Osman Zeki Üngör",
+   "Hasan Ferit Alnar"
+  ],
+  "explanation": "Marş, 1933’te Cumhuriyet’in onuncu yılı için bestelenmiştir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "The Beatles grubu hangi şehirde kurulmuştur?",
+  "options": [
+   "Liverpool",
+   "New York",
+   "Dublin",
+   "Sidney"
+  ],
+  "explanation": "Liverpool, İngiltere’de bir liman şehridir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Ahmed Adnan Saygun’un ünlü oratoryosu hangi şairimizin adını taşır?",
+  "options": [
+   "Yunus Emre",
+   "Karacaoğlan",
+   "Fuzuli",
+   "Nedim"
+  ],
+  "explanation": "Yunus Emre Oratoryosu ilk kez 1946’da Ankara’da seslendirilmiştir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Kuğu Gölü” balesinin müziğini kim bestelemiştir?",
+  "options": [
+   "Çaykovski",
+   "Wagner",
+   "Handel",
+   "Haydn"
+  ],
+  "explanation": "Çaykovski, “Fındıkkıran” balesinin de bestecisidir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Senfoni orkestrasında en kalabalık grup yaylı çalgılardır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Keman, viyola, çello ve kontrbas bu gruptadır.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Müzikte “fortissimo”, çok hafif sesle çalmak demektir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Fortissimo çok kuvvetli demektir. Çok hafif çalmaya pianissimo denir.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Futbolda bir takım maça sahada kaç oyuncuyla başlar?",
+  "options": [
+   "11",
+   "9",
+   "10",
+   "12"
+  ],
+  "explanation": "Kaleci de bu 11 kişinin içindedir.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Basketbolda bir takımın sahada kaç oyuncusu olur?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "11"
+  ],
+  "explanation": "Yedekler kenarda bekler, oyun durunca değişiklik yapılır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Voleybolda top neyin üzerinden karşıya atılır?",
+  "options": [
+   "Filenin",
+   "Kalenin",
+   "Potanın",
+   "Duvarın"
+  ],
+  "explanation": "Bir takım topa en çok üç kez vurup karşıya geçirmelidir.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Futbolda ceza sahasında topu eliyle tutabilen oyuncu kimdir?",
+  "options": [
+   "Kaleci",
+   "Forvet",
+   "Stoper",
+   "Kaptan"
+  ],
+  "explanation": "Öteki oyuncular topa bilerek elle dokunursa faul olur.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Futbolda kırmızı kart gören oyuncuya ne olur?",
+  "options": [
+   "Oyundan çıkar",
+   "Penaltı kullanır",
+   "Kaleye geçer",
+   "Takım kaptanı olur"
+  ],
+  "explanation": "Takımı maçı bir kişi eksik tamamlar.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Hangisi suda yapılan bir spordur?",
+  "options": [
+   "Kürek",
+   "Güreş",
+   "Okçuluk",
+   "Eskrim"
+  ],
+  "explanation": "Kürekte takımlar tekneleriyle yarışır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Teniste topa ne ile vurulur?",
+  "options": [
+   "Raket",
+   "Eldiven",
+   "Sopa",
+   "Ayak"
+  ],
+  "explanation": "Badminton ve masa tenisi de raketle oynanır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Yarışlarda birinciye hangi madalya verilir?",
+  "options": [
+   "Altın",
+   "Gümüş",
+   "Bronz",
+   "Bakır"
+  ],
+  "explanation": "İkinciye gümüş, üçüncüye bronz madalya verilir.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Basketbolda uzak çizginin gerisinden atılan basket 3 sayıdır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Çizginin içinden atılan basket 2, serbest atış 1 sayıdır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Bir futbol maçı üç devre oynanır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "45’er dakikalık iki devre oynanır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Filenin Sultanları” hangi takımımızın lakabıdır?",
+  "options": [
+   "Kadın voleybol millî takımı",
+   "Kadın hentbol millî takımı",
+   "Erkek futbol millî takımı",
+   "Erkek güreş millî takımı"
+  ],
+  "explanation": "Takım, 2023’te Avrupa şampiyonu olmuştur.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“12 Dev Adam” hangi spordaki millî takımımızın adıdır?",
+  "options": [
+   "Basketbol",
+   "Voleybol",
+   "Futbol",
+   "Sutopu"
+  ],
+  "explanation": "Takım, 2010 Dünya Şampiyonası’nda ikinci olmuştur.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Olimpiyat bayrağında kaç halka vardır?",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "7"
+  ],
+  "explanation": "Halkalar, sporla birleşen beş kıtayı simgeler.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Maraton koşusu yaklaşık kaç kilometredir?",
+  "options": [
+   "42",
+   "10",
+   "21",
+   "60"
+  ],
+  "explanation": "Tam uzunluğu 42 kilometre 195 metredir.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Voleybolda bir takımın sahada kaç oyuncusu olur?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "9"
+  ],
+  "explanation": "Oyuncular servis hakkı kazandıkça saat yönünde yer değiştirir.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Kırkpınar Yağlı Güreşleri hangi ilde yapılır?",
+  "options": [
+   "Edirne",
+   "Bursa",
+   "Samsun",
+   "Konya"
+  ],
+  "explanation": "Birinciye “başpehlivan” denir.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Türkiye, 2002 FIFA Dünya Kupası’nı kaçıncı bitirmiştir?",
+  "options": [
+   "Üçüncü",
+   "Birinci",
+   "İkinci",
+   "Beşinci"
+  ],
+  "explanation": "Turnuva Güney Kore ve Japonya’da düzenlenmiştir.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Araba yarışlarında siyah beyaz damalı bayrak neyi gösterir?",
+  "options": [
+   "Yarışın bittiğini",
+   "Yağmur yağdığını",
+   "Kaza olduğunu",
+   "Yakıtın azaldığını"
+  ],
+  "explanation": "Bayrak, bitiş çizgisinde sallanır.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Yaz Olimpiyat Oyunları kural olarak dört yılda bir düzenlenir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "2020 oyunları salgın nedeniyle bir yıl ertelenmişti.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Basketbolda topa bilerek ayakla vurmak serbesttir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Bu bir kural ihlalidir, top karşı takıma geçer.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Naim Süleymanoğlu hangi sporda üç kez olimpiyat şampiyonu olmuştur?",
+  "options": [
+   "Halter",
+   "Güreş",
+   "Boks",
+   "Judo"
+  ],
+  "explanation": "1988, 1992 ve 1996’da altın madalya kazanmıştır. Lakabı “Cep Herkülü”dür.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Wimbledon hangi sporun ünlü turnuvasıdır?",
+  "options": [
+   "Tenis",
+   "Golf",
+   "Kriket",
+   "Binicilik"
+  ],
+  "explanation": "Turnuva Londra’da çim kortlarda oynanır.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "İlk modern olimpiyat oyunları 1896’da hangi şehirde yapılmıştır?",
+  "options": [
+   "Atina",
+   "Paris",
+   "Londra",
+   "Roma"
+  ],
+  "explanation": "Antik olimpiyatlar da Yunanistan’da, Olympia’da yapılırdı.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2009’da 100 metreyi 9,58 saniyede koşan atlet kimdir?",
+  "options": [
+   "Usain Bolt",
+   "Carl Lewis",
+   "Tyson Gay",
+   "Michael Johnson"
+  ],
+  "explanation": "Jamaikalı atlet bu dereceyi Berlin’de yapmıştır.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Mete Gazoz, Tokyo 2020’de hangi sporda altın madalya kazanmıştır?",
+  "options": [
+   "Okçuluk",
+   "Yüzme",
+   "Atıcılık",
+   "Bisiklet"
+  ],
+  "explanation": "Bu, Türkiye’nin okçulukta kazandığı ilk olimpiyat altınıdır.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2000 yılında UEFA Kupası’nı kazanan Türk takımı hangisidir?",
+  "options": [
+   "Galatasaray",
+   "Fenerbahçe",
+   "Beşiktaş",
+   "Trabzonspor"
+  ],
+  "explanation": "Finalde Arsenal’i penaltılarla yenmiştir.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Dekatlonda sporcular kaç farklı dalda yarışır?",
+  "options": [
+   "10",
+   "5",
+   "7",
+   "12"
+  ],
+  "explanation": "“Deka” on demektir. Yarış iki gün sürer.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "1976 Olimpiyatları’nda jimnastikte ilk kez tam puan alan sporcu kimdir?",
+  "options": [
+   "Nadia Comaneci",
+   "Simone Biles",
+   "Olga Korbut",
+   "Larisa Latynina"
+  ],
+  "explanation": "Tabela 10,00 gösteremediği için ekranda 1,00 yazmıştır.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Cirit, at üstünde oynanan geleneksel bir spordur.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Atlılar birbirine değnek atarak puan toplar.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Golfte en çok vuruş yapan oyuncu kazanır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Topu deliklere en az vuruşla sokan oyuncu kazanır.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Saklambaçta gözünü yumup sayan kişiye ne denir?",
+  "options": [
+   "Ebe",
+   "Hakem",
+   "Kaptan",
+   "Bekçi"
+  ],
+  "explanation": "Ebe, saydıktan sonra saklananları arar.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Satranç tahtasında kaç kare vardır?",
+  "options": [
+   "64",
+   "36",
+   "49",
+   "100"
+  ],
+  "explanation": "8 sıra ve 8 sütun vardır: 8 · 8 = 64.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Tavlada kaç zar atılır?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "explanation": "İki zar aynı gelirse oyuncu dört hamle oynar.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Tetris’te ne yapılır?",
+  "options": [
+   "Düşen bloklar dizilir.",
+   "Balık tutulur.",
+   "Araba yarıştırılır.",
+   "Yemek pişirilir."
+  ],
+  "explanation": "Boşluksuz dolan satır silinir ve puan kazandırır.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Nintendo oyunlarının kahramanı Süper Mario’nun mesleği nedir?",
+  "options": [
+   "Tesisatçı",
+   "Doktor",
+   "Pilot",
+   "Postacı"
+  ],
+  "explanation": "Kardeşinin adı Luigi’dir.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Minecraft dünyası hangi şekillerden oluşur?",
+  "options": [
+   "Küplerden",
+   "Toplardan",
+   "Halkalardan",
+   "Yıldızlardan"
+  ],
+  "explanation": "Neredeyse her şey blok denen küplerle yapılır.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Mangala kaç kişiyle oynanır?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "explanation": "Mangala, taşların kuyulara dağıtıldığı geleneksel bir oyundur.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Seksek oyununda çizgilerin üzerinden nasıl geçilir?",
+  "options": [
+   "Tek ayakla sekerek",
+   "Yerde yuvarlanarak",
+   "Gözler kapalı koşarak",
+   "Eller üzerinde yürüyerek"
+  ],
+  "explanation": "Çizgiye basan oyuncu sırasını kaybeder.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Taş-kâğıt-makas oyununda kâğıt, taşı yener.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Kâğıt taşı sarar, makas kâğıdı keser, taş da makası kırar.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Satrançta oyuna siyah taşlar başlar.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "İlk hamleyi her zaman beyaz yapar.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Satrançta yalnız çapraz giden taş hangisidir?",
+  "options": [
+   "Fil",
+   "At",
+   "Kale",
+   "Şah"
+  ],
+  "explanation": "Kale düz, at ise L biçiminde gider.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Satrançta en güçlü taş hangisidir?",
+  "options": [
+   "Vezir",
+   "Kale",
+   "At",
+   "Piyon"
+  ],
+  "explanation": "Vezir hem düz hem çapraz istediği kadar gidebilir.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Pac-Man labirentte kimlerden kaçar?",
+  "options": [
+   "Hayaletlerden",
+   "Yılanlardan",
+   "Robotlardan",
+   "Köpeklerden"
+  ],
+  "explanation": "Büyük noktayı yiyince kısa süre hayaletleri kovalayabilir.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Sudoku’da bir rakam aynı satırda en çok kaç kez bulunur?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "9"
+  ],
+  "explanation": "Rakamlar satırda, sütunda ve küçük karede tekrar edemez.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Türk mangalasında toplam kaç taş kullanılır?",
+  "options": [
+   "48",
+   "24",
+   "36",
+   "60"
+  ],
+  "explanation": "12 küçük kuyunun her birine 4 taş konur: 12 · 4 = 48.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Jenga oyununda ne yapılır?",
+  "options": [
+   "Kuleden blok çekilir.",
+   "Karttan hikâye anlatılır.",
+   "Zarla piyon ilerletilir.",
+   "Resimden kelime bulunur."
+  ],
+  "explanation": "Kuleyi yıkan oyuncu kaybeder.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Monopoly oyununda en çok ne alınıp satılır?",
+  "options": [
+   "Arsa",
+   "Kitap",
+   "Hayvan",
+   "Yemek"
+  ],
+  "explanation": "Arsasına gelinen oyuncu kira alır.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Klasik Rubik küpünün yüzlerinde toplam kaç renk vardır?",
+  "options": [
+   "6",
+   "4",
+   "8",
+   "9"
+  ],
+  "explanation": "Küpün 6 yüzü vardır ve her yüzün rengi farklıdır.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Satrançta şah mat olunca oyun biter.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Şah tehdit altındadır ve kurtulacak hamlesi yoktur.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Oyun kahramanı Sonic bir tilkidir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Sonic mavi bir kirpidir. Tilki olan, arkadaşı Tails’tir.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Tetris 1984’te hangi ülkede geliştirilmiştir?",
+  "options": [
+   "Sovyetler Birliği",
+   "Amerika Birleşik Devletleri",
+   "Güney Kore",
+   "Japonya"
+  ],
+  "explanation": "Oyunu Moskova’da yazılımcı Aleksey Pajitnov geliştirmiştir.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Pokémon” sözcüğü hangi iki sözcüğün kısaltmasıdır?",
+  "options": [
+   "Cep canavarı",
+   "Güçlü canavar",
+   "Küçük dost",
+   "Sarı fare"
+  ],
+  "explanation": "İngilizcesi “pocket monster”dır.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Siyah ve beyaz taşlarla oynanan Go oyunu nerede doğmuştur?",
+  "options": [
+   "Çin",
+   "Mısır",
+   "Yunanistan",
+   "Meksika"
+  ],
+  "explanation": "Go, dünyanın hâlâ oynanan en eski oyunlarından biridir.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Satrançta şah ile kalenin aynı hamlede oynanmasına ne denir?",
+  "options": [
+   "Rok",
+   "Pat",
+   "Mat",
+   "Gambit"
+  ],
+  "explanation": "Rok, şahı güvenli köşeye taşır.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Satrançta şahı tehdit altında olmayan oyuncunun hiç yasal hamlesi kalmazsa ne olur?",
+  "options": [
+   "Pat, yani beraberlik",
+   "Mat, yani yenilgi",
+   "Rok, yani ek hamle",
+   "Terfi, yani yeni taş"
+  ],
+  "explanation": "Pat durumunda oyun berabere biter.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Rubik küpünün mucidi Ernő Rubik hangi ülkedendir?",
+  "options": [
+   "Macaristan",
+   "İtalya",
+   "Rusya",
+   "İsveç"
+  ],
+  "explanation": "Küpü 1974’te öğrencilerine üç boyutu anlatmak için tasarlamıştır.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Mario ilk kez hangi oyunda görünmüştür?",
+  "options": [
+   "Donkey Kong",
+   "Pac-Man",
+   "Tetris",
+   "Space Invaders"
+  ],
+  "explanation": "1981’de çıkan bu oyunda adı henüz “Jumpman” idi.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "1997’de dünya satranç şampiyonu Kasparov’u yenen bilgisayar hangisidir?",
+  "options": [
+   "Deep Blue",
+   "AlphaGo",
+   "Watson",
+   "Stockfish"
+  ],
+  "explanation": "Deep Blue’yu IBM geliştirmiştir.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Satrançta karşı kenara ulaşan piyon, başka bir taşa dönüşür.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Oyuncular çoğunlukla veziri seçer.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Minecraft’ta elmas, taş kazmayla çıkarılabilir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "En az demir kazma gerekir. Taş kazmayla kırılırsa elmas düşmez.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Karada en hızlı koşan hayvan hangisidir?",
+  "options": [
+   "Çita",
+   "Aslan",
+   "At",
+   "Tavşan"
+  ],
+  "explanation": "Çita kısa mesafede saatte 100 kilometreye yaklaşabilir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Dünyanın en büyük hayvanı hangisidir?",
+  "options": [
+   "Mavi balina",
+   "Afrika fili",
+   "Zürafa",
+   "Su aygırı"
+  ],
+  "explanation": "Mavi balina 30 metreye kadar uzayabilir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Örümceğin kaç bacağı vardır?",
+  "options": [
+   "8",
+   "6",
+   "10",
+   "4"
+  ],
+  "explanation": "Böceklerin 6 bacağı vardır. Bu yüzden örümcek böcek sayılmaz.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Hangi kuş uçamaz?",
+  "options": [
+   "Penguen",
+   "Serçe",
+   "Martı",
+   "Leylek"
+  ],
+  "explanation": "Penguenler kanatlarını yüzmek için kullanır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Deve hörgücünde ne depolar?",
+  "options": [
+   "Yağ",
+   "Su",
+   "Süt",
+   "Hava"
+  ],
+  "explanation": "Depoladığı yağı besin bulamadığında enerji için kullanır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Gökkuşağında geleneksel olarak kaç renk sayılır?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "10"
+  ],
+  "explanation": "Kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mor.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Vücudumuzun en büyük organı hangisidir?",
+  "options": [
+   "Deri",
+   "Kalp",
+   "Mide",
+   "Beyin"
+  ],
+  "explanation": "Deri bütün vücudumuzu kaplar ve korur.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Güneş sistemindeki en büyük gezegen hangisidir?",
+  "options": [
+   "Jüpiter",
+   "Dünya",
+   "Mars",
+   "Venüs"
+  ],
+  "explanation": "Jüpiter’in içine binden fazla Dünya sığar.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Yarasalar kuş değil, memeli hayvandır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Yavrularını sütle beslerler. Uçabilen tek memelilerdir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Penguenler Kuzey Kutbu’nda kutup ayılarıyla birlikte yaşar.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Penguenler güney yarım kürede, kutup ayıları ise kuzeyde yaşar.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "En büyük yumurtayı hangi kuş yapar?",
+  "options": [
+   "Deve kuşu",
+   "Kartal",
+   "Kuğu",
+   "Hindi"
+  ],
+  "explanation": "Bir deve kuşu yumurtası yaklaşık 1,5 kilogram gelir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Yüz ölçümü en küçük kıta hangisidir?",
+  "options": [
+   "Avustralya",
+   "Avrupa",
+   "Antarktika",
+   "Afrika"
+  ],
+  "explanation": "En büyük kıta ise Asya’dır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Yetişkin bir insanda yaklaşık kaç kemik vardır?",
+  "options": [
+   "206",
+   "106",
+   "306",
+   "406"
+  ],
+  "explanation": "Bebeklerde daha çok kemik vardır, büyürken bazıları kaynaşır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Deniz seviyesine göre dünyanın en yüksek dağı hangisidir?",
+  "options": [
+   "Everest",
+   "Ağrı",
+   "Kilimanjaro",
+   "Erciyes"
+  ],
+  "explanation": "Everest yaklaşık 8.849 metredir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Zürafanın boynunda kaç omur vardır?",
+  "options": [
+   "7",
+   "14",
+   "21",
+   "30"
+  ],
+  "explanation": "İnsanın boynunda da 7 omur vardır, zürafanınkiler yalnız çok daha uzundur.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Bir koala günde yaklaşık kaç saat uyur?",
+  "options": [
+   "20",
+   "4",
+   "8",
+   "12"
+  ],
+  "explanation": "Okaliptüs yaprağı az enerji verdiği için koala çok dinlenir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Flamingoların pembe rengi nereden gelir?",
+  "options": [
+   "Yedikleri besinlerden",
+   "İçtikleri tuzlu sudan",
+   "Güneşin yakmasından",
+   "Yumurtanın renginden"
+  ],
+  "explanation": "Yedikleri karides ve yosunlardaki boya maddesi tüylerine geçer.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Geniş ve parlak halkalarıyla tanınan gezegen hangisidir?",
+  "options": [
+   "Satürn",
+   "Mars",
+   "Venüs",
+   "Merkür"
+  ],
+  "explanation": "Halkalar buz ve kaya parçalarından oluşur.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Bal, uygun koşullarda çok uzun yıllar bozulmadan kalabilir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Balda su az, şeker çoktur. Mikroplar bu ortamda çoğalamaz.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Bitki bilimine göre domates bir meyve değildir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Domates çiçekten oluşur ve tohum taşır. Bu yüzden bilimsel olarak meyvedir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Ahtapotun kaç kalbi vardır?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "8"
+  ],
+  "explanation": "İki kalp solungaçlara, üçüncüsü vücudun geri kalanına kan pompalar.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Hangi hayvanın kanı mavidir?",
+  "options": [
+   "At nalı yengeci",
+   "Kutup ayısı",
+   "Yunus",
+   "Yeşil kurbağa"
+  ],
+  "explanation": "Kanında oksijeni demir değil, bakır içeren bir madde taşır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Hangi gezegenin kendi çevresinde dönmesi, Güneş’i dolanmasından uzun sürer?",
+  "options": [
+   "Venüs",
+   "Mars",
+   "Jüpiter",
+   "Neptün"
+  ],
+  "explanation": "Venüs yaklaşık 243 günde döner, 225 günde Güneş’i dolanır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Yüz ölçümü en küçük ülke hangisidir?",
+  "options": [
+   "Vatikan",
+   "Monako",
+   "Malta",
+   "Lüksemburg"
+  ],
+  "explanation": "Vatikan, Roma şehrinin içindedir ve yarım kilometrekareden küçüktür.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Dünyanın en derin yeri olan Mariana Çukuru hangi okyanustadır?",
+  "options": [
+   "Büyük Okyanus",
+   "Atlas Okyanusu",
+   "Hint Okyanusu",
+   "Kuzey Buz Denizi"
+  ],
+  "explanation": "Derinliği yaklaşık 11 kilometredir, Everest bile içine sığar.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Vücudumuzun en küçük kemiği nerededir?",
+  "options": [
+   "Kulakta",
+   "Burunda",
+   "Parmakta",
+   "Ayakta"
+  ],
+  "explanation": "Üzengi kemiği yalnız yaklaşık 3 milimetredir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Geri geri uçabilmesiyle tanınan kuş hangisidir?",
+  "options": [
+   "Sinek kuşu",
+   "Kırlangıç",
+   "Güvercin",
+   "Baykuş"
+  ],
+  "explanation": "Sinek kuşu saniyede onlarca kez kanat çırpar ve havada asılı kalabilir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Eyfel Kulesi yazın neden birkaç santimetre uzar?",
+  "options": [
+   "Isınan metal genleştiği için",
+   "Rüzgâr kuleyi yukarı çektiği için",
+   "Zemin yağmurla şiştiği için",
+   "Her yaz yeni kat eklendiği için"
+  ],
+  "explanation": "Kışın metal soğuyunca kule yeniden kısalır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Bitki bilimine göre muz, üzümsü meyveler grubundadır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Çilek ise adının tersine bu grupta sayılmaz.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Yıldırım aynı yere ikinci kez düşmez.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Yüksek yapılara bir yılda birçok kez yıldırım düşebilir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ }
+]
