@@ -1,0 +1,897 @@
+{
+ "grade": "5",
+ "subject": "İngilizce",
+ "themes": [
+  "School Life",
+  "Classroom Life",
+  "Personal Life",
+  "Family Life",
+  "Life in the Neighbourhood and City",
+  "Life in the World",
+  "Life in Nature",
+  "Life in the Universe and Future"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "School Life",
+   "prompt": "It is a rule. You ---- run in the classroom.",
+   "options": [
+    "mustn’t",
+    "must",
+    "can",
+    "are"
+   ],
+   "explanation": "“Mustn’t” yasak bildirir: Sınıfta koşmamalısın."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "---- you like playing chess?",
+   "options": [
+    "Do",
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "explanation": "“You” ile geniş zaman sorusu “Do” ile kurulur."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "Where do students borrow books at school?",
+   "options": [
+    "In the library",
+    "In the canteen",
+    "On the sports field",
+    "In the lab"
+   ],
+   "explanation": "Library kütüphane, canteen kantin, lab laboratuvar demektir."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "The Eiffel Tower is in ----.",
+   "options": [
+    "France",
+    "Italy",
+    "Brazil",
+    "Japan"
+   ],
+   "explanation": "Eyfel Kulesi Fransa’nın başkenti Paris’tedir."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "My sister ---- a member of the music club.",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "do"
+   ],
+   "explanation": "“My sister” (she) ile “is” kullanılır."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "Mert loves acting. Which club is the best for him?",
+   "options": [
+    "The drama club",
+    "The maths club",
+    "The chess club",
+    "The science club"
+   ],
+   "explanation": "Acting oyunculuk demektir, drama kulübüne uygundur."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "She has got ---- umbrella in her bag.",
+   "options": [
+    "an",
+    "a",
+    "two",
+    "am"
+   ],
+   "explanation": "“Umbrella” ünlü sesle başladığı için “an” alır."
+  },
+  {
+   "theme": "School Life",
+   "type": "tf",
+   "prompt": "“Please sit down.” is an imperative.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Emir ve rica cümleleri fiilin yalın hâliyle kurulur."
+  },
+  {
+   "theme": "School Life",
+   "type": "tf",
+   "prompt": "“Canteen” means “spor salonu”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Canteen kantin demektir. Spor salonu “gym”dir."
+  },
+  {
+   "theme": "School Life",
+   "type": "tf",
+   "prompt": "Türkiye celebrates Republic Day on 29 October.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Republic Day, Cumhuriyet Bayramı’dır."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "There ---- thirty desks in our classroom.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "explanation": "Çoğul isimle “there are” kullanılır."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "What time is it? (07.30)",
+   "options": [
+    "It is half past seven.",
+    "It is half past eight.",
+    "It is quarter past seven.",
+    "It is seven o’clock."
+   ],
+   "explanation": "“Half past seven” yedi buçuk demektir."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "This is Elif’s rubber. Please give it to ----.",
+   "options": [
+    "her",
+    "she",
+    "he",
+    "they"
+   ],
+   "explanation": "Fiilden ve “to”dan sonra nesne zamiri gelir: her (ona)."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "Which day comes after Wednesday?",
+   "options": [
+    "Thursday",
+    "Tuesday",
+    "Friday",
+    "Monday"
+   ],
+   "explanation": "Wednesday çarşamba, Thursday perşembedir."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "We learn about plants and animals in our ---- class.",
+   "options": [
+    "Science",
+    "Music",
+    "Maths",
+    "Art"
+   ],
+   "explanation": "Bitkiler ve hayvanlar Fen Bilimleri dersinin konusudur."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "You do not know a word. What do you use?",
+   "options": [
+    "A dictionary",
+    "A pencil case",
+    "A rubbish bin",
+    "A seat"
+   ],
+   "explanation": "Dictionary sözlük demektir."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "---- does the English class start? – At nine o’clock.",
+   "options": [
+    "What time",
+    "Who",
+    "How many",
+    "Where"
+   ],
+   "explanation": "Cevap bir saat olduğu için “What time” ile sorulur."
+  },
+  {
+   "theme": "Classroom Life",
+   "type": "tf",
+   "prompt": "Saturday is a weekday.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Saturday cumartesidir ve hafta sonudur (weekend)."
+  },
+  {
+   "theme": "Classroom Life",
+   "type": "tf",
+   "prompt": "You raise your hand before you speak in class.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Raise your hand” el kaldırmak demektir ve bir sınıf kuralıdır."
+  },
+  {
+   "theme": "Classroom Life",
+   "type": "tf",
+   "prompt": "“There is two books on the desk.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çoğul isim olduğu için “There are two books” denir."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "She ---- her blue coat every winter.",
+   "options": [
+    "wears",
+    "wear",
+    "wearing",
+    "is wear"
+   ],
+   "explanation": "“She” ile geniş zamanda fiile -s eklenir."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "You ---- a book every evening.",
+   "options": [
+    "read",
+    "reads",
+    "reading",
+    "are read"
+   ],
+   "explanation": "“You” ile fiil yalın kullanılır."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "It is cold and snowy. What do you wear on your hands?",
+   "options": [
+    "Gloves",
+    "Boots",
+    "A belt",
+    "A cap"
+   ],
+   "explanation": "Gloves eldiven demektir. Boots çizme, belt kemer, cap kasket anlamına gelir."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "He reads a magazine every week, ---- he?",
+   "options": [
+    "doesn’t",
+    "isn’t",
+    "don’t",
+    "does"
+   ],
+   "explanation": "Olumlu geniş zaman cümlesinin eklenti sorusu “doesn’t he?” olur."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "I brush my teeth every day. I ---- brush my teeth.",
+   "options": [
+    "always",
+    "never",
+    "sometimes",
+    "rarely"
+   ],
+   "explanation": "Her gün yapılan iş için “always” (her zaman) kullanılır."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "We smell with our ----.",
+   "options": [
+    "nose",
+    "ears",
+    "hands",
+    "feet"
+   ],
+   "explanation": "Smell koklamak, nose burun demektir."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "This is my brother. ---- name is Kerem.",
+   "options": [
+    "His",
+    "Her",
+    "My",
+    "Their"
+   ],
+   "explanation": "Erkek için “his” (onun) kullanılır."
+  },
+  {
+   "theme": "Personal Life",
+   "type": "tf",
+   "prompt": "“Tall” is the opposite of “thin”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tall uzun demektir, zıttı “short”tur. “Thin” zayıf ya da ince demektir."
+  },
+  {
+   "theme": "Personal Life",
+   "type": "tf",
+   "prompt": "Your hair can be curly, straight or wavy.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Curly kıvırcık, straight düz, wavy dalgalı saçı anlatır."
+  },
+  {
+   "theme": "Personal Life",
+   "type": "tf",
+   "prompt": "We wear sunglasses to protect our eyes from the sun.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sunglasses güneş gözlüğü demektir."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "Look! Dad ---- dinner now.",
+   "options": [
+    "is cooking",
+    "cooks",
+    "cook",
+    "are cooking"
+   ],
+   "explanation": "“Look!” ve “now” şu an olan işi gösterir: am/is/are + -ing."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "My cousins ---- football at the moment.",
+   "options": [
+    "are playing",
+    "is playing",
+    "plays",
+    "play"
+   ],
+   "explanation": "“Cousins” çoğuldur, “are” alır. “At the moment” şu anda demektir."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "We usually ---- at home on Sundays, but today we are camping.",
+   "options": [
+    "stay",
+    "are staying",
+    "stays",
+    "staying"
+   ],
+   "explanation": "“Usually” alışkanlık bildirir, bu yüzden geniş zaman kullanılır."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "She is brushing her teeth, ---- she?",
+   "options": [
+    "isn’t",
+    "doesn’t",
+    "aren’t",
+    "is"
+   ],
+   "explanation": "“She is …” cümlesinin eklenti sorusu “isn’t she?” olur."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "This guitar belongs to me. It is ----.",
+   "options": [
+    "mine",
+    "my",
+    "me",
+    "I"
+   ],
+   "explanation": "“Mine” benimki demektir ve arkasından isim gelmez."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "Your mother’s mother is your ----.",
+   "options": [
+    "grandmother",
+    "aunt",
+    "cousin",
+    "sister"
+   ],
+   "explanation": "Annenin annesi büyükannedir."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "You sleep in it when you go camping. What is it?",
+   "options": [
+    "A tent",
+    "A piano",
+    "A scooter",
+    "A camera"
+   ],
+   "explanation": "Tent çadır demektir."
+  },
+  {
+   "theme": "Family Life",
+   "type": "tf",
+   "prompt": "“Take care of a pet” means looking after an animal.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkisi de bir hayvana bakmak anlamına gelir."
+  },
+  {
+   "theme": "Family Life",
+   "type": "tf",
+   "prompt": "“They is swimming in the sea.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“They” ile “are” kullanılır: They are swimming."
+  },
+  {
+   "theme": "Family Life",
+   "type": "tf",
+   "prompt": "We use the present progressive tense only for habits.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Alışkanlıklar geniş zamanla anlatılır. Present progressive şu an olan işleri anlatır."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "The sofa is ---- than the chair.",
+   "options": [
+    "more comfortable",
+    "comfortable",
+    "comfortabler",
+    "most comfortable"
+   ],
+   "explanation": "Uzun sıfatlar “more … than” ile karşılaştırılır."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "My street is quiet, but your street is ----.",
+   "options": [
+    "quieter",
+    "quiet than",
+    "more quieter",
+    "the quiet"
+   ],
+   "explanation": "“Quiet” sıfatının karşılaştırma hâli “quieter”dır."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "This is ---- bicycle. She rides it every day.",
+   "options": [
+    "Anna’s",
+    "Annas",
+    "Anna",
+    "Anna is"
+   ],
+   "explanation": "İyelik için isme ’s eklenir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "We can see old paintings in an ----.",
+   "options": [
+    "art gallery",
+    "airport",
+    "office",
+    "oven"
+   ],
+   "explanation": "Art gallery sanat galerisi demektir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "Where do you cook meals at home?",
+   "options": [
+    "In the kitchen",
+    "In the bathroom",
+    "In the garage",
+    "On the roof"
+   ],
+   "explanation": "Kitchen mutfak demektir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "This café is good, but that one is ----.",
+   "options": [
+    "better",
+    "gooder",
+    "best than",
+    "more good"
+   ],
+   "explanation": "“Good” düzensizdir: good – better – the best."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "There ---- a big wardrobe in my bedroom.",
+   "options": [
+    "is",
+    "are",
+    "have",
+    "am"
+   ],
+   "explanation": "Tekil isimle “there is” kullanılır."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "type": "tf",
+   "prompt": "You keep milk cold in the fridge.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Fridge buzdolabı demektir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "type": "tf",
+   "prompt": "“Crowded” means “sessiz”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Crowded kalabalık demektir. Sessiz “quiet”tir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "type": "tf",
+   "prompt": "A balcony is a kind of furniture.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Balcony evin bir bölümüdür. Furniture masa, koltuk gibi mobilyalardır."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "How ---- lemons do you need?",
+   "options": [
+    "many",
+    "much",
+    "any",
+    "old"
+   ],
+   "explanation": "“Lemons” sayılabilir olduğu için “how many” kullanılır."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "How ---- sugar do you want in your tea?",
+   "options": [
+    "much",
+    "many",
+    "long",
+    "a lot"
+   ],
+   "explanation": "“Sugar” sayılamaz, bu yüzden “how much” kullanılır."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "---- I pay in cash? – Yes, of course.",
+   "options": [
+    "Can",
+    "Am",
+    "Do",
+    "Has"
+   ],
+   "explanation": "“Can I …?” izin istemek için kullanılır."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "The chef ---- got a new recipe.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "does"
+   ],
+   "explanation": "“The chef” (he/she) ile “has got” kullanılır."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "You eat it at the end of a meal. What is it?",
+   "options": [
+    "A dessert",
+    "A starter",
+    "A plate",
+    "A tip"
+   ],
+   "explanation": "Dessert tatlı demektir. Starter başlangıç yemeğidir."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "Which one is a dairy product?",
+   "options": [
+    "Cheese",
+    "Bread",
+    "Tuna",
+    "Garlic"
+   ],
+   "explanation": "Dairy, süt ürünleri demektir."
+  },
+  {
+   "theme": "Life in the World",
+   "prompt": "You want to eat at a busy restaurant tonight. What do you do first?",
+   "options": [
+    "Book a table",
+    "Wash the plates",
+    "Boil the water",
+    "Slice the bread"
+   ],
+   "explanation": "“Book a table” masa ayırtmak demektir."
+  },
+  {
+   "theme": "Life in the World",
+   "type": "tf",
+   "prompt": "“Delicious” and “tasty” have similar meanings.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkisi de lezzetli demektir."
+  },
+  {
+   "theme": "Life in the World",
+   "type": "tf",
+   "prompt": "“Flour” is a countable noun.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Flour (un) sayılamaz: “some flour” denir."
+  },
+  {
+   "theme": "Life in the World",
+   "type": "tf",
+   "prompt": "We use a bowl to cut the meat.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bowl kâsedir. Eti bıçakla (knife) keseriz."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "A tiger is ---- than a monkey.",
+   "options": [
+    "bigger",
+    "big",
+    "the biggest",
+    "more big"
+   ],
+   "explanation": "“Than” iki varlığı karşılaştırır. Kısa sıfata “-er” eklenir: big, bigger."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "The whale is ---- animal in the ocean.",
+   "options": [
+    "the biggest",
+    "bigger",
+    "big",
+    "more big"
+   ],
+   "explanation": "Bir gruptaki en üstün varlık için “the + -est” kullanılır."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "Penguins ---- swim very well, but they cannot fly.",
+   "options": [
+    "can",
+    "must",
+    "are",
+    "do"
+   ],
+   "explanation": "Yetenek “can” ile anlatılır."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "---- can you find camels? – In the desert.",
+   "options": [
+    "Where",
+    "Who",
+    "When",
+    "What time"
+   ],
+   "explanation": "Cevap bir yer olduğu için “Where” ile sorulur."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "It has got a long neck and it eats leaves. What is it?",
+   "options": [
+    "A giraffe",
+    "A crocodile",
+    "A shark",
+    "An eagle"
+   ],
+   "explanation": "Zürafanın boynu uzundur ve ağaç yapraklarını yer."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "Birds use their ---- to fly.",
+   "options": [
+    "wings",
+    "paws",
+    "tusks",
+    "teeth"
+   ],
+   "explanation": "Wing kanat demektir. Paw pati, tusk fil dişidir."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "Which animal is a reptile?",
+   "options": [
+    "A snake",
+    "A lion",
+    "A parrot",
+    "A whale"
+   ],
+   "explanation": "Reptile sürüngen demektir. Aslan ve balina memeli, papağan kuştur."
+  },
+  {
+   "theme": "Life in Nature",
+   "type": "tf",
+   "prompt": "Some birds must travel long distances to find warmer places in winter.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Must” burada zorunluluk bildirir. Bu kuşlara göçmen kuş denir."
+  },
+  {
+   "theme": "Life in Nature",
+   "type": "tf",
+   "prompt": "An elephant is smaller than a zebra.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Fil zebradan büyüktür: An elephant is bigger than a zebra."
+  },
+  {
+   "theme": "Life in Nature",
+   "type": "tf",
+   "prompt": "Sharks live in the forest.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Köpek balıkları okyanusta ve denizde yaşar."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "We ---- going to visit a museum tomorrow.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "do"
+   ],
+   "explanation": "“We” ile “are going to” kullanılır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "I am going to ---- my suitcase tonight.",
+   "options": [
+    "pack",
+    "packs",
+    "packing",
+    "packed"
+   ],
+   "explanation": "“Going to”dan sonra fiil yalın gelir."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "---- she going to stay at the seaside?",
+   "options": [
+    "Is",
+    "Are",
+    "Does",
+    "Do"
+   ],
+   "explanation": "Soru yaparken “is” öznenin önüne geçer."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "It is a very dry place with a lot of sand. What is it?",
+   "options": [
+    "A desert",
+    "A lake",
+    "A river",
+    "A valley"
+   ],
+   "explanation": "Desert çöl demektir. “Dessert” ise tatlıdır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "There is water on all sides of it. What is it?",
+   "options": [
+    "An island",
+    "A canyon",
+    "A tower",
+    "A bridge"
+   ],
+   "explanation": "Island ada demektir."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "Look at those dark clouds! It ---- rain.",
+   "options": [
+    "is going to",
+    "goes to",
+    "are going to",
+    "going to"
+   ],
+   "explanation": "Gördüğümüz bir işaretten yola çıkarak tahmin yapılır. “It” ile “is” gelir."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "Which one is a continent?",
+   "options": [
+    "Asia",
+    "Türkiye",
+    "Ankara",
+    "The Nile"
+   ],
+   "explanation": "Continent kıta demektir. Nil bir nehirdir."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "type": "tf",
+   "prompt": "People often build sandcastles on the beach.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sandcastle kumdan kale demektir."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "type": "tf",
+   "prompt": "“They are going to travels by train.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Going to”dan sonra fiil ek almaz: They are going to travel by train."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "type": "tf",
+   "prompt": "The Earth goes around the Sun.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dünya Güneş’in çevresinde dolanır."
+  }
+ ]
+}

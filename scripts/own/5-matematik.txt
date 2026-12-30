@@ -1,0 +1,276 @@
+# MAT.5.1.1
+? “Üç milyon kırk bin beş” sayısı rakamla nasıl yazılır?
+= 3.040.005 | 3.400.005 | 3.004.005 | 3.040.050
+> Milyonlar bölüğünde 3, binler bölüğünde 040, birler bölüğünde 005 vardır.
+? 27.504.318 sayısının milyonlar bölüğünde hangi sayı vardır?
+= 27 | 504 | 318 | 275
+> Bölükler sağdan sola üçer üçer ayrılır: 318 birler, 504 binler, 27 milyonlar bölüğüdür.
+? 6.182.940 sayısında 8 rakamının basamak değeri kaçtır?
+= 80.000 | 8.000 | 800.000 | 8
+> 8, on binler basamağındadır. Basamak değeri 8 · 10.000 = 80.000 olur.
+F 1 milyonda 100 tane bin vardır.
+> 1.000 tane bin, 1 milyon eder. 100 tane bin ise 100.000’dir.
+# MAT.5.1.2
+? Bir kutuda 24 kalem var. 15 kutuda kaç kalem vardır?
+= 360 | 340 | 350 | 390
+> 24 · 15 = 24 · 10 + 24 · 5 = 240 + 120 = 360.
+? 135 öğrenci 45 kişilik otobüslerle geziye gidecek. En az kaç otobüs gerekir?
+= 3 | 2 | 4 | 5
+> 135 : 45 = 3. Üç otobüs tam dolar, kimse dışarıda kalmaz.
+? Elif 200 lirasıyla tanesi 35 lira olan 4 defter aldı. Kaç lirası kaldı?
+= 60 | 40 | 140 | 165
+> Defterler 4 · 35 = 140 lira tutar. 200 − 140 = 60 lira kalır.
+T 1.250 fidanın 480’i dikilirse geriye 770 fidan kalır.
+> 1.250 − 480 = 770.
+# MAT.5.1.3
+? 7/4 kesrinin tam sayılı kesir olarak yazılışı hangisidir?
+= 1 3/4 | 1 1/4 | 3 1/4 | 4 1/7
+> 7’nin içinde 4 bir kez vardır ve 3 artar: 1 tam 3/4.
+? 3/10 kesrinin ondalık gösterimi hangisidir?
+= 0,3 | 0,03 | 3,10 | 0,13
+> Onda üç, virgülden sonra onda birler basamağına 3 yazılarak gösterilir.
+? 1/4 kesri yüzde kaça eşittir?
+= %25 | %14 | %40 | %20
+> 1/4 = 25/100 olduğu için %25’tir.
+F 0,07 ile 7/10 aynı sayıyı gösterir.
+> 0,07 = 7/100’dür. 7/10 ise 0,7 olarak yazılır.
+# MAT.5.1.4
+? Aşağıdakilerden hangisi yarımdan büyüktür?
+= %60 | 0,45 | 2/5 | 1/2
+> Yarım %50’dir. 0,45 = %45 ve 2/5 = %40 olduğu için yalnız %60 yarımdan büyüktür.
+? 3/8, 5/8 ve 1/8 kesirlerinin küçükten büyüğe sıralanışı hangisidir?
+= 1/8 < 3/8 < 5/8 | 5/8 < 3/8 < 1/8 | 3/8 < 1/8 < 5/8 | 1/8 < 5/8 < 3/8
+> Paydalar eşitse payı büyük olan kesir daha büyüktür.
+? Aşağıdaki kesirlerden hangisi en büyüktür?
+= 1/2 | 1/3 | 1/5 | 1/10
+> Paylar eşitse paydası küçük olan daha büyüktür. Bir pastayı 2 kişi paylaşırsa dilimler en büyük olur.
+T 0,8 sayısı 0,75’ten büyüktür.
+> 0,8 = 0,80 = %80’dir. 0,75 ise %75’tir.
+# MAT.5.2.1
+? 25 · 17 · 4 işlemini en kolay yapmak için önce hangi iki sayı çarpılır?
+= 25 ile 4 | 25 ile 17 | 17 ile 4 | 17 ile 17
+> 25 · 4 = 100, sonra 100 · 17 = 1.700 bulunur. Çarpanların yeri değişince sonuç değişmez.
+? 8 · (10 + 3) işlemi hangisine eşittir?
+= 8 · 10 + 8 · 3 | 8 · 10 + 3 | 8 + 10 · 3 | 80 · 3
+> Çarpma, toplama üzerine dağılır: 80 + 24 = 104.
+? 36 + 14 = 40 + ? eşitliğinde soru işareti yerine hangi sayı gelir?
+= 10 | 14 | 4 | 50
+> Sol taraf 50’dir. Sağ tarafın da 50 olması için 40’a 10 eklenir.
+F Bir eşitliğin yalnız bir tarafına 5 eklenirse eşitlik bozulmaz.
+> Eşitliğin korunması için iki tarafa da aynı sayı eklenmelidir.
+# MAT.5.2.2
+? 6 + 4 · 5 işleminin sonucu kaçtır?
+= 26 | 50 | 34 | 29
+> Önce çarpma yapılır: 4 · 5 = 20. Sonra 6 + 20 = 26 bulunur.
+? (12 − 4) : 2 işleminin sonucu kaçtır?
+= 4 | 10 | 6 | 8
+> Önce parantezin içi yapılır: 12 − 4 = 8. Sonra 8 : 2 = 4 olur.
+? 30 − 12 : 3 + 1 işleminde ilk olarak hangi işlem yapılır?
+= 12 : 3 | 30 − 12 | 3 + 1 | 30 + 1
+> Parantez yoksa bölme, toplama ve çıkarmadan önce yapılır.
+F 20 − 5 · 2 işleminin sonucu 30’dur.
+> Önce 5 · 2 = 10 yapılır, sonra 20 − 10 = 10 bulunur.
+# MAT.5.2.3
+? 4, 9, 14, 19, … örüntüsünde sıradaki sayı kaçtır?
+= 24 | 23 | 25 | 29
+> Her adımda 5 eklenir: 19 + 5 = 24.
+? 1. adımda 3, 2. adımda 6, 3. adımda 9 kibrit kullanılıyor. 10. adımda kaç kibrit kullanılır?
+= 30 | 13 | 27 | 33
+> Kibrit sayısı, adım sayısının 3 katıdır: 10 · 3 = 30.
+? 5, 8, 11, 14, … örüntüsünün kuralı hangisidir?
+= Her adımda 3 ekle | Her adımda 5 ekle | Her adımda 2 ile çarp | Her adımda 3 ile çarp
+> Ardışık terimlerin farkı hep 3’tür: 8 − 5 = 3, 11 − 8 = 3.
+T 50, 46, 42, 38, … örüntüsünde sayılar 4’er azalır.
+> 50 − 46 = 4 ve 46 − 42 = 4’tür. Sıradaki sayı 34 olur.
+# MAT.5.2.4
+? “Sayıyı 2 ile çarp, sonra 3 ekle.” yönergesine 7 girilirse sonuç kaç olur?
+= 17 | 20 | 14 | 12
+> 7 · 2 = 14, 14 + 3 = 17.
+? “Sayıya 4 ekle, sonra 5 ile çarp.” yönergesini 6 için veren işlem hangisidir?
+= (6 + 4) · 5 | 6 + 4 · 5 | 6 · 5 + 4 | 6 + 4 + 5
+> Ekleme önce yapılacağı için paranteze alınır. Sonuç 50’dir.
+? Bir makine 3’ü 9, 5’i 15, 8’i 24 yapıyor. Makine ne yapıyor?
+= 3 ile çarpıyor | 6 ile topluyor | 2 ile çarpıyor | 10 ile topluyor
+> 3 · 3 = 9, 5 · 3 = 15 ve 8 · 3 = 24.
+F Bir algoritmada adımların sırası değişirse sonuç hiçbir zaman değişmez.
+> Sıra önemlidir. 5’e önce 1 ekleyip 2 ile çarpmak 12, önce çarpıp sonra eklemek 11 verir.
+# MAT.5.3.1
+? Çember çizmek için kullanılan araç hangisidir?
+= Pergel | Cetvel | Açıölçer | Terazi
+> Pergelin sivri ucu merkeze konur, öteki ucu aynı uzaklıkta döndürülür.
+? Bir doğruya 90 derecelik dikme çizmek için en uygun araç hangisidir?
+= Gönye | Pusula | Metre | Kronometre
+> Gönyenin bir köşesi dik açıdır, dikme çizmeyi kolaylaştırır.
+? Başlangıç noktası olan ve yalnız bir yöne sonsuza kadar uzayan şekil hangisidir?
+= Işın | Doğru | Doğru parçası | Çember
+> Doğru iki yöne uzar, doğru parçasının iki ucu da bellidir. Işın tek yöne uzar.
+T Doğru parçasının uzunluğu cetvelle ölçülebilir.
+> Doğru parçasının iki ucu belli olduğu için uzunluğu ölçülebilir.
+# MAT.5.3.2
+? İki noktadan geçen kaç farklı doğru çizilebilir?
+= 1 | 2 | 3 | Sonsuz
+> İki farklı noktadan yalnız bir doğru geçer.
+? Bir çemberin merkezinden çember üzerindeki bir noktaya çizilen doğru parçasına ne denir?
+= Yarıçap | Çap | Köşe | Kenar
+> Çap, merkezden geçip çemberin iki noktasını birleştirir ve yarıçapın 2 katıdır.
+? Bir çemberin yarıçapı 6 cm ise çapı kaç santimetredir?
+= 12 | 3 | 6 | 18
+> Çap, yarıçapın 2 katıdır: 6 · 2 = 12 cm.
+F Bir noktadan yalnız bir doğru geçer.
+> Bir noktadan sonsuz sayıda doğru geçer.
+# MAT.5.3.3
+? Bir açının ölçüsünü bulmak için hangi araç kullanılır?
+= Açıölçer | Pergel | Cetvel | Terazi
+> Açıölçerin merkezi açının köşesine, sıfır çizgisi ise bir kola yerleştirilir.
+? Ölçüsü 125 derece olan açı hangi türdendir?
+= Geniş açı | Dar açı | Dik açı | Doğru açı
+> Geniş açı 90 dereceden büyük, 180 dereceden küçüktür.
+? Aşağıdakilerden hangisi dar açının ölçüsüdür?
+= 48° | 90° | 105° | 180°
+> Dar açı 90 dereceden küçüktür.
+T Doğru açının ölçüsü 180 derecedir.
+> Doğru açının kolları zıt yönlere uzanır ve bir doğru oluşturur.
+# MAT.5.3.4
+? Kesişen iki doğrunun oluşturduğu açılardan biri 70 derece ise bunun ters açısı kaç derecedir?
+= 70 | 20 | 110 | 140
+> Ters açıların ölçüleri birbirine eşittir.
+? 35 derecelik bir açıyı 90 dereceye tamamlayan açı kaç derecedir?
+= 55 | 65 | 145 | 45
+> Tümler iki açının toplamı 90 derecedir: 90 − 35 = 55.
+? Bir doğru üzerindeki iki komşu açıdan biri 120 derece ise öteki kaç derecedir?
+= 60 | 30 | 120 | 240
+> Bu iki açı 180 dereceye tamamlanır: 180 − 120 = 60.
+F Paralel iki doğru uzatılırsa bir noktada kesişir.
+> Paralel doğrular ne kadar uzatılırsa uzatılsın kesişmez.
+# MAT.5.3.5
+? Bir çokgen oluşturmak için en az kaç doğru gerekir?
+= 3 | 2 | 4 | 5
+> En az kenarlı çokgen üçgendir ve üç kenarı vardır.
+? Altı kenarlı çokgenin adı nedir?
+= Altıgen | Beşgen | Sekizgen | Dörtgen
+> Çokgenler kenar sayılarına göre adlandırılır.
+? Aşağıdakilerden hangisi çokgen değildir?
+= Çember | Kare | Üçgen | Beşgen
+> Çokgenin kenarları doğru parçasıdır. Çember ise eğri bir çizgidir.
+T Bir beşgenin 5 köşesi vardır.
+> Çokgenlerde kenar sayısı ile köşe sayısı eşittir.
+# MAT.5.3.6
+? Karenin köşegenleri için hangisi doğrudur?
+= Uzunlukları eşittir. | Hiç kesişmezler. | Birbirine paraleldir. | Kenarlarla aynı uzunluktadır.
+> Karenin iki köşegeni eşit uzunluktadır ve birbirini dik keser.
+? Bütün kenarları eşit ve bütün açıları dik olan dörtgen hangisidir?
+= Kare | Dikdörtgen | Yamuk | Eşkenar dörtgen
+> Eşkenar dörtgenin kenarları eşittir ama açıları dik olmak zorunda değildir.
+? Bir dikdörtgenin dört açısının toplamı kaç derecedir?
+= 360 | 180 | 90 | 270
+> Dört açının her biri 90 derecedir: 4 · 90 = 360.
+F Üçgenin iki tane köşegeni vardır.
+> Köşegen, komşu olmayan iki köşeyi birleştirir. Üçgende bütün köşeler komşu olduğu için köşegen yoktur.
+# MAT.5.3.7
+? Yarıçapları eşit iki çember, birbirinin merkezinden geçiyor. Merkezler ile bir kesişim noktası birleştirilirse nasıl bir üçgen oluşur?
+= Eşkenar | Çeşitkenar | Dik açılı | Geniş açılı
+> Üç kenarın her biri yarıçap uzunluğundadır, bu yüzden hepsi eşittir.
+? Kenar uzunlukları 5 cm, 5 cm ve 8 cm olan üçgen hangi türdendir?
+= İkizkenar | Eşkenar | Çeşitkenar | Dik açılı
+> Yalnız iki kenarı eşit olan üçgene ikizkenar üçgen denir.
+? Yarıçapları 3 cm ve 4 cm olan, merkezleri arası 6 cm olan iki çember kesişiyor. Merkezler ile bir kesişim noktasının oluşturduğu üçgen nasıldır?
+= Çeşitkenar | Eşkenar | İkizkenar | Dik açılı
+> Kenarlar 3 cm, 4 cm ve 6 cm’dir. Üçü de farklı olduğu için çeşitkenardır.
+T Eşkenar üçgenin bütün açıları 60 derecedir.
+> Üç açı birbirine eşittir ve toplamları 180 derecedir: 180 : 3 = 60.
+# MAT.5.4.1
+? Çevresi 20 cm olan bir dikdörtgenin kısa kenarı 4 cm ise uzun kenarı kaç santimetredir?
+= 6 | 16 | 5 | 12
+> Bir kısa ve bir uzun kenarın toplamı 20 : 2 = 10’dur. 10 − 4 = 6 cm.
+? Çevresi 14 cm olan bir dikdörtgenin kenarları hangisi olabilir?
+= 3 cm ve 4 cm | 7 cm ve 7 cm | 2 cm ve 7 cm | 4 cm ve 10 cm
+> İki kenarın toplamı 14 : 2 = 7 olmalıdır: 3 + 4 = 7.
+? Çevresi 36 cm olan karenin bir kenarı kaç santimetredir?
+= 9 | 6 | 12 | 18
+> Karenin dört kenarı eşittir: 36 : 4 = 9.
+F Çevreleri eşit olan iki dikdörtgenin kenarları da aynı olmak zorundadır.
+> 2 cm–8 cm ve 4 cm–6 cm dikdörtgenlerinin ikisinin de çevresi 20 cm’dir.
+# MAT.5.4.2
+? Bir sırasında 7 birim kare olan 5 sıralı dikdörtgenin alanı kaç birimkaredir?
+= 35 | 12 | 24 | 30
+> Birim kare sayısı 5 · 7 = 35’tir.
+? Kenarları 9 m ve 6 m olan bahçenin alanı kaç metrekaredir?
+= 54 | 15 | 30 | 63
+> Alan iki kenarın çarpımıdır: 9 · 6 = 54 m².
+? Bir kenarı 8 cm olan karenin alanı kaç santimetrekaredir?
+= 64 | 16 | 32 | 48
+> Karenin alanı bir kenarın kendisiyle çarpımıdır: 8 · 8 = 64.
+F Kenarları 6 cm ve 4 cm olan dikdörtgenin alanı 20 cm²’dir.
+> Alan iki kenarın çarpımıdır: 6 · 4 = 24 cm². 20 cm ise bu dikdörtgenin çevresidir.
+# MAT.5.4.3
+? Alanı 24 cm², bir kenarı 3 cm olan dikdörtgenin çevresi kaç santimetredir?
+= 22 | 11 | 27 | 24
+> Öteki kenar 24 : 3 = 8 cm’dir. Çevre 2 · (3 + 8) = 22 cm olur.
+? Çevresi 16 cm olan dikdörtgenlerden hangisinin alanı en büyüktür?
+= 4 cm ve 4 cm | 1 cm ve 7 cm | 2 cm ve 6 cm | 3 cm ve 5 cm
+> 4 · 4 = 16, 3 · 5 = 15, 2 · 6 = 12 ve 1 · 7 = 7. Kenarlar birbirine yaklaştıkça alan büyür.
+? Çevresi 24 cm olan karenin alanı kaç santimetrekaredir?
+= 36 | 24 | 48 | 144
+> Bir kenar 24 : 4 = 6 cm’dir. Alan 6 · 6 = 36 cm² olur.
+T Alanları eşit iki dikdörtgenin çevreleri farklı olabilir.
+> 2 cm–6 cm ve 3 cm–4 cm dikdörtgenlerinin alanı 12 cm²’dir, çevreleri ise 16 cm ve 14 cm’dir.
+# MAT.5.4.4
+? 12 m uzunluğunda ve 8 m genişliğinde bir bahçenin çevresine bir sıra tel çekilecek. Kaç metre tel gerekir?
+= 40 | 20 | 96 | 80
+> Çevre 2 · (12 + 8) = 40 m’dir.
+? 5 m ve 4 m boyutlarındaki odanın zemini, metrekaresi 200 lira olan halıyla kaplanıyor. Kaç lira ödenir?
+= 4.000 | 1.800 | 3.600 | 2.000
+> Alan 5 · 4 = 20 m²’dir. 20 · 200 = 4.000 lira.
+? 10 cm ve 6 cm boyutlarındaki kartondan bir kenarı 2 cm olan bir kare kesiliyor. Kalan alan kaç santimetrekaredir?
+= 56 | 58 | 52 | 60
+> Kartonun alanı 60 cm², karenin alanı 4 cm²’dir. 60 − 4 = 56.
+F Bir tarlaya çit çekmek için tarlanın alanını bilmek gerekir.
+> Çit, tarlanın kenarlarına çekilir. Bu yüzden çevre uzunluğu bilinmelidir.
+# MAT.5.5.1
+? Aşağıdaki sorulardan hangisiyle kategorik veri toplanır?
+= En sevdiğin meyve hangisi? | Boyun kaç santimetre? | Kaç kardeşin var? | Kaç saat uyuyorsun?
+> Kategorik veri sayı değil, elma ya da muz gibi gruplardır.
+? Sınıfta 8 kişi futbolu, 12 kişi voleybolu, 5 kişi basketbolu seviyor. Hangi spor kulübü açılırsa en çok kişi sevinir?
+= Voleybol | Futbol | Basketbol | Yüzme
+> En çok seçilen spor, 12 kişiyle voleyboldur.
+? Kategorik veriyi göstermek için en uygun grafik hangisidir?
+= Sütun grafiği | Sayı doğrusu | Koordinat ekseni | Zaman çizelgesi
+> Her kategori için bir sütun çizilir. Sütunun yüksekliği kişi sayısını gösterir.
+T Göz rengi kategorik bir veridir.
+> Göz rengi mavi, yeşil, kahverengi gibi gruplarla belirtilir.
+# MAT.5.5.2
+? Bir öğrenci yalnız basketbol takımına “En sevdiğin spor nedir?” diye sorup sonucu bütün okula genelliyor. Hata nedir?
+= Seçilen grup okulu temsil etmez. | Soru sayısal veri istemiştir. | Sütun grafiği hiç çizilmemiştir. | Spor hakkında anket yapılamaz.
+> Basketbol takımı büyük olasılıkla basketbolu seçer. Her sınıftan öğrenciye sorulmalıdır.
+? Bir sütun grafiğinde sütunlar 98 ve 100 değerini gösteriyor, eksen 95’ten başlıyor. Bu durum neye yol açabilir?
+= Farkı büyük gösterir. | Farkı tam olarak yok eder. | Sayıların değerini değiştirir. | Sütunları eşit uzunlukta yapar.
+> Eksen sıfırdan başlamadığı için küçük fark gözümüze çok büyük görünür.
+? 20 kişinin 11’i çayı, 9’u meyve suyunu seçmiştir. Hangi yorum doğrudur?
+= Çayı seçenler yarıdan fazladır. | Herkes çayı meyve suyuna yeğler. | Meyve suyunu seçen kişi yoktur. | İki içeceği seçenler eşit sayıdadır.
+> 20 kişinin yarısı 10’dur ve 11, 10’dan büyüktür.
+F “En iyi renk olan maviyi seviyor musun?” sorusu yansız bir anket sorusudur.
+> Soru, maviyi överek kişiyi yönlendirir. Yansız soru “En sevdiğin renk hangisi?” olur.
+# MAT.5.6.1
+? Kesin gerçekleşecek bir olayın olasılığı kaçtır?
+= 1 | 0 | 10 | 100
+> Olasılık 0 ile 1 arasındadır. Kesin olayın olasılığı 1, imkânsız olayınki 0’dır.
+? Bir zar atılınca 8 gelmesi nasıl bir olaydır?
+= İmkânsız | Kesin | Çok olası | Eşit olasılıklı
+> Zarın yüzlerinde 1’den 6’ya kadar sayılar vardır, 8 yoktur.
+? Hangisi bir olayın olasılığı olamaz?
+= 1,5 | 0 | 0,5 | 1
+> Olasılık en çok 1 olabilir.
+T Yazı tura atışında yazı gelme olasılığı 1/2’dir.
+> Yazı ve tura olmak üzere eşit şansı olan iki durum vardır.
+# MAT.5.6.2
+? Bir torbada 9 kırmızı, 1 mavi top var. Bakmadan bir top çekiliyor. Hangi olay çok olasılıklıdır?
+= Kırmızı çekmek | Mavi çekmek | Yeşil çekmek | Sarı çekmek
+> Topların çoğu kırmızıdır, bu yüzden kırmızı gelmesi beklenir.
+? Olasılığı 0,1 olan bir olay için ne söylenir?
+= Az olasılıklıdır. | Kesin gerçekleşir. | İmkânsız bir olaydır. | Çok olasılıklı bir olaydır.
+> 0,1 sayısı 0’a yakındır ama 0 değildir. Olay gerçekleşebilir ama beklenmez.
+? Hangi torbadan bakmadan kırmızı top çekmek daha olasıdır?
+= 6 kırmızı, 4 mavi | 5 kırmızı, 5 mavi | 3 kırmızı, 7 mavi | 1 kırmızı, 9 mavi
+> Torbaların hepsinde 10 top vardır. En çok kırmızı olan torbada olasılık en büyüktür.
+F Az olasılıklı bir olay hiçbir zaman gerçekleşmez.
+> Az olasılıklı olay nadiren de olsa gerçekleşebilir. Hiç gerçekleşmeyecek olay imkânsızdır.

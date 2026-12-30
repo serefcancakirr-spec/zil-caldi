@@ -83,5 +83,8 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   and İngilizce the 8 Maarif themes (School Life ... Life in the Universe and Future), 10 questions each. Subject teachers' check open.
 - Option lengths (30 Dec 2026, teacher approved): the right answer must not stand out as the longest option. Sosyal Bilgiler and Din Kültürü
   of grades 6 and 7 were balanced (longest in at most about 20% of the questions); write new questions the same way.
-- Wishes of the teacher for later (plan and samples first): more questions, and grade 5.
+- Grade 5 (30 Dec 2026, list and 12 samples approved): 528 own questions, same format and import as grades 6 and 7 (`scripts/own/5-*.txt`,
+  `outcomes-5.json`, 87 outcomes): Matematik 92, Fen 108, Sosyal 76, Din 72 (4 per outcome), Türkçe 100 (10 topics), İngilizce 80 (8 themes).
+  53 pools, 5,355 questions, own 3,128. Written for the app; subject teachers' check welcome. Never "MEB onaylı".
+- Wishes of the teacher for later (plan and samples first): more questions for grades 8–11; fun questions (films, series ...) between lesson questions, by level.
 - Next: 2C trial in class; proposed order for questions: grade 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

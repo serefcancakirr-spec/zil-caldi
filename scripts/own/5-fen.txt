@@ -1,0 +1,324 @@
+# FB.5.1.1
+? Güneş hangi tür gök cismidir?
+= Yıldız | Gezegen | Uydu | Kuyruklu yıldız
+> Güneş kendi ısı ve ışığını üretir. Bu özellik yıldızlara aittir.
+? Güneş’in yapısında en çok hangi madde bulunur?
+= Hidrojen | Oksijen | Demir | Karbondioksit
+> Güneş, çoğu hidrojen ve helyum olan sıcak gazlardan oluşur.
+? Güneş lekelerinin yer değiştirmesi neyi gösterir?
+= Kendi ekseninde döndüğünü | Dünya’ya giderek yaklaştığını | Işık üretmeyi bıraktığını | Dünya’nın çevresinde dolandığını
+> Lekeler Güneş’le birlikte döndüğü için gün gün başka yerde görünür.
+F Güneş’in yüzeyi, Dünya gibi katı kayalardan oluşur.
+> Güneş gazlardan oluşan bir küredir, katı bir yüzeyi yoktur.
+# FB.5.1.2
+? Ay, Dünya’nın nesidir?
+= Uydusu | Yıldızı | İkizi | Gezegeni
+> Ay, Dünya’nın çevresinde dolanan tek doğal uydusudur.
+? Dünya’dan bakınca Ay’ın neden hep aynı yüzünü görürüz?
+= Dönme ve dolanma süresi eşittir. | Ay kendi ekseninde hiç dönmez. | Ay’ın öteki yüzü yoktur. | Bulutlar arka yüzü hep kapatır.
+> Ay kendi çevresindeki bir dönüşünü, Dünya çevresindeki bir dolanımıyla aynı sürede tamamlar.
+? Ay’daki kraterler nasıl oluşmuştur?
+= Gök taşı çarpmalarıyla | Şiddetli yağmurlarla | Rüzgârın aşındırmasıyla | Akarsuların oymasıyla
+> Ay’da atmosfer yok denecek kadar azdır. Gök taşları yanmadan yüzeye çarpar.
+F Ay, kendi ışığını üretir.
+> Ay, Güneş’ten aldığı ışığı yansıtır.
+# FB.5.1.3
+? Ay’ın Dünya’dan tam bir daire gibi parlak göründüğü evre hangisidir?
+= Dolunay | Yeni ay | İlk dördün | Son dördün
+> Dolunayda, Ay’ın bize bakan yüzünün tamamı aydınlıktır.
+? Yeni ay evresinden sonraki ana evre hangisidir?
+= İlk dördün | Dolunay | Son dördün | Yine yeni ay
+> Ana evreler sırasıyla yeni ay, ilk dördün, dolunay ve son dördündür.
+? Ay’ın evrelerinin oluşmasının nedeni nedir?
+= Dünya çevresinde dolanması | Zaman zaman küçülmesi | Işığının azalıp çoğalması | Bulutların önüne geçmesi
+> Ay dolandıkça, aydınlık yüzünün bizden görünen bölümü değişir.
+T İki dolunay arasında yaklaşık bir ay geçer.
+> Bu süre yaklaşık 29,5 gündür.
+# FB.5.1.4
+? Güneş, Dünya ve Ay’ın büyükten küçüğe sıralanışı hangisidir?
+= Güneş – Dünya – Ay | Ay – Dünya – Güneş | Dünya – Güneş – Ay | Güneş – Ay – Dünya
+> Güneş çok uzakta olduğu için gökyüzünde Ay kadar görünür, aslında çok daha büyüktür.
+? Bir modelde Güneş için basketbol topu kullanılıyor. Dünya için en uygun nesne hangisidir?
+= Toplu iğne başı | Futbol topu | Hentbol topu | Büyük bir karpuz
+> Güneş’in çapı, Dünya’nınkinin yaklaşık 109 katıdır.
+? Hangi hareket yaklaşık bir yıl sürer?
+= Dünya’nın Güneş çevresinde dolanması | Ay’ın Dünya çevresinde dolanması | Dünya’nın kendi ekseninde dönmesi | Ay’ın kendi ekseninde bir kez dönmesi
+> Dünya Güneş çevresini yaklaşık 365 gün 6 saatte dolanır.
+F Ay, Güneş’ten büyüktür.
+> Ay, Güneş’ten çok küçüktür. Bize yakın olduğu için büyük görünür.
+# FB.5.2.1
+? Kuvvetin birimi nedir?
+= Newton | Kilogram | Metre | Santigrat derece
+> Newton, N harfiyle gösterilir. Kilogram ise kütle birimidir.
+? Aşağıdakilerden hangisi bir kuvvet uygulama örneğidir?
+= Kapıyı itmek | Kitaba bakmak | Müzik dinlemek | Renkleri ayırt etmek
+> Kuvvet, itme ya da çekme olarak kendini gösterir.
+? Kuvveti ölçen araca ne ad verilir?
+= Dinamometre | Termometre | Barometre | Eşit kollu terazi
+> Dinamometrenin içindeki yay, kuvvet büyüdükçe daha çok uzar.
+T Bir cisme 5 N kuvvet uygulamak, 2 N uygulamaktan daha büyük bir etki oluşturur.
+> Kuvvetin büyüklüğü newton ile ölçülür ve 5 N, 2 N’dan büyüktür.
+# FB.5.2.2
+? Basit bir dinamometre yapmak için hangi malzeme en uygundur?
+= Paket lastiği | Tahta çubuk | Cam bardak | Demir çivi
+> Dinamometrede kuvvetle uzayan, bırakılınca eski hâline dönen esnek bir madde gerekir.
+? Dinamometrenin çalışması maddelerin hangi özelliğine dayanır?
+= Esneklik | Saydamlık | Renk | Koku
+> Esnek yay, kuvvet kalkınca eski uzunluğuna döner.
+? Bir yaya 1 N asılınca 2 cm uzuyor. Yay bozulmadan 3 N asılırsa kaç santimetre uzar?
+= 6 | 3 | 5 | 9
+> Her 1 N için 2 cm uzar: 3 · 2 = 6 cm.
+F Dinamometreye çok büyük bir kuvvet uygulansa da yayı hiçbir zaman bozulmaz.
+> Her yayın bir esneklik sınırı vardır. Sınır aşılırsa yay eski hâline dönmez.
+# FB.5.2.3
+? Bir cismin ağırlığı hangi araçla ölçülür?
+= Dinamometre | Eşit kollu terazi | Termometre | Metre
+> Ağırlık bir kuvvettir, dinamometreyle ölçülür. Kütle ise eşit kollu teraziyle ölçülür.
+? Kütlesi 60 kg olan bir astronotun Ay’daki kütlesi kaç kilogramdır?
+= 60 | 10 | 0 | 360
+> Kütle, madde miktarıdır ve yere göre değişmez. Ay’da değişen, ağırlıktır.
+? Ağırlık için hangisi doğrudur?
+= Cisme etki eden yer çekimi kuvvetidir. | Değişmeyen madde miktarıdır, birimi gramdır. | Eşit kollu teraziyle ölçülen büyüklüktür. | Cismin kapladığı yerdir, birimi litredir.
+> Ağırlığın birimi newtondur ve gök cismine göre değişir.
+F Kütle ile ağırlık aynı büyüklüktür.
+> Kütle madde miktarıdır ve birimi kilogramdır. Ağırlık bir kuvvettir ve birimi newtondur.
+# FB.5.2.4
+? Hangi yüzeyde kayan bir kutuya en büyük sürtünme kuvveti etki eder?
+= Halı | Buz | Cam | Cilalı tahta
+> Pürüzlü yüzeylerde sürtünme kuvveti daha büyüktür.
+? Karlı yollarda lastiklere zincir takılmasının amacı nedir?
+= Sürtünmeyi artırmak | Sürtünmeyi azaltmak | Aracı hafifletmek | Lastikleri soğutmak
+> Sürtünme artınca lastik yola daha iyi tutunur ve araç kaymaz.
+? Paraşütün yavaş inmesini sağlayan nedir?
+= Hava direnci | Su direnci | Yer çekimi | Işık
+> Geniş yüzeyli paraşüte daha büyük hava direnci etki eder.
+T Balıkların vücut biçimi, su direncini azaltarak yüzmeyi kolaylaştırır.
+> Mekik biçimindeki vücut suyun içinde daha kolay ilerler.
+# FB.5.3.1
+? Hangisi bitki hücresinde bulunur, hayvan hücresinde bulunmaz?
+= Kloroplast | Çekirdek | Hücre zarı | Mitokondri
+> Kloroplast besin yapılan yerdir ve bitkiye yeşil renk verir.
+? Hücredeki yaşamsal olayları yöneten kısım hangisidir?
+= Çekirdek | Koful | Hücre duvarı | Sitoplazma
+> Çekirdek, hücrenin yönetim merkezidir.
+? Bitki hücresine köşeli biçim ve dayanıklılık veren yapı hangisidir?
+= Hücre duvarı | Hücre zarı | Çekirdek | Ribozom
+> Hücre duvarı, hücre zarının dışındadır ve hayvan hücresinde yoktur.
+F Hücreler çıplak gözle kolayca görülür.
+> Hücrelerin çoğu çok küçüktür, mikroskopla görülür.
+# FB.5.3.2
+? Küçükten büyüğe doğru sıralama hangisidir?
+= Hücre – doku – organ – sistem | Doku – hücre – organ – sistem | Organ – doku – sistem – hücre | Sistem – organ – doku – hücre
+> Hücreler dokuyu, dokular organı, organlar sistemi, sistemler de organizmayı oluşturur.
+? Kalp hangisine örnektir?
+= Organ | Doku | Hücre | Sistem
+> Kalp, farklı dokulardan oluşan ve kan pompalayan bir organdır.
+? Aynı görevi yapan benzer hücrelerin oluşturduğu topluluğa ne denir?
+= Doku | Organizma | Sistem | Organel
+> Kas dokusu ve kemik dokusu buna örnektir.
+T Sistemler bir araya gelerek organizmayı oluşturur.
+> İnsan, sistemlerin birlikte çalıştığı bir organizmadır.
+# FB.5.3.3
+? Kafatası kemikleri hangi kemik türüne örnektir?
+= Yassı kemik | Uzun kemik | Kısa kemik | Omurga kemiği
+> Yassı kemikler geniş ve incedir. Kaburga ve kürek kemiği de yassıdır.
+? Diz ve omuzda hangi eklem türü bulunur?
+= Oynar eklem | Oynamaz eklem | Yarı oynar eklem | Kaynaşmış eklem
+> Oynar eklemler kol ve bacakların rahat hareket etmesini sağlar.
+? İsteğimizle çalışan ve kemiklere bağlı olan kas türü hangisidir?
+= Çizgili kas | Düz kas | Kalp kası | Mide kası
+> Düz kaslar ve kalp kası isteğimiz dışında çalışır.
+F Kalp kası isteğimizle çalışır.
+> Kalp kası çizgili görünür ama isteğimiz dışında, yorulmadan çalışır.
+# FB.5.3.4
+? Kemik sağlığı için en önemli mineral hangisidir?
+= Kalsiyum | Sodyum | Klor | Altın
+> Süt, yoğurt ve peynir kalsiyum bakımından zengindir.
+? Güneş ışığının yardımıyla vücudumuzda üretilen ve kemikler için gerekli olan vitamin hangisidir?
+= D vitamini | A vitamini | C vitamini | K vitamini
+> D vitamini, kalsiyumun kemiklerde kullanılmasına yardım eder.
+? Omurga sağlığı için hangi davranış doğrudur?
+= Çantayı iki omuzda taşımak | Ağır yükü belden eğilerek almak | Saatlerce kambur oturmak | Çantayı hep aynı omuza asmak
+> Yük iki omuza eşit dağılınca omurga eğilmez.
+T Düzenli egzersiz kasları güçlendirir.
+> Hareket eden kaslar gelişir, eklemler de esnek kalır.
+# FB.5.4.1
+? Işık bir kaynaktan nasıl yayılır?
+= Her yöne, doğrusal | Tek yöne, eğri | Yalnız yukarıya | Yalnız karanlığa doğru
+> Işık doğrusal yolla, engelle karşılaşana kadar her yöne yayılır.
+? Delikleri aynı hizada olan üç kartonun arkasındaki mum görülüyor. Ortadaki karton kaydırılınca neden görünmez?
+= Işık doğrusal yayılır. | Mum o anda söner. | Işık giderek yavaşlar. | Karton ışık üretir.
+> Işık bükülerek delikten geçemez, düz gittiği için kartona çarpar.
+? Işığın yayılmasını çizimde ne ile gösteririz?
+= Oklu düz çizgiyle | Kapalı bir çemberle | Dalgalı kesik çizgiyle | İç içe karelerle
+> Bu çizgiye ışın denir, ok ışığın gittiği yönü gösterir.
+F Bir ampul, odanın yalnız bir tarafına ışık yayar.
+> Işık kaynağından çıkan ışık her yöne yayılır.
+# FB.5.4.2
+? Hangisi saydam bir maddedir?
+= Pencere camı | Yağlı kâğıt | Tahta | Karton
+> Saydam maddeler ışığın tamamına yakınını geçirir, arkası net görünür.
+? Buzlu camın arkası neden net görünmez?
+= Yarı saydam olduğu için | Opak bir madde olduğu için | Işık ürettiği için | Hiç ışık geçirmediği için
+> Yarı saydam maddeler ışığın bir bölümünü geçirir.
+? Aşağıdakilerden hangisi opaktır?
+= Demir levha | Temiz su | Şeffaf dosya | Tül perde
+> Opak maddeler ışığı geçirmez, arkasını göremeyiz.
+T Yağlı kâğıt yarı saydam bir maddedir.
+> Işığın bir kısmı geçer ama arkasındaki cisim bulanık görünür.
+# FB.5.4.3
+? Tam gölge nerede oluşur?
+= Opak cismin arkasında | Saydam camın arkasında | Işık kaynağının içinde | Cisim ile lambanın arasında
+> Opak cisim ışığı geçirmez, arkasında ışık almayan karanlık bölge oluşur.
+? Cisim ışık kaynağına yaklaştırılırsa perdedeki gölgesi nasıl değişir?
+= Büyür | Küçülür | Kaybolur | Renklenir
+> Cisim kaynağa yaklaşınca daha çok ışığı engeller.
+? Gölgenin oluşması ışığın hangi özelliğini gösterir?
+= Doğrusal yayılmasını | Renkli olmasını | Isı vermesini | Ses çıkarmasını
+> Işık cismin arkasına kıvrılıp ulaşamaz, bu yüzden orası karanlık kalır.
+F Topun gölgesinde topun rengi görülür.
+> Gölge ışık almayan karanlık bölgedir. Cismin rengi gölgede görülmez.
+# FB.5.5.1
+? Tanecikleri birbirine en yakın ve en düzenli olan hâl hangisidir?
+= Katı | Sıvı | Gaz | Buhar
+> Katıların tanecikleri arasındaki boşluk çok azdır.
+? Katı tanecikleri hangi hareketi yapar?
+= Titreşim | Yalnız öteleme | Serbest uçuş | Hiçbir hareket
+> Katı tanecikleri yerlerinde titreşir. Sıvı ve gaz tanecikleri öteleme ve dönme hareketi de yapar.
+? Şırıngadaki havanın sıkıştırılabilmesinin nedeni nedir?
+= Tanecikler arasında boşluk çoktur. | Hava tanecikleri çok serttir. | Havada hiç tanecik yoktur. | Tanecikler sıkışınca yok olur.
+> Gaz tanecikleri birbirinden uzaktır, sıkışınca aralarındaki boşluk azalır.
+F Katı maddelerin tanecikleri hiç hareket etmez.
+> Katıların tanecikleri de yerlerinde titreşir.
+# FB.5.5.2
+? Sıcaklık hangi araçla ölçülür?
+= Termometre | Kalorimetre kabı | Dinamometre | Eşit kollu terazi
+> Sıcaklığın birimi olarak günlük hayatta santigrat derece (°C) kullanılır.
+? Isının birimi hangisidir?
+= Joule | Newton | Metre | Kilogram
+> Isı bir enerjidir. Birimi joule ya da kaloridir.
+? Isı ile sıcaklık arasındaki fark için hangisi doğrudur?
+= Isı bir enerjidir. | Sıcaklık bir enerji türüdür. | İkisi de termometreyle ölçülür. | İkisinin de birimi jouledür.
+> Isı, sıcaklık farkı nedeniyle aktarılan enerjidir. Sıcaklık ise bir enerji değildir.
+F “Hava bugün 25 derece ısı.” cümlesi bilimsel olarak doğrudur.
+> Derece sıcaklığı bildirir. “Hava sıcaklığı 25 derece.” denmelidir.
+# FB.5.5.3
+? 80 °C’lik su ile 20 °C’lik su karıştırılıyor. Son sıcaklık hangisi olabilir?
+= 45 °C | 15 °C | 85 °C | 100 °C
+> Karışımın sıcaklığı iki sıcaklığın arasında bir değer olur.
+? Isı alışverişi ne zaman durur?
+= Sıcaklıklar eşitlenince | Soğuk su ısınmaya başlayınca | Sıcak su soğumaya başlayınca | Kaplar birbirine değince
+> Sıcaklıkların eşitlenmesine termal denge denir.
+? Sıcaklıkları eşit iki sıvı karıştırılırsa ne olur?
+= Isı alışverişi olmaz. | Karışım çok ısınır. | Karışım hemen donar. | Sıvılardan biri buharlaşır.
+> Isı alışverişi için sıcaklık farkı gerekir.
+T Sıcak su ile soğuk su karıştırılınca ısı, sıcak sudan soğuk suya geçer.
+> Isı her zaman sıcaklığı yüksek olandan düşük olana geçer. Sonunda ikisi aynı sıcaklığa gelir.
+# FB.5.5.4
+? Naftalinin sıvı olmadan doğrudan gaz hâline geçmesine ne denir?
+= Süblimleşme | Erime | Yoğuşma | Donma
+> Katıdan gaza doğrudan geçişe süblimleşme denir.
+? Soğuk bardağın dışında su damlacıkları oluşması hangi olaydır?
+= Yoğuşma | Buharlaşma | Erime | Süblimleşme
+> Havadaki su buharı soğuk bardağa çarpınca ısı verip sıvı olur.
+? Hangi hâl değişiminde madde çevreye ısı verir?
+= Donma | Erime | Buharlaşma | Süblimleşme
+> Donma, yoğuşma ve kırağılaşmada madde ısı verir.
+F Buharlaşma yalnız kaynama sıcaklığında olur.
+> Buharlaşma her sıcaklıkta olur. Çamaşırlar bu yüzden kaynamadan kurur.
+# FB.5.5.5
+? Hangisi ısıyı iyi iletir?
+= Bakır | Tahta | Yün | Plastik
+> Metaller ısı iletkenidir.
+? Tencere kulplarının plastikten yapılmasının nedeni nedir?
+= Isıyı iyi iletmemesi | Tencereyi ağırlaştırması | Isıyı hızla iletmesi | Yemeği daha çabuk pişirmesi
+> Plastik ısı yalıtkanıdır, elimizin yanmasını önler.
+? Isı yalıtkanı olan madde hangisidir?
+= Strafor köpük | Gümüş kaşık | Demir çubuk | Alüminyum folyo
+> Straforun içindeki hava boşlukları ısının geçişini yavaşlatır.
+T Sıcak çorbadaki metal kaşığın sapı bir süre sonra ısınır.
+> Metal, ısıyı çorbanın içindeki uçtan sapa iletir.
+# FB.5.5.6
+? Binalarda ısı yalıtımı yapmanın yararı hangisidir?
+= Yakıt tasarrufu sağlar. | Evin ısı kaybını artırır. | Duvarların daha ince olmasını sağlar. | Evin içine giren ışığı çoğaltır.
+> Yalıtımlı evden kışın daha az ısı kaçar, bu yüzden daha az yakıt harcanır.
+? Bir ev maketinde duvarları kaplamak için en iyi yalıtım malzemesi hangisidir?
+= Cam yünü | Demir levha | Bakır tel | Alüminyum levha
+> Cam yününün içindeki hava, ısının geçişini yavaşlatır.
+? Çift camlı pencereler ısı kaybını nasıl azaltır?
+= Aradaki hava ısıyı az iletir. | Camlar odaya ısı enerjisi üretir. | Camlar güneş ışığını tamamen keser. | Kalın camlar ısıyı daha hızlı iletir.
+> Hava iyi bir ısı yalıtkanıdır.
+F Isı yalıtımı yalnız kışın işe yarar.
+> Yalıtım yazın sıcağın içeri girmesini de yavaşlatır, ev serin kalır.
+# FB.5.6.1
+? Devre elemanları neden sembollerle gösterilir?
+= Herkes aynı çizimi anlasın diye | Ampuller daha parlak yansın diye | Pillerin ömrü daha uzun olsun diye | Devreden daha çok akım geçsin diye
+> Semboller ortak bir dil oluşturur, dünyanın her yerinde aynı anlama gelir.
+? Biri uzun, biri kısa iki paralel çizgi hangi devre elemanının sembolüdür?
+= Pil | Ampul | Anahtar | Bağlantı kablosu
+> Uzun çizgi pilin artı (+), kısa çizgi eksi (−) ucunu gösterir.
+? Bir devreyi açıp kapatmaya yarayan eleman hangisidir?
+= Anahtar | Pil | Ampul | Duy
+> Anahtar kapalıyken akım geçer, açıkken geçmez.
+T İçinde çarpı işareti olan daire, ampulün sembolüdür.
+> Ampul sembolü daire içine çizilen çarpı ile gösterilir.
+# FB.5.6.2
+? Pil, kablo ve ampulden oluşan devreye anahtar neden eklenir?
+= Akımı denetlemek için | Akımı üretmek için | Işığı renklendirmek için | Pili doldurmak için
+> Anahtar, istediğimiz zaman akımı kesip başlatmamızı sağlar.
+? Kurulan devrede ampul yanmıyor. İlk olarak hangisi denetlenmelidir?
+= Bağlantılar tam mı? | Kablonun rengi doğru mu? | Oda yeterince karanlık mı? | Masanın yüksekliği uygun mu?
+> Kopuk bağlantı, açık anahtar ya da bitmiş pil ampulün yanmasını önler.
+? Şemada iki pil, bir anahtar ve bir ampul var. Bu devreyi kurmak için kaç duy gerekir?
+= 1 | 2 | 3 | 4
+> Her ampul bir duya takılır. Piller ise pil yatağına konur.
+F Anahtar açık konumdayken ampul ışık verir.
+> Açık anahtarda devre kopuktur, akım geçmez ve ampul yanmaz.
+# FB.5.6.3
+? Bir devrede ampul sayısı aynı kalıp pil sayısı artırılırsa parlaklık nasıl değişir?
+= Artar | Azalır | Değişmez | Sıfır olur
+> Pil sayısı arttıkça ampul daha parlak yanar. Pillerin doğru yönde bağlanması gerekir.
+? Tek pilli devreye ampuller arka arkaya eklenirse her ampulün parlaklığı ne olur?
+= Azalır | Artar | Değişmez | İki katına çıkar
+> Pil aynı kalırken ampul sayısı artınca her ampul daha sönük yanar.
+? “Pil sayısı parlaklığı etkiler mi?” deneyinde hangisi değiştirilmelidir?
+= Yalnız pil sayısı | Yalnız ampul sayısı | Pil ve ampul sayısı birlikte | Hiçbir şey değiştirilmez
+> Tek değişken değiştirilir, ötekiler sabit tutulur. Böylece sonucun nedeni anlaşılır.
+F “Pil sayısı artarsa ampul daha parlak yanar.” cümlesi bir hipotez olamaz.
+> Hipotez, denenebilen bir tahmindir. Bu cümle deneyle sınanabilir.
+# FB.5.7.1
+? Hangisi geri dönüştürülebilen bir atıktır?
+= Cam şişe | Islak mendil | Kirli peçete | Bebek bezi
+> Cam, eritilip yeniden cam ürün yapılabilir.
+? Pet şişe hangi geri dönüşüm kutusuna atılır?
+= Plastik | Cam | Kâğıt | Metal
+> Pet, bir plastik türüdür.
+? Meyve ve sebze kabukları en iyi nasıl değerlendirilir?
+= Kompost yapılır. | Cam kutusuna atılır. | Lavaboya dökülür. | Metal kutusuna atılır.
+> Organik atıklar çürüyerek kompost adı verilen gübreye dönüşür.
+F Yağlı pizza kutusu ile temiz karton aynı biçimde geri dönüştürülür.
+> Yağ ve yemek kalıntısı kâğıdın geri dönüşümünü zorlaştırır. Kâğıt atıklar temiz olmalıdır.
+# FB.5.7.2
+? Kâğıdın geri dönüştürülmesi hangi kaynağı korur?
+= Ağaçları | Demiri | Petrolü | Kumu
+> Kâğıt ağaçtan yapılır. Geri dönüşümle daha az ağaç kesilir.
+? Geri dönüşüm için hangisi söylenebilir?
+= Enerji tasarrufu sağlar. | Çöp miktarını artırır. | Doğal kaynakları hızla bitirir. | Yalnız kâğıt için yapılabilir.
+> Hurda metali işlemek, metali madenden üretmekten daha az enerji ister.
+? Eski kavanozu boyayıp kalemlik yapmak neye örnektir?
+= İleri dönüşüme | Uzaklaştırmaya | Çöp depolamaya | Kaynak israfına
+> İleri dönüşümde eski eşya, daha değerli ya da farklı bir ürüne çevrilir.
+T Alüminyum kutuların geri dönüştürülmesi, yeni alüminyum üretmekten daha az enerji harcar.
+> Bu yüzden metal atıkları ayrı toplamak ekonomiye de katkı sağlar.
+# FB.5.7.3
+? Sıfır atık anlayışında ilk sırada gelen davranış hangisidir?
+= Atık oluşturmamak | Atığı yakmak | Atığı gömmek | Atığı denize dökmek
+> En iyi atık, hiç oluşmayan atıktır. Sonra yeniden kullanım ve geri dönüşüm gelir.
+? Okulda atık azaltmak için hangisi yapılabilir?
+= Matara kullanmak | Her gün pet şişe almak | Kâğıdın tek yüzüne yazmak | Atıkları tek kutuda toplamak
+> Matara yıllarca kullanılır, her gün bir plastik şişe atılmasını önler.
+? Bitmiş piller nereye atılmalıdır?
+= Atık pil kutusuna | Kâğıt kutusuna | Bahçe toprağına | Mutfak çöpüne
+> Piller zararlı maddeler içerir. Toprağa ve suya karışmaması için ayrı toplanır.
+F Atık yönetimi yalnız belediyelerin görevidir.
+> Atıkları azaltmak ve ayrı toplamak evde, okulda ve iş yerinde herkesin sorumluluğudur.

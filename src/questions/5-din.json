@@ -1,0 +1,897 @@
+{
+ "grade": "5",
+ "subject": "Din Kültürü ve Ahlak Bilgisi",
+ "themes": [
+  "Allah İnancı",
+  "Namaz",
+  "Kur’an-ı Kerim",
+  "Peygamber Kıssaları",
+  "Mimarimizde Dinî Motifler"
+ ],
+ "outcomes": {
+  "DKAB.5.1.1": "Evrendeki mükemmel düzene ilişkin akıl yürütebilme",
+  "DKAB.5.1.2": "Evrendeki mükemmel düzenden hareketle Allah’ın (cc) varlığı ve birliğini müşahede edebilme",
+  "DKAB.5.1.3": "Allah’ın (cc) güzel isimlerini bağlamına uygun kullanabilme",
+  "DKAB.5.1.4": "İhlas suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.5.2.1": "Namaz ibadetini özetleyebilme",
+  "DKAB.5.2.2": "Namazın kılınışını gözlemleyebilme",
+  "DKAB.5.2.3": "Namazın insana kazandırdıkları konusunda analitik düşünebilme",
+  "DKAB.5.2.4": "Tahiyyat duasını ve bu duanın anlamını okuyarak yorumlayabilme",
+  "DKAB.5.3.1": "Kur’an-ı Kerim’in iç düzenini çözümleyebilme",
+  "DKAB.5.3.2": "Kur’an-ı Kerim’in temel özellikleri hakkında bilgi toplayabilme",
+  "DKAB.5.3.3": "Kur’an-ı Kerim’in ana konuları hakkında ayet meallerine başvurabilme",
+  "DKAB.5.3.4": "Kevser suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.5.4.1": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+  "DKAB.5.4.2": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+  "DKAB.5.4.3": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.5.5.1": "Dinin mimarimize etkisini çözümleyebilme",
+  "DKAB.5.5.2": "Camilerin bölümlerini sınıflandırabilme",
+  "DKAB.5.5.3": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.1",
+   "prompt": "Gece ile gündüzün hiç şaşmadan birbirini izlemesi neye örnektir?",
+   "options": [
+    "Evrendeki düzene",
+    "İnsanların buluşlarına",
+    "Tesadüfen olan olaylara",
+    "Mevsimlerin bozulmasına"
+   ],
+   "explanation": "Kur’an-ı Kerim, evrendeki bu düzen üzerinde düşünmeye çağırır."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.1",
+   "prompt": "Evrendeki düzen ve denge İslam inancına göre neyi gösterir?",
+   "options": [
+    "Bir yaratıcının varlığını",
+    "İnsanın her şeyi yaptığını",
+    "Doğanın amaçsız olduğunu",
+    "Düzenin kendiliğinden oluştuğunu"
+   ],
+   "explanation": "Müslümanlar bu düzeni Allah’ın (cc) kurduğuna inanır."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.1",
+   "prompt": "Arıların bal yapması, çiçeklerin tozlaşmasına da yardım eder. Bu durum evrendeki hangi özelliği gösterir?",
+   "options": [
+    "Uyum",
+    "Karışıklık",
+    "Amaçsızlık",
+    "İsraf"
+   ],
+   "explanation": "Canlılar birbirine yararlı olacak biçimde yaratılmıştır."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.1",
+   "type": "tf",
+   "prompt": "Dünya’nın Güneş’e olan uzaklığı, üzerinde yaşam olmasına uygundur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Daha yakın olsaydı çok sıcak, daha uzak olsaydı çok soğuk olurdu."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.2",
+   "prompt": "Allah’ın (cc) var ve bir olduğuna inanmaya ne denir?",
+   "options": [
+    "Tevhit",
+    "Tekbir",
+    "Tesbih",
+    "Tilavet"
+   ],
+   "explanation": "Tevhit, İslam inancının temelidir."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.2",
+   "prompt": "“Evrende birden çok yaratıcı olsaydı düzen bozulurdu.” düşüncesi neyi açıklar?",
+   "options": [
+    "Allah’ın bir olduğunu",
+    "Evrenin çok eski olduğunu",
+    "İnsanın akıllı olduğunu",
+    "Meleklerin var olduğunu"
+   ],
+   "explanation": "Enbiyâ suresinin 22. ayeti de bu düşünceyi anlatır."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.2",
+   "prompt": "“Allah’tan başka ilah yoktur.” anlamına gelen söz hangisidir?",
+   "options": [
+    "Lâ ilâhe illallah",
+    "Elhamdülillah",
+    "Bismillah",
+    "Maşallah"
+   ],
+   "explanation": "Bu söz, kelime-i tevhidin ilk bölümüdür."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.2",
+   "type": "tf",
+   "prompt": "İslam’a göre Allah’ın (cc) bir eşi ya da ortağı olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Allah (cc) tektir, eşi ve benzeri yoktur."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.3",
+   "prompt": "Allah’ın (cc) güzel isimlerine ne ad verilir?",
+   "options": [
+    "Esmayıhüsna",
+    "Kelime-i şehadet",
+    "Ayetel kürsi",
+    "Siyer-i nebi"
+   ],
+   "explanation": "Esma “isimler”, hüsna “en güzel” demektir."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.3",
+   "prompt": "“Er-Rahmân” ismi hangi anlama gelir?",
+   "options": [
+    "Çok merhamet eden",
+    "Her şeyi işiten",
+    "Her şeyi bilen",
+    "Her şeyi yaratan"
+   ],
+   "explanation": "Besmelede de Rahmân ve Rahîm isimleri geçer."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.3",
+   "prompt": "Her canlının rızkını verdiğini bildiren isim hangisidir?",
+   "options": [
+    "Er-Rezzâk",
+    "El-Alîm",
+    "Es-Semî",
+    "El-Basîr"
+   ],
+   "explanation": "Alîm her şeyi bilen, Semî işiten, Basîr gören demektir."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.3",
+   "type": "tf",
+   "prompt": "“El-Hâlık” ismi “affeden” demektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hâlık “yaratan” demektir. Çok bağışlayan anlamına gelen isim Gafûr’dur."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.4",
+   "prompt": "İhlas suresinin ana konusu nedir?",
+   "options": [
+    "Allah’ın birliği",
+    "Orucun önemi",
+    "Namazın vakitleri",
+    "Kureyş’in yolculukları"
+   ],
+   "explanation": "Sure “De ki: O Allah birdir.” anlamındaki ayetle başlar."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.4",
+   "prompt": "İhlas suresinde Allah (cc) için hangisi bildirilir?",
+   "options": [
+    "Doğmamış ve doğurmamıştır.",
+    "Yalnız bir kavmin ilahıdır.",
+    "Yardımcılara ihtiyaç duyar.",
+    "Belli bir yerde oturur."
+   ],
+   "explanation": "“Lem yelid ve lem yûled” ayeti bu anlama gelir."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.4",
+   "prompt": "İhlas suresi kaç ayettir?",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "7"
+   ],
+   "explanation": "İhlas, Kur’an-ı Kerim’in 112. suresidir."
+  },
+  {
+   "theme": "Allah İnancı",
+   "outcome": "DKAB.5.1.4",
+   "type": "tf",
+   "prompt": "İhlas suresine göre hiçbir şey Allah’a (cc) denk değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Surenin son ayeti bu anlama gelir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.1",
+   "prompt": "Güneş battıktan sonra kılınan ilk farz namaz hangisidir?",
+   "options": [
+    "Akşam namazı",
+    "Sabah namazı",
+    "İkindi namazı",
+    "Öğle namazı"
+   ],
+   "explanation": "Günde beş vakit farz namaz vardır: sabah, öğle, ikindi, akşam ve yatsı."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.1",
+   "prompt": "Bayram namazının hükmü nedir?",
+   "options": [
+    "Vacip",
+    "Farz",
+    "Nafile",
+    "Mekruh"
+   ],
+   "explanation": "Vitir ve bayram namazları vaciptir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.1",
+   "prompt": "Aşağıdakilerden hangisi nafile bir namazdır?",
+   "options": [
+    "Teravih namazı",
+    "Cuma namazı",
+    "Öğle namazının farzı",
+    "Sabah namazının farzı"
+   ],
+   "explanation": "Farz ve vacip dışındaki namazlara genel olarak nafile denir. Teravih ramazanda kılınan bir sünnettir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.1",
+   "type": "tf",
+   "prompt": "Cuma namazı her gün kılınır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Cuma namazı haftada bir, cuma günü öğle vaktinde cemaatle kılınır."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.2",
+   "prompt": "Hangisi namazın hazırlık şartlarındandır?",
+   "options": [
+    "Abdest almak",
+    "Rükû yapmak",
+    "Secde etmek",
+    "Ayakta durmak"
+   ],
+   "explanation": "Rükû, secde ve kıyam namazın içindeki kılınış şartlarıdır."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.2",
+   "prompt": "Namaza başlarken “Allahu ekber” denmesine ne ad verilir?",
+   "options": [
+    "İftitah tekbiri",
+    "Son oturuş",
+    "Kıyam",
+    "Selam"
+   ],
+   "explanation": "İftitah, başlangıç demektir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.2",
+   "prompt": "Su bulunmadığında temiz toprakla yapılan temizliğe ne denir?",
+   "options": [
+    "Teyemmüm",
+    "Gusül",
+    "Rükû",
+    "Kıraat"
+   ],
+   "explanation": "Gusül bütün vücudun yıkanmasıdır. Teyemmüm ise su yokken onun ve abdestin yerine geçer."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.2",
+   "type": "tf",
+   "prompt": "Rükû, alnın yere konmasıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Alnı yere koymak secdedir. Rükû ise elleri dizlere koyarak eğilmektir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.3",
+   "prompt": "Namazı vaktinde kılmak insana en çok hangi alışkanlığı kazandırır?",
+   "options": [
+    "Zamanı planlamayı",
+    "Çabuk yemek yemeyi",
+    "Hızlı koşmayı",
+    "Çok konuşmayı"
+   ],
+   "explanation": "Namazın belli vakitleri vardır. Bu, günü düzenli yaşamayı öğretir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.3",
+   "prompt": "Cemaatle namaz kılmanın topluma katkısı hangisidir?",
+   "options": [
+    "Birlik duygusunu güçlendirir.",
+    "İnsanlar arasındaki farkı artırır.",
+    "Zenginleri ön sıraya geçirir.",
+    "İnsanları yalnız yaşamaya alıştırır."
+   ],
+   "explanation": "Herkes aynı safta, yan yana durur."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.3",
+   "prompt": "Ankebût suresinin 45. ayetine göre namaz insanı neden alıkoyar?",
+   "options": [
+    "Kötülüklerden",
+    "Çalışmaktan",
+    "Yolculuktan",
+    "Uyumaktan"
+   ],
+   "explanation": "Ayette namazın hayâsızlıktan ve kötülükten alıkoyduğu bildirilir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.3",
+   "type": "tf",
+   "prompt": "Namaz öncesinde alınan abdest, temizlik alışkanlığı kazandırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Abdestte eller, ağız, burun, yüz, kollar ve ayaklar yıkanır, baş mesh edilir."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.4",
+   "prompt": "Tahiyyat duası namazın hangi bölümünde okunur?",
+   "options": [
+    "Oturuşlarda",
+    "Rükûda",
+    "Secdede",
+    "Kıyamda"
+   ],
+   "explanation": "Tahiyyat, hem ilk hem son oturuşta okunur."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.4",
+   "prompt": "Tahiyyat duasında Hz. Peygamber’e ne iletilir?",
+   "options": [
+    "Selam",
+    "Şikâyet",
+    "Soru",
+    "Müjde"
+   ],
+   "explanation": "“Ey Peygamber! Allah’ın selamı, rahmeti ve bereketi senin üzerine olsun.” anlamı vardır."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.4",
+   "prompt": "Tahiyyat duasının sonunda hangisi söylenir?",
+   "options": [
+    "Kelime-i şehadet",
+    "Ayetel kürsi",
+    "Fatiha suresi",
+    "Kevser suresi"
+   ],
+   "explanation": "Dua, Allah’ın (cc) birliğine ve Hz. Muhammed’in peygamberliğine tanıklıkla biter."
+  },
+  {
+   "theme": "Namaz",
+   "outcome": "DKAB.5.2.4",
+   "type": "tf",
+   "prompt": "Tahiyyat duasında yalnız duayı okuyan kişi için iyilik dilenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Duada Allah’ın (cc) bütün iyi kulları için de selam dilenir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.1",
+   "prompt": "Kur’an-ı Kerim’in her bir cümlesine ya da bölümüne ne ad verilir?",
+   "options": [
+    "Ayet",
+    "Cüz",
+    "Hadis",
+    "Mushaf"
+   ],
+   "explanation": "Ayetler sureleri oluşturur."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.1",
+   "prompt": "Kur’an-ı Kerim’de kaç sure vardır?",
+   "options": [
+    "114",
+    "30",
+    "99",
+    "604"
+   ],
+   "explanation": "İlk sure Fâtiha, son sure Nâs’tır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.1",
+   "prompt": "Kur’an-ı Kerim’in yirmi sayfalık bölümlerine ne denir?",
+   "options": [
+    "Cüz",
+    "Sure",
+    "Ayet",
+    "Besmele"
+   ],
+   "explanation": "Kur’an-ı Kerim’de 30 cüz vardır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.1",
+   "type": "tf",
+   "prompt": "Bütün surelerin ayet sayısı birbirine eşittir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "En uzun sure Bakara 286, en kısa sure Kevser 3 ayettir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.2",
+   "prompt": "Kur’an-ı Kerim hangi dilde indirilmiştir?",
+   "options": [
+    "Arapça",
+    "Farsça",
+    "İbranice",
+    "Süryanice"
+   ],
+   "explanation": "Kur’an-ı Kerim’in başka dillerdeki anlam çevirilerine meal denir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.2",
+   "prompt": "Kur’an-ı Kerim’in indirilmesi yaklaşık kaç yıl sürmüştür?",
+   "options": [
+    "23",
+    "1",
+    "63",
+    "100"
+   ],
+   "explanation": "Ayetler ihtiyaçlara ve olaylara göre bölüm bölüm inmiştir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.2",
+   "prompt": "Kur’an-ı Kerim, Hz. Muhammed’e (sav) hangi melek aracılığıyla ulaştırılmıştır?",
+   "options": [
+    "Cebrail",
+    "Mikail",
+    "İsrafil",
+    "Azrail"
+   ],
+   "explanation": "Cebrail vahiy getiren melektir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.2",
+   "type": "tf",
+   "prompt": "Kur’an-ı Kerim, son ilahi kitaptır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Müslümanlar onun değişmeden günümüze ulaştığına inanır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.3",
+   "prompt": "“Namazı kılın, zekâtı verin.” anlamındaki ayet Kur’an’ın hangi ana konusuyla ilgilidir?",
+   "options": [
+    "İbadet",
+    "Kıssalar",
+    "Ahiret",
+    "Evrenin yaratılışı"
+   ],
+   "explanation": "Namaz ve zekât birer ibadettir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.3",
+   "prompt": "“Anne babaya iyi davranın.” öğüdü hangi ana konuya girer?",
+   "options": [
+    "Ahlak",
+    "İbadet",
+    "Kıssalar",
+    "Ahiret"
+   ],
+   "explanation": "Ahlak, insanlara karşı güzel davranışları konu alır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.3",
+   "prompt": "Kur’an-ı Kerim’de geçmiş peygamberlerin yaşadıklarını anlatan bölümlere ne denir?",
+   "options": [
+    "Kıssa",
+    "Hutbe",
+    "Ezan",
+    "Meal"
+   ],
+   "explanation": "Kıssalar, insanların ders alması için anlatılır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.3",
+   "type": "tf",
+   "prompt": "Kur’an-ı Kerim yalnız ibadetlerden söz eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İnanç, ibadet, ahlak, kıssalar ve ahiret Kur’an’ın ana konularındandır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.4",
+   "prompt": "“Kevser” sözcüğünün anlamı nedir?",
+   "options": [
+    "Çok nimet, bolluk",
+    "Yolculuk, göç",
+    "Karanlık gece",
+    "Büyük ordu"
+   ],
+   "explanation": "Kevser, Hz. Peygamber’e verilen çok hayır ve nimeti anlatır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.4",
+   "prompt": "Kevser suresinde Hz. Peygamber’den istenen iki ibadet hangisidir?",
+   "options": [
+    "Namaz ve kurban",
+    "Oruç ve zekât",
+    "Hac ve umre",
+    "Oruç ve hac"
+   ],
+   "explanation": "Surede “Rabb’in için namaz kıl ve kurban kes.” anlamında bir ayet vardır."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.4",
+   "prompt": "Kevser suresi kaç ayettir?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "explanation": "Kevser, Kur’an-ı Kerim’in en kısa suresidir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim",
+   "outcome": "DKAB.5.3.4",
+   "type": "tf",
+   "prompt": "Kevser suresi, nimetlere şükretmek gerektiğini öğretir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Verilen nimetin karşılığında ibadet istenmesi şükrü anlatır."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.1",
+   "prompt": "Peygamberlerin Allah’tan (cc) aldıkları mesajları insanlara eksiksiz ulaştırmasına ne denir?",
+   "options": [
+    "Tebliğ",
+    "Teyemmüm",
+    "Tekbir",
+    "Teravih"
+   ],
+   "explanation": "Tebliğ, peygamberlerin en önemli görevidir."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.1",
+   "prompt": "Kur’an-ı Kerim’de peygamberlerin insanlara nasıl bir kişi olduğu anlatılır?",
+   "options": [
+    "Güzel örnek",
+    "Zengin tüccar",
+    "Hiç yorulmayan varlık",
+    "Yenilmez hükümdar"
+   ],
+   "explanation": "Ahzâb suresinin 21. ayetinde Hz. Peygamber’de güzel bir örnek olduğu bildirilir."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.1",
+   "prompt": "Bir konuda ayet ve hadis göstermeye ne denir?",
+   "options": [
+    "Naklî delil getirmek",
+    "Deney sonucu sunmak",
+    "Akıl yürütüp tahmin etmek",
+    "Kişisel görüş bildirmek"
+   ],
+   "explanation": "Naklî delil, ayet ve hadis gibi kaynaklara dayanır."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.1",
+   "type": "tf",
+   "prompt": "İslam’a göre peygamberler, insan değil melektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Peygamberler, Allah’ın (cc) seçtiği insanlardır. Yer, içer, evlenir ve çalışırlar."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.2",
+   "prompt": "Kardeşleri tarafından kuyuya atılan, sonra onları affeden peygamber hangisidir?",
+   "options": [
+    "Hz. Yusuf",
+    "Hz. Nuh",
+    "Hz. Musa",
+    "Hz. Süleyman"
+   ],
+   "explanation": "Hz. Yusuf’un kıssası sabrı ve affetmeyi öğretir."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.2",
+   "prompt": "Hz. Nuh, tufandan önce Allah’ın (cc) emriyle ne yapmıştır?",
+   "options": [
+    "Gemi",
+    "Kale",
+    "Köprü",
+    "Kuyu"
+   ],
+   "explanation": "İnananlar ve hayvanlar bu gemiyle kurtulmuştur."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.2",
+   "prompt": "Hastalığına ve kayıplarına rağmen sabrıyla örnek olan peygamber hangisidir?",
+   "options": [
+    "Hz. Eyüp",
+    "Hz. Davut",
+    "Hz. Âdem",
+    "Hz. İsmail"
+   ],
+   "explanation": "“Eyüp sabrı” sözü dilimize buradan geçmiştir."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.2",
+   "type": "tf",
+   "prompt": "Hz. İbrahim putların hiçbir gücü olmadığını kavmine anlatmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hz. İbrahim insanları tek Allah’a (cc) inanmaya çağırmıştır."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.3",
+   "prompt": "Kureyş suresi hangi şehirde yaşayan kabileden söz eder?",
+   "options": [
+    "Mekke",
+    "Medine",
+    "Kudüs",
+    "Şam"
+   ],
+   "explanation": "Kureyş, Hz. Muhammed’in de kabilesidir."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.3",
+   "prompt": "Kureyş suresinde hangi mevsimlerdeki yolculuklar anılır?",
+   "options": [
+    "Kış ve yaz",
+    "İlkbahar ve yaz",
+    "Sonbahar ve kış",
+    "İlkbahar ve sonbahar"
+   ],
+   "explanation": "Kureyşliler bu yolculukları ticaret için yapardı."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.3",
+   "prompt": "Kureyş suresine göre insanlar verilen güven ve yiyecek karşılığında ne yapmalıdır?",
+   "options": [
+    "Kâbe’nin Rabb’ine kulluk etmeli",
+    "Daha uzak ülkelere göç etmeli",
+    "Yolculuklardan vazgeçmeli",
+    "Başka kabilelerle savaşmalı"
+   ],
+   "explanation": "Sure, nimetleri veren Allah’a (cc) şükretmeyi öğretir."
+  },
+  {
+   "theme": "Peygamber Kıssaları",
+   "outcome": "DKAB.5.4.3",
+   "type": "tf",
+   "prompt": "Kureyş suresinde Kureyş’in deniz savaşları anlatılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Surede ticaret yolculukları, güven ve açlıktan korunma nimeti anlatılır."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.1",
+   "prompt": "Dinin mimarimize etkisini en iyi hangi yapı gösterir?",
+   "options": [
+    "Cami",
+    "Gökdelen",
+    "Otogar",
+    "Stadyum"
+   ],
+   "explanation": "İbadet yeri olan cami, dinin mimarideki en açık örneğidir."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.1",
+   "prompt": "Bir vakıf eseri olan sebil ne için yapılırdı?",
+   "options": [
+    "Parasız su dağıtmak için",
+    "Yolcuları konaklatmak için",
+    "Hastaları tedavi etmek için",
+    "Kitap satmak için"
+   ],
+   "explanation": "Hayır yapma isteği çeşme, sebil ve köprülerin yapılmasında etkili olmuştur."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.1",
+   "prompt": "Cami çevresinde medrese, hastane ve aşevi gibi yapıların bir arada bulunmasına ne denir?",
+   "options": [
+    "Külliye",
+    "Şadırvan",
+    "Minare",
+    "Minber"
+   ],
+   "explanation": "Süleymaniye Külliyesi buna örnektir."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.1",
+   "type": "tf",
+   "prompt": "Camilerde duvarları süslemek için hat sanatı kullanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ayetler ve Allah’ın (cc) isimleri güzel yazı sanatı hat ile yazılır."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.2",
+   "prompt": "Müezzinin ezan okumak için kullandığı yüksek yapıya ne denir?",
+   "options": [
+    "Minare",
+    "Kubbe",
+    "Mihrap",
+    "Kürsü"
+   ],
+   "explanation": "Günümüzde ezan genellikle hoparlörle minareden duyurulur."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.2",
+   "prompt": "Caminin avlusunda abdest alınan yer hangisidir?",
+   "options": [
+    "Şadırvan",
+    "Minber",
+    "Mahya",
+    "Şerefe"
+   ],
+   "explanation": "Şadırvan caminin dış bölümlerindendir."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.2",
+   "prompt": "Aşağıdakilerden hangisi caminin iç bölümlerindendir?",
+   "options": [
+    "Mihrap",
+    "Avlu",
+    "Minare",
+    "Şadırvan"
+   ],
+   "explanation": "Mihrap, minber ve kürsü caminin içinde yer alır."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.2",
+   "type": "tf",
+   "prompt": "Camide imamın namaz kıldırırken durduğu yere minber denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Burası mihraptır ve kıble yönünü gösterir. Minber, cuma ve bayram hutbesinin okunduğu yüksek yerdir."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.3",
+   "prompt": "Mimar Sinan’ın “ustalık eserim” dediği cami hangisidir?",
+   "options": [
+    "Selimiye",
+    "Sultanahmet",
+    "Ulu Cami",
+    "Şehzade"
+   ],
+   "explanation": "Selimiye Camisi Edirne’dedir."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.3",
+   "prompt": "İçindeki mavi çiniler yüzünden “Mavi Cami” diye de anılan ve altı minaresi olan cami hangisidir?",
+   "options": [
+    "Sultanahmet",
+    "Selimiye",
+    "Hacı Bayram",
+    "Süleymaniye"
+   ],
+   "explanation": "Sultanahmet Camisi İstanbul’dadır."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.3",
+   "prompt": "Bursa Ulu Cami’yi tek büyük kubbeli camilerden ayıran özellik hangisidir?",
+   "options": [
+    "Yirmi kubbeli olması",
+    "Hiç minaresi olmaması",
+    "Ahşaptan yapılmış olması",
+    "Deniz üstünde kurulması"
+   ],
+   "explanation": "Ulu Cami, çok sayıda ayağın taşıdığı yirmi kubbesiyle tanınır."
+  },
+  {
+   "theme": "Mimarimizde Dinî Motifler",
+   "outcome": "DKAB.5.5.3",
+   "type": "tf",
+   "prompt": "Kültürümüzdeki camilerin çoğunda kubbe, minare ve mihrap ortak özelliktir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kubbe sayısı, minare sayısı ve süslemeler ise camiden camiye değişir."
+  }
+ ]
+}

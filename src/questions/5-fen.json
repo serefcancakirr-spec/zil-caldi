@@ -1,0 +1,1340 @@
+{
+ "grade": "5",
+ "subject": "Fen Bilimleri",
+ "themes": [
+  "Gökyüzündeki Komşularımız ve Biz",
+  "Kuvveti Tanıyalım",
+  "Canlıların Yapısına Yolculuk",
+  "Işığın Dünyası",
+  "Maddenin Doğası",
+  "Yaşamımızdaki Elektrik",
+  "Sürdürülebilir Yaşam ve Geri Dönüşüm"
+ ],
+ "outcomes": {
+  "FB.5.1.1": "Güneş’in yapısı ve dönme hareketi ile ilgili bilgi toplayabilme",
+  "FB.5.1.2": "Ay’ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme",
+  "FB.5.1.3": "Ay’ın evrelerini temsil eden bilimsel model oluşturabilme",
+  "FB.5.1.4": "Güneş, Dünya ve Ay’ın birbirlerine göre hareketlerini ve hacimsel büyüklüklerini temsil eden bilimsel model oluşturabilme",
+  "FB.5.2.1": "Kuvveti büyüklüğü ile operasyonel tanımlayabilme",
+  "FB.5.2.2": "Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme",
+  "FB.5.2.3": "Kütle ve ağırlık kavramlarını karşılaştırabilme",
+  "FB.5.2.4": "Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik tümevarımsal akıl yürütebilme",
+  "FB.5.3.1": "Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme",
+  "FB.5.3.2": "Hücre-doku-organ-sistem-organizma kavramlarını yapılandırabilme",
+  "FB.5.3.3": "Destek ve hareket sistemine ait yapıları sınıflandırabilme",
+  "FB.5.3.4": "Destek ve hareket sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+  "FB.5.4.1": "Bir kaynaktan çıkan ışığın her yönde doğrusal bir yol izlediğini bilimsel olarak gözlemleyebilme",
+  "FB.5.4.2": "Maddeleri ışığı geçirme durumlarına göre sınıflandırabilme",
+  "FB.5.4.3": "Tam gölgeyi bilimsel olarak gözlemleyebilme",
+  "FB.5.5.1": "Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme",
+  "FB.5.5.2": "Isı ve sıcaklık kavramlarını karşılaştırabilme",
+  "FB.5.5.3": "Sıcaklığı farklı olan sıvıların karıştırılması sonucu ısı alışverişi olduğuna yönelik bilimsel çıkarım yapabilme",
+  "FB.5.5.4": "Maddenin ısı etkisiyle hâl değiştirebileceğini bilimsel gözleme dayalı tahmin edebilme",
+  "FB.5.5.5": "Maddeleri ısı iletimi bakımından sınıflandırabilme",
+  "FB.5.5.6": "Isı yalıtımını gösteren bilimsel model oluşturabilme",
+  "FB.5.6.1": "Bir elektrik devresindeki elemanları sembollerinin olup olmamasına göre sınıflandırabilme",
+  "FB.5.6.2": "Şemasını çizdiği elektrik devresine uygun deney yapabilme",
+  "FB.5.6.3": "Bir elektrik devresindeki ampul parlaklığını etkileyen değişkenlerin neler olduğuna ilişkin hipotez oluşturabilme",
+  "FB.5.7.1": "Evsel atıklarda geri dönüştürülebilen ve dönüştürülemeyen maddeleri sınıflandırabilme",
+  "FB.5.7.2": "Kaynakların etkili kullanımı konusunda geri dönüşümün önemli olduğuna yönelik bilimsel çıkarım yapabilme",
+  "FB.5.7.3": "Yakın çevresinde atık yönetiminin uygulanabilirliğine ilişkin deneyimlerini yansıtabilme"
+ },
+ "questions": [
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.1",
+   "prompt": "Güneş hangi tür gök cismidir?",
+   "options": [
+    "Yıldız",
+    "Gezegen",
+    "Uydu",
+    "Kuyruklu yıldız"
+   ],
+   "explanation": "Güneş kendi ısı ve ışığını üretir. Bu özellik yıldızlara aittir."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.1",
+   "prompt": "Güneş’in yapısında en çok hangi madde bulunur?",
+   "options": [
+    "Hidrojen",
+    "Oksijen",
+    "Demir",
+    "Karbondioksit"
+   ],
+   "explanation": "Güneş, çoğu hidrojen ve helyum olan sıcak gazlardan oluşur."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.1",
+   "prompt": "Güneş lekelerinin yer değiştirmesi neyi gösterir?",
+   "options": [
+    "Kendi ekseninde döndüğünü",
+    "Dünya’ya giderek yaklaştığını",
+    "Işık üretmeyi bıraktığını",
+    "Dünya’nın çevresinde dolandığını"
+   ],
+   "explanation": "Lekeler Güneş’le birlikte döndüğü için gün gün başka yerde görünür."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.1",
+   "type": "tf",
+   "prompt": "Güneş’in yüzeyi, Dünya gibi katı kayalardan oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Güneş gazlardan oluşan bir küredir, katı bir yüzeyi yoktur."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.2",
+   "prompt": "Ay, Dünya’nın nesidir?",
+   "options": [
+    "Uydusu",
+    "Yıldızı",
+    "İkizi",
+    "Gezegeni"
+   ],
+   "explanation": "Ay, Dünya’nın çevresinde dolanan tek doğal uydusudur."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.2",
+   "prompt": "Dünya’dan bakınca Ay’ın neden hep aynı yüzünü görürüz?",
+   "options": [
+    "Dönme ve dolanma süresi eşittir.",
+    "Ay kendi ekseninde hiç dönmez.",
+    "Ay’ın öteki yüzü yoktur.",
+    "Bulutlar arka yüzü hep kapatır."
+   ],
+   "explanation": "Ay kendi çevresindeki bir dönüşünü, Dünya çevresindeki bir dolanımıyla aynı sürede tamamlar."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.2",
+   "prompt": "Ay’daki kraterler nasıl oluşmuştur?",
+   "options": [
+    "Gök taşı çarpmalarıyla",
+    "Şiddetli yağmurlarla",
+    "Rüzgârın aşındırmasıyla",
+    "Akarsuların oymasıyla"
+   ],
+   "explanation": "Ay’da atmosfer yok denecek kadar azdır. Gök taşları yanmadan yüzeye çarpar."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.2",
+   "type": "tf",
+   "prompt": "Ay, kendi ışığını üretir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ay, Güneş’ten aldığı ışığı yansıtır."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.3",
+   "prompt": "Ay’ın Dünya’dan tam bir daire gibi parlak göründüğü evre hangisidir?",
+   "options": [
+    "Dolunay",
+    "Yeni ay",
+    "İlk dördün",
+    "Son dördün"
+   ],
+   "explanation": "Dolunayda, Ay’ın bize bakan yüzünün tamamı aydınlıktır."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.3",
+   "prompt": "Yeni ay evresinden sonraki ana evre hangisidir?",
+   "options": [
+    "İlk dördün",
+    "Dolunay",
+    "Son dördün",
+    "Yine yeni ay"
+   ],
+   "explanation": "Ana evreler sırasıyla yeni ay, ilk dördün, dolunay ve son dördündür."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.3",
+   "prompt": "Ay’ın evrelerinin oluşmasının nedeni nedir?",
+   "options": [
+    "Dünya çevresinde dolanması",
+    "Zaman zaman küçülmesi",
+    "Işığının azalıp çoğalması",
+    "Bulutların önüne geçmesi"
+   ],
+   "explanation": "Ay dolandıkça, aydınlık yüzünün bizden görünen bölümü değişir."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.3",
+   "type": "tf",
+   "prompt": "İki dolunay arasında yaklaşık bir ay geçer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu süre yaklaşık 29,5 gündür."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.4",
+   "prompt": "Güneş, Dünya ve Ay’ın büyükten küçüğe sıralanışı hangisidir?",
+   "options": [
+    "Güneş – Dünya – Ay",
+    "Ay – Dünya – Güneş",
+    "Dünya – Güneş – Ay",
+    "Güneş – Ay – Dünya"
+   ],
+   "explanation": "Güneş çok uzakta olduğu için gökyüzünde Ay kadar görünür, aslında çok daha büyüktür."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.4",
+   "prompt": "Bir modelde Güneş için basketbol topu kullanılıyor. Dünya için en uygun nesne hangisidir?",
+   "options": [
+    "Toplu iğne başı",
+    "Futbol topu",
+    "Hentbol topu",
+    "Büyük bir karpuz"
+   ],
+   "explanation": "Güneş’in çapı, Dünya’nınkinin yaklaşık 109 katıdır."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.4",
+   "prompt": "Hangi hareket yaklaşık bir yıl sürer?",
+   "options": [
+    "Dünya’nın Güneş çevresinde dolanması",
+    "Ay’ın Dünya çevresinde dolanması",
+    "Dünya’nın kendi ekseninde dönmesi",
+    "Ay’ın kendi ekseninde bir kez dönmesi"
+   ],
+   "explanation": "Dünya Güneş çevresini yaklaşık 365 gün 6 saatte dolanır."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.4",
+   "type": "tf",
+   "prompt": "Ay, Güneş’ten büyüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ay, Güneş’ten çok küçüktür. Bize yakın olduğu için büyük görünür."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.1",
+   "prompt": "Kuvvetin birimi nedir?",
+   "options": [
+    "Newton",
+    "Kilogram",
+    "Metre",
+    "Santigrat derece"
+   ],
+   "explanation": "Newton, N harfiyle gösterilir. Kilogram ise kütle birimidir."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.1",
+   "prompt": "Aşağıdakilerden hangisi bir kuvvet uygulama örneğidir?",
+   "options": [
+    "Kapıyı itmek",
+    "Kitaba bakmak",
+    "Müzik dinlemek",
+    "Renkleri ayırt etmek"
+   ],
+   "explanation": "Kuvvet, itme ya da çekme olarak kendini gösterir."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.1",
+   "prompt": "Kuvveti ölçen araca ne ad verilir?",
+   "options": [
+    "Dinamometre",
+    "Termometre",
+    "Barometre",
+    "Eşit kollu terazi"
+   ],
+   "explanation": "Dinamometrenin içindeki yay, kuvvet büyüdükçe daha çok uzar."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.1",
+   "type": "tf",
+   "prompt": "Bir cisme 5 N kuvvet uygulamak, 2 N uygulamaktan daha büyük bir etki oluşturur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kuvvetin büyüklüğü newton ile ölçülür ve 5 N, 2 N’dan büyüktür."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.2",
+   "prompt": "Basit bir dinamometre yapmak için hangi malzeme en uygundur?",
+   "options": [
+    "Paket lastiği",
+    "Tahta çubuk",
+    "Cam bardak",
+    "Demir çivi"
+   ],
+   "explanation": "Dinamometrede kuvvetle uzayan, bırakılınca eski hâline dönen esnek bir madde gerekir."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.2",
+   "prompt": "Dinamometrenin çalışması maddelerin hangi özelliğine dayanır?",
+   "options": [
+    "Esneklik",
+    "Saydamlık",
+    "Renk",
+    "Koku"
+   ],
+   "explanation": "Esnek yay, kuvvet kalkınca eski uzunluğuna döner."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.2",
+   "prompt": "Bir yaya 1 N asılınca 2 cm uzuyor. Yay bozulmadan 3 N asılırsa kaç santimetre uzar?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "9"
+   ],
+   "explanation": "Her 1 N için 2 cm uzar: 3 · 2 = 6 cm."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.2",
+   "type": "tf",
+   "prompt": "Dinamometreye çok büyük bir kuvvet uygulansa da yayı hiçbir zaman bozulmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Her yayın bir esneklik sınırı vardır. Sınır aşılırsa yay eski hâline dönmez."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.3",
+   "prompt": "Bir cismin ağırlığı hangi araçla ölçülür?",
+   "options": [
+    "Dinamometre",
+    "Eşit kollu terazi",
+    "Termometre",
+    "Metre"
+   ],
+   "explanation": "Ağırlık bir kuvvettir, dinamometreyle ölçülür. Kütle ise eşit kollu teraziyle ölçülür."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.3",
+   "prompt": "Kütlesi 60 kg olan bir astronotun Ay’daki kütlesi kaç kilogramdır?",
+   "options": [
+    "60",
+    "10",
+    "0",
+    "360"
+   ],
+   "explanation": "Kütle, madde miktarıdır ve yere göre değişmez. Ay’da değişen, ağırlıktır."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.3",
+   "prompt": "Ağırlık için hangisi doğrudur?",
+   "options": [
+    "Cisme etki eden yer çekimi kuvvetidir.",
+    "Değişmeyen madde miktarıdır, birimi gramdır.",
+    "Eşit kollu teraziyle ölçülen büyüklüktür.",
+    "Cismin kapladığı yerdir, birimi litredir."
+   ],
+   "explanation": "Ağırlığın birimi newtondur ve gök cismine göre değişir."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.3",
+   "type": "tf",
+   "prompt": "Kütle ile ağırlık aynı büyüklüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kütle madde miktarıdır ve birimi kilogramdır. Ağırlık bir kuvvettir ve birimi newtondur."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.4",
+   "prompt": "Hangi yüzeyde kayan bir kutuya en büyük sürtünme kuvveti etki eder?",
+   "options": [
+    "Halı",
+    "Buz",
+    "Cam",
+    "Cilalı tahta"
+   ],
+   "explanation": "Pürüzlü yüzeylerde sürtünme kuvveti daha büyüktür."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.4",
+   "prompt": "Karlı yollarda lastiklere zincir takılmasının amacı nedir?",
+   "options": [
+    "Sürtünmeyi artırmak",
+    "Sürtünmeyi azaltmak",
+    "Aracı hafifletmek",
+    "Lastikleri soğutmak"
+   ],
+   "explanation": "Sürtünme artınca lastik yola daha iyi tutunur ve araç kaymaz."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.4",
+   "prompt": "Paraşütün yavaş inmesini sağlayan nedir?",
+   "options": [
+    "Hava direnci",
+    "Su direnci",
+    "Yer çekimi",
+    "Işık"
+   ],
+   "explanation": "Geniş yüzeyli paraşüte daha büyük hava direnci etki eder."
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.4",
+   "type": "tf",
+   "prompt": "Balıkların vücut biçimi, su direncini azaltarak yüzmeyi kolaylaştırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Mekik biçimindeki vücut suyun içinde daha kolay ilerler."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.1",
+   "prompt": "Hangisi bitki hücresinde bulunur, hayvan hücresinde bulunmaz?",
+   "options": [
+    "Kloroplast",
+    "Çekirdek",
+    "Hücre zarı",
+    "Mitokondri"
+   ],
+   "explanation": "Kloroplast besin yapılan yerdir ve bitkiye yeşil renk verir."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.1",
+   "prompt": "Hücredeki yaşamsal olayları yöneten kısım hangisidir?",
+   "options": [
+    "Çekirdek",
+    "Koful",
+    "Hücre duvarı",
+    "Sitoplazma"
+   ],
+   "explanation": "Çekirdek, hücrenin yönetim merkezidir."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.1",
+   "prompt": "Bitki hücresine köşeli biçim ve dayanıklılık veren yapı hangisidir?",
+   "options": [
+    "Hücre duvarı",
+    "Hücre zarı",
+    "Çekirdek",
+    "Ribozom"
+   ],
+   "explanation": "Hücre duvarı, hücre zarının dışındadır ve hayvan hücresinde yoktur."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.1",
+   "type": "tf",
+   "prompt": "Hücreler çıplak gözle kolayca görülür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hücrelerin çoğu çok küçüktür, mikroskopla görülür."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.2",
+   "prompt": "Küçükten büyüğe doğru sıralama hangisidir?",
+   "options": [
+    "Hücre – doku – organ – sistem",
+    "Doku – hücre – organ – sistem",
+    "Organ – doku – sistem – hücre",
+    "Sistem – organ – doku – hücre"
+   ],
+   "explanation": "Hücreler dokuyu, dokular organı, organlar sistemi, sistemler de organizmayı oluşturur."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.2",
+   "prompt": "Kalp hangisine örnektir?",
+   "options": [
+    "Organ",
+    "Doku",
+    "Hücre",
+    "Sistem"
+   ],
+   "explanation": "Kalp, farklı dokulardan oluşan ve kan pompalayan bir organdır."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.2",
+   "prompt": "Aynı görevi yapan benzer hücrelerin oluşturduğu topluluğa ne denir?",
+   "options": [
+    "Doku",
+    "Organizma",
+    "Sistem",
+    "Organel"
+   ],
+   "explanation": "Kas dokusu ve kemik dokusu buna örnektir."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.2",
+   "type": "tf",
+   "prompt": "Sistemler bir araya gelerek organizmayı oluşturur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İnsan, sistemlerin birlikte çalıştığı bir organizmadır."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.3",
+   "prompt": "Kafatası kemikleri hangi kemik türüne örnektir?",
+   "options": [
+    "Yassı kemik",
+    "Uzun kemik",
+    "Kısa kemik",
+    "Omurga kemiği"
+   ],
+   "explanation": "Yassı kemikler geniş ve incedir. Kaburga ve kürek kemiği de yassıdır."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.3",
+   "prompt": "Diz ve omuzda hangi eklem türü bulunur?",
+   "options": [
+    "Oynar eklem",
+    "Oynamaz eklem",
+    "Yarı oynar eklem",
+    "Kaynaşmış eklem"
+   ],
+   "explanation": "Oynar eklemler kol ve bacakların rahat hareket etmesini sağlar."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.3",
+   "prompt": "İsteğimizle çalışan ve kemiklere bağlı olan kas türü hangisidir?",
+   "options": [
+    "Çizgili kas",
+    "Düz kas",
+    "Kalp kası",
+    "Mide kası"
+   ],
+   "explanation": "Düz kaslar ve kalp kası isteğimiz dışında çalışır."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.3",
+   "type": "tf",
+   "prompt": "Kalp kası isteğimizle çalışır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kalp kası çizgili görünür ama isteğimiz dışında, yorulmadan çalışır."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.4",
+   "prompt": "Kemik sağlığı için en önemli mineral hangisidir?",
+   "options": [
+    "Kalsiyum",
+    "Sodyum",
+    "Klor",
+    "Altın"
+   ],
+   "explanation": "Süt, yoğurt ve peynir kalsiyum bakımından zengindir."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.4",
+   "prompt": "Güneş ışığının yardımıyla vücudumuzda üretilen ve kemikler için gerekli olan vitamin hangisidir?",
+   "options": [
+    "D vitamini",
+    "A vitamini",
+    "C vitamini",
+    "K vitamini"
+   ],
+   "explanation": "D vitamini, kalsiyumun kemiklerde kullanılmasına yardım eder."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.4",
+   "prompt": "Omurga sağlığı için hangi davranış doğrudur?",
+   "options": [
+    "Çantayı iki omuzda taşımak",
+    "Ağır yükü belden eğilerek almak",
+    "Saatlerce kambur oturmak",
+    "Çantayı hep aynı omuza asmak"
+   ],
+   "explanation": "Yük iki omuza eşit dağılınca omurga eğilmez."
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.4",
+   "type": "tf",
+   "prompt": "Düzenli egzersiz kasları güçlendirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hareket eden kaslar gelişir, eklemler de esnek kalır."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.1",
+   "prompt": "Işık bir kaynaktan nasıl yayılır?",
+   "options": [
+    "Her yöne, doğrusal",
+    "Tek yöne, eğri",
+    "Yalnız yukarıya",
+    "Yalnız karanlığa doğru"
+   ],
+   "explanation": "Işık doğrusal yolla, engelle karşılaşana kadar her yöne yayılır."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.1",
+   "prompt": "Delikleri aynı hizada olan üç kartonun arkasındaki mum görülüyor. Ortadaki karton kaydırılınca neden görünmez?",
+   "options": [
+    "Işık doğrusal yayılır.",
+    "Mum o anda söner.",
+    "Işık giderek yavaşlar.",
+    "Karton ışık üretir."
+   ],
+   "explanation": "Işık bükülerek delikten geçemez, düz gittiği için kartona çarpar."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.1",
+   "prompt": "Işığın yayılmasını çizimde ne ile gösteririz?",
+   "options": [
+    "Oklu düz çizgiyle",
+    "Kapalı bir çemberle",
+    "Dalgalı kesik çizgiyle",
+    "İç içe karelerle"
+   ],
+   "explanation": "Bu çizgiye ışın denir, ok ışığın gittiği yönü gösterir."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.1",
+   "type": "tf",
+   "prompt": "Bir ampul, odanın yalnız bir tarafına ışık yayar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Işık kaynağından çıkan ışık her yöne yayılır."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.2",
+   "prompt": "Hangisi saydam bir maddedir?",
+   "options": [
+    "Pencere camı",
+    "Yağlı kâğıt",
+    "Tahta",
+    "Karton"
+   ],
+   "explanation": "Saydam maddeler ışığın tamamına yakınını geçirir, arkası net görünür."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.2",
+   "prompt": "Buzlu camın arkası neden net görünmez?",
+   "options": [
+    "Yarı saydam olduğu için",
+    "Opak bir madde olduğu için",
+    "Işık ürettiği için",
+    "Hiç ışık geçirmediği için"
+   ],
+   "explanation": "Yarı saydam maddeler ışığın bir bölümünü geçirir."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.2",
+   "prompt": "Aşağıdakilerden hangisi opaktır?",
+   "options": [
+    "Demir levha",
+    "Temiz su",
+    "Şeffaf dosya",
+    "Tül perde"
+   ],
+   "explanation": "Opak maddeler ışığı geçirmez, arkasını göremeyiz."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.2",
+   "type": "tf",
+   "prompt": "Yağlı kâğıt yarı saydam bir maddedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Işığın bir kısmı geçer ama arkasındaki cisim bulanık görünür."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.3",
+   "prompt": "Tam gölge nerede oluşur?",
+   "options": [
+    "Opak cismin arkasında",
+    "Saydam camın arkasında",
+    "Işık kaynağının içinde",
+    "Cisim ile lambanın arasında"
+   ],
+   "explanation": "Opak cisim ışığı geçirmez, arkasında ışık almayan karanlık bölge oluşur."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.3",
+   "prompt": "Cisim ışık kaynağına yaklaştırılırsa perdedeki gölgesi nasıl değişir?",
+   "options": [
+    "Büyür",
+    "Küçülür",
+    "Kaybolur",
+    "Renklenir"
+   ],
+   "explanation": "Cisim kaynağa yaklaşınca daha çok ışığı engeller."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.3",
+   "prompt": "Gölgenin oluşması ışığın hangi özelliğini gösterir?",
+   "options": [
+    "Doğrusal yayılmasını",
+    "Renkli olmasını",
+    "Isı vermesini",
+    "Ses çıkarmasını"
+   ],
+   "explanation": "Işık cismin arkasına kıvrılıp ulaşamaz, bu yüzden orası karanlık kalır."
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.3",
+   "type": "tf",
+   "prompt": "Topun gölgesinde topun rengi görülür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Gölge ışık almayan karanlık bölgedir. Cismin rengi gölgede görülmez."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.1",
+   "prompt": "Tanecikleri birbirine en yakın ve en düzenli olan hâl hangisidir?",
+   "options": [
+    "Katı",
+    "Sıvı",
+    "Gaz",
+    "Buhar"
+   ],
+   "explanation": "Katıların tanecikleri arasındaki boşluk çok azdır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.1",
+   "prompt": "Katı tanecikleri hangi hareketi yapar?",
+   "options": [
+    "Titreşim",
+    "Yalnız öteleme",
+    "Serbest uçuş",
+    "Hiçbir hareket"
+   ],
+   "explanation": "Katı tanecikleri yerlerinde titreşir. Sıvı ve gaz tanecikleri öteleme ve dönme hareketi de yapar."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.1",
+   "prompt": "Şırıngadaki havanın sıkıştırılabilmesinin nedeni nedir?",
+   "options": [
+    "Tanecikler arasında boşluk çoktur.",
+    "Hava tanecikleri çok serttir.",
+    "Havada hiç tanecik yoktur.",
+    "Tanecikler sıkışınca yok olur."
+   ],
+   "explanation": "Gaz tanecikleri birbirinden uzaktır, sıkışınca aralarındaki boşluk azalır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.1",
+   "type": "tf",
+   "prompt": "Katı maddelerin tanecikleri hiç hareket etmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Katıların tanecikleri de yerlerinde titreşir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.2",
+   "prompt": "Sıcaklık hangi araçla ölçülür?",
+   "options": [
+    "Termometre",
+    "Kalorimetre kabı",
+    "Dinamometre",
+    "Eşit kollu terazi"
+   ],
+   "explanation": "Sıcaklığın birimi olarak günlük hayatta santigrat derece (°C) kullanılır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.2",
+   "prompt": "Isının birimi hangisidir?",
+   "options": [
+    "Joule",
+    "Newton",
+    "Metre",
+    "Kilogram"
+   ],
+   "explanation": "Isı bir enerjidir. Birimi joule ya da kaloridir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.2",
+   "prompt": "Isı ile sıcaklık arasındaki fark için hangisi doğrudur?",
+   "options": [
+    "Isı bir enerjidir.",
+    "Sıcaklık bir enerji türüdür.",
+    "İkisi de termometreyle ölçülür.",
+    "İkisinin de birimi jouledür."
+   ],
+   "explanation": "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir. Sıcaklık ise bir enerji değildir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.2",
+   "type": "tf",
+   "prompt": "“Hava bugün 25 derece ısı.” cümlesi bilimsel olarak doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Derece sıcaklığı bildirir. “Hava sıcaklığı 25 derece.” denmelidir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.3",
+   "prompt": "80 °C’lik su ile 20 °C’lik su karıştırılıyor. Son sıcaklık hangisi olabilir?",
+   "options": [
+    "45 °C",
+    "15 °C",
+    "85 °C",
+    "100 °C"
+   ],
+   "explanation": "Karışımın sıcaklığı iki sıcaklığın arasında bir değer olur."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.3",
+   "prompt": "Isı alışverişi ne zaman durur?",
+   "options": [
+    "Sıcaklıklar eşitlenince",
+    "Soğuk su ısınmaya başlayınca",
+    "Sıcak su soğumaya başlayınca",
+    "Kaplar birbirine değince"
+   ],
+   "explanation": "Sıcaklıkların eşitlenmesine termal denge denir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.3",
+   "prompt": "Sıcaklıkları eşit iki sıvı karıştırılırsa ne olur?",
+   "options": [
+    "Isı alışverişi olmaz.",
+    "Karışım çok ısınır.",
+    "Karışım hemen donar.",
+    "Sıvılardan biri buharlaşır."
+   ],
+   "explanation": "Isı alışverişi için sıcaklık farkı gerekir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.3",
+   "type": "tf",
+   "prompt": "Sıcak su ile soğuk su karıştırılınca ısı, sıcak sudan soğuk suya geçer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Isı her zaman sıcaklığı yüksek olandan düşük olana geçer. Sonunda ikisi aynı sıcaklığa gelir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.4",
+   "prompt": "Naftalinin sıvı olmadan doğrudan gaz hâline geçmesine ne denir?",
+   "options": [
+    "Süblimleşme",
+    "Erime",
+    "Yoğuşma",
+    "Donma"
+   ],
+   "explanation": "Katıdan gaza doğrudan geçişe süblimleşme denir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.4",
+   "prompt": "Soğuk bardağın dışında su damlacıkları oluşması hangi olaydır?",
+   "options": [
+    "Yoğuşma",
+    "Buharlaşma",
+    "Erime",
+    "Süblimleşme"
+   ],
+   "explanation": "Havadaki su buharı soğuk bardağa çarpınca ısı verip sıvı olur."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.4",
+   "prompt": "Hangi hâl değişiminde madde çevreye ısı verir?",
+   "options": [
+    "Donma",
+    "Erime",
+    "Buharlaşma",
+    "Süblimleşme"
+   ],
+   "explanation": "Donma, yoğuşma ve kırağılaşmada madde ısı verir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.4",
+   "type": "tf",
+   "prompt": "Buharlaşma yalnız kaynama sıcaklığında olur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Buharlaşma her sıcaklıkta olur. Çamaşırlar bu yüzden kaynamadan kurur."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.5",
+   "prompt": "Hangisi ısıyı iyi iletir?",
+   "options": [
+    "Bakır",
+    "Tahta",
+    "Yün",
+    "Plastik"
+   ],
+   "explanation": "Metaller ısı iletkenidir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.5",
+   "prompt": "Tencere kulplarının plastikten yapılmasının nedeni nedir?",
+   "options": [
+    "Isıyı iyi iletmemesi",
+    "Tencereyi ağırlaştırması",
+    "Isıyı hızla iletmesi",
+    "Yemeği daha çabuk pişirmesi"
+   ],
+   "explanation": "Plastik ısı yalıtkanıdır, elimizin yanmasını önler."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.5",
+   "prompt": "Isı yalıtkanı olan madde hangisidir?",
+   "options": [
+    "Strafor köpük",
+    "Gümüş kaşık",
+    "Demir çubuk",
+    "Alüminyum folyo"
+   ],
+   "explanation": "Straforun içindeki hava boşlukları ısının geçişini yavaşlatır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.5",
+   "type": "tf",
+   "prompt": "Sıcak çorbadaki metal kaşığın sapı bir süre sonra ısınır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Metal, ısıyı çorbanın içindeki uçtan sapa iletir."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.6",
+   "prompt": "Binalarda ısı yalıtımı yapmanın yararı hangisidir?",
+   "options": [
+    "Yakıt tasarrufu sağlar.",
+    "Evin ısı kaybını artırır.",
+    "Duvarların daha ince olmasını sağlar.",
+    "Evin içine giren ışığı çoğaltır."
+   ],
+   "explanation": "Yalıtımlı evden kışın daha az ısı kaçar, bu yüzden daha az yakıt harcanır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.6",
+   "prompt": "Bir ev maketinde duvarları kaplamak için en iyi yalıtım malzemesi hangisidir?",
+   "options": [
+    "Cam yünü",
+    "Demir levha",
+    "Bakır tel",
+    "Alüminyum levha"
+   ],
+   "explanation": "Cam yününün içindeki hava, ısının geçişini yavaşlatır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.6",
+   "prompt": "Çift camlı pencereler ısı kaybını nasıl azaltır?",
+   "options": [
+    "Aradaki hava ısıyı az iletir.",
+    "Camlar odaya ısı enerjisi üretir.",
+    "Camlar güneş ışığını tamamen keser.",
+    "Kalın camlar ısıyı daha hızlı iletir."
+   ],
+   "explanation": "Hava iyi bir ısı yalıtkanıdır."
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.6",
+   "type": "tf",
+   "prompt": "Isı yalıtımı yalnız kışın işe yarar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yalıtım yazın sıcağın içeri girmesini de yavaşlatır, ev serin kalır."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.1",
+   "prompt": "Devre elemanları neden sembollerle gösterilir?",
+   "options": [
+    "Herkes aynı çizimi anlasın diye",
+    "Ampuller daha parlak yansın diye",
+    "Pillerin ömrü daha uzun olsun diye",
+    "Devreden daha çok akım geçsin diye"
+   ],
+   "explanation": "Semboller ortak bir dil oluşturur, dünyanın her yerinde aynı anlama gelir."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.1",
+   "prompt": "Biri uzun, biri kısa iki paralel çizgi hangi devre elemanının sembolüdür?",
+   "options": [
+    "Pil",
+    "Ampul",
+    "Anahtar",
+    "Bağlantı kablosu"
+   ],
+   "explanation": "Uzun çizgi pilin artı (+), kısa çizgi eksi (−) ucunu gösterir."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.1",
+   "prompt": "Bir devreyi açıp kapatmaya yarayan eleman hangisidir?",
+   "options": [
+    "Anahtar",
+    "Pil",
+    "Ampul",
+    "Duy"
+   ],
+   "explanation": "Anahtar kapalıyken akım geçer, açıkken geçmez."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.1",
+   "type": "tf",
+   "prompt": "İçinde çarpı işareti olan daire, ampulün sembolüdür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ampul sembolü daire içine çizilen çarpı ile gösterilir."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.2",
+   "prompt": "Pil, kablo ve ampulden oluşan devreye anahtar neden eklenir?",
+   "options": [
+    "Akımı denetlemek için",
+    "Akımı üretmek için",
+    "Işığı renklendirmek için",
+    "Pili doldurmak için"
+   ],
+   "explanation": "Anahtar, istediğimiz zaman akımı kesip başlatmamızı sağlar."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.2",
+   "prompt": "Kurulan devrede ampul yanmıyor. İlk olarak hangisi denetlenmelidir?",
+   "options": [
+    "Bağlantılar tam mı?",
+    "Kablonun rengi doğru mu?",
+    "Oda yeterince karanlık mı?",
+    "Masanın yüksekliği uygun mu?"
+   ],
+   "explanation": "Kopuk bağlantı, açık anahtar ya da bitmiş pil ampulün yanmasını önler."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.2",
+   "prompt": "Şemada iki pil, bir anahtar ve bir ampul var. Bu devreyi kurmak için kaç duy gerekir?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "explanation": "Her ampul bir duya takılır. Piller ise pil yatağına konur."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.2",
+   "type": "tf",
+   "prompt": "Anahtar açık konumdayken ampul ışık verir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Açık anahtarda devre kopuktur, akım geçmez ve ampul yanmaz."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.3",
+   "prompt": "Bir devrede ampul sayısı aynı kalıp pil sayısı artırılırsa parlaklık nasıl değişir?",
+   "options": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Sıfır olur"
+   ],
+   "explanation": "Pil sayısı arttıkça ampul daha parlak yanar. Pillerin doğru yönde bağlanması gerekir."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.3",
+   "prompt": "Tek pilli devreye ampuller arka arkaya eklenirse her ampulün parlaklığı ne olur?",
+   "options": [
+    "Azalır",
+    "Artar",
+    "Değişmez",
+    "İki katına çıkar"
+   ],
+   "explanation": "Pil aynı kalırken ampul sayısı artınca her ampul daha sönük yanar."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.3",
+   "prompt": "“Pil sayısı parlaklığı etkiler mi?” deneyinde hangisi değiştirilmelidir?",
+   "options": [
+    "Yalnız pil sayısı",
+    "Yalnız ampul sayısı",
+    "Pil ve ampul sayısı birlikte",
+    "Hiçbir şey değiştirilmez"
+   ],
+   "explanation": "Tek değişken değiştirilir, ötekiler sabit tutulur. Böylece sonucun nedeni anlaşılır."
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.3",
+   "type": "tf",
+   "prompt": "“Pil sayısı artarsa ampul daha parlak yanar.” cümlesi bir hipotez olamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hipotez, denenebilen bir tahmindir. Bu cümle deneyle sınanabilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.1",
+   "prompt": "Hangisi geri dönüştürülebilen bir atıktır?",
+   "options": [
+    "Cam şişe",
+    "Islak mendil",
+    "Kirli peçete",
+    "Bebek bezi"
+   ],
+   "explanation": "Cam, eritilip yeniden cam ürün yapılabilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.1",
+   "prompt": "Pet şişe hangi geri dönüşüm kutusuna atılır?",
+   "options": [
+    "Plastik",
+    "Cam",
+    "Kâğıt",
+    "Metal"
+   ],
+   "explanation": "Pet, bir plastik türüdür."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.1",
+   "prompt": "Meyve ve sebze kabukları en iyi nasıl değerlendirilir?",
+   "options": [
+    "Kompost yapılır.",
+    "Cam kutusuna atılır.",
+    "Lavaboya dökülür.",
+    "Metal kutusuna atılır."
+   ],
+   "explanation": "Organik atıklar çürüyerek kompost adı verilen gübreye dönüşür."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.1",
+   "type": "tf",
+   "prompt": "Yağlı pizza kutusu ile temiz karton aynı biçimde geri dönüştürülür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yağ ve yemek kalıntısı kâğıdın geri dönüşümünü zorlaştırır. Kâğıt atıklar temiz olmalıdır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.2",
+   "prompt": "Kâğıdın geri dönüştürülmesi hangi kaynağı korur?",
+   "options": [
+    "Ağaçları",
+    "Demiri",
+    "Petrolü",
+    "Kumu"
+   ],
+   "explanation": "Kâğıt ağaçtan yapılır. Geri dönüşümle daha az ağaç kesilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.2",
+   "prompt": "Geri dönüşüm için hangisi söylenebilir?",
+   "options": [
+    "Enerji tasarrufu sağlar.",
+    "Çöp miktarını artırır.",
+    "Doğal kaynakları hızla bitirir.",
+    "Yalnız kâğıt için yapılabilir."
+   ],
+   "explanation": "Hurda metali işlemek, metali madenden üretmekten daha az enerji ister."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.2",
+   "prompt": "Eski kavanozu boyayıp kalemlik yapmak neye örnektir?",
+   "options": [
+    "İleri dönüşüme",
+    "Uzaklaştırmaya",
+    "Çöp depolamaya",
+    "Kaynak israfına"
+   ],
+   "explanation": "İleri dönüşümde eski eşya, daha değerli ya da farklı bir ürüne çevrilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.2",
+   "type": "tf",
+   "prompt": "Alüminyum kutuların geri dönüştürülmesi, yeni alüminyum üretmekten daha az enerji harcar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden metal atıkları ayrı toplamak ekonomiye de katkı sağlar."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.3",
+   "prompt": "Sıfır atık anlayışında ilk sırada gelen davranış hangisidir?",
+   "options": [
+    "Atık oluşturmamak",
+    "Atığı yakmak",
+    "Atığı gömmek",
+    "Atığı denize dökmek"
+   ],
+   "explanation": "En iyi atık, hiç oluşmayan atıktır. Sonra yeniden kullanım ve geri dönüşüm gelir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.3",
+   "prompt": "Okulda atık azaltmak için hangisi yapılabilir?",
+   "options": [
+    "Matara kullanmak",
+    "Her gün pet şişe almak",
+    "Kâğıdın tek yüzüne yazmak",
+    "Atıkları tek kutuda toplamak"
+   ],
+   "explanation": "Matara yıllarca kullanılır, her gün bir plastik şişe atılmasını önler."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.3",
+   "prompt": "Bitmiş piller nereye atılmalıdır?",
+   "options": [
+    "Atık pil kutusuna",
+    "Kâğıt kutusuna",
+    "Bahçe toprağına",
+    "Mutfak çöpüne"
+   ],
+   "explanation": "Piller zararlı maddeler içerir. Toprağa ve suya karışmaması için ayrı toplanır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.3",
+   "type": "tf",
+   "prompt": "Atık yönetimi yalnız belediyelerin görevidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Atıkları azaltmak ve ayrı toplamak evde, okulda ve iş yerinde herkesin sorumluluğudur."
+  }
+ ]
+}

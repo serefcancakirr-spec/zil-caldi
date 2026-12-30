@@ -1,0 +1,1143 @@
+{
+ "grade": "5",
+ "subject": "Matematik",
+ "themes": [
+  "Sayılar ve Nicelikler",
+  "İşlemlerle Cebirsel Düşünme",
+  "Geometrik Şekiller",
+  "Geometrik Nicelikler",
+  "İstatistiksel Araştırma Süreci",
+  "Veriden Olasılığa"
+ ],
+ "outcomes": {
+  "MAT.5.1.1": "Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleyebilme",
+  "MAT.5.1.2": "Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+  "MAT.5.1.3": "Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme",
+  "MAT.5.1.4": "Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme",
+  "MAT.5.2.1": "Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme",
+  "MAT.5.2.2": "Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme",
+  "MAT.5.2.3": "Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme",
+  "MAT.5.2.4": "Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme",
+  "MAT.5.3.1": "Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme",
+  "MAT.5.3.2": "Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+  "MAT.5.3.3": "Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
+  "MAT.5.3.4": "Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+  "MAT.5.3.5": "Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme",
+  "MAT.5.3.6": "Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme",
+  "MAT.5.3.7": "Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
+  "MAT.5.4.1": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme",
+  "MAT.5.4.2": "Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+  "MAT.5.4.3": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme",
+  "MAT.5.4.4": "Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
+  "MAT.5.5.1": "Kategorik veri ile çalışabilme ve veriye dayalı karar verebilme",
+  "MAT.5.5.2": "Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+  "MAT.5.6.1": "Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme",
+  "MAT.5.6.2": "Olayları az ya da çok olasılıklı şeklinde yapılandırabilme"
+ },
+ "questions": [
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.1",
+   "prompt": "“Üç milyon kırk bin beş” sayısı rakamla nasıl yazılır?",
+   "options": [
+    "3.040.005",
+    "3.400.005",
+    "3.004.005",
+    "3.040.050"
+   ],
+   "explanation": "Milyonlar bölüğünde 3, binler bölüğünde 040, birler bölüğünde 005 vardır."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.1",
+   "prompt": "27.504.318 sayısının milyonlar bölüğünde hangi sayı vardır?",
+   "options": [
+    "27",
+    "504",
+    "318",
+    "275"
+   ],
+   "explanation": "Bölükler sağdan sola üçer üçer ayrılır: 318 birler, 504 binler, 27 milyonlar bölüğüdür."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.1",
+   "prompt": "6.182.940 sayısında 8 rakamının basamak değeri kaçtır?",
+   "options": [
+    "80.000",
+    "8.000",
+    "800.000",
+    "8"
+   ],
+   "explanation": "8, on binler basamağındadır. Basamak değeri 8 · 10.000 = 80.000 olur."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.1",
+   "type": "tf",
+   "prompt": "1 milyonda 100 tane bin vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "1.000 tane bin, 1 milyon eder. 100 tane bin ise 100.000’dir."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.2",
+   "prompt": "Bir kutuda 24 kalem var. 15 kutuda kaç kalem vardır?",
+   "options": [
+    "360",
+    "340",
+    "350",
+    "390"
+   ],
+   "explanation": "24 · 15 = 24 · 10 + 24 · 5 = 240 + 120 = 360."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.2",
+   "prompt": "135 öğrenci 45 kişilik otobüslerle geziye gidecek. En az kaç otobüs gerekir?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "explanation": "135 : 45 = 3. Üç otobüs tam dolar, kimse dışarıda kalmaz."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.2",
+   "prompt": "Elif 200 lirasıyla tanesi 35 lira olan 4 defter aldı. Kaç lirası kaldı?",
+   "options": [
+    "60",
+    "40",
+    "140",
+    "165"
+   ],
+   "explanation": "Defterler 4 · 35 = 140 lira tutar. 200 − 140 = 60 lira kalır."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.2",
+   "type": "tf",
+   "prompt": "1.250 fidanın 480’i dikilirse geriye 770 fidan kalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "1.250 − 480 = 770."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "7/4 kesrinin tam sayılı kesir olarak yazılışı hangisidir?",
+   "options": [
+    "1 3/4",
+    "1 1/4",
+    "3 1/4",
+    "4 1/7"
+   ],
+   "explanation": "7’nin içinde 4 bir kez vardır ve 3 artar: 1 tam 3/4."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "3/10 kesrinin ondalık gösterimi hangisidir?",
+   "options": [
+    "0,3",
+    "0,03",
+    "3,10",
+    "0,13"
+   ],
+   "explanation": "Onda üç, virgülden sonra onda birler basamağına 3 yazılarak gösterilir."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "1/4 kesri yüzde kaça eşittir?",
+   "options": [
+    "%25",
+    "%14",
+    "%40",
+    "%20"
+   ],
+   "explanation": "1/4 = 25/100 olduğu için %25’tir."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "type": "tf",
+   "prompt": "0,07 ile 7/10 aynı sayıyı gösterir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "0,07 = 7/100’dür. 7/10 ise 0,7 olarak yazılır."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.4",
+   "prompt": "Aşağıdakilerden hangisi yarımdan büyüktür?",
+   "options": [
+    "%60",
+    "0,45",
+    "2/5",
+    "1/2"
+   ],
+   "explanation": "Yarım %50’dir. 0,45 = %45 ve 2/5 = %40 olduğu için yalnız %60 yarımdan büyüktür."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.4",
+   "prompt": "3/8, 5/8 ve 1/8 kesirlerinin küçükten büyüğe sıralanışı hangisidir?",
+   "options": [
+    "1/8 < 3/8 < 5/8",
+    "5/8 < 3/8 < 1/8",
+    "3/8 < 1/8 < 5/8",
+    "1/8 < 5/8 < 3/8"
+   ],
+   "explanation": "Paydalar eşitse payı büyük olan kesir daha büyüktür."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.4",
+   "prompt": "Aşağıdaki kesirlerden hangisi en büyüktür?",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/5",
+    "1/10"
+   ],
+   "explanation": "Paylar eşitse paydası küçük olan daha büyüktür. Bir pastayı 2 kişi paylaşırsa dilimler en büyük olur."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.4",
+   "type": "tf",
+   "prompt": "0,8 sayısı 0,75’ten büyüktür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "0,8 = 0,80 = %80’dir. 0,75 ise %75’tir."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.1",
+   "prompt": "25 · 17 · 4 işlemini en kolay yapmak için önce hangi iki sayı çarpılır?",
+   "options": [
+    "25 ile 4",
+    "25 ile 17",
+    "17 ile 4",
+    "17 ile 17"
+   ],
+   "explanation": "25 · 4 = 100, sonra 100 · 17 = 1.700 bulunur. Çarpanların yeri değişince sonuç değişmez."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.1",
+   "prompt": "8 · (10 + 3) işlemi hangisine eşittir?",
+   "options": [
+    "8 · 10 + 8 · 3",
+    "8 · 10 + 3",
+    "8 + 10 · 3",
+    "80 · 3"
+   ],
+   "explanation": "Çarpma, toplama üzerine dağılır: 80 + 24 = 104."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.1",
+   "prompt": "36 + 14 = 40 + ? eşitliğinde soru işareti yerine hangi sayı gelir?",
+   "options": [
+    "10",
+    "14",
+    "4",
+    "50"
+   ],
+   "explanation": "Sol taraf 50’dir. Sağ tarafın da 50 olması için 40’a 10 eklenir."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.1",
+   "type": "tf",
+   "prompt": "Bir eşitliğin yalnız bir tarafına 5 eklenirse eşitlik bozulmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Eşitliğin korunması için iki tarafa da aynı sayı eklenmelidir."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.2",
+   "prompt": "6 + 4 · 5 işleminin sonucu kaçtır?",
+   "options": [
+    "26",
+    "50",
+    "34",
+    "29"
+   ],
+   "explanation": "Önce çarpma yapılır: 4 · 5 = 20. Sonra 6 + 20 = 26 bulunur."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.2",
+   "prompt": "(12 − 4) : 2 işleminin sonucu kaçtır?",
+   "options": [
+    "4",
+    "10",
+    "6",
+    "8"
+   ],
+   "explanation": "Önce parantezin içi yapılır: 12 − 4 = 8. Sonra 8 : 2 = 4 olur."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.2",
+   "prompt": "30 − 12 : 3 + 1 işleminde ilk olarak hangi işlem yapılır?",
+   "options": [
+    "12 : 3",
+    "30 − 12",
+    "3 + 1",
+    "30 + 1"
+   ],
+   "explanation": "Parantez yoksa bölme, toplama ve çıkarmadan önce yapılır."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.2",
+   "type": "tf",
+   "prompt": "20 − 5 · 2 işleminin sonucu 30’dur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Önce 5 · 2 = 10 yapılır, sonra 20 − 10 = 10 bulunur."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.3",
+   "prompt": "4, 9, 14, 19, … örüntüsünde sıradaki sayı kaçtır?",
+   "options": [
+    "24",
+    "23",
+    "25",
+    "29"
+   ],
+   "explanation": "Her adımda 5 eklenir: 19 + 5 = 24."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.3",
+   "prompt": "1. adımda 3, 2. adımda 6, 3. adımda 9 kibrit kullanılıyor. 10. adımda kaç kibrit kullanılır?",
+   "options": [
+    "30",
+    "13",
+    "27",
+    "33"
+   ],
+   "explanation": "Kibrit sayısı, adım sayısının 3 katıdır: 10 · 3 = 30."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.3",
+   "prompt": "5, 8, 11, 14, … örüntüsünün kuralı hangisidir?",
+   "options": [
+    "Her adımda 3 ekle",
+    "Her adımda 5 ekle",
+    "Her adımda 2 ile çarp",
+    "Her adımda 3 ile çarp"
+   ],
+   "explanation": "Ardışık terimlerin farkı hep 3’tür: 8 − 5 = 3, 11 − 8 = 3."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.3",
+   "type": "tf",
+   "prompt": "50, 46, 42, 38, … örüntüsünde sayılar 4’er azalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "50 − 46 = 4 ve 46 − 42 = 4’tür. Sıradaki sayı 34 olur."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.4",
+   "prompt": "“Sayıyı 2 ile çarp, sonra 3 ekle.” yönergesine 7 girilirse sonuç kaç olur?",
+   "options": [
+    "17",
+    "20",
+    "14",
+    "12"
+   ],
+   "explanation": "7 · 2 = 14, 14 + 3 = 17."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.4",
+   "prompt": "“Sayıya 4 ekle, sonra 5 ile çarp.” yönergesini 6 için veren işlem hangisidir?",
+   "options": [
+    "(6 + 4) · 5",
+    "6 + 4 · 5",
+    "6 · 5 + 4",
+    "6 + 4 + 5"
+   ],
+   "explanation": "Ekleme önce yapılacağı için paranteze alınır. Sonuç 50’dir."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.4",
+   "prompt": "Bir makine 3’ü 9, 5’i 15, 8’i 24 yapıyor. Makine ne yapıyor?",
+   "options": [
+    "3 ile çarpıyor",
+    "6 ile topluyor",
+    "2 ile çarpıyor",
+    "10 ile topluyor"
+   ],
+   "explanation": "3 · 3 = 9, 5 · 3 = 15 ve 8 · 3 = 24."
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.4",
+   "type": "tf",
+   "prompt": "Bir algoritmada adımların sırası değişirse sonuç hiçbir zaman değişmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sıra önemlidir. 5’e önce 1 ekleyip 2 ile çarpmak 12, önce çarpıp sonra eklemek 11 verir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.1",
+   "prompt": "Çember çizmek için kullanılan araç hangisidir?",
+   "options": [
+    "Pergel",
+    "Cetvel",
+    "Açıölçer",
+    "Terazi"
+   ],
+   "explanation": "Pergelin sivri ucu merkeze konur, öteki ucu aynı uzaklıkta döndürülür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.1",
+   "prompt": "Bir doğruya 90 derecelik dikme çizmek için en uygun araç hangisidir?",
+   "options": [
+    "Gönye",
+    "Pusula",
+    "Metre",
+    "Kronometre"
+   ],
+   "explanation": "Gönyenin bir köşesi dik açıdır, dikme çizmeyi kolaylaştırır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.1",
+   "prompt": "Başlangıç noktası olan ve yalnız bir yöne sonsuza kadar uzayan şekil hangisidir?",
+   "options": [
+    "Işın",
+    "Doğru",
+    "Doğru parçası",
+    "Çember"
+   ],
+   "explanation": "Doğru iki yöne uzar, doğru parçasının iki ucu da bellidir. Işın tek yöne uzar."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.1",
+   "type": "tf",
+   "prompt": "Doğru parçasının uzunluğu cetvelle ölçülebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Doğru parçasının iki ucu belli olduğu için uzunluğu ölçülebilir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.2",
+   "prompt": "İki noktadan geçen kaç farklı doğru çizilebilir?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Sonsuz"
+   ],
+   "explanation": "İki farklı noktadan yalnız bir doğru geçer."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.2",
+   "prompt": "Bir çemberin merkezinden çember üzerindeki bir noktaya çizilen doğru parçasına ne denir?",
+   "options": [
+    "Yarıçap",
+    "Çap",
+    "Köşe",
+    "Kenar"
+   ],
+   "explanation": "Çap, merkezden geçip çemberin iki noktasını birleştirir ve yarıçapın 2 katıdır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.2",
+   "prompt": "Bir çemberin yarıçapı 6 cm ise çapı kaç santimetredir?",
+   "options": [
+    "12",
+    "3",
+    "6",
+    "18"
+   ],
+   "explanation": "Çap, yarıçapın 2 katıdır: 6 · 2 = 12 cm."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.2",
+   "type": "tf",
+   "prompt": "Bir noktadan yalnız bir doğru geçer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bir noktadan sonsuz sayıda doğru geçer."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.3",
+   "prompt": "Bir açının ölçüsünü bulmak için hangi araç kullanılır?",
+   "options": [
+    "Açıölçer",
+    "Pergel",
+    "Cetvel",
+    "Terazi"
+   ],
+   "explanation": "Açıölçerin merkezi açının köşesine, sıfır çizgisi ise bir kola yerleştirilir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.3",
+   "prompt": "Ölçüsü 125 derece olan açı hangi türdendir?",
+   "options": [
+    "Geniş açı",
+    "Dar açı",
+    "Dik açı",
+    "Doğru açı"
+   ],
+   "explanation": "Geniş açı 90 dereceden büyük, 180 dereceden küçüktür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.3",
+   "prompt": "Aşağıdakilerden hangisi dar açının ölçüsüdür?",
+   "options": [
+    "48°",
+    "90°",
+    "105°",
+    "180°"
+   ],
+   "explanation": "Dar açı 90 dereceden küçüktür."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.3",
+   "type": "tf",
+   "prompt": "Doğru açının ölçüsü 180 derecedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Doğru açının kolları zıt yönlere uzanır ve bir doğru oluşturur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.4",
+   "prompt": "Kesişen iki doğrunun oluşturduğu açılardan biri 70 derece ise bunun ters açısı kaç derecedir?",
+   "options": [
+    "70",
+    "20",
+    "110",
+    "140"
+   ],
+   "explanation": "Ters açıların ölçüleri birbirine eşittir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.4",
+   "prompt": "35 derecelik bir açıyı 90 dereceye tamamlayan açı kaç derecedir?",
+   "options": [
+    "55",
+    "65",
+    "145",
+    "45"
+   ],
+   "explanation": "Tümler iki açının toplamı 90 derecedir: 90 − 35 = 55."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.4",
+   "prompt": "Bir doğru üzerindeki iki komşu açıdan biri 120 derece ise öteki kaç derecedir?",
+   "options": [
+    "60",
+    "30",
+    "120",
+    "240"
+   ],
+   "explanation": "Bu iki açı 180 dereceye tamamlanır: 180 − 120 = 60."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.4",
+   "type": "tf",
+   "prompt": "Paralel iki doğru uzatılırsa bir noktada kesişir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Paralel doğrular ne kadar uzatılırsa uzatılsın kesişmez."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.5",
+   "prompt": "Bir çokgen oluşturmak için en az kaç doğru gerekir?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "explanation": "En az kenarlı çokgen üçgendir ve üç kenarı vardır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.5",
+   "prompt": "Altı kenarlı çokgenin adı nedir?",
+   "options": [
+    "Altıgen",
+    "Beşgen",
+    "Sekizgen",
+    "Dörtgen"
+   ],
+   "explanation": "Çokgenler kenar sayılarına göre adlandırılır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.5",
+   "prompt": "Aşağıdakilerden hangisi çokgen değildir?",
+   "options": [
+    "Çember",
+    "Kare",
+    "Üçgen",
+    "Beşgen"
+   ],
+   "explanation": "Çokgenin kenarları doğru parçasıdır. Çember ise eğri bir çizgidir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.5",
+   "type": "tf",
+   "prompt": "Bir beşgenin 5 köşesi vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çokgenlerde kenar sayısı ile köşe sayısı eşittir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.6",
+   "prompt": "Karenin köşegenleri için hangisi doğrudur?",
+   "options": [
+    "Uzunlukları eşittir.",
+    "Hiç kesişmezler.",
+    "Birbirine paraleldir.",
+    "Kenarlarla aynı uzunluktadır."
+   ],
+   "explanation": "Karenin iki köşegeni eşit uzunluktadır ve birbirini dik keser."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.6",
+   "prompt": "Bütün kenarları eşit ve bütün açıları dik olan dörtgen hangisidir?",
+   "options": [
+    "Kare",
+    "Dikdörtgen",
+    "Yamuk",
+    "Eşkenar dörtgen"
+   ],
+   "explanation": "Eşkenar dörtgenin kenarları eşittir ama açıları dik olmak zorunda değildir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.6",
+   "prompt": "Bir dikdörtgenin dört açısının toplamı kaç derecedir?",
+   "options": [
+    "360",
+    "180",
+    "90",
+    "270"
+   ],
+   "explanation": "Dört açının her biri 90 derecedir: 4 · 90 = 360."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.6",
+   "type": "tf",
+   "prompt": "Üçgenin iki tane köşegeni vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Köşegen, komşu olmayan iki köşeyi birleştirir. Üçgende bütün köşeler komşu olduğu için köşegen yoktur."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.7",
+   "prompt": "Yarıçapları eşit iki çember, birbirinin merkezinden geçiyor. Merkezler ile bir kesişim noktası birleştirilirse nasıl bir üçgen oluşur?",
+   "options": [
+    "Eşkenar",
+    "Çeşitkenar",
+    "Dik açılı",
+    "Geniş açılı"
+   ],
+   "explanation": "Üç kenarın her biri yarıçap uzunluğundadır, bu yüzden hepsi eşittir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.7",
+   "prompt": "Kenar uzunlukları 5 cm, 5 cm ve 8 cm olan üçgen hangi türdendir?",
+   "options": [
+    "İkizkenar",
+    "Eşkenar",
+    "Çeşitkenar",
+    "Dik açılı"
+   ],
+   "explanation": "Yalnız iki kenarı eşit olan üçgene ikizkenar üçgen denir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.7",
+   "prompt": "Yarıçapları 3 cm ve 4 cm olan, merkezleri arası 6 cm olan iki çember kesişiyor. Merkezler ile bir kesişim noktasının oluşturduğu üçgen nasıldır?",
+   "options": [
+    "Çeşitkenar",
+    "Eşkenar",
+    "İkizkenar",
+    "Dik açılı"
+   ],
+   "explanation": "Kenarlar 3 cm, 4 cm ve 6 cm’dir. Üçü de farklı olduğu için çeşitkenardır."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.7",
+   "type": "tf",
+   "prompt": "Eşkenar üçgenin bütün açıları 60 derecedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Üç açı birbirine eşittir ve toplamları 180 derecedir: 180 : 3 = 60."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.1",
+   "prompt": "Çevresi 20 cm olan bir dikdörtgenin kısa kenarı 4 cm ise uzun kenarı kaç santimetredir?",
+   "options": [
+    "6",
+    "16",
+    "5",
+    "12"
+   ],
+   "explanation": "Bir kısa ve bir uzun kenarın toplamı 20 : 2 = 10’dur. 10 − 4 = 6 cm."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.1",
+   "prompt": "Çevresi 14 cm olan bir dikdörtgenin kenarları hangisi olabilir?",
+   "options": [
+    "3 cm ve 4 cm",
+    "7 cm ve 7 cm",
+    "2 cm ve 7 cm",
+    "4 cm ve 10 cm"
+   ],
+   "explanation": "İki kenarın toplamı 14 : 2 = 7 olmalıdır: 3 + 4 = 7."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.1",
+   "prompt": "Çevresi 36 cm olan karenin bir kenarı kaç santimetredir?",
+   "options": [
+    "9",
+    "6",
+    "12",
+    "18"
+   ],
+   "explanation": "Karenin dört kenarı eşittir: 36 : 4 = 9."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.1",
+   "type": "tf",
+   "prompt": "Çevreleri eşit olan iki dikdörtgenin kenarları da aynı olmak zorundadır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "2 cm–8 cm ve 4 cm–6 cm dikdörtgenlerinin ikisinin de çevresi 20 cm’dir."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.2",
+   "prompt": "Bir sırasında 7 birim kare olan 5 sıralı dikdörtgenin alanı kaç birimkaredir?",
+   "options": [
+    "35",
+    "12",
+    "24",
+    "30"
+   ],
+   "explanation": "Birim kare sayısı 5 · 7 = 35’tir."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.2",
+   "prompt": "Kenarları 9 m ve 6 m olan bahçenin alanı kaç metrekaredir?",
+   "options": [
+    "54",
+    "15",
+    "30",
+    "63"
+   ],
+   "explanation": "Alan iki kenarın çarpımıdır: 9 · 6 = 54 m²."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.2",
+   "prompt": "Bir kenarı 8 cm olan karenin alanı kaç santimetrekaredir?",
+   "options": [
+    "64",
+    "16",
+    "32",
+    "48"
+   ],
+   "explanation": "Karenin alanı bir kenarın kendisiyle çarpımıdır: 8 · 8 = 64."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.2",
+   "type": "tf",
+   "prompt": "Kenarları 6 cm ve 4 cm olan dikdörtgenin alanı 20 cm²’dir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Alan iki kenarın çarpımıdır: 6 · 4 = 24 cm². 20 cm ise bu dikdörtgenin çevresidir."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.3",
+   "prompt": "Alanı 24 cm², bir kenarı 3 cm olan dikdörtgenin çevresi kaç santimetredir?",
+   "options": [
+    "22",
+    "11",
+    "27",
+    "24"
+   ],
+   "explanation": "Öteki kenar 24 : 3 = 8 cm’dir. Çevre 2 · (3 + 8) = 22 cm olur."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.3",
+   "prompt": "Çevresi 16 cm olan dikdörtgenlerden hangisinin alanı en büyüktür?",
+   "options": [
+    "4 cm ve 4 cm",
+    "1 cm ve 7 cm",
+    "2 cm ve 6 cm",
+    "3 cm ve 5 cm"
+   ],
+   "explanation": "4 · 4 = 16, 3 · 5 = 15, 2 · 6 = 12 ve 1 · 7 = 7. Kenarlar birbirine yaklaştıkça alan büyür."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.3",
+   "prompt": "Çevresi 24 cm olan karenin alanı kaç santimetrekaredir?",
+   "options": [
+    "36",
+    "24",
+    "48",
+    "144"
+   ],
+   "explanation": "Bir kenar 24 : 4 = 6 cm’dir. Alan 6 · 6 = 36 cm² olur."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.3",
+   "type": "tf",
+   "prompt": "Alanları eşit iki dikdörtgenin çevreleri farklı olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "2 cm–6 cm ve 3 cm–4 cm dikdörtgenlerinin alanı 12 cm²’dir, çevreleri ise 16 cm ve 14 cm’dir."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.4",
+   "prompt": "12 m uzunluğunda ve 8 m genişliğinde bir bahçenin çevresine bir sıra tel çekilecek. Kaç metre tel gerekir?",
+   "options": [
+    "40",
+    "20",
+    "96",
+    "80"
+   ],
+   "explanation": "Çevre 2 · (12 + 8) = 40 m’dir."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.4",
+   "prompt": "5 m ve 4 m boyutlarındaki odanın zemini, metrekaresi 200 lira olan halıyla kaplanıyor. Kaç lira ödenir?",
+   "options": [
+    "4.000",
+    "1.800",
+    "3.600",
+    "2.000"
+   ],
+   "explanation": "Alan 5 · 4 = 20 m²’dir. 20 · 200 = 4.000 lira."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.4",
+   "prompt": "10 cm ve 6 cm boyutlarındaki kartondan bir kenarı 2 cm olan bir kare kesiliyor. Kalan alan kaç santimetrekaredir?",
+   "options": [
+    "56",
+    "58",
+    "52",
+    "60"
+   ],
+   "explanation": "Kartonun alanı 60 cm², karenin alanı 4 cm²’dir. 60 − 4 = 56."
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.4",
+   "type": "tf",
+   "prompt": "Bir tarlaya çit çekmek için tarlanın alanını bilmek gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çit, tarlanın kenarlarına çekilir. Bu yüzden çevre uzunluğu bilinmelidir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.1",
+   "prompt": "Aşağıdaki sorulardan hangisiyle kategorik veri toplanır?",
+   "options": [
+    "En sevdiğin meyve hangisi?",
+    "Boyun kaç santimetre?",
+    "Kaç kardeşin var?",
+    "Kaç saat uyuyorsun?"
+   ],
+   "explanation": "Kategorik veri sayı değil, elma ya da muz gibi gruplardır."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.1",
+   "prompt": "Sınıfta 8 kişi futbolu, 12 kişi voleybolu, 5 kişi basketbolu seviyor. Hangi spor kulübü açılırsa en çok kişi sevinir?",
+   "options": [
+    "Voleybol",
+    "Futbol",
+    "Basketbol",
+    "Yüzme"
+   ],
+   "explanation": "En çok seçilen spor, 12 kişiyle voleyboldur."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.1",
+   "prompt": "Kategorik veriyi göstermek için en uygun grafik hangisidir?",
+   "options": [
+    "Sütun grafiği",
+    "Sayı doğrusu",
+    "Koordinat ekseni",
+    "Zaman çizelgesi"
+   ],
+   "explanation": "Her kategori için bir sütun çizilir. Sütunun yüksekliği kişi sayısını gösterir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.1",
+   "type": "tf",
+   "prompt": "Göz rengi kategorik bir veridir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Göz rengi mavi, yeşil, kahverengi gibi gruplarla belirtilir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.2",
+   "prompt": "Bir öğrenci yalnız basketbol takımına “En sevdiğin spor nedir?” diye sorup sonucu bütün okula genelliyor. Hata nedir?",
+   "options": [
+    "Seçilen grup okulu temsil etmez.",
+    "Soru sayısal veri istemiştir.",
+    "Sütun grafiği hiç çizilmemiştir.",
+    "Spor hakkında anket yapılamaz."
+   ],
+   "explanation": "Basketbol takımı büyük olasılıkla basketbolu seçer. Her sınıftan öğrenciye sorulmalıdır."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.2",
+   "prompt": "Bir sütun grafiğinde sütunlar 98 ve 100 değerini gösteriyor, eksen 95’ten başlıyor. Bu durum neye yol açabilir?",
+   "options": [
+    "Farkı büyük gösterir.",
+    "Farkı tam olarak yok eder.",
+    "Sayıların değerini değiştirir.",
+    "Sütunları eşit uzunlukta yapar."
+   ],
+   "explanation": "Eksen sıfırdan başlamadığı için küçük fark gözümüze çok büyük görünür."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.2",
+   "prompt": "20 kişinin 11’i çayı, 9’u meyve suyunu seçmiştir. Hangi yorum doğrudur?",
+   "options": [
+    "Çayı seçenler yarıdan fazladır.",
+    "Herkes çayı meyve suyuna yeğler.",
+    "Meyve suyunu seçen kişi yoktur.",
+    "İki içeceği seçenler eşit sayıdadır."
+   ],
+   "explanation": "20 kişinin yarısı 10’dur ve 11, 10’dan büyüktür."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.2",
+   "type": "tf",
+   "prompt": "“En iyi renk olan maviyi seviyor musun?” sorusu yansız bir anket sorusudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Soru, maviyi överek kişiyi yönlendirir. Yansız soru “En sevdiğin renk hangisi?” olur."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.1",
+   "prompt": "Kesin gerçekleşecek bir olayın olasılığı kaçtır?",
+   "options": [
+    "1",
+    "0",
+    "10",
+    "100"
+   ],
+   "explanation": "Olasılık 0 ile 1 arasındadır. Kesin olayın olasılığı 1, imkânsız olayınki 0’dır."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.1",
+   "prompt": "Bir zar atılınca 8 gelmesi nasıl bir olaydır?",
+   "options": [
+    "İmkânsız",
+    "Kesin",
+    "Çok olası",
+    "Eşit olasılıklı"
+   ],
+   "explanation": "Zarın yüzlerinde 1’den 6’ya kadar sayılar vardır, 8 yoktur."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.1",
+   "prompt": "Hangisi bir olayın olasılığı olamaz?",
+   "options": [
+    "1,5",
+    "0",
+    "0,5",
+    "1"
+   ],
+   "explanation": "Olasılık en çok 1 olabilir."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.1",
+   "type": "tf",
+   "prompt": "Yazı tura atışında yazı gelme olasılığı 1/2’dir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yazı ve tura olmak üzere eşit şansı olan iki durum vardır."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.2",
+   "prompt": "Bir torbada 9 kırmızı, 1 mavi top var. Bakmadan bir top çekiliyor. Hangi olay çok olasılıklıdır?",
+   "options": [
+    "Kırmızı çekmek",
+    "Mavi çekmek",
+    "Yeşil çekmek",
+    "Sarı çekmek"
+   ],
+   "explanation": "Topların çoğu kırmızıdır, bu yüzden kırmızı gelmesi beklenir."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.2",
+   "prompt": "Olasılığı 0,1 olan bir olay için ne söylenir?",
+   "options": [
+    "Az olasılıklıdır.",
+    "Kesin gerçekleşir.",
+    "İmkânsız bir olaydır.",
+    "Çok olasılıklı bir olaydır."
+   ],
+   "explanation": "0,1 sayısı 0’a yakındır ama 0 değildir. Olay gerçekleşebilir ama beklenmez."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.2",
+   "prompt": "Hangi torbadan bakmadan kırmızı top çekmek daha olasıdır?",
+   "options": [
+    "6 kırmızı, 4 mavi",
+    "5 kırmızı, 5 mavi",
+    "3 kırmızı, 7 mavi",
+    "1 kırmızı, 9 mavi"
+   ],
+   "explanation": "Torbaların hepsinde 10 top vardır. En çok kırmızı olan torbada olasılık en büyüktür."
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.2",
+   "type": "tf",
+   "prompt": "Az olasılıklı bir olay hiçbir zaman gerçekleşmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Az olasılıklı olay nadiren de olsa gerçekleşebilir. Hiç gerçekleşmeyecek olay imkânsızdır."
+  }
+ ]
+}

@@ -1,0 +1,947 @@
+{
+ "grade": "5",
+ "subject": "Sosyal Bilgiler",
+ "themes": [
+  "Birlikte Yaşamak",
+  "Evimiz Dünya",
+  "Ortak Mirasımız",
+  "Yaşayan Demokrasimiz",
+  "Hayatımızdaki Ekonomi",
+  "Teknoloji ve Sosyal Bilimler"
+ ],
+ "outcomes": {
+  "SB.5.1.1": "Dâhil olduğu gruplar ve bu gruplardaki rolleri arasındaki ilişkileri çözümleyebilme",
+  "SB.5.1.2": "Kültürel özelliklere saygı duymanın birlikte yaşamaya etkisini yorumlayabilme",
+  "SB.5.1.3": "Toplumsal birliği sürdürmeye yönelik yardımlaşma ve dayanışma faaliyetlerine katkı sağlayabilme",
+  "SB.5.2.1": "Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
+  "SB.5.2.2": "Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
+  "SB.5.2.3": "Yaşadığı ilde meydana gelebilecek afetlerin etkilerini azaltmaya yönelik farkındalık etkinliği fikrini eyleme dönüştürebilme",
+  "SB.5.2.4": "Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
+  "SB.5.3.1": "Yaşadığı ildeki ortak miras ögelerine ilişkin oluşturduğu ürünü paylaşabilme",
+  "SB.5.3.2": "Anadolu’da ilk yerleşimleri kuran toplumların sosyal hayatlarına yönelik bakış açısı geliştirebilme",
+  "SB.5.3.3": "Mezopotamya ve Anadolu medeniyetlerinin ortak mirasa katkılarını karşılaştırabilme",
+  "SB.5.4.1": "Demokrasi ve cumhuriyet kavramları arasındaki ilişkiyi çözümleyebilme",
+  "SB.5.4.2": "Toplum düzenine etkisi bakımından etkin vatandaş olmanın önemine yönelik çıkarımda bulunabilme",
+  "SB.5.4.3": "Temel insan hak ve sorumluluklarının önemini sorgulayabilme",
+  "SB.5.4.4": "Bir ihtiyaç hâlinde veya sorun karşısında başvuru yapılabilecek kurumlar hakkında bilgi toplayabilme",
+  "SB.5.5.1": "Kaynakları verimli kullanmanın doğa ve insanlar üzerindeki etkisini yorumlayabilme",
+  "SB.5.5.2": "İhtiyaç ve isteklerini karşılamak için gerekli bütçe kaynaklarını yönetebilme",
+  "SB.5.5.3": "Yaşadığı ildeki ekonomik faaliyetleri özetleyebilme",
+  "SB.5.6.1": "Teknolojik gelişmelerin toplum hayatına etkilerini tartışabilme",
+  "SB.5.6.2": "Teknolojik ürünlerin bilinçli kullanımının önemine ilişkin oluşturduğu ürünü paylaşabilme"
+ },
+ "questions": [
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.1",
+   "prompt": "Bir kişi evde abla, okulda öğrenci, takımda kaptandır. Bu durum neyi gösterir?",
+   "options": [
+    "Bir kişinin birden çok rolü olabilir.",
+    "Herkesin yaşamı boyunca tek rolü vardır.",
+    "Roller yalnız aile içinde bulunur.",
+    "Okuldaki rol ailedeki rolü yok eder."
+   ],
+   "explanation": "Dâhil olduğumuz her grupta farklı bir rolümüz ve sorumluluğumuz vardır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.1",
+   "prompt": "Aşağıdakilerden hangisi öğrenci rolünün sorumluluğudur?",
+   "options": [
+    "Derslere hazırlıklı gelmek",
+    "Okulun faturalarını ödemek",
+    "Öğretmenlere maaş vermek",
+    "Servis aracını kullanmak"
+   ],
+   "explanation": "Her rol kendine özgü haklar ve sorumluluklar getirir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.1",
+   "prompt": "Hangisi doğuştan içinde yer aldığımız bir gruptur?",
+   "options": [
+    "Aile",
+    "Okul takımı",
+    "Satranç kulübü",
+    "Müzik korosu"
+   ],
+   "explanation": "Aileye doğuştan katılırız. Kulüp ve takımlara ise sonradan kendi isteğimizle gireriz."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.1",
+   "type": "tf",
+   "prompt": "Dâhil olduğumuz gruplar değiştikçe rollerimiz de değişebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yeni bir takıma ya da kulübe giren kişi yeni bir rol kazanır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.2",
+   "prompt": "Sınıfına başka bir şehirden gelen arkadaşının şivesi farklı. Hangi davranış uygundur?",
+   "options": [
+    "Farklılığına saygı duymak",
+    "Konuşmasıyla alay etmek",
+    "Onu oyunlara almamak",
+    "Konuşmasını yasaklamak"
+   ],
+   "explanation": "Kültürel farklılıklara saygı, birlikte yaşamayı kolaylaştırır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.2",
+   "prompt": "Aşağıdakilerden hangisi kültürel bir özelliktir?",
+   "options": [
+    "Yöresel yemekler",
+    "Yağan yağmur",
+    "Dağların yüksekliği",
+    "Göllerin derinliği"
+   ],
+   "explanation": "Kültür; yemek, giyim, müzik ve gelenek gibi insanların ortaya koyduğu değerlerdir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.2",
+   "prompt": "Farklı kültürlere saygı duyulan bir toplumda hangisi beklenir?",
+   "options": [
+    "Huzur ve hoşgörü",
+    "Sürekli kavga",
+    "Güvensizlik ve korku",
+    "Ayrımcılık ve dışlama"
+   ],
+   "explanation": "Saygı, insanların birbirine güvenmesini sağlar."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.2",
+   "type": "tf",
+   "prompt": "Birlikte yaşamak için herkesin aynı yemekleri sevmesi ve aynı giyinmesi gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Farklılıklar bir zenginliktir. Birlikte yaşamak için aynı olmak değil, saygı duymak gerekir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.3",
+   "prompt": "Deprem bölgesine yardım göndermek hangi değere örnektir?",
+   "options": [
+    "Dayanışma",
+    "Rekabet",
+    "Tasarruf",
+    "Bağımsızlık"
+   ],
+   "explanation": "Zor zamanda birbirine destek olmak toplumsal birliği güçlendirir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.3",
+   "prompt": "Aşağıdakilerden hangisi bir sivil toplum kuruluşudur?",
+   "options": [
+    "Türk Kızılay",
+    "Belediye",
+    "Valilik",
+    "Nüfus müdürlüğü"
+   ],
+   "explanation": "Sivil toplum kuruluşlarında insanlar gönüllü olarak bir araya gelir. Ötekiler resmî kurumdur."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.3",
+   "prompt": "Köyde herkesin birlikte bir işi bitirmesi geleneğine ne denir?",
+   "options": [
+    "İmece",
+    "Panayır",
+    "Bayramlaşma",
+    "Nöbet"
+   ],
+   "explanation": "İmecede köylüler sırayla birbirinin işine yardım eder."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.5.1.3",
+   "type": "tf",
+   "prompt": "Yardım kampanyasında görev paylaşmak işin daha düzenli yürümesini sağlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Herkes sorumluluğunu bilirse iş daha hızlı ve düzenli biter."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.1",
+   "prompt": "“İlimiz Ankara’nın doğusunda, Kızılırmak’a yakındır.” cümlesi neyi anlatır?",
+   "options": [
+    "Göreceli konumu",
+    "Nüfus miktarını",
+    "Ekonomik geliri",
+    "Yönetim biçimini"
+   ],
+   "explanation": "Göreceli konum, bir yerin çevresindeki yerlere göre bulunduğu konumdur."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.1",
+   "prompt": "Aşağıdaki illerden hangisinin Karadeniz’e kıyısı vardır?",
+   "options": [
+    "Samsun",
+    "Konya",
+    "Antalya",
+    "Şanlıurfa"
+   ],
+   "explanation": "Samsun, Karadeniz Bölgesi’nin kıyı illerindendir. Antalya’nın kıyısı ise Akdeniz’edir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.1",
+   "prompt": "Yüzümüzü kuzeye döndüğümüzde sağımızda hangi yön kalır?",
+   "options": [
+    "Doğu",
+    "Batı",
+    "Güney",
+    "Kuzeybatı"
+   ],
+   "explanation": "Sağımız doğu, solumuz batı, arkamız güney olur."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.1",
+   "type": "tf",
+   "prompt": "İzmir’in Akdeniz’e göre konumunu söylemek için nüfusunu bilmek gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Göreceli konum yönle, uzaklıkla ve çevredeki yerlerle anlatılır, nüfusla değil."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.2",
+   "prompt": "Aşağıdakilerden hangisi doğal çevre ögesidir?",
+   "options": [
+    "Göl",
+    "Köprü",
+    "Fabrika",
+    "Park"
+   ],
+   "explanation": "Doğal çevreyi insan yapmamıştır. Köprü, fabrika ve park beşerî çevre ögesidir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.2",
+   "prompt": "Tarım alanlarına çok sayıda bina yapılmasının sonucu hangisidir?",
+   "options": [
+    "Ekilen alan azalır.",
+    "Tarım ürünleri çoğalır.",
+    "Toprak daha verimli olur.",
+    "Doğal bitki örtüsü artar."
+   ],
+   "explanation": "Binalarla kaplanan toprakta artık ürün yetiştirilemez."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.2",
+   "prompt": "Bir ile üniversite ve fabrika açılması en çok neyi artırır?",
+   "options": [
+    "Göç alarak nüfusu",
+    "Yıllık yağmur miktarını",
+    "Dağların yüksekliğini",
+    "Akarsuların uzunluğunu"
+   ],
+   "explanation": "Eğitim ve iş olanakları başka yerlerden insan çeker."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.2",
+   "type": "tf",
+   "prompt": "Baraj yapılması, çevredeki doğal ortamı değiştirebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Baraj gölü bazı alanları su altında bırakır, bitki ve hayvanların yaşamını etkiler."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.3",
+   "prompt": "Deprem sırasında bir binadaysak ne yapmalıyız?",
+   "options": [
+    "Çök, kapan, tutun",
+    "Asansöre bin",
+    "Balkona çık",
+    "Pencereden atla"
+   ],
+   "explanation": "Sağlam bir eşyanın yanında çökülür, baş korunur ve sarsıntı bitene kadar tutunulur."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.3",
+   "prompt": "Afetlerde ülkemizde çalışmaları yöneten kurumun kısa adı nedir?",
+   "options": [
+    "AFAD",
+    "TEMA",
+    "TÜİK",
+    "TRT"
+   ],
+   "explanation": "AFAD, Afet ve Acil Durum Yönetimi Başkanlığıdır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.3",
+   "prompt": "Hangisi sel riskini azaltır?",
+   "options": [
+    "Dere yatağına ev yapmamak",
+    "Ormanları kesip yol açmak",
+    "Derelere çöp boşaltmak",
+    "Yağmur oluklarını kapatmak"
+   ],
+   "explanation": "Dere yatağı suyun yoludur. Orman ve açık su yolları da seli azaltır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.3",
+   "type": "tf",
+   "prompt": "Afet çantası, deprem olduktan sonra hazırlanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Afet çantası önceden hazırlanır ve kolay ulaşılacak bir yerde tutulur."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.4",
+   "prompt": "Aşağıdaki ülkelerden hangisinin Türkiye ile kara sınırı vardır?",
+   "options": [
+    "Gürcistan",
+    "Romanya",
+    "Ukrayna",
+    "Mısır"
+   ],
+   "explanation": "Kara komşularımız Yunanistan, Bulgaristan, Gürcistan, Ermenistan, Azerbaycan (Nahçıvan), İran, Irak ve Suriye’dir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.4",
+   "prompt": "Türkiye’nin en uzun kara sınırı hangi ülkeyledir?",
+   "options": [
+    "Suriye",
+    "Yunanistan",
+    "Bulgaristan",
+    "Azerbaycan"
+   ],
+   "explanation": "Suriye sınırımız yaklaşık 911 kilometredir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.4",
+   "prompt": "Türkiye’nin batısındaki komşusu hangisidir?",
+   "options": [
+    "Yunanistan",
+    "İran",
+    "Irak",
+    "Gürcistan"
+   ],
+   "explanation": "Batıda Yunanistan ve Bulgaristan, doğuda İran, Ermenistan ve Azerbaycan vardır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.4",
+   "type": "tf",
+   "prompt": "Azerbaycan ile kara sınırımız Nahçıvan üzerindendir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu sınır, komşularımızla olan en kısa kara sınırımızdır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.1",
+   "prompt": "Aşağıdakilerden hangisi somut olmayan kültürel mirastır?",
+   "options": [
+    "Âşıklık geleneği",
+    "Tarihî bir köprü",
+    "Antik bir tiyatro",
+    "Taş bir kervansaray"
+   ],
+   "explanation": "Somut olmayan miras elle tutulmaz: gelenek, müzik, oyun ve el sanatı bilgisi gibi."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.1",
+   "prompt": "Dünyadaki önemli miras alanlarını listeleyen uluslararası kuruluş hangisidir?",
+   "options": [
+    "UNESCO",
+    "AFAD",
+    "NATO",
+    "FIFA"
+   ],
+   "explanation": "UNESCO, Birleşmiş Milletler’in eğitim, bilim ve kültür kuruluşudur."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.1",
+   "prompt": "Tarihî bir çeşmeyi korumak için hangisi yapılmalıdır?",
+   "options": [
+    "Yetkililere bakım önermek",
+    "Taşlarını hatıra olarak almak",
+    "Duvarına isim yazmak",
+    "Yıkıp yerine yenisini yapmak"
+   ],
+   "explanation": "Ortak miras, gelecek kuşaklara bırakacağımız bir emanettir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.1",
+   "type": "tf",
+   "prompt": "Ortak miras yalnız müzelerdeki eşyalardan oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yemekler, türküler, oyunlar, yapılar ve gelenekler de ortak mirastır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.2",
+   "prompt": "Konya’daki Çatalhöyük’te evlere nereden girilirdi?",
+   "options": [
+    "Çatıdan",
+    "Bodrumdan",
+    "Bahçe kapısından",
+    "Şehir surundan"
+   ],
+   "explanation": "Evler bitişikti ve aralarında sokak yoktu. İnsanlar çatıdan merdivenle inerdi."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.2",
+   "prompt": "İnsanların yerleşik hayata geçmesinde en önemli etken hangisidir?",
+   "options": [
+    "Tarım yapmaya başlamaları",
+    "Yazıyı kullanmaya başlamaları",
+    "Paranın bulunması",
+    "Demiri işlemeyi öğrenmeleri"
+   ],
+   "explanation": "Ekip biçen insanlar ürünlerini beklemek için bir yerde kalmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.2",
+   "prompt": "Şanlıurfa’da bulunan, dikili taşlarıyla ünlü çok eski yerleşim hangisidir?",
+   "options": [
+    "Göbeklitepe",
+    "Efes",
+    "Truva",
+    "Hattuşa"
+   ],
+   "explanation": "Göbeklitepe, avcı-toplayıcı toplumların yaptığı yaklaşık 12 bin yıllık bir merkezdir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.2",
+   "type": "tf",
+   "prompt": "Avcı-toplayıcı insanlar besin bulmak için sık sık yer değiştirirdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Üretim yapmadıkları için hayvanları ve bitkileri izleyerek yaşarlardı."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.3",
+   "prompt": "Parayı ilk kez basan Anadolu uygarlığı hangisidir?",
+   "options": [
+    "Lidyalılar",
+    "Hititler",
+    "Urartular",
+    "Frigler"
+   ],
+   "explanation": "Lidyalılar paranın kullanılmasıyla ticareti kolaylaştırmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.3",
+   "prompt": "Tarihte bilinen ilk yazılı barış antlaşmalarından Kadeş, Mısır ile hangi uygarlık arasında yapılmıştır?",
+   "options": [
+    "Hititler",
+    "Sümerler",
+    "Lidyalılar",
+    "İyonlar"
+   ],
+   "explanation": "Kadeş Antlaşması, Hititler ile Mısır arasında yapılmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.3",
+   "prompt": "Tarım araçlarını ve hayvanları korumak için sert kurallar koyan, kilim dokumacılığıyla da tanınan uygarlık hangisidir?",
+   "options": [
+    "Frigler",
+    "Asurlular",
+    "Babilliler",
+    "Sümerler"
+   ],
+   "explanation": "Frigler tarımla geçinirdi. Başkentleri Gordion’du."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.3",
+   "type": "tf",
+   "prompt": "Çivi yazısını Sümerler bulmuştur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sümerler Mezopotamya’da yaşamış, yazıyı kil tabletlere yazmıştır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.1",
+   "prompt": "Cumhuriyetin en önemli özelliği hangisidir?",
+   "options": [
+    "Yöneticileri halkın seçmesi",
+    "Yönetimin babadan oğula geçmesi",
+    "Kararları tek kişinin vermesi",
+    "Seçimlerin hiç yapılmaması"
+   ],
+   "explanation": "Cumhuriyette egemenlik millete aittir. Millet, yöneticilerini seçimle belirler."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.1",
+   "prompt": "Türkiye’de cumhuriyet hangi tarihte ilan edildi?",
+   "options": [
+    "29 Ekim 1923",
+    "23 Nisan 1920",
+    "19 Mayıs 1919",
+    "30 Ağustos 1922"
+   ],
+   "explanation": "29 Ekim, her yıl Cumhuriyet Bayramı olarak kutlanır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.1",
+   "prompt": "Sınıf başkanını oylamayla seçmek hangi kavrama örnektir?",
+   "options": [
+    "Demokrasi",
+    "Saltanat",
+    "Tasarruf",
+    "Göç"
+   ],
+   "explanation": "Demokraside kararlar katılım ve oylamayla alınır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.1",
+   "type": "tf",
+   "prompt": "Demokraside yalnız çoğunluğun söz hakkı vardır, azınlıkta kalanlar düşüncesini söyleyemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Demokrasi çoğulculuğa dayanır. Az sayıda kişinin düşüncesine de saygı gösterilir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.2",
+   "prompt": "Hangisi etkin bir vatandaşın davranışıdır?",
+   "options": [
+    "Seçimlerde oy kullanmak",
+    "Kırmızı ışıkta geçmek",
+    "Vergisini ödememek",
+    "Çevreyi kirletmek"
+   ],
+   "explanation": "Etkin vatandaş haklarını kullanır, sorumluluklarını yerine getirir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.2",
+   "prompt": "Mahalledeki bozuk kaldırımı belediyeye bildiren kişi ne yapmış olur?",
+   "options": [
+    "Topluma katkı sağlamış olur.",
+    "Başkasının hakkını çiğnemiş olur.",
+    "Görevi olmayan bir suç işlemiş olur.",
+    "Belediyenin çalışmasını engellemiş olur."
+   ],
+   "explanation": "Sorunları ilgili yere bildirmek etkin vatandaşlıktır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.2",
+   "prompt": "Herkes trafik kurallarına uyarsa toplumda ne olur?",
+   "options": [
+    "Düzen ve güven artar.",
+    "Trafik kazaları çoğalır.",
+    "İnsanların hakları azalır.",
+    "Kurallara gerek kalmaz."
+   ],
+   "explanation": "Kurallar, haklarımızı ve can güvenliğimizi korur."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.2",
+   "type": "tf",
+   "prompt": "Etkin vatandaş olmak için 18 yaşını doldurmak gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çocuklar da çevreyi koruyarak, kurallara uyarak ve gönüllü olarak etkin vatandaş olabilir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.3",
+   "prompt": "Hasta olan bir çocuğun doktora götürülmesi hangi hakla ilgilidir?",
+   "options": [
+    "Sağlık hakkı",
+    "Oyun hakkı",
+    "Seçme hakkı",
+    "Seyahat hakkı"
+   ],
+   "explanation": "Herkesin tedavi görme hakkı vardır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.3",
+   "prompt": "Çocukların okula gitmesi hangi hakkın sonucudur?",
+   "options": [
+    "Eğitim hakkı",
+    "Mülkiyet hakkı",
+    "Seçilme hakkı",
+    "Dilekçe hakkı"
+   ],
+   "explanation": "Türkiye’de zorunlu eğitim devlet okullarında parasızdır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.3",
+   "prompt": "Haklarımızı kullanırken neye dikkat etmeliyiz?",
+   "options": [
+    "Başkalarının haklarına",
+    "Yalnız kendi isteğimize",
+    "Kimin daha güçlü olduğuna",
+    "En yüksek sesi çıkarmaya"
+   ],
+   "explanation": "Bir kişinin özgürlüğü, başkasının hakkına zarar vermemelidir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.3",
+   "type": "tf",
+   "prompt": "Çocuk hakları, dünyadaki bütün çocuklar için geçerlidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Çocuk Hakları Sözleşmesi ayrım yapmadan her çocuğu korur."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.4",
+   "prompt": "Acil bir durumda aranacak numara hangisidir?",
+   "options": [
+    "112",
+    "118",
+    "444",
+    "182"
+   ],
+   "explanation": "112 Acil Çağrı Merkezi ambulans, itfaiye ve polise tek numaradan ulaşmayı sağlar."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.4",
+   "prompt": "Kimlik kartı çıkarmak için hangi kuruma gidilir?",
+   "options": [
+    "Nüfus müdürlüğü",
+    "Tapu müdürlüğü",
+    "İtfaiye",
+    "Halk kütüphanesi"
+   ],
+   "explanation": "Doğum, evlenme ve adres kayıtları da nüfus müdürlüklerinde tutulur."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.4",
+   "prompt": "Sokaktaki çöplerin toplanmaması hangi kuruma bildirilir?",
+   "options": [
+    "Belediyeye",
+    "Hastaneye",
+    "Postaneye",
+    "Adliyeye"
+   ],
+   "explanation": "Temizlik, park ve yol gibi yerel hizmetler belediyenin görevidir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.4",
+   "type": "tf",
+   "prompt": "Hava durumunu öğrenmek için 112 aranabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "112 yalnız acil durumlarda aranır. Gereksiz arama, yardım bekleyen birini geciktirir."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.1",
+   "prompt": "Diş fırçalarken musluğu kapatmak neye örnektir?",
+   "options": [
+    "Tasarrufa",
+    "İsrafa",
+    "Üretime",
+    "Ticarete"
+   ],
+   "explanation": "Açık musluktan boşuna akan su böylece korunur."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.1",
+   "prompt": "Kaynakları gelecek kuşakları da düşünerek kullanmaya ne denir?",
+   "options": [
+    "Sürdürülebilirlik",
+    "Rekabet",
+    "Tüketim",
+    "Sanayileşme"
+   ],
+   "explanation": "Sürdürülebilirlik, bugünün ihtiyacını karşılarken yarını da korumaktır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.1",
+   "prompt": "Hangisi yenilenebilir bir enerji kaynağıdır?",
+   "options": [
+    "Rüzgâr",
+    "Kömür",
+    "Petrol",
+    "Doğal gaz"
+   ],
+   "explanation": "Rüzgâr tükenmez. Kömür, petrol ve doğal gaz ise zamanla biter."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.1",
+   "type": "tf",
+   "prompt": "Su kaynakları sınırsızdır, bu yüzden tasarruf etmeye gerek yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İçilebilir su, dünyadaki suyun çok küçük bir bölümüdür."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.2",
+   "prompt": "Aşağıdakilerden hangisi istektir, zorunlu bir ihtiyaç değildir?",
+   "options": [
+    "Oyun konsolu",
+    "Su",
+    "Besin",
+    "Barınma"
+   ],
+   "explanation": "İhtiyaç, yaşamak için gereken şeydir. İstek ise olmadan da yaşayabildiğimiz şeydir."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.2",
+   "prompt": "Haftalığı 300 lira olan Can, 220 lira harcadı. Can’ın bütçesi için ne söylenir?",
+   "options": [
+    "80 lira artmıştır.",
+    "80 lira açık vermiştir.",
+    "Gelir ile gider eşittir.",
+    "520 lira birikmiştir."
+   ],
+   "explanation": "Gelirden gider çıkarılır: 300 − 220 = 80 lira."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.2",
+   "prompt": "Bütçe yaparken önce hangisi karşılanmalıdır?",
+   "options": [
+    "Zorunlu ihtiyaçlar",
+    "Moda olan ürünler",
+    "İndirimdeki oyuncaklar",
+    "Arkadaşların önerileri"
+   ],
+   "explanation": "Önce ihtiyaçlar, para kalırsa istekler karşılanır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.2",
+   "type": "tf",
+   "prompt": "Gideri gelirinden fazla olan bir bütçe açık verir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Açık veren kişi harcamasını azaltmalı ya da gelirini artırmalıdır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.3",
+   "prompt": "Hangisi tarım faaliyetine örnektir?",
+   "options": [
+    "Buğday yetiştirmek",
+    "Otobüs kullanmak",
+    "Otelde çalışmak",
+    "Gömlek dikmek"
+   ],
+   "explanation": "Otobüs kullanmak ulaşım, otelde çalışmak turizm, gömlek dikmek sanayi alanındadır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.3",
+   "prompt": "Çay tarımının en çok yapıldığı il hangisidir?",
+   "options": [
+    "Rize",
+    "Konya",
+    "Adana",
+    "Edirne"
+   ],
+   "explanation": "Çay bol yağış ister. Doğu Karadeniz kıyıları bu yüzden çok uygundur."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.3",
+   "prompt": "Deniz, güneş ve tarihî yerleri bol olan bir ilde hangi ekonomik faaliyetin gelişmesi beklenir?",
+   "options": [
+    "Turizm",
+    "Madencilik",
+    "Ormancılık",
+    "Demir çelik üretimi"
+   ],
+   "explanation": "Antalya ve Muğla buna örnektir."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.3",
+   "type": "tf",
+   "prompt": "Bir ilin yer şekilleri ve iklimi, oradaki ekonomik faaliyetleri etkilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Düz ve sulak yerlerde tarım, kıyılarda balıkçılık ve turizm daha çok gelişir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.1",
+   "prompt": "Genel ağ (internet) haberleşmeyi nasıl etkilemiştir?",
+   "options": [
+    "Hızlandırmıştır.",
+    "Yavaşlatmıştır.",
+    "Bütünüyle bitirmiştir.",
+    "Yalnız mektuba çevirmiştir."
+   ],
+   "explanation": "Eskiden günler süren haberleşme bugün saniyeler içinde yapılır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.1",
+   "prompt": "Ürünlerin genel ağ üzerinden alınıp satılmasına ne denir?",
+   "options": [
+    "E-ticaret",
+    "E-imza",
+    "E-kitap",
+    "E-posta"
+   ],
+   "explanation": "E-ticarette alışveriş, mağazaya gitmeden yapılır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.1",
+   "prompt": "Teknolojinin olumsuz bir etkisi hangisidir?",
+   "options": [
+    "Uzun süre hareketsiz kalmak",
+    "Hastalıkların erken teşhisi",
+    "Bilgiye hızlı ulaşmak",
+    "Uzaktaki yakınlarla görüşmek"
+   ],
+   "explanation": "Ekran başında geçen uzun saatler, beden sağlığını ve yüz yüze görüşmeleri azaltabilir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.1",
+   "type": "tf",
+   "prompt": "Aynı teknolojik ürünün hem yararlı hem zararlı etkileri olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Telefon haberleşmeyi kolaylaştırır, aşırı kullanımı ise uykuyu ve dersleri etkileyebilir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.2",
+   "prompt": "Genel ağda bıraktığımız paylaşım ve aramaların oluşturduğu iz nedir?",
+   "options": [
+    "Dijital ayak izi",
+    "Karbon ayak izi",
+    "Parmak izi",
+    "Su ayak izi"
+   ],
+   "explanation": "Paylaştığımız bir şey silinse bile kopyası kalabilir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.2",
+   "prompt": "Güvenli bir şifre için hangisi doğrudur?",
+   "options": [
+    "Harf ve rakam içermelidir.",
+    "Doğum tarihimizden oluşmalıdır.",
+    "Arkadaşlarımızla paylaşılmalıdır.",
+    "Kolay hatırlanan 1234 olmalıdır."
+   ],
+   "explanation": "Karışık şifreler zor tahmin edilir. Şifre yalnız anne babayla paylaşılabilir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.2",
+   "prompt": "Tanımadığın biri oyunda adresini soruyor. Ne yapmalısın?",
+   "options": [
+    "Vermeyip büyüğüne söylemelisin.",
+    "Adresini yazıp onunkini istemelisin.",
+    "Yalnız okulunun adını yazmalısın.",
+    "Ailenden gizleyip buluşmalısın."
+   ],
+   "explanation": "Kişisel bilgiler tanımadığımız kişilerle paylaşılmaz."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.5.6.2",
+   "type": "tf",
+   "prompt": "Genel ağda okuduğumuz her bilgi doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bilgi, güvenilir birkaç kaynaktan karşılaştırılarak doğrulanmalıdır."
+  }
+ ]
+}

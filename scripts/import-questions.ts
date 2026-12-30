@@ -80,9 +80,9 @@ for (const grade of ['8', '9', '10', '11'])
     const was = new Set(mine.map((q) => mebOutcome(q)).filter(Boolean));
     console.log(id, `${questions.length}/${mine.length}`, `themes ${themes.length}`, `outcomes ${codes.length}/${was.size}`, `no text ${codes.filter((c) => !texts[c]).length}`, 'min/theme', Math.min(...themes.map((t) => [...questions, ...own].filter((q) => q.theme === t).length)), `own ${own.length}`);
   }
-// Grades 6 and 7: the site has no questions for them, everything is written for this app (scripts/own/<grade>-*.txt; official outcomes in outcomes-<grade>.json).
+// Grades 5, 6 and 7: the site has no questions for them, everything is written for this app (scripts/own/<grade>-*.txt; official outcomes in outcomes-<grade>.json).
 const MIDDLE: Array<[slug: string, name: string]> = [['turkce', 'Türkçe'], ['matematik', 'Matematik'], ['fen', 'Fen Bilimleri'], ['sosyal', 'Sosyal Bilgiler'], ['din', 'Din Kültürü ve Ahlak Bilgisi'], ['ingilizce', 'İngilizce']];
-for (const grade of ['7', '6']) {
+for (const grade of ['7', '6', '5']) {
 const official: Record<string, [theme: string, text: string]> = JSON.parse(readFileSync(`${process.env.OWN_DIR}/outcomes-${grade}.json`, 'utf8'));
 index.unshift(...MIDDLE.map(([slug, subject]) => {
   const id = `${grade}-${slug}`;

@@ -1,0 +1,280 @@
+# @ Sözcükte Anlam
+? “Sıcak” sözcüğü hangi cümlede mecaz anlamda kullanılmıştır?
+= Bizi sıcak karşıladı. | Sıcak çorba içtik. | Sıcak suyla yıkandı. | Hava çok sıcak.
+> “Sıcak karşılamak”, içten ve sevgiyle karşılamak demektir.
+? “Öğrenci” sözcüğünün eş anlamlısı hangisidir?
+= Talebe | Muallim | Mektep | Misafir
+> Muallim öğretmen, mektep okul, misafir konuk demektir.
+? “Kolay” sözcüğünün zıt anlamlısı hangisidir?
+= Zor | Basit | Hafif | Rahat
+> Zıt anlamlı sözcüklerin anlamı birbirinin karşıtıdır.
+? “Çay” sözcüğü hangi cümlede “küçük akarsu” anlamındadır?
+= Çayda balık tuttular. | Çaya şeker attı. | Çayı demledi. | Çayını soğuttu.
+> Yazılışı aynı, anlamı farklı sözcüklere eş sesli sözcük denir.
+? “Etekleri zil çalmak” deyiminin anlamı nedir?
+= Çok sevinmek | Çok üzülmek | Çok yorulmak | Çok acıkmak
+> Deyimler çoğunlukla gerçek anlamının dışında kullanılır.
+? Hangi sözcük bir spor terimidir?
+= Penaltı | Nota | Nokta | Kesir
+> Nota müzik, nokta dil bilgisi, kesir matematik terimidir.
+? “Güneş girmeyen eve doktor girer.” atasözünün konusu nedir?
+= Sağlık | Tutumluluk | Dostluk | Çalışkanlık
+> Güneş alan ev sağlıklıdır, almayan evde hastalık çıkar.
+T “Beyaz” ile “ak” eş anlamlı sözcüklerdir.
+> İkisi de aynı rengi anlatır.
+F “Ağır bir söz söyledi.” cümlesinde “ağır” gerçek anlamdadır.
+> Burada “ağır”, kırıcı demektir. Mecaz anlamda kullanılmıştır.
+F “Genç” ile “yaşlı” eş anlamlıdır.
+> Bu iki sözcüğün anlamı birbirine karşıttır, zıt anlamlıdır.
+# @ Cümlede Anlam
+? “Yağmur yağdığı için maç ertelendi.” cümlesinde hangi anlam vardır?
+= Neden-sonuç | Karşılaştırma | Benzetme | Koşul
+> Maçın ertelenmesinin nedeni yağmurdur.
+? “Ödevini bitirirsen parka gidebilirsin.” cümlesinde hangi anlam vardır?
+= Koşul | Neden-sonuç | Karşılaştırma | Şaşırma
+> Parka gitmek, ödevin bitmesi şartına bağlanmıştır.
+? Hangi cümle kişiden kişiye değişen bir düşünce bildirir?
+= En güzel mevsim sonbahardır. | Bir yılda dört mevsim vardır. | Ankara başkenttir. | Su sıfır derecede donar.
+> “En güzel” kişisel bir beğenidir. Öteki cümleler kanıtlanabilir.
+? “Keşke dün seni dinleseydim.” cümlesinde hangi duygu vardır?
+= Pişmanlık | Sevinç | Korku | Gurur
+> “Keşke” sözcüğü pişmanlık ya da özlem bildirir.
+? “Yaşasın, yarın tatil!” cümlesinde hangi duygu vardır?
+= Sevinç | Üzüntü | Kızgınlık | Endişe
+> “Yaşasın” sevinç bildiren bir ünlemdir.
+? Hangi cümle bir öneri bildirir?
+= Akşam erken yatsan iyi olur. | Akşam erken yattı. | Akşam erken yatacak. | Akşam erken yatar mı?
+> Öneride kişiye yararlı olacağı düşünülen bir yol gösterilir.
+? “Kitaplığı dün babamla kurduk.” cümlesinde hangi sorunun cevabı yoktur?
+= Nerede? | Ne zaman? | Kiminle? | Neyi?
+> Dün, babamla ve kitaplığı bilgileri var, yer bilgisi yoktur.
+T “Türkiye’nin üç yanı denizlerle çevrilidir.” cümlesi kanıtlanabilir.
+> Haritaya bakarak doğru olduğunu gösterebiliriz.
+F “Hava bulutlu ama yağmur yağmıyor.” cümlesi koşul bildirir.
+> “Ama” iki karşıt durumu bağlamıştır, bir şart yoktur.
+F “Bu film çok sıkıcı.” cümlesi herkes için aynı olan bir gerçektir.
+> Bu, izleyenin kişisel düşüncesidir. Başkası filmi beğenebilir.
+# @ Paragraf
+? “Arılar çiçekten çiçeğe konarken polen taşır. Böylece bitkiler çoğalır. Arılar olmasa birçok meyveyi yiyemezdik.” Bu metnin konusu nedir?
+= Arıların yararları | Çiçeklerin renkleri | Meyvelerin tadı | Bal yapımı
+> Bütün cümleler arıların doğaya katkısını anlatıyor.
+? “Zeynep her gün on sayfa okudu. Ay sonunda kalın kitabı bitirdi. Kendisi bile şaştı.” Bu metnin ana fikri hangisidir?
+= Az ama düzenli çalışmak başarı getirir. | Kalın kitapları okumak çok gereksiz bir iştir. | Kitaplar yalnız ay sonunda okunmalıdır. | İnsan kendi başarısına asla şaşırmamalıdır.
+> Her gün okunan on sayfa birikerek büyük bir sonuç vermiştir.
+? “Dedem bahçeye üç fidan dikti. Her sabah onları suladı. Yaz gelince ağaçlar gölge verdi.” Fidanları kim dikmiştir?
+= Dede | Baba | Komşu | Çocuk
+> Cevap ilk cümlede açıkça söylenmiştir.
+? “Sabah erkenden kalktık. Çantalarımızı hazırladık. ----” Bu metni hangi cümle en iyi sürdürür?
+= Sonra gezi otobüsüne bindik. | Dağlar çok eskiden oluşmuştur. | Balıklar solungaçla nefes alır. | Kitabın kapağı maviydi.
+> Olaylar oluş sırasına göre anlatılıyor, sıradaki adım yola çıkmaktır.
+? Hikâyede olayı yaşayan kişilere ne denir?
+= Kahraman | Yazar | Okur | Dinleyici
+> Hikâyenin ögeleri olay, yer, zaman ve kahramanlardır.
+? “(1) Kediler çok temiz hayvanlardır. (2) Tüylerini yalayarak temizlerler. (3) Uçaklar hızlı gider. (4) Kirli yerde durmazlar.” Konuyla ilgisiz cümle hangisidir?
+= 3 | 1 | 2 | 4
+> Metin kedilerin temizliğini anlatıyor, uçaklarla ilgisi yoktur.
+? Bir metne en uygun başlık nasıl olmalıdır?
+= Konuyu yansıtmalıdır. | En az beş satır sürmelidir. | Metinle ilgisiz olmalıdır. | Her zaman soru cümlesi olmalıdır.
+> Başlık okura metnin konusu hakkında ipucu verir.
+T Ana fikir, yazarın metinde vermek istediği temel mesajdır.
+> “Bu metin bana ne anlatmak istiyor?” sorusunun cevabıdır.
+F Metnin konusu ile ana fikri her zaman aynıdır.
+> Konu, metnin ne hakkında olduğudur. Ana fikir ise bu konuda verilen mesajdır.
+T “Bir varmış bir yokmuş.” sözü masal türünde kullanılır.
+> Bu söz bir tekerlemedir ve masalın başında yer alır.
+# @ Söz Sanatları
+? “Pamuk gibi yumuşak elleri vardı.” cümlesinde hangi söz sanatı vardır?
+= Benzetme | Kişileştirme | Abartma | Konuşturma
+> Eller, “gibi” sözcüğüyle pamuğa benzetilmiştir.
+? “Rüzgâr pencerede ağlıyordu.” cümlesinde hangi söz sanatı vardır?
+= Kişileştirme | Benzetme | Abartma | Karşılaştırma
+> Ağlamak insana özgüdür. Rüzgâra insan özelliği verilmiştir.
+? “Sana bin kere söyledim!” cümlesinde hangi söz sanatı vardır?
+= Abartma | Benzetme | Kişileştirme | Konuşturma
+> Bir durum olduğundan çok daha fazla gösterilmiştir.
+? “Tilki kargaya, ‘Sesin ne güzel!’ dedi.” cümlesinde hangi söz sanatı vardır?
+= Konuşturma | Benzetme | Abartma | Zıtlık
+> İnsan dışındaki bir varlık insan gibi konuşturulmuştur.
+? Hangi cümlede benzetme vardır?
+= Aslan gibi güçlüdür. | Çok hızlı koşar. | Her sabah süt içer. | Kitabını bana verdi.
+> Kişi, gücü bakımından aslana benzetilmiştir.
+? Hangi cümlede kişileştirme vardır?
+= Güneş bize gülümsedi. | Güneş sabah doğdu. | Güneş çok uzaktadır. | Güneş bir yıldızdır.
+> Gülümsemek insana özgü bir davranıştır.
+? Hangi cümlede abartma vardır?
+= Açlıktan bir fil yiyebilirim. | Öğlen bir tabak pilav yedim. | Akşam hafif bir şey yiyeceğim. | Açken iki elma yedim.
+> Bir insanın fil yemesi olanaksızdır, açlık büyütülerek anlatılmıştır.
+T “Çiçekler neşeyle dans ediyordu.” cümlesinde kişileştirme vardır.
+> Neşelenmek ve dans etmek insan özelliğidir.
+F “Kardeşim topu bahçeye attı.” cümlesinde söz sanatı vardır.
+> Cümle, olan bir şeyi olduğu gibi anlatıyor.
+F Benzetme yapmak için cümlede mutlaka “kadar” sözcüğü bulunmalıdır.
+> “Gibi” de sık kullanılır. Bazen benzetme bu sözcükler olmadan da yapılır.
+# @ İsim ve Fiil
+? Hangi sözcük fiildir?
+= Yüzdü | Deniz | Kumsal | Dalga
+> “Yüzdü” yapılan bir işi bildirir. Ötekiler varlık adıdır.
+? Hangi sözcük isimdir?
+= Defter | Yazdı | Okuyor | Koştu
+> Defter bir varlığın adıdır.
+? “Annem bahçede çiçekleri suladı.” cümlesinin fiili hangisidir?
+= Suladı | Annem | Bahçede | Çiçekleri
+> “Ne yaptı?” sorusunun cevabı fiili verir.
+? “Kuşlar güneye uçtu.” cümlesinde kaç isim vardır?
+= 2 | 1 | 3 | 0
+> Kuşlar ve güney isimdir, uçtu fiildir.
+? Bir sözcüğün fiil olduğunu anlamak için hangi eki deneyebiliriz?
+= -mek, -mak | -ler, -lar | -lık, -lik | -cı, -ci
+> Fiil köküne -mek ya da -mak getirilebilir: gel-mek, oku-mak.
+? Hangi cümlede “dolu” sözcüğü yağış adı olarak isimdir?
+= Dün dolu yağdı. | Sepet elma dolu. | Dolu bardağı döktü. | Otobüs çok dolu.
+> Burada dolu, buz taneleri biçimindeki yağışın adıdır.
+? “Oyun başladı, çocuklar sevindi.” cümlesindeki fiiller hangileridir?
+= Başladı, sevindi | Oyun, çocuklar | Oyun, başladı | Çocuklar, sevindi
+> İki iş ya da oluş vardır: başlamak ve sevinmek.
+T “Çocuk bahçede koştu.” cümlesinde “koştu” sözcüğü fiildir.
+> Fiiller iş, oluş ve hareket bildirir. İsimler ise varlıkların ve kavramların adıdır.
+F “Mutluluk” sözcüğü fiildir.
+> Mutluluk bir duygunun adıdır, yani isimdir.
+F İsimler yalnız elle tutulan varlıkların adıdır.
+> Sevgi, korku ve rüya gibi elle tutulmayan kavramların adları da isimdir.
+# @ İsim Çeşitleri
+? Hangisi özel isimdir?
+= Ankara | Şehir | Irmak | Okul
+> Özel isimler tek bir varlığın adıdır ve büyük harfle başlar.
+? Hangi sözcük çoğul isimdir?
+= Kitaplar | Kitap | Kitaplık | Kitapçı
+> -ler, -lar eki isme birden fazla olma anlamı katar.
+? Hangi sözcük topluluk ismidir?
+= Sürü | Kuzu | Kuzular | Çoban
+> Topluluk ismi, çoğul eki almadan birden çok varlığı anlatır.
+? Hangisi soyut isimdir?
+= Sevgi | Kalem | Ağaç | Taş
+> Soyut isimler beş duyuyla algılanamaz.
+? Hangisi somut isimdir?
+= Rüzgâr | Umut | Özlem | Cesaret
+> Rüzgârı görmeyiz ama tenimizde hissederiz. Beş duyudan biriyle algılanması yeter.
+? Hangi sözcük tek sözcükten değil, iki sözcüğün birleşmesinden oluşmuştur?
+= Hanımeli | Çiçekçi | Yapraklar | Ağaçlık
+> “Hanım” ve “el” birleşip yeni bir varlığa ad olmuştur.
+? “Ordu, takım, sınıf” sözcüklerinin ortak özelliği nedir?
+= Topluluk ismi olmaları | Özel isim olmaları | Fiil olmaları | Soyut isim olmaları
+> Bu sözcükler tekil göründüğü hâlde bir topluluğu anlatır.
+T Kişi adları özel isimdir.
+> Ayşe, Mehmet gibi adlar büyük harfle başlar.
+F “Kitaplar” sözcüğü topluluk ismidir.
+> Bu sözcük -lar eki aldığı için çoğul isimdir.
+F “Korku” somut bir isimdir.
+> Korku bir duygudur ve beş duyuyla algılanmaz, soyut isimdir.
+# @ Sıfatlar
+? “Küçük kedi süt içti.” cümlesinde ismin özelliğini bildiren sözcük hangisidir?
+= Küçük | Kedi | Süt | İçti
+> “Nasıl kedi?” sorusunun cevabı “küçük”tür. İsmi niteleyen sözcüklere sıfat denir.
+? Hangi cümlede renk bildiren bir sıfat vardır?
+= Mavi gömleğini giydi. | Yeni gömleğini giydi. | Geniş gömleğini giydi. | Uzun gömleğini giydi.
+> “Mavi”, gömleğin rengini bildiriyor.
+? “Beş öğrenci yarışmaya katıldı.” cümlesinde “beş” ne bildirir?
+= Sayı | Renk | Biçim | Soru
+> “Kaç öğrenci?” sorusunun cevabıdır.
+? “Şu ev bizim.” cümlesinde “şu” sözcüğünün görevi nedir?
+= İsmi işaret etmek | İsmin rengini bildirmek | İsmin sayısını bildirmek | Fiili olumsuz yapmak
+> “Hangi ev?” sorusunun cevabı “şu”dur.
+? Hangi cümlede sıfat vardır?
+= Yorgun yolcu oturdu. | Yolcu hemen oturdu. | Yolcu trene bindi. | Yolcu bizi bekledi.
+> “Nasıl yolcu?” sorusunun cevabı “yorgun”dur.
+? “---- elmaları sepete koydu.” boşluğuna gelince ismi niteleyen sözcük hangisidir?
+= Tatlı | Hızla | Dün | Birlikte
+> “Tatlı elmalar” sözünde tatlı, elmanın özelliğini bildirir.
+? “Koşan çocuk birden düştü.” cümlesinde çocuğu betimleyen sözcük hangisidir?
+= Koşan | Çocuk | Birden | Düştü
+> “Koşan” fiilden türemiştir ama burada çocuğun hangi çocuk olduğunu anlatır.
+T “Hangi kitabı okudun?” cümlesinde “hangi” sözcüğü sorar ve bir isimden önce gelir.
+> “Hangi”, kitap ismini soru yoluyla belirtir.
+F “Güzel konuştu.” cümlesinde “güzel” bir ismi niteler.
+> Burada “güzel”, konuşma işinin nasıl yapıldığını bildirir, bir ismi değil fiili etkiler.
+T “Yuvarlak masa” sözünde “yuvarlak” biçim bildirir.
+> “Nasıl masa?” sorusuna cevap verir.
+# @ Zamirler
+? “Ayşe geldi. O çok mutluydu.” cümlelerinde “o” kimin yerine kullanılmıştır?
+= Ayşe | Konuşan kişi | Dinleyen kişi | Bütün sınıf
+> İsmin yerini tutan sözcüklere zamir denir.
+? Hangisi kişi zamiridir?
+= Biz | Kitap | Güzel | Koştu
+> Kişi zamirleri ben, sen, o, biz, siz ve onlardır.
+? “Bunu hemen dolaba koy.” cümlesinde bir varlığın yerini tutan sözcük hangisidir?
+= Bunu | Hemen | Dolaba | Koy
+> “Bunu”, işaret ederek bir varlığın yerini tutmuştur.
+? Hangi cümlede “bu” bir ismin yerini tutar?
+= Bu benim çantam. | Bu çanta benim. | Bu ev büyük. | Bu soru kolay.
+> Zamirden hemen sonra belirttiği isim gelmez. “Bu çanta” sözünde ise “bu” ismi belirtir.
+? “Dün size kim geldi?” cümlesinde soru yoluyla ismin yerini tutan sözcük hangisidir?
+= Kim | Dün | Size | Geldi
+> “Kim” sorusunun cevabı bir isimdir: Ali geldi.
+? “Herkes hemen bahçeye çıktı.” cümlesinde kişileri belirsiz olarak anlatan sözcük hangisidir?
+= Herkes | Hemen | Bahçeye | Çıktı
+> “Herkes”, “biri”, “bazıları” belirsizlik bildiren zamirlerdir.
+? “Mert kitabını aldı. Mert kitabını okudu.” cümlelerinde tekrar nasıl önlenir?
+= İkinci “Mert” yerine “o” yazılır. | İki cümlenin sonuna ünlem konur. | “Kitabını” sözcüğü iki kez daha yazılır. | “Mert” sözcüğü küçük harfle yazılır.
+> Zamirler, aynı ismi tekrarlamamızı önler.
+T “Ben” sözcüğü konuşan kişinin adının yerini tutar.
+> Konuşan kişi adını söylemek yerine “ben” der.
+F “Onlar parka gitti.” cümlesinde zamir yoktur.
+> “Onlar” birden çok kişinin yerini tutan bir zamirdir.
+F Zamirler fiillerin yerini tutar.
+> Zamirler isimlerin yerini tutar.
+# @ Karşılaştırma, Amaç ve Tahmin
+? Hangi cümlede karşılaştırma vardır?
+= Ali, Can’dan uzundur. | Ali çok uzundur. | Ali basketbol oynar. | Ali ile Can geldi.
+> Karşılaştırmada iki varlık bir özellik bakımından kıyaslanır.
+? “Sınavı kazanmak için çok çalıştı.” cümlesinde hangi anlam vardır?
+= Amaç | Karşılaştırma | Tahmin | Benzetme
+> Çalışmasının amacı sınavı kazanmaktır.
+? Hangi cümlede tahmin vardır?
+= Galiba yağmur yağacak. | Yağmur dün yağdı. | Yağmur şu an yağıyor. | Yağmur yağınca ıslandık.
+> “Galiba” kesin olmayan bir düşünce bildirir.
+? “En” sözcüğü “En çalışkan öğrenci odur.” cümlesine hangi anlamı katar?
+= Karşılaştırma | Amaç | Olumsuzluk | Soru
+> Öğrenci, ötekilerin hepsiyle karşılaştırılıp üstün görülmüştür.
+? “Seni görmek üzere geldim.” cümlesindeki “üzere” yerine hangisi gelebilir?
+= için | gibi | kadar | ama
+> “Üzere” burada amaç bildirir: Seni görmek için geldim.
+? Hangi sözcük cümleye tahmin anlamı katar?
+= Herhâlde | Kesinlikle | Çünkü | Daha
+> “Herhâlde gelmeyecek.” cümlesinde söyleyen emin değildir.
+? “Bu yol öbüründen ---- kısadır.” boşluğuna karşılaştırma bildiren hangi sözcük gelir?
+= daha | belki | için | çünkü
+> “Daha”, iki şeyi karşılaştırırken kullanılır.
+T “Belki yarın gelir.” cümlesi kesin bir bilgi bildirmez.
+> “Belki” olasılık ve tahmin anlatır.
+F “Süt almak için markete gitti.” cümlesi tahmin bildirir.
+> Markete gitmenin amacı söylenmiştir.
+T “Kışın geceler gündüzlerden uzundur.” cümlesinde iki şey karşılaştırılmıştır.
+> Gece ile gündüz, süreleri bakımından karşılaştırılmıştır.
+# @ Yazım ve Noktalama
+? Hangi cümlenin yazımı doğrudur?
+= Yarın İzmir’e gideceğiz. | Yarın izmir’e gideceğiz. | Yarın İzmire gideceğiz. | yarın İzmir’e gideceğiz.
+> Özel isim büyük harfle başlar, aldığı ek kesme işaretiyle ayrılır.
+? “Saat kaçta geleceksin” cümlesinin sonuna hangi işaret konur?
+= Soru işareti | Nokta | Ünlem | Virgül
+> Cevap bekleyen cümlelerin sonuna soru işareti konur.
+? “Pazardan elma, armut, üzüm aldık.” cümlesinde virgül neden kullanılmıştır?
+= Eş görevli sözcükleri ayırmak için | Cümlenin bittiğini göstermek için | Sevinç duygusunu belirtmek için | Özel isme gelen eki ayırmak için
+> Virgül, art arda sıralanan sözcüklerin arasına konur.
+? Hangi sözcük doğru yazılmıştır?
+= Yalnız | Yanlız | Yalnıs | Yannız
+> “Yalnız” sözcüğü “yalın”dan gelir. “Yanlış” ise “yanılmak”tan gelir.
+? Hangi cümlede “de” doğru yazılmıştır?
+= Sen de bizimle gel. | Sende bizimle gel. | Kitap ev de kaldı. | Bahçe de oynadık.
+> “Dahi, bile” anlamındaki “de” ayrı yazılır. Bulunma bildiren ek bitişik yazılır: evde.
+? “Eyvah, geç kaldım” cümlesinin sonuna hangi işaret gelir?
+= Ünlem işareti | Soru işareti | Virgül | İki nokta
+> Korku, sevinç ve şaşkınlık bildiren cümlelerin sonuna ünlem konur.
+? Hangi sözcük doğru yazılmıştır?
+= Herkes | Herkez | Her kes | Herkeş
+> “Herkes” sözcüğü s ile ve bitişik yazılır.
+F Soru eki “mi” kendinden önceki sözcüğe bitişik yazılır.
+> “Geldin mi?” cümlesindeki gibi her zaman ayrı yazılır.
+T Cümleler büyük harfle başlar.
+> Her cümlenin ilk harfi büyük yazılır.
+F Gün ve ay adları cümle içinde her zaman büyük harfle başlar.
+> Belli bir tarih bildirmiyorsa küçük yazılır: “Her pazartesi yüzerim.” Belli tarihte büyük yazılır: “29 Ekim 1923”.

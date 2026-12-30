@@ -1,0 +1,1119 @@
+{
+ "grade": "5",
+ "subject": "Türkçe",
+ "themes": [
+  "Sözcükte Anlam",
+  "Cümlede Anlam",
+  "Paragraf",
+  "Söz Sanatları",
+  "İsim ve Fiil",
+  "İsim Çeşitleri",
+  "Sıfatlar",
+  "Zamirler",
+  "Karşılaştırma, Amaç ve Tahmin",
+  "Yazım ve Noktalama"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Sıcak” sözcüğü hangi cümlede mecaz anlamda kullanılmıştır?",
+   "options": [
+    "Bizi sıcak karşıladı.",
+    "Sıcak çorba içtik.",
+    "Sıcak suyla yıkandı.",
+    "Hava çok sıcak."
+   ],
+   "explanation": "“Sıcak karşılamak”, içten ve sevgiyle karşılamak demektir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Öğrenci” sözcüğünün eş anlamlısı hangisidir?",
+   "options": [
+    "Talebe",
+    "Muallim",
+    "Mektep",
+    "Misafir"
+   ],
+   "explanation": "Muallim öğretmen, mektep okul, misafir konuk demektir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Kolay” sözcüğünün zıt anlamlısı hangisidir?",
+   "options": [
+    "Zor",
+    "Basit",
+    "Hafif",
+    "Rahat"
+   ],
+   "explanation": "Zıt anlamlı sözcüklerin anlamı birbirinin karşıtıdır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Çay” sözcüğü hangi cümlede “küçük akarsu” anlamındadır?",
+   "options": [
+    "Çayda balık tuttular.",
+    "Çaya şeker attı.",
+    "Çayı demledi.",
+    "Çayını soğuttu."
+   ],
+   "explanation": "Yazılışı aynı, anlamı farklı sözcüklere eş sesli sözcük denir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Etekleri zil çalmak” deyiminin anlamı nedir?",
+   "options": [
+    "Çok sevinmek",
+    "Çok üzülmek",
+    "Çok yorulmak",
+    "Çok acıkmak"
+   ],
+   "explanation": "Deyimler çoğunlukla gerçek anlamının dışında kullanılır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "Hangi sözcük bir spor terimidir?",
+   "options": [
+    "Penaltı",
+    "Nota",
+    "Nokta",
+    "Kesir"
+   ],
+   "explanation": "Nota müzik, nokta dil bilgisi, kesir matematik terimidir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Güneş girmeyen eve doktor girer.” atasözünün konusu nedir?",
+   "options": [
+    "Sağlık",
+    "Tutumluluk",
+    "Dostluk",
+    "Çalışkanlık"
+   ],
+   "explanation": "Güneş alan ev sağlıklıdır, almayan evde hastalık çıkar."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "type": "tf",
+   "prompt": "“Beyaz” ile “ak” eş anlamlı sözcüklerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkisi de aynı rengi anlatır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "type": "tf",
+   "prompt": "“Ağır bir söz söyledi.” cümlesinde “ağır” gerçek anlamdadır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Burada “ağır”, kırıcı demektir. Mecaz anlamda kullanılmıştır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "type": "tf",
+   "prompt": "“Genç” ile “yaşlı” eş anlamlıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu iki sözcüğün anlamı birbirine karşıttır, zıt anlamlıdır."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Yağmur yağdığı için maç ertelendi.” cümlesinde hangi anlam vardır?",
+   "options": [
+    "Neden-sonuç",
+    "Karşılaştırma",
+    "Benzetme",
+    "Koşul"
+   ],
+   "explanation": "Maçın ertelenmesinin nedeni yağmurdur."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Ödevini bitirirsen parka gidebilirsin.” cümlesinde hangi anlam vardır?",
+   "options": [
+    "Koşul",
+    "Neden-sonuç",
+    "Karşılaştırma",
+    "Şaşırma"
+   ],
+   "explanation": "Parka gitmek, ödevin bitmesi şartına bağlanmıştır."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "Hangi cümle kişiden kişiye değişen bir düşünce bildirir?",
+   "options": [
+    "En güzel mevsim sonbahardır.",
+    "Bir yılda dört mevsim vardır.",
+    "Ankara başkenttir.",
+    "Su sıfır derecede donar."
+   ],
+   "explanation": "“En güzel” kişisel bir beğenidir. Öteki cümleler kanıtlanabilir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Keşke dün seni dinleseydim.” cümlesinde hangi duygu vardır?",
+   "options": [
+    "Pişmanlık",
+    "Sevinç",
+    "Korku",
+    "Gurur"
+   ],
+   "explanation": "“Keşke” sözcüğü pişmanlık ya da özlem bildirir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Yaşasın, yarın tatil!” cümlesinde hangi duygu vardır?",
+   "options": [
+    "Sevinç",
+    "Üzüntü",
+    "Kızgınlık",
+    "Endişe"
+   ],
+   "explanation": "“Yaşasın” sevinç bildiren bir ünlemdir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "Hangi cümle bir öneri bildirir?",
+   "options": [
+    "Akşam erken yatsan iyi olur.",
+    "Akşam erken yattı.",
+    "Akşam erken yatacak.",
+    "Akşam erken yatar mı?"
+   ],
+   "explanation": "Öneride kişiye yararlı olacağı düşünülen bir yol gösterilir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Kitaplığı dün babamla kurduk.” cümlesinde hangi sorunun cevabı yoktur?",
+   "options": [
+    "Nerede?",
+    "Ne zaman?",
+    "Kiminle?",
+    "Neyi?"
+   ],
+   "explanation": "Dün, babamla ve kitaplığı bilgileri var, yer bilgisi yoktur."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "type": "tf",
+   "prompt": "“Türkiye’nin üç yanı denizlerle çevrilidir.” cümlesi kanıtlanabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Haritaya bakarak doğru olduğunu gösterebiliriz."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "type": "tf",
+   "prompt": "“Hava bulutlu ama yağmur yağmıyor.” cümlesi koşul bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Ama” iki karşıt durumu bağlamıştır, bir şart yoktur."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "type": "tf",
+   "prompt": "“Bu film çok sıkıcı.” cümlesi herkes için aynı olan bir gerçektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu, izleyenin kişisel düşüncesidir. Başkası filmi beğenebilir."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Arılar çiçekten çiçeğe konarken polen taşır. Böylece bitkiler çoğalır. Arılar olmasa birçok meyveyi yiyemezdik.” Bu metnin konusu nedir?",
+   "options": [
+    "Arıların yararları",
+    "Çiçeklerin renkleri",
+    "Meyvelerin tadı",
+    "Bal yapımı"
+   ],
+   "explanation": "Bütün cümleler arıların doğaya katkısını anlatıyor."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Zeynep her gün on sayfa okudu. Ay sonunda kalın kitabı bitirdi. Kendisi bile şaştı.” Bu metnin ana fikri hangisidir?",
+   "options": [
+    "Az ama düzenli çalışmak başarı getirir.",
+    "Kalın kitapları okumak çok gereksiz bir iştir.",
+    "Kitaplar yalnız ay sonunda okunmalıdır.",
+    "İnsan kendi başarısına asla şaşırmamalıdır."
+   ],
+   "explanation": "Her gün okunan on sayfa birikerek büyük bir sonuç vermiştir."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Dedem bahçeye üç fidan dikti. Her sabah onları suladı. Yaz gelince ağaçlar gölge verdi.” Fidanları kim dikmiştir?",
+   "options": [
+    "Dede",
+    "Baba",
+    "Komşu",
+    "Çocuk"
+   ],
+   "explanation": "Cevap ilk cümlede açıkça söylenmiştir."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Sabah erkenden kalktık. Çantalarımızı hazırladık. ----” Bu metni hangi cümle en iyi sürdürür?",
+   "options": [
+    "Sonra gezi otobüsüne bindik.",
+    "Dağlar çok eskiden oluşmuştur.",
+    "Balıklar solungaçla nefes alır.",
+    "Kitabın kapağı maviydi."
+   ],
+   "explanation": "Olaylar oluş sırasına göre anlatılıyor, sıradaki adım yola çıkmaktır."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "Hikâyede olayı yaşayan kişilere ne denir?",
+   "options": [
+    "Kahraman",
+    "Yazar",
+    "Okur",
+    "Dinleyici"
+   ],
+   "explanation": "Hikâyenin ögeleri olay, yer, zaman ve kahramanlardır."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“(1) Kediler çok temiz hayvanlardır. (2) Tüylerini yalayarak temizlerler. (3) Uçaklar hızlı gider. (4) Kirli yerde durmazlar.” Konuyla ilgisiz cümle hangisidir?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "explanation": "Metin kedilerin temizliğini anlatıyor, uçaklarla ilgisi yoktur."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "Bir metne en uygun başlık nasıl olmalıdır?",
+   "options": [
+    "Konuyu yansıtmalıdır.",
+    "En az beş satır sürmelidir.",
+    "Metinle ilgisiz olmalıdır.",
+    "Her zaman soru cümlesi olmalıdır."
+   ],
+   "explanation": "Başlık okura metnin konusu hakkında ipucu verir."
+  },
+  {
+   "theme": "Paragraf",
+   "type": "tf",
+   "prompt": "Ana fikir, yazarın metinde vermek istediği temel mesajdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Bu metin bana ne anlatmak istiyor?” sorusunun cevabıdır."
+  },
+  {
+   "theme": "Paragraf",
+   "type": "tf",
+   "prompt": "Metnin konusu ile ana fikri her zaman aynıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Konu, metnin ne hakkında olduğudur. Ana fikir ise bu konuda verilen mesajdır."
+  },
+  {
+   "theme": "Paragraf",
+   "type": "tf",
+   "prompt": "“Bir varmış bir yokmuş.” sözü masal türünde kullanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu söz bir tekerlemedir ve masalın başında yer alır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Pamuk gibi yumuşak elleri vardı.” cümlesinde hangi söz sanatı vardır?",
+   "options": [
+    "Benzetme",
+    "Kişileştirme",
+    "Abartma",
+    "Konuşturma"
+   ],
+   "explanation": "Eller, “gibi” sözcüğüyle pamuğa benzetilmiştir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Rüzgâr pencerede ağlıyordu.” cümlesinde hangi söz sanatı vardır?",
+   "options": [
+    "Kişileştirme",
+    "Benzetme",
+    "Abartma",
+    "Karşılaştırma"
+   ],
+   "explanation": "Ağlamak insana özgüdür. Rüzgâra insan özelliği verilmiştir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Sana bin kere söyledim!” cümlesinde hangi söz sanatı vardır?",
+   "options": [
+    "Abartma",
+    "Benzetme",
+    "Kişileştirme",
+    "Konuşturma"
+   ],
+   "explanation": "Bir durum olduğundan çok daha fazla gösterilmiştir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Tilki kargaya, ‘Sesin ne güzel!’ dedi.” cümlesinde hangi söz sanatı vardır?",
+   "options": [
+    "Konuşturma",
+    "Benzetme",
+    "Abartma",
+    "Zıtlık"
+   ],
+   "explanation": "İnsan dışındaki bir varlık insan gibi konuşturulmuştur."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "Hangi cümlede benzetme vardır?",
+   "options": [
+    "Aslan gibi güçlüdür.",
+    "Çok hızlı koşar.",
+    "Her sabah süt içer.",
+    "Kitabını bana verdi."
+   ],
+   "explanation": "Kişi, gücü bakımından aslana benzetilmiştir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "Hangi cümlede kişileştirme vardır?",
+   "options": [
+    "Güneş bize gülümsedi.",
+    "Güneş sabah doğdu.",
+    "Güneş çok uzaktadır.",
+    "Güneş bir yıldızdır."
+   ],
+   "explanation": "Gülümsemek insana özgü bir davranıştır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "Hangi cümlede abartma vardır?",
+   "options": [
+    "Açlıktan bir fil yiyebilirim.",
+    "Öğlen bir tabak pilav yedim.",
+    "Akşam hafif bir şey yiyeceğim.",
+    "Açken iki elma yedim."
+   ],
+   "explanation": "Bir insanın fil yemesi olanaksızdır, açlık büyütülerek anlatılmıştır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "type": "tf",
+   "prompt": "“Çiçekler neşeyle dans ediyordu.” cümlesinde kişileştirme vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Neşelenmek ve dans etmek insan özelliğidir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "type": "tf",
+   "prompt": "“Kardeşim topu bahçeye attı.” cümlesinde söz sanatı vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Cümle, olan bir şeyi olduğu gibi anlatıyor."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "type": "tf",
+   "prompt": "Benzetme yapmak için cümlede mutlaka “kadar” sözcüğü bulunmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Gibi” de sık kullanılır. Bazen benzetme bu sözcükler olmadan da yapılır."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "Hangi sözcük fiildir?",
+   "options": [
+    "Yüzdü",
+    "Deniz",
+    "Kumsal",
+    "Dalga"
+   ],
+   "explanation": "“Yüzdü” yapılan bir işi bildirir. Ötekiler varlık adıdır."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "Hangi sözcük isimdir?",
+   "options": [
+    "Defter",
+    "Yazdı",
+    "Okuyor",
+    "Koştu"
+   ],
+   "explanation": "Defter bir varlığın adıdır."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "“Annem bahçede çiçekleri suladı.” cümlesinin fiili hangisidir?",
+   "options": [
+    "Suladı",
+    "Annem",
+    "Bahçede",
+    "Çiçekleri"
+   ],
+   "explanation": "“Ne yaptı?” sorusunun cevabı fiili verir."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "“Kuşlar güneye uçtu.” cümlesinde kaç isim vardır?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "explanation": "Kuşlar ve güney isimdir, uçtu fiildir."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "Bir sözcüğün fiil olduğunu anlamak için hangi eki deneyebiliriz?",
+   "options": [
+    "-mek, -mak",
+    "-ler, -lar",
+    "-lık, -lik",
+    "-cı, -ci"
+   ],
+   "explanation": "Fiil köküne -mek ya da -mak getirilebilir: gel-mek, oku-mak."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "Hangi cümlede “dolu” sözcüğü yağış adı olarak isimdir?",
+   "options": [
+    "Dün dolu yağdı.",
+    "Sepet elma dolu.",
+    "Dolu bardağı döktü.",
+    "Otobüs çok dolu."
+   ],
+   "explanation": "Burada dolu, buz taneleri biçimindeki yağışın adıdır."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "prompt": "“Oyun başladı, çocuklar sevindi.” cümlesindeki fiiller hangileridir?",
+   "options": [
+    "Başladı, sevindi",
+    "Oyun, çocuklar",
+    "Oyun, başladı",
+    "Çocuklar, sevindi"
+   ],
+   "explanation": "İki iş ya da oluş vardır: başlamak ve sevinmek."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "type": "tf",
+   "prompt": "“Çocuk bahçede koştu.” cümlesinde “koştu” sözcüğü fiildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Fiiller iş, oluş ve hareket bildirir. İsimler ise varlıkların ve kavramların adıdır."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "type": "tf",
+   "prompt": "“Mutluluk” sözcüğü fiildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mutluluk bir duygunun adıdır, yani isimdir."
+  },
+  {
+   "theme": "İsim ve Fiil",
+   "type": "tf",
+   "prompt": "İsimler yalnız elle tutulan varlıkların adıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sevgi, korku ve rüya gibi elle tutulmayan kavramların adları da isimdir."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "Hangisi özel isimdir?",
+   "options": [
+    "Ankara",
+    "Şehir",
+    "Irmak",
+    "Okul"
+   ],
+   "explanation": "Özel isimler tek bir varlığın adıdır ve büyük harfle başlar."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "Hangi sözcük çoğul isimdir?",
+   "options": [
+    "Kitaplar",
+    "Kitap",
+    "Kitaplık",
+    "Kitapçı"
+   ],
+   "explanation": "-ler, -lar eki isme birden fazla olma anlamı katar."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "Hangi sözcük topluluk ismidir?",
+   "options": [
+    "Sürü",
+    "Kuzu",
+    "Kuzular",
+    "Çoban"
+   ],
+   "explanation": "Topluluk ismi, çoğul eki almadan birden çok varlığı anlatır."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "Hangisi soyut isimdir?",
+   "options": [
+    "Sevgi",
+    "Kalem",
+    "Ağaç",
+    "Taş"
+   ],
+   "explanation": "Soyut isimler beş duyuyla algılanamaz."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "Hangisi somut isimdir?",
+   "options": [
+    "Rüzgâr",
+    "Umut",
+    "Özlem",
+    "Cesaret"
+   ],
+   "explanation": "Rüzgârı görmeyiz ama tenimizde hissederiz. Beş duyudan biriyle algılanması yeter."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "Hangi sözcük tek sözcükten değil, iki sözcüğün birleşmesinden oluşmuştur?",
+   "options": [
+    "Hanımeli",
+    "Çiçekçi",
+    "Yapraklar",
+    "Ağaçlık"
+   ],
+   "explanation": "“Hanım” ve “el” birleşip yeni bir varlığa ad olmuştur."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "prompt": "“Ordu, takım, sınıf” sözcüklerinin ortak özelliği nedir?",
+   "options": [
+    "Topluluk ismi olmaları",
+    "Özel isim olmaları",
+    "Fiil olmaları",
+    "Soyut isim olmaları"
+   ],
+   "explanation": "Bu sözcükler tekil göründüğü hâlde bir topluluğu anlatır."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "type": "tf",
+   "prompt": "Kişi adları özel isimdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ayşe, Mehmet gibi adlar büyük harfle başlar."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "type": "tf",
+   "prompt": "“Kitaplar” sözcüğü topluluk ismidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu sözcük -lar eki aldığı için çoğul isimdir."
+  },
+  {
+   "theme": "İsim Çeşitleri",
+   "type": "tf",
+   "prompt": "“Korku” somut bir isimdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Korku bir duygudur ve beş duyuyla algılanmaz, soyut isimdir."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "“Küçük kedi süt içti.” cümlesinde ismin özelliğini bildiren sözcük hangisidir?",
+   "options": [
+    "Küçük",
+    "Kedi",
+    "Süt",
+    "İçti"
+   ],
+   "explanation": "“Nasıl kedi?” sorusunun cevabı “küçük”tür. İsmi niteleyen sözcüklere sıfat denir."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "Hangi cümlede renk bildiren bir sıfat vardır?",
+   "options": [
+    "Mavi gömleğini giydi.",
+    "Yeni gömleğini giydi.",
+    "Geniş gömleğini giydi.",
+    "Uzun gömleğini giydi."
+   ],
+   "explanation": "“Mavi”, gömleğin rengini bildiriyor."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "“Beş öğrenci yarışmaya katıldı.” cümlesinde “beş” ne bildirir?",
+   "options": [
+    "Sayı",
+    "Renk",
+    "Biçim",
+    "Soru"
+   ],
+   "explanation": "“Kaç öğrenci?” sorusunun cevabıdır."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "“Şu ev bizim.” cümlesinde “şu” sözcüğünün görevi nedir?",
+   "options": [
+    "İsmi işaret etmek",
+    "İsmin rengini bildirmek",
+    "İsmin sayısını bildirmek",
+    "Fiili olumsuz yapmak"
+   ],
+   "explanation": "“Hangi ev?” sorusunun cevabı “şu”dur."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "Hangi cümlede sıfat vardır?",
+   "options": [
+    "Yorgun yolcu oturdu.",
+    "Yolcu hemen oturdu.",
+    "Yolcu trene bindi.",
+    "Yolcu bizi bekledi."
+   ],
+   "explanation": "“Nasıl yolcu?” sorusunun cevabı “yorgun”dur."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "“---- elmaları sepete koydu.” boşluğuna gelince ismi niteleyen sözcük hangisidir?",
+   "options": [
+    "Tatlı",
+    "Hızla",
+    "Dün",
+    "Birlikte"
+   ],
+   "explanation": "“Tatlı elmalar” sözünde tatlı, elmanın özelliğini bildirir."
+  },
+  {
+   "theme": "Sıfatlar",
+   "prompt": "“Koşan çocuk birden düştü.” cümlesinde çocuğu betimleyen sözcük hangisidir?",
+   "options": [
+    "Koşan",
+    "Çocuk",
+    "Birden",
+    "Düştü"
+   ],
+   "explanation": "“Koşan” fiilden türemiştir ama burada çocuğun hangi çocuk olduğunu anlatır."
+  },
+  {
+   "theme": "Sıfatlar",
+   "type": "tf",
+   "prompt": "“Hangi kitabı okudun?” cümlesinde “hangi” sözcüğü sorar ve bir isimden önce gelir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Hangi”, kitap ismini soru yoluyla belirtir."
+  },
+  {
+   "theme": "Sıfatlar",
+   "type": "tf",
+   "prompt": "“Güzel konuştu.” cümlesinde “güzel” bir ismi niteler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Burada “güzel”, konuşma işinin nasıl yapıldığını bildirir, bir ismi değil fiili etkiler."
+  },
+  {
+   "theme": "Sıfatlar",
+   "type": "tf",
+   "prompt": "“Yuvarlak masa” sözünde “yuvarlak” biçim bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Nasıl masa?” sorusuna cevap verir."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "“Ayşe geldi. O çok mutluydu.” cümlelerinde “o” kimin yerine kullanılmıştır?",
+   "options": [
+    "Ayşe",
+    "Konuşan kişi",
+    "Dinleyen kişi",
+    "Bütün sınıf"
+   ],
+   "explanation": "İsmin yerini tutan sözcüklere zamir denir."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "Hangisi kişi zamiridir?",
+   "options": [
+    "Biz",
+    "Kitap",
+    "Güzel",
+    "Koştu"
+   ],
+   "explanation": "Kişi zamirleri ben, sen, o, biz, siz ve onlardır."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "“Bunu hemen dolaba koy.” cümlesinde bir varlığın yerini tutan sözcük hangisidir?",
+   "options": [
+    "Bunu",
+    "Hemen",
+    "Dolaba",
+    "Koy"
+   ],
+   "explanation": "“Bunu”, işaret ederek bir varlığın yerini tutmuştur."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "Hangi cümlede “bu” bir ismin yerini tutar?",
+   "options": [
+    "Bu benim çantam.",
+    "Bu çanta benim.",
+    "Bu ev büyük.",
+    "Bu soru kolay."
+   ],
+   "explanation": "Zamirden hemen sonra belirttiği isim gelmez. “Bu çanta” sözünde ise “bu” ismi belirtir."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "“Dün size kim geldi?” cümlesinde soru yoluyla ismin yerini tutan sözcük hangisidir?",
+   "options": [
+    "Kim",
+    "Dün",
+    "Size",
+    "Geldi"
+   ],
+   "explanation": "“Kim” sorusunun cevabı bir isimdir: Ali geldi."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "“Herkes hemen bahçeye çıktı.” cümlesinde kişileri belirsiz olarak anlatan sözcük hangisidir?",
+   "options": [
+    "Herkes",
+    "Hemen",
+    "Bahçeye",
+    "Çıktı"
+   ],
+   "explanation": "“Herkes”, “biri”, “bazıları” belirsizlik bildiren zamirlerdir."
+  },
+  {
+   "theme": "Zamirler",
+   "prompt": "“Mert kitabını aldı. Mert kitabını okudu.” cümlelerinde tekrar nasıl önlenir?",
+   "options": [
+    "İkinci “Mert” yerine “o” yazılır.",
+    "İki cümlenin sonuna ünlem konur.",
+    "“Kitabını” sözcüğü iki kez daha yazılır.",
+    "“Mert” sözcüğü küçük harfle yazılır."
+   ],
+   "explanation": "Zamirler, aynı ismi tekrarlamamızı önler."
+  },
+  {
+   "theme": "Zamirler",
+   "type": "tf",
+   "prompt": "“Ben” sözcüğü konuşan kişinin adının yerini tutar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Konuşan kişi adını söylemek yerine “ben” der."
+  },
+  {
+   "theme": "Zamirler",
+   "type": "tf",
+   "prompt": "“Onlar parka gitti.” cümlesinde zamir yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Onlar” birden çok kişinin yerini tutan bir zamirdir."
+  },
+  {
+   "theme": "Zamirler",
+   "type": "tf",
+   "prompt": "Zamirler fiillerin yerini tutar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Zamirler isimlerin yerini tutar."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "Hangi cümlede karşılaştırma vardır?",
+   "options": [
+    "Ali, Can’dan uzundur.",
+    "Ali çok uzundur.",
+    "Ali basketbol oynar.",
+    "Ali ile Can geldi."
+   ],
+   "explanation": "Karşılaştırmada iki varlık bir özellik bakımından kıyaslanır."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "“Sınavı kazanmak için çok çalıştı.” cümlesinde hangi anlam vardır?",
+   "options": [
+    "Amaç",
+    "Karşılaştırma",
+    "Tahmin",
+    "Benzetme"
+   ],
+   "explanation": "Çalışmasının amacı sınavı kazanmaktır."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "Hangi cümlede tahmin vardır?",
+   "options": [
+    "Galiba yağmur yağacak.",
+    "Yağmur dün yağdı.",
+    "Yağmur şu an yağıyor.",
+    "Yağmur yağınca ıslandık."
+   ],
+   "explanation": "“Galiba” kesin olmayan bir düşünce bildirir."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "“En” sözcüğü “En çalışkan öğrenci odur.” cümlesine hangi anlamı katar?",
+   "options": [
+    "Karşılaştırma",
+    "Amaç",
+    "Olumsuzluk",
+    "Soru"
+   ],
+   "explanation": "Öğrenci, ötekilerin hepsiyle karşılaştırılıp üstün görülmüştür."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "“Seni görmek üzere geldim.” cümlesindeki “üzere” yerine hangisi gelebilir?",
+   "options": [
+    "için",
+    "gibi",
+    "kadar",
+    "ama"
+   ],
+   "explanation": "“Üzere” burada amaç bildirir: Seni görmek için geldim."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "Hangi sözcük cümleye tahmin anlamı katar?",
+   "options": [
+    "Herhâlde",
+    "Kesinlikle",
+    "Çünkü",
+    "Daha"
+   ],
+   "explanation": "“Herhâlde gelmeyecek.” cümlesinde söyleyen emin değildir."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "prompt": "“Bu yol öbüründen ---- kısadır.” boşluğuna karşılaştırma bildiren hangi sözcük gelir?",
+   "options": [
+    "daha",
+    "belki",
+    "için",
+    "çünkü"
+   ],
+   "explanation": "“Daha”, iki şeyi karşılaştırırken kullanılır."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "type": "tf",
+   "prompt": "“Belki yarın gelir.” cümlesi kesin bir bilgi bildirmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Belki” olasılık ve tahmin anlatır."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "type": "tf",
+   "prompt": "“Süt almak için markete gitti.” cümlesi tahmin bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Markete gitmenin amacı söylenmiştir."
+  },
+  {
+   "theme": "Karşılaştırma, Amaç ve Tahmin",
+   "type": "tf",
+   "prompt": "“Kışın geceler gündüzlerden uzundur.” cümlesinde iki şey karşılaştırılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Gece ile gündüz, süreleri bakımından karşılaştırılmıştır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi cümlenin yazımı doğrudur?",
+   "options": [
+    "Yarın İzmir’e gideceğiz.",
+    "Yarın izmir’e gideceğiz.",
+    "Yarın İzmire gideceğiz.",
+    "yarın İzmir’e gideceğiz."
+   ],
+   "explanation": "Özel isim büyük harfle başlar, aldığı ek kesme işaretiyle ayrılır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "“Saat kaçta geleceksin” cümlesinin sonuna hangi işaret konur?",
+   "options": [
+    "Soru işareti",
+    "Nokta",
+    "Ünlem",
+    "Virgül"
+   ],
+   "explanation": "Cevap bekleyen cümlelerin sonuna soru işareti konur."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "“Pazardan elma, armut, üzüm aldık.” cümlesinde virgül neden kullanılmıştır?",
+   "options": [
+    "Eş görevli sözcükleri ayırmak için",
+    "Cümlenin bittiğini göstermek için",
+    "Sevinç duygusunu belirtmek için",
+    "Özel isme gelen eki ayırmak için"
+   ],
+   "explanation": "Virgül, art arda sıralanan sözcüklerin arasına konur."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi sözcük doğru yazılmıştır?",
+   "options": [
+    "Yalnız",
+    "Yanlız",
+    "Yalnıs",
+    "Yannız"
+   ],
+   "explanation": "“Yalnız” sözcüğü “yalın”dan gelir. “Yanlış” ise “yanılmak”tan gelir."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi cümlede “de” doğru yazılmıştır?",
+   "options": [
+    "Sen de bizimle gel.",
+    "Sende bizimle gel.",
+    "Kitap ev de kaldı.",
+    "Bahçe de oynadık."
+   ],
+   "explanation": "“Dahi, bile” anlamındaki “de” ayrı yazılır. Bulunma bildiren ek bitişik yazılır: evde."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "“Eyvah, geç kaldım” cümlesinin sonuna hangi işaret gelir?",
+   "options": [
+    "Ünlem işareti",
+    "Soru işareti",
+    "Virgül",
+    "İki nokta"
+   ],
+   "explanation": "Korku, sevinç ve şaşkınlık bildiren cümlelerin sonuna ünlem konur."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi sözcük doğru yazılmıştır?",
+   "options": [
+    "Herkes",
+    "Herkez",
+    "Her kes",
+    "Herkeş"
+   ],
+   "explanation": "“Herkes” sözcüğü s ile ve bitişik yazılır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "type": "tf",
+   "prompt": "Soru eki “mi” kendinden önceki sözcüğe bitişik yazılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Geldin mi?” cümlesindeki gibi her zaman ayrı yazılır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "type": "tf",
+   "prompt": "Cümleler büyük harfle başlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Her cümlenin ilk harfi büyük yazılır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "type": "tf",
+   "prompt": "Gün ve ay adları cümle içinde her zaman büyük harfle başlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Belli bir tarih bildirmiyorsa küçük yazılır: “Her pazartesi yüzerim.” Belli tarihte büyük yazılır: “29 Ekim 1923”."
+  }
+ ]
+}

@@ -1,5 +1,41 @@
 [
  {
+  "id": "5-turkce",
+  "grade": "5",
+  "subject": "Türkçe",
+  "count": 100
+ },
+ {
+  "id": "5-matematik",
+  "grade": "5",
+  "subject": "Matematik",
+  "count": 92
+ },
+ {
+  "id": "5-fen",
+  "grade": "5",
+  "subject": "Fen Bilimleri",
+  "count": 108
+ },
+ {
+  "id": "5-sosyal",
+  "grade": "5",
+  "subject": "Sosyal Bilgiler",
+  "count": 76
+ },
+ {
+  "id": "5-din",
+  "grade": "5",
+  "subject": "Din Kültürü ve Ahlak Bilgisi",
+  "count": 72
+ },
+ {
+  "id": "5-ingilizce",
+  "grade": "5",
+  "subject": "İngilizce",
+  "count": 80
+ },
+ {
   "id": "6-turkce",
   "grade": "6",
   "subject": "Türkçe",
