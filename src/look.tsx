@@ -1,8 +1,43 @@
 // Small pieces of the look, without Firebase: the solo practice page uses only these.
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Back, goHome } from './back.tsx';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
+
+/**
+ * A prompt in parts: the text to read and the question itself (`root`, written bold), which is its last sentence or,
+ * when a text follows it, its first line. Without a clear question the whole prompt is the question.
+ */
+export type PromptParts = { text: string; root: string; after: string };
+export const splitPrompt = (prompt: string): PromptParts => {
+  const whole = { text: '', root: prompt, after: '' };
+  const speaks = (line: string) => /^\p{L}[\p{L} .]{0,20}: /u.test(line);
+  if (!/\?(\s*\([^()]*\))?$/.test(prompt)) {
+    const line = prompt.indexOf('\n');
+    return line > 10 && prompt[line - 1] === '?' && !speaks(prompt) ? { text: '', root: prompt.slice(0, line), after: prompt.slice(line) } : whole;
+  }
+  for (const found of [...prompt.matchAll(/[.!?…:][”"’)]*\s+|\)\s+(?=Bu )|\n+/g)].reverse()) {
+    const at = found.index + found[0].length;
+    const text = prompt.slice(0, at), root = prompt.slice(at);
+    // "Hz. Ömer", "19. yüzyıl", "M.Ö. 3000", the inside of a quotation and what goes on after it are not a new sentence.
+    const clear = /^(Bu|Buna|Bunun|Aşağıda\p{L}*|Hangi\p{L}*|Which|What) /u.test(root);
+    if ((!clear && /(^|[\s(“"])(\d+|\p{Lu}\p{L}{0,2}|\p{Lu}\.\p{Lu})\.\s+$/u.test(text)) || !/^([\p{Lu}\d“"_]|\p{L}\()/u.test(root)) continue;
+    if ((text.match(/“/g)?.length ?? 0) !== (text.match(/”/g)?.length ?? 0) || (text.match(/"/g)?.length ?? 0) % 2 === 1) continue;
+    return speaks(root) || root.length < 10 || text.length < 10 ? whole : { text, root, after: '' };
+  }
+  return whole;
+};
+
+export const Prompt = ({ of, className, style }: { of: { type?: 'mc' | 'tf'; prompt: string }; className?: string; style?: CSSProperties }) => {
+  const { text, root, after } = of.type === 'tf' ? { text: '', root: of.prompt, after: '' } : splitPrompt(of.prompt);
+  return (
+    <h1 className={className} style={style}>
+      {text && <span className="passage">{text}</span>}
+      <span className={text || after ? 'root' : ''}>{root}</span>
+      {after && <span className="passage">{after}</span>}
+    </h1>
+  );
+};
 
 /** The sign before an option: A) B) C) D), or D) Y) for Doğru / Yanlış. */
 export const signOf = (type: 'mc' | 'tf', i: number): string => `${(type === 'tf' ? ['D', 'Y'] : LETTERS)[i]})`;

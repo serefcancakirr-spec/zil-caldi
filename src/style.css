@@ -1,5 +1,5 @@
-/* "Kara tahta": a green wall, slate boards in a wooden frame, white and yellow chalk. */
-:root { color-scheme: dark; --wall: #234a3c; --slate: #1c3d31; --deep: #16332a; --wood: #b98a52; --chalk: #fff; --yellow: #ffd970; --line: rgb(255 255 255 / .28); --ink: #16332a; --red: #b3202c; --coral: #ffb9ad; --mint: #a5ebc7; }
+/* "Kara tahta": a green wall, slate boards in a wooden frame, off-white and pale yellow chalk (bright white dazzled on the smart board). */
+:root { color-scheme: dark; --wall: #234a3c; --slate: #1c3d31; --deep: #16332a; --wood: #a07a4c; --chalk: #ece9dc; --yellow: #f0d58a; --line: rgb(255 255 255 / .28); --ink: #16332a; --red: #b3202c; --coral: #ffb9ad; --mint: #a5ebc7; }
 * { box-sizing: border-box; min-width: 0; }
 body { margin: 0; background: var(--wall); color: var(--chalk); font: 600 18px/1.4 'Baloo 2', 'Trebuchet MS', sans-serif; }
 h1, h2, p, ol { margin: 0; }
@@ -37,15 +37,16 @@ button:disabled { cursor: default; }
 
 .time-bar { height: 14px; border-radius: 7px; background: var(--line); overflow: hidden; }
 .time-bar div { height: 100%; background: var(--yellow); transition: width .2s linear; }
-.tile { display: flex; align-items: center; gap: .6em; width: 100%; padding: .5em .6em; border: 0; border-bottom: 2px solid var(--line); background: none; color: var(--chalk); font-weight: 800; line-height: 1.15; text-align: left; overflow-wrap: anywhere; }
+.tile { display: flex; align-items: center; gap: .6em; width: 100%; padding: .5em .6em; border: 2px solid #9db8ab; border-radius: 10px; background: var(--wall); color: var(--chalk); font-weight: 700; line-height: 1.15; text-align: left; overflow-wrap: anywhere; }
 .letter { flex: none; min-width: 1.4em; color: var(--yellow); font-weight: 800; }
 .prompt { padding-top: 4px; white-space: pre-line; font-size: 23px; line-height: 1.25; }
+.passage { font-weight: 500; }
+.root { display: block; font-size: 1.08em; } .passage + .root { margin-top: .4em; }
 
 .play { gap: 14px; }
-.choices { display: grid; }
-.choices .tile { min-height: 68px; font-size: 21px; }
-.choices .tile:first-child { border-top: 2px solid var(--line); }
-.choices .chosen { outline: 4px dashed var(--yellow); outline-offset: -5px; border-radius: 34px; }
+.choices { display: grid; gap: 10px; }
+.choices .tile { min-height: 64px; font-size: 21px; }
+.choices .chosen { border: 4px dashed var(--yellow); border-radius: 34px; }
 .choices .faded { opacity: .6; }
 .play-note { min-height: 26px; text-align: center; }
 .play-foot { display: flex; justify-content: space-between; font-weight: 800; }
@@ -92,7 +93,7 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 
 /* Practising alone. */
 .wide { width: 100%; }
-.tile.right-one { outline: 4px solid var(--yellow); outline-offset: -5px; border-radius: 34px; color: var(--yellow); } .tile.wrong-one, .wrong-one .letter { color: var(--coral); }
+.tile.right-one { border: 4px solid var(--yellow); border-radius: 34px; color: var(--yellow); } .tile.wrong-one { border-color: var(--coral); } .tile.wrong-one, .wrong-one .letter { color: var(--coral); }
 .tile.other { font-weight: 600; }
 .tile small { display: block; font-size: 16px; font-weight: 600; }
 .told { scroll-margin-bottom: 110px; } .told .added { margin-top: 6px; } .told h2, .told .added { color: var(--yellow); }
@@ -118,7 +119,9 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .b-question { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2em; }
 .b-question h1 { white-space: pre-line; }
 .b-label { font-size: 1.5em; margin-top: 1em; color: #cfe0d8; }
-.b-tiles .tile { padding-inline: .2em; } .b-tiles .tile:last-child { border-bottom: 0; }
+.b-tiles { display: grid; gap: .45em; } .b-tiles .tile { padding: .32em .6em; border-width: .09em; border-radius: .4em; }
+.wide-one { display: flex; flex-direction: column; align-items: stretch; justify-content: space-evenly; gap: .8em; }
+.wide-one .b-tiles { grid-template-columns: 1fr 1fr; gap: .45em .8em; } .wide-one .b-label { margin-top: .4em; }
 .b-foot { display: flex; align-items: center; gap: 1.25em; } .b-foot .time-bar { flex: 1; height: 1.1em; border-radius: 1em; } .b-foot > span { font-size: 1.9em; font-weight: 800; }
 .b-bars { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-around; }
 .b-bars > div { display: flex; align-items: center; gap: 1.25em; }

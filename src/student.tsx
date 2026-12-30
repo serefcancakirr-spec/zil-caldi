@@ -4,7 +4,7 @@ import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
 import { numberText, type GameState, type Result } from './game-data.ts';
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
-import { Bell, Brand, Message, Offline, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 export function Student({ code }: { code: string }) {
   const { uid, failed } = useUid();
@@ -185,7 +185,7 @@ function Question({ back, code, uid, state, name, total }: { back: () => void; c
   return (
     <main className="page narrow play">
       <Brand back={back} right={state.fun ? 'Eğlence' : numberText(state)} />
-      <h1 className="prompt">{question.prompt}</h1>
+      <Prompt className="prompt" of={question} />
       <TimeBar left={left} of={state.durationMs ?? 0} />
       <div className="choices">
         {question.options.map((option, i) => (

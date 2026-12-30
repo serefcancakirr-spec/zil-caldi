@@ -8,7 +8,7 @@ echo "== typecheck, builds and model tests"
 pnpm run typecheck & A=$!
 pnpm run build > /dev/null & B=$!
 VITE_EMULATOR=1 pnpm exec vite build --outDir dist-test > /dev/null & C=$!
-node --test --test-reporter=spec tests/model.test.ts tests/solo-model.test.ts & D=$!
+node --test --test-reporter=spec tests/model.test.ts tests/solo-model.test.ts tests/prompt.test.ts & D=$!
 wait $A; wait $B; wait $C; wait $D
 pnpm exec vite preview --outDir dist-test --host 127.0.0.1 --port 4190 --strictPort > /dev/null &
 SERVE=$!

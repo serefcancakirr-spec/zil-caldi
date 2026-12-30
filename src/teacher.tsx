@@ -8,7 +8,7 @@ import { numberText } from './game-data.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
 import { SoloQr, JoinQr } from './qr.tsx';
-import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue } from './shared.tsx';
+import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue, Prompt } from './shared.tsx';
 import { AskToJoin, hasAsked, Invite, noteAsked, TeacherList, type Request } from './teachers.tsx';
 
 export function Teacher() {
@@ -348,7 +348,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
           <p className="small strong">
             {numberText(state)} · {state.question.label}
           </p>
-          <h1 className="card prompt">{state.question.prompt}</h1>
+          <Prompt className="card prompt" of={state.question} />
           <p className="answer">
             Doğru cevap: <strong>{view.correctText}</strong>
           </p>

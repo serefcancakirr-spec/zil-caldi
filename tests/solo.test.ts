@@ -34,7 +34,7 @@ test('a student practises alone and clears the mistakes', { timeout: 90000 }, as
   const seen = new Set<string>();
   for (let i = 0; i < 10; i++) {
     await page.getByText(`Soru ${i + 1} / 10`).waitFor();
-    const prompt = await page.locator('.prompt').innerText();
+    const prompt = await page.locator('.prompt').evaluate((e: HTMLElement) => e.textContent ?? '');
     seen.add(prompt);
     assert.ok(fizik.questions.some((q) => q.theme === 'Elektrik ve Manyetizma' && q.prompt === prompt), prompt);
     if (i === 0) await shot(page, 's2-soru');

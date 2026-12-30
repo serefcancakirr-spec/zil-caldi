@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Ask, goHome, useBack } from './back.tsx';
 import { mix, pickQuestions, prepare, targetOf, type PlayQuestion, type Pool, type SeedQuestion } from './game-model.ts';
-import { Bell, Brand, Message, Picks, signOf, TimeBar } from './look.tsx';
+import { Bell, Brand, Message, Picks, Prompt, signOf, TimeBar } from './look.tsx';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed, SOLO } from './question-pools.ts';
 import { afterAnswer, mistakeGroups, parseMistakes, repeatRound, ROUND, stillAsked, type Mistake } from './solo-model.ts';
 
@@ -220,7 +220,7 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
     <main className="page narrow play solo">
       <Brand back={back} right={`Soru ${index + 1} / ${questions.length}`} />
       <TimeBar left={index + 1} of={questions.length} />
-      <h1 className="prompt">{q.prompt}</h1>
+      <Prompt className="prompt" of={q} />
       <div className="choices">
         {q.options.map((option, i) => {
           const mark = chosen === null ? '' : i === q.correct ? 'right-one' : i === chosen ? 'wrong-one' : 'other';

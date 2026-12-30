@@ -4,9 +4,24 @@ import { numberText, type GameState, type Live } from './game-data.ts';
 import { cleanCode, showCode, showPoints } from './game-model.ts';
 import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
-import { Bell, Brand, Message, Offline, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
+
+/** The largest writing that fits on the slate: `--fit` goes down from 1.2 until nothing is cut off. */
+const fitted = (slate: HTMLElement | null) => {
+  if (!slate) return;
+  const measure = () => {
+    for (let fit = 120; fit >= 60; fit -= 4) {
+      slate.style.setProperty('--fit', `${fit / 100}`);
+      if (slate.scrollHeight <= slate.clientHeight) return;
+    }
+  };
+  measure();
+  void document.fonts.ready.then(measure);
+  window.addEventListener('resize', measure);
+  return () => window.removeEventListener('resize', measure);
+};
 
 /** Long texts get a smaller size so that everything stays on the screen. */
 const sizeOf = (length: number, steps: [number, string][]): string => steps.find(([max]) => length <= max)?.[1] ?? steps[steps.length - 1][1];
@@ -72,15 +87,18 @@ function Shown({ code, back }: { code: string; back: () => void }) {
   if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} />;
   else if ((state.phase === 'question' || state.phase === 'closed') && q) {
     const longest = Math.max(...q.options.map((o) => o.length));
+    // A long text goes over the whole width with the options under it; a list of short lines stays on the left.
+    const breaks = q.prompt.split('\n').length - 1;
+    const wide = q.prompt.length > 150 && breaks < 3;
     body = (
       <>
         <Brand right={number} />
-        <div className="card slate b-question">
+        <div key={`${wide} ${q.prompt}`} ref={wide ? fitted : undefined} className={`card slate b-question ${wide ? 'wide-one' : ''}`}>
           <div>
-            <h1 style={{ fontSize: sizeOf(q.prompt.length + 30 * (q.prompt.split('\n').length - 1), [[60, '3.8em'], [110, '3.1em'], [180, '2.6em'], [260, '2.1em'], [9999, '1.8em']]) }}>{q.prompt}</h1>
+            <Prompt of={q} style={{ fontSize: wide ? 'calc(2.3em * var(--fit))' : sizeOf(q.prompt.length + 30 * breaks, [[60, '3.6em'], [110, '3em'], [180, '2.5em'], [260, '2.1em'], [9999, '1.75em']]) }} />
             <p className="b-label">{q.label}</p>
           </div>
-          <div className="b-tiles" style={{ fontSize: sizeOf(longest, [[24, '2.8em'], [40, '2.3em'], [60, '1.95em'], [70, '1.85em'], [9999, '1.7em']]) }}>
+          <div className="b-tiles" style={{ fontSize: wide ? 'calc(2.05em * var(--fit))' : sizeOf(longest, [[24, '2.6em'], [40, '2.2em'], [60, '1.85em'], [9999, '1.65em']]) }}>
             {q.options.map((option, i) => (
               <div key={option} className="tile">
                 <span className="letter">{signOf(q.type, i)}</span>
