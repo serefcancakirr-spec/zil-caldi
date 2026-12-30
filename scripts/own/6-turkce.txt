@@ -1,0 +1,290 @@
+# @ Sözcükte Anlam
+? “Bu keskin sözler herkesi üzdü.” cümlesinde “keskin” sözcüğü hangi anlamda kullanılmıştır?
+= Mecaz | Gerçek | Terim | Eş sesli
+> “Keskin” burada bıçakla ilgili değildir, “kırıcı, sert” demektir.
+? “Yüz” sözcüğü hangi cümlede sayı anlamındadır?
+= Bahçeye yüz fidan diktik. | Yüzünü soğuk suyla yıkadı. | Her yaz denizde yüzer. | Yastığın yüzünü değiştirdi.
+> Ötekilerde “yüz” sırasıyla çehre, yüzme işi ve kılıf anlamındadır. Bunlar eş sesli ve çok anlamlı kullanımlardır.
+? “Kırmızı” sözcüğünün eş anlamlısı hangisidir?
+= Al | Ak | Kara | Mor
+> Al bayrak, kırmızı bayrak demektir. Ak beyaz, kara ise siyah anlamına gelir.
+? “Cömert” sözcüğünün zıt anlamlısı hangisidir?
+= Cimri | Eli açık | Yardımsever | Zengin
+> Cömert, elindekini paylaşan kişidir. Cimri ise paylaşmaktan kaçınır.
+? “Göz” sözcüğü hangi cümlede gerçek anlamıyla kullanılmıştır?
+= Gözüne toz kaçtı. | Masanın gözünde kalem var. | İğnenin gözünden ipi geçirdi. | Bu işte gözüm yok.
+> Gerçek anlam, sözcüğün akla gelen ilk anlamıdır: görme organı.
+? “Kulak vermek” deyiminin anlamı hangisidir?
+= Dikkatle dinlemek | Fısıldamak | Duymamak | Kulağını kapatmak
+> Deyimler genellikle gerçek anlamından farklı bir anlam taşır.
+? “Damlaya damlaya göl olur.” atasözü neyi öğütler?
+= Tutumlu olmayı | Yüzmeyi öğrenmeyi | Acele etmeyi | Yalnız kalmayı
+> Küçük birikimler zamanla büyür.
+? Aşağıdakilerden hangisi yansıma sözcüktür?
+= Şırıltı | Işıltı | Mutluluk | Yağmur
+> Yansıma sözcükler doğadaki seslerden doğar. “Şırıltı” su sesinden gelir, “ışıltı” ise görüntüyle ilgilidir.
+T “Nota” sözcüğü müzik alanının bir terimidir.
+> Bir bilim, sanat ya da spor alanına özgü sözcüklere terim denir.
+F “Ağır çanta” sözünde “ağır” mecaz anlamlıdır.
+> Çantanın kütlesi anlatıldığı için gerçek anlamlıdır. “Ağır söz” deseydik mecaz olurdu.
+# @ Cümlede Anlam
+? Aşağıdaki cümlelerden hangisi özneldir (kişiden kişiye değişir)?
+= En güzel mevsim sonbahardır. | Bir yıl on iki aydır. | Ankara başkenttir. | Su 0 °C’de donar.
+> “En güzel” kişisel bir beğenidir. Ötekiler kanıtlanabilir, yani nesneldir.
+? Aşağıdaki cümlelerden hangisi nesneldir?
+= Kitap 120 sayfadır. | Kitap çok sürükleyici. | Yazarın dili harika. | Kapak hiç hoş değil.
+> Sayfa sayısı sayılıp kanıtlanabilir.
+? “Çok çalıştığı için sınavı kazandı.” cümlesinde hangi ilişki vardır?
+= Neden-sonuç | Amaç-sonuç | Koşul | Karşılaştırma
+> Kazanmasının nedeni çok çalışmasıdır.
+? “Ödevini bitirirsen parka gideriz.” cümlesinde hangi ilişki vardır?
+= Koşul | Neden-sonuç | Amaç-sonuç | Benzetme
+> Parka gitmek, ödevin bitmesi koşuluna bağlıdır.
+? “Sınava hazırlanmak için erken kalktı.” cümlesi neyi bildirir?
+= Amaç | Koşul | Karşılaştırma | Tahmin
+> “Hangi amaçla erken kalktı?” sorusunun cevabı “sınava hazırlanmak için”dir.
+? Aşağıdakilerden hangisi karşılaştırma cümlesidir?
+= Bu yol ötekinden daha kısa. | Yarın okul var. | Kapıyı yavaşça açtı. | Lütfen sessiz ol.
+> “-den daha” sözleri iki yolu karşılaştırır.
+? “Galiba bu akşam yağmur yağacak.” cümlesinde ne anlatılmıştır?
+= Tahmin | Kesinlik | Pişmanlık | Öneri
+> “Galiba” sözcüğü kesin olmayan bir düşünceyi bildirir.
+? “Keşke seni dinleseydim.” cümlesinde hangi duygu vardır?
+= Pişmanlık | Sevinç | Merak | Gurur
+> “Keşke” yapılmamış bir şeye duyulan üzüntüyü anlatır.
+T “Bence bu film çok uzun.” cümlesi kişisel görüş bildirir.
+> “Bence” sözcüğü, söylenenin kişisel olduğunu gösterir.
+F “Kitap okumayı deneyebilirsin.” cümlesi bir şikâyet bildirir.
+> Bu cümle bir öneridir. Şikâyette hoşnutsuzluk anlatılır.
+# @ Paragraf
+? “Arılar çiçekten çiçeğe konar, polen taşır. Onlar olmasa birçok meyve yetişmez. Arıları korumak, soframızı korumaktır.” Bu metnin ana düşüncesi nedir?
+= Arıları korumalıyız. | Arılar çok hızlı uçar. | Meyve yemek sağlıklıdır. | Çiçekler güzel kokar.
+> Metin, arıların önemini anlatıp son cümlede korunmaları gerektiğini söyler.
+? “Sabah çantasını hazırladı. Otobüse son anda yetişti. Müzeye varınca derin bir nefes aldı.” Metinde olaylar neye göre sıralanmıştır?
+= Oluş sırasına | Önem sırasına | Alfabetik sıraya | Neden-sonuca
+> Olaylar sabahtan başlayıp gerçekleştiği sırayla anlatılmıştır.
+? “Odanın köşesinde eski bir saat, duvarda soluk bir resim, yerde mavi bir halı vardı.” Bu cümlede hangi anlatım biçimi vardır?
+= Betimleme | Tartışma | Öyküleme | Açıklama
+> Betimleme, varlıkları sözcüklerle resmetmektir. Okur, odayı gözünde canlandırır.
+? “Balinalar balık değildir. Akciğerleriyle solunum yapar ve yavrularını emzirirler.” Bu metnin konusu nedir?
+= Balinaların özellikleri | Balık avcılığı | Denizlerin kirliliği | Akciğer hastalıkları
+> Konu, “Metin neden söz ediyor?” sorusunun cevabıdır.
+? “Kütüphane çok sessizdi. ---- Yalnız sayfaların hışırtısı duyuluyordu.” Boşluğa hangisi gelmelidir?
+= Kimse konuşmuyordu. | Herkes bağırıyordu. | Dışarıda maç vardı. | Müzik çok yüksekti.
+> Önceki ve sonraki cümle sessizliği anlatır, araya bunu destekleyen cümle gelir.
+? “Ada küçüktü. Evleri beyazdı. Matematik zor bir derstir. Sokakları dardı.” Anlatımın akışını hangi cümle bozar?
+= Matematik zor bir derstir. | Ada küçüktü. | Evleri beyazdı. | Sokakları dardı.
+> Öteki cümleler adayı anlatır, bu cümle konuyla ilgisizdir.
+? “Dedem her sabah bahçeye iner, ağaçlarıyla konuşurdu. Kuruyan bir dal görse günlerce üzülürdü.” Bu metne göre dede nasıl biridir?
+= Doğayı seven | Sabırsız | Kıskanç | Unutkan
+> Ağaçlarla konuşması ve kuruyan dala üzülmesi doğa sevgisini gösterir.
+? “Geri dönüşüm su ve enerji tasarrufu sağlar. Ayrıca çöp miktarını azaltır.” Metne en uygun başlık hangisidir?
+= Geri Dönüşümün Yararları | Suyun Önemi | Enerji Çeşitleri | Çöp Kamyonları
+> Başlık metnin bütününü kapsamalıdır. Metin geri dönüşümün yararlarını sayar.
+T Ana düşünce, yazarın okura vermek istediği temel mesajdır.
+> Yardımcı düşünceler bu mesajı destekler.
+F Hikâye edici metinlerde kişi, yer ve zaman bulunmaz.
+> Olay, kişi, yer ve zaman hikâyenin temel öğeleridir.
+# @ Söz Sanatları
+? “Aslan gibi güçlü bir pehlivandı.” cümlesinde hangi söz sanatı vardır?
+= Benzetme | Kişileştirme | Abartma | Konuşturma
+> Pehlivan güç yönünden aslana benzetilmiştir. “Gibi” benzetme sözcüğüdür.
+? “Rüzgâr bütün gece kapımızda ağladı.” cümlesinde hangi söz sanatı vardır?
+= Kişileştirme | Benzetme | Karşıtlık | Abartma
+> Ağlamak insana özgüdür. İnsan özelliği rüzgâra verilmiştir.
+? “Tilki: ‘Peynirini bana verir misin?’ dedi.” cümlesinde hangi söz sanatı vardır?
+= Konuşturma | Abartma | Karşıtlık | Benzetme
+> İnsan dışındaki bir varlık konuşturulmuştur. Fabllarda sık görülür.
+? “Seni bin yıl bekledim.” cümlesinde hangi söz sanatı vardır?
+= Abartma | Kişileştirme | Konuşturma | Benzetme
+> Bir insan bin yıl bekleyemez, durum olduğundan büyük anlatılmıştır.
+? “Ağlarım, güldüğüm günleri andıkça.” dizesinde hangi sözcükler karşıtlık oluşturur?
+= Ağlarım – güldüğüm | Güldüğüm – günleri | Günleri – andıkça | Ağlarım – andıkça
+> Ağlamak ile gülmek zıt kavramlardır. Zıtların bir arada kullanılmasına karşıtlık (tezat) denir.
+? “Pamuk gibi bulutlar gökyüzünü kapladı.” cümlesinde bulutlar neye benzetilmiştir?
+= Pamuğa | Gökyüzüne | Kara | Suya
+> Beyazlık ve yumuşaklık yönünden pamuğa benzetilmiştir.
+? Aşağıdaki cümlelerden hangisinde kişileştirme vardır?
+= Güneş bize gülümsedi. | Güneş doğudan doğar. | Güneş çok sıcaktı. | Güneş bir yıldızdır.
+> Gülümsemek insana özgü bir davranıştır.
+? Aşağıdaki cümlelerden hangisinde abartma vardır?
+= Sesi dağları yıktı. | Sesi biraz kısıktı. | Sesini herkes duydu. | Sesi babasına benziyor.
+> Bir ses dağları yıkamaz, sesin gürlüğü çok büyütülerek anlatılmıştır.
+F “Buz gibi su içtim.” cümlesinde kişileştirme vardır.
+> Su, soğukluk yönünden buza benzetilmiştir; bu bir benzetmedir.
+T Konuşturma sanatının olduğu yerde kişileştirme de vardır.
+> Konuşmak insana özgüdür. Konuşan ağaç ya da hayvan kişileştirilmiş olur.
+# @ Kök ve Ekler
+? “Çiçekçilik” sözcüğünün kökü hangisidir?
+= çiçek | çiçekçi | çi | çiçekçil
+> Çiçek + çi + lik. Kök, sözcüğün anlamlı en küçük parçasıdır.
+? Aşağıdaki sözcüklerden hangisi yapım eki almıştır?
+= Tuzluk | Evler | Kapıda | Kalemi
+> “-luk” eki tuzdan yeni bir varlık adı türetir. Ötekiler çekim eki almıştır.
+? “Balık” sözcüğü neden köktür?
+= “Bal” ile anlamca ilgisi olmadığı için | Kısa olduğu için | Bir hayvan adı olduğu için | Beş harfli olduğu için
+> Kök bulunurken anlam ilişkisi korunmalıdır. Balık, baldan türememiştir.
+? “Uyku” sözcüğü hangi kökten türemiştir?
+= uyu- | uyar- | uy- | uyku-
+> Uyku, uyumak eylemiyle ilgilidir: uyu- + -ku. Ek gelince kökün sonundaki “u” düşmüştür.
+? “Tatlı” sözcüğündeki “-lı” eki sözcüğe hangi anlamı katar?
+= İçinde bulunma | Yokluk | Çokluk | Meslek
+> Tatlı, tadı olan demektir. Yokluk bildiren ek “-sız”dır.
+? Hangi sözcükteki ek, meslek adı yapmıştır?
+= Balıkçı | Balıklı | Balıksız | Balıklar
+> “-çı” eki burada balık tutan ya da satan kişiyi anlatır.
+? “Gözlük, kitaplık, tuzluk” sözcüklerinin ortak özelliği nedir?
+= Yapım eki almış olmaları | Çoğul olmaları | Eylem olmaları | Ek almamış olmaları
+> Hepsi “-lık” ekiyle adlardan türemiş yeni adlardır.
+? “Gözlükçülerden” sözcüğünde kaç tane yapım eki vardır?
+= 2 | 1 | 3 | 4
+> Yapım ekleri “-lük” ve “-çü”dür. “-ler” ve “-den” çekim ekleridir.
+T “Kitaplık” sözcüğündeki “-lık” eki yeni anlamlı bir sözcük türetir.
+> “Kitap” ile “kitaplık” farklı varlıkların adıdır. Yeni sözcük türeten eklere yapım eki denir.
+F Çekim ekleri, eklendiği sözcükten yeni anlamlı bir sözcük türetir.
+> Yeni sözcük türetmek yapım eklerinin görevidir. “Ev” ile “evler” aynı varlığı anlatır.
+# @ İsim Çekim Ekleri
+? “Okulda” sözcüğündeki ek hangisidir?
+= Bulunma hâli eki | Ayrılma hâli eki | Yönelme hâli eki | Belirtme hâli eki
+> “-de / -da” eki yer bildirir: nerede? – okulda.
+? “Çantamı masaya koydum.” cümlesinde yönelme hâli eki almış sözcük hangisidir?
+= masaya | çantamı | koydum | çanta
+> “-e / -a” eki yönelme bildirir: nereye? – masaya.
+? Hangi sözcük ayrılma hâli eki almıştır?
+= Köyden | Köyde | Köye | Köyü
+> “-den / -dan” eki çıkış yerini bildirir: nereden? – köyden.
+? “Defterim” sözcüğündeki “-im” eki neyi bildirir?
+= Kime ait olduğunu | Kaç tane olduğunu | Nerede olduğunu | Nasıl olduğunu
+> Bu ek iyelik ekidir: benim defterim.
+? “Bahçenin kapısı” tamlamasında ilgi (tamlayan) ekini alan sözcük hangisidir?
+= bahçenin | kapısı | bahçe | kapı
+> İlgi eki “-in / -nin”dir. “Kapısı” ise iyelik eki almıştır.
+? Aşağıdaki sözcüklerden hangisi çoğul eki almıştır?
+= Ağaçlar | Güler | Çalar saat | Kiler
+> Ağaç + lar birden fazla ağacı anlatır. “Güler” ve “çalar” sözcüklerindeki ek geniş zaman ekinden gelir, “kiler” ise köktür.
+? “Kitabı okudum.” cümlesindeki “-ı” eki hangisidir?
+= Belirtme hâli eki | İyelik eki | Yönelme hâli eki | Çoğul eki
+> “Neyi okudum?” sorusuna cevap verir. “Onun kitabı” deseydik iyelik eki olurdu.
+? “Kardeşlerimden” sözcüğünde eklerin sırası hangisidir?
+= Çoğul – iyelik – ayrılma | İyelik – çoğul – ayrılma | Ayrılma – çoğul – iyelik | Çoğul – ayrılma – iyelik
+> kardeş + ler (çoğul) + im (iyelik) + den (ayrılma).
+T “Bu senin kalemin mi?” cümlesindeki “mi” ayrı yazılan soru ekidir.
+> Soru eki her zaman ayrı yazılır ve ünlü uyumuna uyar: mı, mi, mu, mü.
+F “Evde” ile “evden” sözcükleri aynı hâl ekini almıştır.
+> “Evde” bulunma, “evden” ayrılma hâli eki almıştır.
+# @ Ses Bilgisi ve Ses Olayları
+? “Kitap” sözcüğü “-ı” eki alınca “kitabı” olur. Burada hangi ses olayı vardır?
+= Ünsüz yumuşaması | Ünlü düşmesi | Ünsüz türemesi | Ünlü daralması
+> Sondaki sert “p” sesi, ünlüyle başlayan bir ek alınca yumuşayıp “b” olmuştur.
+? “Ağız” sözcüğü “-ı” eki alınca “ağzı” olur. Hangi ses olayı vardır?
+= Ünlü düşmesi | Ünsüz yumuşaması | Ünlü daralması | Ünsüz benzeşmesi
+> İkinci hecedeki “ı” düşmüştür. Burun – burnu da böyledir.
+? “Sınıf” sözcüğüne bulunma eki gelince “sınıfta” olur, “sınıfda” olmaz. Bunun nedeni nedir?
+= Ünsüz benzeşmesi | Ünlü düşmesi | Ünlü türemesi | Ünsüz düşmesi
+> Sert ünsüz “f”den sonra ekteki “d” sertleşip “t” olur.
+? “His” sözcüğü “hissetmek” olurken hangi ses olayı gerçekleşir?
+= Ünsüz türemesi | Ünsüz yumuşaması | Ünlü daralması | Ünlü düşmesi
+> Sözcüğe bir “s” sesi eklenmiştir: his + etmek → hissetmek.
+? “Bekle-” eylemi “-yor” ekini alınca “bekliyor” olur. Hangi ses olayı vardır?
+= Ünlü daralması | Ünlü düşmesi | Ünsüz türemesi | Ünsüz benzeşmesi
+> Geniş ünlü “e”, “-yor” ekinin etkisiyle dar ünlü “i” olmuştur.
+? “Kapı-y-ı” sözcüğündeki “y” sesi neden kullanılmıştır?
+= İki ünlüyü ayırmak için | Çoğul yapmak için | Soru sormak için | Olumsuz yapmak için
+> Türkçede iki ünlü yan yana gelince araya y, ş, s, n yardımcı ünsüzlerinden biri girer.
+? Hangi sözcük büyük ünlü uyumuna uymaz?
+= Kalem | Çocuk | Gözlük | Yaprak
+> “Kalem”de kalın “a”dan sonra ince “e” gelmiştir. Uyumda ünlülerin hepsi kalın ya da hepsi incedir.
+? Aşağıdaki harflerden hangisi kalın ünlüdür?
+= o | e | i | ü
+> Kalın ünlüler a, ı, o, u; ince ünlüler e, i, ö, ü’dür.
+T “Ayak” sözcüğü “ayağım” olurken ünsüz yumuşaması gerçekleşir.
+> “k” sesi yumuşayıp “ğ” olmuştur.
+F “Ağaçta” sözcüğünde ünlü düşmesi vardır.
+> Hiçbir ünlü düşmemiştir. “ç” sert olduğu için ek “-ta” olmuştur, bu ünsüz benzeşmesidir.
+# @ Zıtlık ve Olumsuzluk
+? “Çok yoruldum ---- maçı bitirdim.” Boşluğa hangisi gelmelidir?
+= ama | çünkü | böylece | örneğin
+> Yorulmak ile maçı bitirmek arasında zıtlık vardır. “Ama” zıtlık bildirir.
+? Aşağıdaki sözcüklerden hangisi zıtlık bildirir?
+= Oysa | Çünkü | Bu yüzden | Mesela
+> “Oysa, fakat, lakin, hâlbuki, aksine” zıtlık bildirir. “Çünkü” neden, “mesela” örnek bildirir.
+? “Onu tembel sanırdım, ---- çok çalışkanmış.” Boşluğa hangisi uygundur?
+= hâlbuki | ayrıca | çünkü | yani
+> Beklenenin tersi ortaya çıkmıştır, bunu “hâlbuki” anlatır.
+? Aşağıdaki cümlelerden hangisi olumsuzdur?
+= Bugün okula gitmedim. | Bugün okula gittim. | Okul çok kalabalıktı. | Okula erken geldim.
+> “-me / -ma” eki eylemi olumsuz yapar: git-me-dim.
+? “Ne çay ne kahve içti.” cümlesinin anlamı hangisidir?
+= İkisini de içmedi. | İkisini de içti. | Yalnız çay içti. | Yalnız kahve içti.
+> “Ne … ne …” bağlacı cümleye olumsuz anlam katar.
+? “Evsiz” sözcüğündeki “-siz” eki hangi anlamı verir?
+= Yokluk | Çokluk | Benzerlik | Küçültme
+> Evsiz, evi olmayan demektir. “-sız” eki olumsuz anlamlı sözcük türetir.
+? “Maalesef bilet kalmamış.” cümlesinde “maalesef” ne katar?
+= Üzüntü | Sevinç | Merak | Kararlılık
+> “Maalesef” ve “ne yazık ki” olumsuz bir duruma duyulan üzüntüyü anlatır.
+? “Seni hiç unutur muyum?” cümlesinin anlamı hangisine en yakındır?
+= Seni unutmam. | Seni unuttum. | Seni unutabilirim. | Beni unutma.
+> Soru biçiminde söylense de cevap beklenmez. Cümle “unutmam” diyerek olumsuz anlam verir.
+F “Fakat” ile “çünkü” bağlaçları aynı anlam ilişkisini kurar.
+> “Fakat” zıtlık, “çünkü” neden bildirir.
+T “Yağmur yağdı, buna karşın gezi iptal edilmedi.” cümlesinde zıtlık vardır.
+> Yağmurda gezinin iptali beklenir ama tersi olmuştur.
+# @ Sınıflandırma ve Eleştiri
+? “Hayvanlar beslenmelerine göre üç gruba ayrılır.” cümlesi hangi işlevdedir?
+= Sınıflandırma | Eleştiri | Özür | Tahmin
+> “-e göre … gruba ayrılır” sözleri varlıkların kümelendiğini gösterir.
+? Aşağıdaki sözlerden hangisi sınıflandırma yaparken kullanılır?
+= türlerine ayrılır | ne yazık ki | bir zamanlar | keşke
+> “Tür, çeşit, grup, kategori, ayrılmak” sınıflandırma sözleridir.
+? “Kitaplar; roman, öykü ve şiir olmak üzere ayrılmıştır.” Burada kitaplar neye göre sınıflandırılmıştır?
+= Türüne | Rengine | Fiyatına | Boyutuna
+> Roman, öykü ve şiir edebî türlerdir.
+? Aşağıdaki cümlelerden hangisi eleştiri bildirir?
+= Romanın sonu inandırıcı değil. | Roman 200 sayfadır. | Romanı dün aldım. | Romanın yazarı Ankaralı.
+> Eleştiri, bir eserin iyi ya da kötü yönünü değerlendirmektir.
+? “Oyunun dekoru güzel ama sesler yeterince duyulmuyor.” Bu cümlede ne yapılmıştır?
+= Hem olumlu hem olumsuz eleştiri | Yalnız olumlu eleştiri | Yalnız olumsuz eleştiri | Yalnız bilgi verme
+> Dekor beğenilmiş, ses yetersiz bulunmuştur.
+? Aşağıdaki eleştirilerden hangisi yapıcıdır?
+= Biraz daha yavaş konuşursan seni daha iyi anlarız. | Sunumun berbattı. | Hiç beceremiyorsun. | Bir daha sunum yapma.
+> Yapıcı eleştiri kırmadan eksiği gösterir ve yol önerir.
+? “Bu iddia geçersiz, ---- hiçbir kanıt sunulmamış.” Boşluğa hangisi gelmelidir?
+= çünkü | ama | oysa | yine de
+> İyi bir eleştiri gerekçesiyle söylenir. “Çünkü” gerekçeyi bağlar.
+? “Güvenilir, tutarlı, yeterli” sözcükleri bir metin hakkında hangi amaçla kullanılır?
+= Değerlendirmek için | Sınıflandırmak için | Zamanı belirtmek için | Yer belirtmek için
+> Bu sözcükler metnin niteliği hakkında yargı bildirir.
+F Eleştiri yapmak yalnız kusur bulmaktır.
+> Eleştiri olumlu yönleri de gösterir. Amaç değerlendirmek ve geliştirmektir.
+T “Öğrencileri boylarına göre üç gruba ayırdık.” cümlesinde bir ölçüte göre sınıflandırma yapılmıştır.
+> Ölçüt boydur. Sınıflandırmada her zaman bir ölçüt bulunur.
+# @ Yazım ve Noktalama
+? Aşağıdaki cümlelerden hangisinde yazım yanlışı vardır?
+= Bizde sinemaya gideceğiz. | Evde kimse yok. | Sen de gel. | Bu da güzel.
+> “Dahi” anlamındaki “de” ayrı yazılır: Biz de sinemaya gideceğiz.
+? Aşağıdakilerden hangisi doğru yazılmıştır?
+= Herkes | Herkez | Her kes | Herkeş
+> Sözcük “s” ile ve bitişik yazılır.
+? Hangi cümlede büyük harf kullanımı doğrudur?
+= Yazın Antalya’ya gittik. | yazın Antalya’ya gittik. | Yazın antalya’ya gittik. | Yazın Antalya’Ya gittik.
+> Cümle büyük harfle başlar, özel adların ilk harfi büyük yazılır.
+? “Ankara( )nın kışları soğuktur.” Parantezin yerine hangi işaret gelmelidir?
+= Kesme işareti (’) | Virgül (,) | Kısa çizgi (-) | Nokta (.)
+> Özel adlara gelen çekim ekleri kesme işaretiyle ayrılır: Ankara’nın.
+? “Pazardan elma( ) armut ve üzüm aldık.” Parantezin yerine hangi işaret gelmelidir?
+= Virgül (,) | Nokta (.) | İki nokta (:) | Soru işareti (?)
+> Sıralanan eş görevli sözcüklerin arasına virgül konur.
+? “Eyvah, geç kaldık( )” Cümlenin sonuna hangi işaret gelmelidir?
+= Ünlem işareti (!) | Soru işareti (?) | Virgül (,) | İki nokta (:)
+> Korku, sevinç, şaşkınlık gibi duyguları anlatan cümlelerin sonuna ünlem konur.
+? “Dr.” kısaltmasında nokta neden kullanılmıştır?
+= Kısaltma olduğu için | Cümle bittiği için | Sıra bildirdiği için | Soru olduğu için
+> “Dr.”, “doktor” sözcüğünün kısaltmasıdır.
+? Hangi cümlede “ki” doğru yazılmıştır?
+= Duydum ki taşınmışsın. | Duydumki taşınmışsın. | Masada ki kalem kırıldı. | Benim ki daha yeni.
+> Bağlaç olan “ki” ayrı yazılır. “Masadaki” ve “benimki” sözcüklerinde ek olduğu için bitişik yazılır.
+T Alıntılanan sözler tırnak işareti içine yazılır.
+> Örneğin: Öğretmenimiz “Kitap en iyi dosttur.” dedi.
+F “Geldi mi” sözündeki soru eki bitişik yazılmalıdır.
+> Soru eki “mı, mi, mu, mü” her zaman ayrı yazılır: Geldi mi?

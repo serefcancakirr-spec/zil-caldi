@@ -1,0 +1,1781 @@
+{
+ "grade": "6",
+ "subject": "Fen Bilimleri",
+ "themes": [
+  "Güneş Sistemi ve Tutulmalar",
+  "Kuvvetin Etkisinde Hareket",
+  "Canlılarda Sistemler",
+  "Işığın Yansıması ve Renkler",
+  "Maddenin Ayırt Edici Özellikleri",
+  "Elektriğin İletimi ve Direnç",
+  "Sürdürülebilir Yaşam ve Etkileşim"
+ ],
+ "outcomes": {
+  "FB.6.1.1": "Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme",
+  "FB.6.1.2": "Güneş sistemi ile ilgili bilimsel model oluşturabilme",
+  "FB.6.1.3": "Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme",
+  "FB.6.1.4": "Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme",
+  "FB.6.2.1": "Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme",
+  "FB.6.2.2": "Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme",
+  "FB.6.2.3": "Sürat ve hız kavramlarını karşılaştırabilme",
+  "FB.6.3.1": "Eşeyli ve eşeysiz üremeyi karşılaştırabilme",
+  "FB.6.3.2": "Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+  "FB.6.3.3": "Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme",
+  "FB.6.3.4": "Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+  "FB.6.3.5": "İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme",
+  "FB.6.3.6": "Sinir sisteminin görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+  "FB.6.3.7": "İç salgı bezlerinin vücut için önemini yapılandırabilme",
+  "FB.6.3.8": "Çocukluktan ergenliğe geçişte oluşan bedensel ve ruhsal değişimleri genelleyebilme",
+  "FB.6.3.9": "Denetleyici ve düzenleyici sistemlerin sağlığı için yapılması gerekenlerle ilgili bilgi toplayabilme",
+  "FB.6.4.1": "Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme",
+  "FB.6.4.2": "Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişki ile ilgili kanıt kullanabilme",
+  "FB.6.4.3": "Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme",
+  "FB.6.4.4": "Işığın madde ile etkileşimi sonucunda soğurulabileceğini bilimsel olarak gözlemleyebilme",
+  "FB.6.4.5": "Beyaz ışığın tüm ışık renklerinin bileşiminden oluştuğuna ilişkin bilimsel çıkarım yapabilme",
+  "FB.6.4.6": "Cisimlerin siyah, beyaz ve renkli görünmesini bilimsel olarak gözlemleyebilme",
+  "FB.6.4.7": "Güneş enerjisinin günlük hayat ve teknolojideki yenilikçi uygulamalarına ilişkin eleştirel düşünebilme",
+  "FB.6.5.1": "Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme",
+  "FB.6.5.2": "Maddelerin erime, donma ve kaynama noktasını gösteren deney yapabilme",
+  "FB.6.5.3": "Yoğunluğa ilişkin hesaplamalar yaparak bilimsel veriye dayalı tahmin edebilme",
+  "FB.6.5.4": "Deneyler sonucunda çeşitli maddelerin yoğunluklarına ilişkin tümdengelimsel akıl yürütebilme",
+  "FB.6.5.5": "Suyun katı ve sıvı hâllerine ait yoğunlukları karşılaştırarak bu durumun canlılar için önemi hakkında bilimsel çıkarımlar yapabilme",
+  "FB.6.5.6": "Yoğunluk ile ilgili bilimsel model oluşturabilme",
+  "FB.6.6.1": "Maddelerin elektriği iletme durumlarını gösteren deney yapabilme",
+  "FB.6.6.2": "Elektrik devresindeki ampulün parlaklığının bağlı olduğu değişkenleri belirlemeye yönelik deney yapabilme",
+  "FB.6.6.3": "Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme",
+  "FB.6.7.1": "Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme",
+  "FB.6.7.2": "Biyoçeşitliliği tehdit eden faktörleri araştırma verilerine dayalı tahmin edebilme",
+  "FB.6.7.3": "Isınma amaçlı yakıt kullanımının insan ve çevre üzerine etkilerini tartışabilme",
+  "FB.6.7.4": "Yakın çevresindeki veya ülkemizdeki bir çevre problemini çözebilme"
+ },
+ "questions": [
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.1",
+   "prompt": "Güneş’e en yakın gezegen hangisidir?",
+   "options": [
+    "Merkür",
+    "Venüs",
+    "Dünya",
+    "Mars"
+   ],
+   "explanation": "Sıralama Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün’dür."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.1",
+   "prompt": "Aşağıdakilerden hangisi gaz yapılı (gazsı) bir gezegendir?",
+   "options": [
+    "Jüpiter",
+    "Mars",
+    "Venüs",
+    "Merkür"
+   ],
+   "explanation": "Merkür, Venüs, Dünya ve Mars karasaldır. Jüpiter, Satürn, Uranüs ve Neptün gazsıdır."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.1",
+   "prompt": "Güneş sisteminin en büyük gezegeni hangisidir?",
+   "options": [
+    "Jüpiter",
+    "Satürn",
+    "Dünya",
+    "Neptün"
+   ],
+   "explanation": "Jüpiter en büyük, Merkür en küçük gezegendir."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.1",
+   "type": "tf",
+   "prompt": "Güneş sisteminde yalnız Satürn’ün halkası vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Jüpiter, Uranüs ve Neptün’ün de halkaları vardır. Satürn’ünkiler çok belirgin olduğu için en ünlüsüdür."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.2",
+   "prompt": "Güneş sistemi modeli yapan bir öğrenci merkeze hangi gök cismini koymalıdır?",
+   "options": [
+    "Güneş",
+    "Dünya",
+    "Ay",
+    "Jüpiter"
+   ],
+   "explanation": "Gezegenler Güneş’in çevresinde dolanır. Ay ise Dünya’nın uydusudur."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.2",
+   "prompt": "Asteroit kuşağı hangi iki gezegenin arasındadır?",
+   "options": [
+    "Mars ile Jüpiter",
+    "Dünya ile Mars",
+    "Jüpiter ile Satürn",
+    "Venüs ile Dünya"
+   ],
+   "explanation": "Asteroitlerin çoğu bu kuşakta Güneş’in çevresinde dolanır."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.2",
+   "prompt": "Dünya atmosferine girince sürtünmeyle ısınıp ışık saçan gök taşına ne denir?",
+   "options": [
+    "Meteor",
+    "Uydu",
+    "Gezegen",
+    "Yıldız"
+   ],
+   "explanation": "Halk arasında “yıldız kayması” denen olay budur. Yere ulaşan parçaya meteorit denir."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.2",
+   "type": "tf",
+   "prompt": "Güneş sistemi modelinde Mars, Dünya’dan sonra gelmelidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Güneş’ten uzaklığa göre Dünya üçüncü, Mars dördüncü gezegendir."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.3",
+   "prompt": "Güneş tutulması sırasında hangisi ortada bulunur?",
+   "options": [
+    "Ay",
+    "Dünya",
+    "Güneş",
+    "Mars"
+   ],
+   "explanation": "Ay, Güneş ile Dünya’nın arasına girer ve gölgesi Dünya’ya düşer. Ay tutulmasında ortada Dünya vardır."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.3",
+   "prompt": "Ay tutulması, Ay’ın hangi evresinde gerçekleşebilir?",
+   "options": [
+    "Dolunay",
+    "Yeni ay",
+    "İlk dördün",
+    "Son dördün"
+   ],
+   "explanation": "Ay tutulmasında Dünya, Güneş ile Ay’ın arasındadır. Bu dizilim yalnız dolunayda olur."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.3",
+   "prompt": "Güneş tutulması neden özel gözlükle izlenmelidir?",
+   "options": [
+    "Güneş ışığı göze zarar verebileceği için",
+    "Ay çok parlak olduğu için",
+    "Hava karardığı için",
+    "Gölge göze zarar verdiği için"
+   ],
+   "explanation": "Güneş’e çıplak gözle bakmak, tutulmada bile gözde kalıcı hasar yapabilir."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.3",
+   "type": "tf",
+   "prompt": "Her ay bir Güneş tutulması gerçekleşir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ay’ın yörüngesi biraz eğiktir. Bu yüzden Güneş, Dünya ve Ay çoğu ay tam aynı doğrultuya gelmez."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.4",
+   "prompt": "Işık kaynağı, küçük top ve büyük topla tutulma modeli yapılıyor. Küçük topun gölgesi büyük topa düşerse hangi olay gösterilir?",
+   "options": [
+    "Güneş tutulması",
+    "Ay tutulması",
+    "Mevsimler",
+    "Gece ile gündüz"
+   ],
+   "explanation": "Küçük top Ay, büyük top Dünya’dır. Ay’ın gölgesi Dünya’ya düşünce Güneş tutulması olur."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.4",
+   "prompt": "Ay tutulması modelinde gök cisimleri hangi sırayla dizilir?",
+   "options": [
+    "Güneş – Dünya – Ay",
+    "Güneş – Ay – Dünya",
+    "Dünya – Güneş – Ay",
+    "Ay – Güneş – Dünya"
+   ],
+   "explanation": "Dünya ortadadır ve gölgesi Ay’ın üzerine düşer."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.4",
+   "prompt": "Tutulma modelinde el feneri neyi temsil eder?",
+   "options": [
+    "Güneş’i",
+    "Ay’ı",
+    "Dünya’yı",
+    "Bir uyduyu"
+   ],
+   "explanation": "Güneş ışık kaynağıdır. Ay ile Dünya kendi ışığını üretmez."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.4",
+   "type": "tf",
+   "prompt": "Ay tutulması, o sırada gece olan yerlerin hepsinden görülebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ay ufkun üzerindeyse tutulma izlenir. Güneş tutulması ise yalnız Ay’ın gölgesinin düştüğü yerlerden görülür."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.1",
+   "prompt": "Bir kutuya sağa 8 N ve yine sağa 5 N kuvvet uygulanıyor. Bileşke kuvvet nedir?",
+   "options": [
+    "Sağa 13 N",
+    "Sağa 3 N",
+    "Sola 13 N",
+    "40 N"
+   ],
+   "explanation": "Aynı yönlü kuvvetler toplanır: 8 + 5 = 13 N."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.1",
+   "prompt": "Bir cisme sağa 12 N, sola 7 N kuvvet etki ediyor. Bileşke kuvvet nedir?",
+   "options": [
+    "Sağa 5 N",
+    "Sola 5 N",
+    "Sağa 19 N",
+    "0 N"
+   ],
+   "explanation": "Zıt yönlü kuvvetlerde büyükten küçük çıkarılır. Bileşke, büyük kuvvetin yönündedir."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.1",
+   "prompt": "Birden fazla kuvvetin yaptığı etkiyi tek başına yapan kuvvete ne denir?",
+   "options": [
+    "Bileşke kuvvet",
+    "Sürtünme kuvveti",
+    "Yer çekimi",
+    "Dengeleyici kuvvet"
+   ],
+   "explanation": "Bileşke kuvvet, bütün kuvvetlerin yerine geçer. Dengeleyici kuvvet ise bileşkeyle eşit büyüklükte ve zıt yönlüdür."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.1",
+   "type": "tf",
+   "prompt": "Zıt yönlü ve eşit büyüklükteki iki kuvvetin bileşkesi sıfırdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Örneğin sağa 6 N ile sola 6 N birbirini dengeler: 6 – 6 = 0."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.2",
+   "prompt": "Duran bir cisme etki eden kuvvetler dengelenmişse cisim ne yapar?",
+   "options": [
+    "Durmaya devam eder",
+    "Hızlanır",
+    "Sağa kayar",
+    "Sürekli yön değiştirir"
+   ],
+   "explanation": "Bileşke kuvvet sıfırdır, hareket durumu değişmez."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.2",
+   "prompt": "Halat çekme oyununda iki takım çekiyor ama halat hiç kıpırdamıyor. Neden?",
+   "options": [
+    "Kuvvetler dengelenmiştir",
+    "Hiç kuvvet yoktur",
+    "Halat çok ağırdır",
+    "Yer çekimi yoktur"
+   ],
+   "explanation": "Takımların kuvvetleri eşit büyüklükte ve zıt yönlüdür."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.2",
+   "prompt": "Aşağıdakilerden hangisi dengelenmemiş kuvvetlerin etkisindedir?",
+   "options": [
+    "Hızlanan bisiklet",
+    "Masadaki kitap",
+    "Duvarda asılı tablo",
+    "Park hâlindeki araba"
+   ],
+   "explanation": "Hızlanan cisimde bileşke kuvvet sıfır değildir. Ötekiler duruyor, kuvvetler dengededir."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.2",
+   "type": "tf",
+   "prompt": "Dengelenmiş kuvvetlerin etkisindeki bir cisim hareket ediyor olamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Cisim sabit süratle dümdüz de gidebilir. Dengelenmiş kuvvet hareketin durumunu değiştirmez."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.3",
+   "prompt": "Bir koşucu 100 metreyi 20 saniyede koşuyor. Sürati kaç m/s’dir?",
+   "options": [
+    "5",
+    "2000",
+    "20",
+    "80"
+   ],
+   "explanation": "Sürat = alınan yol : zaman: 100 : 20 = 5 m/s."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.3",
+   "prompt": "Hızı süratten ayıran özellik nedir?",
+   "options": [
+    "Yönünün de belirtilmesi",
+    "Birimi olmaması",
+    "Zamana bağlı olmaması",
+    "Yalnız taşıtlarda kullanılması"
+   ],
+   "explanation": "“20 m/s” sürattir, “doğuya 20 m/s” hızdır."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.3",
+   "prompt": "Bir öğrenci parkın çevresinde 400 m koşup başladığı yere dönüyor. Yer değiştirmesi kaç metredir?",
+   "options": [
+    "0",
+    "400",
+    "200",
+    "800"
+   ],
+   "explanation": "Alınan yol 400 m’dir ama ilk ve son konum aynı olduğu için yer değiştirme sıfırdır."
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.3",
+   "type": "tf",
+   "prompt": "Sabit süratle giden bir araç, eşit sürelerde eşit yol alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Örneğin 20 m/s süratle her saniye 20 metre gider."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.1",
+   "prompt": "Eşeyli üremede yavru, ana canlıya göre nasıldır?",
+   "options": [
+    "Genetik yapısı farklıdır",
+    "Tıpatıp aynısıdır",
+    "Her zaman daha büyüktür",
+    "Her zaman daha küçüktür"
+   ],
+   "explanation": "Yavru, üreme hücrelerinin birleşmesiyle oluşur. Bu yüzden kalıtsal çeşitlilik vardır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.1",
+   "prompt": "Bira mayası küçük bir çıkıntı oluşturarak çoğalır. Bu hangi üreme çeşididir?",
+   "options": [
+    "Tomurcuklanma",
+    "Bölünme",
+    "Rejenerasyon",
+    "Eşeyli üreme"
+   ],
+   "explanation": "Ana canlı üzerinde büyüyen çıkıntıya tomurcuk denir. Hidra da böyle üreyebilir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.1",
+   "prompt": "Patates yumrusundan yeni bir patates bitkisi yetiştirmek hangi üremeye örnektir?",
+   "options": [
+    "Vejetatif üreme",
+    "Bölünerek üreme",
+    "Tomurcuklanma",
+    "Eşeyli üreme"
+   ],
+   "explanation": "Bitkinin kök, gövde ya da yaprak gibi bir parçasından yeni bitki oluşmasına vejetatif üreme denir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.1",
+   "type": "tf",
+   "prompt": "Eşeysiz üremede iki farklı ata canlı gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Eşeysiz üremede tek canlı yeterlidir. Yeni canlılar ana canlıyla aynı kalıtsal özelliği taşır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.2",
+   "prompt": "Çiçekte polenlerin üretildiği yapı hangisidir?",
+   "options": [
+    "Erkek organ",
+    "Dişi organ",
+    "Çanak yaprak",
+    "Taç yaprak"
+   ],
+   "explanation": "Polenler erkek organın başçığında oluşur. Yumurta hücresi dişi organda bulunur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.2",
+   "prompt": "Polenlerin dişi organın tepeciğine taşınmasına ne denir?",
+   "options": [
+    "Tozlaşma",
+    "Döllenme",
+    "Çimlenme",
+    "Fotosentez"
+   ],
+   "explanation": "Taşınma; böcek, rüzgâr ya da suyla olabilir. Döllenme ise bundan sonra gerçekleşir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.2",
+   "prompt": "Bir bitkinin yaşam döngüsünde tozlaşma ve döllenmeden sonra ne oluşur?",
+   "options": [
+    "Tohum ve meyve",
+    "Çiçek tomurcuğu",
+    "Kök tüyü",
+    "Polen"
+   ],
+   "explanation": "Döllenmeden sonra tohum, çevresinde de meyve gelişir. Tohum çimlenince döngü yeniden başlar."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.2",
+   "type": "tf",
+   "prompt": "Renkli ve kokulu çiçekler, böcekleri çekerek tozlaşmaya yardımcı olur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Arı gibi böcekler çiçekten çiçeğe konarken polen taşır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.3",
+   "prompt": "Bir fasulye tohumunun çimlenmesi için hangisi gerekmez?",
+   "options": [
+    "Toprak",
+    "Su",
+    "Uygun sıcaklık",
+    "Oksijen"
+   ],
+   "explanation": "Tohum ıslak pamukta da çimlenir. Su, oksijen ve uygun sıcaklık yeterlidir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.3",
+   "prompt": "“Sıcaklık çimlenmeyi etkiler” hipotezini sınayan öğrenci kaplar arasında neyi farklı yapmalıdır?",
+   "options": [
+    "Yalnız sıcaklığı",
+    "Yalnız suyu",
+    "Sıcaklığı ve suyu",
+    "Tohumun çeşidini"
+   ],
+   "explanation": "Kontrollü deneyde yalnız araştırılan değişken değiştirilir, ötekiler aynı tutulur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.3",
+   "prompt": "Aynı tohumlardan biri ıslak, öteki kuru pamuğa konuyor. Deneyde neyin etkisi araştırılıyor?",
+   "options": [
+    "Suyun",
+    "Işığın",
+    "Sıcaklığın",
+    "Havanın"
+   ],
+   "explanation": "İki kap arasındaki tek fark sudur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.3",
+   "type": "tf",
+   "prompt": "Tohumlar buzdolabının dondurucusunda daha hızlı çimlenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Çok düşük sıcaklıkta çimlenme olmaz. Tohumun uygun sıcaklığa ihtiyacı vardır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.4",
+   "prompt": "Kurbağanın yaşam döngüsünde yumurtadan çıkan yavruya ne denir?",
+   "options": [
+    "İribaş",
+    "Tırtıl",
+    "Pupa",
+    "Civciv"
+   ],
+   "explanation": "İribaş suda yaşar ve solungaçla solunum yapar. Sonra başkalaşım geçirip kurbağa olur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.4",
+   "prompt": "Kelebeğin yaşam döngüsü hangi sırayla ilerler?",
+   "options": [
+    "Yumurta – tırtıl – pupa – kelebek",
+    "Yumurta – pupa – tırtıl – kelebek",
+    "Tırtıl – yumurta – kelebek – pupa",
+    "Pupa – yumurta – tırtıl – kelebek"
+   ],
+   "explanation": "Yavrunun ergine benzemeyip büyük değişimler geçirmesine başkalaşım denir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.4",
+   "prompt": "Aşağıdaki hayvanlardan hangisi yavrusunu doğurur ve sütle besler?",
+   "options": [
+    "Yunus",
+    "Köpek balığı",
+    "Penguen",
+    "Kaplumbağa"
+   ],
+   "explanation": "Yunus suda yaşasa da memelidir. Penguen kuş, kaplumbağa sürüngendir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.4",
+   "type": "tf",
+   "prompt": "Tavukların yavruları kabuklu yumurtanın içinde gelişir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yavru, gelişimi için gereken besini yumurtanın içinden alır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.5",
+   "prompt": "Dişi üreme hücresinin adı nedir?",
+   "options": [
+    "Yumurta",
+    "Sperm",
+    "Zigot",
+    "Embriyo"
+   ],
+   "explanation": "Erkek üreme hücresi spermdir. İkisi birleşince zigot oluşur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.5",
+   "prompt": "İnsan yavrusu doğuma kadar hangi organda gelişir?",
+   "options": [
+    "Rahim (döl yatağı)",
+    "Yumurtalık",
+    "Yumurta kanalı",
+    "Testis"
+   ],
+   "explanation": "Yumurtalık yumurtayı üretir, yumurta kanalında döllenme olur, bebek rahimde büyür."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.5",
+   "prompt": "Döllenmeden doğuma kadar gelişim sırası hangisidir?",
+   "options": [
+    "Zigot – embriyo – fetüs",
+    "Embriyo – zigot – fetüs",
+    "Fetüs – embriyo – zigot",
+    "Zigot – fetüs – embriyo"
+   ],
+   "explanation": "Zigot döllenmiş yumurtadır. Bölünerek embriyo, sonra fetüs olur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.5",
+   "type": "tf",
+   "prompt": "Sperm hücreleri yumurtalıkta üretilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Spermler testislerde üretilir. Yumurtalıkta yumurta hücresi oluşur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.6",
+   "prompt": "Merkezî sinir sistemi hangilerinden oluşur?",
+   "options": [
+    "Beyin, beyincik, omurilik soğanı, omurilik",
+    "Yalnız beyin",
+    "Kalp ve damarlar",
+    "Kol ve bacak sinirleri"
+   ],
+   "explanation": "Vücuda dağılan sinirler ise çevresel sinir sistemini oluşturur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.6",
+   "prompt": "Vücudun dengesini sağlayan organ hangisidir?",
+   "options": [
+    "Beyincik",
+    "Omurilik soğanı",
+    "Omurilik",
+    "Kalp"
+   ],
+   "explanation": "Beyincik kasların uyumlu çalışmasını ve dengeyi sağlar."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.6",
+   "prompt": "Sıcak tencereye dokununca elimizi hemen çekmemizi hangi organ yönetir?",
+   "options": [
+    "Omurilik",
+    "Beyincik",
+    "Kalp",
+    "Karaciğer"
+   ],
+   "explanation": "Bu bir reflekstir. Refleksler hızlı ve istemsizdir, merkezi omuriliktir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.6",
+   "type": "tf",
+   "prompt": "Nefes alma ve kalp atışı gibi istemsiz olayları omurilik soğanı düzenler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden omurilik soğanının zarar görmesi hayati tehlike oluşturur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.7",
+   "prompt": "İç salgı bezlerinin ürettiği ve kanla taşınan maddelere ne denir?",
+   "options": [
+    "Hormon",
+    "Vitamin",
+    "Enzim",
+    "Mineral"
+   ],
+   "explanation": "Hormonlar vücudun büyüme, gelişme ve düzenini denetler."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.7",
+   "prompt": "Kandaki şeker miktarını ayarlayan insülin hormonunu hangi organ üretir?",
+   "options": [
+    "Pankreas",
+    "Tiroit bezi",
+    "Mide",
+    "Akciğer"
+   ],
+   "explanation": "Pankreas insülin ve glukagon üretir. İnsülin kan şekerini düşürür."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.7",
+   "prompt": "Korku ve heyecan anında kalp atışını hızlandıran hormon hangisidir?",
+   "options": [
+    "Adrenalin",
+    "İnsülin",
+    "Büyüme hormonu",
+    "Tiroksin"
+   ],
+   "explanation": "Adrenalini böbrek üstü bezleri salgılar ve vücudu acil duruma hazırlar."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.7",
+   "type": "tf",
+   "prompt": "Büyüme hormonunu tiroit bezi salgılar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Büyüme hormonunu hipofiz bezi salgılar. Tiroit bezi, vücudun enerji kullanımını düzenleyen tiroksini üretir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.8",
+   "prompt": "Aşağıdakilerden hangisi ergenlikte görülen ruhsal bir değişimdir?",
+   "options": [
+    "Duyguların hızlı değişmesi",
+    "Boyun uzaması",
+    "Sesin kalınlaşması",
+    "Sivilce çıkması"
+   ],
+   "explanation": "Boy, ses ve sivilce bedensel değişimlerdir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.8",
+   "prompt": "Aşağıdaki ergenlik değişimlerinden hangisi hem kızlarda hem erkeklerde görülür?",
+   "options": [
+    "Boyun hızla uzaması",
+    "Sakal ve bıyık çıkması",
+    "Âdet görme",
+    "Sesin belirgin kalınlaşması"
+   ],
+   "explanation": "Sakal ve belirgin ses kalınlaşması erkeklerde, âdet görme kızlarda olur."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.8",
+   "prompt": "Ergenlikte terleme arttığı için hangisine daha çok dikkat edilmelidir?",
+   "options": [
+    "Düzenli yıkanmaya",
+    "Az uyumaya",
+    "Az su içmeye",
+    "Öğün atlamaya"
+   ],
+   "explanation": "Ter ve yağ bezleri daha çok çalışır. Kişisel temizlik hem sağlık hem rahatlık sağlar."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.8",
+   "type": "tf",
+   "prompt": "Ergenliğe herkes tam olarak aynı yaşta girer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Başlama yaşı kişiden kişiye değişir. Bu farklılık normaldir."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.9",
+   "prompt": "Aşağıdakilerden hangisi sinir sisteminin sağlığına zarar verir?",
+   "options": [
+    "Uykusuz kalmak",
+    "Bisiklete kaskla binmek",
+    "Dengeli beslenmek",
+    "Düzenli spor yapmak"
+   ],
+   "explanation": "Beyin uyku sırasında dinlenir ve öğrendiklerini düzenler."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.9",
+   "prompt": "Bisiklet sürerken kask takmak en çok hangi organı korur?",
+   "options": [
+    "Beyin",
+    "Kalp",
+    "Mide",
+    "Akciğer"
+   ],
+   "explanation": "Kask, düşme anında başın aldığı darbeyi azaltır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.9",
+   "prompt": "İnternette sağlık bilgisi ararken hangi kaynak daha güvenilirdir?",
+   "options": [
+    "Sağlık Bakanlığının sitesi",
+    "Yazarı belirsiz paylaşım",
+    "Bir ürün reklamı",
+    "Anonim yorumlar"
+   ],
+   "explanation": "Uzmanların hazırladığı resmî kaynaklar tercih edilmeli ve bilgi başka kaynaktan doğrulanmalıdır."
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.9",
+   "type": "tf",
+   "prompt": "Tiroit bezinin düzenli çalışması için yeterli iyot almak gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İyot eksikliği guatr hastalığına yol açabilir. İyotlu tuz bu yüzden önerilir."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.1",
+   "prompt": "Işığın pürüzsüz ve parlak bir yüzeyde düzgün yansımasına ne denir?",
+   "options": [
+    "Düzgün yansıma",
+    "Dağınık yansıma",
+    "Kırılma",
+    "Soğurulma"
+   ],
+   "explanation": "Aynada olduğu gibi, paralel gelen ışınlar yine paralel yansır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.1",
+   "prompt": "Hangi yüzeyde ışık dağınık yansır?",
+   "options": [
+    "Duvar",
+    "Düz ayna",
+    "Durgun su",
+    "Parlak metal levha"
+   ],
+   "explanation": "Duvar pürüzlüdür. Işınlar her yöne dağıldığı için duvarda görüntümüzü göremeyiz."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.1",
+   "prompt": "Kitap sayfasını odanın her yerinden görebilmemizin nedeni nedir?",
+   "options": [
+    "Işığın dağınık yansıması",
+    "Kâğıdın ışık üretmesi",
+    "Işığın düzgün yansıması",
+    "Işığın kırılması"
+   ],
+   "explanation": "Kâğıt pürüzlü olduğu için ışığı her yöne yansıtır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.1",
+   "type": "tf",
+   "prompt": "Buruşturulmuş alüminyum folyo, ışığı düz folyo gibi düzgün yansıtır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Buruşan yüzey pürüzlü olur ve ışık dağınık yansır. Bu yüzden görüntü oluşmaz."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.2",
+   "prompt": "Işık düz aynaya 35°’lik gelme açısıyla geliyor. Yansıma açısı kaç derecedir?",
+   "options": [
+    "35",
+    "55",
+    "70",
+    "90"
+   ],
+   "explanation": "Gelme açısı ile yansıma açısı her zaman eşittir."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.2",
+   "prompt": "Yüzeye dik çizilen ve açıların ölçülmesinde kullanılan çizgiye ne denir?",
+   "options": [
+    "Yüzey normali",
+    "Gelen ışın",
+    "Yansıyan ışın",
+    "Gölge çizgisi"
+   ],
+   "explanation": "Gelme ve yansıma açıları, ışınların normalle yaptığı açılardır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.2",
+   "prompt": "Gelen ışın ile yansıyan ışın arasındaki açı 80° ise gelme açısı kaç derecedir?",
+   "options": [
+    "40",
+    "80",
+    "160",
+    "10"
+   ],
+   "explanation": "Bu açı gelme ve yansıma açılarının toplamıdır. İkisi eşit olduğundan 80 : 2 = 40."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.2",
+   "type": "tf",
+   "prompt": "Gelen ışın, yansıyan ışın ve yüzeyin normali aynı düzlemdedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu, yansıma kanunlarından biridir. Öteki kanun, gelme ve yansıma açılarının eşit olmasıdır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.3",
+   "prompt": "Keskin virajlara geniş alanı göstermek için konan ayna hangisidir?",
+   "options": [
+    "Tümsek ayna",
+    "Çukur ayna",
+    "Düz ayna",
+    "Kırık ayna"
+   ],
+   "explanation": "Tümsek ayna görüntüyü küçültür, böylece daha geniş alan görünür."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.3",
+   "prompt": "Diş hekiminin dişleri daha büyük görmek için kullandığı ayna hangisidir?",
+   "options": [
+    "Çukur ayna",
+    "Tümsek ayna",
+    "Düz ayna",
+    "Dikiz aynası"
+   ],
+   "explanation": "Çukur ayna, yakındaki cismin görüntüsünü büyütür."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.3",
+   "prompt": "Düz aynadaki görüntünün boyu, cismin boyuna göre nasıldır?",
+   "options": [
+    "Eşittir",
+    "Daha büyüktür",
+    "Daha küçüktür",
+    "Uzaklaştıkça büyür"
+   ],
+   "explanation": "Düz aynada görüntü cisimle aynı boydadır ve düzdür."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.3",
+   "type": "tf",
+   "prompt": "Tümsek aynada görüntü cisimden daha büyük olur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tümsek aynada görüntü her zaman cisimden küçük ve düzdür."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.4",
+   "prompt": "Yazın güneş altında hangi renk tişört daha çok ısınır?",
+   "options": [
+    "Siyah",
+    "Beyaz",
+    "Sarı",
+    "Açık mavi"
+   ],
+   "explanation": "Koyu renkler ışığı daha çok soğurur. Soğurulan ışık ısıya dönüşür."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.4",
+   "prompt": "Işığın madde tarafından tutulmasına ne denir?",
+   "options": [
+    "Soğurulma",
+    "Yansıma",
+    "Kırılma",
+    "Yayılma"
+   ],
+   "explanation": "Işığı soğuran madde ısınır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.4",
+   "prompt": "Güneş kolektörlerinin yüzeyi neden siyah yapılır?",
+   "options": [
+    "Işığı çok soğurduğu için",
+    "Işığı çok yansıttığı için",
+    "Daha hafif olduğu için",
+    "Işık ürettiği için"
+   ],
+   "explanation": "Çok ışık soğurulunca kolektördeki su daha çok ısınır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.4",
+   "type": "tf",
+   "prompt": "Eşit süre güneşte bekleyen siyah ve beyaz kaptaki sulardan siyah kaptaki daha çok ısınır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Siyah yüzey ışığın çoğunu soğurur, beyaz yüzey çoğunu yansıtır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.5",
+   "prompt": "Beyaz ışık hangisinden oluşur?",
+   "options": [
+    "Bütün ışık renklerinin birleşiminden",
+    "Yalnız beyaz renkten",
+    "Siyah ile beyazdan",
+    "Yalnız mavi ışıktan"
+   ],
+   "explanation": "Prizmadan geçen beyaz ışığın renklere ayrılması bunu gösterir."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.5",
+   "prompt": "Yağmurdan sonra gökkuşağının oluşması neyi gösterir?",
+   "options": [
+    "Güneş ışığının renklerden oluştuğunu",
+    "Bulutların renkli olduğunu",
+    "Yağmurun boyalı olduğunu",
+    "Havanın ışık ürettiğini"
+   ],
+   "explanation": "Su damlaları güneş ışığını renklerine ayırır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.5",
+   "prompt": "Üzerinde gökkuşağı renkleri olan bir disk çok hızlı döndürülürse nasıl görünür?",
+   "options": [
+    "Beyaza yakın",
+    "Siyah",
+    "Kırmızı",
+    "Yeşil"
+   ],
+   "explanation": "Göz renkleri ayrı ayrı yakalayamaz, hepsi birleşip beyaza yakın görünür (Newton diski)."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.5",
+   "type": "tf",
+   "prompt": "Beyaz ışık prizmadan geçince tek renk olarak çıkar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Beyaz ışık prizmada kırmızıdan mora kadar renklere ayrılır."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.6",
+   "prompt": "Kırmızı elma beyaz ışıkta neden kırmızı görünür?",
+   "options": [
+    "Kırmızı ışığı yansıttığı için",
+    "Kırmızı ışığı soğurduğu için",
+    "Işık ürettiği için",
+    "Bütün renkleri yansıttığı için"
+   ],
+   "explanation": "Elma öteki renkleri soğurur, yansıttığı kırmızı ışık gözümüze gelir."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.6",
+   "prompt": "Üzerine düşen bütün ışık renklerini yansıtan cisim hangi renk görünür?",
+   "options": [
+    "Beyaz",
+    "Siyah",
+    "Mavi",
+    "Kırmızı"
+   ],
+   "explanation": "Bütün renkler birlikte gözümüze gelince beyaz görürüz."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.6",
+   "prompt": "Bir cisim bütün renkleri soğuruyorsa nasıl görünür?",
+   "options": [
+    "Siyah",
+    "Beyaz",
+    "Sarı",
+    "Saydam"
+   ],
+   "explanation": "Cisimden gözümüze neredeyse hiç ışık gelmez."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.6",
+   "type": "tf",
+   "prompt": "Yeşil yaprak, beyaz ışığın yeşil bölümünü yansıtır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yaprak öteki renklerin çoğunu soğurur."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.7",
+   "prompt": "Güneş enerjisini doğrudan elektriğe çeviren araç hangisidir?",
+   "options": [
+    "Güneş paneli",
+    "Rüzgâr türbini",
+    "Güneş kolektörü",
+    "Mercek"
+   ],
+   "explanation": "Kolektör suyu ısıtır, panel ise elektrik üretir."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.7",
+   "prompt": "Güneş enerjisinin en önemli üstünlüğü hangisidir?",
+   "options": [
+    "Yenilenebilir olması",
+    "Gece de aynı güçte olması",
+    "Hiç yer kaplamaması",
+    "Yalnız yazın kullanılması"
+   ],
+   "explanation": "Güneş enerjisi tükenmez ve kullanılırken havayı kirletmez."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.7",
+   "prompt": "Uzaydaki uyduların elektrik ihtiyacı çoğunlukla nasıl karşılanır?",
+   "options": [
+    "Güneş panelleriyle",
+    "Kömürle",
+    "Uzun kablolarla",
+    "Su gücüyle"
+   ],
+   "explanation": "Uzayda yakıt taşımak zordur ama Güneş ışığı boldur."
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.7",
+   "type": "tf",
+   "prompt": "Güneş panelleri bulutlu havada, açık havadakiyle aynı miktarda elektrik üretir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bulut ışığı azaltır, üretim düşer. Bu yüzden üretilen enerjinin depolanması önemlidir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.1",
+   "prompt": "Demir yolu rayları arasında neden küçük boşluk bırakılır?",
+   "options": [
+    "Sıcakta genleşebilsinler diye",
+    "Daha az demir gitsin diye",
+    "Trenler yavaşlasın diye",
+    "Yağmur suyu aksın diye"
+   ],
+   "explanation": "Isınan metal genleşir. Boşluk olmazsa raylar eğilebilir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.1",
+   "prompt": "Sıkışan metal kavanoz kapağını açmak için kapağa sıcak su tutmak neden işe yarar?",
+   "options": [
+    "Kapak genleşir",
+    "Kapak büzülür",
+    "Cam erir",
+    "Hava soğur"
+   ],
+   "explanation": "Metal kapak ısınınca camdan daha çok genleşir ve gevşer."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.1",
+   "prompt": "Yazın sarkan elektrik telleri kışın neden gergin durur?",
+   "options": [
+    "Soğuyunca büzüldükleri için",
+    "Soğuyunca genleştikleri için",
+    "Üzerlerine kar yağdığı için",
+    "Rüzgâr çektiği için"
+   ],
+   "explanation": "Soğuyan maddeler genellikle büzülür, boyları kısalır."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.1",
+   "type": "tf",
+   "prompt": "Buzdolabına konan şişirilmiş balon biraz küçülür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Balonun içindeki hava soğuyunca büzülür."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.2",
+   "prompt": "Deniz seviyesinde saf su kaç °C’de kaynar?",
+   "options": [
+    "100",
+    "0",
+    "50",
+    "180"
+   ],
+   "explanation": "Suyun donma ve erime noktası 0 °C, kaynama noktası 100 °C’dir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.2",
+   "prompt": "Saf bir maddenin erime noktası 80 °C ise donma noktası kaç °C’dir?",
+   "options": [
+    "80",
+    "0",
+    "40",
+    "160"
+   ],
+   "explanation": "Saf maddelerde erime ve donma aynı sıcaklıkta olur."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.2",
+   "prompt": "Saf su kaynarken termometrede ne gözlenir?",
+   "options": [
+    "Sıcaklık sabit kalır",
+    "Sıcaklık hızla artar",
+    "Sıcaklık düşer",
+    "Sıcaklık bir artar bir azalır"
+   ],
+   "explanation": "Hâl değişimi sırasında verilen ısı, sıcaklığı değil maddenin hâlini değiştirir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.2",
+   "type": "tf",
+   "prompt": "Daha çok suyun kaynama noktası daha yüksektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kaynama noktası miktara bağlı değildir. Çok su yalnız daha geç kaynar."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.3",
+   "prompt": "Kütlesi 60 g, hacmi 20 cm³ olan cismin yoğunluğu kaç g/cm³’tür?",
+   "options": [
+    "3",
+    "40",
+    "80",
+    "1200"
+   ],
+   "explanation": "Yoğunluk = kütle : hacim: 60 : 20 = 3 g/cm³."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.3",
+   "prompt": "Yoğunluğu 2 g/cm³ olan taşın hacmi 15 cm³ ise kütlesi kaç gramdır?",
+   "options": [
+    "30",
+    "7,5",
+    "17",
+    "13"
+   ],
+   "explanation": "Kütle = yoğunluk · hacim: 2 · 15 = 30 g."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.3",
+   "prompt": "Düzgün olmayan bir taşın hacmini bulmak için ne yapılır?",
+   "options": [
+    "Dereceli silindirdeki suya atılıp yükselmeye bakılır",
+    "Terazide tartılır",
+    "Cetvelle bir kenarı ölçülür",
+    "Isıtılır"
+   ],
+   "explanation": "Suyun yükselme miktarı taşın hacmine eşittir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.3",
+   "type": "tf",
+   "prompt": "Bir demir çubuğu ikiye bölersek yoğunluğu yarıya iner.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kütle de hacim de yarıya iner, oran değişmez. Yoğunluk miktara bağlı değildir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.4",
+   "prompt": "Suyun yoğunluğu 1 g/cm³’tür. Hangi yoğunluktaki cisim suda yüzer?",
+   "options": [
+    "0,7 g/cm³",
+    "1,2 g/cm³",
+    "2,7 g/cm³",
+    "7,8 g/cm³"
+   ],
+   "explanation": "Yoğunluğu sudan küçük olan cisimler yüzer, büyük olanlar batar."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.4",
+   "prompt": "Zeytinyağı suyun üstünde durur. Bundan ne çıkarırız?",
+   "options": [
+    "Yağın yoğunluğu sudan azdır",
+    "Yağ sudan daha ağırdır",
+    "Yağ suda çözünür",
+    "Yağın yoğunluğu sudan fazladır"
+   ],
+   "explanation": "Karışmayan sıvılarda yoğunluğu küçük olan üstte kalır."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.4",
+   "prompt": "Aynı hacimdeki demir ve tahta küplerden hangisinin kütlesi neden daha büyüktür?",
+   "options": [
+    "Demir, yoğunluğu büyük olduğu için",
+    "Tahta, yoğunluğu büyük olduğu için",
+    "Demir, hacmi büyük olduğu için",
+    "İkisi eşittir"
+   ],
+   "explanation": "Hacimler eşitse yoğunluğu büyük olanın kütlesi de büyüktür."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.4",
+   "type": "tf",
+   "prompt": "Saf maddelerin yoğunluğu, onları birbirinden ayırt etmeye yarar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Aynı koşullarda her saf maddenin kendine özgü yoğunluğu vardır."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.5",
+   "prompt": "Kışın göllerin yüzeyi donduğu hâlde balıklar nasıl yaşayabilir?",
+   "options": [
+    "Buz üstte kalır, altta su bulunur",
+    "Göl tabandan donar",
+    "Balıklar buzun içinde yaşar",
+    "Buz suyu ısıtıp kaynatır"
+   ],
+   "explanation": "Buzun yoğunluğu sudan az olduğu için yüzer ve altındaki suyu soğuktan korur."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.5",
+   "prompt": "Su donarken hacmi nasıl değişir?",
+   "options": [
+    "Artar",
+    "Azalır",
+    "Değişmez",
+    "Sıfır olur"
+   ],
+   "explanation": "Çoğu maddenin tersine su donunca genleşir. Bu yüzden buzun yoğunluğu daha azdır."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.5",
+   "prompt": "Ağzına kadar su dolu cam şişe dondurucuda neden çatlar?",
+   "options": [
+    "Su donunca genleştiği için",
+    "Su donunca büzüldüğü için",
+    "Cam eridiği için",
+    "Su buharlaştığı için"
+   ],
+   "explanation": "Buz, sudan daha çok yer kaplar ve şişeyi zorlar."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.5",
+   "type": "tf",
+   "prompt": "Buzun yoğunluğu suyun yoğunluğundan fazladır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Buzun yoğunluğu daha azdır, bu yüzden suda yüzer. Göllerde buz üstte kalır, altta canlılar yaşayabilir."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.6",
+   "prompt": "Bal, su ve zeytinyağı bir bardağa yavaşça konuyor. En altta hangisi kalır?",
+   "options": [
+    "Bal",
+    "Su",
+    "Zeytinyağı",
+    "Hepsi karışır"
+   ],
+   "explanation": "En yoğun olan bal alttadır. Üstünde su, en üstte zeytinyağı bulunur."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.6",
+   "prompt": "Yoğunluk modelinde eşit kutulara boncuk konuyor. Yoğunluğu büyük maddeyi hangi kutu gösterir?",
+   "options": [
+    "Boncuğu çok olan",
+    "Boncuğu az olan",
+    "Boş olan",
+    "Kapağı açık olan"
+   ],
+   "explanation": "Aynı hacimde daha çok tanecik (kütle) varsa yoğunluk daha büyüktür."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.6",
+   "prompt": "Yumurta musluk suyunda batıyor, çok tuzlu suda yüzüyor. Tuz neyi değiştirmiştir?",
+   "options": [
+    "Suyun yoğunluğunu artırmıştır",
+    "Yumurtayı hafifletmiştir",
+    "Suyun yoğunluğunu azaltmıştır",
+    "Yumurtayı büyütmüştür"
+   ],
+   "explanation": "Tuzlu suyun yoğunluğu yumurtanınkinden büyük olunca yumurta yüzer."
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.6",
+   "type": "tf",
+   "prompt": "Yoğunluk modelinde aynı kütleli iki cisimden hacmi küçük olan daha yoğundur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Aynı kütle daha küçük hacme sıkışmıştır; kütle : hacim oranı büyür."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.1",
+   "prompt": "Aşağıdakilerden hangisi elektriği iletir?",
+   "options": [
+    "Bakır tel",
+    "Plastik kaşık",
+    "Tahta kalem",
+    "Cam bardak"
+   ],
+   "explanation": "Metaller iletkendir. Plastik, tahta ve cam yalıtkandır."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.1",
+   "prompt": "Elektrik kablolarının dışı neden plastikle kaplanır?",
+   "options": [
+    "Plastik yalıtkan olduğu için",
+    "Plastik iletken olduğu için",
+    "Kablo ağırlaşsın diye",
+    "Akım hızlansın diye"
+   ],
+   "explanation": "Yalıtkan kaplama bizi elektrik çarpmasından korur."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.1",
+   "prompt": "Devredeki boşluğa hangisi konursa ampul yanar?",
+   "options": [
+    "Metal ataş",
+    "Silgi",
+    "Kuru tahta çubuk",
+    "Plastik cetvel"
+   ],
+   "explanation": "Metal ataş iletkendir ve devreyi tamamlar."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.1",
+   "type": "tf",
+   "prompt": "Tuzlu su elektriği iletmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tuzlu su iletkendir. Bu yüzden ıslak elle elektrikli araçlara dokunmak çok tehlikelidir."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.2",
+   "prompt": "İletken telin boyu uzatılırsa ampulün parlaklığı nasıl değişir?",
+   "options": [
+    "Azalır",
+    "Artar",
+    "Değişmez",
+    "Ampul rengi değişir"
+   ],
+   "explanation": "Tel uzadıkça direnç artar, ampul daha az parlar."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.2",
+   "prompt": "Aynı uzunlukta ve aynı cinste iki telden hangisinin direnci daha azdır?",
+   "options": [
+    "Kalın olanın",
+    "İnce olanın",
+    "Eğik duranın",
+    "Dirençleri eşittir"
+   ],
+   "explanation": "Kesit alanı büyüdükçe direnç azalır, akım daha kolay geçer."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.2",
+   "prompt": "Telin cinsinin parlaklığa etkisini araştıran kişi neleri aynı tutmalıdır?",
+   "options": [
+    "Telin boyunu ve kalınlığını",
+    "Telin cinsini",
+    "Yalnız ampulün rengini",
+    "Hiçbirini"
+   ],
+   "explanation": "Değiştirilen tek şey telin cinsi olmalıdır; böylece sonuç neyden kaynaklandı anlaşılır."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.2",
+   "type": "tf",
+   "prompt": "Aynı boy ve kalınlıkta bakır tel, nikel-krom tele göre ampulü daha parlak yakar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bakırın direnci küçüktür. Nikel-krom telin direnci büyük olduğu için ısıtıcılarda kullanılır."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.3",
+   "prompt": "Direnci değiştirmeye yarayan devre elemanına ne denir?",
+   "options": [
+    "Reosta",
+    "Pil",
+    "Anahtar",
+    "Duy"
+   ],
+   "explanation": "Reosta ayarlanabilir dirençtir. Sürgüsü oynatılarak telin kullanılan boyu değiştirilir."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.3",
+   "prompt": "Reostanın direnci artırılırsa devredeki ampul nasıl yanar?",
+   "options": [
+    "Daha az parlak",
+    "Daha parlak",
+    "Aynı parlaklıkta",
+    "Renk değiştirerek"
+   ],
+   "explanation": "Direnç artınca devreden geçen akım azalır."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.3",
+   "prompt": "Işığı kısılıp açılabilen lambalarda ne değiştirilerek parlaklık ayarlanabilir?",
+   "options": [
+    "Direnç",
+    "Ampulün camı",
+    "Kablonun rengi",
+    "Prizin yeri"
+   ],
+   "explanation": "Ayarlanabilir direnç, ampulden geçen akımı azaltıp artırır."
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.3",
+   "type": "tf",
+   "prompt": "Reosta, devredeki pilin sayısını değiştirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Reosta yalnız direnci değiştirir. Pil sayısı aynı kalır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.1",
+   "prompt": "Bir bölgede yaşayan bitki ve hayvan türlerinin çeşitliliğine ne denir?",
+   "options": [
+    "Biyoçeşitlilik",
+    "Besin zinciri",
+    "Habitat",
+    "İklim"
+   ],
+   "explanation": "Habitat bir canlının yaşadığı yerdir. Biyoçeşitlilik ise canlı türlerinin zenginliğidir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.1",
+   "prompt": "Biyoçeşitliliğin fazla olması bir ekosistemi nasıl etkiler?",
+   "options": [
+    "Daha dayanıklı yapar",
+    "Hemen yok eder",
+    "Canlıları besinsiz bırakır",
+    "Hiç etkilemez"
+   ],
+   "explanation": "Bir tür azalınca görevini başka türler üstlenebilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.1",
+   "prompt": "Bir ekosistemde arılar yok olursa ilk olarak ne beklenir?",
+   "options": [
+    "Tozlaşma ve bitki üremesi azalır",
+    "Bitki sayısı hızla artar",
+    "Hava ısınır",
+    "Hiçbir şey değişmez"
+   ],
+   "explanation": "Pek çok bitkinin tozlaşmasını arılar sağlar."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.1",
+   "type": "tf",
+   "prompt": "İlaç yapımında kullanılan pek çok madde bitkilerden elde edilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden bir bitki türünün yok olması insan için de kayıptır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.2",
+   "prompt": "Aşağıdakilerden hangisi biyoçeşitliliği tehdit eder?",
+   "options": [
+    "Aşırı avlanma",
+    "Millî park kurmak",
+    "Ağaç dikmek",
+    "Atıkları ayırmak"
+   ],
+   "explanation": "Aşırı avlanma, bir türün kendini yenilemesinden daha hızlı azalmasına yol açar."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.2",
+   "prompt": "Türkiye’de nesli tehlike altında olan canlı hangisidir?",
+   "options": [
+    "Kelaynak",
+    "Serçe",
+    "Güvercin",
+    "Karga"
+   ],
+   "explanation": "Kelaynaklar Şanlıurfa Birecik’te koruma altındadır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.2",
+   "prompt": "Başka ülkeden getirilip göle bırakılan yabancı balık türü ne yapabilir?",
+   "options": [
+    "Yerli balıkları azaltabilir",
+    "Gölü her zaman temizler",
+    "Yerli türleri çoğaltır",
+    "Hiçbir etkisi olmaz"
+   ],
+   "explanation": "Yabancı (istilacı) türler yerli canlılarla besin ve yaşam alanı için yarışır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.2",
+   "type": "tf",
+   "prompt": "Dinozorlar gibi soyu tükenen bir tür, birkaç yıl sonra kendiliğinden geri gelir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yok olan bir türün geri gelmesi beklenemez. Bu yüzden türleri yok olmadan korumak gerekir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.3",
+   "prompt": "Aşağıdaki yakıtlardan hangisi havayı en az kirletir?",
+   "options": [
+    "Doğal gaz",
+    "Kömür",
+    "Odun",
+    "Fuel oil"
+   ],
+   "explanation": "Doğal gaz daha az duman ve kül çıkarır. Yine de fosil yakıttır ve karbondioksit üretir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.3",
+   "prompt": "Soba zehirlenmesine yol açan, kokusuz ve renksiz gaz hangisidir?",
+   "options": [
+    "Karbonmonoksit",
+    "Oksijen",
+    "Azot",
+    "Su buharı"
+   ],
+   "explanation": "Yakıt iyi yanmadığında oluşur. Baca temizliği ve havalandırma hayat kurtarır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.3",
+   "prompt": "Evde ısınma yakıtını azaltmak için hangisi yapılmalıdır?",
+   "options": [
+    "Isı yalıtımı",
+    "Pencereleri sürekli açık bırakmak",
+    "Peteklerin önünü kapatmak",
+    "Odayı çok fazla ısıtmak"
+   ],
+   "explanation": "Yalıtım ısı kaybını azaltır, daha az yakıt harcanır."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.3",
+   "type": "tf",
+   "prompt": "Kömür ve odun dumanı, solunum yolu hastalıklarını artırabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dumandaki küçük tanecikler ve gazlar akciğerlere zarar verir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.4",
+   "prompt": "Bir öğrenci okul yakınındaki derenin kirlendiğini görüyor. Bilimsel çözüm için ilk adım hangisidir?",
+   "options": [
+    "Kirliliğin nedenini araştırmak",
+    "Dereyi toprakla doldurmak",
+    "Konuyu unutmak",
+    "Hemen birini suçlamak"
+   ],
+   "explanation": "Önce sorun tanımlanır ve veri toplanır, sonra çözüm önerilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.4",
+   "prompt": "Atık pilleri çöpe atmak yerine toplama kutusuna atmak neyi önler?",
+   "options": [
+    "Toprak ve su kirliliğini",
+    "Gürültüyü",
+    "Işık kirliliğini",
+    "Depremi"
+   ],
+   "explanation": "Pillerdeki zararlı maddeler toprağa ve suya karışabilir."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.4",
+   "prompt": "Müsilaj (deniz salyası) sorununun önemli bir nedeni hangisidir?",
+   "options": [
+    "Denize karışan atıklar",
+    "Denizde yüzen insanlar",
+    "Martıların çoğalması",
+    "Dalgaların büyümesi"
+   ],
+   "explanation": "Atıklardaki besin maddeleri ve ısınan deniz suyu, bazı canlıların aşırı çoğalmasına yol açar."
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Etkileşim",
+   "outcome": "FB.6.7.4",
+   "type": "tf",
+   "prompt": "Ormanda cam şişe bırakmanın yangınla ilgisi yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Cam şişeler güneş ışığını toplayıp yangın riski oluşturabilir. Ayrıca doğada çok uzun süre kalır."
+  }
+ ]
+}

@@ -78,5 +78,8 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   `scripts/own/outcomes-7.json`. Türkçe 10 language topics and İngilizce 10 units, 10 questions each. İngilizce follows the 10 units of the
   2026-2027 frame plan (Appearance and Personality … Planets), not the 8 Maarif themes (teacher's choice). Subject teachers' check open.
   Never name an option by its place in an explanation ("ikinci cümle"): options are mixed.
-- Wishes of the teacher for later (plan and samples first): more questions, and grades 5-6.
-- Next: 2C trial in class; proposed order for questions: grade 6, then 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.
+- Grade 6 (30 Dec 2026, list and 12 samples approved): 564 own questions, same format and import as grade 7 (`scripts/own/6-*.txt`,
+  `outcomes-6.json`). Maarif: Matematik 24, Fen 36, Sosyal Bilgiler 18, Din Kültürü 18 outcomes, 4 questions each; Türkçe 10 language topics
+  and İngilizce the 8 Maarif themes (School Life ... Life in the Universe and Future), 10 questions each. Subject teachers' check open.
+- Wishes of the teacher for later (plan and samples first): more questions, and grade 5.
+- Next: 2C trial in class; proposed order for questions: grade 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

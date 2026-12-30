@@ -1,0 +1,898 @@
+{
+ "grade": "6",
+ "subject": "Sosyal Bilgiler",
+ "themes": [
+  "Birlikte Yaşamak",
+  "Evimiz Dünya",
+  "Ortak Mirasımız",
+  "Yaşayan Demokrasimiz",
+  "Hayatımızdaki Ekonomi",
+  "Teknoloji ve Sosyal Bilimler"
+ ],
+ "outcomes": {
+  "SB.6.1.1": "Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
+  "SB.6.1.2": "Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme",
+  "SB.6.1.3": "Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
+  "SB.6.2.1": "Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
+  "SB.6.2.2": "Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
+  "SB.6.2.3": "Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
+  "SB.6.3.1": "Türkistan’da kurulan ilk Türk devletlerinin medeniyetimize katkılarını sorgulayabilme",
+  "SB.6.3.2": "VII-XIII. yüzyıllar arasında İslam medeniyetinin eğitim, bilim, hukuk, kültür, sanat ve mimari alanlarında insanlığın ortak mirasına katkılarına dair akıl yürütebilme",
+  "SB.6.3.3": "İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme",
+  "SB.6.3.4": "XI-XIII. yüzyıllar arasında meydana gelen siyasi faaliyetler ve askerî mücadelelerin Anadolu’nun Türkleşmesi ve İslamlaşmasına etkisini özetleyebilme",
+  "SB.6.4.1": "Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme",
+  "SB.6.4.2": "Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme",
+  "SB.6.4.3": "Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme",
+  "SB.6.5.1": "Ülkemizin kaynakları ile ekonomik faaliyetler arasındaki ilişkiyi çözümleyebilme",
+  "SB.6.5.2": "Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında kanıta dayalı öngörüde bulunabilme",
+  "SB.6.5.3": "Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme",
+  "SB.6.6.1": "Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme",
+  "SB.6.6.2": "Bir ürün veya fikrin patent ve telif haklarıyla ilgili bilgi toplayabilme"
+ },
+ "questions": [
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.1",
+   "prompt": "Elif evde abla, okulda öğrenci, takımda kaptandır. Bu örnek neyi gösterir?",
+   "options": [
+    "Bir kişinin birden çok rolü olabilir",
+    "Roller hiç değişmez",
+    "Herkesin tek rolü vardır",
+    "Roller yalnız okulda olur"
+   ],
+   "explanation": "Bulunduğumuz her grupta farklı bir rolümüz vardır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.1",
+   "prompt": "Aşağıdaki rollerden hangisi doğuştan gelir?",
+   "options": [
+    "Kız kardeş olmak",
+    "Sınıf başkanı olmak",
+    "Doktor olmak",
+    "Takım kaptanı olmak"
+   ],
+   "explanation": "Ötekiler sonradan, çalışarak ya da seçilerek kazanılır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.1",
+   "prompt": "Bir öğrenci ileride öğretmen olursa hangisi değişmiş olur?",
+   "options": [
+    "Okuldaki rolü",
+    "Doğum yeri",
+    "Anne ve babası",
+    "Doğum tarihi"
+   ],
+   "explanation": "Aynı kurumda öğrenci rolünden öğretmen rolüne geçer. Roller zamanla değişebilir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.1",
+   "type": "tf",
+   "prompt": "Bir kişinin üye olduğu gruplar hayatı boyunca aynı kalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Okul, iş, arkadaş ve spor grupları yaşımıza ve ilgilerimize göre değişir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.2",
+   "prompt": "Aşağıdakilerden hangisi toplumu birbirine bağlayan kültürel öğelerdendir?",
+   "options": [
+    "Ortak dil",
+    "Aynı boyda olmak",
+    "Aynı yaşta olmak",
+    "Aynı marka giymek"
+   ],
+   "explanation": "Dil, tarih, din, sanat, gelenek ve görenekler toplumun ortak bağlarıdır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.2",
+   "prompt": "Bayramlarda büyükleri ziyaret etmek en çok neyi güçlendirir?",
+   "options": [
+    "Birlik ve dayanışmayı",
+    "Rekabeti",
+    "Ticareti",
+    "Ulaşımı"
+   ],
+   "explanation": "Bayramlar insanları bir araya getirir, sevgi ve saygıyı canlı tutar."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.2",
+   "prompt": "Depremden sonra ülkenin her yerinden yardım gönderilmesi hangi değeri gösterir?",
+   "options": [
+    "Yardımlaşma",
+    "Tasarruf",
+    "Merak",
+    "Rekabet"
+   ],
+   "explanation": "Zor zamanlarda birbirine destek olmak toplumsal birliği güçlendirir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.2",
+   "type": "tf",
+   "prompt": "İstiklal Marşı’nı birlikte okumak millî birlik duygusunu güçlendirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bayrak ve marş, milletimizin ortak ve bağımsızlık sembolleridir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.3",
+   "prompt": "Okulda çok su israf ediliyor. Öğrencilerin önerebileceği en uygun çözüm hangisidir?",
+   "options": [
+    "Bozuk muslukları bildirip bilgilendirici afiş hazırlamak",
+    "Suyu tamamen kapatmak",
+    "Sorunu görmezden gelmek",
+    "Yalnız bir sınıfı suçlamak"
+   ],
+   "explanation": "İyi bir çözüm nedeni hedefler, uygulanabilir ve kimseye zarar vermez."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.3",
+   "prompt": "Müzakere sırasında hangisi doğru bir davranıştır?",
+   "options": [
+    "Karşı görüşü sonuna kadar dinlemek",
+    "Söz kesmek",
+    "Sesini yükseltmek",
+    "Yalnız kendi fikrini konuşmak"
+   ],
+   "explanation": "Müzakere, farklı görüşleri dinleyip ortak bir çözüm aramaktır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.3",
+   "prompt": "Mahalledeki park sorununu çözmek için hangi kuruma başvurulmalıdır?",
+   "options": [
+    "Belediyeye",
+    "Postaneye",
+    "Müzeye",
+    "Bankaya"
+   ],
+   "explanation": "Park, çöp ve yerel yollar belediyenin görevleri arasındadır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.6.1.3",
+   "type": "tf",
+   "prompt": "Toplumsal sorunları çözmek yalnız devletin işidir, vatandaşlar bir şey yapamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Vatandaşlar öneri verebilir, gönüllü olabilir ve kurallara uyarak çözüme katkı sağlar."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.1",
+   "prompt": "Türkiye hangi yarım kürelerde yer alır?",
+   "options": [
+    "Kuzey ve doğu",
+    "Güney ve doğu",
+    "Kuzey ve batı",
+    "Güney ve batı"
+   ],
+   "explanation": "Türkiye, Ekvator’un kuzeyinde ve başlangıç meridyeninin doğusundadır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.1",
+   "prompt": "“Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasındadır.” Bu bilgi neyi anlatır?",
+   "options": [
+    "Mutlak konumu",
+    "Göreceli konumu",
+    "Nüfusu",
+    "İklimi"
+   ],
+   "explanation": "Mutlak konum paralel ve meridyenlerle belirtilir. Göreceli konum ise çevresine göre yeridir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.1",
+   "prompt": "Dünya’nın en büyük okyanusu hangisidir?",
+   "options": [
+    "Büyük Okyanus (Pasifik)",
+    "Atlas Okyanusu",
+    "Hint Okyanusu",
+    "Arktik Okyanusu"
+   ],
+   "explanation": "Büyük Okyanus, Asya ile Amerika kıtaları arasındadır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.1",
+   "type": "tf",
+   "prompt": "“Türkiye, Asya ile Avrupa arasında köprü gibidir.” sözü göreceli konumu anlatır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Göreceli konum; kıtalara, denizlere, boğazlara ve komşulara göre konumdur."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.2",
+   "prompt": "Aşağıdakilerden hangisi beşerî çevre unsurudur?",
+   "options": [
+    "Köprü",
+    "Dağ",
+    "Göl",
+    "Akarsu"
+   ],
+   "explanation": "Beşerî unsurları insanlar yapar. Dağ, göl ve akarsu doğaldır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.2",
+   "prompt": "Türkiye’de nüfus neden en çok düz ve ılıman kıyılarda toplanır?",
+   "options": [
+    "Tarım, ulaşım ve iş olanakları iyi olduğu için",
+    "Dağlar çok yüksek olduğu için",
+    "Hiç yağmur yağmadığı için",
+    "Kışlar çok sert geçtiği için"
+   ],
+   "explanation": "Yer şekilleri ve iklim, insanların nerede yaşayacağını etkiler."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.2",
+   "prompt": "Karadeniz kıyısında evlerin dağınık olmasının önemli bir nedeni nedir?",
+   "options": [
+    "Arazinin engebeli ve suyun bol olması",
+    "Hiç yağmur yağmaması",
+    "Toprağın çöl olması",
+    "Nüfusun çok az olması"
+   ],
+   "explanation": "Su her yerde bulunur, tarlalar parçalıdır. Bu yüzden evler birbirinden uzaktır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.2",
+   "type": "tf",
+   "prompt": "İnsanlar doğal çevreden etkilenir ama onu hiç değiştirmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İnsanlar baraj, tünel, yol ve tarla yaparak doğal çevreyi değiştirir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.3",
+   "prompt": "Türk dünyasının ortak kültürünü tanıtan uluslararası kuruluş hangisidir?",
+   "options": [
+    "TÜRKSOY",
+    "UNICEF",
+    "Kızılay",
+    "FIFA"
+   ],
+   "explanation": "TÜRKSOY, Uluslararası Türk Kültürü Teşkilatıdır ve merkezi Ankara’dadır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.3",
+   "prompt": "Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan hangi teşkilatın üyesidir?",
+   "options": [
+    "Türk Devletleri Teşkilatı",
+    "Avrupa Birliği",
+    "Afrika Birliği",
+    "Arap Birliği"
+   ],
+   "explanation": "Teşkilat ülkeler arasında ekonomi, eğitim, kültür ve ulaşımda iş birliği yapar."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.3",
+   "prompt": "Türk dünyasında baharın gelişi hangi günle kutlanır?",
+   "options": [
+    "Nevruz",
+    "Hıdırellez",
+    "Kabotaj Bayramı",
+    "Zafer Bayramı"
+   ],
+   "explanation": "Nevruz 21 Mart’ta kutlanır. Türk dünyasının ortak geleneklerindendir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.3",
+   "type": "tf",
+   "prompt": "Her yıl bir şehrin “Türk Dünyası Kültür Başkenti” seçilmesi kültürel iş birliğine örnektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Örneğin Eskişehir 2013’te bu unvanı taşıdı. O yıl şehirde birçok ortak etkinlik yapılır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.1",
+   "prompt": "Bilinen ilk Türk devleti hangisidir?",
+   "options": [
+    "Asya Hun Devleti",
+    "Uygur Devleti",
+    "Selçuklu Devleti",
+    "Osmanlı Devleti"
+   ],
+   "explanation": "Bilinen ilk hükümdarı Teoman’dır. En parlak dönemini oğlu Mete Han zamanında yaşamıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.1",
+   "prompt": "Türk adını devlet adı olarak kullanan ilk devlet hangisidir?",
+   "options": [
+    "Kök Türk Devleti",
+    "Asya Hun Devleti",
+    "Uygur Devleti",
+    "Gazneliler"
+   ],
+   "explanation": "Orhun Yazıtları da II. Kök Türk Devleti döneminden kalmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.1",
+   "prompt": "Yerleşik hayata geçip kâğıt ve matbaa kullanan ilk Türk devletlerinden biri hangisidir?",
+   "options": [
+    "Uygurlar",
+    "Asya Hunları",
+    "I. Kök Türkler",
+    "Avrupa Hunları"
+   ],
+   "explanation": "Uygurlar şehirler kurmuş, tarım yapmış ve kitaplar basmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.1",
+   "type": "tf",
+   "prompt": "Mete Han’ın orduda kurduğu onlu sistem, bugünkü ordularda da etkisini sürdürür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ordu onluk, yüzlük, binlik birliklere ayrılırdı. Bu düzen yönetmeyi kolaylaştırır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.2",
+   "prompt": "“Tıbbın Kanunu” (El-Kanun fi’t-Tıb) adlı eser hangi bilim insanına aittir?",
+   "options": [
+    "İbn Sina",
+    "Harezmi",
+    "Biruni",
+    "Farabi"
+   ],
+   "explanation": "Bu eser yüzyıllarca Avrupa’daki tıp okullarında okutulmuştur."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.2",
+   "prompt": "Cebir biliminin kurucusu sayılan bilim insanı kimdir?",
+   "options": [
+    "Harezmi",
+    "İbn Sina",
+    "İbn Battuta",
+    "Evliya Çelebi"
+   ],
+   "explanation": "“Algoritma” sözcüğü de Harezmi’nin adından gelir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.2",
+   "prompt": "Abbasiler Dönemi’nde Bağdat’ta kurulan, çeviri ve bilim merkezi olan kurum hangisidir?",
+   "options": [
+    "Beytülhikme",
+    "Divan",
+    "Kervansaray",
+    "Enderun"
+   ],
+   "explanation": "Beytülhikme “bilgelik evi” demektir. Burada Yunanca ve başka dillerdeki eserler Arapçaya çevrilmiştir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.2",
+   "type": "tf",
+   "prompt": "İslam dünyasındaki bilim insanlarının çalışmaları Avrupa’yı hiç etkilememiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İbn Sina, Harezmi ve İbnülheysem gibi bilginlerin eserleri Latinceye çevrilip okutulmuştur."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.3",
+   "prompt": "İslamiyet’i devlet dini olarak benimseyen ilk büyük Türk devletlerinden biri hangisidir?",
+   "options": [
+    "Karahanlılar",
+    "Asya Hunları",
+    "Uygurlar",
+    "Kök Türkler"
+   ],
+   "explanation": "Karahanlılar Satuk Buğra Han döneminde İslamiyet’i kabul etmiştir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.3",
+   "prompt": "Türklerin Müslümanlarla yakınlaşmasında önemli olan 751 yılındaki savaş hangisidir?",
+   "options": [
+    "Talas Savaşı",
+    "Malazgirt Savaşı",
+    "Dandanakan Savaşı",
+    "Kösedağ Savaşı"
+   ],
+   "explanation": "Savaşta Karluklar, Çinlilere karşı Müslüman Arapların yanında yer aldı."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.3",
+   "prompt": "Yusuf Has Hacib’in devlet yönetimi hakkında öğütler verdiği eser hangisidir?",
+   "options": [
+    "Kutadgu Bilig",
+    "Dîvânu Lugâti’t-Türk",
+    "Nutuk",
+    "Seyahatname"
+   ],
+   "explanation": "Eserin adı “mutluluk veren bilgi” demektir. Dîvânu Lugâti’t-Türk’ü Kaşgarlı Mahmud yazmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.3",
+   "type": "tf",
+   "prompt": "İslamiyet’in kabulünden sonra Türk şehirlerinde cami, medrese ve kervansaraylar yaygınlaştı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Türkler bu yapılarda kendi sanat zevkini İslam mimarisiyle birleştirdi."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.4",
+   "prompt": "Anadolu’nun kapılarını Türklere açan 1071 yılındaki savaş hangisidir?",
+   "options": [
+    "Malazgirt",
+    "Dandanakan",
+    "Miryokefalon",
+    "Kösedağ"
+   ],
+   "explanation": "Sultan Alparslan, Malazgirt’te Bizans ordusunu yendi. Miryokefalon Savaşı 1176’da yapıldı."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.4",
+   "prompt": "Türkiye Selçuklu Devleti’nin uzun süre başkenti olan şehir hangisidir?",
+   "options": [
+    "Konya",
+    "Ankara",
+    "Edirne",
+    "Bursa"
+   ],
+   "explanation": "İlk başkent İznik’ti. Haçlı Seferleri’nden sonra başkent Konya oldu."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.4",
+   "prompt": "1176’da Bizans’ın Türkleri Anadolu’dan atma umudunu bitiren savaş hangisidir?",
+   "options": [
+    "Miryokefalon Savaşı",
+    "Malazgirt Savaşı",
+    "Talas Savaşı",
+    "Pasinler Savaşı"
+   ],
+   "explanation": "II. Kılıç Arslan kazandı. Bu zaferle Anadolu’nun Türk yurdu olduğu kesinleşti."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.4",
+   "type": "tf",
+   "prompt": "Kösedağ Savaşı’nı Türkiye Selçukluları kazanmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "1243’teki savaşı Moğollar kazandı. Türkiye Selçuklu Devleti bundan sonra zayıfladı."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.1",
+   "prompt": "Halkın bir konu hakkındaki genel düşüncesine ne denir?",
+   "options": [
+    "Kamuoyu",
+    "Anayasa",
+    "Meclis",
+    "Bütçe"
+   ],
+   "explanation": "Kamuoyu, yönetimin karar almasını etkileyen unsurlardan biridir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.1",
+   "prompt": "TEMA ve LÖSEV gibi gönüllülükle çalışan kuruluşlara ne ad verilir?",
+   "options": [
+    "Sivil toplum kuruluşu",
+    "Siyasi parti",
+    "Bakanlık",
+    "Belediye"
+   ],
+   "explanation": "Bu kuruluşlar kâr amacı gütmez, toplum yararına çalışır ve kararları etkileyebilir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.1",
+   "prompt": "Ülkeyi yönetmek için seçimlere katılan kuruluşlar hangileridir?",
+   "options": [
+    "Siyasi partiler",
+    "Spor kulüpleri",
+    "Vakıflar",
+    "Gazeteler"
+   ],
+   "explanation": "Siyasi partiler programlarını halka anlatır ve oy ister."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.1",
+   "type": "tf",
+   "prompt": "Medya, bir sorunu haber yaparak yöneticilerin karar almasını etkileyebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Haber sorunu duyurur, kamuoyu oluşur ve çözüm hızlanabilir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.2",
+   "prompt": "İznimiz olmadan evimize kimsenin girememesi hangi hakkın sonucudur?",
+   "options": [
+    "Konut dokunulmazlığı",
+    "Eğitim hakkı",
+    "Seçme hakkı",
+    "Sağlık hakkı"
+   ],
+   "explanation": "Konut dokunulmazlığı Anayasa ile korunur."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.2",
+   "prompt": "Aşağıdakilerden hangisi vatandaşlık sorumluluğudur?",
+   "options": [
+    "Vergi vermek",
+    "Tatile çıkmak",
+    "Sinemaya gitmek",
+    "Yeni telefon almak"
+   ],
+   "explanation": "Devlet okul, yol ve hastane gibi hizmetleri vergilerle yapar."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.2",
+   "prompt": "Bir kişinin özgürlüğünün sınırı neyle çizilir?",
+   "options": [
+    "Başkalarının haklarıyla",
+    "Yaşıyla",
+    "Parasıyla",
+    "Mesleğiyle"
+   ],
+   "explanation": "Hakkımızı kullanırken başkasının hakkına zarar veremeyiz."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.2",
+   "type": "tf",
+   "prompt": "Trafik kurallarına uymak yalnız sürücülerin sorumluluğudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yayalar da kurallara uymalıdır. Herkes sorumluluğunu yerine getirirse düzen sağlanır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.3",
+   "prompt": "Birçok kamu hizmetine internetten ulaşmamızı sağlayan resmî kapı hangisidir?",
+   "options": [
+    "e-Devlet Kapısı",
+    "Çevrim içi oyun siteleri",
+    "Alışveriş siteleri",
+    "Sosyal medya"
+   ],
+   "explanation": "e-Devlet ile belge almak, başvuru yapmak ve bilgi görmek kolaylaşır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.3",
+   "prompt": "CİMER ne için kullanılır?",
+   "options": [
+    "Kamu kurumlarına istek ve şikâyet iletmek için",
+    "Film izlemek için",
+    "Alışveriş yapmak için",
+    "Oyun oynamak için"
+   ],
+   "explanation": "CİMER, Cumhurbaşkanlığı İletişim Merkezi’dir. Bilgi edinme ve dilekçe hakkını kolaylaştırır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.3",
+   "prompt": "İyi bir dijital vatandaş aşağıdakilerden hangisini yapar?",
+   "options": [
+    "Paylaşmadan önce bilginin doğruluğunu araştırır",
+    "Şifresini arkadaşlarına verir",
+    "Başkasının fotoğrafını izinsiz paylaşır",
+    "Kaba yorum yazar"
+   ],
+   "explanation": "Dijital ortamda da haklara saygı göstermek ve sorumlu olmak gerekir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.6.4.3",
+   "type": "tf",
+   "prompt": "İnternette işlenen suçların cezası yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hakaret, dolandırıcılık ve kişisel bilgileri çalmak internette de suçtur."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.1",
+   "prompt": "Çay tarımının Rize’de yaygın olmasının temel nedeni nedir?",
+   "options": [
+    "Bol yağış ve ılıman iklim",
+    "Az yağış ve sıcak yaz",
+    "Geniş ovalar",
+    "Çok soğuk kışlar"
+   ],
+   "explanation": "Çay bitkisi her mevsim nem ister. Doğu Karadeniz kıyısı buna uygundur."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.1",
+   "prompt": "Kapadokya’daki peribacaları en çok hangi ekonomik faaliyeti geliştirmiştir?",
+   "options": [
+    "Turizm",
+    "Madencilik",
+    "Balıkçılık",
+    "Ormancılık"
+   ],
+   "explanation": "Doğal güzellikler ve tarihî yerler turizm için önemli kaynaklardır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.1",
+   "prompt": "Erzurum ve Kars’ta büyükbaş hayvancılığın gelişmesini hangi özellik sağlar?",
+   "options": [
+    "Gür çayır ve otlaklar",
+    "Kumsallar",
+    "Zeytin ağaçları",
+    "Sıcak kışlar"
+   ],
+   "explanation": "Yaz yağışları otların uzun süre yeşil kalmasını sağlar."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.1",
+   "type": "tf",
+   "prompt": "Zonguldak’ta taş kömürü çıkarılması, bölgede demir çelik sanayisinin gelişmesini kolaylaştırdı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Karabük ve Ereğli’deki fabrikalar kömür havzasına yakındır; taşıma kolaydır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.2",
+   "prompt": "Aşağıdaki mesleklerden hangisi tarım faaliyetiyle doğrudan ilgilidir?",
+   "options": [
+    "Ziraat mühendisi",
+    "Pilot",
+    "Avukat",
+    "Turist rehberi"
+   ],
+   "explanation": "Ziraat mühendisi toprağın ve bitkilerin verimini artırmak için çalışır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.2",
+   "prompt": "Teknolojinin gelişmesiyle ortaya çıkan meslek hangisidir?",
+   "options": [
+    "Siber güvenlik uzmanı",
+    "Demirci",
+    "Çoban",
+    "Terzi"
+   ],
+   "explanation": "Bilgisayar ağları yaygınlaşınca bilgileri koruyacak uzmanlara ihtiyaç doğdu."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.2",
+   "prompt": "Turizmin geliştiği bir ilçede hangi mesleğe ihtiyaç daha çok artar?",
+   "options": [
+    "Otel çalışanı",
+    "Maden mühendisi",
+    "Orman muhafaza memuru",
+    "Balıkçı"
+   ],
+   "explanation": "Bir yerde yaygın olan ekonomik faaliyet, oradaki meslekleri belirler."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.2",
+   "type": "tf",
+   "prompt": "Yeni teknolojiler çıkınca bütün meslekler olduğu gibi kalır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bazı meslekler azalır, bazıları değişir ve yeni meslekler doğar."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.3",
+   "prompt": "Bir ürün tasarlayıp satmak isteyen kişi önce neyi araştırmalıdır?",
+   "options": [
+    "İnsanların bu ürüne ihtiyacı olup olmadığını",
+    "Ürünün kutusunun rengini",
+    "Dükkânın adını",
+    "Tatil günlerini"
+   ],
+   "explanation": "İhtiyaç duyulmayan bir ürünü satmak zordur. Pazar araştırması riski azaltır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.3",
+   "prompt": "Ürünü tanıtmak, fiyatını belirlemek ve alıcıya ulaştırmak hangi sürecin parçasıdır?",
+   "options": [
+    "Pazarlama",
+    "Üretim",
+    "Tüketim",
+    "Tasarruf"
+   ],
+   "explanation": "Üretim ürünü yapmak, pazarlama ise onu alıcıyla buluşturmaktır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.3",
+   "prompt": "Maliyeti 40 lira olan ürün 55 liraya satılırsa kâr kaç liradır?",
+   "options": [
+    "15",
+    "95",
+    "40",
+    "55"
+   ],
+   "explanation": "Kâr, satış fiyatından maliyetin çıkarılmasıyla bulunur: 55 – 40 = 15."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.3",
+   "type": "tf",
+   "prompt": "Yatırım yapan kişi, para kaybetme riskini de hesaba katmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Her yatırımda risk vardır. İyi bir plan riski azaltır ama tamamen yok etmez."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.1",
+   "prompt": "Uçakların yaygınlaşması kültürleri nasıl etkilemiştir?",
+   "options": [
+    "Farklı kültürler birbirini daha kolay tanır",
+    "Kültürler birbirinden kopmuştur",
+    "İnsanlar daha az gezer",
+    "Hiç etkilememiştir"
+   ],
+   "explanation": "Ulaşım kolaylaşınca yolculuk, ticaret ve turizm artar."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.1",
+   "prompt": "Geçmişte kervanlarla ipeğin yanında kâğıt, barut gibi buluşların da taşındığı ticaret yolu hangisidir?",
+   "options": [
+    "İpek Yolu",
+    "Süveyş Kanalı",
+    "Kral Yolu",
+    "Panama Kanalı"
+   ],
+   "explanation": "İpek Yolu Çin’den Avrupa’ya uzanırdı ve kültürleri de birbirine bağladı."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.1",
+   "prompt": "Türkiye’de bir gencin aynı anda Japonya’daki arkadaşıyla görüntülü konuşmasını ne sağlar?",
+   "options": [
+    "İnternet",
+    "Radyo",
+    "Gazete",
+    "Telgraf"
+   ],
+   "explanation": "İletişim teknolojileri uzaklığı ortadan kaldırarak kültürel etkileşimi artırır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.1",
+   "type": "tf",
+   "prompt": "Mektup, internetten daha hızlı bir iletişim aracıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mektup günlerce sürebilir. İnternetten gönderilen mesaj saniyeler içinde ulaşır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.2",
+   "prompt": "Yeni bir buluş yapan kişinin haklarını koruyan belge hangisidir?",
+   "options": [
+    "Patent",
+    "Pasaport",
+    "Diploma",
+    "Fatura"
+   ],
+   "explanation": "Patent alınca buluş, sahibinin izni olmadan üretilip satılamaz."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.2",
+   "prompt": "Türkiye’de patent başvurusu hangi kuruma yapılır?",
+   "options": [
+    "Türk Patent ve Marka Kurumu",
+    "Belediye",
+    "Millî Eğitim Bakanlığı",
+    "Tapu müdürlüğü"
+   ],
+   "explanation": "Kısa adı TÜRKPATENT’tir. Marka ve tasarım tescili de burada yapılır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.2",
+   "prompt": "Aşağıdakilerden hangisi telif hakkını çiğner?",
+   "options": [
+    "Bir filmi korsan siteden indirmek",
+    "Kütüphaneden kitap almak",
+    "Sinemaya bilet almak",
+    "Kendi resmini sergilemek"
+   ],
+   "explanation": "Eser sahibinin emeği izinsiz kullanılmamalıdır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.2",
+   "type": "tf",
+   "prompt": "Bir şarkının ya da kitabın sahibinin hakkını telif hakkı korur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Telif hakkı eserleri, patent ise buluşları korur. İzinsiz kopyalamak bu hakka zarar verir."
+  }
+ ]
+}

@@ -1,0 +1,897 @@
+{
+ "grade": "6",
+ "subject": "İngilizce",
+ "themes": [
+  "School Life",
+  "Classroom Life",
+  "Personal Life",
+  "Family Life",
+  "Life in the Neighbourhood and City",
+  "Life in the World and Culture",
+  "Life in Nature",
+  "Life in the Universe and Future"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "School Life",
+   "prompt": "Our class president always ---- new students at school.",
+   "options": [
+    "helps",
+    "help",
+    "helping",
+    "to help"
+   ],
+   "explanation": "“President” tek kişidir (he / she). Geniş zamanda fiile “-s” eklenir: helps."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "Students usually ---- their teachers in the morning. (selamlar)",
+   "options": [
+    "greet",
+    "greets",
+    "greeting",
+    "pack"
+   ],
+   "explanation": "“Students” çoğuldur, fiil ek almaz. “Greet” selamlamak demektir."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "The new students are lost. Please help ---- .",
+   "options": [
+    "them",
+    "they",
+    "their",
+    "he"
+   ],
+   "explanation": "Fiilden sonra nesne zamiri gelir: they → them (onlara)."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "Which day do we celebrate on 29 October?",
+   "options": [
+    "Republic Day",
+    "Victory Day",
+    "Teachers’ Day",
+    "New Year’s Day"
+   ],
+   "explanation": "29 Ekim Cumhuriyet Bayramı’dır. Victory Day (Zafer Bayramı) 30 Ağustos’tadır."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "You want to leave the classroom. What do you ask for?",
+   "options": [
+    "Permission",
+    "A festival",
+    "A flag",
+    "A parade"
+   ],
+   "explanation": "“Ask for permission” izin istemek demektir."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "She ---- never late for the ceremony.",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "be"
+   ],
+   "explanation": "“She” ile “is” kullanılır. “Never” hiçbir zaman demektir."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "Ali does his tasks and works hard. He is a ---- student.",
+   "options": [
+    "successful",
+    "lazy",
+    "late",
+    "noisy"
+   ],
+   "explanation": "“Successful” başarılı demektir. “Lazy” tembel anlamına gelir."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "---- to the instructions carefully, please.",
+   "options": [
+    "Listen",
+    "Listens",
+    "Listening",
+    "Listened"
+   ],
+   "explanation": "Emir ve ricalarda fiil yalın kullanılır: Listen."
+  },
+  {
+   "theme": "School Life",
+   "prompt": "How often do you have an assembly? – ---- , every Monday.",
+   "options": [
+    "Once a week",
+    "Yesterday",
+    "At the hall",
+    "With my friends"
+   ],
+   "explanation": "“How often” ne sıklıkla demektir. Her pazartesi, haftada bir kez olur."
+  },
+  {
+   "theme": "School Life",
+   "type": "tf",
+   "prompt": "“We sing the national anthem at the ceremony.” means “Törende millî marşı söyleriz.”",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“National anthem” millî marş, “ceremony” tören demektir."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "Be quiet, please. I ---- my notes now.",
+   "options": [
+    "am reviewing",
+    "review",
+    "reviews",
+    "reviewing"
+   ],
+   "explanation": "“Now” şu anı anlatır: am / is / are + fiil-ing."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "Mert ---- his teeth every night.",
+   "options": [
+    "brushes",
+    "brush",
+    "is brushing",
+    "brushing"
+   ],
+   "explanation": "“Every night” alışkanlık bildirir. “Mert” tekil olduğu için “brushes” kullanılır."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "They are working in pairs, ---- ?",
+   "options": [
+    "aren’t they",
+    "are they",
+    "don’t they",
+    "isn’t he"
+   ],
+   "explanation": "Cümle olumluysa soru eki olumsuz olur: are → aren’t they?"
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "She studies in the library, ---- ?",
+   "options": [
+    "doesn’t she",
+    "isn’t she",
+    "does she",
+    "don’t they"
+   ],
+   "explanation": "Geniş zamanda “studies” için “doesn’t she?” kullanılır."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "How do you say 245 in English?",
+   "options": [
+    "Two hundred and forty-five",
+    "Two hundred and fifty-four",
+    "Four hundred and twenty-five",
+    "Two thousand and forty-five"
+   ],
+   "explanation": "200 “two hundred”, 45 “forty-five” diye okunur."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "What is the ordinal number for 23?",
+   "options": [
+    "Twenty-third",
+    "Twenty-three",
+    "Twenty-second",
+    "Thirty-second"
+   ],
+   "explanation": "Sıra sayısında yalnız son sayı değişir: three → third (23rd)."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "I keep ---- diary in my bag. It is mine.",
+   "options": [
+    "my",
+    "me",
+    "I",
+    "her"
+   ],
+   "explanation": "İsimden önce iyelik sıfatı gelir: my diary (günlüğüm)."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "---- do you revise your lessons? – Twice a week.",
+   "options": [
+    "How often",
+    "How old",
+    "Where",
+    "Who"
+   ],
+   "explanation": "“Twice a week” (haftada iki kez) sıklık bildirir, soru “How often”dır."
+  },
+  {
+   "theme": "Classroom Life",
+   "prompt": "We are in the library. We must read ---- .",
+   "options": [
+    "silently",
+    "aloud",
+    "loudly",
+    "noisily"
+   ],
+   "explanation": "“Silently” sessizce demektir. “Aloud” yüksek sesle anlamına gelir."
+  },
+  {
+   "theme": "Classroom Life",
+   "type": "tf",
+   "prompt": "“Share” means “tekrar etmek”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Share” paylaşmak demektir. Tekrar etmek “repeat” ya da “revise”dır."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "Selin ---- a lovely necklace.",
+   "options": [
+    "has got",
+    "have got",
+    "is got",
+    "having got"
+   ],
+   "explanation": "He / she / it ile “has got” kullanılır."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "---- wallet is this? – It is my father’s.",
+   "options": [
+    "Whose",
+    "Who",
+    "Which",
+    "Where"
+   ],
+   "explanation": "“Whose” kimin demektir. Cevap, eşyanın sahibini söyler."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "My brother is 170 cm and I am 155 cm. My brother is ---- than me.",
+   "options": [
+    "taller",
+    "tall",
+    "the tallest",
+    "shorter"
+   ],
+   "explanation": "İki kişi karşılaştırılırken “-er than” kullanılır: taller than."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "Mount Ağrı is ---- mountain in Türkiye.",
+   "options": [
+    "the highest",
+    "higher",
+    "high",
+    "more high"
+   ],
+   "explanation": "İkiden fazla varlık içinde “en” derken “the + -est” kullanılır."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "This bag is good, but that one is ---- .",
+   "options": [
+    "better",
+    "gooder",
+    "best",
+    "more good"
+   ],
+   "explanation": "“Good” kuralsızdır: good – better – the best."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "Burak always says “please” and “thank you”. He is ---- .",
+   "options": [
+    "polite",
+    "rude",
+    "lazy",
+    "weak"
+   ],
+   "explanation": "“Polite” kibar demektir. “Rude” kaba anlamına gelir."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "You wear them on your feet when you run. What are they?",
+   "options": [
+    "Trainers",
+    "Bracelets",
+    "Necklaces",
+    "Purses"
+   ],
+   "explanation": "“Trainers” spor ayakkabısıdır. Bracelet bilezik, necklace kolyedir."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "Which body part is between your leg and your foot?",
+   "options": [
+    "Ankle",
+    "Knee",
+    "Back",
+    "Stomach"
+   ],
+   "explanation": "“Ankle” ayak bileğidir. “Knee” diz, bacağın ortasındadır."
+  },
+  {
+   "theme": "Personal Life",
+   "prompt": "Ela’s room is always clean. She is a ---- person.",
+   "options": [
+    "tidy",
+    "lazy",
+    "crazy",
+    "rude"
+   ],
+   "explanation": "“Tidy” düzenli demektir."
+  },
+  {
+   "theme": "Personal Life",
+   "type": "tf",
+   "prompt": "“The most beautiful” is the superlative form of “beautiful”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Uzun sıfatlarda karşılaştırma “more”, en üstünlük “the most” ile yapılır."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "My aunt writes books. She is ---- .",
+   "options": [
+    "an author",
+    "a pilot",
+    "a dentist",
+    "a soldier"
+   ],
+   "explanation": "“Author” yazar demektir."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "He looks after people’s teeth. What is his job?",
+   "options": [
+    "Dentist",
+    "Lawyer",
+    "Engineer",
+    "Cook"
+   ],
+   "explanation": "“Dentist” diş hekimidir. Lawyer avukat, cook aşçıdır."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "We ---- to a new flat next Saturday. It is our plan.",
+   "options": [
+    "are moving",
+    "moved",
+    "moves",
+    "was moving"
+   ],
+   "explanation": "Kesinleşmiş gelecek planları için şimdiki zaman kullanılabilir: are moving."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "The plane ---- at 9.15 tomorrow morning. (tarife)",
+   "options": [
+    "takes off",
+    "take off",
+    "took off",
+    "taking off"
+   ],
+   "explanation": "Uçak, tren gibi tarifeli olaylarda geniş zaman gelecek anlamı verir."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "Wash your hands ---- you come home.",
+   "options": [
+    "when",
+    "while",
+    "which",
+    "who"
+   ],
+   "explanation": "“When you come home” eve geldiğinde demektir."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "Dad was cooking ---- I was setting the table.",
+   "options": [
+    "while",
+    "which",
+    "because of",
+    "whose"
+   ],
+   "explanation": "“While” iki işin aynı anda sürdüğünü anlatır: … iken."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "---- room is yours, the small one or the big one?",
+   "options": [
+    "Which",
+    "Who",
+    "When",
+    "How often"
+   ],
+   "explanation": "Belirli seçenekler arasından seçerken “Which” (hangi) kullanılır."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "Zeynep cut ---- with a knife. She was alone in the kitchen.",
+   "options": [
+    "herself",
+    "himself",
+    "her",
+    "myself"
+   ],
+   "explanation": "“Zeynep” için dönüşlü zamir “herself”tir: kendini kesti."
+  },
+  {
+   "theme": "Family Life",
+   "prompt": "You keep milk and cheese in the ---- .",
+   "options": [
+    "refrigerator",
+    "cooker",
+    "mirror",
+    "curtain"
+   ],
+   "explanation": "“Refrigerator” buzdolabıdır. Cooker ocak, curtain perdedir."
+  },
+  {
+   "theme": "Family Life",
+   "type": "tf",
+   "prompt": "“Upstairs” means “alt katta”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Upstairs” üst katta, “downstairs” alt katta demektir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "The train ---- late yesterday.",
+   "options": [
+    "was",
+    "were",
+    "is",
+    "are"
+   ],
+   "explanation": "Geçmişte tekil özneyle “was” kullanılır."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "There ---- many people at the festival last night.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "are"
+   ],
+   "explanation": "“People” çoğuldur, geçmişte “were” gelir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "The concert was amazing, ---- ?",
+   "options": [
+    "wasn’t it",
+    "was it",
+    "isn’t it",
+    "weren’t they"
+   ],
+   "explanation": "Olumlu “was” cümlesinin soru eki “wasn’t it?” olur."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "I enjoy ---- to rock music.",
+   "options": [
+    "listening",
+    "listen",
+    "listens",
+    "to listening"
+   ],
+   "explanation": "“Enjoy” fiilinden sonra “-ing” gelir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "We planned ---- money for the school.",
+   "options": [
+    "to raise",
+    "raising",
+    "raise",
+    "raised"
+   ],
+   "explanation": "“Plan” fiilinden sonra “to + fiil” gelir. “Raise money” para toplamaktır."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "My school is near my house. I go there ---- foot.",
+   "options": [
+    "on",
+    "by",
+    "in",
+    "at"
+   ],
+   "explanation": "“On foot” yürüyerek demektir. Araçlarda “by” kullanılır: by bus."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "The jazz concert started ---- 7 p.m.",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "under"
+   ],
+   "explanation": "Saatlerle “at” kullanılır. Günlerle “on”, aylarla “in” gelir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "Which one is NOT a means of transport?",
+   "options": [
+    "Audience",
+    "Lorry",
+    "Tram",
+    "Motorcycle"
+   ],
+   "explanation": "“Audience” izleyiciler demektir. Lorry kamyondur."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "prompt": "---- were you late? – Because there was a lot of traffic.",
+   "options": [
+    "Why",
+    "When",
+    "Where",
+    "Who"
+   ],
+   "explanation": "“Because” (çünkü) ile başlayan cevap “Why?” sorusuna verilir."
+  },
+  {
+   "theme": "Life in the Neighbourhood and City",
+   "type": "tf",
+   "prompt": "“The bank is next to the park.” means “Banka parkın yanındadır.”",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Next to” yanında, bitişiğinde demektir."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "Where are you from? – I am from Spain. I am ---- .",
+   "options": [
+    "Spanish",
+    "Spain",
+    "Swedish",
+    "Polish"
+   ],
+   "explanation": "Spain ülke adı, Spanish ise İspanyol / İspanyolca demektir."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "What is the capital of Türkiye?",
+   "options": [
+    "Ankara",
+    "İstanbul",
+    "İzmir",
+    "Konya"
+   ],
+   "explanation": "“Capital” başkent demektir."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "We ---- the old castle in Greece last summer.",
+   "options": [
+    "visited",
+    "visit",
+    "visits",
+    "visiting"
+   ],
+   "explanation": "“Last summer” geçmişi gösterir. Düzenli fiile “-ed” eklenir."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "They ---- the dessert yesterday. It was too sweet.",
+   "options": [
+    "didn’t like",
+    "don’t like",
+    "doesn’t like",
+    "didn’t liked"
+   ],
+   "explanation": "Geçmişte olumsuz “didn’t + yalın fiil” ile yapılır."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "She tasted the soup, ---- ?",
+   "options": [
+    "didn’t she",
+    "doesn’t she",
+    "wasn’t she",
+    "did she"
+   ],
+   "explanation": "Düzenli geçmiş zaman fiilinin soru eki “didn’t” ile kurulur."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "You eat it after the main course. It is usually sweet. What is it?",
+   "options": [
+    "Dessert",
+    "Appetiser",
+    "Ingredient",
+    "Soup"
+   ],
+   "explanation": "“Dessert” tatlıdır. “Appetiser” yemekten önceki başlangıçtır."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "Lemons are ---- .",
+   "options": [
+    "sour",
+    "crunchy",
+    "spicy",
+    "bitter"
+   ],
+   "explanation": "“Sour” ekşi demektir. Spicy baharatlı, bitter acımsı anlamındadır."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "People in Austria speak ---- .",
+   "options": [
+    "German",
+    "Austrian",
+    "Italian",
+    "Danish"
+   ],
+   "explanation": "Avusturya’da Almanca (German) konuşulur."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "prompt": "I looked for my passport ---- , but I couldn’t find it.",
+   "options": [
+    "everywhere",
+    "nowhere",
+    "how often",
+    "whose"
+   ],
+   "explanation": "“Everywhere” her yerde demektir. Her yere bakmış ama bulamamıştır."
+  },
+  {
+   "theme": "Life in the World and Culture",
+   "type": "tf",
+   "prompt": "“Homemade” means “dışarıdan alınmış”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Homemade” ev yapımı demektir."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "We must ---- plastic waste to protect sea animals.",
+   "options": [
+    "reduce",
+    "reduces",
+    "reducing",
+    "to reduce"
+   ],
+   "explanation": "“Must” zorunluluk bildirir ve kendinden sonra fiil ek almaz: must reduce (azaltmalıyız)."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "He ---- to wear a helmet when he goes climbing.",
+   "options": [
+    "has",
+    "have",
+    "must",
+    "having"
+   ],
+   "explanation": "“He” ile “has to” kullanılır. “Must”tan sonra “to” gelmez."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "We ---- a lot of trees last spring.",
+   "options": [
+    "planted",
+    "plant",
+    "plants",
+    "planting"
+   ],
+   "explanation": "“Last spring” geçmişi gösterir: plant → planted."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "They ---- to the mountains for hiking last weekend.",
+   "options": [
+    "went",
+    "go",
+    "goed",
+    "goes"
+   ],
+   "explanation": "“Go” düzensiz fiildir: go → went."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "She saw a bear in the forest, ---- ?",
+   "options": [
+    "didn’t she",
+    "doesn’t she",
+    "isn’t she",
+    "did she"
+   ],
+   "explanation": "“Saw”, “see” fiilinin geçmişidir. Soru eki “didn’t she?” olur."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "You go down a river in a rubber boat. What is this activity?",
+   "options": [
+    "Rafting",
+    "Snowboarding",
+    "Climbing",
+    "Cycling"
+   ],
+   "explanation": "“Rafting” akarsuda botla yapılan spordur."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "Which one is good for the environment?",
+   "options": [
+    "Using reusable bags",
+    "Throwing rubbish into the sea",
+    "Cutting down trees",
+    "Using more plastic"
+   ],
+   "explanation": "“Reusable” tekrar kullanılabilir demektir."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "Factory smoke causes air ---- .",
+   "options": [
+    "pollution",
+    "adventure",
+    "sailing",
+    "energy"
+   ],
+   "explanation": "“Air pollution” hava kirliliğidir."
+  },
+  {
+   "theme": "Life in Nature",
+   "prompt": "Turn off the lights. We must ---- energy.",
+   "options": [
+    "save",
+    "destroy",
+    "remove",
+    "increase"
+   ],
+   "explanation": "“Save energy” enerji tasarrufu yapmaktır. “Destroy” yok etmektir."
+  },
+  {
+   "theme": "Life in Nature",
+   "type": "tf",
+   "prompt": "“Recycle” means “geri dönüştürmek”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Recycle paper: kâğıdı geri dönüştür."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "Which planet is the closest to the Sun?",
+   "options": [
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Neptune"
+   ],
+   "explanation": "Güneş’e en yakın gezegen Merkür’dür. En uzak olan Neptün’dür."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "Scientists are going ---- a new space station.",
+   "options": [
+    "to build",
+    "build",
+    "building",
+    "built"
+   ],
+   "explanation": "Planlar için “be going to + yalın fiil” kullanılır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "Look at those black clouds! It ---- .",
+   "options": [
+    "is going to rain",
+    "rained",
+    "rains",
+    "was raining"
+   ],
+   "explanation": "Gözle görülen bir kanıta dayanan tahminde “be going to” kullanılır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "I think people ---- on Mars in the future.",
+   "options": [
+    "will live",
+    "lived",
+    "lives",
+    "living"
+   ],
+   "explanation": "“I think” ile yapılan tahminlerde “will + yalın fiil” kullanılır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "The Earth will get warmer, ---- ?",
+   "options": [
+    "won’t it",
+    "will it",
+    "isn’t it",
+    "doesn’t it"
+   ],
+   "explanation": "“Will” cümlesinin olumsuz soru eki “won’t”tur."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "The Moon goes around ---- .",
+   "options": [
+    "Earth",
+    "Mars",
+    "Venus",
+    "Jupiter"
+   ],
+   "explanation": "Ay, Dünya’nın uydusudur ve onun çevresinde döner."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "There is too much water in the streets after heavy rain. What is it?",
+   "options": [
+    "A flood",
+    "A tornado",
+    "A blizzard",
+    "A drought"
+   ],
+   "explanation": "“Flood” sel demektir. “Drought” kuraklık, “blizzard” kar fırtınasıdır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "Robots ---- all our problems. Some problems will stay.",
+   "options": [
+    "won’t solve",
+    "will solve",
+    "solved",
+    "are solve"
+   ],
+   "explanation": "“Won’t” will not demektir. “Some problems will stay” bazı sorunların kalacağını anlatır."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "prompt": "It is minus 20 degrees outside. It is ---- .",
+   "options": [
+    "freezing",
+    "bright",
+    "visible",
+    "warm"
+   ],
+   "explanation": "“Freezing” dondurucu soğuk demektir."
+  },
+  {
+   "theme": "Life in the Universe and Future",
+   "type": "tf",
+   "prompt": "“Predict” means “unutmak”.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Predict” tahmin etmek demektir. Unutmak “forget”tir."
+  }
+ ]
+}

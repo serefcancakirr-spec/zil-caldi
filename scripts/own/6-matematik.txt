@@ -1,0 +1,288 @@
+# MAT.6.1.1
+? 18 sayısının kaç tane doğal sayı çarpanı vardır?
+= 6 | 4 | 5 | 9
+> Çarpanları 1, 2, 3, 6, 9 ve 18’dir. Çarpanlar ikişer ikişer bulunur: 1 · 18, 2 · 9, 3 · 6.
+? Aşağıdakilerden hangisi 7’nin katıdır?
+= 91 | 87 | 95 | 97
+> 7 · 13 = 91 olduğu için 91, 7’nin katıdır.
+? 24 öğrenci eşit kişili gruplara ayrılacak. Bir grupta kaç kişi olamaz?
+= 5 | 3 | 6 | 8
+> Gruptaki kişi sayısı 24’ün çarpanı olmalıdır. 24, 5’e kalansız bölünmez.
+F Bir sayının en büyük çarpanı, sayının yarısıdır.
+> Sıfırdan farklı her doğal sayının en büyük çarpanı kendisidir. Örneğin 12’nin en büyük çarpanı 12’dir.
+# MAT.6.1.2
+? Aşağıdaki sayılardan hangisi hem 2 ile hem 3 ile tam bölünür?
+= 114 | 124 | 111 | 130
+> Son rakamı çift ve rakamları toplamı 3’ün katı olmalıdır: 114 çifttir ve 1 + 1 + 4 = 6.
+? 52▲ üç basamaklı sayısı 9 ile tam bölünüyor. ▲ yerine hangi rakam gelir?
+= 2 | 1 | 7 | 9
+> 9 ile bölünen sayının rakamları toplamı 9’un katıdır: 5 + 2 + 2 = 9.
+? 4 ile tam bölünen bir sayıyı tanımak için sayının neresine bakmak yeter?
+= Son iki basamağına | Yalnız son basamağına | İlk basamağına | Basamak sayısına
+> Son iki basamağın oluşturduğu sayı 4’ün katıysa sayı 4 ile bölünür. Örneğin 316’da 16’ya bakarız.
+T Birler basamağı 0 olan 740 sayısı hem 5 ile hem 10 ile tam bölünür.
+> Son rakamı 0 olan sayılar 10 ile bölünür. 10 ile bölünen her sayı 5 ile de bölünür.
+# MAT.6.1.3
+? Aşağıdaki sayılardan hangisi asal sayıdır?
+= 29 | 27 | 33 | 39
+> 29’un yalnız iki çarpanı vardır: 1 ve 29. 27, 33 ve 39 ise 3’e bölünür.
+? 60 sayısının asal çarpanları hangileridir?
+= 2, 3 ve 5 | 2, 5 ve 6 | 3, 4 ve 5 | 1, 2 ve 3
+> 60 = 2 · 2 · 3 · 5’tir. 4 ve 6 asal değildir, 1 de asal sayı sayılmaz.
+? 2 · 2 · 3 · 7 çarpımı hangi sayıya eşittir?
+= 84 | 42 | 63 | 126
+> 2 · 2 = 4, 4 · 3 = 12 ve 12 · 7 = 84 eder.
+F Bütün asal sayılar tek sayıdır.
+> 2 hem çift hem asaldır. Tek çift asal sayı 2’dir.
+# MAT.6.1.4
+? 12 ile 18’in en büyük ortak böleni kaçtır?
+= 6 | 3 | 2 | 36
+> 12’nin bölenleri 1, 2, 3, 4, 6, 12; 18’inkiler 1, 2, 3, 6, 9, 18’dir. Ortakların en büyüğü 6’dır.
+? Bir otobüs 10 dakikada, öteki 15 dakikada bir kalkıyor. Birlikte kalktıktan en az kaç dakika sonra yine birlikte kalkarlar?
+= 30 | 25 | 45 | 150
+> 10 ve 15’in ortak katlarının en küçüğü 30’dur.
+? 20 kalem ile 30 silgi, her pakette aynı sayıda kalem ve aynı sayıda silgi olacak şekilde artmadan paketlenecek. En çok kaç paket olur?
+= 10 | 5 | 20 | 60
+> Paket sayısı 20 ve 30’un ortak böleni olmalıdır. En büyük ortak bölen 10’dur.
+T 1 sayısı, herhangi iki doğal sayının ortak bölenidir.
+> 1 her doğal sayıyı kalansız böler. Bu yüzden iki sayının en az bir ortak böleni vardır.
+# MAT.6.1.5
+? 3,47 sayısında 7 rakamının basamak değeri kaçtır?
+= 0,07 | 0,7 | 7 | 0,007
+> 7 yüzde birler basamağındadır: 7 · 1/100 = 0,07.
+? 5 + 2/10 + 8/1000 toplamının ondalık gösterimi hangisidir?
+= 5,208 | 5,28 | 5,028 | 5,082
+> Onda birler 2, yüzde birler 0, binde birler 8’dir. Boş basamağa 0 yazılır: 5,208.
+? Aşağıdaki uzunluklardan hangisi en büyüktür?
+= 2,5 m | 2,45 m | 2,405 m | 2,049 m
+> Tam kısımlar eşit olduğu için onda birlere bakılır. 2,5’te 5 onda bir vardır, ötekilerde daha azdır.
+F 0,4 ile 0,40 farklı büyüklükte sayılardır.
+> 4/10 ile 40/100 denk kesirlerdir. Ondalık kısmın sonuna 0 eklemek sayının değerini değiştirmez.
+# MAT.6.1.6
+? 3 pizza 4 kişiye eşit paylaştırılıyor. Bir kişiye kaç pizza düşer?
+= 3/4 | 4/3 | 1/4 | 1/3
+> 3 : 4 işleminin sonucu 3/4’tür. Kesir çizgisi bölme anlamına gelir.
+? 7/8 kesri hangi işlemin sonucudur?
+= 7 : 8 | 8 : 7 | 8 – 7 | 7 · 8
+> Kesrin payı bölünen, paydası bölendir.
+? 9 metre kurdele 2 eşit parçaya bölünürse bir parça kaç metre olur?
+= 4,5 | 4 | 5,5 | 18
+> 9 : 2 = 9/2 = 4,5 metredir.
+T 1 : 5 işleminin sonucu 0,2’dir.
+> 1/5 = 2/10 = 0,2’dir.
+# MAT.6.1.7
+? 200 liralık bir çantaya %25 indirim yapılıyor. Çantanın yeni fiyatı kaç liradır?
+= 150 | 175 | 50 | 225
+> %25, 1/4 demektir. 200’ün 1/4’ü 50’dir; 200 – 50 = 150 liradır.
+? Tarifte 3/4 bardak süt gerekiyor. Tarifin iki katını yapmak için kaç bardak süt gerekir?
+= 1 1/2 | 1 1/4 | 3/8 | 2 3/4
+> 3/4 · 2 = 6/4 = 1 2/4 = 1 1/2 bardaktır.
+? 2 litre süt, 1/4 litrelik bardaklara dolduruluyor. Kaç bardak dolar?
+= 8 | 2 | 4 | 6
+> 2 : 1/4 işlemi “2’nin içinde kaç tane 1/4 var?” demektir: 2 · 4 = 8.
+F Bir sayıyı 1/2 ile çarpmak, sayıyı büyütür.
+> 1’den küçük bir kesirle çarpınca sonuç küçülür. Örneğin 10 · 1/2 = 5’tir.
+# MAT.6.1.8
+? 3,2 kilometre kaç metredir?
+= 3200 | 320 | 32 | 32 000
+> 1 km = 1000 m’dir: 3,2 · 1000 = 3200 m.
+? Bir futbol sahasının uzunluğunu belirtmek için en uygun birim hangisidir?
+= Metre | Milimetre | Santimetre | Kilometre
+> Saha yaklaşık 100 metredir. Milimetreyle sayı çok büyük, kilometreyle çok küçük olurdu.
+? 45 cm uzunluğundaki bir ip kaç metredir?
+= 0,45 | 4,5 | 0,045 | 450
+> 1 m = 100 cm’dir: 45 : 100 = 0,45 m.
+T 1 dekametre, 10 metreye eşittir.
+> Dekametre metrenin 10 katıdır. Desimetre ise metrenin onda biridir.
+# MAT.6.2.1
+? Ali’nin x tane bilyesi var. Ece’nin bilyesi Ali’ninkinin 3 katından 2 fazla. Ece’nin bilye sayısı hangisidir?
+= 3x + 2 | 2x + 3 | 3x – 2 | x + 5
+> x’in 3 katı 3x’tir. 2 fazlası 3x + 2 olur.
+? x = 6 için 4x – 5 ifadesinin değeri kaçtır?
+= 19 | 41 | 24 | 29
+> x yerine 6 yazılır: 4 · 6 – 5 = 24 – 5 = 19.
+? “Bir sayının 5 eksiği” hangi cebirsel ifadedir?
+= n – 5 | 5 – n | 5n | n : 5
+> Sayıdan 5 çıkarılır: n – 5. “5 – n” ise 5’ten sayıyı çıkarmaktır.
+F Tanesi 20 lira olan defterden k tane alan kişi 20 + k lira öder.
+> Tane fiyatı ile tane sayısı çarpılır: 20 · k lira ödenir.
+# MAT.6.2.2
+? 4, 7, 10, 13, … örüntüsünün 6. sayısı kaçtır?
+= 19 | 16 | 22 | 18
+> Örüntü üçer üçer artar: 5. sayı 16, 6. sayı 19’dur.
+? 5, 8, 11, 14, … örüntüsünün kuralı hangisidir? (n: adım sayısı)
+= 3n + 2 | n + 3 | 5n | 2n + 3
+> Artış 3 olduğu için kuralda 3n vardır. n = 1 için 3 + 2 = 5 olur.
+? Kibritlerle yan yana kareler yapılıyor: 1 kare 4, 2 kare 7, 3 kare 10 kibrit. 5 kare için kaç kibrit gerekir?
+= 16 | 13 | 20 | 15
+> Her yeni kare 3 kibrit ekler: 4, 7, 10, 13, 16.
+T Kuralı 2n olan sayı örüntüsünde bütün sayılar çifttir.
+> 2 · 1 = 2, 2 · 2 = 4, 2 · 3 = 6… Her adımda 2’nin bir katı çıkar.
+# MAT.6.2.3
+? Makine, giren sayıyı 2 ile çarpıp 3 ekliyor. Makineye 5 girerse kaç çıkar?
+= 13 | 16 | 10 | 11
+> Önce 5 · 2 = 10, sonra 10 + 3 = 13 olur.
+? “Bir sayı seç, 4 ekle, sonucu 2 ile çarp.” Bu adımların cebirsel ifadesi hangisidir?
+= 2(x + 4) | 2x + 4 | x + 8 | 4x + 2
+> Önce toplama yapıldığı için x + 4 paranteze alınır, sonra 2 ile çarpılır.
+? Bir makineye 1 girince 5, 2 girince 10, 3 girince 15 çıkıyor. 8 girince kaç çıkar?
+= 40 | 13 | 35 | 45
+> Makine giren sayıyı 5 ile çarpar: 8 · 5 = 40.
+F “Önce 3 ekle, sonra 2 ile çarp” ile “Önce 2 ile çarp, sonra 3 ekle” her zaman aynı sonucu verir.
+> Adımların sırası önemlidir. 5 için ilki (5 + 3) · 2 = 16, öteki 5 · 2 + 3 = 13 verir.
+# MAT.6.3.1
+? İki paralel doğruyu bir kesen kesiyor. Yöndeş açılardan biri 70° ise öteki kaç derecedir?
+= 70 | 110 | 20 | 90
+> Paralel doğrularda yöndeş açıların ölçüleri eşittir.
+? Paralel iki doğrunun arasında, kesenin farklı yanlarında kalan eşit açılara ne denir?
+= İç ters açılar | Dış ters açılar | Komşu açılar | Bütünler açılar
+> “İç” doğruların arasında, “ters” kesenin farklı yanlarında olduklarını söyler.
+? Bir kesen iki paralel doğruyu dik kesiyorsa oluşan 8 açının her biri kaç derecedir?
+= 90 | 45 | 60 | 180
+> Dik kesişmede açılar 90°’dir. Yöndeş açılar eşit olduğundan ikinci doğruda da aynıdır.
+T Kesişen iki doğruda ters açıların ölçüleri birbirine eşittir.
+> Ters açılar aynı köşede karşılıklı durur. İkisi de aynı komşu açıyı 180°’ye tamamlar.
+# MAT.6.3.2
+? İki paralel doğruyu, birbirine paralel olmayan ve şeklin dışında kesişen iki kesen kesiyor. Arada hangi dörtgen oluşur?
+= Yamuk | Kare | Eşkenar dörtgen | Dikdörtgen
+> Yalnız iki kenarı paralel olduğu kesindir. En az iki kenarı paralel olan dörtgen yamuktur.
+? İki paralel doğruyu birbirine paralel iki kesen kesiyor. Arada kalan dörtgen her zaman nedir?
+= Paralelkenar | Kare | Dikdörtgen | Üçgen
+> Karşılıklı kenarları paraleldir. Kare ya da dikdörtgen olması için ayrıca dik açı gerekir.
+? Bir dörtgenin iç açılarının ölçüleri toplamı kaç derecedir?
+= 360 | 180 | 270 | 540
+> Dörtgen bir köşegeniyle iki üçgene ayrılır: 180° + 180° = 360°.
+F Dikdörtgenin karşılıklı kenarları paralel değildir.
+> Dikdörtgen özel bir paralelkenardır. Karşılıklı kenarları hem paralel hem eşittir.
+# MAT.6.3.3
+? Köşegenleri birbirini ortalayan her dörtgen nedir?
+= Paralelkenar | Kare | Yamuk | Dikdörtgen
+> Köşegenler yalnız birbirini ortalıyorsa paralelkenar oluşur. Kare ve dikdörtgen bunun özel hâlleridir.
+? Köşegenleri birbirini ortalayan ve uzunlukları eşit olan dörtgen kesinlikle hangisidir?
+= Dikdörtgen | Eşkenar dörtgen | Yamuk | Üçgen
+> Köşegenleri eşit olan paralelkenar dikdörtgendir. Kare olması için köşegenler dik de olmalıdır.
+? Köşegenleri birbirini dik ortalayan ve eşit uzunlukta olan dörtgen hangisidir?
+= Kare | Yamuk | Yalnız dikdörtgen | Yalnız paralelkenar
+> Dik ortalama eşkenar dörtgeni, eşit uzunluk dikdörtgeni verir. İkisi birden varsa şekil karedir.
+T Eşkenar dörtgenin köşegenleri birbirini dik keser.
+> Eşkenar dörtgende köşegenler birbirini dik ortalar. Kare de böyledir.
+# MAT.6.3.4
+? Bir üçgenin iki açısı 50° ve 60° ise üçüncü açısı kaç derecedir?
+= 70 | 80 | 110 | 60
+> Üçgenin iç açıları toplamı 180°’dir: 180 – (50 + 60) = 70.
+? Bir paralelkenarın bir açısı 65° ise yanındaki (komşu) açı kaç derecedir?
+= 115 | 65 | 25 | 125
+> Paralelkenarda art arda gelen açıların toplamı 180°’dir: 180 – 65 = 115.
+? Bir dörtgenin üç açısı 90°, 80° ve 120°’dir. Dördüncü açı kaç derecedir?
+= 70 | 60 | 90 | 100
+> Toplam 360° olmalıdır: 360 – (90 + 80 + 120) = 70.
+F Eşkenar dörtgenin karşılıklı açıları farklı ölçülerdedir.
+> Eşkenar dörtgen bir paralelkenardır; karşılıklı açıları eşittir.
+# MAT.6.4.1
+? 3 m² kaç cm²’dir?
+= 30 000 | 300 | 3000 | 300 000
+> 1 m² = 100 cm · 100 cm = 10 000 cm²’dir. 3 · 10 000 = 30 000 cm².
+? Alan ölçme birimlerinde bir büyük birim, hemen küçüğünün kaç katıdır?
+= 100 | 10 | 1000 | 50
+> Uzunlukta 10 kat vardır. Alan iki uzunluğun çarpımı olduğu için 10 · 10 = 100 kat olur.
+? 250 dm² kaç m²’dir?
+= 2,5 | 25 | 0,25 | 25 000
+> 1 m² = 100 dm²’dir: 250 : 100 = 2,5 m².
+F 1 m², 100 cm²’ye eşittir.
+> 1 metre 100 santimetredir ama 1 m² = 100 · 100 = 10 000 cm²’dir.
+# MAT.6.4.2
+? Tabanı 8 cm, bu tabana ait yüksekliği 5 cm olan üçgenin alanı kaç cm²’dir?
+= 20 | 40 | 13 | 26
+> Üçgenin alanı taban · yükseklik : 2’dir: 8 · 5 : 2 = 20 cm².
+? Bir kenarı 9 cm, o kenara ait yüksekliği 4 cm olan paralelkenarın alanı kaç cm²’dir?
+= 36 | 18 | 26 | 13
+> Paralelkenarın alanı kenar · yükseklik kadardır: 9 · 4 = 36 cm².
+? Alanı 30 cm², tabanı 6 cm olan paralelkenarın bu tabana ait yüksekliği kaç cm’dir?
+= 5 | 10 | 24 | 180
+> 6 · yükseklik = 30 olduğundan yükseklik 30 : 6 = 5 cm’dir.
+T Bir paralelkenar, köşegeniyle alanları eşit iki üçgene ayrılır.
+> Oluşan iki üçgen eştir. Üçgenin alanının taban · yükseklik : 2 olması buradan gelir.
+# MAT.6.4.3
+? 6 m’ye 4 m’lik salonun zemini, kenarı 1 m olan kare halılarla boşluksuz kaplanacak. Kaç halı gerekir?
+= 24 | 20 | 10 | 48
+> Salonun alanı 6 · 4 = 24 m²’dir. Her halı 1 m² kaplar.
+? 10 m’ye 8 m’lik bahçenin içinde alanı 15 m² olan bir havuz var. Havuz dışında kalan alan kaç m²’dir?
+= 65 | 80 | 95 | 21
+> Bahçenin alanı 10 · 8 = 80 m²’dir: 80 – 15 = 65 m².
+? Tabanı 6 m, yüksekliği 4 m olan üçgen bir duvar boyanacak. 1 kutu boya 6 m²’ye yetiyor. Kaç kutu gerekir?
+= 2 | 4 | 3 | 6
+> Duvarın alanı 6 · 4 : 2 = 12 m²’dir. 12 : 6 = 2 kutu gerekir.
+F Çevreleri eşit olan iki dikdörtgenin alanları da her zaman eşittir.
+> 5 · 1 ve 3 · 3 birimlik şekillerin çevresi 12’dir ama alanları 5 ve 9’dur.
+# MAT.6.4.4
+? Bir çemberin uzunluğunun çapına bölümü hangi sayıyı verir?
+= π | 2 | 10 | Yarıçapı
+> Çember büyük de küçük de olsa bu oran aynıdır: π, yani yaklaşık 3,14.
+? Bir çemberin çapı 2 katına çıkarsa uzunluğu nasıl değişir?
+= 2 katına çıkar | 4 katına çıkar | Değişmez | Yarıya iner
+> Uzunluk = π · çap olduğu için uzunluk, çap ile aynı oranda büyür.
+? Yarıçapı 6 cm olan çemberin çapı kaç cm’dir?
+= 12 | 3 | 18 | 36
+> Çap, yarıçapın 2 katıdır: 2 · 6 = 12 cm.
+T Çapı 10 cm olan bir çemberin uzunluğu 30 cm’den fazladır.
+> Çemberin uzunluğu çapının π katı, yani yaklaşık 3,14 katıdır: 10 · 3,14 = 31,4 cm.
+# MAT.6.4.5
+? Çapı 8 cm olan çemberin uzunluğu kaç cm’dir? (π = 3)
+= 24 | 48 | 12 | 11
+> Uzunluk = π · çap: 3 · 8 = 24 cm.
+? Yarıçapı 5 m olan yuvarlak bir havuzun çevresinde bir tur atan kişi kaç metre yürür? (π = 3)
+= 30 | 15 | 75 | 25
+> Çap 10 m’dir: 3 · 10 = 30 m.
+? Bir bisiklet tekerleğinin çapı 50 cm’dir. Tekerlek 10 tam turda kaç metre yol alır? (π = 3)
+= 15 | 1,5 | 150 | 5
+> Bir turda 3 · 50 = 150 cm gider. 10 turda 1500 cm = 15 m eder.
+F Uzunluğu 36 cm olan çemberin yarıçapı 12 cm’dir. (π = 3)
+> 36 : 3 = 12 cm çaptır. Yarıçap bunun yarısı, yani 6 cm’dir.
+# MAT.6.4.6
+? Uzunluğu 60 cm olan çemberde 90°’lik merkez açının gördüğü yay kaç cm’dir?
+= 15 | 30 | 20 | 10
+> 90°, 360°’nin 1/4’üdür. Yay da çemberin 1/4’ü olur: 60 : 4 = 15 cm.
+? Merkez açının ölçüsü 180° ise gördüğü yay çemberin ne kadarıdır?
+= Yarısı | Tamamı | Dörtte biri | Üçte biri
+> 180, 360’ın yarısıdır. Bu yaya yarım çember denir.
+? Bir çemberde 40°’lik merkez açı 6 cm’lik yay görüyor. 80°’lik merkez açı kaç cm’lik yay görür?
+= 12 | 6 | 46 | 3
+> Açı 2 katına çıkınca yay da 2 katına çıkar: 6 · 2 = 12 cm.
+T Aynı çemberde büyük merkez açının gördüğü yay daha uzundur.
+> Yay uzunluğu, merkez açının ölçüsüyle aynı oranda büyür.
+# MAT.6.5.1
+? Aşağıdakilerden hangisi kategorik veridir?
+= Öğrencilerin en sevdiği renk | Kitap sayısı | Kardeş sayısı | Okulların sınıf sayısı
+> Renkler sayıyla değil, gruplarla anlatılır. Ötekiler sayılarak bulunur.
+? 4, 6, 6, 8, 11 sayılarının aritmetik ortalaması kaçtır?
+= 7 | 6 | 8 | 35
+> Toplam 35’tir ve 5 veri vardır: 35 : 5 = 7.
+? Bir takımın attığı gol sayıları 0, 3, 1, 5 ve 2’dir. Bu verinin açıklığı kaçtır?
+= 5 | 3 | 2 | 11
+> Açıklık, en büyük değer ile en küçük değerin farkıdır: 5 – 0 = 5.
+T “Sınıfımızdakiler haftada kaç kitap okuyor?” sorusu istatistiksel araştırma sorusudur.
+> Cevap kişiden kişiye değişir ve veri toplamayı gerektirir.
+# MAT.6.5.2
+? “Okulumuzun en sevdiği spor basketbol.” Bu sonuç yalnız basketbol takımına sorularak bulunmuş. Hata nerededir?
+= Yalnız bir gruba sorulmuş | Soru çok kısa | Sayı kullanılmamış | Spor kategorik veridir
+> Basketbolcular basketbolu seçmeye yatkındır. Bütün okulu temsil eden kişilere sorulmalıdır.
+? Bir sütun grafiğinde dikey eksen 0 yerine 90’dan başlatılmış. Bu ne yapabilir?
+= Farkları olduğundan büyük gösterir | Verileri siler | Ortalamayı değiştirir | Farkları yok eder
+> 92 ile 96 arasındaki küçük fark, eksen 90’dan başlayınca çok büyük görünür.
+? Bir reklam “10 kişiden 9’u ürünümüzü seviyor” diyor. Buna güvenmek için önce neyi sormalıyız?
+= Kimlere ve kaç kişiye sorulduğunu | Reklamın rengini | Ürünün adını | Reklamın süresini
+> Az kişiye ya da yalnız müşterilere sorulduysa sonuç yanıltıcı olabilir.
+F Bir araştırmanın sonucu yayımlandıysa yanlış ya da yanlı olamaz.
+> Veri kimden toplandı, soru nasıl soruldu, grafik nasıl çizildi diye her zaman bakılmalıdır.
+# MAT.6.6.1
+? Bir para 50 kez atılıyor ve 28 kez tura geliyor. Turanın deneysel olasılığı kaçtır?
+= 28/50 | 1/2 | 22/50 | 50/28
+> Deneysel olasılık, olayın gerçekleşme sayısının deney sayısına bölümüdür: 28/50.
+? Torbadan 40 kez bilye çekilip geri atılıyor; 30’u kırmızı çıkıyor. Torba hakkında en uygun tahmin hangisidir?
+= Kırmızı bilye daha çoktur | Torbada 30 bilye vardır | Hepsi kırmızıdır | Kırmızı bilye daha azdır
+> Kırmızının göreli sıklığı 30/40’tır. Bu, kırmızının çoğunlukta olduğunu düşündürür, kesin sayıyı vermez.
+? Bir zar 60 kez atılıyor. 5 gelmesinin göreli sıklığı 12/60 bulunuyor. 5 kaç kez gelmiştir?
+= 12 | 5 | 48 | 60
+> Göreli sıklığın payı, olayın kaç kez gerçekleştiğini gösterir.
+F Bir para 10 kez atılırsa kesinlikle 5 yazı, 5 tura gelir.
+> Az denemede sonuç değişebilir. Deneme sayısı çok arttıkça oran 1/2’ye yaklaşır.

@@ -1,0 +1,432 @@
+# FB.6.1.1
+? Güneş’e en yakın gezegen hangisidir?
+= Merkür | Venüs | Dünya | Mars
+> Sıralama Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün’dür.
+? Aşağıdakilerden hangisi gaz yapılı (gazsı) bir gezegendir?
+= Jüpiter | Mars | Venüs | Merkür
+> Merkür, Venüs, Dünya ve Mars karasaldır. Jüpiter, Satürn, Uranüs ve Neptün gazsıdır.
+? Güneş sisteminin en büyük gezegeni hangisidir?
+= Jüpiter | Satürn | Dünya | Neptün
+> Jüpiter en büyük, Merkür en küçük gezegendir.
+F Güneş sisteminde yalnız Satürn’ün halkası vardır.
+> Jüpiter, Uranüs ve Neptün’ün de halkaları vardır. Satürn’ünkiler çok belirgin olduğu için en ünlüsüdür.
+# FB.6.1.2
+? Güneş sistemi modeli yapan bir öğrenci merkeze hangi gök cismini koymalıdır?
+= Güneş | Dünya | Ay | Jüpiter
+> Gezegenler Güneş’in çevresinde dolanır. Ay ise Dünya’nın uydusudur.
+? Asteroit kuşağı hangi iki gezegenin arasındadır?
+= Mars ile Jüpiter | Dünya ile Mars | Jüpiter ile Satürn | Venüs ile Dünya
+> Asteroitlerin çoğu bu kuşakta Güneş’in çevresinde dolanır.
+? Dünya atmosferine girince sürtünmeyle ısınıp ışık saçan gök taşına ne denir?
+= Meteor | Uydu | Gezegen | Yıldız
+> Halk arasında “yıldız kayması” denen olay budur. Yere ulaşan parçaya meteorit denir.
+T Güneş sistemi modelinde Mars, Dünya’dan sonra gelmelidir.
+> Güneş’ten uzaklığa göre Dünya üçüncü, Mars dördüncü gezegendir.
+# FB.6.1.3
+? Güneş tutulması sırasında hangisi ortada bulunur?
+= Ay | Dünya | Güneş | Mars
+> Ay, Güneş ile Dünya’nın arasına girer ve gölgesi Dünya’ya düşer. Ay tutulmasında ortada Dünya vardır.
+? Ay tutulması, Ay’ın hangi evresinde gerçekleşebilir?
+= Dolunay | Yeni ay | İlk dördün | Son dördün
+> Ay tutulmasında Dünya, Güneş ile Ay’ın arasındadır. Bu dizilim yalnız dolunayda olur.
+? Güneş tutulması neden özel gözlükle izlenmelidir?
+= Güneş ışığı göze zarar verebileceği için | Ay çok parlak olduğu için | Hava karardığı için | Gölge göze zarar verdiği için
+> Güneş’e çıplak gözle bakmak, tutulmada bile gözde kalıcı hasar yapabilir.
+F Her ay bir Güneş tutulması gerçekleşir.
+> Ay’ın yörüngesi biraz eğiktir. Bu yüzden Güneş, Dünya ve Ay çoğu ay tam aynı doğrultuya gelmez.
+# FB.6.1.4
+? Işık kaynağı, küçük top ve büyük topla tutulma modeli yapılıyor. Küçük topun gölgesi büyük topa düşerse hangi olay gösterilir?
+= Güneş tutulması | Ay tutulması | Mevsimler | Gece ile gündüz
+> Küçük top Ay, büyük top Dünya’dır. Ay’ın gölgesi Dünya’ya düşünce Güneş tutulması olur.
+? Ay tutulması modelinde gök cisimleri hangi sırayla dizilir?
+= Güneş – Dünya – Ay | Güneş – Ay – Dünya | Dünya – Güneş – Ay | Ay – Güneş – Dünya
+> Dünya ortadadır ve gölgesi Ay’ın üzerine düşer.
+? Tutulma modelinde el feneri neyi temsil eder?
+= Güneş’i | Ay’ı | Dünya’yı | Bir uyduyu
+> Güneş ışık kaynağıdır. Ay ile Dünya kendi ışığını üretmez.
+T Ay tutulması, o sırada gece olan yerlerin hepsinden görülebilir.
+> Ay ufkun üzerindeyse tutulma izlenir. Güneş tutulması ise yalnız Ay’ın gölgesinin düştüğü yerlerden görülür.
+# FB.6.2.1
+? Bir kutuya sağa 8 N ve yine sağa 5 N kuvvet uygulanıyor. Bileşke kuvvet nedir?
+= Sağa 13 N | Sağa 3 N | Sola 13 N | 40 N
+> Aynı yönlü kuvvetler toplanır: 8 + 5 = 13 N.
+? Bir cisme sağa 12 N, sola 7 N kuvvet etki ediyor. Bileşke kuvvet nedir?
+= Sağa 5 N | Sola 5 N | Sağa 19 N | 0 N
+> Zıt yönlü kuvvetlerde büyükten küçük çıkarılır. Bileşke, büyük kuvvetin yönündedir.
+? Birden fazla kuvvetin yaptığı etkiyi tek başına yapan kuvvete ne denir?
+= Bileşke kuvvet | Sürtünme kuvveti | Yer çekimi | Dengeleyici kuvvet
+> Bileşke kuvvet, bütün kuvvetlerin yerine geçer. Dengeleyici kuvvet ise bileşkeyle eşit büyüklükte ve zıt yönlüdür.
+T Zıt yönlü ve eşit büyüklükteki iki kuvvetin bileşkesi sıfırdır.
+> Örneğin sağa 6 N ile sola 6 N birbirini dengeler: 6 – 6 = 0.
+# FB.6.2.2
+? Duran bir cisme etki eden kuvvetler dengelenmişse cisim ne yapar?
+= Durmaya devam eder | Hızlanır | Sağa kayar | Sürekli yön değiştirir
+> Bileşke kuvvet sıfırdır, hareket durumu değişmez.
+? Halat çekme oyununda iki takım çekiyor ama halat hiç kıpırdamıyor. Neden?
+= Kuvvetler dengelenmiştir | Hiç kuvvet yoktur | Halat çok ağırdır | Yer çekimi yoktur
+> Takımların kuvvetleri eşit büyüklükte ve zıt yönlüdür.
+? Aşağıdakilerden hangisi dengelenmemiş kuvvetlerin etkisindedir?
+= Hızlanan bisiklet | Masadaki kitap | Duvarda asılı tablo | Park hâlindeki araba
+> Hızlanan cisimde bileşke kuvvet sıfır değildir. Ötekiler duruyor, kuvvetler dengededir.
+F Dengelenmiş kuvvetlerin etkisindeki bir cisim hareket ediyor olamaz.
+> Cisim sabit süratle dümdüz de gidebilir. Dengelenmiş kuvvet hareketin durumunu değiştirmez.
+# FB.6.2.3
+? Bir koşucu 100 metreyi 20 saniyede koşuyor. Sürati kaç m/s’dir?
+= 5 | 2000 | 20 | 80
+> Sürat = alınan yol : zaman: 100 : 20 = 5 m/s.
+? Hızı süratten ayıran özellik nedir?
+= Yönünün de belirtilmesi | Birimi olmaması | Zamana bağlı olmaması | Yalnız taşıtlarda kullanılması
+> “20 m/s” sürattir, “doğuya 20 m/s” hızdır.
+? Bir öğrenci parkın çevresinde 400 m koşup başladığı yere dönüyor. Yer değiştirmesi kaç metredir?
+= 0 | 400 | 200 | 800
+> Alınan yol 400 m’dir ama ilk ve son konum aynı olduğu için yer değiştirme sıfırdır.
+T Sabit süratle giden bir araç, eşit sürelerde eşit yol alır.
+> Örneğin 20 m/s süratle her saniye 20 metre gider.
+# FB.6.3.1
+? Eşeyli üremede yavru, ana canlıya göre nasıldır?
+= Genetik yapısı farklıdır | Tıpatıp aynısıdır | Her zaman daha büyüktür | Her zaman daha küçüktür
+> Yavru, üreme hücrelerinin birleşmesiyle oluşur. Bu yüzden kalıtsal çeşitlilik vardır.
+? Bira mayası küçük bir çıkıntı oluşturarak çoğalır. Bu hangi üreme çeşididir?
+= Tomurcuklanma | Bölünme | Rejenerasyon | Eşeyli üreme
+> Ana canlı üzerinde büyüyen çıkıntıya tomurcuk denir. Hidra da böyle üreyebilir.
+? Patates yumrusundan yeni bir patates bitkisi yetiştirmek hangi üremeye örnektir?
+= Vejetatif üreme | Bölünerek üreme | Tomurcuklanma | Eşeyli üreme
+> Bitkinin kök, gövde ya da yaprak gibi bir parçasından yeni bitki oluşmasına vejetatif üreme denir.
+F Eşeysiz üremede iki farklı ata canlı gerekir.
+> Eşeysiz üremede tek canlı yeterlidir. Yeni canlılar ana canlıyla aynı kalıtsal özelliği taşır.
+# FB.6.3.2
+? Çiçekte polenlerin üretildiği yapı hangisidir?
+= Erkek organ | Dişi organ | Çanak yaprak | Taç yaprak
+> Polenler erkek organın başçığında oluşur. Yumurta hücresi dişi organda bulunur.
+? Polenlerin dişi organın tepeciğine taşınmasına ne denir?
+= Tozlaşma | Döllenme | Çimlenme | Fotosentez
+> Taşınma; böcek, rüzgâr ya da suyla olabilir. Döllenme ise bundan sonra gerçekleşir.
+? Bir bitkinin yaşam döngüsünde tozlaşma ve döllenmeden sonra ne oluşur?
+= Tohum ve meyve | Çiçek tomurcuğu | Kök tüyü | Polen
+> Döllenmeden sonra tohum, çevresinde de meyve gelişir. Tohum çimlenince döngü yeniden başlar.
+T Renkli ve kokulu çiçekler, böcekleri çekerek tozlaşmaya yardımcı olur.
+> Arı gibi böcekler çiçekten çiçeğe konarken polen taşır.
+# FB.6.3.3
+? Bir fasulye tohumunun çimlenmesi için hangisi gerekmez?
+= Toprak | Su | Uygun sıcaklık | Oksijen
+> Tohum ıslak pamukta da çimlenir. Su, oksijen ve uygun sıcaklık yeterlidir.
+? “Sıcaklık çimlenmeyi etkiler” hipotezini sınayan öğrenci kaplar arasında neyi farklı yapmalıdır?
+= Yalnız sıcaklığı | Yalnız suyu | Sıcaklığı ve suyu | Tohumun çeşidini
+> Kontrollü deneyde yalnız araştırılan değişken değiştirilir, ötekiler aynı tutulur.
+? Aynı tohumlardan biri ıslak, öteki kuru pamuğa konuyor. Deneyde neyin etkisi araştırılıyor?
+= Suyun | Işığın | Sıcaklığın | Havanın
+> İki kap arasındaki tek fark sudur.
+F Tohumlar buzdolabının dondurucusunda daha hızlı çimlenir.
+> Çok düşük sıcaklıkta çimlenme olmaz. Tohumun uygun sıcaklığa ihtiyacı vardır.
+# FB.6.3.4
+? Kurbağanın yaşam döngüsünde yumurtadan çıkan yavruya ne denir?
+= İribaş | Tırtıl | Pupa | Civciv
+> İribaş suda yaşar ve solungaçla solunum yapar. Sonra başkalaşım geçirip kurbağa olur.
+? Kelebeğin yaşam döngüsü hangi sırayla ilerler?
+= Yumurta – tırtıl – pupa – kelebek | Yumurta – pupa – tırtıl – kelebek | Tırtıl – yumurta – kelebek – pupa | Pupa – yumurta – tırtıl – kelebek
+> Yavrunun ergine benzemeyip büyük değişimler geçirmesine başkalaşım denir.
+? Aşağıdaki hayvanlardan hangisi yavrusunu doğurur ve sütle besler?
+= Yunus | Köpek balığı | Penguen | Kaplumbağa
+> Yunus suda yaşasa da memelidir. Penguen kuş, kaplumbağa sürüngendir.
+T Tavukların yavruları kabuklu yumurtanın içinde gelişir.
+> Yavru, gelişimi için gereken besini yumurtanın içinden alır.
+# FB.6.3.5
+? Dişi üreme hücresinin adı nedir?
+= Yumurta | Sperm | Zigot | Embriyo
+> Erkek üreme hücresi spermdir. İkisi birleşince zigot oluşur.
+? İnsan yavrusu doğuma kadar hangi organda gelişir?
+= Rahim (döl yatağı) | Yumurtalık | Yumurta kanalı | Testis
+> Yumurtalık yumurtayı üretir, yumurta kanalında döllenme olur, bebek rahimde büyür.
+? Döllenmeden doğuma kadar gelişim sırası hangisidir?
+= Zigot – embriyo – fetüs | Embriyo – zigot – fetüs | Fetüs – embriyo – zigot | Zigot – fetüs – embriyo
+> Zigot döllenmiş yumurtadır. Bölünerek embriyo, sonra fetüs olur.
+F Sperm hücreleri yumurtalıkta üretilir.
+> Spermler testislerde üretilir. Yumurtalıkta yumurta hücresi oluşur.
+# FB.6.3.6
+? Merkezî sinir sistemi hangilerinden oluşur?
+= Beyin, beyincik, omurilik soğanı, omurilik | Yalnız beyin | Kalp ve damarlar | Kol ve bacak sinirleri
+> Vücuda dağılan sinirler ise çevresel sinir sistemini oluşturur.
+? Vücudun dengesini sağlayan organ hangisidir?
+= Beyincik | Omurilik soğanı | Omurilik | Kalp
+> Beyincik kasların uyumlu çalışmasını ve dengeyi sağlar.
+? Sıcak tencereye dokununca elimizi hemen çekmemizi hangi organ yönetir?
+= Omurilik | Beyincik | Kalp | Karaciğer
+> Bu bir reflekstir. Refleksler hızlı ve istemsizdir, merkezi omuriliktir.
+T Nefes alma ve kalp atışı gibi istemsiz olayları omurilik soğanı düzenler.
+> Bu yüzden omurilik soğanının zarar görmesi hayati tehlike oluşturur.
+# FB.6.3.7
+? İç salgı bezlerinin ürettiği ve kanla taşınan maddelere ne denir?
+= Hormon | Vitamin | Enzim | Mineral
+> Hormonlar vücudun büyüme, gelişme ve düzenini denetler.
+? Kandaki şeker miktarını ayarlayan insülin hormonunu hangi organ üretir?
+= Pankreas | Tiroit bezi | Mide | Akciğer
+> Pankreas insülin ve glukagon üretir. İnsülin kan şekerini düşürür.
+? Korku ve heyecan anında kalp atışını hızlandıran hormon hangisidir?
+= Adrenalin | İnsülin | Büyüme hormonu | Tiroksin
+> Adrenalini böbrek üstü bezleri salgılar ve vücudu acil duruma hazırlar.
+F Büyüme hormonunu tiroit bezi salgılar.
+> Büyüme hormonunu hipofiz bezi salgılar. Tiroit bezi, vücudun enerji kullanımını düzenleyen tiroksini üretir.
+# FB.6.3.8
+? Aşağıdakilerden hangisi ergenlikte görülen ruhsal bir değişimdir?
+= Duyguların hızlı değişmesi | Boyun uzaması | Sesin kalınlaşması | Sivilce çıkması
+> Boy, ses ve sivilce bedensel değişimlerdir.
+? Aşağıdaki ergenlik değişimlerinden hangisi hem kızlarda hem erkeklerde görülür?
+= Boyun hızla uzaması | Sakal ve bıyık çıkması | Âdet görme | Sesin belirgin kalınlaşması
+> Sakal ve belirgin ses kalınlaşması erkeklerde, âdet görme kızlarda olur.
+? Ergenlikte terleme arttığı için hangisine daha çok dikkat edilmelidir?
+= Düzenli yıkanmaya | Az uyumaya | Az su içmeye | Öğün atlamaya
+> Ter ve yağ bezleri daha çok çalışır. Kişisel temizlik hem sağlık hem rahatlık sağlar.
+F Ergenliğe herkes tam olarak aynı yaşta girer.
+> Başlama yaşı kişiden kişiye değişir. Bu farklılık normaldir.
+# FB.6.3.9
+? Aşağıdakilerden hangisi sinir sisteminin sağlığına zarar verir?
+= Uykusuz kalmak | Bisiklete kaskla binmek | Dengeli beslenmek | Düzenli spor yapmak
+> Beyin uyku sırasında dinlenir ve öğrendiklerini düzenler.
+? Bisiklet sürerken kask takmak en çok hangi organı korur?
+= Beyin | Kalp | Mide | Akciğer
+> Kask, düşme anında başın aldığı darbeyi azaltır.
+? İnternette sağlık bilgisi ararken hangi kaynak daha güvenilirdir?
+= Sağlık Bakanlığının sitesi | Yazarı belirsiz paylaşım | Bir ürün reklamı | Anonim yorumlar
+> Uzmanların hazırladığı resmî kaynaklar tercih edilmeli ve bilgi başka kaynaktan doğrulanmalıdır.
+T Tiroit bezinin düzenli çalışması için yeterli iyot almak gerekir.
+> İyot eksikliği guatr hastalığına yol açabilir. İyotlu tuz bu yüzden önerilir.
+# FB.6.4.1
+? Işığın pürüzsüz ve parlak bir yüzeyde düzgün yansımasına ne denir?
+= Düzgün yansıma | Dağınık yansıma | Kırılma | Soğurulma
+> Aynada olduğu gibi, paralel gelen ışınlar yine paralel yansır.
+? Hangi yüzeyde ışık dağınık yansır?
+= Duvar | Düz ayna | Durgun su | Parlak metal levha
+> Duvar pürüzlüdür. Işınlar her yöne dağıldığı için duvarda görüntümüzü göremeyiz.
+? Kitap sayfasını odanın her yerinden görebilmemizin nedeni nedir?
+= Işığın dağınık yansıması | Kâğıdın ışık üretmesi | Işığın düzgün yansıması | Işığın kırılması
+> Kâğıt pürüzlü olduğu için ışığı her yöne yansıtır.
+F Buruşturulmuş alüminyum folyo, ışığı düz folyo gibi düzgün yansıtır.
+> Buruşan yüzey pürüzlü olur ve ışık dağınık yansır. Bu yüzden görüntü oluşmaz.
+# FB.6.4.2
+? Işık düz aynaya 35°’lik gelme açısıyla geliyor. Yansıma açısı kaç derecedir?
+= 35 | 55 | 70 | 90
+> Gelme açısı ile yansıma açısı her zaman eşittir.
+? Yüzeye dik çizilen ve açıların ölçülmesinde kullanılan çizgiye ne denir?
+= Yüzey normali | Gelen ışın | Yansıyan ışın | Gölge çizgisi
+> Gelme ve yansıma açıları, ışınların normalle yaptığı açılardır.
+? Gelen ışın ile yansıyan ışın arasındaki açı 80° ise gelme açısı kaç derecedir?
+= 40 | 80 | 160 | 10
+> Bu açı gelme ve yansıma açılarının toplamıdır. İkisi eşit olduğundan 80 : 2 = 40.
+T Gelen ışın, yansıyan ışın ve yüzeyin normali aynı düzlemdedir.
+> Bu, yansıma kanunlarından biridir. Öteki kanun, gelme ve yansıma açılarının eşit olmasıdır.
+# FB.6.4.3
+? Keskin virajlara geniş alanı göstermek için konan ayna hangisidir?
+= Tümsek ayna | Çukur ayna | Düz ayna | Kırık ayna
+> Tümsek ayna görüntüyü küçültür, böylece daha geniş alan görünür.
+? Diş hekiminin dişleri daha büyük görmek için kullandığı ayna hangisidir?
+= Çukur ayna | Tümsek ayna | Düz ayna | Dikiz aynası
+> Çukur ayna, yakındaki cismin görüntüsünü büyütür.
+? Düz aynadaki görüntünün boyu, cismin boyuna göre nasıldır?
+= Eşittir | Daha büyüktür | Daha küçüktür | Uzaklaştıkça büyür
+> Düz aynada görüntü cisimle aynı boydadır ve düzdür.
+F Tümsek aynada görüntü cisimden daha büyük olur.
+> Tümsek aynada görüntü her zaman cisimden küçük ve düzdür.
+# FB.6.4.4
+? Yazın güneş altında hangi renk tişört daha çok ısınır?
+= Siyah | Beyaz | Sarı | Açık mavi
+> Koyu renkler ışığı daha çok soğurur. Soğurulan ışık ısıya dönüşür.
+? Işığın madde tarafından tutulmasına ne denir?
+= Soğurulma | Yansıma | Kırılma | Yayılma
+> Işığı soğuran madde ısınır.
+? Güneş kolektörlerinin yüzeyi neden siyah yapılır?
+= Işığı çok soğurduğu için | Işığı çok yansıttığı için | Daha hafif olduğu için | Işık ürettiği için
+> Çok ışık soğurulunca kolektördeki su daha çok ısınır.
+T Eşit süre güneşte bekleyen siyah ve beyaz kaptaki sulardan siyah kaptaki daha çok ısınır.
+> Siyah yüzey ışığın çoğunu soğurur, beyaz yüzey çoğunu yansıtır.
+# FB.6.4.5
+? Beyaz ışık hangisinden oluşur?
+= Bütün ışık renklerinin birleşiminden | Yalnız beyaz renkten | Siyah ile beyazdan | Yalnız mavi ışıktan
+> Prizmadan geçen beyaz ışığın renklere ayrılması bunu gösterir.
+? Yağmurdan sonra gökkuşağının oluşması neyi gösterir?
+= Güneş ışığının renklerden oluştuğunu | Bulutların renkli olduğunu | Yağmurun boyalı olduğunu | Havanın ışık ürettiğini
+> Su damlaları güneş ışığını renklerine ayırır.
+? Üzerinde gökkuşağı renkleri olan bir disk çok hızlı döndürülürse nasıl görünür?
+= Beyaza yakın | Siyah | Kırmızı | Yeşil
+> Göz renkleri ayrı ayrı yakalayamaz, hepsi birleşip beyaza yakın görünür (Newton diski).
+F Beyaz ışık prizmadan geçince tek renk olarak çıkar.
+> Beyaz ışık prizmada kırmızıdan mora kadar renklere ayrılır.
+# FB.6.4.6
+? Kırmızı elma beyaz ışıkta neden kırmızı görünür?
+= Kırmızı ışığı yansıttığı için | Kırmızı ışığı soğurduğu için | Işık ürettiği için | Bütün renkleri yansıttığı için
+> Elma öteki renkleri soğurur, yansıttığı kırmızı ışık gözümüze gelir.
+? Üzerine düşen bütün ışık renklerini yansıtan cisim hangi renk görünür?
+= Beyaz | Siyah | Mavi | Kırmızı
+> Bütün renkler birlikte gözümüze gelince beyaz görürüz.
+? Bir cisim bütün renkleri soğuruyorsa nasıl görünür?
+= Siyah | Beyaz | Sarı | Saydam
+> Cisimden gözümüze neredeyse hiç ışık gelmez.
+T Yeşil yaprak, beyaz ışığın yeşil bölümünü yansıtır.
+> Yaprak öteki renklerin çoğunu soğurur.
+# FB.6.4.7
+? Güneş enerjisini doğrudan elektriğe çeviren araç hangisidir?
+= Güneş paneli | Rüzgâr türbini | Güneş kolektörü | Mercek
+> Kolektör suyu ısıtır, panel ise elektrik üretir.
+? Güneş enerjisinin en önemli üstünlüğü hangisidir?
+= Yenilenebilir olması | Gece de aynı güçte olması | Hiç yer kaplamaması | Yalnız yazın kullanılması
+> Güneş enerjisi tükenmez ve kullanılırken havayı kirletmez.
+? Uzaydaki uyduların elektrik ihtiyacı çoğunlukla nasıl karşılanır?
+= Güneş panelleriyle | Kömürle | Uzun kablolarla | Su gücüyle
+> Uzayda yakıt taşımak zordur ama Güneş ışığı boldur.
+F Güneş panelleri bulutlu havada, açık havadakiyle aynı miktarda elektrik üretir.
+> Bulut ışığı azaltır, üretim düşer. Bu yüzden üretilen enerjinin depolanması önemlidir.
+# FB.6.5.1
+? Demir yolu rayları arasında neden küçük boşluk bırakılır?
+= Sıcakta genleşebilsinler diye | Daha az demir gitsin diye | Trenler yavaşlasın diye | Yağmur suyu aksın diye
+> Isınan metal genleşir. Boşluk olmazsa raylar eğilebilir.
+? Sıkışan metal kavanoz kapağını açmak için kapağa sıcak su tutmak neden işe yarar?
+= Kapak genleşir | Kapak büzülür | Cam erir | Hava soğur
+> Metal kapak ısınınca camdan daha çok genleşir ve gevşer.
+? Yazın sarkan elektrik telleri kışın neden gergin durur?
+= Soğuyunca büzüldükleri için | Soğuyunca genleştikleri için | Üzerlerine kar yağdığı için | Rüzgâr çektiği için
+> Soğuyan maddeler genellikle büzülür, boyları kısalır.
+T Buzdolabına konan şişirilmiş balon biraz küçülür.
+> Balonun içindeki hava soğuyunca büzülür.
+# FB.6.5.2
+? Deniz seviyesinde saf su kaç °C’de kaynar?
+= 100 | 0 | 50 | 180
+> Suyun donma ve erime noktası 0 °C, kaynama noktası 100 °C’dir.
+? Saf bir maddenin erime noktası 80 °C ise donma noktası kaç °C’dir?
+= 80 | 0 | 40 | 160
+> Saf maddelerde erime ve donma aynı sıcaklıkta olur.
+? Saf su kaynarken termometrede ne gözlenir?
+= Sıcaklık sabit kalır | Sıcaklık hızla artar | Sıcaklık düşer | Sıcaklık bir artar bir azalır
+> Hâl değişimi sırasında verilen ısı, sıcaklığı değil maddenin hâlini değiştirir.
+F Daha çok suyun kaynama noktası daha yüksektir.
+> Kaynama noktası miktara bağlı değildir. Çok su yalnız daha geç kaynar.
+# FB.6.5.3
+? Kütlesi 60 g, hacmi 20 cm³ olan cismin yoğunluğu kaç g/cm³’tür?
+= 3 | 40 | 80 | 1200
+> Yoğunluk = kütle : hacim: 60 : 20 = 3 g/cm³.
+? Yoğunluğu 2 g/cm³ olan taşın hacmi 15 cm³ ise kütlesi kaç gramdır?
+= 30 | 7,5 | 17 | 13
+> Kütle = yoğunluk · hacim: 2 · 15 = 30 g.
+? Düzgün olmayan bir taşın hacmini bulmak için ne yapılır?
+= Dereceli silindirdeki suya atılıp yükselmeye bakılır | Terazide tartılır | Cetvelle bir kenarı ölçülür | Isıtılır
+> Suyun yükselme miktarı taşın hacmine eşittir.
+F Bir demir çubuğu ikiye bölersek yoğunluğu yarıya iner.
+> Kütle de hacim de yarıya iner, oran değişmez. Yoğunluk miktara bağlı değildir.
+# FB.6.5.4
+? Suyun yoğunluğu 1 g/cm³’tür. Hangi yoğunluktaki cisim suda yüzer?
+= 0,7 g/cm³ | 1,2 g/cm³ | 2,7 g/cm³ | 7,8 g/cm³
+> Yoğunluğu sudan küçük olan cisimler yüzer, büyük olanlar batar.
+? Zeytinyağı suyun üstünde durur. Bundan ne çıkarırız?
+= Yağın yoğunluğu sudan azdır | Yağ sudan daha ağırdır | Yağ suda çözünür | Yağın yoğunluğu sudan fazladır
+> Karışmayan sıvılarda yoğunluğu küçük olan üstte kalır.
+? Aynı hacimdeki demir ve tahta küplerden hangisinin kütlesi neden daha büyüktür?
+= Demir, yoğunluğu büyük olduğu için | Tahta, yoğunluğu büyük olduğu için | Demir, hacmi büyük olduğu için | İkisi eşittir
+> Hacimler eşitse yoğunluğu büyük olanın kütlesi de büyüktür.
+T Saf maddelerin yoğunluğu, onları birbirinden ayırt etmeye yarar.
+> Aynı koşullarda her saf maddenin kendine özgü yoğunluğu vardır.
+# FB.6.5.5
+? Kışın göllerin yüzeyi donduğu hâlde balıklar nasıl yaşayabilir?
+= Buz üstte kalır, altta su bulunur | Göl tabandan donar | Balıklar buzun içinde yaşar | Buz suyu ısıtıp kaynatır
+> Buzun yoğunluğu sudan az olduğu için yüzer ve altındaki suyu soğuktan korur.
+? Su donarken hacmi nasıl değişir?
+= Artar | Azalır | Değişmez | Sıfır olur
+> Çoğu maddenin tersine su donunca genleşir. Bu yüzden buzun yoğunluğu daha azdır.
+? Ağzına kadar su dolu cam şişe dondurucuda neden çatlar?
+= Su donunca genleştiği için | Su donunca büzüldüğü için | Cam eridiği için | Su buharlaştığı için
+> Buz, sudan daha çok yer kaplar ve şişeyi zorlar.
+F Buzun yoğunluğu suyun yoğunluğundan fazladır.
+> Buzun yoğunluğu daha azdır, bu yüzden suda yüzer. Göllerde buz üstte kalır, altta canlılar yaşayabilir.
+# FB.6.5.6
+? Bal, su ve zeytinyağı bir bardağa yavaşça konuyor. En altta hangisi kalır?
+= Bal | Su | Zeytinyağı | Hepsi karışır
+> En yoğun olan bal alttadır. Üstünde su, en üstte zeytinyağı bulunur.
+? Yoğunluk modelinde eşit kutulara boncuk konuyor. Yoğunluğu büyük maddeyi hangi kutu gösterir?
+= Boncuğu çok olan | Boncuğu az olan | Boş olan | Kapağı açık olan
+> Aynı hacimde daha çok tanecik (kütle) varsa yoğunluk daha büyüktür.
+? Yumurta musluk suyunda batıyor, çok tuzlu suda yüzüyor. Tuz neyi değiştirmiştir?
+= Suyun yoğunluğunu artırmıştır | Yumurtayı hafifletmiştir | Suyun yoğunluğunu azaltmıştır | Yumurtayı büyütmüştür
+> Tuzlu suyun yoğunluğu yumurtanınkinden büyük olunca yumurta yüzer.
+T Yoğunluk modelinde aynı kütleli iki cisimden hacmi küçük olan daha yoğundur.
+> Aynı kütle daha küçük hacme sıkışmıştır; kütle : hacim oranı büyür.
+# FB.6.6.1
+? Aşağıdakilerden hangisi elektriği iletir?
+= Bakır tel | Plastik kaşık | Tahta kalem | Cam bardak
+> Metaller iletkendir. Plastik, tahta ve cam yalıtkandır.
+? Elektrik kablolarının dışı neden plastikle kaplanır?
+= Plastik yalıtkan olduğu için | Plastik iletken olduğu için | Kablo ağırlaşsın diye | Akım hızlansın diye
+> Yalıtkan kaplama bizi elektrik çarpmasından korur.
+? Devredeki boşluğa hangisi konursa ampul yanar?
+= Metal ataş | Silgi | Kuru tahta çubuk | Plastik cetvel
+> Metal ataş iletkendir ve devreyi tamamlar.
+F Tuzlu su elektriği iletmez.
+> Tuzlu su iletkendir. Bu yüzden ıslak elle elektrikli araçlara dokunmak çok tehlikelidir.
+# FB.6.6.2
+? İletken telin boyu uzatılırsa ampulün parlaklığı nasıl değişir?
+= Azalır | Artar | Değişmez | Ampul rengi değişir
+> Tel uzadıkça direnç artar, ampul daha az parlar.
+? Aynı uzunlukta ve aynı cinste iki telden hangisinin direnci daha azdır?
+= Kalın olanın | İnce olanın | Eğik duranın | Dirençleri eşittir
+> Kesit alanı büyüdükçe direnç azalır, akım daha kolay geçer.
+? Telin cinsinin parlaklığa etkisini araştıran kişi neleri aynı tutmalıdır?
+= Telin boyunu ve kalınlığını | Telin cinsini | Yalnız ampulün rengini | Hiçbirini
+> Değiştirilen tek şey telin cinsi olmalıdır; böylece sonuç neyden kaynaklandı anlaşılır.
+T Aynı boy ve kalınlıkta bakır tel, nikel-krom tele göre ampulü daha parlak yakar.
+> Bakırın direnci küçüktür. Nikel-krom telin direnci büyük olduğu için ısıtıcılarda kullanılır.
+# FB.6.6.3
+? Direnci değiştirmeye yarayan devre elemanına ne denir?
+= Reosta | Pil | Anahtar | Duy
+> Reosta ayarlanabilir dirençtir. Sürgüsü oynatılarak telin kullanılan boyu değiştirilir.
+? Reostanın direnci artırılırsa devredeki ampul nasıl yanar?
+= Daha az parlak | Daha parlak | Aynı parlaklıkta | Renk değiştirerek
+> Direnç artınca devreden geçen akım azalır.
+? Işığı kısılıp açılabilen lambalarda ne değiştirilerek parlaklık ayarlanabilir?
+= Direnç | Ampulün camı | Kablonun rengi | Prizin yeri
+> Ayarlanabilir direnç, ampulden geçen akımı azaltıp artırır.
+F Reosta, devredeki pilin sayısını değiştirir.
+> Reosta yalnız direnci değiştirir. Pil sayısı aynı kalır.
+# FB.6.7.1
+? Bir bölgede yaşayan bitki ve hayvan türlerinin çeşitliliğine ne denir?
+= Biyoçeşitlilik | Besin zinciri | Habitat | İklim
+> Habitat bir canlının yaşadığı yerdir. Biyoçeşitlilik ise canlı türlerinin zenginliğidir.
+? Biyoçeşitliliğin fazla olması bir ekosistemi nasıl etkiler?
+= Daha dayanıklı yapar | Hemen yok eder | Canlıları besinsiz bırakır | Hiç etkilemez
+> Bir tür azalınca görevini başka türler üstlenebilir.
+? Bir ekosistemde arılar yok olursa ilk olarak ne beklenir?
+= Tozlaşma ve bitki üremesi azalır | Bitki sayısı hızla artar | Hava ısınır | Hiçbir şey değişmez
+> Pek çok bitkinin tozlaşmasını arılar sağlar.
+T İlaç yapımında kullanılan pek çok madde bitkilerden elde edilir.
+> Bu yüzden bir bitki türünün yok olması insan için de kayıptır.
+# FB.6.7.2
+? Aşağıdakilerden hangisi biyoçeşitliliği tehdit eder?
+= Aşırı avlanma | Millî park kurmak | Ağaç dikmek | Atıkları ayırmak
+> Aşırı avlanma, bir türün kendini yenilemesinden daha hızlı azalmasına yol açar.
+? Türkiye’de nesli tehlike altında olan canlı hangisidir?
+= Kelaynak | Serçe | Güvercin | Karga
+> Kelaynaklar Şanlıurfa Birecik’te koruma altındadır.
+? Başka ülkeden getirilip göle bırakılan yabancı balık türü ne yapabilir?
+= Yerli balıkları azaltabilir | Gölü her zaman temizler | Yerli türleri çoğaltır | Hiçbir etkisi olmaz
+> Yabancı (istilacı) türler yerli canlılarla besin ve yaşam alanı için yarışır.
+F Dinozorlar gibi soyu tükenen bir tür, birkaç yıl sonra kendiliğinden geri gelir.
+> Yok olan bir türün geri gelmesi beklenemez. Bu yüzden türleri yok olmadan korumak gerekir.
+# FB.6.7.3
+? Aşağıdaki yakıtlardan hangisi havayı en az kirletir?
+= Doğal gaz | Kömür | Odun | Fuel oil
+> Doğal gaz daha az duman ve kül çıkarır. Yine de fosil yakıttır ve karbondioksit üretir.
+? Soba zehirlenmesine yol açan, kokusuz ve renksiz gaz hangisidir?
+= Karbonmonoksit | Oksijen | Azot | Su buharı
+> Yakıt iyi yanmadığında oluşur. Baca temizliği ve havalandırma hayat kurtarır.
+? Evde ısınma yakıtını azaltmak için hangisi yapılmalıdır?
+= Isı yalıtımı | Pencereleri sürekli açık bırakmak | Peteklerin önünü kapatmak | Odayı çok fazla ısıtmak
+> Yalıtım ısı kaybını azaltır, daha az yakıt harcanır.
+T Kömür ve odun dumanı, solunum yolu hastalıklarını artırabilir.
+> Dumandaki küçük tanecikler ve gazlar akciğerlere zarar verir.
+# FB.6.7.4
+? Bir öğrenci okul yakınındaki derenin kirlendiğini görüyor. Bilimsel çözüm için ilk adım hangisidir?
+= Kirliliğin nedenini araştırmak | Dereyi toprakla doldurmak | Konuyu unutmak | Hemen birini suçlamak
+> Önce sorun tanımlanır ve veri toplanır, sonra çözüm önerilir.
+? Atık pilleri çöpe atmak yerine toplama kutusuna atmak neyi önler?
+= Toprak ve su kirliliğini | Gürültüyü | Işık kirliliğini | Depremi
+> Pillerdeki zararlı maddeler toprağa ve suya karışabilir.
+? Müsilaj (deniz salyası) sorununun önemli bir nedeni hangisidir?
+= Denize karışan atıklar | Denizde yüzen insanlar | Martıların çoğalması | Dalgaların büyümesi
+> Atıklardaki besin maddeleri ve ısınan deniz suyu, bazı canlıların aşırı çoğalmasına yol açar.
+F Ormanda cam şişe bırakmanın yangınla ilgisi yoktur.
+> Cam şişeler güneş ışığını toplayıp yangın riski oluşturabilir. Ayrıca doğada çok uzun süre kalır.

@@ -1,0 +1,216 @@
+# SB.6.1.1
+? Elif evde abla, okulda öğrenci, takımda kaptandır. Bu örnek neyi gösterir?
+= Bir kişinin birden çok rolü olabilir | Roller hiç değişmez | Herkesin tek rolü vardır | Roller yalnız okulda olur
+> Bulunduğumuz her grupta farklı bir rolümüz vardır.
+? Aşağıdaki rollerden hangisi doğuştan gelir?
+= Kız kardeş olmak | Sınıf başkanı olmak | Doktor olmak | Takım kaptanı olmak
+> Ötekiler sonradan, çalışarak ya da seçilerek kazanılır.
+? Bir öğrenci ileride öğretmen olursa hangisi değişmiş olur?
+= Okuldaki rolü | Doğum yeri | Anne ve babası | Doğum tarihi
+> Aynı kurumda öğrenci rolünden öğretmen rolüne geçer. Roller zamanla değişebilir.
+F Bir kişinin üye olduğu gruplar hayatı boyunca aynı kalır.
+> Okul, iş, arkadaş ve spor grupları yaşımıza ve ilgilerimize göre değişir.
+# SB.6.1.2
+? Aşağıdakilerden hangisi toplumu birbirine bağlayan kültürel öğelerdendir?
+= Ortak dil | Aynı boyda olmak | Aynı yaşta olmak | Aynı marka giymek
+> Dil, tarih, din, sanat, gelenek ve görenekler toplumun ortak bağlarıdır.
+? Bayramlarda büyükleri ziyaret etmek en çok neyi güçlendirir?
+= Birlik ve dayanışmayı | Rekabeti | Ticareti | Ulaşımı
+> Bayramlar insanları bir araya getirir, sevgi ve saygıyı canlı tutar.
+? Depremden sonra ülkenin her yerinden yardım gönderilmesi hangi değeri gösterir?
+= Yardımlaşma | Tasarruf | Merak | Rekabet
+> Zor zamanlarda birbirine destek olmak toplumsal birliği güçlendirir.
+T İstiklal Marşı’nı birlikte okumak millî birlik duygusunu güçlendirir.
+> Bayrak ve marş, milletimizin ortak ve bağımsızlık sembolleridir.
+# SB.6.1.3
+? Okulda çok su israf ediliyor. Öğrencilerin önerebileceği en uygun çözüm hangisidir?
+= Bozuk muslukları bildirip bilgilendirici afiş hazırlamak | Suyu tamamen kapatmak | Sorunu görmezden gelmek | Yalnız bir sınıfı suçlamak
+> İyi bir çözüm nedeni hedefler, uygulanabilir ve kimseye zarar vermez.
+? Müzakere sırasında hangisi doğru bir davranıştır?
+= Karşı görüşü sonuna kadar dinlemek | Söz kesmek | Sesini yükseltmek | Yalnız kendi fikrini konuşmak
+> Müzakere, farklı görüşleri dinleyip ortak bir çözüm aramaktır.
+? Mahalledeki park sorununu çözmek için hangi kuruma başvurulmalıdır?
+= Belediyeye | Postaneye | Müzeye | Bankaya
+> Park, çöp ve yerel yollar belediyenin görevleri arasındadır.
+F Toplumsal sorunları çözmek yalnız devletin işidir, vatandaşlar bir şey yapamaz.
+> Vatandaşlar öneri verebilir, gönüllü olabilir ve kurallara uyarak çözüme katkı sağlar.
+# SB.6.2.1
+? Türkiye hangi yarım kürelerde yer alır?
+= Kuzey ve doğu | Güney ve doğu | Kuzey ve batı | Güney ve batı
+> Türkiye, Ekvator’un kuzeyinde ve başlangıç meridyeninin doğusundadır.
+? “Türkiye 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasındadır.” Bu bilgi neyi anlatır?
+= Mutlak konumu | Göreceli konumu | Nüfusu | İklimi
+> Mutlak konum paralel ve meridyenlerle belirtilir. Göreceli konum ise çevresine göre yeridir.
+? Dünya’nın en büyük okyanusu hangisidir?
+= Büyük Okyanus (Pasifik) | Atlas Okyanusu | Hint Okyanusu | Arktik Okyanusu
+> Büyük Okyanus, Asya ile Amerika kıtaları arasındadır.
+T “Türkiye, Asya ile Avrupa arasında köprü gibidir.” sözü göreceli konumu anlatır.
+> Göreceli konum; kıtalara, denizlere, boğazlara ve komşulara göre konumdur.
+# SB.6.2.2
+? Aşağıdakilerden hangisi beşerî çevre unsurudur?
+= Köprü | Dağ | Göl | Akarsu
+> Beşerî unsurları insanlar yapar. Dağ, göl ve akarsu doğaldır.
+? Türkiye’de nüfus neden en çok düz ve ılıman kıyılarda toplanır?
+= Tarım, ulaşım ve iş olanakları iyi olduğu için | Dağlar çok yüksek olduğu için | Hiç yağmur yağmadığı için | Kışlar çok sert geçtiği için
+> Yer şekilleri ve iklim, insanların nerede yaşayacağını etkiler.
+? Karadeniz kıyısında evlerin dağınık olmasının önemli bir nedeni nedir?
+= Arazinin engebeli ve suyun bol olması | Hiç yağmur yağmaması | Toprağın çöl olması | Nüfusun çok az olması
+> Su her yerde bulunur, tarlalar parçalıdır. Bu yüzden evler birbirinden uzaktır.
+F İnsanlar doğal çevreden etkilenir ama onu hiç değiştirmez.
+> İnsanlar baraj, tünel, yol ve tarla yaparak doğal çevreyi değiştirir.
+# SB.6.2.3
+? Türk dünyasının ortak kültürünü tanıtan uluslararası kuruluş hangisidir?
+= TÜRKSOY | UNICEF | Kızılay | FIFA
+> TÜRKSOY, Uluslararası Türk Kültürü Teşkilatıdır ve merkezi Ankara’dadır.
+? Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan hangi teşkilatın üyesidir?
+= Türk Devletleri Teşkilatı | Avrupa Birliği | Afrika Birliği | Arap Birliği
+> Teşkilat ülkeler arasında ekonomi, eğitim, kültür ve ulaşımda iş birliği yapar.
+? Türk dünyasında baharın gelişi hangi günle kutlanır?
+= Nevruz | Hıdırellez | Kabotaj Bayramı | Zafer Bayramı
+> Nevruz 21 Mart’ta kutlanır. Türk dünyasının ortak geleneklerindendir.
+T Her yıl bir şehrin “Türk Dünyası Kültür Başkenti” seçilmesi kültürel iş birliğine örnektir.
+> Örneğin Eskişehir 2013’te bu unvanı taşıdı. O yıl şehirde birçok ortak etkinlik yapılır.
+# SB.6.3.1
+? Bilinen ilk Türk devleti hangisidir?
+= Asya Hun Devleti | Uygur Devleti | Selçuklu Devleti | Osmanlı Devleti
+> Bilinen ilk hükümdarı Teoman’dır. En parlak dönemini oğlu Mete Han zamanında yaşamıştır.
+? Türk adını devlet adı olarak kullanan ilk devlet hangisidir?
+= Kök Türk Devleti | Asya Hun Devleti | Uygur Devleti | Gazneliler
+> Orhun Yazıtları da II. Kök Türk Devleti döneminden kalmıştır.
+? Yerleşik hayata geçip kâğıt ve matbaa kullanan ilk Türk devletlerinden biri hangisidir?
+= Uygurlar | Asya Hunları | I. Kök Türkler | Avrupa Hunları
+> Uygurlar şehirler kurmuş, tarım yapmış ve kitaplar basmıştır.
+T Mete Han’ın orduda kurduğu onlu sistem, bugünkü ordularda da etkisini sürdürür.
+> Ordu onluk, yüzlük, binlik birliklere ayrılırdı. Bu düzen yönetmeyi kolaylaştırır.
+# SB.6.3.2
+? “Tıbbın Kanunu” (El-Kanun fi’t-Tıb) adlı eser hangi bilim insanına aittir?
+= İbn Sina | Harezmi | Biruni | Farabi
+> Bu eser yüzyıllarca Avrupa’daki tıp okullarında okutulmuştur.
+? Cebir biliminin kurucusu sayılan bilim insanı kimdir?
+= Harezmi | İbn Sina | İbn Battuta | Evliya Çelebi
+> “Algoritma” sözcüğü de Harezmi’nin adından gelir.
+? Abbasiler Dönemi’nde Bağdat’ta kurulan, çeviri ve bilim merkezi olan kurum hangisidir?
+= Beytülhikme | Divan | Kervansaray | Enderun
+> Beytülhikme “bilgelik evi” demektir. Burada Yunanca ve başka dillerdeki eserler Arapçaya çevrilmiştir.
+F İslam dünyasındaki bilim insanlarının çalışmaları Avrupa’yı hiç etkilememiştir.
+> İbn Sina, Harezmi ve İbnülheysem gibi bilginlerin eserleri Latinceye çevrilip okutulmuştur.
+# SB.6.3.3
+? İslamiyet’i devlet dini olarak benimseyen ilk büyük Türk devletlerinden biri hangisidir?
+= Karahanlılar | Asya Hunları | Uygurlar | Kök Türkler
+> Karahanlılar Satuk Buğra Han döneminde İslamiyet’i kabul etmiştir.
+? Türklerin Müslümanlarla yakınlaşmasında önemli olan 751 yılındaki savaş hangisidir?
+= Talas Savaşı | Malazgirt Savaşı | Dandanakan Savaşı | Kösedağ Savaşı
+> Savaşta Karluklar, Çinlilere karşı Müslüman Arapların yanında yer aldı.
+? Yusuf Has Hacib’in devlet yönetimi hakkında öğütler verdiği eser hangisidir?
+= Kutadgu Bilig | Dîvânu Lugâti’t-Türk | Nutuk | Seyahatname
+> Eserin adı “mutluluk veren bilgi” demektir. Dîvânu Lugâti’t-Türk’ü Kaşgarlı Mahmud yazmıştır.
+T İslamiyet’in kabulünden sonra Türk şehirlerinde cami, medrese ve kervansaraylar yaygınlaştı.
+> Türkler bu yapılarda kendi sanat zevkini İslam mimarisiyle birleştirdi.
+# SB.6.3.4
+? Anadolu’nun kapılarını Türklere açan 1071 yılındaki savaş hangisidir?
+= Malazgirt | Dandanakan | Miryokefalon | Kösedağ
+> Sultan Alparslan, Malazgirt’te Bizans ordusunu yendi. Miryokefalon Savaşı 1176’da yapıldı.
+? Türkiye Selçuklu Devleti’nin uzun süre başkenti olan şehir hangisidir?
+= Konya | Ankara | Edirne | Bursa
+> İlk başkent İznik’ti. Haçlı Seferleri’nden sonra başkent Konya oldu.
+? 1176’da Bizans’ın Türkleri Anadolu’dan atma umudunu bitiren savaş hangisidir?
+= Miryokefalon Savaşı | Malazgirt Savaşı | Talas Savaşı | Pasinler Savaşı
+> II. Kılıç Arslan kazandı. Bu zaferle Anadolu’nun Türk yurdu olduğu kesinleşti.
+F Kösedağ Savaşı’nı Türkiye Selçukluları kazanmıştır.
+> 1243’teki savaşı Moğollar kazandı. Türkiye Selçuklu Devleti bundan sonra zayıfladı.
+# SB.6.4.1
+? Halkın bir konu hakkındaki genel düşüncesine ne denir?
+= Kamuoyu | Anayasa | Meclis | Bütçe
+> Kamuoyu, yönetimin karar almasını etkileyen unsurlardan biridir.
+? TEMA ve LÖSEV gibi gönüllülükle çalışan kuruluşlara ne ad verilir?
+= Sivil toplum kuruluşu | Siyasi parti | Bakanlık | Belediye
+> Bu kuruluşlar kâr amacı gütmez, toplum yararına çalışır ve kararları etkileyebilir.
+? Ülkeyi yönetmek için seçimlere katılan kuruluşlar hangileridir?
+= Siyasi partiler | Spor kulüpleri | Vakıflar | Gazeteler
+> Siyasi partiler programlarını halka anlatır ve oy ister.
+T Medya, bir sorunu haber yaparak yöneticilerin karar almasını etkileyebilir.
+> Haber sorunu duyurur, kamuoyu oluşur ve çözüm hızlanabilir.
+# SB.6.4.2
+? İznimiz olmadan evimize kimsenin girememesi hangi hakkın sonucudur?
+= Konut dokunulmazlığı | Eğitim hakkı | Seçme hakkı | Sağlık hakkı
+> Konut dokunulmazlığı Anayasa ile korunur.
+? Aşağıdakilerden hangisi vatandaşlık sorumluluğudur?
+= Vergi vermek | Tatile çıkmak | Sinemaya gitmek | Yeni telefon almak
+> Devlet okul, yol ve hastane gibi hizmetleri vergilerle yapar.
+? Bir kişinin özgürlüğünün sınırı neyle çizilir?
+= Başkalarının haklarıyla | Yaşıyla | Parasıyla | Mesleğiyle
+> Hakkımızı kullanırken başkasının hakkına zarar veremeyiz.
+F Trafik kurallarına uymak yalnız sürücülerin sorumluluğudur.
+> Yayalar da kurallara uymalıdır. Herkes sorumluluğunu yerine getirirse düzen sağlanır.
+# SB.6.4.3
+? Birçok kamu hizmetine internetten ulaşmamızı sağlayan resmî kapı hangisidir?
+= e-Devlet Kapısı | Çevrim içi oyun siteleri | Alışveriş siteleri | Sosyal medya
+> e-Devlet ile belge almak, başvuru yapmak ve bilgi görmek kolaylaşır.
+? CİMER ne için kullanılır?
+= Kamu kurumlarına istek ve şikâyet iletmek için | Film izlemek için | Alışveriş yapmak için | Oyun oynamak için
+> CİMER, Cumhurbaşkanlığı İletişim Merkezi’dir. Bilgi edinme ve dilekçe hakkını kolaylaştırır.
+? İyi bir dijital vatandaş aşağıdakilerden hangisini yapar?
+= Paylaşmadan önce bilginin doğruluğunu araştırır | Şifresini arkadaşlarına verir | Başkasının fotoğrafını izinsiz paylaşır | Kaba yorum yazar
+> Dijital ortamda da haklara saygı göstermek ve sorumlu olmak gerekir.
+F İnternette işlenen suçların cezası yoktur.
+> Hakaret, dolandırıcılık ve kişisel bilgileri çalmak internette de suçtur.
+# SB.6.5.1
+? Çay tarımının Rize’de yaygın olmasının temel nedeni nedir?
+= Bol yağış ve ılıman iklim | Az yağış ve sıcak yaz | Geniş ovalar | Çok soğuk kışlar
+> Çay bitkisi her mevsim nem ister. Doğu Karadeniz kıyısı buna uygundur.
+? Kapadokya’daki peribacaları en çok hangi ekonomik faaliyeti geliştirmiştir?
+= Turizm | Madencilik | Balıkçılık | Ormancılık
+> Doğal güzellikler ve tarihî yerler turizm için önemli kaynaklardır.
+? Erzurum ve Kars’ta büyükbaş hayvancılığın gelişmesini hangi özellik sağlar?
+= Gür çayır ve otlaklar | Kumsallar | Zeytin ağaçları | Sıcak kışlar
+> Yaz yağışları otların uzun süre yeşil kalmasını sağlar.
+T Zonguldak’ta taş kömürü çıkarılması, bölgede demir çelik sanayisinin gelişmesini kolaylaştırdı.
+> Karabük ve Ereğli’deki fabrikalar kömür havzasına yakındır; taşıma kolaydır.
+# SB.6.5.2
+? Aşağıdaki mesleklerden hangisi tarım faaliyetiyle doğrudan ilgilidir?
+= Ziraat mühendisi | Pilot | Avukat | Turist rehberi
+> Ziraat mühendisi toprağın ve bitkilerin verimini artırmak için çalışır.
+? Teknolojinin gelişmesiyle ortaya çıkan meslek hangisidir?
+= Siber güvenlik uzmanı | Demirci | Çoban | Terzi
+> Bilgisayar ağları yaygınlaşınca bilgileri koruyacak uzmanlara ihtiyaç doğdu.
+? Turizmin geliştiği bir ilçede hangi mesleğe ihtiyaç daha çok artar?
+= Otel çalışanı | Maden mühendisi | Orman muhafaza memuru | Balıkçı
+> Bir yerde yaygın olan ekonomik faaliyet, oradaki meslekleri belirler.
+F Yeni teknolojiler çıkınca bütün meslekler olduğu gibi kalır.
+> Bazı meslekler azalır, bazıları değişir ve yeni meslekler doğar.
+# SB.6.5.3
+? Bir ürün tasarlayıp satmak isteyen kişi önce neyi araştırmalıdır?
+= İnsanların bu ürüne ihtiyacı olup olmadığını | Ürünün kutusunun rengini | Dükkânın adını | Tatil günlerini
+> İhtiyaç duyulmayan bir ürünü satmak zordur. Pazar araştırması riski azaltır.
+? Ürünü tanıtmak, fiyatını belirlemek ve alıcıya ulaştırmak hangi sürecin parçasıdır?
+= Pazarlama | Üretim | Tüketim | Tasarruf
+> Üretim ürünü yapmak, pazarlama ise onu alıcıyla buluşturmaktır.
+? Maliyeti 40 lira olan ürün 55 liraya satılırsa kâr kaç liradır?
+= 15 | 95 | 40 | 55
+> Kâr, satış fiyatından maliyetin çıkarılmasıyla bulunur: 55 – 40 = 15.
+T Yatırım yapan kişi, para kaybetme riskini de hesaba katmalıdır.
+> Her yatırımda risk vardır. İyi bir plan riski azaltır ama tamamen yok etmez.
+# SB.6.6.1
+? Uçakların yaygınlaşması kültürleri nasıl etkilemiştir?
+= Farklı kültürler birbirini daha kolay tanır | Kültürler birbirinden kopmuştur | İnsanlar daha az gezer | Hiç etkilememiştir
+> Ulaşım kolaylaşınca yolculuk, ticaret ve turizm artar.
+? Geçmişte kervanlarla ipeğin yanında kâğıt, barut gibi buluşların da taşındığı ticaret yolu hangisidir?
+= İpek Yolu | Süveyş Kanalı | Kral Yolu | Panama Kanalı
+> İpek Yolu Çin’den Avrupa’ya uzanırdı ve kültürleri de birbirine bağladı.
+? Türkiye’de bir gencin aynı anda Japonya’daki arkadaşıyla görüntülü konuşmasını ne sağlar?
+= İnternet | Radyo | Gazete | Telgraf
+> İletişim teknolojileri uzaklığı ortadan kaldırarak kültürel etkileşimi artırır.
+F Mektup, internetten daha hızlı bir iletişim aracıdır.
+> Mektup günlerce sürebilir. İnternetten gönderilen mesaj saniyeler içinde ulaşır.
+# SB.6.6.2
+? Yeni bir buluş yapan kişinin haklarını koruyan belge hangisidir?
+= Patent | Pasaport | Diploma | Fatura
+> Patent alınca buluş, sahibinin izni olmadan üretilip satılamaz.
+? Türkiye’de patent başvurusu hangi kuruma yapılır?
+= Türk Patent ve Marka Kurumu | Belediye | Millî Eğitim Bakanlığı | Tapu müdürlüğü
+> Kısa adı TÜRKPATENT’tir. Marka ve tasarım tescili de burada yapılır.
+? Aşağıdakilerden hangisi telif hakkını çiğner?
+= Bir filmi korsan siteden indirmek | Kütüphaneden kitap almak | Sinemaya bilet almak | Kendi resmini sergilemek
+> Eser sahibinin emeği izinsiz kullanılmamalıdır.
+T Bir şarkının ya da kitabın sahibinin hakkını telif hakkı korur.
+> Telif hakkı eserleri, patent ise buluşları korur. İzinsiz kopyalamak bu hakka zarar verir.

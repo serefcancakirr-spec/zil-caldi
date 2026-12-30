@@ -1,0 +1,897 @@
+{
+ "grade": "6",
+ "subject": "Din Kültürü ve Ahlak Bilgisi",
+ "themes": [
+  "Peygamber ve İlahi Kitap İnancı",
+  "Ramazan ve Oruç",
+  "Ahlaki Davranışlar",
+  "Peygamberliğinden Önce Hz. Muhammed",
+  "Kültürümüzdeki Dinî Motifler"
+ ],
+ "outcomes": {
+  "DKAB.6.1.1": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+  "DKAB.6.1.2": "Vahyin gönderiliş amacını idrak edebilme",
+  "DKAB.6.1.3": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+  "DKAB.6.1.4": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.6.2.1": "Ramazan ayının oruç ve Kur’an ayı olduğunu çözümleyebilme",
+  "DKAB.6.2.2": "Oruç ibadeti hakkında bilgi toplayabilme",
+  "DKAB.6.2.3": "Orucun insana kazandırdıkları konusunda analitik düşünebilme",
+  "DKAB.6.2.4": "İftar duasını ve bu duanın anlamını okuyarak yorumlayabilme",
+  "DKAB.6.3.1": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+  "DKAB.6.3.2": "Merhamet kavramını ayırt edebilme",
+  "DKAB.6.3.3": "Adap ve nezaket kurallarını özetleyebilme",
+  "DKAB.6.3.4": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+  "DKAB.6.3.5": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+  "DKAB.6.4.1": "Hz. Muhammed’in (sav) doğduğu çevreyi tarihsel bağlamda değerlendirebilme",
+  "DKAB.6.4.2": "Hz. Muhammed’in (sav) çocukluk yılları hakkında verilen bilgileri yorumlayabilme",
+  "DKAB.6.4.3": "Hz. Muhammed’in (sav) gençlik yılları hakkında verilen bilgileri yapılandırabilme",
+  "DKAB.6.4.4": "Fil suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.6.5.1": "Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme"
+ },
+ "questions": [
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.1",
+   "prompt": "Allah’ın mesajlarını insanlara ulaştırmak için seçtiği kişilere ne denir?",
+   "options": [
+    "Peygamber",
+    "Melek",
+    "Sahabe",
+    "İmam"
+   ],
+   "explanation": "Peygamberler insanlara doğru yolu gösterir ve örnek olurlar."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.1",
+   "prompt": "Peygamberlerin Allah’tan aldıkları mesajı insanlara eksiksiz iletmesine ne denir?",
+   "options": [
+    "Tebliğ",
+    "İbadet",
+    "Dua",
+    "Hicret"
+   ],
+   "explanation": "Tebliğ “ulaştırmak, bildirmek” demektir ve peygamberlerin görevidir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.1",
+   "prompt": "Peygamberlerin insanlar arasından seçilmesinin önemli bir nedeni nedir?",
+   "options": [
+    "İnsanlara örnek olabilmeleri",
+    "Zengin olmaları",
+    "Hiç zorluk yaşamamaları",
+    "Aynı ülkede doğmaları"
+   ],
+   "explanation": "İnsanlar gibi yaşadıkları için davranışları örnek alınabilir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.1",
+   "type": "tf",
+   "prompt": "Kur’an-ı Kerim’de adı geçen ilk peygamber Hz. Muhammed’dir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İlk peygamber Hz. Âdem’dir. Hz. Muhammed son peygamberdir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.2",
+   "prompt": "Allah’ın mesajlarını peygamberlere bildirmesine ne ad verilir?",
+   "options": [
+    "Vahiy",
+    "Mucize",
+    "Hicret",
+    "Sünnet"
+   ],
+   "explanation": "İlahi kitaplar peygamberlere vahiy yoluyla gönderilmiştir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.2",
+   "prompt": "Vahiy getirmekle görevli melek hangisidir?",
+   "options": [
+    "Cebrail",
+    "Mikail",
+    "İsrafil",
+    "Azrail"
+   ],
+   "explanation": "Mikail doğa olaylarıyla, İsrafil sura üflemekle, Azrail can almakla görevlidir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.2",
+   "prompt": "Vahyin gönderiliş amacı hangisidir?",
+   "options": [
+    "İnsanlara doğru yolu göstermek",
+    "İnsanları zengin etmek",
+    "Tarih öğretmek",
+    "Yarışma düzenlemek"
+   ],
+   "explanation": "Vahiy; inanç, ibadet ve güzel ahlak konusunda insanlara rehberlik eder."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.2",
+   "type": "tf",
+   "prompt": "Vahiy, insanın iyi ile kötüyü ayırt etmesine yardımcı olur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İnsan aklıyla düşünür, vahiy de ona yol gösterir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.3",
+   "prompt": "Zebur hangi peygambere indirilmiştir?",
+   "options": [
+    "Hz. Davud",
+    "Hz. Musa",
+    "Hz. İsa",
+    "Hz. Muhammed"
+   ],
+   "explanation": "Tevrat Hz. Musa’ya, İncil Hz. İsa’ya, Kur’an-ı Kerim ise Hz. Muhammed’e indirilmiştir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.3",
+   "prompt": "İlahi kitapların gönderiliş sırası hangisidir?",
+   "options": [
+    "Tevrat – Zebur – İncil – Kur’an",
+    "Zebur – Tevrat – Kur’an – İncil",
+    "İncil – Tevrat – Zebur – Kur’an",
+    "Kur’an – İncil – Zebur – Tevrat"
+   ],
+   "explanation": "İlk büyük kitap Tevrat, son ilahi kitap Kur’an-ı Kerim’dir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.3",
+   "prompt": "Dört büyük kitaptan önce bazı peygamberlere gönderilen küçük kitapçıklara ne denir?",
+   "options": [
+    "Suhuf",
+    "Sure",
+    "Cüz",
+    "Hadis"
+   ],
+   "explanation": "Suhuf “sayfalar” demektir. Sure ve cüz, Kur’an-ı Kerim’in bölümleridir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.3",
+   "type": "tf",
+   "prompt": "Müslümanlar yalnız Kur’an-ı Kerim’in Allah tarafından gönderildiğine inanır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Müslümanlar Tevrat, Zebur ve İncil’in de asıllarının Allah tarafından gönderildiğine inanır."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.4",
+   "prompt": "Felak suresinin konusu nedir?",
+   "options": [
+    "Kötülüklerden Allah’a sığınmak",
+    "Hac ibadeti",
+    "Miras kuralları",
+    "Oruç vakitleri"
+   ],
+   "explanation": "Surede yaratılanların, karanlığın ve hasetçinin kötülüğünden Allah’a sığınılır."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.4",
+   "prompt": "“Felak” sözcüğü hangi anlama gelir?",
+   "options": [
+    "Sabah aydınlığı",
+    "Gece",
+    "Deniz",
+    "Dağ"
+   ],
+   "explanation": "Sure, “Sabahın Rabb’ine sığınırım” anlamındaki sözlerle başlar."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.4",
+   "prompt": "Felak suresinde sığınılması istenen kötülüklerden biri hangisidir?",
+   "options": [
+    "Haset edenin kötülüğü",
+    "Yağmurun kötülüğü",
+    "Yolculuğun kötülüğü",
+    "Açlığın kötülüğü"
+   ],
+   "explanation": "Haset, başkasında olan iyiliği kıskanıp yok olmasını istemektir."
+  },
+  {
+   "theme": "Peygamber ve İlahi Kitap İnancı",
+   "outcome": "DKAB.6.1.4",
+   "type": "tf",
+   "prompt": "Felak ve Nâs surelerinin ikisi de Allah’a sığınmayı anlatır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkisi Kur’an-ı Kerim’in son iki suresidir."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.1",
+   "prompt": "Kur’an-ı Kerim hangi ayda indirilmeye başlanmıştır?",
+   "options": [
+    "Ramazan",
+    "Muharrem",
+    "Recep",
+    "Zilhicce"
+   ],
+   "explanation": "Bu yüzden ramazan hem oruç hem Kur’an ayı olarak anılır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.1",
+   "prompt": "Ramazanda Kur’an-ı Kerim’in karşılıklı okunup dinlenmesine ne denir?",
+   "options": [
+    "Mukabele",
+    "Teravih",
+    "Fitre",
+    "İmsak"
+   ],
+   "explanation": "Genellikle her gün bir cüz okunur ve ay sonunda hatim tamamlanır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.1",
+   "prompt": "Kur’an-ı Kerim’in indirilmeye başlandığı, bin aydan hayırlı olduğu bildirilen gece hangisidir?",
+   "options": [
+    "Kadir Gecesi",
+    "Miraç Gecesi",
+    "Berat Gecesi",
+    "Regaip Gecesi"
+   ],
+   "explanation": "Bu bilgi Kadir suresinde geçer."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.1",
+   "type": "tf",
+   "prompt": "Teravih namazı yılın her gecesi kılınır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Teravih, ramazan ayına özgü bir namazdır ve yatsı namazından sonra kılınır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.2",
+   "prompt": "Oruç tutmaya başlama vakti hangisidir?",
+   "options": [
+    "İmsak",
+    "İftar",
+    "Öğle",
+    "Yatsı"
+   ],
+   "explanation": "Oruç imsakta başlar, güneşin batışıyla (iftarda) biter."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.2",
+   "prompt": "Hastalığı yüzünden ramazanda tutamadığı orucu, iyileşince tutan kişi ne yapmış olur?",
+   "options": [
+    "Orucunu kaza etmiştir",
+    "Fitre vermiştir",
+    "Mukabele okumuştur",
+    "Teravih kılmıştır"
+   ],
+   "explanation": "Kaza, vaktinde yapılamayan ibadeti daha sonra yerine getirmektir."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.2",
+   "prompt": "Ramazan ayında, bayramdan önce ihtiyaç sahiplerine verilen sadakaya ne denir?",
+   "options": [
+    "Fitre",
+    "Zekât",
+    "Vergi",
+    "Kurban"
+   ],
+   "explanation": "Fitre, fıtır sadakası demektir. Zekât ise belli bir zenginliğe ulaşanların yılda bir verdiği paydır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.2",
+   "type": "tf",
+   "prompt": "Akşam orucun açıldığı yemeğe sahur denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Akşam orucun açıldığı yemek iftardır. Sahur ise oruca başlamadan önce, imsak vaktine kadar yenir."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.3",
+   "prompt": "Oruç tutan bir kişinin “Aç insanları daha iyi anlıyorum.” demesi neyi gösterir?",
+   "options": [
+    "Empati kazandığını",
+    "Sabırsızlandığını",
+    "Rekabet ettiğini",
+    "Orucu bıraktığını"
+   ],
+   "explanation": "Oruç, ihtiyaç sahiplerinin durumunu anlamaya ve yardımlaşmaya yardımcı olur."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.3",
+   "prompt": "Oruçlu olduğu hâlde öfkelenince kendini tutan kişi hangi davranışı geliştirmiştir?",
+   "options": [
+    "Öz denetim",
+    "İsraf",
+    "Kibir",
+    "Cimrilik"
+   ],
+   "explanation": "Oruç, insanın isteklerini ve öfkesini yönetmesini öğretir."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.3",
+   "prompt": "İftar sofralarında akraba ve komşularla buluşmak toplumda neyi güçlendirir?",
+   "options": [
+    "Birlik ve paylaşmayı",
+    "Rekabeti",
+    "Yalnızlığı",
+    "Tembelliği"
+   ],
+   "explanation": "Oruç kişisel bir ibadettir ama toplumsal dayanışmayı da artırır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.3",
+   "type": "tf",
+   "prompt": "Oruçlu kişinin yalan ve kırıcı sözlerden de uzak durması beklenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Oruç yalnız aç kalmak değildir, dili ve davranışları da korumaktır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.4",
+   "prompt": "“Allah’ım! Senin rızan için oruç tuttum, sana inandım, … senin verdiğin rızıkla orucumu açtım.” Bu dua hangisidir?",
+   "options": [
+    "İftar duası",
+    "Kunut duası",
+    "Ezan duası",
+    "Sübhaneke duası"
+   ],
+   "explanation": "Dua, orucun açıldığı vakitte okunur."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.4",
+   "prompt": "İftar duasında verilen rızık için dile getirilen duygu hangisidir?",
+   "options": [
+    "Şükür",
+    "Öfke",
+    "Kıskançlık",
+    "Korku"
+   ],
+   "explanation": "Dua eden kişi, nimetlerin Allah’tan geldiğini hatırlar ve teşekkür eder."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.4",
+   "prompt": "İftar duasında orucun kimin rızası için tutulduğu söylenir?",
+   "options": [
+    "Allah’ın",
+    "Ailenin",
+    "Arkadaşların",
+    "Öğretmenin"
+   ],
+   "explanation": "İbadetler gösteriş için değil, Allah’ın rızası için yapılır."
+  },
+  {
+   "theme": "Ramazan ve Oruç",
+   "outcome": "DKAB.6.2.4",
+   "type": "tf",
+   "prompt": "İftar duası oruç açılırken okunur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Oruca niyet edilen vakit ise sahurdur."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.1",
+   "prompt": "Kırdığı camı “Ben kırdım.” diyerek söyleyen öğrenci hangi davranışı göstermiştir?",
+   "options": [
+    "Doğru sözlülük",
+    "Tutumluluk",
+    "Çalışkanlık",
+    "Misafirperverlik"
+   ],
+   "explanation": "Hatasını saklamamak dürüstlüktür ve güven kazandırır."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.1",
+   "prompt": "Hz. Muhammed’e güvenilirliği nedeniyle hangi lakap verilmiştir?",
+   "options": [
+    "el-Emin",
+    "el-Faruk",
+    "es-Sıddık",
+    "Seyfullah"
+   ],
+   "explanation": "“el-Emin” güvenilir kişi demektir. es-Sıddık Hz. Ebubekir’in, el-Faruk Hz. Ömer’in lakabıdır."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.1",
+   "prompt": "Yalan söylemenin toplumdaki en önemli zararı hangisidir?",
+   "options": [
+    "İnsanların birbirine güveni azalır",
+    "Herkes daha çok konuşur",
+    "Ticaret artar",
+    "Dostluklar güçlenir"
+   ],
+   "explanation": "Güven olmayan yerde arkadaşlık, aile ve ticaret zarar görür."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.1",
+   "type": "tf",
+   "prompt": "Şaka yaparken yalan söyleyip birini korkutmak doğru sözlülüğe uygundur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Şakada bile yalan söylememek ve insanları üzmemek gerekir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.2",
+   "prompt": "Merhamet ne demektir?",
+   "options": [
+    "Acıyı paylaşma, şefkat gösterme ve yardım isteği",
+    "Her şeyi unutma",
+    "Kurallara karşı gelme",
+    "Çok konuşma"
+   ],
+   "explanation": "Merhametli insan başkasının üzüntüsünü görür ve elinden geleni yapar."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.2",
+   "prompt": "Aşağıdakilerden hangisi hayvanlara karşı merhamet örneğidir?",
+   "options": [
+    "Kışın kuşlara yem bırakmak",
+    "Yuvaları bozmak",
+    "Kediyi kovalamak",
+    "Yaralı köpeği görmezden gelmek"
+   ],
+   "explanation": "Merhamet yalnız insanlara değil, bütün canlılara gösterilir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.2",
+   "prompt": "Allah’ın “çok merhamet eden” anlamındaki isimlerinden biri hangisidir?",
+   "options": [
+    "Rahîm",
+    "Basîr",
+    "Alîm",
+    "Kadîr"
+   ],
+   "explanation": "Basîr her şeyi gören, Alîm her şeyi bilen, Kadîr her şeye gücü yeten demektir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.2",
+   "type": "tf",
+   "prompt": "Merhamet göstermek insanı zayıf yapar, bu yüzden dinimizde önerilmez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Merhamet dinimizde övülen bir davranıştır ve iyiliğin temelidir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.3",
+   "prompt": "Hangisi görgü ve nezaket kurallarına uygundur?",
+   "options": [
+    "Odaya girmeden kapıyı çalmak",
+    "Söz kesmek",
+    "Ağzı doluyken konuşmak",
+    "Sırada öne geçmek"
+   ],
+   "explanation": "Kapıyı çalmak başkasının özel alanına saygıdır."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.3",
+   "prompt": "Yemeğe başlarken hangi söz söylenir?",
+   "options": [
+    "Bismillah",
+    "Elhamdülillah",
+    "Allahuekber",
+    "Maşallah"
+   ],
+   "explanation": "Yemeğe “Bismillah” ile başlanır, bitince “Elhamdülillah” denir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.3",
+   "prompt": "Toplu taşımada yaşlı birine yer vermek hangi değeri gösterir?",
+   "options": [
+    "Saygı",
+    "Kibir",
+    "Merak",
+    "Tutumluluk"
+   ],
+   "explanation": "Büyüklere saygı göstermek adap ve nezaketin gereğidir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.3",
+   "type": "tf",
+   "prompt": "İnternette mesaj yazarken de nezaket kurallarına uymak gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Karşımızda yine bir insan vardır. Kırıcı söz, yazılınca da kırıcıdır."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.4",
+   "prompt": "Vatanı, dini ve milleti için canını veren kişiye ne denir?",
+   "options": [
+    "Şehit",
+    "Hafız",
+    "İmam",
+    "Sahabe"
+   ],
+   "explanation": "Savaşa katılıp sağ dönen kişiye ise gazi denir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.4",
+   "prompt": "Aşağıdakilerden hangisi günlük hayatta vatan sevgisini gösterir?",
+   "options": [
+    "Çevreyi temiz tutmak ve işini iyi yapmak",
+    "Ortak malları kırmak",
+    "Kurallara uymamak",
+    "Su ve elektriği israf etmek"
+   ],
+   "explanation": "Vatan sevgisi yalnız sözle değil, davranışla gösterilir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.4",
+   "prompt": "“Gazi” sözcüğünün anlamı hangisidir?",
+   "options": [
+    "Savaşa katılıp sağ dönen kişi",
+    "Savaşta ölen kişi",
+    "Hacca giden kişi",
+    "Kur’an’ı ezberleyen kişi"
+   ],
+   "explanation": "Mustafa Kemal Paşa’ya da Sakarya Zaferi’nden sonra “Gazi” unvanı verilmiştir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.4",
+   "type": "tf",
+   "prompt": "Vatanını sevmek yalnız askerlerin görevidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Öğrenci çalışarak, esnaf dürüst davranarak, herkes kendi işini iyi yaparak vatanına hizmet eder."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.5",
+   "prompt": "Kunut duaları hangi namazda okunur?",
+   "options": [
+    "Vitir namazında",
+    "Sabah namazında",
+    "Cuma namazında",
+    "Bayram namazında"
+   ],
+   "explanation": "Hanefi mezhebine göre vitir namazının üçüncü rekâtında, rükûdan önce okunur."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.5",
+   "prompt": "Kunut dualarında Allah’tan hangisi istenir?",
+   "options": [
+    "Yardım ve bağışlanma",
+    "Yolculuk",
+    "Yağmur",
+    "Mal ve şöhret"
+   ],
+   "explanation": "“Allah’ım! Senden yardım isteriz, bizi bağışlamanı dileriz.” anlamındaki sözlerle başlar."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.5",
+   "prompt": "“Yalnız sana kulluk ederiz, namazı yalnız senin için kılarız.” Kunut duasındaki bu anlam neyi anlatır?",
+   "options": [
+    "Yalnız Allah’a ibadet edildiğini",
+    "Komşu haklarını",
+    "Oruç vaktini",
+    "Hac yolculuğunu"
+   ],
+   "explanation": "Duada Allah’a bağlılık ve kulluk dile getirilir."
+  },
+  {
+   "theme": "Ahlaki Davranışlar",
+   "outcome": "DKAB.6.3.5",
+   "type": "tf",
+   "prompt": "Kunut duaları iki duadan oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bunlar “Allahümme innâ nesteînüke” ve “Allahümme iyyâke na’büdü” diye başlayan dualardır."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.1",
+   "prompt": "Hz. Muhammed hangi şehirde doğmuştur?",
+   "options": [
+    "Mekke",
+    "Medine",
+    "Kudüs",
+    "Taif"
+   ],
+   "explanation": "571 yılında Mekke’de doğmuştur. Medine’ye 622’de hicret etmiştir."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.1",
+   "prompt": "İslamiyet’ten önceki Arabistan’da kabileler arasında hangisi yaygındı?",
+   "options": [
+    "Kan davaları",
+    "Seçimle yönetim",
+    "Herkesin okur yazar olması",
+    "Kölelerin olmaması"
+   ],
+   "explanation": "Kabileler arasında uzun süren savaşlar olurdu ve kölelik yaygındı."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.1",
+   "prompt": "Mekke’yi ticaret ve ziyaret merkezi yapan kutsal yapı hangisidir?",
+   "options": [
+    "Kâbe",
+    "Mescid-i Aksa",
+    "Ayasofya",
+    "Mescid-i Nebevi"
+   ],
+   "explanation": "Kâbe’yi ziyarete gelenler Mekke’de ticaretin de canlanmasını sağlardı."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.1",
+   "type": "tf",
+   "prompt": "İslamiyet’ten önce Mekke halkının hepsi tek Allah’a inanıyordu.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Halkın çoğu putlara tapıyordu. Tek Allah’a inanan az sayıda kişiye Hanif deniyordu."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.2",
+   "prompt": "Hz. Muhammed’in annesinin adı nedir?",
+   "options": [
+    "Âmine",
+    "Halime",
+    "Hatice",
+    "Fatıma"
+   ],
+   "explanation": "Babası Abdullah’tır. Halime sütannesi, Hatice eşi, Fatıma kızıdır."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.2",
+   "prompt": "Hz. Muhammed’i annesinin ölümünden sonra yanına alan dedesi kimdir?",
+   "options": [
+    "Abdülmuttalib",
+    "Ebu Talib",
+    "Abdullah",
+    "Hamza"
+   ],
+   "explanation": "Dedesi ölünce de amcası Ebu Talib onu korudu ve büyüttü."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.2",
+   "prompt": "Hz. Muhammed bebekken neden sütannesi Halime’ye verilmiştir?",
+   "options": [
+    "Çölün temiz havasında sağlıklı büyümesi için",
+    "Ticaret öğrenmesi için",
+    "Okula gitmesi için",
+    "Hacca gitmesi için"
+   ],
+   "explanation": "Mekke’de bebekleri çöldeki sütannelere vermek bir gelenekti."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.2",
+   "type": "tf",
+   "prompt": "Hz. Muhammed doğmadan önce babasını kaybetmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Babası Abdullah o doğmadan, annesi Âmine ise o altı yaşındayken vefat etmiştir."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.3",
+   "prompt": "Gençliğinde Hz. Muhammed’in katıldığı, haksızlığa uğrayanları koruyan topluluk hangisidir?",
+   "options": [
+    "Hilfü’l-fudûl",
+    "Ensar",
+    "Muhacir",
+    "Ashab-ı Suffe"
+   ],
+   "explanation": "“Erdemliler Birliği” diye bilinir. Hz. Muhammed peygamberliğinden sonra da bu birlikten övgüyle söz etmiştir."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.3",
+   "prompt": "Kâbe onarılırken Hacerülesved’i kimin yerine koyacağı tartışmasını Hz. Muhammed nasıl çözdü?",
+   "options": [
+    "Taşı bir örtüye koyup kabile temsilcilerine birlikte kaldırttı",
+    "Taşı sakladı",
+    "Kura çektirdi",
+    "En zengin kabileyi seçti"
+   ],
+   "explanation": "Böylece bütün kabileler bu onuru paylaştı ve kavga önlendi. Taşı yerine kendisi koydu."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.3",
+   "prompt": "Hz. Muhammed gençliğinde hangi işle uğraşmıştır?",
+   "options": [
+    "Ticaret",
+    "Demircilik",
+    "Balıkçılık",
+    "Marangozluk"
+   ],
+   "explanation": "Dürüst bir tüccardı. Hz. Hatice’nin ticaret kervanını da yönetmiştir."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.3",
+   "type": "tf",
+   "prompt": "Hz. Muhammed yirmi beş yaşındayken Hz. Hatice ile evlenmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hz. Hatice onun dürüstlüğünü ve güvenilirliğini ticaret sırasında tanımıştı."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.4",
+   "prompt": "Fil suresinde Kâbe’yi yıkmaya gelen ordunun komutanı olarak bilinen kişi kimdir?",
+   "options": [
+    "Ebrehe",
+    "Ebu Talib",
+    "Firavun",
+    "Nemrut"
+   ],
+   "explanation": "Yemen valisi Ebrehe, fillerin de bulunduğu bir orduyla gelmiştir."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.4",
+   "prompt": "Fil suresine göre orduyu durduran canlılar hangileridir?",
+   "options": [
+    "Kuşlar (ebabil)",
+    "Aslanlar",
+    "Develer",
+    "Arılar"
+   ],
+   "explanation": "Surede, sürü sürü kuşların orduya sert taşlar attığı anlatılır."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.4",
+   "prompt": "Fil suresinden çıkarılabilecek mesaj hangisidir?",
+   "options": [
+    "Zulüm ve kibir sonunda kaybeder",
+    "Güçlü olan her zaman haklıdır",
+    "Hayvanlar tehlikelidir",
+    "Yolculuk yapılmamalıdır"
+   ],
+   "explanation": "Kalabalık ve güçlü görünen ordu amacına ulaşamamıştır."
+  },
+  {
+   "theme": "Peygamberliğinden Önce Hz. Muhammed",
+   "outcome": "DKAB.6.4.4",
+   "type": "tf",
+   "prompt": "Fil Vakası, Hz. Muhammed’in vefatından sonra yaşanmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Olay, Hz. Muhammed’in doğduğu yıl yaşanmıştır. Bu yıla “Fil Yılı” denir."
+  },
+  {
+   "theme": "Kültürümüzdeki Dinî Motifler",
+   "outcome": "DKAB.6.5.1",
+   "prompt": "Ramazanda minareler arasına ışıklarla yazılan yazılara ne denir?",
+   "options": [
+    "Mahya",
+    "Hat",
+    "Ebru",
+    "Çini"
+   ],
+   "explanation": "Mahya geleneği özellikle büyük camilerde yaşatılır."
+  },
+  {
+   "theme": "Kültürümüzdeki Dinî Motifler",
+   "outcome": "DKAB.6.5.1",
+   "prompt": "Hz. Muhammed’in doğumunu ve hayatını anlatan “Mevlid” eserini kim yazmıştır?",
+   "options": [
+    "Süleyman Çelebi",
+    "Yunus Emre",
+    "Itri",
+    "Mimar Sinan"
+   ],
+   "explanation": "Eserin asıl adı Vesîletü’n-Necât’tır. Yunus Emre ise ilahileriyle tanınır."
+  },
+  {
+   "theme": "Kültürümüzdeki Dinî Motifler",
+   "outcome": "DKAB.6.5.1",
+   "prompt": "Dinî konulu sözlerle bestelenen eserlere ne denir?",
+   "options": [
+    "İlahi",
+    "Marş",
+    "Türkü",
+    "Ninni"
+   ],
+   "explanation": "Yunus Emre’nin birçok şiiri ilahi olarak söylenir."
+  },
+  {
+   "theme": "Kültürümüzdeki Dinî Motifler",
+   "outcome": "DKAB.6.5.1",
+   "type": "tf",
+   "prompt": "“Allah’a emanet ol” gibi sözlerin dinle bir ilgisi yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Günlük dilimizde “Maşallah, inşallah, Allah’a emanet ol” gibi dinî izler taşıyan pek çok söz vardır."
+  }
+ ]
+}

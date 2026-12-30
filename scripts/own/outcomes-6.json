@@ -1,0 +1,386 @@
+{
+ "MAT.6.1.1": [
+  "Sayılar ve Nicelikler",
+  "Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme"
+ ],
+ "MAT.6.1.2": [
+  "Sayılar ve Nicelikler",
+  "Bir doğal sayının 2, 3, 4, 5, 6, 9 ve ile tam bölünebilme kriterlerine ilişkin çıkarım yapabilme"
+ ],
+ "MAT.6.1.3": [
+  "Sayılar ve Nicelikler",
+  "Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme"
+ ],
+ "MAT.6.1.4": [
+  "Sayılar ve Nicelikler",
+  "Günlük hayat problemleri ya da matematiksel durumlar üzerinden ortak kat ve ortak böleni yorumlayabilme"
+ ],
+ "MAT.6.1.5": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam durumlarında ondalık gösterimlerin basamak değerlerini kesirlerden yararlanarak yorumlayabilme"
+ ],
+ "MAT.6.1.6": [
+  "Sayılar ve Nicelikler",
+  "Kesir ve bölme işlemi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme"
+ ],
+ "MAT.6.1.7": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam durumlarında karşılaşılan kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem gerektiren problemleri çözebilme"
+ ],
+ "MAT.6.1.8": [
+  "Sayılar ve Nicelikler",
+  "Karşılaştığı günlük hayat ya da matematiksel durumlarda standart uzunluk ölçme birimlerini değerlendirebilme"
+ ],
+ "MAT.6.2.1": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Gerçek yaşam durumlarında bilinen niceliklerden bilinmeyen niceliklere ilişkin muhakeme yapabilme"
+ ],
+ "MAT.6.2.2": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Sayı ve şekil örüntülerini yorumlayabilme"
+ ],
+ "MAT.6.2.3": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Cebirsel ifadeler içeren durumlardaki algoritmaları yorumlayabilme"
+ ],
+ "MAT.6.3.1": [
+  "Geometrik Şekiller",
+  "Düzlemde iki paralel doğru ve bir kesen ile oluşan açıları sınıflandırabilme"
+ ],
+ "MAT.6.3.2": [
+  "Geometrik Şekiller",
+  "Matematiksel araç ve teknolojiden yararlanarak iki paralel doğrunun iki kesenle oluşturduğu şekillerin özelliklerine dair çıkarım yapabilme"
+ ],
+ "MAT.6.3.3": [
+  "Geometrik Şekiller",
+  "Matematiksel araç ve teknolojiden yararlanarak birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik çıkarım yapabilme"
+ ],
+ "MAT.6.3.4": [
+  "Geometrik Şekiller",
+  "Üçgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin açıları ile ilgili problemleri çözebilme"
+ ],
+ "MAT.6.4.1": [
+  "Geometrik Nicelikler",
+  "Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili analojik akıl yürütebilme"
+ ],
+ "MAT.6.4.2": [
+  "Geometrik Nicelikler",
+  "Dikdörtgenin alan bağıntısına yönelik deneyimlerini paralelkenar ve üçgenin alan bağıntılarına yansıtabilme"
+ ],
+ "MAT.6.4.3": [
+  "Geometrik Nicelikler",
+  "Geometrik şekillerin alanları ile modellenen gerçek yaşam durumlarına yönelik problem çözebilme"
+ ],
+ "MAT.6.4.4": [
+  "Geometrik Nicelikler",
+  "Çemberin uzunluğu ile çap uzunluğu arasındaki ilişkiye yönelik çıkarım yapabilme"
+ ],
+ "MAT.6.4.5": [
+  "Geometrik Nicelikler",
+  "Çap veya yarıçap uzunluğu verilen bir çemberin uzunluğu ile ilgili problemleri çözebilme"
+ ],
+ "MAT.6.4.6": [
+  "Geometrik Nicelikler",
+  "Çemberde merkez açının ölçüsü ile gördüğü yayın uzunluğu arasındaki ilişkiye dair tümevarımsal akıl yürütebilme"
+ ],
+ "MAT.6.5.1": [
+  "İstatistiksel Araştırma Süreci",
+  "Kategorik veya nicel (kesikli) veri ile çalışabilme ve veriye dayalı karar verebilme"
+ ],
+ "MAT.6.5.2": [
+  "İstatistiksel Araştırma Süreci",
+  "Başkaları tarafından oluşturulan kategorik veya nicel (kesikli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+ ],
+ "MAT.6.6.1": [
+  "Veriden Olasılığa",
+  "Bir olayın olasılığını gözleme dayalı tahmin edebilme"
+ ],
+ "FB.6.1.1": [
+  "Güneş Sistemi ve Tutulmalar",
+  "Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme"
+ ],
+ "FB.6.1.2": [
+  "Güneş Sistemi ve Tutulmalar",
+  "Güneş sistemi ile ilgili bilimsel model oluşturabilme"
+ ],
+ "FB.6.1.3": [
+  "Güneş Sistemi ve Tutulmalar",
+  "Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.1.4": [
+  "Güneş Sistemi ve Tutulmalar",
+  "Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme"
+ ],
+ "FB.6.2.1": [
+  "Kuvvetin Etkisinde Hareket",
+  "Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme"
+ ],
+ "FB.6.2.2": [
+  "Kuvvetin Etkisinde Hareket",
+  "Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme"
+ ],
+ "FB.6.2.3": [
+  "Kuvvetin Etkisinde Hareket",
+  "Sürat ve hız kavramlarını karşılaştırabilme"
+ ],
+ "FB.6.3.1": [
+  "Canlılarda Sistemler",
+  "Eşeyli ve eşeysiz üremeyi karşılaştırabilme"
+ ],
+ "FB.6.3.2": [
+  "Canlılarda Sistemler",
+  "Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.3.3": [
+  "Canlılarda Sistemler",
+  "Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme"
+ ],
+ "FB.6.3.4": [
+  "Canlılarda Sistemler",
+  "Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.3.5": [
+  "Canlılarda Sistemler",
+  "İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme"
+ ],
+ "FB.6.3.6": [
+  "Canlılarda Sistemler",
+  "Sinir sisteminin görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.6.3.7": [
+  "Canlılarda Sistemler",
+  "İç salgı bezlerinin vücut için önemini yapılandırabilme"
+ ],
+ "FB.6.3.8": [
+  "Canlılarda Sistemler",
+  "Çocukluktan ergenliğe geçişte oluşan bedensel ve ruhsal değişimleri genelleyebilme"
+ ],
+ "FB.6.3.9": [
+  "Canlılarda Sistemler",
+  "Denetleyici ve düzenleyici sistemlerin sağlığı için yapılması gerekenlerle ilgili bilgi toplayabilme"
+ ],
+ "FB.6.4.1": [
+  "Işığın Yansıması ve Renkler",
+  "Işığın farklı yüzeylerdeki yansıma olaylarına ilişkin bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.4.2": [
+  "Işığın Yansıması ve Renkler",
+  "Işığın yansımasında gelen ışın, yansıyan ışın ve yüzeyin normali arasındaki ilişki ile ilgili kanıt kullanabilme"
+ ],
+ "FB.6.4.3": [
+  "Işığın Yansıması ve Renkler",
+  "Günlük hayattaki ayna çeşitlerine ilişkin bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.4.4": [
+  "Işığın Yansıması ve Renkler",
+  "Işığın madde ile etkileşimi sonucunda soğurulabileceğini bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.6.4.5": [
+  "Işığın Yansıması ve Renkler",
+  "Beyaz ışığın tüm ışık renklerinin bileşiminden oluştuğuna ilişkin bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.4.6": [
+  "Işığın Yansıması ve Renkler",
+  "Cisimlerin siyah, beyaz ve renkli görünmesini bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.6.4.7": [
+  "Işığın Yansıması ve Renkler",
+  "Güneş enerjisinin günlük hayat ve teknolojideki yenilikçi uygulamalarına ilişkin eleştirel düşünebilme"
+ ],
+ "FB.6.5.1": [
+  "Maddenin Ayırt Edici Özellikleri",
+  "Isı etkisiyle maddelerin genleşip büzüleceğine yönelik bilimsel gözleme dayalı tahmin edebilme"
+ ],
+ "FB.6.5.2": [
+  "Maddenin Ayırt Edici Özellikleri",
+  "Maddelerin erime, donma ve kaynama noktasını gösteren deney yapabilme"
+ ],
+ "FB.6.5.3": [
+  "Maddenin Ayırt Edici Özellikleri",
+  "Yoğunluğa ilişkin hesaplamalar yaparak bilimsel veriye dayalı tahmin edebilme"
+ ],
+ "FB.6.5.4": [
+  "Maddenin Ayırt Edici Özellikleri",
+  "Deneyler sonucunda çeşitli maddelerin yoğunluklarına ilişkin tümdengelimsel akıl yürütebilme"
+ ],
+ "FB.6.5.5": [
+  "Maddenin Ayırt Edici Özellikleri",
+  "Suyun katı ve sıvı hâllerine ait yoğunlukları karşılaştırarak bu durumun canlılar için önemi hakkında bilimsel çıkarımlar yapabilme"
+ ],
+ "FB.6.5.6": [
+  "Maddenin Ayırt Edici Özellikleri",
+  "Yoğunluk ile ilgili bilimsel model oluşturabilme"
+ ],
+ "FB.6.6.1": [
+  "Elektriğin İletimi ve Direnç",
+  "Maddelerin elektriği iletme durumlarını gösteren deney yapabilme"
+ ],
+ "FB.6.6.2": [
+  "Elektriğin İletimi ve Direnç",
+  "Elektrik devresindeki ampulün parlaklığının bağlı olduğu değişkenleri belirlemeye yönelik deney yapabilme"
+ ],
+ "FB.6.6.3": [
+  "Elektriğin İletimi ve Direnç",
+  "Ayarlanabilir direncin ampulün parlaklığına etkilerine yönelik bilimsel çıkarım yapabilme"
+ ],
+ "FB.6.7.1": [
+  "Sürdürülebilir Yaşam ve Etkileşim",
+  "Biyoçeşitliliğin doğal yaşam için önemini sorgulayabilme"
+ ],
+ "FB.6.7.2": [
+  "Sürdürülebilir Yaşam ve Etkileşim",
+  "Biyoçeşitliliği tehdit eden faktörleri araştırma verilerine dayalı tahmin edebilme"
+ ],
+ "FB.6.7.3": [
+  "Sürdürülebilir Yaşam ve Etkileşim",
+  "Isınma amaçlı yakıt kullanımının insan ve çevre üzerine etkilerini tartışabilme"
+ ],
+ "FB.6.7.4": [
+  "Sürdürülebilir Yaşam ve Etkileşim",
+  "Yakın çevresindeki veya ülkemizdeki bir çevre problemini çözebilme"
+ ],
+ "SB.6.1.1": [
+  "Birlikte Yaşamak",
+  "Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme"
+ ],
+ "SB.6.1.2": [
+  "Birlikte Yaşamak",
+  "Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme"
+ ],
+ "SB.6.1.3": [
+  "Birlikte Yaşamak",
+  "Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme"
+ ],
+ "SB.6.2.1": [
+  "Evimiz Dünya",
+  "Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme"
+ ],
+ "SB.6.2.2": [
+  "Evimiz Dünya",
+  "Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme"
+ ],
+ "SB.6.2.3": [
+  "Evimiz Dünya",
+  "Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme"
+ ],
+ "SB.6.3.1": [
+  "Ortak Mirasımız",
+  "Türkistan’da kurulan ilk Türk devletlerinin medeniyetimize katkılarını sorgulayabilme"
+ ],
+ "SB.6.3.2": [
+  "Ortak Mirasımız",
+  "VII-XIII. yüzyıllar arasında İslam medeniyetinin eğitim, bilim, hukuk, kültür, sanat ve mimari alanlarında insanlığın ortak mirasına katkılarına dair akıl yürütebilme"
+ ],
+ "SB.6.3.3": [
+  "Ortak Mirasımız",
+  "İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme"
+ ],
+ "SB.6.3.4": [
+  "Ortak Mirasımız",
+  "XI-XIII. yüzyıllar arasında meydana gelen siyasi faaliyetler ve askerî mücadelelerin Anadolu’nun Türkleşmesi ve İslamlaşmasına etkisini özetleyebilme"
+ ],
+ "SB.6.4.1": [
+  "Yaşayan Demokrasimiz",
+  "Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme"
+ ],
+ "SB.6.4.2": [
+  "Yaşayan Demokrasimiz",
+  "Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme"
+ ],
+ "SB.6.4.3": [
+  "Yaşayan Demokrasimiz",
+  "Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme"
+ ],
+ "SB.6.5.1": [
+  "Hayatımızdaki Ekonomi",
+  "Ülkemizin kaynakları ile ekonomik faaliyetler arasındaki ilişkiyi çözümleyebilme"
+ ],
+ "SB.6.5.2": [
+  "Hayatımızdaki Ekonomi",
+  "Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında kanıta dayalı öngörüde bulunabilme"
+ ],
+ "SB.6.5.3": [
+  "Hayatımızdaki Ekonomi",
+  "Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme"
+ ],
+ "SB.6.6.1": [
+  "Teknoloji ve Sosyal Bilimler",
+  "Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme"
+ ],
+ "SB.6.6.2": [
+  "Teknoloji ve Sosyal Bilimler",
+  "Bir ürün veya fikrin patent ve telif haklarıyla ilgili bilgi toplayabilme"
+ ],
+ "DKAB.6.1.1": [
+  "Peygamber ve İlahi Kitap İnancı",
+  "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme"
+ ],
+ "DKAB.6.1.2": [
+  "Peygamber ve İlahi Kitap İnancı",
+  "Vahyin gönderiliş amacını idrak edebilme"
+ ],
+ "DKAB.6.1.3": [
+  "Peygamber ve İlahi Kitap İnancı",
+  "İlahi kitaplarla ilgili bilgileri çözümleyebilme"
+ ],
+ "DKAB.6.1.4": [
+  "Peygamber ve İlahi Kitap İnancı",
+  "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+ ],
+ "DKAB.6.2.1": [
+  "Ramazan ve Oruç",
+  "Ramazan ayının oruç ve Kur’an ayı olduğunu çözümleyebilme"
+ ],
+ "DKAB.6.2.2": [
+  "Ramazan ve Oruç",
+  "Oruç ibadeti hakkında bilgi toplayabilme"
+ ],
+ "DKAB.6.2.3": [
+  "Ramazan ve Oruç",
+  "Orucun insana kazandırdıkları konusunda analitik düşünebilme"
+ ],
+ "DKAB.6.2.4": [
+  "Ramazan ve Oruç",
+  "İftar duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+ ],
+ "DKAB.6.3.1": [
+  "Ahlaki Davranışlar",
+  "Doğru sözlü olmayı kendi hayatına yansıtabilme"
+ ],
+ "DKAB.6.3.2": [
+  "Ahlaki Davranışlar",
+  "Merhamet kavramını ayırt edebilme"
+ ],
+ "DKAB.6.3.3": [
+  "Ahlaki Davranışlar",
+  "Adap ve nezaket kurallarını özetleyebilme"
+ ],
+ "DKAB.6.3.4": [
+  "Ahlaki Davranışlar",
+  "Vatanını sevmenin önemi hakkında çıkarım yapabilme"
+ ],
+ "DKAB.6.3.5": [
+  "Ahlaki Davranışlar",
+  "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
+ ],
+ "DKAB.6.4.1": [
+  "Peygamberliğinden Önce Hz. Muhammed",
+  "Hz. Muhammed’in (sav) doğduğu çevreyi tarihsel bağlamda değerlendirebilme"
+ ],
+ "DKAB.6.4.2": [
+  "Peygamberliğinden Önce Hz. Muhammed",
+  "Hz. Muhammed’in (sav) çocukluk yılları hakkında verilen bilgileri yorumlayabilme"
+ ],
+ "DKAB.6.4.3": [
+  "Peygamberliğinden Önce Hz. Muhammed",
+  "Hz. Muhammed’in (sav) gençlik yılları hakkında verilen bilgileri yapılandırabilme"
+ ],
+ "DKAB.6.4.4": [
+  "Peygamberliğinden Önce Hz. Muhammed",
+  "Fil suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+ ],
+ "DKAB.6.5.1": [
+  "Kültürümüzdeki Dinî Motifler",
+  "Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme"
+ ]
+}
