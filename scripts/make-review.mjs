@@ -10,7 +10,7 @@ if (!out) throw new Error('output folder?');
 const since = process.argv[3];
 mkdirSync(out, { recursive: true });
 const root = new URL('../', import.meta.url);
-const SHORT = { matematik: 'MAT', fizik: 'FİZ', fen: 'FEN', sosyal: 'SOS', turkce: 'TÜR', kimya: 'KİM', biyoloji: 'BİY', tarih: 'TAR', cografya: 'COĞ', felsefe: 'FEL', din: 'DİN', edebiyat: 'EDB', ingilizce: 'İNG' };
+const SHORT = { matematik: 'MAT', fizik: 'FİZ', fen: 'FEN', sosyal: 'SOS', turkce: 'TÜR', kimya: 'KİM', biyoloji: 'BİY', tarih: 'TAR', inkilap: 'İNK', cografya: 'COĞ', felsefe: 'FEL', din: 'DİN', edebiyat: 'EDB', ingilizce: 'İNG' };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const browser = await chromium.launch();
 const page = await browser.newPage();
