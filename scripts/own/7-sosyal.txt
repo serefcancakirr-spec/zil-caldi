@@ -3,7 +3,7 @@
 = Empati | Ön yargı | Eleştiri | Rekabet
 > Empati, iletişimde karşıdakinin kendini anlaşılmış hissetmesini sağlar.
 ? Hangisi etkin (iyi) bir dinleyicinin davranışıdır?
-= Göz teması kurup sözü kesmeden dinlemek | Dinlerken telefona bakmak | Sözü yarıda kesmek | Hemen öğüt vermek
+= Göz teması kurup sözü kesmeden dinlemek | Dinlerken bir yandan telefona bakmak | Karşıdakinin sözünü yarıda kesip konuyu değiştirmek | Konuşma bitmeden hemen öğüt vermek
 > Etkin dinleyen kişi karşıdakine değer verdiğini gösterir ve anlamadığını sorar.
 ? Jest, mimik ve duruş hangi iletişim türünün ögeleridir?
 = Sözsüz iletişim | Yazılı iletişim | Sözlü iletişim | Kitle iletişimi
@@ -18,19 +18,19 @@ F “Beni hiç dinlemiyorsun!” demek, ben diline örnektir.
 = Fırsat eşitliği | Rekabet | Tüketim | Ayrıcalık
 > Bunun için bazı kişilere ek destek gerekebilir: rampa, sesli kitap, işaret dili gibi.
 ? İşitme engelli bir arkadaşın konferansa eşit katılması için en uygun çözüm hangisidir?
-= İşaret dili çevirmeni ve alt yazı | Salona rampa yapılması | Kabartma (Braille) yazılı kitap | Mikrofon sesinin açılması
+= İşaret dili çevirmeni ve alt yazı | Salonun girişine rampa yapılması | Kabartma (Braille) yazılı kitapçık | Mikrofon sesinin daha çok açılması
 > Her ihtiyaç farklıdır. Rampa tekerlekli sandalye, Braille yazı ise görme engelliler içindir.
 F Okula rampa yapmak, yürüyebilen öğrencilere haksızlıktır.
 > Rampa herkesin okula girebilmesini sağlar. Bebek arabası olan ya da ayağı incinen biri de kullanır.
 # SB.7.1.3
 ? Tekâlif-i Millîye Emirleri’nde halkın elindeki malzemeyi orduyla paylaşması hangi değerin göstergesidir?
-= Dayanışma ve vatanseverlik | Rekabet | Tüketim alışkanlığı | Tarafsızlık
+= Dayanışma ve vatanseverlik | Rekabet ve kazanma isteği | Tüketim alışkanlığı | Tarafsızlık ve ilgisizlik
 > Sakarya Savaşı öncesinde halk yiyecek, giyecek ve araçlarıyla orduya destek oldu.
 ? 6 Şubat 2023 depremlerinden sonra halkın yardım toplaması ve bölgeye koşması neyi gösterir?
-= Millî birlik ve yardımlaşmayı | Küresel rekabeti | Tüketim artışını | Göçün azaldığını
+= Millî birlik ve yardımlaşmayı | Küresel rekabetin arttığını | Tüketim alışkanlığının arttığını | Göçün tamamen bittiğini
 > Türk toplumu zor günlerde bir araya gelerek yaraları birlikte sarar.
 ? 15 Temmuz 2016’da halk hangi amaçla meydanlara çıkmıştır?
-= Darbe girişimine karşı demokrasiyi savunmak | Seçim sonucunu kutlamak | Bayram törenine katılmak | Vergileri protesto etmek
+= Darbe girişimine karşı demokrasiyi savunmak | Yeni açıklanan seçim sonuçlarını kutlamak | Millî bayram törenlerine toplu hâlde katılmak | Artan vergileri protesto etmek
 > 15 Temmuz, Demokrasi ve Millî Birlik Günü olarak anılır.
 T Millî Mücadele’de kadınlar cepheye cephane taşıyarak da görev almıştır.
 > Şerife Bacı ve Kara Fatma gibi isimler bu fedakârlığın simgelerindendir.
@@ -42,7 +42,7 @@ T Millî Mücadele’de kadınlar cepheye cephane taşıyarak da görev almışt
 = Yerel kültürlerin zayıflaması | Bilgiye hızlı ulaşılması | Ülkeler arası ticaretin artması | Yurt dışında eğitim imkânı
 > Dünyanın her yerinde aynı ürün ve alışkanlıklar yayılınca yerel olanlar unutulabilir.
 ? Bir öğrencinin Japonya’daki arkadaşıyla çevrim içi proje yapması hangi gelişmenin sonucudur?
-= İletişim teknolojilerinin gelişmesi | Nüfusun azalması | Sınırların kapanması | Tarımın yaygınlaşması
+= İletişim teknolojilerinin gelişmesi | Dünya nüfusunun giderek azalması | Ülkelerin sınırlarını kapatması | Tarım alanlarının yaygınlaşması
 > İnternet, uzaklıkları önemsiz hâle getirerek insanları birbirine bağlar.
 F Küreselleşme yalnızca ekonomiyi etkiler.
 > Kültür, eğitim, moda, müzik, bilim ve günlük yaşam da küreselleşmeden etkilenir.
@@ -114,7 +114,7 @@ T Türkiye Cumhuriyeti’nin yönetim biçiminin cumhuriyet olduğu maddesi değ
 = Cumhurbaşkanına | Bağımsız mahkemelere | Valilere | Muhtarlara
 > Yürütme, kanunların uygulanmasıdır. Yasama Meclise, yargı ise mahkemelere aittir.
 ? Yasama, yürütme ve yargının farklı organlarda olmasına ne denir?
-= Kuvvetler ayrılığı | Kuvvetler birliği | Genel oy | Çoğulculuk
+= Kuvvetler ayrılığı | Kuvvetler birliği | Genel ve eşit oy | Çoğunluğun yönetimi
 > Böylece güç tek elde toplanmaz ve organlar birbirini dengeler.
 F Bir ildeki vali, o ilde yaşayanların oyuyla seçilir.
 > Valiler atanır. Belediye başkanı ve muhtar ise seçimle göreve gelir.
@@ -132,10 +132,10 @@ T Millî egemenlik, yönetme gücünün millete ait olmasıdır.
 > “Egemenlik kayıtsız şartsız milletindir.” sözü bu ilkeyi anlatır.
 # SB.7.4.4
 ? Seçimlere katılımın çok düşük olması demokrasi için neden sorundur?
-= Halkın iradesi tam yansımaz | Oy sayımı daha uzun sürer | Kanunlar geçersiz olur | Parti sayısı artar
+= Halkın iradesi tam yansımaz | Oyların sayımı daha uzun sürer | Eski kanunlar geçersiz olur | Parti sayısı kendiliğinden artar
 > Katılım arttıkça seçilenler halkın görüşünü daha iyi temsil eder.
 ? Sosyal medyada doğruluğu araştırılmadan yayılan seçim haberleri hangi soruna yol açar?
-= Seçmenin yanlış bilgiyle karar vermesine | Seçmen yaşının değişmesine | Oy pusulasının büyümesine | Kuvvetler ayrılığına
+= Seçmenin yanlış bilgiyle karar vermesine | Seçmen olma yaşının kendiliğinden düşmesine | Oy pusulalarının gittikçe büyümesine | Kuvvetler ayrılığının güçlenmesine
 > Bilgiyi paylaşmadan önce resmî ya da güvenilir kaynaklardan kontrol etmek gerekir.
 ? Farklı düşünen birinin konuşmasına izin verilmemesi demokrasinin hangi ilkesine aykırıdır?
 = Düşünceyi ifade özgürlüğüne | Genel oy ilkesine | Kuvvetler ayrılığına | Gizli oy ilkesine
@@ -159,22 +159,22 @@ T Aşar vergisinin 1925’te kaldırılması çiftçinin yükünü hafifletmişt
 = Üretim | Dağıtım | Tüketim | Tasarruf
 > Ekmeğin markete taşınması dağıtım, satın alınıp yenmesi tüketimdir.
 ? Ürünün fabrikadan markete ulaştırılmasını kolaylaştıran en önemli etken hangisidir?
-= Gelişmiş ulaşım ağı | Yüksek dağlar | Az nüfus | Eski makineler
+= Gelişmiş ulaşım ağı | Yüksek ve sarp dağlar | Nüfusun az olması | Eski tip makineler
 > Yol, liman ve demir yolu dağıtımı hızlandırır ve maliyeti azaltır.
 ? Bir ülkede yapılan yatırımların artması genellikle hangi sonucu doğurur?
-= Üretim ve istihdam artar | İşsizlik mutlaka artar | Tüketim tamamen durur | Nüfus azalır
+= Üretim ve istihdam artar | İşsizlik mutlaka çok artar | Tüketim tamamen durur | Ülkenin nüfusu azalır
 > Yeni fabrika ve iş yerleri insanlara iş, ülkeye gelir sağlar.
 F Bir ülkenin yer altı kaynakları çoksa ülke mutlaka gelişmiştir.
 > Kaynağı işleyecek bilgi, teknoloji ve yatırım da gerekir. Kaynağı az olan gelişmiş ülkeler vardır.
 # SB.7.6.1
 ? Yapay zekâ ve robotların yaygınlaşmasıyla gelecekte ne olması beklenir?
-= Bazı mesleklerin değişmesi, yenilerinin doğması | Bütün mesleklerin yok olması | Eğitimin gereksiz hâle gelmesi | İnternetin kullanılmaması
+= Bazı mesleklerin değişmesi, yenilerinin doğması | Bugünkü mesleklerin hepsinin birden yok olması | Eğitimin bütün işler için gereksiz hâle gelmesi | İnsanların interneti kullanmayı bırakması
 > Tekrara dayalı işleri makineler yapabilir. Bu yüzden yeni beceriler öğrenmek önemlidir.
 ? Bir araştırmacının başkasının buluşunu kendi buluşu gibi göstermesi neye aykırıdır?
 = Bilimsel etiğe | Bilimsel meraka | Teknolojik gelişmeye | Serbest ticarete
 > Bilim insanı yararlandığı kaynakları açıkça belirtmelidir.
 ? Uzaktan sağlık hizmeti (çevrim içi muayene) en çok hangi soruna çözüm olur?
-= Uzaktaki hastaların doktora ulaşma güçlüğüne | Trafik levhalarının azlığına | Kitap basımının pahalılığına | Deniz kirliliğine
+= Uzaktaki hastaların doktora ulaşma güçlüğüne | Yollardaki trafik levhalarının azlığına | Kitap basımının ve dağıtımının pahalı olmasına | Denizlerin gittikçe kirlenmesine
 > Köyde yaşayan bir hasta bile uzman doktora görüntülü danışabilir.
 T Teknolojik bir gelişmenin hem yararlı hem zararlı sonuçları olabilir.
 > Örneğin akıllı telefon bilgiye ulaştırır ama aşırı kullanımı uykuyu ve dersleri etkiler.
@@ -195,7 +195,7 @@ F Coğrafya yalnızca geçmişteki olayları inceler.
 = Problemi belirlemek | Sonucu paylaşmak | Verileri yorumlamak | Grafik çizmek
 > Neyi araştırdığımızı bilmeden doğru veriyi toplayamayız.
 ? “Okul bahçesinde neden çok çöp var?” sorusunu araştıran öğrenciler önce ne yapmalıdır?
-= Gözlem ve anketle veri toplamak | Birini hemen suçlamak | Çöpleri saklamak | Sonucu tahmin edip yayımlamak
+= Gözlem ve anketle veri toplamak | Şüphelendikleri birini hemen suçlamak | Çöpleri görünmeyen bir yere saklamak | Sonucu tahmin edip yayımlamak
 > Çözüm, toplanan kanıtlara dayanmalıdır. Örneğin çöp kutusunun azlığı neden olabilir.
 ? Araştırma başında yapılan ve doğruluğu sınanacak tahmine ne denir?
 = Hipotez | Kaynakça | Sonuç | Anket

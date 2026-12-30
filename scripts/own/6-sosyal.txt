@@ -1,6 +1,6 @@
 # SB.6.1.1
 ? Elif evde abla, okulda öğrenci, takımda kaptandır. Bu örnek neyi gösterir?
-= Bir kişinin birden çok rolü olabilir | Roller hiç değişmez | Herkesin tek rolü vardır | Roller yalnız okulda olur
+= Bir kişinin birden çok rolü olabilir | Bir kişinin hayat boyu tek rolü olur | Roller doğduktan sonra hiç değişmez | Roller yalnız okulda öğrenilir
 > Bulunduğumuz her grupta farklı bir rolümüz vardır.
 ? Aşağıdaki rollerden hangisi doğuştan gelir?
 = Kız kardeş olmak | Sınıf başkanı olmak | Doktor olmak | Takım kaptanı olmak
@@ -15,19 +15,19 @@ F Bir kişinin üye olduğu gruplar hayatı boyunca aynı kalır.
 = Ortak dil | Aynı boyda olmak | Aynı yaşta olmak | Aynı marka giymek
 > Dil, tarih, din, sanat, gelenek ve görenekler toplumun ortak bağlarıdır.
 ? Bayramlarda büyükleri ziyaret etmek en çok neyi güçlendirir?
-= Birlik ve dayanışmayı | Rekabeti | Ticareti | Ulaşımı
+= Birlik ve dayanışmayı | Rekabet ve yarışmayı | Ticaret ve üretimi | Ulaşım ve iletişimi
 > Bayramlar insanları bir araya getirir, sevgi ve saygıyı canlı tutar.
 ? Depremden sonra ülkenin her yerinden yardım gönderilmesi hangi değeri gösterir?
-= Yardımlaşma | Tasarruf | Merak | Rekabet
+= Yardımlaşma | Tutumluluk | Meraklı olma | Rekabet duygusu
 > Zor zamanlarda birbirine destek olmak toplumsal birliği güçlendirir.
 T İstiklal Marşı’nı birlikte okumak millî birlik duygusunu güçlendirir.
 > Bayrak ve marş, milletimizin ortak ve bağımsızlık sembolleridir.
 # SB.6.1.3
 ? Okulda çok su israf ediliyor. Öğrencilerin önerebileceği en uygun çözüm hangisidir?
-= Bozuk muslukları bildirip bilgilendirici afiş hazırlamak | Suyu tamamen kapatmak | Sorunu görmezden gelmek | Yalnız bir sınıfı suçlamak
+= Bozuk muslukları bildirip afiş hazırlamak | Okulun suyunu bütün gün tamamen kapatmak | Suçu yalnız bir sınıfın üzerine atmak | Sorunu görmezden gelmek
 > İyi bir çözüm nedeni hedefler, uygulanabilir ve kimseye zarar vermez.
 ? Müzakere sırasında hangisi doğru bir davranıştır?
-= Karşı görüşü sonuna kadar dinlemek | Söz kesmek | Sesini yükseltmek | Yalnız kendi fikrini konuşmak
+= Karşı görüşü sonuna kadar dinlemek | Karşıdakinin sözünü sık sık kesmek | Yalnız kendi fikrini tekrar etmek | Sesini gittikçe yükseltmek
 > Müzakere, farklı görüşleri dinleyip ortak bir çözüm aramaktır.
 ? Mahalledeki park sorununu çözmek için hangi kuruma başvurulmalıdır?
 = Belediyeye | Postaneye | Müzeye | Bankaya
@@ -51,10 +51,10 @@ T “Türkiye, Asya ile Avrupa arasında köprü gibidir.” sözü göreceli ko
 = Köprü | Dağ | Göl | Akarsu
 > Beşerî unsurları insanlar yapar. Dağ, göl ve akarsu doğaldır.
 ? Türkiye’de nüfus neden en çok düz ve ılıman kıyılarda toplanır?
-= Tarım, ulaşım ve iş olanakları iyi olduğu için | Dağlar çok yüksek olduğu için | Hiç yağmur yağmadığı için | Kışlar çok sert geçtiği için
+= Tarım, ulaşım ve iş olanakları iyi olduğu için | Kıyılarda dağlar çok yüksek ve sarp olduğu için | Kıyılara yıl boyunca hiç yağmur yağmadığı için | Kışlar iç bölgelerden daha sert geçtiği için
 > Yer şekilleri ve iklim, insanların nerede yaşayacağını etkiler.
 ? Karadeniz kıyısında evlerin dağınık olmasının önemli bir nedeni nedir?
-= Arazinin engebeli ve suyun bol olması | Hiç yağmur yağmaması | Toprağın çöl olması | Nüfusun çok az olması
+= Arazinin engebeli ve suyun bol olması | Yıl boyunca hiç yağmur yağmaması | Arazinin düz ve suyun çok az olması | Kıyıda hiç tarım yapılamaması
 > Su her yerde bulunur, tarlalar parçalıdır. Bu yüzden evler birbirinden uzaktır.
 F İnsanlar doğal çevreden etkilenir ama onu hiç değiştirmez.
 > İnsanlar baraj, tünel, yol ve tarla yaparak doğal çevreyi değiştirir.
@@ -63,7 +63,7 @@ F İnsanlar doğal çevreden etkilenir ama onu hiç değiştirmez.
 = TÜRKSOY | UNICEF | Kızılay | FIFA
 > TÜRKSOY, Uluslararası Türk Kültürü Teşkilatıdır ve merkezi Ankara’dadır.
 ? Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan hangi teşkilatın üyesidir?
-= Türk Devletleri Teşkilatı | Avrupa Birliği | Afrika Birliği | Arap Birliği
+= Türk Devletleri Teşkilatı | Avrupa Birliği | Afrika Birliği | Güneydoğu Asya Uluslar Birliği
 > Teşkilat ülkeler arasında ekonomi, eğitim, kültür ve ulaşımda iş birliği yapar.
 ? Türk dünyasında baharın gelişi hangi günle kutlanır?
 = Nevruz | Hıdırellez | Kabotaj Bayramı | Zafer Bayramı
@@ -123,22 +123,22 @@ F Kösedağ Savaşı’nı Türkiye Selçukluları kazanmıştır.
 = Kamuoyu | Anayasa | Meclis | Bütçe
 > Kamuoyu, yönetimin karar almasını etkileyen unsurlardan biridir.
 ? TEMA ve LÖSEV gibi gönüllülükle çalışan kuruluşlara ne ad verilir?
-= Sivil toplum kuruluşu | Siyasi parti | Bakanlık | Belediye
+= Sivil toplum kuruluşu | Kamu iktisadi kuruluşu | Siyasi parti | Yerel yönetim birimi
 > Bu kuruluşlar kâr amacı gütmez, toplum yararına çalışır ve kararları etkileyebilir.
 ? Ülkeyi yönetmek için seçimlere katılan kuruluşlar hangileridir?
-= Siyasi partiler | Spor kulüpleri | Vakıflar | Gazeteler
+= Siyasi partiler | Spor kulüpleri | Yardım vakıfları | Gazete ve dergiler
 > Siyasi partiler programlarını halka anlatır ve oy ister.
 T Medya, bir sorunu haber yaparak yöneticilerin karar almasını etkileyebilir.
 > Haber sorunu duyurur, kamuoyu oluşur ve çözüm hızlanabilir.
 # SB.6.4.2
 ? İznimiz olmadan evimize kimsenin girememesi hangi hakkın sonucudur?
-= Konut dokunulmazlığı | Eğitim hakkı | Seçme hakkı | Sağlık hakkı
+= Konut dokunulmazlığı | Seçme ve seçilme hakkı | Eğitim ve öğrenim hakkı | Sağlık hakkı
 > Konut dokunulmazlığı Anayasa ile korunur.
 ? Aşağıdakilerden hangisi vatandaşlık sorumluluğudur?
 = Vergi vermek | Tatile çıkmak | Sinemaya gitmek | Yeni telefon almak
 > Devlet okul, yol ve hastane gibi hizmetleri vergilerle yapar.
 ? Bir kişinin özgürlüğünün sınırı neyle çizilir?
-= Başkalarının haklarıyla | Yaşıyla | Parasıyla | Mesleğiyle
+= Başkalarının haklarıyla | Yaşadığı şehrin büyüklüğüyle | Kazandığı parayla | Yaptığı meslekle
 > Hakkımızı kullanırken başkasının hakkına zarar veremeyiz.
 F Trafik kurallarına uymak yalnız sürücülerin sorumluluğudur.
 > Yayalar da kurallara uymalıdır. Herkes sorumluluğunu yerine getirirse düzen sağlanır.
@@ -147,31 +147,31 @@ F Trafik kurallarına uymak yalnız sürücülerin sorumluluğudur.
 = e-Devlet Kapısı | Çevrim içi oyun siteleri | Alışveriş siteleri | Sosyal medya
 > e-Devlet ile belge almak, başvuru yapmak ve bilgi görmek kolaylaşır.
 ? CİMER ne için kullanılır?
-= Kamu kurumlarına istek ve şikâyet iletmek için | Film izlemek için | Alışveriş yapmak için | Oyun oynamak için
+= Kamu kurumlarına istek ve şikâyet iletmek için | İnternetten ucuz ürün bulup satın almak için | Yeni çıkan film ve dizileri izlemek için | Arkadaşlarla çevrim içi oyun oynamak için
 > CİMER, Cumhurbaşkanlığı İletişim Merkezi’dir. Bilgi edinme ve dilekçe hakkını kolaylaştırır.
 ? İyi bir dijital vatandaş aşağıdakilerden hangisini yapar?
-= Paylaşmadan önce bilginin doğruluğunu araştırır | Şifresini arkadaşlarına verir | Başkasının fotoğrafını izinsiz paylaşır | Kaba yorum yazar
+= Paylaşmadan önce bilgiyi araştırır | Başkasının fotoğrafını izinsiz paylaşır | Şifresini yakın arkadaşlarına verir | Tanımadığı kişilere kaba yorum yazar
 > Dijital ortamda da haklara saygı göstermek ve sorumlu olmak gerekir.
 F İnternette işlenen suçların cezası yoktur.
 > Hakaret, dolandırıcılık ve kişisel bilgileri çalmak internette de suçtur.
 # SB.6.5.1
 ? Çay tarımının Rize’de yaygın olmasının temel nedeni nedir?
-= Bol yağış ve ılıman iklim | Az yağış ve sıcak yaz | Geniş ovalar | Çok soğuk kışlar
+= Bol yağış ve ılıman iklim | Az yağış ve çok sıcak yazlar | Geniş ovalar ve kurak iklim | Uzun ve çok soğuk kışlar
 > Çay bitkisi her mevsim nem ister. Doğu Karadeniz kıyısı buna uygundur.
 ? Kapadokya’daki peribacaları en çok hangi ekonomik faaliyeti geliştirmiştir?
 = Turizm | Madencilik | Balıkçılık | Ormancılık
 > Doğal güzellikler ve tarihî yerler turizm için önemli kaynaklardır.
 ? Erzurum ve Kars’ta büyükbaş hayvancılığın gelişmesini hangi özellik sağlar?
-= Gür çayır ve otlaklar | Kumsallar | Zeytin ağaçları | Sıcak kışlar
+= Gür çayır ve otlaklar | Geniş kumsal ve koylar | Yaygın zeytin ağaçları | Ilık ve yağışlı kışlar
 > Yaz yağışları otların uzun süre yeşil kalmasını sağlar.
 T Zonguldak’ta taş kömürü çıkarılması, bölgede demir çelik sanayisinin gelişmesini kolaylaştırdı.
 > Karabük ve Ereğli’deki fabrikalar kömür havzasına yakındır; taşıma kolaydır.
 # SB.6.5.2
 ? Aşağıdaki mesleklerden hangisi tarım faaliyetiyle doğrudan ilgilidir?
-= Ziraat mühendisi | Pilot | Avukat | Turist rehberi
+= Ziraat mühendisi | Uçak mühendisi | Avukat | Turist rehberi
 > Ziraat mühendisi toprağın ve bitkilerin verimini artırmak için çalışır.
 ? Teknolojinin gelişmesiyle ortaya çıkan meslek hangisidir?
-= Siber güvenlik uzmanı | Demirci | Çoban | Terzi
+= Siber güvenlik uzmanı | Demirci ustası | Küçükbaş hayvan yetiştiricisi | Terzi
 > Bilgisayar ağları yaygınlaşınca bilgileri koruyacak uzmanlara ihtiyaç doğdu.
 ? Turizmin geliştiği bir ilçede hangi mesleğe ihtiyaç daha çok artar?
 = Otel çalışanı | Maden mühendisi | Orman muhafaza memuru | Balıkçı
@@ -180,10 +180,10 @@ F Yeni teknolojiler çıkınca bütün meslekler olduğu gibi kalır.
 > Bazı meslekler azalır, bazıları değişir ve yeni meslekler doğar.
 # SB.6.5.3
 ? Bir ürün tasarlayıp satmak isteyen kişi önce neyi araştırmalıdır?
-= İnsanların bu ürüne ihtiyacı olup olmadığını | Ürünün kutusunun rengini | Dükkânın adını | Tatil günlerini
+= Ürüne ihtiyaç olup olmadığını | Ürünün kutusunun hangi renk olacağını | Açacağı dükkânın adını | Resmî tatil günlerini
 > İhtiyaç duyulmayan bir ürünü satmak zordur. Pazar araştırması riski azaltır.
 ? Ürünü tanıtmak, fiyatını belirlemek ve alıcıya ulaştırmak hangi sürecin parçasıdır?
-= Pazarlama | Üretim | Tüketim | Tasarruf
+= Pazarlama | Üretim | Hammadde bulma | Tasarruf
 > Üretim ürünü yapmak, pazarlama ise onu alıcıyla buluşturmaktır.
 ? Maliyeti 40 lira olan ürün 55 liraya satılırsa kâr kaç liradır?
 = 15 | 95 | 40 | 55
@@ -192,7 +192,7 @@ T Yatırım yapan kişi, para kaybetme riskini de hesaba katmalıdır.
 > Her yatırımda risk vardır. İyi bir plan riski azaltır ama tamamen yok etmez.
 # SB.6.6.1
 ? Uçakların yaygınlaşması kültürleri nasıl etkilemiştir?
-= Farklı kültürler birbirini daha kolay tanır | Kültürler birbirinden kopmuştur | İnsanlar daha az gezer | Hiç etkilememiştir
+= Farklı kültürler birbirini daha kolay tanır | Farklı kültürler birbirinden tamamen kopmuştur | İnsanlar başka ülkelere daha az gider olmuştur | Kültürler bundan hiç etkilenmemiştir
 > Ulaşım kolaylaşınca yolculuk, ticaret ve turizm artar.
 ? Geçmişte kervanlarla ipeğin yanında kâğıt, barut gibi buluşların da taşındığı ticaret yolu hangisidir?
 = İpek Yolu | Süveyş Kanalı | Kral Yolu | Panama Kanalı
@@ -207,10 +207,10 @@ F Mektup, internetten daha hızlı bir iletişim aracıdır.
 = Patent | Pasaport | Diploma | Fatura
 > Patent alınca buluş, sahibinin izni olmadan üretilip satılamaz.
 ? Türkiye’de patent başvurusu hangi kuruma yapılır?
-= Türk Patent ve Marka Kurumu | Belediye | Millî Eğitim Bakanlığı | Tapu müdürlüğü
+= Türk Patent ve Marka Kurumu | Tapu ve Kadastro Genel Müdürlüğü | Millî Eğitim Bakanlığı | İlçe belediyesi
 > Kısa adı TÜRKPATENT’tir. Marka ve tasarım tescili de burada yapılır.
 ? Aşağıdakilerden hangisi telif hakkını çiğner?
-= Bir filmi korsan siteden indirmek | Kütüphaneden kitap almak | Sinemaya bilet almak | Kendi resmini sergilemek
+= Bir filmi korsan siteden indirmek | Kütüphaneden ödünç kitap almak | Sinemada bilet alıp film izlemek | Kendi yaptığı resmi sergilemek
 > Eser sahibinin emeği izinsiz kullanılmamalıdır.
 T Bir şarkının ya da kitabın sahibinin hakkını telif hakkı korur.
 > Telif hakkı eserleri, patent ise buluşları korur. İzinsiz kopyalamak bu hakka zarar verir.

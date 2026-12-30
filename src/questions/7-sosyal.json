@@ -47,9 +47,9 @@
    "prompt": "Hangisi etkin (iyi) bir dinleyicinin davranışıdır?",
    "options": [
     "Göz teması kurup sözü kesmeden dinlemek",
-    "Dinlerken telefona bakmak",
-    "Sözü yarıda kesmek",
-    "Hemen öğüt vermek"
+    "Dinlerken bir yandan telefona bakmak",
+    "Karşıdakinin sözünü yarıda kesip konuyu değiştirmek",
+    "Konuşma bitmeden hemen öğüt vermek"
    ],
    "explanation": "Etkin dinleyen kişi karşıdakine değer verdiğini gösterir ve anlamadığını sorar."
   },
@@ -107,9 +107,9 @@
    "prompt": "İşitme engelli bir arkadaşın konferansa eşit katılması için en uygun çözüm hangisidir?",
    "options": [
     "İşaret dili çevirmeni ve alt yazı",
-    "Salona rampa yapılması",
-    "Kabartma (Braille) yazılı kitap",
-    "Mikrofon sesinin açılması"
+    "Salonun girişine rampa yapılması",
+    "Kabartma (Braille) yazılı kitapçık",
+    "Mikrofon sesinin daha çok açılması"
    ],
    "explanation": "Her ihtiyaç farklıdır. Rampa tekerlekli sandalye, Braille yazı ise görme engelliler içindir."
   },
@@ -131,9 +131,9 @@
    "prompt": "Tekâlif-i Millîye Emirleri’nde halkın elindeki malzemeyi orduyla paylaşması hangi değerin göstergesidir?",
    "options": [
     "Dayanışma ve vatanseverlik",
-    "Rekabet",
+    "Rekabet ve kazanma isteği",
     "Tüketim alışkanlığı",
-    "Tarafsızlık"
+    "Tarafsızlık ve ilgisizlik"
    ],
    "explanation": "Sakarya Savaşı öncesinde halk yiyecek, giyecek ve araçlarıyla orduya destek oldu."
   },
@@ -143,9 +143,9 @@
    "prompt": "6 Şubat 2023 depremlerinden sonra halkın yardım toplaması ve bölgeye koşması neyi gösterir?",
    "options": [
     "Millî birlik ve yardımlaşmayı",
-    "Küresel rekabeti",
-    "Tüketim artışını",
-    "Göçün azaldığını"
+    "Küresel rekabetin arttığını",
+    "Tüketim alışkanlığının arttığını",
+    "Göçün tamamen bittiğini"
    ],
    "explanation": "Türk toplumu zor günlerde bir araya gelerek yaraları birlikte sarar."
   },
@@ -155,9 +155,9 @@
    "prompt": "15 Temmuz 2016’da halk hangi amaçla meydanlara çıkmıştır?",
    "options": [
     "Darbe girişimine karşı demokrasiyi savunmak",
-    "Seçim sonucunu kutlamak",
-    "Bayram törenine katılmak",
-    "Vergileri protesto etmek"
+    "Yeni açıklanan seçim sonuçlarını kutlamak",
+    "Millî bayram törenlerine toplu hâlde katılmak",
+    "Artan vergileri protesto etmek"
    ],
    "explanation": "15 Temmuz, Demokrasi ve Millî Birlik Günü olarak anılır."
   },
@@ -203,9 +203,9 @@
    "prompt": "Bir öğrencinin Japonya’daki arkadaşıyla çevrim içi proje yapması hangi gelişmenin sonucudur?",
    "options": [
     "İletişim teknolojilerinin gelişmesi",
-    "Nüfusun azalması",
-    "Sınırların kapanması",
-    "Tarımın yaygınlaşması"
+    "Dünya nüfusunun giderek azalması",
+    "Ülkelerin sınırlarını kapatması",
+    "Tarım alanlarının yaygınlaşması"
    ],
    "explanation": "İnternet, uzaklıkları önemsiz hâle getirerek insanları birbirine bağlar."
   },
@@ -492,8 +492,8 @@
    "options": [
     "Kuvvetler ayrılığı",
     "Kuvvetler birliği",
-    "Genel oy",
-    "Çoğulculuk"
+    "Genel ve eşit oy",
+    "Çoğunluğun yönetimi"
    ],
    "explanation": "Böylece güç tek elde toplanmaz ve organlar birbirini dengeler."
   },
@@ -563,9 +563,9 @@
    "prompt": "Seçimlere katılımın çok düşük olması demokrasi için neden sorundur?",
    "options": [
     "Halkın iradesi tam yansımaz",
-    "Oy sayımı daha uzun sürer",
-    "Kanunlar geçersiz olur",
-    "Parti sayısı artar"
+    "Oyların sayımı daha uzun sürer",
+    "Eski kanunlar geçersiz olur",
+    "Parti sayısı kendiliğinden artar"
    ],
    "explanation": "Katılım arttıkça seçilenler halkın görüşünü daha iyi temsil eder."
   },
@@ -575,9 +575,9 @@
    "prompt": "Sosyal medyada doğruluğu araştırılmadan yayılan seçim haberleri hangi soruna yol açar?",
    "options": [
     "Seçmenin yanlış bilgiyle karar vermesine",
-    "Seçmen yaşının değişmesine",
-    "Oy pusulasının büyümesine",
-    "Kuvvetler ayrılığına"
+    "Seçmen olma yaşının kendiliğinden düşmesine",
+    "Oy pusulalarının gittikçe büyümesine",
+    "Kuvvetler ayrılığının güçlenmesine"
    ],
    "explanation": "Bilgiyi paylaşmadan önce resmî ya da güvenilir kaynaklardan kontrol etmek gerekir."
   },
@@ -671,9 +671,9 @@
    "prompt": "Ürünün fabrikadan markete ulaştırılmasını kolaylaştıran en önemli etken hangisidir?",
    "options": [
     "Gelişmiş ulaşım ağı",
-    "Yüksek dağlar",
-    "Az nüfus",
-    "Eski makineler"
+    "Yüksek ve sarp dağlar",
+    "Nüfusun az olması",
+    "Eski tip makineler"
    ],
    "explanation": "Yol, liman ve demir yolu dağıtımı hızlandırır ve maliyeti azaltır."
   },
@@ -683,9 +683,9 @@
    "prompt": "Bir ülkede yapılan yatırımların artması genellikle hangi sonucu doğurur?",
    "options": [
     "Üretim ve istihdam artar",
-    "İşsizlik mutlaka artar",
+    "İşsizlik mutlaka çok artar",
     "Tüketim tamamen durur",
-    "Nüfus azalır"
+    "Ülkenin nüfusu azalır"
    ],
    "explanation": "Yeni fabrika ve iş yerleri insanlara iş, ülkeye gelir sağlar."
   },
@@ -707,9 +707,9 @@
    "prompt": "Yapay zekâ ve robotların yaygınlaşmasıyla gelecekte ne olması beklenir?",
    "options": [
     "Bazı mesleklerin değişmesi, yenilerinin doğması",
-    "Bütün mesleklerin yok olması",
-    "Eğitimin gereksiz hâle gelmesi",
-    "İnternetin kullanılmaması"
+    "Bugünkü mesleklerin hepsinin birden yok olması",
+    "Eğitimin bütün işler için gereksiz hâle gelmesi",
+    "İnsanların interneti kullanmayı bırakması"
    ],
    "explanation": "Tekrara dayalı işleri makineler yapabilir. Bu yüzden yeni beceriler öğrenmek önemlidir."
   },
@@ -731,9 +731,9 @@
    "prompt": "Uzaktan sağlık hizmeti (çevrim içi muayene) en çok hangi soruna çözüm olur?",
    "options": [
     "Uzaktaki hastaların doktora ulaşma güçlüğüne",
-    "Trafik levhalarının azlığına",
-    "Kitap basımının pahalılığına",
-    "Deniz kirliliğine"
+    "Yollardaki trafik levhalarının azlığına",
+    "Kitap basımının ve dağıtımının pahalı olmasına",
+    "Denizlerin gittikçe kirlenmesine"
    ],
    "explanation": "Köyde yaşayan bir hasta bile uzman doktora görüntülü danışabilir."
   },
@@ -815,8 +815,8 @@
    "prompt": "“Okul bahçesinde neden çok çöp var?” sorusunu araştıran öğrenciler önce ne yapmalıdır?",
    "options": [
     "Gözlem ve anketle veri toplamak",
-    "Birini hemen suçlamak",
-    "Çöpleri saklamak",
+    "Şüphelendikleri birini hemen suçlamak",
+    "Çöpleri görünmeyen bir yere saklamak",
     "Sonucu tahmin edip yayımlamak"
    ],
    "explanation": "Çözüm, toplanan kanıtlara dayanmalıdır. Örneğin çöp kutusunun azlığı neden olabilir."

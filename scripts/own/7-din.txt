@@ -24,10 +24,10 @@ T İnsanın ölümü ile yeniden dirilmesi arasındaki döneme kabir (berzah) ha
 > Berzah “iki şey arasındaki engel” demektir.
 # DKAB.7.1.3
 ? Yazıcı meleklere inanan bir insandan en çok hangi davranış beklenir?
-= Kimse görmese de dürüst davranmak | Yalnızca övülünce iyilik yapmak | Hatasını gizlemek | Başkalarını gözetlemek
+= Kimse görmese de dürüst davranmak | Yalnızca övüleceği zaman iyilik yapmak | Yaptığı hataları herkesten gizlemek | Başkalarının hatalarını gözetlemek
 > Yaptıklarının kaydedildiğine inanan kişi her zaman sorumlu davranır.
 ? “Kim zerre miktarı hayır işlerse onu görür.” (Zilzâl, 7) ayeti neyi öğretir?
-= Küçük iyiliklerin de karşılıksız kalmayacağını | Yalnızca büyük işlerin önemli olduğunu | İyiliğin gizlenemeyeceğini | Herkesin zengin olacağını
+= Küçük iyiliklerin de karşılıksız kalmayacağını | Yalnızca büyük iyiliklerin karşılık göreceğini | İyiliği herkese duyurmak gerektiğini | İyilik yapan herkesin zengin olacağını
 > Ahiret inancı, küçük görünen iyilikleri de değerli kılar.
 ? Ahirete inanmak, yakınını kaybeden bir insana en çok ne sağlar?
 = Teselli ve umut | Üstünlük duygusu | Rekabet isteği | Unutkanlık
@@ -54,7 +54,7 @@ T Nâs suresi Kur’an-ı Kerim’in son suresidir.
 = Arafat | Medine | Hira | Mescid-i Aksâ
 > Arafat’ta bir süre bulunmaya vakfe denir. Vakfe haccın farzlarındandır.
 ? İhrama giren bir erkek ne giyer?
-= Dikişsiz iki parça beyaz örtü | Günlük kıyafetlerini | Siyah cübbe | Renkli bayramlık
+= Dikişsiz iki parça beyaz örtü | Her gün giydiği günlük kıyafetleri | Uzun ve dikişli siyah bir cübbe | Yeni alınmış bayramlık
 > Herkesin sade ve benzer giyinmesi Allah katında insanların eşitliğini hatırlatır.
 F Umre de hac gibi yalnızca yılın belirli günlerinde yapılabilir.
 > Hac yılın belirli günlerinde yapılır. Umrenin hac gibi belirlenmiş tek bir zamanı yoktur.
@@ -72,13 +72,13 @@ T Kurban etinin bir bölümünün ihtiyaç sahiplerine verilmesi öğütlenir.
 > Paylaşma, kurban ibadetinin dayanışmayı güçlendiren yönüdür.
 # DKAB.7.2.3
 ? Hacca gidenleri uğurlarken dua etmek ve dönüşte ziyaret etmek neyin örneğidir?
-= Hac ibadetinin kültürümüze yansımasının | Haccın farzlarının | Umrenin şartlarının | Kurbanın vaciplerinin
+= Hac ibadetinin kültürümüze yansımasının | Haccın mutlaka yapılması gereken farzlarının | Umre ibadetinin temel şartlarının | Kurban ibadetinin vaciplerinin
 > Bu gelenekler ibadetin toplumda birlik duygusunu artırdığını gösterir.
 ? Hacdan dönenlerin misafirlerine sık ikram ettiği içecek ve yiyecek hangisidir?
 = Zemzem ve hurma | Şerbet ve aşure | Çay ve simit | Ayran ve helva
 > Zemzem Mekke’deki kutsal kabul edilen sudur.
 ? Kurban Bayramı’nda hangi davranış bayramın amacına en uygundur?
-= Komşu ve akrabaları ziyaret edip paylaşmak | Kurbanın büyüklüğüyle övünmek | Bütün eti saklamak | Çevreyi kirli bırakmak
+= Komşu ve akrabaları ziyaret edip paylaşmak | Kurbanın büyüklüğüyle komşulara övünmek | Etin hepsini kimseye vermeden buzlukta saklamak | Kesim yerini kirli bırakmak
 > Bayram paylaşma, ziyaret ve küslerin barışması için bir fırsattır.
 F Osmanlı döneminde Mekke ve Medine’ye armağan götüren Surre alayları kurban satmak için düzenlenirdi.
 > Surre alayları kutsal topraklardaki halka para ve hediye götürmek için gönderilirdi.
@@ -87,16 +87,16 @@ F Osmanlı döneminde Mekke ve Medine’ye armağan götüren Surre alayları ku
 = Kâfirun | Nasr | Nâs | Fâtiha
 > Bu, surenin son ayetidir.
 ? Kâfirun suresinin “De ki:” hitabı kime yöneliktir?
-= Hz. Muhammed’e | Hz. Musa’ya | Hz. İsa’ya | Hz. İbrahim’e
+= Hz. Muhammed’e | Mekkeli müşriklere | Hz. İsa’ya | Hz. İbrahim’e
 > Mekkeli müşriklerin teklifine karşı Hz. Muhammed’in vereceği cevap bildirilir.
 ? Mekkeli müşriklerin, bu surenin inmesine sebep olan teklifi neydi?
-= Sırayla birbirlerinin tanrılarına tapmak | Birlikte hacca gitmek | Ticaret ortağı olmak | Medine’ye göç etmek
+= Sırayla birbirlerinin tanrılarına tapmak | Birlikte Mekke dışına ticaret kervanı göndermek | Kâbe’yi beraber onarıp büyütmek | Hep birlikte Medine’ye göç etmek
 > Sure bu teklifi kesin olarak reddeder. İnançta böyle bir pazarlık olmaz.
 F Kâfirun suresi, Allah’a ibadetle putlara tapmanın birleştirilebileceğini anlatır.
 > Sure tam tersini söyler: “Ben sizin taptıklarınıza tapmam.”
 # DKAB.7.3.1
 ? “Din” ile “din anlayışı” arasındaki fark hangisidir?
-= Dinin kaynağı ilahidir, din anlayışı insanların yorumudur | İkisi aynı şeydir | Din insan yorumudur, anlayış ilahidir | Din anlayışı hiç değişmez
+= Din ilahi kaynaklıdır, din anlayışı insanların yorumudur | Din insanların yorumudur, din anlayışı ilahi kaynaklıdır | İkisi aynı şeydir, aralarında hiçbir fark yoktur | Din zamanla değişir, din anlayışı hiç değişmez
 > Aynı dine inananlar bazı konuları farklı anlayıp yorumlayabilir.
 ? Hangisi din anlayışındaki farklılıkların sebeplerinden biri değildir?
 = Kur’an-ı Kerim’in değişmesi | İnsanların farklı düşünmesi | Coğrafya ve kültür farkları | Yeni sorunların ortaya çıkması
@@ -126,7 +126,7 @@ F Mezhepler birbirinden ayrı dinlerdir.
 = Ahmet Yesevi | Yunus Emre | Mevlânâ | Ahi Evran
 > Türkistan’da yaşayan Ahmet Yesevi’nin öğrencileri Anadolu’da İslam’ın yayılmasında etkili oldu.
 ? Tasavvufun temel amacı hangisidir?
-= Kalbi kötülüklerden arındırıp Allah sevgisine ulaşmak | Zengin olmak | Ünlü olmak | Ülkeler fethetmek
+= Kalbi arındırıp Allah sevgisine ulaşmak | Çok çalışıp büyük bir servet kazanmak | Toplumda herkesçe tanınan biri olmak | Yeni ülkeler fethedip sınırları genişletmek
 > Tasavvuf güzel ahlakı, sevgiyi ve nefsi eğitmeyi öne çıkarır.
 T Mevlevilikte yapılan törene sema denir.
 > Sema, UNESCO’nun somut olmayan kültürel miras listesinde yer alır.
@@ -156,7 +156,7 @@ T Mekkeli müşrikler Müslümanlara ticaret ve evlilik yasağı içeren bir boy
 > Boykot yaklaşık üç yıl sürdü. Müslümanlar bu dönemde büyük sıkıntı çekti.
 # DKAB.7.4.2
 ? Müslümanlar 622’de Mekke’den hangi şehre hicret etmiştir?
-= Medine (Yesrib) | Taif | Şam | Kudüs
+= Medine | Habeşistan | Taif | Kudüs
 > Yesrib halkı Akabe’de Hz. Muhammed’e bağlılık sözü vermişti.
 ? Mekke’den göç eden Müslümanlara ne ad verilir?
 = Muhacir | Ensar | Suffe | Ehlibeyt
@@ -183,7 +183,7 @@ T Mekke’nin fethinde Hz. Muhammed genel af ilan etmiştir.
 = Yardım | İnsanlar | Sabah | Örümcek
 > Sure “Allah’ın yardımı ve fetih geldiğinde” anlamındaki sözlerle başlar.
 ? Nasr suresinde başarı ve zafer gelince ne yapılması istenir?
-= Allah’ı övgüyle anıp bağışlanma dilemek | Övünmek | İntikam almak | Çalışmayı bırakmak
+= Allah’ı övgüyle anıp bağışlanma dilemek | Zaferi herkese anlatıp onunla övünmek | Eski düşmanlardan tek tek intikam almak | Artık çalışmayı ve ibadeti bırakmak
 > Sure başarı karşısında kibirlenmemeyi ve şükretmeyi öğretir.
 ? Nasr suresi kaç ayettir?
 = 3 | 7 | 6 | 11
@@ -192,7 +192,7 @@ T Nasr suresinde insanların akın akın İslam’a girdiği anlatılır.
 > İkinci ayette insanların bölük bölük Allah’ın dinine girdiği bildirilir.
 # DKAB.7.5.1
 ? Yahudiliğin kutsal kitabı hangisidir?
-= Tevrat (Tanah) | İncil | Vedalar | Tripitaka
+= Tevrat | İncil | Vedalar | Tripitaka
 > Tevrat, Tanah’ın ilk bölümüdür. Yahudilerin ibadet yeri sinagogdur (havra).
 ? Hinduizmin kutsal metinleri hangisidir?
 = Vedalar | İncil | Talmud | Tevrat

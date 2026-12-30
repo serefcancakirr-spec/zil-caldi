@@ -130,9 +130,9 @@
    "prompt": "Yazıcı meleklere inanan bir insandan en çok hangi davranış beklenir?",
    "options": [
     "Kimse görmese de dürüst davranmak",
-    "Yalnızca övülünce iyilik yapmak",
-    "Hatasını gizlemek",
-    "Başkalarını gözetlemek"
+    "Yalnızca övüleceği zaman iyilik yapmak",
+    "Yaptığı hataları herkesten gizlemek",
+    "Başkalarının hatalarını gözetlemek"
    ],
    "explanation": "Yaptıklarının kaydedildiğine inanan kişi her zaman sorumlu davranır."
   },
@@ -142,9 +142,9 @@
    "prompt": "“Kim zerre miktarı hayır işlerse onu görür.” (Zilzâl, 7) ayeti neyi öğretir?",
    "options": [
     "Küçük iyiliklerin de karşılıksız kalmayacağını",
-    "Yalnızca büyük işlerin önemli olduğunu",
-    "İyiliğin gizlenemeyeceğini",
-    "Herkesin zengin olacağını"
+    "Yalnızca büyük iyiliklerin karşılık göreceğini",
+    "İyiliği herkese duyurmak gerektiğini",
+    "İyilik yapan herkesin zengin olacağını"
    ],
    "explanation": "Ahiret inancı, küçük görünen iyilikleri de değerli kılar."
   },
@@ -250,9 +250,9 @@
    "prompt": "İhrama giren bir erkek ne giyer?",
    "options": [
     "Dikişsiz iki parça beyaz örtü",
-    "Günlük kıyafetlerini",
-    "Siyah cübbe",
-    "Renkli bayramlık"
+    "Her gün giydiği günlük kıyafetleri",
+    "Uzun ve dikişli siyah bir cübbe",
+    "Yeni alınmış bayramlık"
    ],
    "explanation": "Herkesin sade ve benzer giyinmesi Allah katında insanların eşitliğini hatırlatır."
   },
@@ -322,9 +322,9 @@
    "prompt": "Hacca gidenleri uğurlarken dua etmek ve dönüşte ziyaret etmek neyin örneğidir?",
    "options": [
     "Hac ibadetinin kültürümüze yansımasının",
-    "Haccın farzlarının",
-    "Umrenin şartlarının",
-    "Kurbanın vaciplerinin"
+    "Haccın mutlaka yapılması gereken farzlarının",
+    "Umre ibadetinin temel şartlarının",
+    "Kurban ibadetinin vaciplerinin"
    ],
    "explanation": "Bu gelenekler ibadetin toplumda birlik duygusunu artırdığını gösterir."
   },
@@ -346,9 +346,9 @@
    "prompt": "Kurban Bayramı’nda hangi davranış bayramın amacına en uygundur?",
    "options": [
     "Komşu ve akrabaları ziyaret edip paylaşmak",
-    "Kurbanın büyüklüğüyle övünmek",
-    "Bütün eti saklamak",
-    "Çevreyi kirli bırakmak"
+    "Kurbanın büyüklüğüyle komşulara övünmek",
+    "Etin hepsini kimseye vermeden buzlukta saklamak",
+    "Kesim yerini kirli bırakmak"
    ],
    "explanation": "Bayram paylaşma, ziyaret ve küslerin barışması için bir fırsattır."
   },
@@ -382,7 +382,7 @@
    "prompt": "Kâfirun suresinin “De ki:” hitabı kime yöneliktir?",
    "options": [
     "Hz. Muhammed’e",
-    "Hz. Musa’ya",
+    "Mekkeli müşriklere",
     "Hz. İsa’ya",
     "Hz. İbrahim’e"
    ],
@@ -394,9 +394,9 @@
    "prompt": "Mekkeli müşriklerin, bu surenin inmesine sebep olan teklifi neydi?",
    "options": [
     "Sırayla birbirlerinin tanrılarına tapmak",
-    "Birlikte hacca gitmek",
-    "Ticaret ortağı olmak",
-    "Medine’ye göç etmek"
+    "Birlikte Mekke dışına ticaret kervanı göndermek",
+    "Kâbe’yi beraber onarıp büyütmek",
+    "Hep birlikte Medine’ye göç etmek"
    ],
    "explanation": "Sure bu teklifi kesin olarak reddeder. İnançta böyle bir pazarlık olmaz."
   },
@@ -417,10 +417,10 @@
    "outcome": "DKAB.7.3.1",
    "prompt": "“Din” ile “din anlayışı” arasındaki fark hangisidir?",
    "options": [
-    "Dinin kaynağı ilahidir, din anlayışı insanların yorumudur",
-    "İkisi aynı şeydir",
-    "Din insan yorumudur, anlayış ilahidir",
-    "Din anlayışı hiç değişmez"
+    "Din ilahi kaynaklıdır, din anlayışı insanların yorumudur",
+    "Din insanların yorumudur, din anlayışı ilahi kaynaklıdır",
+    "İkisi aynı şeydir, aralarında hiçbir fark yoktur",
+    "Din zamanla değişir, din anlayışı hiç değişmez"
    ],
    "explanation": "Aynı dine inananlar bazı konuları farklı anlayıp yorumlayabilir."
   },
@@ -537,10 +537,10 @@
    "outcome": "DKAB.7.3.3",
    "prompt": "Tasavvufun temel amacı hangisidir?",
    "options": [
-    "Kalbi kötülüklerden arındırıp Allah sevgisine ulaşmak",
-    "Zengin olmak",
-    "Ünlü olmak",
-    "Ülkeler fethetmek"
+    "Kalbi arındırıp Allah sevgisine ulaşmak",
+    "Çok çalışıp büyük bir servet kazanmak",
+    "Toplumda herkesçe tanınan biri olmak",
+    "Yeni ülkeler fethedip sınırları genişletmek"
    ],
    "explanation": "Tasavvuf güzel ahlakı, sevgiyi ve nefsi eğitmeyi öne çıkarır."
   },
@@ -657,9 +657,9 @@
    "outcome": "DKAB.7.4.2",
    "prompt": "Müslümanlar 622’de Mekke’den hangi şehre hicret etmiştir?",
    "options": [
-    "Medine (Yesrib)",
+    "Medine",
+    "Habeşistan",
     "Taif",
-    "Şam",
     "Kudüs"
    ],
    "explanation": "Yesrib halkı Akabe’de Hz. Muhammed’e bağlılık sözü vermişti."
@@ -766,9 +766,9 @@
    "prompt": "Nasr suresinde başarı ve zafer gelince ne yapılması istenir?",
    "options": [
     "Allah’ı övgüyle anıp bağışlanma dilemek",
-    "Övünmek",
-    "İntikam almak",
-    "Çalışmayı bırakmak"
+    "Zaferi herkese anlatıp onunla övünmek",
+    "Eski düşmanlardan tek tek intikam almak",
+    "Artık çalışmayı ve ibadeti bırakmak"
    ],
    "explanation": "Sure başarı karşısında kibirlenmemeyi ve şükretmeyi öğretir."
   },
@@ -801,7 +801,7 @@
    "outcome": "DKAB.7.5.1",
    "prompt": "Yahudiliğin kutsal kitabı hangisidir?",
    "options": [
-    "Tevrat (Tanah)",
+    "Tevrat",
     "İncil",
     "Vedalar",
     "Tripitaka"

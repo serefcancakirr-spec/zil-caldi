@@ -81,5 +81,7 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 6 (30 Dec 2026, list and 12 samples approved): 564 own questions, same format and import as grade 7 (`scripts/own/6-*.txt`,
   `outcomes-6.json`). Maarif: Matematik 24, Fen 36, Sosyal Bilgiler 18, Din Kültürü 18 outcomes, 4 questions each; Türkçe 10 language topics
   and İngilizce the 8 Maarif themes (School Life ... Life in the Universe and Future), 10 questions each. Subject teachers' check open.
+- Option lengths (30 Dec 2026, teacher approved): the right answer must not stand out as the longest option. Sosyal Bilgiler and Din Kültürü
+  of grades 6 and 7 were balanced (longest in at most about 20% of the questions); write new questions the same way.
 - Wishes of the teacher for later (plan and samples first): more questions, and grade 5.
 - Next: 2C trial in class; proposed order for questions: grade 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

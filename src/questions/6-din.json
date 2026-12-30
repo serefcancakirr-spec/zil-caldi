@@ -59,9 +59,9 @@
    "prompt": "Peygamberlerin insanlar arasından seçilmesinin önemli bir nedeni nedir?",
    "options": [
     "İnsanlara örnek olabilmeleri",
-    "Zengin olmaları",
-    "Hiç zorluk yaşamamaları",
-    "Aynı ülkede doğmaları"
+    "Hepsinin çok zengin olması",
+    "Hayatta hiç zorluk yaşamamaları",
+    "Hepsinin aynı ülkede doğması"
    ],
    "explanation": "İnsanlar gibi yaşadıkları için davranışları örnek alınabilir."
   },
@@ -107,9 +107,9 @@
    "prompt": "Vahyin gönderiliş amacı hangisidir?",
    "options": [
     "İnsanlara doğru yolu göstermek",
-    "İnsanları zengin etmek",
-    "Tarih öğretmek",
-    "Yarışma düzenlemek"
+    "İnsanlara zengin olmayı öğretmek",
+    "Geçmişteki savaşların tarihini vermek",
+    "İnsanlar arasında yarışma düzenlemek"
    ],
    "explanation": "Vahiy; inanç, ibadet ve güzel ahlak konusunda insanlara rehberlik eder."
   },
@@ -179,9 +179,9 @@
    "prompt": "Felak suresinin konusu nedir?",
    "options": [
     "Kötülüklerden Allah’a sığınmak",
-    "Hac ibadeti",
-    "Miras kuralları",
-    "Oruç vakitleri"
+    "Hac ibadetinin nasıl yapılacağı",
+    "Mirasın nasıl paylaşılacağı",
+    "Orucun başlama ve bitiş vakti"
    ],
    "explanation": "Surede yaratılanların, karanlığın ve hasetçinin kötülüğünden Allah’a sığınılır."
   },
@@ -191,9 +191,9 @@
    "prompt": "“Felak” sözcüğü hangi anlama gelir?",
    "options": [
     "Sabah aydınlığı",
-    "Gece",
-    "Deniz",
-    "Dağ"
+    "Gece karanlığı",
+    "Deniz dalgası",
+    "Yüksek dağ"
    ],
    "explanation": "Sure, “Sabahın Rabb’ine sığınırım” anlamındaki sözlerle başlar."
   },
@@ -203,9 +203,9 @@
    "prompt": "Felak suresinde sığınılması istenen kötülüklerden biri hangisidir?",
    "options": [
     "Haset edenin kötülüğü",
-    "Yağmurun kötülüğü",
-    "Yolculuğun kötülüğü",
-    "Açlığın kötülüğü"
+    "Yağmur yağmasının kötülüğü",
+    "Uzun yolculuğun kötülüğü",
+    "Aç kalmanın kötülüğü"
    ],
    "explanation": "Haset, başkasında olan iyiliği kıskanıp yok olmasını istemektir."
   },
@@ -287,9 +287,9 @@
    "prompt": "Hastalığı yüzünden ramazanda tutamadığı orucu, iyileşince tutan kişi ne yapmış olur?",
    "options": [
     "Orucunu kaza etmiştir",
-    "Fitre vermiştir",
+    "Fitresini vermiştir",
     "Mukabele okumuştur",
-    "Teravih kılmıştır"
+    "Teravih namazı kılmıştır"
    ],
    "explanation": "Kaza, vaktinde yapılamayan ibadeti daha sonra yerine getirmektir."
   },
@@ -323,7 +323,7 @@
    "prompt": "Oruç tutan bir kişinin “Aç insanları daha iyi anlıyorum.” demesi neyi gösterir?",
    "options": [
     "Empati kazandığını",
-    "Sabırsızlandığını",
+    "Sabrının tükendiğini",
     "Rekabet ettiğini",
     "Orucu bıraktığını"
    ],
@@ -335,8 +335,8 @@
    "prompt": "Oruçlu olduğu hâlde öfkelenince kendini tutan kişi hangi davranışı geliştirmiştir?",
    "options": [
     "Öz denetim",
-    "İsraf",
-    "Kibir",
+    "İsraf etme",
+    "Kibirlenme",
     "Cimrilik"
    ],
    "explanation": "Oruç, insanın isteklerini ve öfkesini yönetmesini öğretir."
@@ -347,9 +347,9 @@
    "prompt": "İftar sofralarında akraba ve komşularla buluşmak toplumda neyi güçlendirir?",
    "options": [
     "Birlik ve paylaşmayı",
-    "Rekabeti",
-    "Yalnızlığı",
-    "Tembelliği"
+    "Rekabet ve yarışmayı",
+    "Yalnızlık duygusunu",
+    "Tembellik alışkanlığını"
    ],
    "explanation": "Oruç kişisel bir ibadettir ama toplumsal dayanışmayı da artırır."
   },
@@ -443,9 +443,9 @@
    "prompt": "Yalan söylemenin toplumdaki en önemli zararı hangisidir?",
    "options": [
     "İnsanların birbirine güveni azalır",
-    "Herkes daha çok konuşur",
-    "Ticaret artar",
-    "Dostluklar güçlenir"
+    "İnsanlar birbiriyle daha çok konuşur",
+    "Alışveriş ve ticaret daha da artar",
+    "Arkadaşlıklar daha sağlam olur"
    ],
    "explanation": "Güven olmayan yerde arkadaşlık, aile ve ticaret zarar görür."
   },
@@ -466,10 +466,10 @@
    "outcome": "DKAB.6.3.2",
    "prompt": "Merhamet ne demektir?",
    "options": [
-    "Acıyı paylaşma, şefkat gösterme ve yardım isteği",
-    "Her şeyi unutma",
-    "Kurallara karşı gelme",
-    "Çok konuşma"
+    "Şefkat gösterme ve yardım etme isteği",
+    "Yapılan her şeyi çabucak unutma alışkanlığı",
+    "Kurallara bilerek karşı gelme davranışı",
+    "Kendini herkesten üstün görme"
    ],
    "explanation": "Merhametli insan başkasının üzüntüsünü görür ve elinden geleni yapar."
   },
@@ -515,9 +515,9 @@
    "prompt": "Hangisi görgü ve nezaket kurallarına uygundur?",
    "options": [
     "Odaya girmeden kapıyı çalmak",
-    "Söz kesmek",
-    "Ağzı doluyken konuşmak",
-    "Sırada öne geçmek"
+    "Ağzında yemek varken konuşmak",
+    "Konuşan kişinin sözünü kesmek",
+    "Sırada bekleyenlerin önüne geçmek"
    ],
    "explanation": "Kapıyı çalmak başkasının özel alanına saygıdır."
   },
@@ -575,9 +575,9 @@
    "prompt": "Aşağıdakilerden hangisi günlük hayatta vatan sevgisini gösterir?",
    "options": [
     "Çevreyi temiz tutmak ve işini iyi yapmak",
-    "Ortak malları kırmak",
-    "Kurallara uymamak",
-    "Su ve elektriği israf etmek"
+    "Ortak malları kırıp başkasını suçlamak",
+    "Kuralları yalnız ceza varsa önemsemek",
+    "Su ve elektriği gereğinden fazla harcamak"
    ],
    "explanation": "Vatan sevgisi yalnız sözle değil, davranışla gösterilir."
   },
@@ -587,9 +587,9 @@
    "prompt": "“Gazi” sözcüğünün anlamı hangisidir?",
    "options": [
     "Savaşa katılıp sağ dönen kişi",
-    "Savaşta ölen kişi",
-    "Hacca giden kişi",
-    "Kur’an’ı ezberleyen kişi"
+    "Savaşta vatanı için ölen kişi",
+    "Hac ibadetini yerine getiren kişi",
+    "Kur’an’ı baştan sona ezberleyen kişi"
    ],
    "explanation": "Mustafa Kemal Paşa’ya da Sakarya Zaferi’nden sonra “Gazi” unvanı verilmiştir."
   },
@@ -623,9 +623,9 @@
    "prompt": "Kunut dualarında Allah’tan hangisi istenir?",
    "options": [
     "Yardım ve bağışlanma",
-    "Yolculuk",
-    "Yağmur",
-    "Mal ve şöhret"
+    "Güzel bir yolculuk",
+    "Bol yağmur ve ürün",
+    "Çok mal ve büyük şöhret"
    ],
    "explanation": "“Allah’ım! Senden yardım isteriz, bizi bağışlamanı dileriz.” anlamındaki sözlerle başlar."
   },
@@ -635,9 +635,9 @@
    "prompt": "“Yalnız sana kulluk ederiz, namazı yalnız senin için kılarız.” Kunut duasındaki bu anlam neyi anlatır?",
    "options": [
     "Yalnız Allah’a ibadet edildiğini",
-    "Komşu haklarını",
-    "Oruç vaktini",
-    "Hac yolculuğunu"
+    "Komşu haklarına uymak gerektiğini",
+    "Orucun ne zaman başladığını",
+    "Hac yolculuğunun nasıl yapıldığını"
    ],
    "explanation": "Duada Allah’a bağlılık ve kulluk dile getirilir."
   },
@@ -731,9 +731,9 @@
    "prompt": "Hz. Muhammed bebekken neden sütannesi Halime’ye verilmiştir?",
    "options": [
     "Çölün temiz havasında sağlıklı büyümesi için",
-    "Ticaret öğrenmesi için",
-    "Okula gitmesi için",
-    "Hacca gitmesi için"
+    "Kervanlarla gezip ticaret yapmayı öğrenmesi için",
+    "Çöldeki büyük okullarda ders alması için",
+    "Annesi başka bir şehre taşındığı için"
    ],
    "explanation": "Mekke’de bebekleri çöldeki sütannelere vermek bir gelenekti."
   },
@@ -766,10 +766,10 @@
    "outcome": "DKAB.6.4.3",
    "prompt": "Kâbe onarılırken Hacerülesved’i kimin yerine koyacağı tartışmasını Hz. Muhammed nasıl çözdü?",
    "options": [
-    "Taşı bir örtüye koyup kabile temsilcilerine birlikte kaldırttı",
-    "Taşı sakladı",
-    "Kura çektirdi",
-    "En zengin kabileyi seçti"
+    "Taşı örtüye koyup temsilcilere birlikte kaldırttı",
+    "Taşı kimsenin bulamayacağı bir yere sakladı",
+    "Kabileler arasında kura çekilmesini istedi",
+    "Taşı taşıma hakkını en zengin kabileye verdi"
    ],
    "explanation": "Böylece bütün kabileler bu onuru paylaştı ve kavga önlendi. Taşı yerine kendisi koydu."
   },
@@ -827,9 +827,9 @@
    "prompt": "Fil suresinden çıkarılabilecek mesaj hangisidir?",
    "options": [
     "Zulüm ve kibir sonunda kaybeder",
-    "Güçlü olan her zaman haklıdır",
-    "Hayvanlar tehlikelidir",
-    "Yolculuk yapılmamalıdır"
+    "Güçlü olan her zaman haklı sayılır",
+    "Hayvanlar insanlar için tehlikelidir",
+    "Uzun yolculuklara hiç çıkılmamalıdır"
    ],
    "explanation": "Kalabalık ve güçlü görünen ordu amacına ulaşamamıştır."
   },

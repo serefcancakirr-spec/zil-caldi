@@ -36,9 +36,9 @@
    "prompt": "Elif evde abla, okulda öğrenci, takımda kaptandır. Bu örnek neyi gösterir?",
    "options": [
     "Bir kişinin birden çok rolü olabilir",
-    "Roller hiç değişmez",
-    "Herkesin tek rolü vardır",
-    "Roller yalnız okulda olur"
+    "Bir kişinin hayat boyu tek rolü olur",
+    "Roller doğduktan sonra hiç değişmez",
+    "Roller yalnız okulda öğrenilir"
    ],
    "explanation": "Bulunduğumuz her grupta farklı bir rolümüz vardır."
   },
@@ -96,9 +96,9 @@
    "prompt": "Bayramlarda büyükleri ziyaret etmek en çok neyi güçlendirir?",
    "options": [
     "Birlik ve dayanışmayı",
-    "Rekabeti",
-    "Ticareti",
-    "Ulaşımı"
+    "Rekabet ve yarışmayı",
+    "Ticaret ve üretimi",
+    "Ulaşım ve iletişimi"
    ],
    "explanation": "Bayramlar insanları bir araya getirir, sevgi ve saygıyı canlı tutar."
   },
@@ -108,9 +108,9 @@
    "prompt": "Depremden sonra ülkenin her yerinden yardım gönderilmesi hangi değeri gösterir?",
    "options": [
     "Yardımlaşma",
-    "Tasarruf",
-    "Merak",
-    "Rekabet"
+    "Tutumluluk",
+    "Meraklı olma",
+    "Rekabet duygusu"
    ],
    "explanation": "Zor zamanlarda birbirine destek olmak toplumsal birliği güçlendirir."
   },
@@ -131,10 +131,10 @@
    "outcome": "SB.6.1.3",
    "prompt": "Okulda çok su israf ediliyor. Öğrencilerin önerebileceği en uygun çözüm hangisidir?",
    "options": [
-    "Bozuk muslukları bildirip bilgilendirici afiş hazırlamak",
-    "Suyu tamamen kapatmak",
-    "Sorunu görmezden gelmek",
-    "Yalnız bir sınıfı suçlamak"
+    "Bozuk muslukları bildirip afiş hazırlamak",
+    "Okulun suyunu bütün gün tamamen kapatmak",
+    "Suçu yalnız bir sınıfın üzerine atmak",
+    "Sorunu görmezden gelmek"
    ],
    "explanation": "İyi bir çözüm nedeni hedefler, uygulanabilir ve kimseye zarar vermez."
   },
@@ -144,9 +144,9 @@
    "prompt": "Müzakere sırasında hangisi doğru bir davranıştır?",
    "options": [
     "Karşı görüşü sonuna kadar dinlemek",
-    "Söz kesmek",
-    "Sesini yükseltmek",
-    "Yalnız kendi fikrini konuşmak"
+    "Karşıdakinin sözünü sık sık kesmek",
+    "Yalnız kendi fikrini tekrar etmek",
+    "Sesini gittikçe yükseltmek"
    ],
    "explanation": "Müzakere, farklı görüşleri dinleyip ortak bir çözüm aramaktır."
   },
@@ -240,9 +240,9 @@
    "prompt": "Türkiye’de nüfus neden en çok düz ve ılıman kıyılarda toplanır?",
    "options": [
     "Tarım, ulaşım ve iş olanakları iyi olduğu için",
-    "Dağlar çok yüksek olduğu için",
-    "Hiç yağmur yağmadığı için",
-    "Kışlar çok sert geçtiği için"
+    "Kıyılarda dağlar çok yüksek ve sarp olduğu için",
+    "Kıyılara yıl boyunca hiç yağmur yağmadığı için",
+    "Kışlar iç bölgelerden daha sert geçtiği için"
    ],
    "explanation": "Yer şekilleri ve iklim, insanların nerede yaşayacağını etkiler."
   },
@@ -252,9 +252,9 @@
    "prompt": "Karadeniz kıyısında evlerin dağınık olmasının önemli bir nedeni nedir?",
    "options": [
     "Arazinin engebeli ve suyun bol olması",
-    "Hiç yağmur yağmaması",
-    "Toprağın çöl olması",
-    "Nüfusun çok az olması"
+    "Yıl boyunca hiç yağmur yağmaması",
+    "Arazinin düz ve suyun çok az olması",
+    "Kıyıda hiç tarım yapılamaması"
    ],
    "explanation": "Su her yerde bulunur, tarlalar parçalıdır. Bu yüzden evler birbirinden uzaktır."
   },
@@ -290,7 +290,7 @@
     "Türk Devletleri Teşkilatı",
     "Avrupa Birliği",
     "Afrika Birliği",
-    "Arap Birliği"
+    "Güneydoğu Asya Uluslar Birliği"
    ],
    "explanation": "Teşkilat ülkeler arasında ekonomi, eğitim, kültür ve ulaşımda iş birliği yapar."
   },
@@ -528,9 +528,9 @@
    "prompt": "TEMA ve LÖSEV gibi gönüllülükle çalışan kuruluşlara ne ad verilir?",
    "options": [
     "Sivil toplum kuruluşu",
+    "Kamu iktisadi kuruluşu",
     "Siyasi parti",
-    "Bakanlık",
-    "Belediye"
+    "Yerel yönetim birimi"
    ],
    "explanation": "Bu kuruluşlar kâr amacı gütmez, toplum yararına çalışır ve kararları etkileyebilir."
   },
@@ -541,8 +541,8 @@
    "options": [
     "Siyasi partiler",
     "Spor kulüpleri",
-    "Vakıflar",
-    "Gazeteler"
+    "Yardım vakıfları",
+    "Gazete ve dergiler"
    ],
    "explanation": "Siyasi partiler programlarını halka anlatır ve oy ister."
   },
@@ -564,8 +564,8 @@
    "prompt": "İznimiz olmadan evimize kimsenin girememesi hangi hakkın sonucudur?",
    "options": [
     "Konut dokunulmazlığı",
-    "Eğitim hakkı",
-    "Seçme hakkı",
+    "Seçme ve seçilme hakkı",
+    "Eğitim ve öğrenim hakkı",
     "Sağlık hakkı"
    ],
    "explanation": "Konut dokunulmazlığı Anayasa ile korunur."
@@ -588,9 +588,9 @@
    "prompt": "Bir kişinin özgürlüğünün sınırı neyle çizilir?",
    "options": [
     "Başkalarının haklarıyla",
-    "Yaşıyla",
-    "Parasıyla",
-    "Mesleğiyle"
+    "Yaşadığı şehrin büyüklüğüyle",
+    "Kazandığı parayla",
+    "Yaptığı meslekle"
    ],
    "explanation": "Hakkımızı kullanırken başkasının hakkına zarar veremeyiz."
   },
@@ -624,9 +624,9 @@
    "prompt": "CİMER ne için kullanılır?",
    "options": [
     "Kamu kurumlarına istek ve şikâyet iletmek için",
-    "Film izlemek için",
-    "Alışveriş yapmak için",
-    "Oyun oynamak için"
+    "İnternetten ucuz ürün bulup satın almak için",
+    "Yeni çıkan film ve dizileri izlemek için",
+    "Arkadaşlarla çevrim içi oyun oynamak için"
    ],
    "explanation": "CİMER, Cumhurbaşkanlığı İletişim Merkezi’dir. Bilgi edinme ve dilekçe hakkını kolaylaştırır."
   },
@@ -635,10 +635,10 @@
    "outcome": "SB.6.4.3",
    "prompt": "İyi bir dijital vatandaş aşağıdakilerden hangisini yapar?",
    "options": [
-    "Paylaşmadan önce bilginin doğruluğunu araştırır",
-    "Şifresini arkadaşlarına verir",
+    "Paylaşmadan önce bilgiyi araştırır",
     "Başkasının fotoğrafını izinsiz paylaşır",
-    "Kaba yorum yazar"
+    "Şifresini yakın arkadaşlarına verir",
+    "Tanımadığı kişilere kaba yorum yazar"
    ],
    "explanation": "Dijital ortamda da haklara saygı göstermek ve sorumlu olmak gerekir."
   },
@@ -660,9 +660,9 @@
    "prompt": "Çay tarımının Rize’de yaygın olmasının temel nedeni nedir?",
    "options": [
     "Bol yağış ve ılıman iklim",
-    "Az yağış ve sıcak yaz",
-    "Geniş ovalar",
-    "Çok soğuk kışlar"
+    "Az yağış ve çok sıcak yazlar",
+    "Geniş ovalar ve kurak iklim",
+    "Uzun ve çok soğuk kışlar"
    ],
    "explanation": "Çay bitkisi her mevsim nem ister. Doğu Karadeniz kıyısı buna uygundur."
   },
@@ -684,9 +684,9 @@
    "prompt": "Erzurum ve Kars’ta büyükbaş hayvancılığın gelişmesini hangi özellik sağlar?",
    "options": [
     "Gür çayır ve otlaklar",
-    "Kumsallar",
-    "Zeytin ağaçları",
-    "Sıcak kışlar"
+    "Geniş kumsal ve koylar",
+    "Yaygın zeytin ağaçları",
+    "Ilık ve yağışlı kışlar"
    ],
    "explanation": "Yaz yağışları otların uzun süre yeşil kalmasını sağlar."
   },
@@ -708,7 +708,7 @@
    "prompt": "Aşağıdaki mesleklerden hangisi tarım faaliyetiyle doğrudan ilgilidir?",
    "options": [
     "Ziraat mühendisi",
-    "Pilot",
+    "Uçak mühendisi",
     "Avukat",
     "Turist rehberi"
    ],
@@ -720,8 +720,8 @@
    "prompt": "Teknolojinin gelişmesiyle ortaya çıkan meslek hangisidir?",
    "options": [
     "Siber güvenlik uzmanı",
-    "Demirci",
-    "Çoban",
+    "Demirci ustası",
+    "Küçükbaş hayvan yetiştiricisi",
     "Terzi"
    ],
    "explanation": "Bilgisayar ağları yaygınlaşınca bilgileri koruyacak uzmanlara ihtiyaç doğdu."
@@ -755,10 +755,10 @@
    "outcome": "SB.6.5.3",
    "prompt": "Bir ürün tasarlayıp satmak isteyen kişi önce neyi araştırmalıdır?",
    "options": [
-    "İnsanların bu ürüne ihtiyacı olup olmadığını",
-    "Ürünün kutusunun rengini",
-    "Dükkânın adını",
-    "Tatil günlerini"
+    "Ürüne ihtiyaç olup olmadığını",
+    "Ürünün kutusunun hangi renk olacağını",
+    "Açacağı dükkânın adını",
+    "Resmî tatil günlerini"
    ],
    "explanation": "İhtiyaç duyulmayan bir ürünü satmak zordur. Pazar araştırması riski azaltır."
   },
@@ -769,7 +769,7 @@
    "options": [
     "Pazarlama",
     "Üretim",
-    "Tüketim",
+    "Hammadde bulma",
     "Tasarruf"
    ],
    "explanation": "Üretim ürünü yapmak, pazarlama ise onu alıcıyla buluşturmaktır."
@@ -804,9 +804,9 @@
    "prompt": "Uçakların yaygınlaşması kültürleri nasıl etkilemiştir?",
    "options": [
     "Farklı kültürler birbirini daha kolay tanır",
-    "Kültürler birbirinden kopmuştur",
-    "İnsanlar daha az gezer",
-    "Hiç etkilememiştir"
+    "Farklı kültürler birbirinden tamamen kopmuştur",
+    "İnsanlar başka ülkelere daha az gider olmuştur",
+    "Kültürler bundan hiç etkilenmemiştir"
    ],
    "explanation": "Ulaşım kolaylaşınca yolculuk, ticaret ve turizm artar."
   },
@@ -864,9 +864,9 @@
    "prompt": "Türkiye’de patent başvurusu hangi kuruma yapılır?",
    "options": [
     "Türk Patent ve Marka Kurumu",
-    "Belediye",
+    "Tapu ve Kadastro Genel Müdürlüğü",
     "Millî Eğitim Bakanlığı",
-    "Tapu müdürlüğü"
+    "İlçe belediyesi"
    ],
    "explanation": "Kısa adı TÜRKPATENT’tir. Marka ve tasarım tescili de burada yapılır."
   },
@@ -876,9 +876,9 @@
    "prompt": "Aşağıdakilerden hangisi telif hakkını çiğner?",
    "options": [
     "Bir filmi korsan siteden indirmek",
-    "Kütüphaneden kitap almak",
-    "Sinemaya bilet almak",
-    "Kendi resmini sergilemek"
+    "Kütüphaneden ödünç kitap almak",
+    "Sinemada bilet alıp film izlemek",
+    "Kendi yaptığı resmi sergilemek"
    ],
    "explanation": "Eser sahibinin emeği izinsiz kullanılmamalıdır."
   },

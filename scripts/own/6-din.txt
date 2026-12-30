@@ -6,7 +6,7 @@
 = Tebliğ | İbadet | Dua | Hicret
 > Tebliğ “ulaştırmak, bildirmek” demektir ve peygamberlerin görevidir.
 ? Peygamberlerin insanlar arasından seçilmesinin önemli bir nedeni nedir?
-= İnsanlara örnek olabilmeleri | Zengin olmaları | Hiç zorluk yaşamamaları | Aynı ülkede doğmaları
+= İnsanlara örnek olabilmeleri | Hepsinin çok zengin olması | Hayatta hiç zorluk yaşamamaları | Hepsinin aynı ülkede doğması
 > İnsanlar gibi yaşadıkları için davranışları örnek alınabilir.
 F Kur’an-ı Kerim’de adı geçen ilk peygamber Hz. Muhammed’dir.
 > İlk peygamber Hz. Âdem’dir. Hz. Muhammed son peygamberdir.
@@ -18,7 +18,7 @@ F Kur’an-ı Kerim’de adı geçen ilk peygamber Hz. Muhammed’dir.
 = Cebrail | Mikail | İsrafil | Azrail
 > Mikail doğa olaylarıyla, İsrafil sura üflemekle, Azrail can almakla görevlidir.
 ? Vahyin gönderiliş amacı hangisidir?
-= İnsanlara doğru yolu göstermek | İnsanları zengin etmek | Tarih öğretmek | Yarışma düzenlemek
+= İnsanlara doğru yolu göstermek | İnsanlara zengin olmayı öğretmek | Geçmişteki savaşların tarihini vermek | İnsanlar arasında yarışma düzenlemek
 > Vahiy; inanç, ibadet ve güzel ahlak konusunda insanlara rehberlik eder.
 T Vahiy, insanın iyi ile kötüyü ayırt etmesine yardımcı olur.
 > İnsan aklıyla düşünür, vahiy de ona yol gösterir.
@@ -36,13 +36,13 @@ F Müslümanlar yalnız Kur’an-ı Kerim’in Allah tarafından gönderildiğin
 > Müslümanlar Tevrat, Zebur ve İncil’in de asıllarının Allah tarafından gönderildiğine inanır.
 # DKAB.6.1.4
 ? Felak suresinin konusu nedir?
-= Kötülüklerden Allah’a sığınmak | Hac ibadeti | Miras kuralları | Oruç vakitleri
+= Kötülüklerden Allah’a sığınmak | Hac ibadetinin nasıl yapılacağı | Mirasın nasıl paylaşılacağı | Orucun başlama ve bitiş vakti
 > Surede yaratılanların, karanlığın ve hasetçinin kötülüğünden Allah’a sığınılır.
 ? “Felak” sözcüğü hangi anlama gelir?
-= Sabah aydınlığı | Gece | Deniz | Dağ
+= Sabah aydınlığı | Gece karanlığı | Deniz dalgası | Yüksek dağ
 > Sure, “Sabahın Rabb’ine sığınırım” anlamındaki sözlerle başlar.
 ? Felak suresinde sığınılması istenen kötülüklerden biri hangisidir?
-= Haset edenin kötülüğü | Yağmurun kötülüğü | Yolculuğun kötülüğü | Açlığın kötülüğü
+= Haset edenin kötülüğü | Yağmur yağmasının kötülüğü | Uzun yolculuğun kötülüğü | Aç kalmanın kötülüğü
 > Haset, başkasında olan iyiliği kıskanıp yok olmasını istemektir.
 T Felak ve Nâs surelerinin ikisi de Allah’a sığınmayı anlatır.
 > İkisi Kur’an-ı Kerim’in son iki suresidir.
@@ -63,7 +63,7 @@ F Teravih namazı yılın her gecesi kılınır.
 = İmsak | İftar | Öğle | Yatsı
 > Oruç imsakta başlar, güneşin batışıyla (iftarda) biter.
 ? Hastalığı yüzünden ramazanda tutamadığı orucu, iyileşince tutan kişi ne yapmış olur?
-= Orucunu kaza etmiştir | Fitre vermiştir | Mukabele okumuştur | Teravih kılmıştır
+= Orucunu kaza etmiştir | Fitresini vermiştir | Mukabele okumuştur | Teravih namazı kılmıştır
 > Kaza, vaktinde yapılamayan ibadeti daha sonra yerine getirmektir.
 ? Ramazan ayında, bayramdan önce ihtiyaç sahiplerine verilen sadakaya ne denir?
 = Fitre | Zekât | Vergi | Kurban
@@ -72,13 +72,13 @@ F Akşam orucun açıldığı yemeğe sahur denir.
 > Akşam orucun açıldığı yemek iftardır. Sahur ise oruca başlamadan önce, imsak vaktine kadar yenir.
 # DKAB.6.2.3
 ? Oruç tutan bir kişinin “Aç insanları daha iyi anlıyorum.” demesi neyi gösterir?
-= Empati kazandığını | Sabırsızlandığını | Rekabet ettiğini | Orucu bıraktığını
+= Empati kazandığını | Sabrının tükendiğini | Rekabet ettiğini | Orucu bıraktığını
 > Oruç, ihtiyaç sahiplerinin durumunu anlamaya ve yardımlaşmaya yardımcı olur.
 ? Oruçlu olduğu hâlde öfkelenince kendini tutan kişi hangi davranışı geliştirmiştir?
-= Öz denetim | İsraf | Kibir | Cimrilik
+= Öz denetim | İsraf etme | Kibirlenme | Cimrilik
 > Oruç, insanın isteklerini ve öfkesini yönetmesini öğretir.
 ? İftar sofralarında akraba ve komşularla buluşmak toplumda neyi güçlendirir?
-= Birlik ve paylaşmayı | Rekabeti | Yalnızlığı | Tembelliği
+= Birlik ve paylaşmayı | Rekabet ve yarışmayı | Yalnızlık duygusunu | Tembellik alışkanlığını
 > Oruç kişisel bir ibadettir ama toplumsal dayanışmayı da artırır.
 T Oruçlu kişinin yalan ve kırıcı sözlerden de uzak durması beklenir.
 > Oruç yalnız aç kalmak değildir, dili ve davranışları da korumaktır.
@@ -102,13 +102,13 @@ T İftar duası oruç açılırken okunur.
 = el-Emin | el-Faruk | es-Sıddık | Seyfullah
 > “el-Emin” güvenilir kişi demektir. es-Sıddık Hz. Ebubekir’in, el-Faruk Hz. Ömer’in lakabıdır.
 ? Yalan söylemenin toplumdaki en önemli zararı hangisidir?
-= İnsanların birbirine güveni azalır | Herkes daha çok konuşur | Ticaret artar | Dostluklar güçlenir
+= İnsanların birbirine güveni azalır | İnsanlar birbiriyle daha çok konuşur | Alışveriş ve ticaret daha da artar | Arkadaşlıklar daha sağlam olur
 > Güven olmayan yerde arkadaşlık, aile ve ticaret zarar görür.
 F Şaka yaparken yalan söyleyip birini korkutmak doğru sözlülüğe uygundur.
 > Şakada bile yalan söylememek ve insanları üzmemek gerekir.
 # DKAB.6.3.2
 ? Merhamet ne demektir?
-= Acıyı paylaşma, şefkat gösterme ve yardım isteği | Her şeyi unutma | Kurallara karşı gelme | Çok konuşma
+= Şefkat gösterme ve yardım etme isteği | Yapılan her şeyi çabucak unutma alışkanlığı | Kurallara bilerek karşı gelme davranışı | Kendini herkesten üstün görme
 > Merhametli insan başkasının üzüntüsünü görür ve elinden geleni yapar.
 ? Aşağıdakilerden hangisi hayvanlara karşı merhamet örneğidir?
 = Kışın kuşlara yem bırakmak | Yuvaları bozmak | Kediyi kovalamak | Yaralı köpeği görmezden gelmek
@@ -120,7 +120,7 @@ F Merhamet göstermek insanı zayıf yapar, bu yüzden dinimizde önerilmez.
 > Merhamet dinimizde övülen bir davranıştır ve iyiliğin temelidir.
 # DKAB.6.3.3
 ? Hangisi görgü ve nezaket kurallarına uygundur?
-= Odaya girmeden kapıyı çalmak | Söz kesmek | Ağzı doluyken konuşmak | Sırada öne geçmek
+= Odaya girmeden kapıyı çalmak | Ağzında yemek varken konuşmak | Konuşan kişinin sözünü kesmek | Sırada bekleyenlerin önüne geçmek
 > Kapıyı çalmak başkasının özel alanına saygıdır.
 ? Yemeğe başlarken hangi söz söylenir?
 = Bismillah | Elhamdülillah | Allahuekber | Maşallah
@@ -135,10 +135,10 @@ T İnternette mesaj yazarken de nezaket kurallarına uymak gerekir.
 = Şehit | Hafız | İmam | Sahabe
 > Savaşa katılıp sağ dönen kişiye ise gazi denir.
 ? Aşağıdakilerden hangisi günlük hayatta vatan sevgisini gösterir?
-= Çevreyi temiz tutmak ve işini iyi yapmak | Ortak malları kırmak | Kurallara uymamak | Su ve elektriği israf etmek
+= Çevreyi temiz tutmak ve işini iyi yapmak | Ortak malları kırıp başkasını suçlamak | Kuralları yalnız ceza varsa önemsemek | Su ve elektriği gereğinden fazla harcamak
 > Vatan sevgisi yalnız sözle değil, davranışla gösterilir.
 ? “Gazi” sözcüğünün anlamı hangisidir?
-= Savaşa katılıp sağ dönen kişi | Savaşta ölen kişi | Hacca giden kişi | Kur’an’ı ezberleyen kişi
+= Savaşa katılıp sağ dönen kişi | Savaşta vatanı için ölen kişi | Hac ibadetini yerine getiren kişi | Kur’an’ı baştan sona ezberleyen kişi
 > Mustafa Kemal Paşa’ya da Sakarya Zaferi’nden sonra “Gazi” unvanı verilmiştir.
 F Vatanını sevmek yalnız askerlerin görevidir.
 > Öğrenci çalışarak, esnaf dürüst davranarak, herkes kendi işini iyi yaparak vatanına hizmet eder.
@@ -147,10 +147,10 @@ F Vatanını sevmek yalnız askerlerin görevidir.
 = Vitir namazında | Sabah namazında | Cuma namazında | Bayram namazında
 > Hanefi mezhebine göre vitir namazının üçüncü rekâtında, rükûdan önce okunur.
 ? Kunut dualarında Allah’tan hangisi istenir?
-= Yardım ve bağışlanma | Yolculuk | Yağmur | Mal ve şöhret
+= Yardım ve bağışlanma | Güzel bir yolculuk | Bol yağmur ve ürün | Çok mal ve büyük şöhret
 > “Allah’ım! Senden yardım isteriz, bizi bağışlamanı dileriz.” anlamındaki sözlerle başlar.
 ? “Yalnız sana kulluk ederiz, namazı yalnız senin için kılarız.” Kunut duasındaki bu anlam neyi anlatır?
-= Yalnız Allah’a ibadet edildiğini | Komşu haklarını | Oruç vaktini | Hac yolculuğunu
+= Yalnız Allah’a ibadet edildiğini | Komşu haklarına uymak gerektiğini | Orucun ne zaman başladığını | Hac yolculuğunun nasıl yapıldığını
 > Duada Allah’a bağlılık ve kulluk dile getirilir.
 T Kunut duaları iki duadan oluşur.
 > Bunlar “Allahümme innâ nesteînüke” ve “Allahümme iyyâke na’büdü” diye başlayan dualardır.
@@ -174,7 +174,7 @@ F İslamiyet’ten önce Mekke halkının hepsi tek Allah’a inanıyordu.
 = Abdülmuttalib | Ebu Talib | Abdullah | Hamza
 > Dedesi ölünce de amcası Ebu Talib onu korudu ve büyüttü.
 ? Hz. Muhammed bebekken neden sütannesi Halime’ye verilmiştir?
-= Çölün temiz havasında sağlıklı büyümesi için | Ticaret öğrenmesi için | Okula gitmesi için | Hacca gitmesi için
+= Çölün temiz havasında sağlıklı büyümesi için | Kervanlarla gezip ticaret yapmayı öğrenmesi için | Çöldeki büyük okullarda ders alması için | Annesi başka bir şehre taşındığı için
 > Mekke’de bebekleri çöldeki sütannelere vermek bir gelenekti.
 T Hz. Muhammed doğmadan önce babasını kaybetmiştir.
 > Babası Abdullah o doğmadan, annesi Âmine ise o altı yaşındayken vefat etmiştir.
@@ -183,7 +183,7 @@ T Hz. Muhammed doğmadan önce babasını kaybetmiştir.
 = Hilfü’l-fudûl | Ensar | Muhacir | Ashab-ı Suffe
 > “Erdemliler Birliği” diye bilinir. Hz. Muhammed peygamberliğinden sonra da bu birlikten övgüyle söz etmiştir.
 ? Kâbe onarılırken Hacerülesved’i kimin yerine koyacağı tartışmasını Hz. Muhammed nasıl çözdü?
-= Taşı bir örtüye koyup kabile temsilcilerine birlikte kaldırttı | Taşı sakladı | Kura çektirdi | En zengin kabileyi seçti
+= Taşı örtüye koyup temsilcilere birlikte kaldırttı | Taşı kimsenin bulamayacağı bir yere sakladı | Kabileler arasında kura çekilmesini istedi | Taşı taşıma hakkını en zengin kabileye verdi
 > Böylece bütün kabileler bu onuru paylaştı ve kavga önlendi. Taşı yerine kendisi koydu.
 ? Hz. Muhammed gençliğinde hangi işle uğraşmıştır?
 = Ticaret | Demircilik | Balıkçılık | Marangozluk
@@ -198,7 +198,7 @@ T Hz. Muhammed yirmi beş yaşındayken Hz. Hatice ile evlenmiştir.
 = Kuşlar (ebabil) | Aslanlar | Develer | Arılar
 > Surede, sürü sürü kuşların orduya sert taşlar attığı anlatılır.
 ? Fil suresinden çıkarılabilecek mesaj hangisidir?
-= Zulüm ve kibir sonunda kaybeder | Güçlü olan her zaman haklıdır | Hayvanlar tehlikelidir | Yolculuk yapılmamalıdır
+= Zulüm ve kibir sonunda kaybeder | Güçlü olan her zaman haklı sayılır | Hayvanlar insanlar için tehlikelidir | Uzun yolculuklara hiç çıkılmamalıdır
 > Kalabalık ve güçlü görünen ordu amacına ulaşamamıştır.
 F Fil Vakası, Hz. Muhammed’in vefatından sonra yaşanmıştır.
 > Olay, Hz. Muhammed’in doğduğu yıl yaşanmıştır. Bu yıla “Fil Yılı” denir.
