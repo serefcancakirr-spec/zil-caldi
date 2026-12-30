@@ -88,20 +88,21 @@ test('question files: format, themes, and every outcome code belongs to its grad
   }
 });
 
-test('own questions for grades 5, 6, 7, 10 and 11: 3 multiple choice + 1 true/false per outcome, 10 per theme, short, no look-alikes', () => {
+test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per outcome, 10 per theme, short, no look-alikes', () => {
   const PER_OUTCOME = ['10', '11'].flatMap((g) => ['matematik', 'fizik', 'kimya', 'biyoloji', 'cografya', 'din'].map((x) => `${g}-${x}`)).concat('5-matematik', '5-fen', '5-sosyal', '5-din', '6-matematik', '6-fen', '6-sosyal', '6-din', '7-matematik', '7-fen', '7-sosyal', '7-din');
   const PER_THEME: Record<string, number> = { '5-turkce': 10, '5-ingilizce': 8, '6-turkce': 10, '6-ingilizce': 8, '7-turkce': 10, '7-ingilizce': 10, '10-ingilizce': 8, '11-ingilizce': 10 };
   const words = (x: { prompt: string; options: string[]; type?: string }) =>
     new Set(`${x.prompt} ${x.type === 'tf' ? '' : x.options.join(' ')}`.toLocaleLowerCase('tr').match(/[\p{L}\p{N}]+/gu) ?? []);
   let total = 0;
-  // Grade 9: fills up the site's questions to 6 or more per outcome; grades 10-11 Felsefe and Tarih 8 or more (Edebiyat 25 per theme).
-  const FILLED = ['matematik', 'fizik', 'kimya', 'biyoloji', 'edebiyat', 'tarih', 'cografya', 'din'].map((x) => `9-${x}`).concat(['10', '11'].flatMap((g) => ['edebiyat', 'felsefe', 'tarih'].map((x) => `${g}-${x}`)));
+  // Grade 9: fills up the site's questions to 6 or more per outcome; grades 10-11 Felsefe and Tarih 8 or more (Edebiyat 25 per theme); grade 8 Din, İnkılap, Fen and Paragraf 30 per unit.
+  const FILLED = ['matematik', 'fizik', 'kimya', 'biyoloji', 'edebiyat', 'tarih', 'cografya', 'din'].map((x) => `9-${x}`).concat(['10', '11'].flatMap((g) => ['edebiyat', 'felsefe', 'tarih'].map((x) => `${g}-${x}`)), '8-din', '8-inkilap', '8-fen', '8-turkce');
   for (const id of [...PER_OUTCOME, ...Object.keys(PER_THEME), ...FILLED]) {
     const pool = pools.find((p) => p.id === id)!.pool;
     const own = parseOwn(readFileSync(new URL(`../scripts/own/${id}.txt`, import.meta.url), 'utf8'), (code) => pool.questions.find((q) => q.outcome === code)?.theme);
     total += own.length;
     if (FILLED.includes(id)) {
-      if (id.endsWith('-edebiyat')) for (const t of pool.themes) assert.ok(pool.questions.filter((q) => q.theme === t).length >= 25, t);
+      if (id.startsWith('8-')) for (const t of id === '8-turkce' ? ['Paragraf'] : pool.themes) assert.equal(pool.questions.filter((q) => q.theme === t).length, 30, `${id} ${t}`);
+      else if (id.endsWith('-edebiyat')) for (const t of pool.themes) assert.ok(pool.questions.filter((q) => q.theme === t).length >= 25, t);
       else for (const code of Object.keys(pool.outcomes)) assert.ok(pool.questions.filter((q) => q.outcome === code).length >= (id.startsWith('9-') ? 6 : 8), code);
     } else if (!PER_THEME[id]) {
       const codes = Object.keys(pool.outcomes);
@@ -117,7 +118,7 @@ test('own questions for grades 5, 6, 7, 10 and 11: 3 multiple choice + 1 true/fa
     }
     const tf = own.filter((q) => q.type === 'tf');
     const yes = tf.filter((q) => q.correct === 0).length / tf.length;
-    assert.ok(yes >= 0.3 && yes <= 0.7, `${id}: ${yes} true`);
+    assert.ok(tf.length === 0 || (yes >= 0.3 && yes <= 0.7), `${id}: ${yes} true`);
     const all = pool.questions.map((q) => ({ q, set: words(q) }));
     for (const q of own) {
       const where = `${id}: ${q.prompt.slice(0, 60)}`;
@@ -132,9 +133,9 @@ test('own questions for grades 5, 6, 7, 10 and 11: 3 multiple choice + 1 true/fa
       }
     }
   }
-  assert.equal(total, 3723);
-  // The right answer must not give itself away by being the longest one (grades 9-11).
-  for (const { id, pool } of pools.filter((p) => ['9', '10', '11'].includes(p.pool.grade))) {
+  assert.equal(total, 3938);
+  // The right answer must not give itself away by being the longest one (grades 8-11).
+  for (const { id, pool } of pools.filter((p) => ['8', '9', '10', '11'].includes(p.pool.grade))) {
     const mc = pool.questions.filter((q) => q.type !== 'tf');
     const longest = mc.filter((q) => q.options.slice(1).every((o) => o.length < q.options[0].length)).length / mc.length;
     assert.ok(longest <= 0.3, `${id}: the right answer is the longest in ${longest}`);

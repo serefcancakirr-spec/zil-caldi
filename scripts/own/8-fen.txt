@@ -1,0 +1,212 @@
+# @ Mevsimler ve İklim
+? 21 Haziran’da Türkiye’de yaz başlarken Dünya, Güneş’e en uzak olduğu konuma yaklaşmaktadır. Bu bilgi neyi gösterir?
+= Mevsimleri Güneş’e uzaklığın belirlemediğini | Yazın Güneş’ten daha az ışık yayıldığını | Dünya’nın yazın yörüngesinde durduğunu | Türkiye’nin Güney Yarım Küre’de olduğunu
+> Mevsimlerin nedeni eksen eğikliği ve Dünya’nın dolanmasıdır. Uzak olduğumuz hâlde yaz yaşarız.
+? Bir şehirde öğle vakti Güneş ışınları yere en dik açıyla 21 Aralık’ta geliyor. Bu şehir için hangisi söylenir?
+= Güney Yarım Küre’dedir. | Kuzey Yarım Küre’dedir. | 21 Aralık’ta kışa girer. | 21 Haziran’da yaza girer.
+> 21 Aralık’ta Güney Yarım Küre yaza girer ve ışınları en dik o tarihte alır.
+? Özdeş iki fenerden biri kâğıda dik, diğeri eğik tutuluyor. Dik tutulanın aydınlattığı alan küçük ve parlak, diğerininki geniş ve soluk oluyor. Dik tutulan fener hangi durumu temsil eder?
+= Yaz mevsimini | Kış mevsimini | Gece olmasını | Güneş tutulmasını
+> Işık dar alana düşünce birim yüzeye daha çok enerji gelir. Yazın ışınlar yere daha dik gelir.
+? Bir şehirde gündüz süresi 9 saat. Ertesi gün gündüzün biraz uzadığı, bunun 21 Haziran’a kadar sürdüğü görülüyor. Gözlem hangi tarihten hemen sonra başlamıştır?
+= 21 Aralık | 21 Mart | 21 Haziran | 23 Eylül
+> Gündüzler en kısayken 21 Aralık’tır, sonra uzar. 21 Mart’ta gündüz zaten 12 saate ulaşmıştır.
+? Bir turizm şirketi, ağustosta tatil için yağış ihtimali düşük bir bölge arıyor. Şirket hangi veriye bakmalıdır?
+= Bölgenin uzun yıllara ait yağış ortalamasına | Bölgede dün ölçülen sıcaklık değerine | Bölgenin bu sabahki hava durumu raporuna | Bölgedeki en son fırtınanın hızına
+> Aylar sonrası için iklim verisi gerekir. İklim, uzun yılların ortalamasıdır.
+? “Hafta sonu sahile gitmeyin, fırtına bekleniyor.” açıklamasını yapan kişinin mesleği hangisidir?
+= Meteorolog | Klimatolog | Astronom | Jeolog
+> Hava olaylarını meteoroloji uzmanları inceler. Klimatologlar ise iklimle ilgilenir.
+? Son 50 yılda bir bölgede ortalama sıcaklık 1,5 °C artmış, kar yağan gün sayısı azalmıştır. Bu bilgi hangisine kanıttır?
+= İklim değişikliğine | Günlük hava değişimine | Mevsimlerin oluşumuna | Eksenin dikleşmesine
+> Uzun yıllar boyunca süren değişim, iklimin değiştiğini gösterir.
+? 21 Mart’ta Güneş ışınları öğle vakti nereye dik gelir?
+= Ekvator’a | Kuzey Kutbu’na | Yengeç Dönencesi’ne | Oğlak Dönencesi’ne
+> 21 Mart ve 23 Eylül’de ışınlar Ekvator’a dik gelir. Bu tarihlerde gece ile gündüz eşittir.
+? Kuzey Yarım Küre’de bir evin çatısına güneş paneli takılacak. Panelin kışın da verimli çalışması için ne yapılmalıdır?
+= Eğimi artırılıp ışınları dik alması sağlanmalı | Yere tam paralel olacak biçimde yatırılmalı | Kuzeye çevrilip gölgede kalması sağlanmalı | Işık almaması için üzeri örtülmelidir
+> Kışın Güneş alçaktan geçer. Panelin eğimi artınca ışınlar ona daha dik gelir.
+T Aynı günde Türkiye’de sonbahar başlarken Avustralya’da ilkbahar başlar.
+> 23 Eylül’de Kuzey Yarım Küre’de sonbahar, Güney Yarım Küre’de ilkbahar başlar.
+F Bir gün boyunca yağan yağmur, o bölgenin ikliminin yağışlı olduğunu kanıtlar.
+> Bir günlük yağış hava olayıdır. İklim için uzun yılların verisi gerekir.
+
+# @ DNA ve Genetik Kod
+? Mor çiçekli iki bezelye çaprazlanıyor. Yavruların çoğu mor, birkaçı beyaz çiçekli oluyor. Mor renk baskın olduğuna göre ata bezelyeler için hangisi doğrudur?
+= İkisi de beyaz çiçek genini taşır. | İkisi de yalnızca mor çiçek genini taşır. | Yalnızca biri beyaz çiçek genini taşır. | İkisinin de çiçek geni bulunmaz.
+> Beyaz yavru, beyaz geni hem anneden hem babadan almalıdır. Bu yüzden ikisi de Mm genotipindedir.
+? Bir DNA molekülünde 100 nükleotit vardır ve bunların 20’si adenindir. Bu molekülde kaç guanin bulunur?
+= 30 | 20 | 40 | 60
+> Adenin 20 ise timin de 20’dir. Kalan 60 nükleotidin yarısı guanin, yarısı sitozindir.
+? Kalıtsal yapıları aynı olan çuha çiçeklerinden 15 °C’de yetişen kırmızı, 35 °C’de yetişen beyaz çiçek açıyor. Beyaz çiçekli bitki serin ortama alınınca yeni çiçekleri kırmızı oluyor. Bu olay hangisidir?
+= Modifikasyon | Mutasyon | Adaptasyon | Doğal seçilim
+> Çevre etkisiyle genlerin işleyişi değişmiş, yapısı değişmemiştir. Bu yüzden değişim geri döner.
+? Kısa ve uzun bacaklı kertenkelelerin yaşadığı bir adada yalnızca hızlı koşabilenler avcılardan kaçabiliyor. Yıllar sonra adada uzun bacaklılar çoğalıyor. Bu durum neyle açıklanır?
+= Doğal seçilimle | Modifikasyonla | Gen aktarımıyla | Yapay seçilimle
+> Ortama uygun özelliği olanlar hayatta kalıp ürer. Böylece bu özellik toplulukta yaygınlaşır.
+? Akraba evliliklerinde bazı kalıtsal hastalıkların görülme olasılığı artar. Bunun nedeni nedir?
+= Aynı çekinik genlerin buluşma olasılığının artması | Çocukların kromozom sayısının iki katına çıkması | Hastalık genlerinin baskın hâle dönüşmesi | Anne ve babanın aynı ortamda yaşaması
+> Akrabalar aynı hastalık genini taşıyabilir. İki çekinik gen çocukta buluşursa hastalık ortaya çıkar.
+? Nükleotit, gen, DNA ve kromozom küçükten büyüğe nasıl sıralanır?
+= Nükleotit – gen – DNA – kromozom | Gen – nükleotit – kromozom – DNA | Kromozom – DNA – gen – nükleotit | Nükleotit – DNA – gen – kromozom
+> Nükleotitler genleri, genler DNA’yı oluşturur. DNA da proteinlerle birlikte kromozomu oluşturur.
+? Bir ailenin üç çocuğu da kız. Anne dördüncü çocuğuna hamile. Bu çocuğun erkek olma olasılığı kaçtır?
+= 1/2 | 1/4 | 3/4 | 1
+> Her doğumda olasılık aynıdır. Önceki çocukların cinsiyeti sonucu değiştirmez.
+? Kaktüsün yapraklarının diken biçiminde olması ona hangi yararı sağlar?
+= Su kaybını azaltır. | Fotosentezi hızlandırır. | Tohum sayısını artırır. | Köklerini kısaltır.
+> Diken yaprakların yüzeyi küçüktür. Böylece kurak ortamda terlemeyle daha az su kaybedilir.
+T Biyoteknoloji ile üretilen bakteriler, denize dökülen petrolün temizlenmesinde kullanılabilir.
+> Petrolü parçalayan bakteriler kirliliği azaltmak için kullanılır. Bu, biyoteknolojinin yararlarındandır.
+F Spor yaparak kaslarını geliştiren bir annenin çocuğu da kaslı doğar.
+> Kasların gelişmesi modifikasyondur. Genlerin yapısı değişmediği için yavruya aktarılmaz.
+
+# @ Basınç
+? Eşit miktarda su, biri ince uzun, biri geniş iki kaba dolduruluyor. İnce kapta su daha yüksekte duruyor. Kapların tabanındaki sıvı basınçları için hangisi doğrudur?
+= İnce kapta daha büyüktür. | Geniş kapta daha büyüktür. | Su miktarı eşit olduğu için eşittir. | İki kapta da basınç oluşmaz.
+> Aynı sıvıda basınç, suyun miktarına değil derinliğine bağlıdır. İnce kapta su daha derindir.
+? Bir öğrenci bardağı ağzına kadar suyla doldurup üstüne kâğıt kapatıyor ve ters çeviriyor. Su dökülmüyor. Kâğıdı yerinde tutan nedir?
+= Açık hava basıncı | Suyun kaldırma kuvveti | Kâğıdın ağırlığı | Bardağın sıcaklığı
+> Dışarıdaki hava kâğıdı yukarı doğru iter. Bu itme, suyun dökülmesini önler.
+? Özdeş üç tuğla yan yana konunca yere yapılan basınç P oluyor. Aynı tuğlalar üst üste konursa basınç kaç P olur?
+= 3P | P | P/3 | 9P
+> Ağırlık aynı kalır, yere değen alan üçte bire iner. Bu yüzden basınç üç katına çıkar.
+? Torricelli deniz seviyesinde cıvanın cam boruda 76 cm yükseldiğini ölçtü. Aynı deney yüksek bir dağda yapılırsa cıva seviyesi nasıl olur?
+= 76 cm’den az | 76 cm’den çok | Yine 76 cm | Tam 152 cm
+> Yükseğe çıkıldıkça açık hava basıncı azalır. Hava, cıvayı daha az yükseltebilir.
+? Şırıngaya hava çekilip ucu kapatılıyor ve piston itiliyor. Hava sıkışıyor, ama su doldurulunca piston neredeyse hiç ilerlemiyor. Bu özellik suyun hangi araçta kullanılmasını sağlar?
+= Hidrolik (sıvı basınçlı) krikoda | Cıvalı termometrede | Balon şişirme pompasında | Rüzgâr hızını ölçen aygıtta
+> Sıvılar çok az sıkışır. Bu yüzden kendilerine uygulanan basıncı her yere iletirler.
+? Kütlesi aynı iki deveden birinin ayak tabanı daha geniş. İkisi de kumda yürüyor. Hangisi beklenir?
+= Geniş ayaklı deve kuma daha az batar. | Geniş ayaklı deve kuma daha çok batar. | İki deve de kuma eşit derinlikte batar. | Dar ayaklı deve kuma hiç batmaz.
+> Ağırlıklar eşit olduğu için alanı büyük olanın basıncı küçüktür. Bu yüzden daha az batar.
+? Hangisi basıncı artırmak için yapılmış bir düzenlemedir?
+= Raptiyenin ucunun sivri olması | Traktör tekerleğinin geniş olması | Çantanın askısının kalın olması | Tırların çok tekerlekli olması
+> Sivri uçta alan küçüktür. Parmakla uygulanan kuvvet uçta büyük basınç oluşturur.
+? Bir balık adam, gölde 5 metreden 15 metreye iniyor. Üzerindeki su basıncı kaç katına çıkar?
+= 3 | 5 | 10 | 15
+> Sıvı basıncı derinlikle doğru orantılıdır. 15 ÷ 5 = 3 kat artar.
+? Ağrı Dağı’nın zirvesinde şişesindeki suyu bitirip kapağını kapatan dağcı, deniz kıyısına inince plastik şişenin büzüştüğünü görüyor. Bunun nedeni nedir?
+= Dışarıdaki hava basıncının artması | Şişedeki havanın kapaktan kaçması | Deniz kıyısında yer çekiminin bitmesi | Şişenin ağırlığının iki katına çıkması
+> Aşağıda dışarıdaki hava basıncı daha büyüktür. Şişenin içindeki hava ise zirvedeki düşük basınçta kapatılmıştır.
+T Bir bardaktaki su ile havuzdaki su aynı derinlikte aynı sıvı basıncını yapar.
+> Basınç kabın büyüklüğüne bağlı değildir. Sıvının cinsi ve derinlik aynıysa basınç da aynıdır.
+F Bir kişi iki ayağı üzerinde dururken tek ayağını kaldırırsa yere yaptığı basınç yarıya iner.
+> Ağırlık aynı kalır, alan yarıya iner. Bu yüzden basınç iki katına çıkar.
+
+# @ Madde ve Endüstri
+? Alüminyum parlak ve tel hâline getirilebilir. Kükürt mat, elektriği iletmez ve vurulunca kırılır. Bu bilgilere göre hangisi doğrudur?
+= Alüminyum metal, kükürt ametaldir. | Alüminyum ametal, kükürt metaldir. | İkisi de metaldir. | İkisi de soy gazdır.
+> Metaller parlaktır, tel ve levha hâline gelir. Katı ametaller ise mat ve kırılgandır.
+? Bir mum yanarken fitilin dibindeki mum eriyor, fitilde ise yanma gerçekleşiyor. Bu iki olay için hangisi söylenir?
+= Erime fiziksel, yanma kimyasaldır. | Erime kimyasal, yanma fizikseldir. | İkisi de fiziksel değişimdir. | İkisi de kimyasal değişimdir.
+> Eriyen mum hâlâ mumdur. Yanınca ise karbondioksit ve su buharı gibi yeni maddeler oluşur.
+? Kapalı bir kaba 12 gram A ile 20 gram B konuyor. Tepkime sonunda 28 gram C oluşuyor ve bir miktar B artıyor. Artan B kaç gramdır?
+= 4 | 8 | 12 | 16
+> Toplam kütle korunur: 12 + 20 = 32 gram. 32 − 28 = 4 gram B artmıştır.
+? Bir öğrenci renksiz bir sıvıya mavi turnusol batırıyor, kâğıt kırmızı oluyor. Aynı sıvıyı mermerin üstüne damlatınca köpürme görüyor. Sıvı hangisi olabilir?
+= Sirke | Sabunlu su | Çamaşır suyu | Arı su
+> Mavi turnusolü kırmızıya çeviren ve mermerle gaz çıkaran maddeler asittir. Sirke bir asittir.
+? Tıkalı lavaboyu açan kimyasallar kullanılırken eldiven takılır, asla başka temizlik maddesiyle karıştırılmaz. Bunun nedeni nedir?
+= Cilde zarar vermesi ve zehirli gaz oluşabilmesi | Kokusunun başka kokularla hemen kaybolması | Eldivenin temizleme gücünü iki kat artırması | Karışınca suyun hemen donmaya başlaması
+> Güçlü bazlar cildi yakar. Bazı temizlik maddeleri karışınca zehirli gaz çıkar.
+? Özdeş ısıtıcılarla 100 g ve 200 g su aynı süre ısıtılıyor. İlk sıcaklıkları eşit olduğuna göre son durumda hangisi görülür?
+= 100 g suyun sıcaklığı daha çok artar. | 200 g suyun sıcaklığı daha çok artar. | İkisinin sıcaklığı da eşit artar. | İkisinin de sıcaklığı hiç değişmez.
+> Verilen ısı eşittir. Kütlesi az olan suyun sıcaklığı daha çok yükselir.
+? Meyve üreticileri don beklenen gecelerde ağaçlara su püskürtür. Su donarken meyveleri nasıl korur?
+= Donarken çevresine ısı verir. | Donarken çevresinden ısı alır. | Meyvenin öz ısısını sıfırlar. | Havadaki nemin tamamını yok eder.
+> Su donarken dışarıya ısı verir. Bu ısı, çevredeki sıcaklığın hızla düşmesini önler.
+? Periyodik tabloda bir element 2. periyot, 17. gruptadır. Bu element için hangisi söylenir?
+= İki katmanı vardır, ametaldir. | On yedi katmanı vardır, metaldir. | İki katmanı vardır, soy gazdır. | On yedi katmanı vardır, ametaldir.
+> Periyot numarası katman sayısını verir. 17. grupta ise ametaller bulunur.
+T Türkiye’de bor madeni bol bulunur ve cam, temizlik ürünleri gibi birçok alanda kullanılır.
+> Dünyadaki bor rezervinin büyük bölümü Türkiye’dedir. Bor, sanayide önemli bir ham maddedir.
+F Kimyasal tepkimede atom türleri değiştiği için tepkime sonunda yeni atomlar oluşur.
+> Atomların türü ve sayısı korunur. Yalnızca aralarındaki bağlar kopar ve yeni bağlar oluşur.
+
+# @ Basit Makineler
+? Bir marangoz çiviyi kerpetenle sökerken kolun ucundan tutunca ortasından tuttuğuna göre daha az zorlanıyor. Bunun nedeni nedir?
+= Kuvvet kolunun uzaması | Yük kolunun uzaması | Çivinin hafiflemesi | Yapılan işin azalması
+> Uçtan tutunca kuvvet, destekten daha uzağa uygulanır. Kuvvet kolu uzayınca gereken kuvvet azalır.
+? Kaldıraçlarda I. ortada destek, II. ortada yük, III. ortada kuvvet bulunan tipler vardır. Cımbız, el arabası ve makas hangi sırayla bu tiplere örnektir?
+= III – II – I | I – II – III | II – I – III | III – I – II
+> Cımbızda kuvvet, el arabasında yük, makasta ise destek ortadadır.
+? Hangi araç kuvvetten değil, yoldan ya da hızdan kazanç sağlar?
+= Olta | Ceviz kıracağı | El arabası | Gazoz açacağı
+> Oltada kuvvet, destek ile yük arasındadır. Elin az hareketi oltanın ucunda çok yol aldırır.
+? Tekerlekli sandalye rampası çok dik yapılmış ve çıkmak zor oluyor. Yükseklik aynı kalacaksa ne yapılmalıdır?
+= Rampanın boyu uzatılmalıdır. | Rampanın boyu kısaltılmalıdır. | Rampanın genişliği azaltılmalıdır. | Rampanın yerine merdiven konmalıdır.
+> Yükseklik sabitken eğik düzlem uzadıkça gereken kuvvet azalır, alınan yol artar.
+? Bisiklette pedalın dişlisi 48, arka tekerleğin dişlisi 12 dişe sahip. Pedal 5 tam tur dönerse arka tekerlek kaç tur döner?
+= 20 | 5 | 12 | 60
+> 48 ÷ 12 = 4. Pedalın her turunda tekerlek 4 tur döner: 5 × 4 = 20.
+? İki hareketli ve iki sabit makaradan oluşan bir palangada yükü 4 ip taşıyor. Makara ağırlığı ve sürtünme önemsenmezse 600 N’luk yük kaç N kuvvetle kaldırılır?
+= 150 | 200 | 300 | 600
+> Yük dört ipe paylaşılır. 600 ÷ 4 = 150 N kuvvet yeterlidir.
+? Bir vidanın adımı (dişler arası) küçültülürse vidayı tahtaya sokmak nasıl değişir?
+= Kolaylaşır ama daha çok tur gerekir. | Zorlaşır ama daha az tur gerekir. | Kolaylaşır ve daha az tur gerekir. | Hiçbir şey değişmez.
+> Vida, sarılmış bir eğik düzlemdir. Adım küçülünce kuvvet azalır, alınan yol artar.
+? Büyük kasnak ile küçük kasnağa düz bir kayış takılıyor. Büyük kasnak saat yönünde dönerse küçük kasnak nasıl döner?
+= Saat yönünde ve daha hızlı | Saat yönünde ve daha yavaş | Ters yönde ve daha hızlı | Ters yönde ve daha yavaş
+> Düz bağlı kasnaklar aynı yönde döner. Küçük kasnak aynı sürede daha çok tur atar.
+T Mısır piramitlerinin yapımında ağır taşların rampalarla yükseltildiği düşünülmektedir. Bu rampalar birer eğik düzlemdir.
+> Eğik düzlem, ağır yüklerin daha az kuvvetle yükseğe çıkarılmasını sağlar.
+F Basit makineler hem kuvvetten hem yoldan aynı anda kazanç sağlayabilir.
+> Kuvvetten kazanç varsa yoldan kayıp olur. Bu yüzden işten kazanç sağlanamaz.
+
+# @ Enerji Dönüşümleri ve Çevre Bilimi
+? Bir tarlaya, vücuttan atılamayan bir böcek ilacı sıkılıyor. “Buğday → Çekirge → Kurbağa → Yılan” zincirinde ilaç en yoğun hangi canlının vücudunda birikir?
+= Yılan | Buğday | Çekirge | Kurbağa
+> Her canlı, yediklerindeki ilacı da vücuduna alır. Birikim, zincirin son basamağında en yüksek olur.
+? Seracılar kışın seraya karbondioksit verip lamba yakar. Bu uygulamanın amacı nedir?
+= Fotosentez hızını artırmak | Bitkinin solunumunu durdurmak | Toprağın azotunu azaltmak | Seradaki oksijeni bitirmek
+> Karbondioksit ve ışık fotosentezi hızlandırır. Bitki daha çok besin üretir ve verim artar.
+? Bir yaprağın bir bölümü siyah kâğıtla kapatılıp Güneş’te bekletiliyor. İyot damlatılınca yalnızca açık kalan bölüm mavi-mor oluyor. Bu deney neyi kanıtlar?
+= Nişasta üretimi için ışık gerektiğini | Bitkilerin yalnızca gece solunum yaptığını | Yaprağın kökten daha çok su aldığını | Siyah kâğıdın yaprağa besin verdiğini
+> İyot nişastayı mavi-mor renge boyar. Işık almayan bölümde fotosentez olmamış, nişasta oluşmamıştır.
+? Çok hızlı koşan bir sporcunun kaslarına yeterli oksijen gitmiyor ve kaslarında yanma hissi oluşuyor. Kaslarda hangi olay gerçekleşmiştir?
+= Oksijensiz solunum | Fotosentez | Terleme | Azot bağlanması
+> Oksijen yetmeyince kas hücreleri oksijensiz solunum yapar ve laktik asit oluşur.
+? Baklagiller ekilen tarlada ertesi yıl buğday verimi artıyor. Baklagil köklerindeki bakterilerin katkısı nedir?
+= Havadaki azotu toprağa bağlamaları | Topraktaki suyu buharlaştırmaları | Buğdayın tohumlarını taşımaları | Havadaki oksijeni tüketmeleri
+> Bitkiler havadaki azotu doğrudan kullanamaz. Bu bakteriler azotu kullanılabilir hâle getirir.
+? Bir ailenin ekolojik ayak izini en çok büyüten davranış hangisidir?
+= Kısa yola bile arabayla gitmek | Eski kıyafetleri onarıp giymek | Pazardan mevsim sebzesi almak | Çöpleri türüne göre ayırmak
+> Fosil yakıt kullanmak doğadan çok kaynak tüketir ve karbondioksit salar.
+? Ozon tabakası inceldiğinde yeryüzünde doğrudan hangisi artar?
+= Yere ulaşan zararlı ışınlar | Topraktaki azot miktarı | Denizlerin tuz oranı | Rüzgârın ortalama hızı
+> Ozon, Güneş’in zararlı mor ötesi ışınlarını tutar. İncelince bu ışınlar yeryüzüne daha çok ulaşır.
+? Bir gölde su bitkileri ve onlarla beslenen küçük balıklar var. Göle büyük bir yırtıcı balık türü bırakılıyor. İlk sonuç hangisi olur?
+= Küçük balıklar azalır, su bitkileri çoğalır. | Küçük balıklar çoğalır, su bitkileri azalır. | Küçük balıklarla su bitkileri birlikte artar. | Su bitkileri bir anda bütünüyle yok olur.
+> Yırtıcı, küçük balıkları yer. Onlar azalınca bitkiler daha az yenir ve çoğalır.
+T Ayrıştırıcı canlılar olmasaydı ölü bitki ve hayvan kalıntıları doğada birikirdi.
+> Bakteri ve mantar gibi ayrıştırıcılar kalıntıları parçalar, maddeleri doğaya geri kazandırır.
+F Bitkiler gündüz yalnızca fotosentez, gece yalnızca solunum yapar.
+> Bitkiler solunumu gece gündüz sürdürür. Fotosentez ise ışık varken gerçekleşir.
+
+# @ Elektrik Yükleri ve Elektrik Enerjisi
+? A cismi B’yi itiyor, B cismi C’yi çekiyor. C’nin yükü pozitif olduğuna göre A’nın yükü nedir?
+= Negatif | Pozitif | Nötr | Belirlenemez
+> C, B’yi çektiği için B negatif ya da nötrdür. A onu ittiğine göre B yüklüdür: B de A da negatiftir.
+? Yünlü kazağını karanlıkta çıkaran Ece, küçük kıvılcımlar görüyor ve çıtırtı duyuyor. Bunun nedeni nedir?
+= Sürtünmeyle biriken yüklerin boşalması | Kazağın ipliklerinin alev alması | Odadaki havanın birden soğuması | Kazağın mıknatıs özelliği kazanması
+> Sürtünen kumaş ve saç arasında yük birikir. Bu yükler boşalırken kıvılcım oluşur.
+? Yakıt tankerlerinin arkasında yere değen bir zincir bulunur. Bu zincirin görevi hangisidir?
+= Biriken elektrik yükünü toprağa aktarmak | Aracın hızını yokuşta azaltmak | Tekerleklerin yola tutunmasını sağlamak | Tankerin ağırlığını yere dağıtmak
+> Sürtünmeyle biriken yük kıvılcım çıkarabilir. Zincir topraklama yaparak yangını önler.
+? Nötr bir cam çubuk ipek kumaşa sürtülünce pozitif yükleniyor. Bu sırada ne olmuştur?
+= Çubuktan kumaşa negatif yük geçmiştir. | Kumaştan çubuğa pozitif yük geçmiştir. | Çubukta yeni pozitif yükler oluşmuştur. | Kumaş ile çubuk nötr kalmıştır.
+> Sürtünmede yalnızca negatif yükler geçer. Negatif yük kaybeden çubuk pozitif olur.
+? Bir hidroelektrik santralde baraj suyu yüksekten düşüp türbini döndürür, jeneratör elektrik üretir. Enerji dönüşümlerinin sırası hangisidir?
+= Potansiyel – kinetik – elektrik | Kinetik – potansiyel – elektrik | Elektrik – kinetik – potansiyel | Kimyasal – ısı – elektrik
+> Yüksekteki su potansiyel enerjiye sahiptir. Düşerken bu enerji kinetiğe, jeneratörde elektriğe dönüşür.
+? Fırtınada açık arazide kalan bir kişi yıldırımdan korunmak için ne yapmalıdır?
+= Ağaçtan uzakta çömelmeli | Tek bir ağacın altına sığınmalı | Yüksek bir tepeye çıkmalı | Metal bir direğe tutunmalı
+> Yıldırım çoğunlukla yüksek noktalara düşer. Ağaç, tepe ve metal direk tehlikelidir.
+? 10 W’lık LED lamba, 60 W’lık lamba kadar ışık veriyor. Lambalar günde 5 saat yanıyor. LED kullanılırsa 30 günde kaç kWh enerji tasarruf edilir?
+= 7,5 | 1,5 | 9 | 15
+> Fark 50 W’tır. 50 × 5 × 30 = 7.500 Wh, yani 7,5 kWh eder.
+T Sigorta, devreden geçen akım tehlikeli biçimde artınca devreyi keserek yangını önler.
+> Aşırı akım telleri ısıtır. Sigorta akımı keser ve hem evi hem cihazları korur.
+F Nötr bir cismin içinde hiç elektrik yükü yoktur.
+> Nötr cisimde pozitif ve negatif yükler vardır, sayıları birbirine eşittir.

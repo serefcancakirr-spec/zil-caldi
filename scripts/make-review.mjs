@@ -19,7 +19,8 @@ for (const file of readdirSync(new URL('scripts/own/', root)).filter((f) => f.en
   const [grade, slug] = id.split('-');
   const pool = JSON.parse(readFileSync(new URL(`src/questions/${id}.json`, root), 'utf8'));
   const lines = readFileSync(new URL(`scripts/own/${file}`, root), 'utf8').split('\n');
-  const old = since ? (execFileSync('git', ['show', `${since}:scripts/own/${file}`], { cwd: root, encoding: 'utf8' }).match(/^[?TF] /gm) ?? []).length : 0;
+  const inRef = since && execFileSync('git', ['ls-tree', since, `scripts/own/${file}`], { cwd: root, encoding: 'utf8' }) !== ''; // a new file: all of it
+  const old = inRef ? (execFileSync('git', ['show', `${since}:scripts/own/${file}`], { cwd: root, encoding: 'utf8' }).match(/^[?TF] /gm) ?? []).length : 0;
   let n = 0, html = '', q = '';
   for (const line of lines) {
     const rest = esc(line.slice(2).trim());

@@ -111,7 +111,7 @@
   "id": "8-turkce",
   "grade": "8",
   "subject": "Türkçe",
-  "count": 213
+  "count": 230
  },
  {
   "id": "8-matematik",
@@ -123,19 +123,19 @@
   "id": "8-fen",
   "grade": "8",
   "subject": "Fen Bilimleri",
-  "count": 139
+  "count": 210
  },
  {
   "id": "8-inkilap",
   "grade": "8",
   "subject": "T.C. İnkılap Tarihi",
-  "count": 135
+  "count": 210
  },
  {
   "id": "8-din",
   "grade": "8",
   "subject": "Din Kültürü ve Ahlak Bilgisi",
-  "count": 98
+  "count": 150
  },
  {
   "id": "8-ingilizce",

@@ -1,0 +1,52 @@
+# @ Paragraf
+? “Dedemin bahçesinde en çok meyve veren ağaç, en çok budanan ağaçtı. Çocukken buna üzülürdüm. Şimdi, vazgeçtiğim her gereksiz işten sonra o ağacı hatırlıyorum.” Bu metinde asıl anlatılmak istenen nedir?
+= Gereksizden vazgeçmek insanı geliştirir. | Ağaçlar çocuklar tarafından sulanmalıdır. | Çocukluk anıları zamanla unutulur gider. | Meyve ağaçları hiçbir zaman budanmamalıdır.
+> Budanan ağacın çok meyve vermesi, gereksiz işleri bırakan insanın verimli olmasına benzetilmiştir.
+? (I) Ertesi sabah toprağı yine kurumuştu. (II) Dedem bana küçük bir fide verdi. (III) Fideyi bahçenin köşesine dikip suladım. (IV) O günden sonra onu her akşam suladım. Bu cümleler nasıl sıralanırsa anlamlı bir metin olur?
+= II – III – I – IV | II – I – IV – III | III – II – I – IV | I – III – II – IV
+> Önce fide verilir, sonra dikilir. “Yine kurumuştu” sözü dikip sulamadan sonra gelir.
+? “Usta, kırılan vazoyu altın tozuyla birleştirdi. Çatlakları saklamadı, parlattı. Vazo artık eskisinden değerliydi; çünkü bir hikâyesi vardı.” Bu metinden hangi sonuç çıkarılabilir?
+= Yaşanan zorluklar insana değer katabilir. | Kırılan eşyaların yenisini almak gerekir. | Ustalar yalnızca altınla çalışmayı sever. | Hatalarımızı herkesten saklamak gerekir.
+> Vazonun çatlakları, yaşanan zorluklara benzetilmiştir. Onlar saklanmayınca değer kazanmıştır.
+? (I) Karıncalar yiyecek bulunca yol boyunca koku bırakır. (II) Diğerleri bu kokuyu izleyerek yiyeceğe ulaşır. (III) Karıncaların altı bacağı vardır. (IV) Yiyecek bitince koku da yavaş yavaş kaybolur. Hangi cümle metnin akışını bozar?
+= III | I | II | IV
+> Metin karıncaların koku ile haberleşmesini anlatır. Bacak sayısı bu konunun dışındadır.
+? “Sınıfta iki öğrenci vardı: Biri her soruya hemen parmak kaldırır, biri önce defterine bir şeyler yazardı. Yıl sonunda öğretmen, en iyi soruların o defterden çıktığını söyledi.” Bu metinde hangi davranış övülmektedir?
+= Konuşmadan önce düşünmek | Her soruya hemen cevap vermek | Defteri düzenli kaplamak | Öğretmenle sık sık konuşmak
+> Defterine yazan öğrenci önce düşünür. En iyi soruların ondan çıkması bu davranışı över.
+? “Deniz feneri gemilere nereye gideceklerini söylemez. Yalnızca kayaların nerede olduğunu gösterir. İyi bir öğretmen de böyledir.” Yazar, iyi öğretmenin hangi özelliğini anlatıyor?
+= Tehlikeyi gösterip kararı öğrenciye bırakması | Öğrencinin yerine bütün kararları alması | Öğrenciyi her zaman uzaktan izlemesi | Derslerini deniz kenarında anlatması
+> Fener yolu seçmez, yalnızca tehlikeyi gösterir. Öğretmen de karar vermeyi öğrenciye bırakır.
+? “Penguenler suda hızlıdır. Kanatlarını kürek gibi kullanıp saatte onlarca kilometre hıza ulaşırlar. Oysa karada ----.” Boş bırakılan yere hangisi getirilmelidir?
+= ağır ve sallana sallana yürürler | balıkları sudakinden hızlı yakalarlar | yüzgeçleriyle daha da hızlanırlar | saatlerce durmadan uçabilirler
+> “Oysa” karşıt bir düşünce getirir. Sudaki hızın karşıtı, karada ağır yürümektir.
+? “Bisikletim eskiydi, zili de çalmıyordu. Yine de yokuş aşağı inerken dünyanın en hızlı çocuğu bendim. Rüzgâr yüzüme çarptıkça kahkaha atıyordum.” Bu metinde anlatıcının duygusu hangisidir?
+= Coşku | Kaygı | Kıskançlık | Pişmanlık
+> “Kahkaha atıyordum” ve “en hızlı çocuk bendim” sözleri çocuğun coşkusunu gösterir.
+? “Eski evin kapısı gıcırdayarak açıldı. Duvarda sararmış fotoğraflar, köşede tozlu bir piyano vardı. Perdelerden sızan ışık, yerdeki halının solgun çiçeklerine düşüyordu.” Bu metinde hangi anlatım biçimi ağır basar?
+= Betimleme | Tartışma | Açıklama | Kanıtlama
+> Evin görünüşü, okurun gözünde canlanacak biçimde ayrıntılarla anlatılmıştır.
+? “Kimileri okulda telefonun tamamen yasak olmasını istiyor. Bence bu çözüm değil. Yasak, telefonu çantaya saklatır; doğru kullanmayı öğretmez.” Yazar bu metinde ne yapıyor?
+= Bir görüşe karşı çıkıp kendi düşüncesini savunuyor | Başından geçen bir olayı sırasıyla anlatıyor | Bir telefonun görünüşünü ayrıntılarla çiziyor | Bilimsel bir araştırmanın sonucunu aktarıyor
+> “Bence bu çözüm değil.” cümlesiyle karşı görüş belirtiliyor. Bu, tartışma anlatımıdır.
+? “Baykuşun kanat tüylerinin kenarı tarak gibi saçaklıdır. Bu saçaklar havayı böler ve sesi azaltır. Mühendisler rüzgâr türbinlerinin kanatlarını tasarlarken bu özellikten yararlanıyor.” Metinde anlatılan hangisidir?
+= Doğadan esinlenerek geliştirilen bir çözüm | Baykuşların soyunun tükenme nedenleri | Rüzgâr türbinlerinin elektrik üretimi | Kuşların göç ederken izlediği yollar
+> Baykuş kanadındaki özellik, daha sessiz türbin yapımında kullanılıyor. Metin bu ilişkiyi anlatır.
+? “Kahvaltıda yumurta yiyenlerin daha başarılı olduğu söyleniyor. Belki de düzenli kahvaltı yapanlar, düzenli çalışan öğrencilerdir.” Yazar bu metinde neyi sorguluyor?
+= Yumurtanın başarının asıl nedeni olduğunu | Kahvaltının sabah yapılması gerektiğini | Öğrencilerin yumurtayı sevdiğini | Düzenli çalışmanın yararlı olduğunu
+> Yazar başarının başka bir nedeni olabileceğini söylüyor. Böylece ilk açıklamaya kuşkuyla bakıyor.
+? “Bir kitabı ikinci kez okuduğumda satırlar aynıydı ama ben aynı değildim. İlkinde güldüğüm yerde bu kez durup düşündüm.” Bu metne göre ikinci okuyuşta değişen nedir?
+= Okurun bakışı | Kitabın konusu | Yazarın üslubu | Metnin uzunluğu
+> “Satırlar aynıydı ama ben aynı değildim.” cümlesi, değişenin okur olduğunu söyler.
+? “Şehrin en eski çınarı fırtınada devrildi. Belediye gövdesini kaldırmadı; içini oyup çocuklar için bir tünel yaptı. Kuşlar gitti ama kahkahalar geldi.” Bu metinden hangisi çıkarılamaz?
+= Çınarın yerine yeni bir ağaç dikildiği | Çınarın bir fırtınada devrildiği | Çocukların tünelde eğlendiği | Ağacın gövdesinin değerlendirildiği
+> Metinde yeni bir ağaç dikildiği söylenmiyor. Öteki bilgilerin hepsi metinde var.
+? “(I) Kâğıt, Çin’de bulundu. (II) Oradan ticaret yollarıyla batıya yayıldı. (III) Bugün kâğıdın geri dönüşümü ormanları koruyor. (IV) Eski kâğıtlar hamur yapılıp yeniden kullanılıyor.” Bu metin ikiye bölünürse ikinci paragraf hangi cümleyle başlar?
+= III | I | II | IV
+> İlk iki cümle kâğıdın tarihini, sonraki ikisi geri dönüşümünü anlatır. Konu orada değişir.
+? “Babam sorularıma hiç doğrudan cevap vermezdi. ‘Sence?’ derdi yalnızca. O zamanlar kızardım. Şimdi bir sorunla karşılaşınca ilk o sesi duyuyorum.” Babasının davranışı anlatıcıya ne kazandırmıştır?
+= Kendi başına düşünme alışkanlığı | Babasına kızma alışkanlığı | Her soruyu hızla geçme becerisi | Başkalarına öğüt verme isteği
+> “Sence?” sorusu anlatıcıyı cevabı kendisi aramaya yöneltmiştir.
+? “Geçen yıl kurduğumuz okul bahçesinde 12 kök domates vardı, 4’ü kurudu. Bu yıl damla sulama yaptık; 20 kökten yalnızca 2’si kurudu.” Bu metindeki bilgilere göre hangisi söylenebilir?
+= Bu yıl kuruyan fide sayısı azalmıştır. | Bu yıl geçen yıldan az domates dikilmiştir. | Geçen yıl bahçede damla sulama yapılmıştır. | Geçen yıl dikilen fidelerin yarısı kurumuştur.
+> Geçen yıl 4, bu yıl 2 fide kurumuştur. Bu yıl dikilen fide sayısı ise daha fazladır.

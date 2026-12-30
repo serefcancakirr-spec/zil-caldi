@@ -16,10 +16,10 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Türkiye’de kış aylarında Güneş ışınlarının yere daha eğik gelmesinin sonucu aşağıdakilerden hangisidir?",
    "options": [
-    "Birim yüzeye düşen enerji miktarının azalması",
+    "Birim yüzeye düşen enerjinin azalması",
     "Gündüz sürelerinin uzaması",
     "Dünya’nın Güneş’ten uzaklaşması",
-    "Güneş’in daha fazla enerji yayması"
+    "Güneş’in yaydığı toplam enerjinin artması"
    ],
    "explanation": "Eğik gelen ışınlar daha geniş bir alana yayılır; birim yüzeye düşen enerji azalır ve hava soğur. Kışın gündüzler kısalır; Güneş’ten uzaklık mevsimlerin nedeni değildir."
   },
@@ -27,7 +27,7 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Aşağıdakilerden hangisi iklim ile ilgili bir ifadedir?",
    "options": [
-    "Akdeniz Bölgesi’nde yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.",
+    "Akdeniz kıyılarında yazlar kurak geçer.",
     "Yarın İstanbul’da sağanak yağış bekleniyor.",
     "Bugün Ankara’da hava sıcaklığı 5 °C.",
     "Bu hafta sonu Erzurum’da kar yağacak."
@@ -38,7 +38,7 @@
    "theme": "DNA ve Genetik Kod",
    "prompt": "DNA ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
    "options": [
-    "Hücrenin yönetimini sağlayan ve kalıtsal özellikleri taşıyan moleküldür.",
+    "Kalıtsal bilgiyi taşıyan moleküldür.",
     "Yalnızca insan hücrelerinde bulunur.",
     "Nükleotitleri yalnızca adenin ve timin bazlarından oluşur.",
     "Bir hücrede yalnızca bir tane gen bulunur."
@@ -104,8 +104,8 @@
    "theme": "Madde ve Endüstri",
    "prompt": "Periyodik tabloda aynı grupta (aynı dikey sütunda) bulunan elementlerle ilgili aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Kimyasal özellikleri birbirine benzerdir.",
-    "Atom numaraları aynıdır.",
+    "Kimyasal özellikleri benzerdir.",
+    "Atom numaraları birbirine eşittir.",
     "Hepsi metaldir.",
     "Kütleleri birbirine eşittir."
    ],
@@ -148,7 +148,7 @@
    "theme": "Basit Makineler",
    "prompt": "Sabit makara ile ilgili aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Kuvvetin yönünü değiştirir, kuvvetten kazanç sağlamaz.",
+    "Yalnızca kuvvetin yönünü değiştirir.",
     "Kuvvetten iki kat kazanç sağlar.",
     "Yükün daha kısa yoldan kaldırılmasını sağlar.",
     "İşten kazanç sağlar."
@@ -181,7 +181,7 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Oksijenli solunum ile ilgili aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Besinlerdeki enerji açığa çıkar, karbondioksit ve su oluşur.",
+    "Karbondioksit ve su oluşur.",
     "Yalnızca bitki hücrelerinde gerçekleşir.",
     "Işık enerjisi olmadan gerçekleşemez.",
     "Bu olay sonucunda oksijen üretilir."
@@ -192,7 +192,7 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Aşağıdakilerden hangisi küresel ısınmayı azaltmaya yönelik bir davranıştır?",
    "options": [
-    "Kısa mesafelerde araba yerine yürümeyi ya da bisikleti tercih etmek",
+    "Araba yerine bisiklet kullanmak",
     "Odadan çıkarken ışıkları açık bırakmak",
     "Ağaç keserek yeni yollar açmak",
     "Fosil yakıt kullanımını artırmak"
@@ -203,7 +203,7 @@
    "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
    "prompt": "Can, saçına sürttüğü plastik tarağı küçük kâğıt parçalarına yaklaştırınca kâğıtların tarağa yapıştığını görüyor. Bu durumun doğru açıklaması aşağıdakilerden hangisidir?",
    "options": [
-    "Tarak sürtünme ile elektrikle yüklenmiş ve nötr kâğıtları çekmiştir.",
+    "Yüklenen tarak nötr kâğıtları çekmiştir.",
     "Tarak mıknatıslanmış ve kâğıtları çekmiştir.",
     "Kâğıtlar tarakla aynı cins yükle yüklenmiştir.",
     "Tarak sürtünme ile nötr hâle gelmiştir."
@@ -214,10 +214,10 @@
    "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
    "prompt": "Aşağıdaki ev aletlerinden hangisi elektrik enerjisini çoğunlukla ısı enerjisine dönüştürür?",
    "options": [
-    "Elektrikli su ısıtıcısı",
-    "Vantilatör",
+    "Su ısıtıcısı",
+    "Tavan vantilatörü",
     "Televizyon",
-    "Mikser"
+    "Mutfak mikseri"
    ],
    "explanation": "Su ısıtıcısı elektrik enerjisini ısıya dönüştürür. Vantilatör ve mikser elektriği çoğunlukla hareket enerjisine, televizyon ışık ve ses enerjisine dönüştürür."
   },
@@ -280,10 +280,10 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Arjantin’de yaşayan bir öğrenci, okulların temmuz ayında kış tatiline girdiğini anlatıyor. Bunun nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Arjantin Güney Yarım Küre’de olduğu için temmuzda güneş ışınları oraya eğik gelir.",
-    "Temmuz ayında Dünya Güneş’ten en uzak konumdadır.",
-    "Arjantin’de Dünya’nın ekseni farklı yöne eğiktir.",
-    "Temmuz ayında Güney Yarım Küre’de gündüzler en uzundur."
+    "Güney Yarım Küre’ye ışınların eğik gelmesi",
+    "Dünya’nın temmuzda Güneş’ten en uzak olması",
+    "Dünya’nın ekseninin Arjantin’de farklı olması",
+    "Güney Yarım Küre’de gündüzlerin en uzun olması"
    ],
    "explanation": "Temmuzda güneş ışınları Kuzey Yarım Küre’ye dike yakın, Güney Yarım Küre’ye eğik gelir; bu yüzden orada kış yaşanır. Mevsimlerin nedeni Güneş’e uzaklık değil, ışınların geliş açısıdır."
   },
@@ -291,7 +291,7 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "21 Haziran günü öğle vakti, aynı boydaki iki çubuğun Ankara’daki ve Sidney’deki (Avustralya) gölgeleri karşılaştırılıyor. Aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Ankara’daki gölge daha kısadır, çünkü güneş ışınları Ankara’ya dike daha yakın gelir.",
+    "Ankara’daki gölge kısadır, ışınlar daha dik gelir.",
     "Sidney’deki gölge daha kısadır, çünkü orada yaz mevsimi yaşanır.",
     "İki gölge eşittir, çünkü aynı gün ve aynı saattir.",
     "Ankara’daki gölge daha uzundur, çünkü Ankara Ekvator’a daha uzaktır."
@@ -368,10 +368,10 @@
    "theme": "DNA ve Genetik Kod",
    "prompt": "Aşağıdakilerden hangisi genetik mühendisliği uygulamasına örnektir?",
    "options": [
-    "İnsanın insülin genini bakteriye aktararak insülin ilacı üretmek",
+    "Bakteriye insan geni aktararak insülin üretmek",
     "Sütün sıcakta bekleyince ekşimesi",
     "Meyveleri kurutarak uzun süre saklamak",
-    "Bir bitkiyi güneşli bir yere koyarak daha hızlı büyütmek"
+    "Bir bitkiyi güneşli yere koyarak hızlı büyütmek"
    ],
    "explanation": "Genetik mühendisliği, bir canlının genlerinin değiştirilmesi ya da başka bir canlıya aktarılmasıdır. İnsülin geninin bakteriye aktarılması bunun bilinen bir örneğidir. Diğerlerinde genlere müdahale yoktur."
   },
@@ -379,10 +379,10 @@
    "theme": "Basınç",
    "prompt": "Katıların yaptığı basınç aşağıdakilerden hangilerine bağlıdır?",
    "options": [
-    "Cismin ağırlığına ve yüzeye temas eden alanına",
+    "Cismin ağırlığına ve temas alanına",
     "Yalnızca cismin hacmine",
     "Cismin rengine ve sıcaklığına",
-    "Yalnızca cismin yüksekliğine"
+    "Yalnızca cismin yerden yüksekliğine"
    ],
    "explanation": "Katı basıncı = ağırlık ÷ yüzey alanı. Ağırlık arttıkça basınç artar, yüzey alanı arttıkça basınç azalır."
   },
@@ -544,9 +544,9 @@
    "theme": "Basit Makineler",
    "prompt": "Aşağıdakilerden hangisi eğik düzleme örnektir?",
    "options": [
-    "Bir kamyona yük çıkarmak için kullanılan rampa",
+    "Kamyona yük çıkarma rampası",
     "Tahterevalli",
-    "Fındık kıracağı",
+    "Kollu fındık ve ceviz kıracağı",
     "Sabit makara"
    ],
    "explanation": "Rampa, yükü dikey kaldırmak yerine eğimli bir yoldan çıkarmayı sağlayan eğik düzlemdir. Tahterevalli ve fındık kıracağı kaldıraçtır."
@@ -599,7 +599,7 @@
    "theme": "Basit Makineler",
    "prompt": "El arabasında destek noktası tekerlektir, yük ortadaki kasadadır, kuvvet ise kolların ucundan uygulanır. El arabası için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Kuvvet kolu yük kolundan uzun olduğu için kuvvetten kazanç sağlanır.",
+    "Kuvvetten kazanç sağlanır.",
     "Kuvvet kolu kısa olduğu için kuvvetten kayıp vardır.",
     "Yük kolu kuvvet kolundan uzundur.",
     "Yoldan kazanç sağlanır."
@@ -654,8 +654,8 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Hamur mayalandığında kabarır. Hamurdaki maya mantarlarının hamuru kabartmasının nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Oksijensiz solunum (fermantasyon) ile karbondioksit gazı üretmeleri",
-    "Fotosentez yaparak oksijen gazı üretmeleri",
+    "Oksijensiz solunumla karbondioksit üretmeleri",
+    "Fotosentez yaparak bol oksijen gazı üretmeleri",
     "Hamurdaki suyu buharlaştırmaları",
     "Ayrıştırma yaparak azot gazı üretmeleri"
    ],
@@ -665,7 +665,7 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Asit yağmurlarının oluşmasının temel nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Fosil yakıtların yakılmasıyla havaya karışan kükürt ve azot oksit gazları",
+    "Fosil yakıtlardan çıkan gazlar",
     "Ozon tabakasının kalınlaşması",
     "Ağaçlandırma çalışmaları",
     "Rüzgâr santrallerinin çalışması"
@@ -676,7 +676,7 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Hava almayan iki cam fanustan birine yalnızca bir fare, diğerine bir fare ile yeşil bir bitki konuyor ve ikisi de aydınlık bir ortamda bırakılıyor. Bitkili fanustaki farenin daha uzun süre yaşamasının nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Bitkinin fotosentezle, farenin solunumunda kullandığı oksijeni üretmesi",
+    "Bitkinin fotosentezle oksijen üretmesi",
     "Bitkinin fareye besin olması",
     "Farenin bitkili fanusta hiç oksijen kullanmaması",
     "Bitkinin fanustaki karbondioksiti artırması"
@@ -720,7 +720,7 @@
    "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
    "prompt": "Topraklama aşağıdakilerden hangisidir?",
    "options": [
-    "Yüklü bir cismin fazla yükünü toprağa aktararak nötr hâle getirilmesi",
+    "Fazla yükün toprağa aktarılması",
     "Bir cismin daha fazla yükle yüklenmesi",
     "Elektriğin bir pilde depolanması",
     "Bir cismin mıknatıs hâline getirilmesi"
@@ -775,7 +775,7 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Mevsimlerin oluşmasının temel nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Dünya’nın dönme ekseninin eğik olması ve Güneş etrafında dolanması",
+    "Dünya’nın eğik bir eksenle dolanması",
     "Dünya’nın Güneş’e bazen çok yaklaşıp bazen çok uzaklaşması",
     "Ay’ın Dünya etrafında dolanması",
     "Dünya’nın kendi ekseni etrafında dönmesi"
@@ -797,10 +797,10 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Bir öğrenci el fenerini masaya önce dik, sonra eğik tutuyor. Eğik tuttuğunda ışığın daha geniş bir alana yayıldığını görüyor.\nBu etkinlik mevsimlerle ilgili hangi durumu açıklar?",
    "options": [
-    "Eğik gelen ışınlar birim alana daha az enerji verdiği için o yer daha az ısınır.",
-    "Eğik gelen ışınlar daha çok enerji taşır.",
-    "Işığın geldiği açı sıcaklığı etkilemez.",
-    "Dik gelen ışınlar daha geniş alanı aydınlatır."
+    "Eğik gelen ışınların yeri daha az ısıttığını",
+    "Eğik gelen ışınların daha çok enerji taşıdığını",
+    "Işığın geldiği açının sıcaklığı etkilemediğini",
+    "Dik gelen ışınların geniş alanı aydınlattığını"
    ],
    "explanation": "Aynı ışık eğik geldiğinde daha geniş bir alana yayılır; birim alana düşen enerji azalır. Bu yüzden güneş ışınlarının eğik geldiği yerler ve mevsimler daha soğuktur."
   },
@@ -830,7 +830,7 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Aşağıdakilerden hangisi iklim için söylenebilir?",
    "options": [
-    "Antalya’da yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.",
+    "Antalya’da yazlar sıcak ve kurak geçer.",
     "Bugün İzmir’de öğleden sonra sağanak yağış bekleniyor.",
     "Yarın Erzurum’da kar yağışı olacak.",
     "Bu akşam rüzgâr kuzeyden esecek."
@@ -852,7 +852,7 @@
    "theme": "Mevsimler ve İklim",
    "prompt": "Dünya’nın dönme ekseninin eğikliği bugünkünden daha fazla olsaydı Türkiye’de aşağıdakilerden hangisi gerçekleşirdi?",
    "options": [
-    "Yaz ile kış arasındaki sıcaklık farkı artardı.",
+    "Yaz ile kışın sıcaklık farkı artardı.",
     "Mevsimler tamamen ortadan kalkardı.",
     "Gece ile gündüz oluşmazdı.",
     "Bir yıl daha kısa sürerdi."
@@ -929,7 +929,7 @@
    "theme": "DNA ve Genetik Kod",
    "prompt": "Aynı bitkiden alınan çeliklerle yetiştirilen iki fesleğenden biri gölgede, diğeri güneşli bir yerde büyütülüyor. Güneşteki fesleğenin yaprakları daha koyu yeşil oluyor.\nBu farkın nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Modifikasyon: çevre koşulları genlerin işleyişini etkilemiştir, kalıtsal değildir.",
+    "Modifikasyon: genlerin işleyişi değişmiştir.",
     "Mutasyon: bitkilerin DNA’sı değişmiştir.",
     "Adaptasyon: bitki birkaç günde yeni bir türe dönüşmüştür.",
     "Çaprazlama: iki bitkinin genleri karışmıştır."
@@ -940,10 +940,10 @@
    "theme": "DNA ve Genetik Kod",
    "prompt": "Aşağıdakilerden hangisi mutasyona neden olabilecek etkenlerden biridir?",
    "options": [
-    "Uzun süre koruyucusuz güneş ışığına (morötesi ışınlara) maruz kalmak",
+    "Uzun süre morötesi ışın almak",
     "Düzenli spor yapmak",
     "Bol su içmek",
-    "Dengeli beslenmek"
+    "Her öğünde dengeli beslenmek"
    ],
    "explanation": "Morötesi ışınlar, radyasyon ve bazı kimyasallar DNA’ya zarar vererek mutasyona yol açabilir. Diğer seçenekler sağlıklı yaşam alışkanlıklarıdır."
   },
@@ -995,7 +995,7 @@
    "theme": "Basınç",
    "prompt": "Kar ayakkabılarının tabanının geniş yapılmasının amacı nedir?",
    "options": [
-    "Kişinin kara uyguladığı basıncı azaltıp kara batmasını önlemek",
+    "Kara yapılan basıncı azaltmak",
     "Kişinin ağırlığını azaltmak",
     "Kara uygulanan basıncı artırmak",
     "Ayakkabının daha hızlı kaymasını sağlamak"
@@ -1028,7 +1028,7 @@
    "theme": "Basınç",
    "prompt": "Barajların duvarları alt kısımlarda daha kalın yapılır.\nBunun nedeni aşağıdakilerden hangisidir?",
    "options": [
-    "Sıvı basıncı derinlikle arttığı için alt kısımlar daha büyük basınca dayanmalıdır.",
+    "Sıvı basıncı derinlikle arttığı için",
     "Suyun yüzeyindeki basınç daha büyük olduğu için",
     "Açık hava basıncı en çok barajın tabanına etki ettiği için",
     "Barajın üst kısmına daha çok su değdiği için"
@@ -1039,7 +1039,7 @@
    "theme": "Basınç",
    "prompt": "Pipetle meyve suyu içerken meyve suyunun ağza doğru yükselmesini sağlayan nedir?",
    "options": [
-    "Pipetin içindeki hava çekilince açık hava basıncının sıvıyı yukarı itmesi",
+    "Açık hava basıncının sıvıyı itmesi",
     "Ağzın sıvıyı mıknatıs gibi çekmesi",
     "Sıvı basıncının yukarı doğru artması",
     "Meyve suyunun ağırlığının azalması"
@@ -1061,7 +1061,7 @@
    "theme": "Basınç",
    "prompt": "Aynı yükseklikte tatlı su ve tuzlu su ile dolu iki özdeş kabın tabanlarındaki sıvı basınçları karşılaştırılıyor.\nAşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Tuzlu suyun tabanındaki basınç daha büyüktür; çünkü yoğunluğu daha büyüktür.",
+    "Yoğunluğu büyük olan tuzlu suyunki daha büyüktür.",
     "Tatlı suyun tabanındaki basınç daha büyüktür; çünkü daha saftır.",
     "Sıvı yükseklikleri aynı olduğu için basınçlar eşittir.",
     "Basınç yalnızca kabın genişliğine bağlıdır."
@@ -1072,7 +1072,7 @@
    "theme": "Basınç",
    "prompt": "Hidrolik bir araba kaldırıcıda küçük pistona kuvvet uygulanınca büyük piston arabayı kaldırıyor.\nBu düzenek aşağıdaki ilkelerden hangisine dayanır?",
    "options": [
-    "Sıvılar üzerlerine uygulanan basıncı her yöne aynen iletir.",
+    "Sıvılar basıncı her yöne aynen iletir.",
     "Gazlar sıkıştırılınca basınçları azalır.",
     "Katılar basıncı yalnızca kuvvetin yönünde iletir.",
     "Sıvı basıncı yalnızca kabın tabanına etki eder."
@@ -1138,7 +1138,7 @@
    "theme": "Madde ve Endüstri",
    "prompt": "Mide ekşimesi yaşayan bir kişiye doktor mide ilacı veriyor.\nBu ilacın etkisi aşağıdakilerden hangisi ile açıklanır?",
    "options": [
-    "İlaçtaki baz, midedeki fazla asidi nötrleştirir.",
+    "İlaçtaki baz, asidi nötrleştirir.",
     "İlaçtaki asit, midedeki bazı artırır.",
     "İlaç midedeki asidi buharlaştırır.",
     "İlaç mideyi soğutarak asidi dondurur."
@@ -1150,7 +1150,7 @@
    "prompt": "Isı alan bir maddenin sıcaklığı için aşağıdakilerden hangisi her zaman doğrudur?",
    "options": [
     "Hâl değiştirirken sıcaklığı sabit kalır.",
-    "Isı aldıkça sıcaklığı hep artar.",
+    "Isı aldığı sürece sıcaklığı hep artar.",
     "Hâl değiştirirken sıcaklığı artar.",
     "Isı alan maddenin sıcaklığı azalır."
    ],
@@ -1160,7 +1160,7 @@
    "theme": "Madde ve Endüstri",
    "prompt": "Kütleleri eşit su ve zeytinyağına eşit süre aynı ısıtıcıyla ısı veriliyor. Zeytinyağının sıcaklığı daha çok artıyor.\nBu durum aşağıdakilerden hangisi ile açıklanır?",
    "options": [
-    "Suyun öz ısısı zeytinyağının öz ısısından büyüktür.",
+    "Suyun öz ısısı daha büyüktür.",
     "Zeytinyağının kütlesi daha büyüktür.",
     "Suya daha az ısı verilmiştir.",
     "Zeytinyağı ısıyı hiç iletmez."
@@ -1182,7 +1182,7 @@
    "theme": "Madde ve Endüstri",
    "prompt": "Kireç taşı (kalsiyum karbonat) ısıtılınca kalsiyum oksit ve karbondioksit gazı oluşuyor. Açık kapta ısıtılan 100 g kireç taşından 56 g katı kalıyor.\nBu deneyle ilgili hangisi doğrudur?",
    "options": [
-    "Kütle korunmuştur; 44 g karbondioksit havaya karışmıştır.",
+    "Kütle korunmuştur; havaya gaz karışmıştır.",
     "Kütle korunmamıştır; 44 g madde yok olmuştur.",
     "Tepkimede yalnızca fiziksel değişim olmuştur.",
     "Oluşan karbondioksitin kütlesi 56 g’dır."
@@ -1215,8 +1215,8 @@
    "theme": "Basit Makineler",
    "prompt": "Sabit makara için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Yalnızca kuvvetin yönünü değiştirir; kuvvetten kazanç sağlamaz.",
-    "Kuvvetten iki kat kazanç sağlar.",
+    "Yalnızca kuvvetin yönünü değiştirir.",
+    "Kuvvetten tam iki kat kazanç sağlar.",
     "Yükle birlikte hareket eder.",
     "Yoldan kazanç sağlar."
    ],
@@ -1336,7 +1336,7 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Hücresel solunum ile ilgili aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Besinlerdeki enerji hücrede açığa çıkarılır ve canlılar bu enerjiyi kullanır.",
+    "Besinlerdeki enerji açığa çıkarılır.",
     "Yalnızca bitkilerde ve yalnızca gündüz gerçekleşir.",
     "Hücresel solunumda oksijen üretilir.",
     "Hücresel solunumla besin üretilir."
@@ -1402,7 +1402,7 @@
    "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
    "prompt": "Bir şehirde fabrikaların ve araçların çok fazla fosil yakıt kullandığı biliniyor.\nBu durumun uzun vadeli en olası sonucu aşağıdakilerden hangisidir?",
    "options": [
-    "Atmosferdeki karbondioksit artar ve küresel ısınma hızlanır.",
+    "Karbondioksit artar, küresel ısınma hızlanır.",
     "Atmosferdeki oksijen miktarı artar.",
     "Ozon tabakası kalınlaşır.",
     "Fotosentez yapan canlı sayısı kendiliğinden artar."
@@ -1424,7 +1424,7 @@
    "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
    "prompt": "Yün kumaşa sürtülen bir plastik çubuğun küçük kâğıt parçalarını çekmesinin nedeni nedir?",
    "options": [
-    "Çubuk sürtünme ile elektrik yüküyle yüklenmiştir.",
+    "Çubuk elektrikle yüklenmiştir.",
     "Çubuk mıknatıs hâline gelmiştir.",
     "Kâğıtların ağırlığı azalmıştır.",
     "Çubuk ısınarak hava akımı oluşturmuştur."
@@ -1512,7 +1512,7 @@
    "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
    "prompt": "Elektrik enerjisini tasarruflu kullanmak için aşağıdakilerden hangisi en etkilidir?",
    "options": [
-    "Enerji verimliliği yüksek (A sınıfı) cihazlar seçmek ve kullanılmayan cihazları kapatmak",
+    "Verimliliği yüksek cihazlar kullanmak",
     "Gücü yüksek cihazları daha uzun süre çalıştırmak",
     "Akkor lambaları kullanmayı sürdürmek",
     "Bütün cihazları bekleme konumunda bırakmak"
@@ -1540,6 +1540,787 @@
    ],
    "correct": 1,
    "explanation": "Mevsimler, Dünya’nın eksen eğikliği ve Güneş etrafında dolanması sonucu oluşur."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "21 Haziran’da Türkiye’de yaz başlarken Dünya, Güneş’e en uzak olduğu konuma yaklaşmaktadır. Bu bilgi neyi gösterir?",
+   "options": [
+    "Mevsimleri Güneş’e uzaklığın belirlemediğini",
+    "Yazın Güneş’ten daha az ışık yayıldığını",
+    "Dünya’nın yazın yörüngesinde durduğunu",
+    "Türkiye’nin Güney Yarım Küre’de olduğunu"
+   ],
+   "explanation": "Mevsimlerin nedeni eksen eğikliği ve Dünya’nın dolanmasıdır. Uzak olduğumuz hâlde yaz yaşarız."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Bir şehirde öğle vakti Güneş ışınları yere en dik açıyla 21 Aralık’ta geliyor. Bu şehir için hangisi söylenir?",
+   "options": [
+    "Güney Yarım Küre’dedir.",
+    "Kuzey Yarım Küre’dedir.",
+    "21 Aralık’ta kışa girer.",
+    "21 Haziran’da yaza girer."
+   ],
+   "explanation": "21 Aralık’ta Güney Yarım Küre yaza girer ve ışınları en dik o tarihte alır."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Özdeş iki fenerden biri kâğıda dik, diğeri eğik tutuluyor. Dik tutulanın aydınlattığı alan küçük ve parlak, diğerininki geniş ve soluk oluyor. Dik tutulan fener hangi durumu temsil eder?",
+   "options": [
+    "Yaz mevsimini",
+    "Kış mevsimini",
+    "Gece olmasını",
+    "Güneş tutulmasını"
+   ],
+   "explanation": "Işık dar alana düşünce birim yüzeye daha çok enerji gelir. Yazın ışınlar yere daha dik gelir."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Bir şehirde gündüz süresi 9 saat. Ertesi gün gündüzün biraz uzadığı, bunun 21 Haziran’a kadar sürdüğü görülüyor. Gözlem hangi tarihten hemen sonra başlamıştır?",
+   "options": [
+    "21 Aralık",
+    "21 Mart",
+    "21 Haziran",
+    "23 Eylül"
+   ],
+   "explanation": "Gündüzler en kısayken 21 Aralık’tır, sonra uzar. 21 Mart’ta gündüz zaten 12 saate ulaşmıştır."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Bir turizm şirketi, ağustosta tatil için yağış ihtimali düşük bir bölge arıyor. Şirket hangi veriye bakmalıdır?",
+   "options": [
+    "Bölgenin uzun yıllara ait yağış ortalamasına",
+    "Bölgede dün ölçülen sıcaklık değerine",
+    "Bölgenin bu sabahki hava durumu raporuna",
+    "Bölgedeki en son fırtınanın hızına"
+   ],
+   "explanation": "Aylar sonrası için iklim verisi gerekir. İklim, uzun yılların ortalamasıdır."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "“Hafta sonu sahile gitmeyin, fırtına bekleniyor.” açıklamasını yapan kişinin mesleği hangisidir?",
+   "options": [
+    "Meteorolog",
+    "Klimatolog",
+    "Astronom",
+    "Jeolog"
+   ],
+   "explanation": "Hava olaylarını meteoroloji uzmanları inceler. Klimatologlar ise iklimle ilgilenir."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Son 50 yılda bir bölgede ortalama sıcaklık 1,5 °C artmış, kar yağan gün sayısı azalmıştır. Bu bilgi hangisine kanıttır?",
+   "options": [
+    "İklim değişikliğine",
+    "Günlük hava değişimine",
+    "Mevsimlerin oluşumuna",
+    "Eksenin dikleşmesine"
+   ],
+   "explanation": "Uzun yıllar boyunca süren değişim, iklimin değiştiğini gösterir."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "21 Mart’ta Güneş ışınları öğle vakti nereye dik gelir?",
+   "options": [
+    "Ekvator’a",
+    "Kuzey Kutbu’na",
+    "Yengeç Dönencesi’ne",
+    "Oğlak Dönencesi’ne"
+   ],
+   "explanation": "21 Mart ve 23 Eylül’de ışınlar Ekvator’a dik gelir. Bu tarihlerde gece ile gündüz eşittir."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Kuzey Yarım Küre’de bir evin çatısına güneş paneli takılacak. Panelin kışın da verimli çalışması için ne yapılmalıdır?",
+   "options": [
+    "Eğimi artırılıp ışınları dik alması sağlanmalı",
+    "Yere tam paralel olacak biçimde yatırılmalı",
+    "Kuzeye çevrilip gölgede kalması sağlanmalı",
+    "Işık almaması için üzeri örtülmelidir"
+   ],
+   "explanation": "Kışın Güneş alçaktan geçer. Panelin eğimi artınca ışınlar ona daha dik gelir."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "type": "tf",
+   "prompt": "Aynı günde Türkiye’de sonbahar başlarken Avustralya’da ilkbahar başlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "23 Eylül’de Kuzey Yarım Küre’de sonbahar, Güney Yarım Küre’de ilkbahar başlar."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "type": "tf",
+   "prompt": "Bir gün boyunca yağan yağmur, o bölgenin ikliminin yağışlı olduğunu kanıtlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bir günlük yağış hava olayıdır. İklim için uzun yılların verisi gerekir."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Mor çiçekli iki bezelye çaprazlanıyor. Yavruların çoğu mor, birkaçı beyaz çiçekli oluyor. Mor renk baskın olduğuna göre ata bezelyeler için hangisi doğrudur?",
+   "options": [
+    "İkisi de beyaz çiçek genini taşır.",
+    "İkisi de yalnızca mor çiçek genini taşır.",
+    "Yalnızca biri beyaz çiçek genini taşır.",
+    "İkisinin de çiçek geni bulunmaz."
+   ],
+   "explanation": "Beyaz yavru, beyaz geni hem anneden hem babadan almalıdır. Bu yüzden ikisi de Mm genotipindedir."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Bir DNA molekülünde 100 nükleotit vardır ve bunların 20’si adenindir. Bu molekülde kaç guanin bulunur?",
+   "options": [
+    "30",
+    "20",
+    "40",
+    "60"
+   ],
+   "explanation": "Adenin 20 ise timin de 20’dir. Kalan 60 nükleotidin yarısı guanin, yarısı sitozindir."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Kalıtsal yapıları aynı olan çuha çiçeklerinden 15 °C’de yetişen kırmızı, 35 °C’de yetişen beyaz çiçek açıyor. Beyaz çiçekli bitki serin ortama alınınca yeni çiçekleri kırmızı oluyor. Bu olay hangisidir?",
+   "options": [
+    "Modifikasyon",
+    "Mutasyon",
+    "Adaptasyon",
+    "Doğal seçilim"
+   ],
+   "explanation": "Çevre etkisiyle genlerin işleyişi değişmiş, yapısı değişmemiştir. Bu yüzden değişim geri döner."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Kısa ve uzun bacaklı kertenkelelerin yaşadığı bir adada yalnızca hızlı koşabilenler avcılardan kaçabiliyor. Yıllar sonra adada uzun bacaklılar çoğalıyor. Bu durum neyle açıklanır?",
+   "options": [
+    "Doğal seçilimle",
+    "Modifikasyonla",
+    "Gen aktarımıyla",
+    "Yapay seçilimle"
+   ],
+   "explanation": "Ortama uygun özelliği olanlar hayatta kalıp ürer. Böylece bu özellik toplulukta yaygınlaşır."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Akraba evliliklerinde bazı kalıtsal hastalıkların görülme olasılığı artar. Bunun nedeni nedir?",
+   "options": [
+    "Aynı çekinik genlerin buluşma olasılığının artması",
+    "Çocukların kromozom sayısının iki katına çıkması",
+    "Hastalık genlerinin baskın hâle dönüşmesi",
+    "Anne ve babanın aynı ortamda yaşaması"
+   ],
+   "explanation": "Akrabalar aynı hastalık genini taşıyabilir. İki çekinik gen çocukta buluşursa hastalık ortaya çıkar."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Nükleotit, gen, DNA ve kromozom küçükten büyüğe nasıl sıralanır?",
+   "options": [
+    "Nükleotit – gen – DNA – kromozom",
+    "Gen – nükleotit – kromozom – DNA",
+    "Kromozom – DNA – gen – nükleotit",
+    "Nükleotit – DNA – gen – kromozom"
+   ],
+   "explanation": "Nükleotitler genleri, genler DNA’yı oluşturur. DNA da proteinlerle birlikte kromozomu oluşturur."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Bir ailenin üç çocuğu da kız. Anne dördüncü çocuğuna hamile. Bu çocuğun erkek olma olasılığı kaçtır?",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1"
+   ],
+   "explanation": "Her doğumda olasılık aynıdır. Önceki çocukların cinsiyeti sonucu değiştirmez."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Kaktüsün yapraklarının diken biçiminde olması ona hangi yararı sağlar?",
+   "options": [
+    "Su kaybını azaltır.",
+    "Fotosentezi hızlandırır.",
+    "Tohum sayısını artırır.",
+    "Köklerini kısaltır."
+   ],
+   "explanation": "Diken yaprakların yüzeyi küçüktür. Böylece kurak ortamda terlemeyle daha az su kaybedilir."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "type": "tf",
+   "prompt": "Biyoteknoloji ile üretilen bakteriler, denize dökülen petrolün temizlenmesinde kullanılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Petrolü parçalayan bakteriler kirliliği azaltmak için kullanılır. Bu, biyoteknolojinin yararlarındandır."
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "type": "tf",
+   "prompt": "Spor yaparak kaslarını geliştiren bir annenin çocuğu da kaslı doğar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kasların gelişmesi modifikasyondur. Genlerin yapısı değişmediği için yavruya aktarılmaz."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Eşit miktarda su, biri ince uzun, biri geniş iki kaba dolduruluyor. İnce kapta su daha yüksekte duruyor. Kapların tabanındaki sıvı basınçları için hangisi doğrudur?",
+   "options": [
+    "İnce kapta daha büyüktür.",
+    "Geniş kapta daha büyüktür.",
+    "Su miktarı eşit olduğu için eşittir.",
+    "İki kapta da basınç oluşmaz."
+   ],
+   "explanation": "Aynı sıvıda basınç, suyun miktarına değil derinliğine bağlıdır. İnce kapta su daha derindir."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Bir öğrenci bardağı ağzına kadar suyla doldurup üstüne kâğıt kapatıyor ve ters çeviriyor. Su dökülmüyor. Kâğıdı yerinde tutan nedir?",
+   "options": [
+    "Açık hava basıncı",
+    "Suyun kaldırma kuvveti",
+    "Kâğıdın ağırlığı",
+    "Bardağın sıcaklığı"
+   ],
+   "explanation": "Dışarıdaki hava kâğıdı yukarı doğru iter. Bu itme, suyun dökülmesini önler."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Özdeş üç tuğla yan yana konunca yere yapılan basınç P oluyor. Aynı tuğlalar üst üste konursa basınç kaç P olur?",
+   "options": [
+    "3P",
+    "P",
+    "P/3",
+    "9P"
+   ],
+   "explanation": "Ağırlık aynı kalır, yere değen alan üçte bire iner. Bu yüzden basınç üç katına çıkar."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Torricelli deniz seviyesinde cıvanın cam boruda 76 cm yükseldiğini ölçtü. Aynı deney yüksek bir dağda yapılırsa cıva seviyesi nasıl olur?",
+   "options": [
+    "76 cm’den az",
+    "76 cm’den çok",
+    "Yine 76 cm",
+    "Tam 152 cm"
+   ],
+   "explanation": "Yükseğe çıkıldıkça açık hava basıncı azalır. Hava, cıvayı daha az yükseltebilir."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Şırıngaya hava çekilip ucu kapatılıyor ve piston itiliyor. Hava sıkışıyor, ama su doldurulunca piston neredeyse hiç ilerlemiyor. Bu özellik suyun hangi araçta kullanılmasını sağlar?",
+   "options": [
+    "Hidrolik (sıvı basınçlı) krikoda",
+    "Cıvalı termometrede",
+    "Balon şişirme pompasında",
+    "Rüzgâr hızını ölçen aygıtta"
+   ],
+   "explanation": "Sıvılar çok az sıkışır. Bu yüzden kendilerine uygulanan basıncı her yere iletirler."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Kütlesi aynı iki deveden birinin ayak tabanı daha geniş. İkisi de kumda yürüyor. Hangisi beklenir?",
+   "options": [
+    "Geniş ayaklı deve kuma daha az batar.",
+    "Geniş ayaklı deve kuma daha çok batar.",
+    "İki deve de kuma eşit derinlikte batar.",
+    "Dar ayaklı deve kuma hiç batmaz."
+   ],
+   "explanation": "Ağırlıklar eşit olduğu için alanı büyük olanın basıncı küçüktür. Bu yüzden daha az batar."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Hangisi basıncı artırmak için yapılmış bir düzenlemedir?",
+   "options": [
+    "Raptiyenin ucunun sivri olması",
+    "Traktör tekerleğinin geniş olması",
+    "Çantanın askısının kalın olması",
+    "Tırların çok tekerlekli olması"
+   ],
+   "explanation": "Sivri uçta alan küçüktür. Parmakla uygulanan kuvvet uçta büyük basınç oluşturur."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Bir balık adam, gölde 5 metreden 15 metreye iniyor. Üzerindeki su basıncı kaç katına çıkar?",
+   "options": [
+    "3",
+    "5",
+    "10",
+    "15"
+   ],
+   "explanation": "Sıvı basıncı derinlikle doğru orantılıdır. 15 ÷ 5 = 3 kat artar."
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Ağrı Dağı’nın zirvesinde şişesindeki suyu bitirip kapağını kapatan dağcı, deniz kıyısına inince plastik şişenin büzüştüğünü görüyor. Bunun nedeni nedir?",
+   "options": [
+    "Dışarıdaki hava basıncının artması",
+    "Şişedeki havanın kapaktan kaçması",
+    "Deniz kıyısında yer çekiminin bitmesi",
+    "Şişenin ağırlığının iki katına çıkması"
+   ],
+   "explanation": "Aşağıda dışarıdaki hava basıncı daha büyüktür. Şişenin içindeki hava ise zirvedeki düşük basınçta kapatılmıştır."
+  },
+  {
+   "theme": "Basınç",
+   "type": "tf",
+   "prompt": "Bir bardaktaki su ile havuzdaki su aynı derinlikte aynı sıvı basıncını yapar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Basınç kabın büyüklüğüne bağlı değildir. Sıvının cinsi ve derinlik aynıysa basınç da aynıdır."
+  },
+  {
+   "theme": "Basınç",
+   "type": "tf",
+   "prompt": "Bir kişi iki ayağı üzerinde dururken tek ayağını kaldırırsa yere yaptığı basınç yarıya iner.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ağırlık aynı kalır, alan yarıya iner. Bu yüzden basınç iki katına çıkar."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Alüminyum parlak ve tel hâline getirilebilir. Kükürt mat, elektriği iletmez ve vurulunca kırılır. Bu bilgilere göre hangisi doğrudur?",
+   "options": [
+    "Alüminyum metal, kükürt ametaldir.",
+    "Alüminyum ametal, kükürt metaldir.",
+    "İkisi de metaldir.",
+    "İkisi de soy gazdır."
+   ],
+   "explanation": "Metaller parlaktır, tel ve levha hâline gelir. Katı ametaller ise mat ve kırılgandır."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Bir mum yanarken fitilin dibindeki mum eriyor, fitilde ise yanma gerçekleşiyor. Bu iki olay için hangisi söylenir?",
+   "options": [
+    "Erime fiziksel, yanma kimyasaldır.",
+    "Erime kimyasal, yanma fizikseldir.",
+    "İkisi de fiziksel değişimdir.",
+    "İkisi de kimyasal değişimdir."
+   ],
+   "explanation": "Eriyen mum hâlâ mumdur. Yanınca ise karbondioksit ve su buharı gibi yeni maddeler oluşur."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Kapalı bir kaba 12 gram A ile 20 gram B konuyor. Tepkime sonunda 28 gram C oluşuyor ve bir miktar B artıyor. Artan B kaç gramdır?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "explanation": "Toplam kütle korunur: 12 + 20 = 32 gram. 32 − 28 = 4 gram B artmıştır."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Bir öğrenci renksiz bir sıvıya mavi turnusol batırıyor, kâğıt kırmızı oluyor. Aynı sıvıyı mermerin üstüne damlatınca köpürme görüyor. Sıvı hangisi olabilir?",
+   "options": [
+    "Sirke",
+    "Sabunlu su",
+    "Çamaşır suyu",
+    "Arı su"
+   ],
+   "explanation": "Mavi turnusolü kırmızıya çeviren ve mermerle gaz çıkaran maddeler asittir. Sirke bir asittir."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Tıkalı lavaboyu açan kimyasallar kullanılırken eldiven takılır, asla başka temizlik maddesiyle karıştırılmaz. Bunun nedeni nedir?",
+   "options": [
+    "Cilde zarar vermesi ve zehirli gaz oluşabilmesi",
+    "Kokusunun başka kokularla hemen kaybolması",
+    "Eldivenin temizleme gücünü iki kat artırması",
+    "Karışınca suyun hemen donmaya başlaması"
+   ],
+   "explanation": "Güçlü bazlar cildi yakar. Bazı temizlik maddeleri karışınca zehirli gaz çıkar."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Özdeş ısıtıcılarla 100 g ve 200 g su aynı süre ısıtılıyor. İlk sıcaklıkları eşit olduğuna göre son durumda hangisi görülür?",
+   "options": [
+    "100 g suyun sıcaklığı daha çok artar.",
+    "200 g suyun sıcaklığı daha çok artar.",
+    "İkisinin sıcaklığı da eşit artar.",
+    "İkisinin de sıcaklığı hiç değişmez."
+   ],
+   "explanation": "Verilen ısı eşittir. Kütlesi az olan suyun sıcaklığı daha çok yükselir."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Meyve üreticileri don beklenen gecelerde ağaçlara su püskürtür. Su donarken meyveleri nasıl korur?",
+   "options": [
+    "Donarken çevresine ısı verir.",
+    "Donarken çevresinden ısı alır.",
+    "Meyvenin öz ısısını sıfırlar.",
+    "Havadaki nemin tamamını yok eder."
+   ],
+   "explanation": "Su donarken dışarıya ısı verir. Bu ısı, çevredeki sıcaklığın hızla düşmesini önler."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Periyodik tabloda bir element 2. periyot, 17. gruptadır. Bu element için hangisi söylenir?",
+   "options": [
+    "İki katmanı vardır, ametaldir.",
+    "On yedi katmanı vardır, metaldir.",
+    "İki katmanı vardır, soy gazdır.",
+    "On yedi katmanı vardır, ametaldir."
+   ],
+   "explanation": "Periyot numarası katman sayısını verir. 17. grupta ise ametaller bulunur."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "type": "tf",
+   "prompt": "Türkiye’de bor madeni bol bulunur ve cam, temizlik ürünleri gibi birçok alanda kullanılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Dünyadaki bor rezervinin büyük bölümü Türkiye’dedir. Bor, sanayide önemli bir ham maddedir."
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "type": "tf",
+   "prompt": "Kimyasal tepkimede atom türleri değiştiği için tepkime sonunda yeni atomlar oluşur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Atomların türü ve sayısı korunur. Yalnızca aralarındaki bağlar kopar ve yeni bağlar oluşur."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Bir marangoz çiviyi kerpetenle sökerken kolun ucundan tutunca ortasından tuttuğuna göre daha az zorlanıyor. Bunun nedeni nedir?",
+   "options": [
+    "Kuvvet kolunun uzaması",
+    "Yük kolunun uzaması",
+    "Çivinin hafiflemesi",
+    "Yapılan işin azalması"
+   ],
+   "explanation": "Uçtan tutunca kuvvet, destekten daha uzağa uygulanır. Kuvvet kolu uzayınca gereken kuvvet azalır."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Kaldıraçlarda I. ortada destek, II. ortada yük, III. ortada kuvvet bulunan tipler vardır. Cımbız, el arabası ve makas hangi sırayla bu tiplere örnektir?",
+   "options": [
+    "III – II – I",
+    "I – II – III",
+    "II – I – III",
+    "III – I – II"
+   ],
+   "explanation": "Cımbızda kuvvet, el arabasında yük, makasta ise destek ortadadır."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Hangi araç kuvvetten değil, yoldan ya da hızdan kazanç sağlar?",
+   "options": [
+    "Olta",
+    "Ceviz kıracağı",
+    "El arabası",
+    "Gazoz açacağı"
+   ],
+   "explanation": "Oltada kuvvet, destek ile yük arasındadır. Elin az hareketi oltanın ucunda çok yol aldırır."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Tekerlekli sandalye rampası çok dik yapılmış ve çıkmak zor oluyor. Yükseklik aynı kalacaksa ne yapılmalıdır?",
+   "options": [
+    "Rampanın boyu uzatılmalıdır.",
+    "Rampanın boyu kısaltılmalıdır.",
+    "Rampanın genişliği azaltılmalıdır.",
+    "Rampanın yerine merdiven konmalıdır."
+   ],
+   "explanation": "Yükseklik sabitken eğik düzlem uzadıkça gereken kuvvet azalır, alınan yol artar."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Bisiklette pedalın dişlisi 48, arka tekerleğin dişlisi 12 dişe sahip. Pedal 5 tam tur dönerse arka tekerlek kaç tur döner?",
+   "options": [
+    "20",
+    "5",
+    "12",
+    "60"
+   ],
+   "explanation": "48 ÷ 12 = 4. Pedalın her turunda tekerlek 4 tur döner: 5 × 4 = 20."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "İki hareketli ve iki sabit makaradan oluşan bir palangada yükü 4 ip taşıyor. Makara ağırlığı ve sürtünme önemsenmezse 600 N’luk yük kaç N kuvvetle kaldırılır?",
+   "options": [
+    "150",
+    "200",
+    "300",
+    "600"
+   ],
+   "explanation": "Yük dört ipe paylaşılır. 600 ÷ 4 = 150 N kuvvet yeterlidir."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Bir vidanın adımı (dişler arası) küçültülürse vidayı tahtaya sokmak nasıl değişir?",
+   "options": [
+    "Kolaylaşır ama daha çok tur gerekir.",
+    "Zorlaşır ama daha az tur gerekir.",
+    "Kolaylaşır ve daha az tur gerekir.",
+    "Hiçbir şey değişmez."
+   ],
+   "explanation": "Vida, sarılmış bir eğik düzlemdir. Adım küçülünce kuvvet azalır, alınan yol artar."
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Büyük kasnak ile küçük kasnağa düz bir kayış takılıyor. Büyük kasnak saat yönünde dönerse küçük kasnak nasıl döner?",
+   "options": [
+    "Saat yönünde ve daha hızlı",
+    "Saat yönünde ve daha yavaş",
+    "Ters yönde ve daha hızlı",
+    "Ters yönde ve daha yavaş"
+   ],
+   "explanation": "Düz bağlı kasnaklar aynı yönde döner. Küçük kasnak aynı sürede daha çok tur atar."
+  },
+  {
+   "theme": "Basit Makineler",
+   "type": "tf",
+   "prompt": "Mısır piramitlerinin yapımında ağır taşların rampalarla yükseltildiği düşünülmektedir. Bu rampalar birer eğik düzlemdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Eğik düzlem, ağır yüklerin daha az kuvvetle yükseğe çıkarılmasını sağlar."
+  },
+  {
+   "theme": "Basit Makineler",
+   "type": "tf",
+   "prompt": "Basit makineler hem kuvvetten hem yoldan aynı anda kazanç sağlayabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kuvvetten kazanç varsa yoldan kayıp olur. Bu yüzden işten kazanç sağlanamaz."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Bir tarlaya, vücuttan atılamayan bir böcek ilacı sıkılıyor. “Buğday → Çekirge → Kurbağa → Yılan” zincirinde ilaç en yoğun hangi canlının vücudunda birikir?",
+   "options": [
+    "Yılan",
+    "Buğday",
+    "Çekirge",
+    "Kurbağa"
+   ],
+   "explanation": "Her canlı, yediklerindeki ilacı da vücuduna alır. Birikim, zincirin son basamağında en yüksek olur."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Seracılar kışın seraya karbondioksit verip lamba yakar. Bu uygulamanın amacı nedir?",
+   "options": [
+    "Fotosentez hızını artırmak",
+    "Bitkinin solunumunu durdurmak",
+    "Toprağın azotunu azaltmak",
+    "Seradaki oksijeni bitirmek"
+   ],
+   "explanation": "Karbondioksit ve ışık fotosentezi hızlandırır. Bitki daha çok besin üretir ve verim artar."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Bir yaprağın bir bölümü siyah kâğıtla kapatılıp Güneş’te bekletiliyor. İyot damlatılınca yalnızca açık kalan bölüm mavi-mor oluyor. Bu deney neyi kanıtlar?",
+   "options": [
+    "Nişasta üretimi için ışık gerektiğini",
+    "Bitkilerin yalnızca gece solunum yaptığını",
+    "Yaprağın kökten daha çok su aldığını",
+    "Siyah kâğıdın yaprağa besin verdiğini"
+   ],
+   "explanation": "İyot nişastayı mavi-mor renge boyar. Işık almayan bölümde fotosentez olmamış, nişasta oluşmamıştır."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Çok hızlı koşan bir sporcunun kaslarına yeterli oksijen gitmiyor ve kaslarında yanma hissi oluşuyor. Kaslarda hangi olay gerçekleşmiştir?",
+   "options": [
+    "Oksijensiz solunum",
+    "Fotosentez",
+    "Terleme",
+    "Azot bağlanması"
+   ],
+   "explanation": "Oksijen yetmeyince kas hücreleri oksijensiz solunum yapar ve laktik asit oluşur."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Baklagiller ekilen tarlada ertesi yıl buğday verimi artıyor. Baklagil köklerindeki bakterilerin katkısı nedir?",
+   "options": [
+    "Havadaki azotu toprağa bağlamaları",
+    "Topraktaki suyu buharlaştırmaları",
+    "Buğdayın tohumlarını taşımaları",
+    "Havadaki oksijeni tüketmeleri"
+   ],
+   "explanation": "Bitkiler havadaki azotu doğrudan kullanamaz. Bu bakteriler azotu kullanılabilir hâle getirir."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Bir ailenin ekolojik ayak izini en çok büyüten davranış hangisidir?",
+   "options": [
+    "Kısa yola bile arabayla gitmek",
+    "Eski kıyafetleri onarıp giymek",
+    "Pazardan mevsim sebzesi almak",
+    "Çöpleri türüne göre ayırmak"
+   ],
+   "explanation": "Fosil yakıt kullanmak doğadan çok kaynak tüketir ve karbondioksit salar."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Ozon tabakası inceldiğinde yeryüzünde doğrudan hangisi artar?",
+   "options": [
+    "Yere ulaşan zararlı ışınlar",
+    "Topraktaki azot miktarı",
+    "Denizlerin tuz oranı",
+    "Rüzgârın ortalama hızı"
+   ],
+   "explanation": "Ozon, Güneş’in zararlı mor ötesi ışınlarını tutar. İncelince bu ışınlar yeryüzüne daha çok ulaşır."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Bir gölde su bitkileri ve onlarla beslenen küçük balıklar var. Göle büyük bir yırtıcı balık türü bırakılıyor. İlk sonuç hangisi olur?",
+   "options": [
+    "Küçük balıklar azalır, su bitkileri çoğalır.",
+    "Küçük balıklar çoğalır, su bitkileri azalır.",
+    "Küçük balıklarla su bitkileri birlikte artar.",
+    "Su bitkileri bir anda bütünüyle yok olur."
+   ],
+   "explanation": "Yırtıcı, küçük balıkları yer. Onlar azalınca bitkiler daha az yenir ve çoğalır."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "type": "tf",
+   "prompt": "Ayrıştırıcı canlılar olmasaydı ölü bitki ve hayvan kalıntıları doğada birikirdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bakteri ve mantar gibi ayrıştırıcılar kalıntıları parçalar, maddeleri doğaya geri kazandırır."
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "type": "tf",
+   "prompt": "Bitkiler gündüz yalnızca fotosentez, gece yalnızca solunum yapar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bitkiler solunumu gece gündüz sürdürür. Fotosentez ise ışık varken gerçekleşir."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "A cismi B’yi itiyor, B cismi C’yi çekiyor. C’nin yükü pozitif olduğuna göre A’nın yükü nedir?",
+   "options": [
+    "Negatif",
+    "Pozitif",
+    "Nötr",
+    "Belirlenemez"
+   ],
+   "explanation": "C, B’yi çektiği için B negatif ya da nötrdür. A onu ittiğine göre B yüklüdür: B de A da negatiftir."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "Yünlü kazağını karanlıkta çıkaran Ece, küçük kıvılcımlar görüyor ve çıtırtı duyuyor. Bunun nedeni nedir?",
+   "options": [
+    "Sürtünmeyle biriken yüklerin boşalması",
+    "Kazağın ipliklerinin alev alması",
+    "Odadaki havanın birden soğuması",
+    "Kazağın mıknatıs özelliği kazanması"
+   ],
+   "explanation": "Sürtünen kumaş ve saç arasında yük birikir. Bu yükler boşalırken kıvılcım oluşur."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "Yakıt tankerlerinin arkasında yere değen bir zincir bulunur. Bu zincirin görevi hangisidir?",
+   "options": [
+    "Biriken elektrik yükünü toprağa aktarmak",
+    "Aracın hızını yokuşta azaltmak",
+    "Tekerleklerin yola tutunmasını sağlamak",
+    "Tankerin ağırlığını yere dağıtmak"
+   ],
+   "explanation": "Sürtünmeyle biriken yük kıvılcım çıkarabilir. Zincir topraklama yaparak yangını önler."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "Nötr bir cam çubuk ipek kumaşa sürtülünce pozitif yükleniyor. Bu sırada ne olmuştur?",
+   "options": [
+    "Çubuktan kumaşa negatif yük geçmiştir.",
+    "Kumaştan çubuğa pozitif yük geçmiştir.",
+    "Çubukta yeni pozitif yükler oluşmuştur.",
+    "Kumaş ile çubuk nötr kalmıştır."
+   ],
+   "explanation": "Sürtünmede yalnızca negatif yükler geçer. Negatif yük kaybeden çubuk pozitif olur."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "Bir hidroelektrik santralde baraj suyu yüksekten düşüp türbini döndürür, jeneratör elektrik üretir. Enerji dönüşümlerinin sırası hangisidir?",
+   "options": [
+    "Potansiyel – kinetik – elektrik",
+    "Kinetik – potansiyel – elektrik",
+    "Elektrik – kinetik – potansiyel",
+    "Kimyasal – ısı – elektrik"
+   ],
+   "explanation": "Yüksekteki su potansiyel enerjiye sahiptir. Düşerken bu enerji kinetiğe, jeneratörde elektriğe dönüşür."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "Fırtınada açık arazide kalan bir kişi yıldırımdan korunmak için ne yapmalıdır?",
+   "options": [
+    "Ağaçtan uzakta çömelmeli",
+    "Tek bir ağacın altına sığınmalı",
+    "Yüksek bir tepeye çıkmalı",
+    "Metal bir direğe tutunmalı"
+   ],
+   "explanation": "Yıldırım çoğunlukla yüksek noktalara düşer. Ağaç, tepe ve metal direk tehlikelidir."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "10 W’lık LED lamba, 60 W’lık lamba kadar ışık veriyor. Lambalar günde 5 saat yanıyor. LED kullanılırsa 30 günde kaç kWh enerji tasarruf edilir?",
+   "options": [
+    "7,5",
+    "1,5",
+    "9",
+    "15"
+   ],
+   "explanation": "Fark 50 W’tır. 50 × 5 × 30 = 7.500 Wh, yani 7,5 kWh eder."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "type": "tf",
+   "prompt": "Sigorta, devreden geçen akım tehlikeli biçimde artınca devreyi keserek yangını önler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Aşırı akım telleri ısıtır. Sigorta akımı keser ve hem evi hem cihazları korur."
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "type": "tf",
+   "prompt": "Nötr bir cismin içinde hiç elektrik yükü yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Nötr cisimde pozitif ve negatif yükler vardır, sayıları birbirine eşittir."
   }
  ]
 }

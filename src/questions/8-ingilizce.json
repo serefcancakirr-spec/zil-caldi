@@ -86,7 +86,7 @@
    "prompt": "Tourist: Excuse me, ----?\nGuide: It’s about ten minutes on foot. Go straight and turn left at the museum.\nWhich of the following best completes the dialogue?",
    "options": [
     "how can I get to the castle",
-    "how much is the ticket",
+    "how much is the ticket for the castle",
     "what time does it open",
     "who built the castle"
    ],
@@ -162,10 +162,10 @@
    "theme": "Arkadaşlık",
    "prompt": "Emre: I’m having a pizza party at my house on Friday evening. Would you like to join us?\nKaan: I’d love to, but ----.\nWhich of the following best completes the dialogue?",
    "options": [
-    "I have to look after my little sister that evening",
+    "I have to look after my sister",
     "I really like pizza",
     "Friday is my favourite day",
-    "I can come at seven o’clock"
+    "I can come to your house at seven"
    ],
    "explanation": "“I’d love to, but …” kibar bir ret kalıbıdır; ardından gelemeyeceğinin nedeni söylenir: o akşam kız kardeşine bakması gerekiyor. Diğerleri bir neden bildirmez, hatta gelebileceğini gösterir."
   },
@@ -184,7 +184,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Ece invites her classmates to a picnic. Which of the following is an invitation?",
    "options": [
-    "Why don’t you join us at the picnic on Sunday?",
+    "Why don’t you join us at the picnic?",
     "I couldn’t go to the picnic last Sunday.",
     "Picnics are fun because we eat outside.",
     "Thank you for inviting me to the picnic."
@@ -195,7 +195,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Zehra: Thanks for the invitation, but I can’t come to your graduation party. My grandparents are visiting us this weekend.\nWhich of the following is TRUE about Zehra?",
    "options": [
-    "She refuses the invitation and gives a reason.",
+    "She refuses the invitation.",
     "She accepts the invitation happily.",
     "She invites her friend to a party.",
     "She apologizes for being late."
@@ -251,7 +251,7 @@
    "prompt": "Kerem: What do you do in your free time?\nNil: ----\nWhich of the following best completes the dialogue?",
    "options": [
     "I usually hang out with my friends.",
-    "I’m fourteen years old.",
+    "I’m going to be fourteen years old soon.",
     "I live in Bursa.",
     "I’m in the eighth grade."
    ],
@@ -418,7 +418,7 @@
     "Put the pasta into the water",
     "Wash the plates",
     "Turn off the oven",
-    "Set the table for dinner"
+    "Set the table for a big family dinner"
    ],
    "explanation": "Deniz “ve on dakika pişir, karıştırmayı unutma” diyor. Kaynayan suya eklenip on dakika pişirilen ve karıştırılan şey makarnadır. Diğer seçeneklerdeki işler pişirilmez."
   },
@@ -429,7 +429,7 @@
     "How can I help you",
     "Who are you",
     "Where are you",
-    "How old are you"
+    "How old are you now"
    ],
    "explanation": "Telefonu açan görevli yardım teklif eder: “How can I help you?” (Nasıl yardımcı olabilirim?). Ayşe de isteğini söylüyor. Diğer sorular telefonu açarken kullanılmaz."
   },
@@ -459,8 +459,8 @@
    "theme": "Telefonda",
    "prompt": "Can: Hi, Ela! What are you going to do this weekend?\nEla: ----. Do you want to come with me?\nWhich of the following best completes the dialogue?",
    "options": [
-    "I’m going to visit the science museum on Saturday",
-    "I visited the museum last weekend",
+    "I’m going to visit the museum on Saturday",
+    "I visited the science museum last weekend",
     "I don’t like weekends",
     "I was at home all day"
    ],
@@ -481,9 +481,9 @@
    "theme": "Telefonda",
    "prompt": "Message note:\nTo: Mrs. Yılmaz\nFrom: Bora (Doctor Aksoy’s office)\nMessage: Your appointment is changed to Monday at 10:30. Please call back.\nWhich of the following is TRUE according to the note?",
    "options": [
-    "Mrs. Yılmaz should call Doctor Aksoy’s office.",
+    "Mrs. Yılmaz should call back.",
     "Bora is the doctor.",
-    "The appointment is on Tuesday.",
+    "The appointment is on Tuesday morning.",
     "Mrs. Yılmaz left the message."
    ],
    "explanation": "Notta “Please call back” yazıyor; Bayan Yılmaz doktorun muayenehanesini geri aramalı. Bora muayenehaneden arayan kişidir, randevu pazartesi, mesajı bırakan da Bora’dır."
@@ -493,7 +493,7 @@
    "prompt": "Secretary: Good morning, Star School. How can I help you?\nMr. Kılıç: Hello. I’d like to talk to the principal.\nSecretary: I’m afraid she is in a meeting now. ----?\nMr. Kılıç: Yes, please. Tell her that Mr. Kılıç called.\nWhich of the following best completes the dialogue?",
    "options": [
     "Would you like to leave a message",
-    "Can you call the wrong number",
+    "Can you please call the wrong number",
     "Is this Star School",
     "Are you the principal"
    ],
@@ -538,7 +538,7 @@
    "options": [
     "search engine",
     "printer",
-    "keyboard",
+    "computer keyboard",
     "charger"
    ],
    "explanation": "İnternette bilgi aramak için arama motoru (search engine) kullanılır. Yazıcı, klavye ve şarj aleti bilgi aramak için kullanılan araçlar değildir."
@@ -558,7 +558,7 @@
    "theme": "İnternet",
    "prompt": "Somebody keeps sending hurtful messages to Arda online, and he feels very upset. What is the best advice for Arda?",
    "options": [
-    "Tell a parent or a teacher and block that person.",
+    "Tell an adult and block that person.",
     "Send hurtful messages back.",
     "Share your password with that person.",
     "Keep it a secret from everyone."
@@ -602,7 +602,7 @@
    "theme": "İnternet",
    "prompt": "Baran: I think the internet is very useful. I can take online courses, read e-books and talk to my friends abroad. However, some people spend too much time online and don’t do any physical activity.\nWhat is Baran’s opinion about the internet?",
    "options": [
-    "It has many advantages, but it can also cause problems.",
+    "It can be both useful and harmful.",
     "It is completely harmful for teenagers.",
     "It is only useful for playing games.",
     "People should never use it."
@@ -627,7 +627,7 @@
     "more dangerous",
     "safer",
     "more boring",
-    "easier"
+    "much easier and safer"
    ],
    "explanation": "Uçaktan atlamak parkta yürümekten daha tehlikelidir: “more dangerous than”. Daha güvenli, daha sıkıcı ya da daha kolay demek cümlenin anlamına uymaz."
   },
@@ -781,7 +781,7 @@
     "To see its historical sites",
     "To go skiing",
     "To swim in a lake",
-    "To go shopping in a mall"
+    "To go shopping in a modern mall"
    ],
    "explanation": "Metin Efes’in antik bir kent olduğunu ve turistlerin Celsus Kütüphanesi ile Büyük Tiyatro’yu görmeye geldiğini söylüyor; yani tarihî yerler için gelirler."
   },
@@ -800,7 +800,7 @@
    "theme": "Turizm",
    "prompt": "Tour programme – Day 2\n09:00 Breakfast at the hotel\n10:00 Boat trip around the islands\n13:00 Lunch at a fish restaurant\n15:00 Free time on the beach\n19:00 Dinner\nWhich of the following is NOT correct according to the programme?",
    "options": [
-    "The tourists will visit a museum in the afternoon.",
+    "They will visit a museum after lunch.",
     "They will have lunch at one o’clock.",
     "They will take a boat trip in the morning.",
     "They will have free time after lunch."
@@ -811,7 +811,7 @@
    "theme": "Turizm",
    "prompt": "Tourist: Excuse me, ----?\nLocal: You can try Kebapçı Hasan. It’s cheap and the food is delicious.\nWhich of the following best completes the dialogue?",
    "options": [
-    "can you recommend a good restaurant",
+    "where can we eat",
     "where is the museum",
     "what time is it",
     "how far is the airport"
@@ -976,8 +976,8 @@
    "theme": "Bilim",
    "prompt": "Reporter: How did you become a scientist?\nDr. Elif: ----. I always asked questions about nature.\nWhich of the following best completes the dialogue?",
    "options": [
-    "I was very curious as a child",
-    "I don’t like science",
+    "I was a curious child",
+    "I don’t like science at all",
     "I will become a teacher",
     "I work in a hospital now"
    ],
@@ -988,7 +988,7 @@
    "prompt": "Experiment steps:\n1. Fill a glass with water.\n2. Put an egg into the water. → The egg sinks.\n3. Add a lot of salt and mix.\n4. Put the egg into the salty water. → The egg floats.\nWhat can we understand from the experiment?",
    "options": [
     "An egg floats in very salty water.",
-    "An egg always floats in water.",
+    "An egg always floats in any kind of water.",
     "Salt makes the egg heavier.",
     "An egg sinks in salty water."
    ],
@@ -1053,7 +1053,7 @@
    "theme": "Doğa Olayları",
    "prompt": "If people cut down too many trees, ----.\nWhich of the following best completes the sentence?",
    "options": [
-    "there will be more floods and landslides",
+    "there will be more floods",
     "the air will become cleaner",
     "animals will have more homes",
     "the soil will be stronger"
@@ -1075,7 +1075,7 @@
    "theme": "Doğa Olayları",
    "prompt": "Reporter: What do you think about global warming?\nScientist: ----. The ice at the poles will melt and sea levels will rise.\nWhich of the following best completes the dialogue?",
    "options": [
-    "It is a big danger for our planet",
+    "It is a big danger for us",
     "It isn’t a serious problem",
     "It will make the ice stronger",
     "It only affects the Moon"
@@ -1152,10 +1152,10 @@
    "theme": "Arkadaşlık",
    "prompt": "Which sentence describes a friend who is \"reliable\"?",
    "options": [
-    "You can always count on her when you need help.",
+    "You can always count on her.",
     "She always talks about herself.",
     "She often forgets our plans.",
-    "She is very good at sports."
+    "She is very good at team sports."
    ],
    "explanation": "“Reliable” güvenilir demektir: “ihtiyacın olduğunda her zaman ona güvenebilirsin.” Planları unutan biri güvenilir sayılmaz."
   },
@@ -1163,7 +1163,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Zeynep: I'm having a party on Friday. Can you come?\nDeniz: ----\nZeynep: Great! See you there.\n\nWhich option completes the dialogue?",
    "options": [
-    "Sure, why not? I'd love to come.",
+    "Sure, I'd love to come.",
     "Sorry, I have other plans.",
     "No, I don't like parties.",
     "I'm afraid I can't."
@@ -1174,7 +1174,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Ahmet and Kerem are best friends. They both enjoy playing chess, and they go to the same school. But Ahmet is talkative, while Kerem is quiet.\n\nWhich is TRUE according to the text?",
    "options": [
-    "They have different personalities but similar hobbies.",
+    "They have similar hobbies.",
     "They go to different schools.",
     "Kerem talks more than Ahmet.",
     "They don't have any common interests."
@@ -1185,7 +1185,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Which of these is a way to ACCEPT an invitation?",
    "options": [
-    "That would be great. Thanks for asking.",
+    "That would be great, thanks.",
     "I wish I could, but I'm busy.",
     "Sorry, maybe next time.",
     "I'm afraid I have homework."
@@ -1196,7 +1196,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Selin's message: \"Thanks for helping me with my science project, Arda. Without you, I couldn't have finished it on time. You're a true friend!\"\n\nWhat does Selin mean?",
    "options": [
-    "Arda's help was necessary for her to finish the project.",
+    "Arda's help was very important.",
     "She finished the project without any help.",
     "Arda didn't help her at all.",
     "She wants Arda to do her next project."
@@ -1207,7 +1207,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Survey: What do students expect from a friend?\nHonesty: 45%  Being fun: 30%  Sharing hobbies: 15%  Being popular: 10%\n\nWhich is TRUE according to the survey?",
    "options": [
-    "Most students think honesty is more important than being popular.",
+    "Honesty is the most important quality.",
     "Being popular is the most important quality.",
     "Sharing hobbies is more important than being fun.",
     "Nobody cares about being fun."
@@ -1218,7 +1218,7 @@
    "theme": "Arkadaşlık",
    "prompt": "Emre: I'm sorry, but I can't come to your house tonight. ----\nBerk: No problem. Maybe another time.\n\nWhich option completes the dialogue best?",
    "options": [
-    "I have to study for my maths exam tomorrow.",
+    "I have to study for my exam.",
     "I'm very happy to come.",
     "What time should I come?",
     "Thank you for the nice dinner."
@@ -1240,7 +1240,7 @@
    "theme": "Gençlik Hayatı",
    "prompt": "Which activity is usually done \"at the weekend\" by teenagers who like sports?",
    "options": [
-    "playing basketball with friends",
+    "playing basketball",
     "doing the washing up",
     "sleeping all day",
     "watching cartoons alone"
@@ -1372,8 +1372,8 @@
    "theme": "Mutfakta",
    "prompt": "Recipe: Menemen\n1. Chop the onions, peppers and tomatoes.\n2. Fry the onions and peppers in olive oil.\n3. ----\n4. Break the eggs into the pan and stir.\n\nWhich step comes third?",
    "options": [
-    "Add the tomatoes and cook for five minutes.",
-    "Serve it with bread.",
+    "Add the tomatoes and cook.",
+    "Serve it with some fresh bread.",
     "Wash the dishes.",
     "Put the eggs in the fridge."
    ],
@@ -1416,7 +1416,7 @@
    "theme": "Mutfakta",
    "prompt": "Read the recipe: \"Put the pasta into boiling water. Cook it for 8–10 minutes. Then drain it and add the sauce.\"\n\nWhat does \"drain\" mean here?",
    "options": [
-    "To take the water away from the pasta",
+    "To take the water away",
     "To add more water",
     "To cut the pasta",
     "To put the pasta in the oven"
@@ -1449,7 +1449,7 @@
    "theme": "Telefonda",
    "prompt": "Caller: Hello, is Kerem there?\nKerem's sister: ----. He's at football practice.\n\nWhich option completes the dialogue?",
    "options": [
-    "Sorry, he's out at the moment",
+    "Sorry, he's out now",
     "Yes, speaking",
     "Hold on, I'll get him",
     "Wrong number"
@@ -1526,9 +1526,9 @@
    "theme": "Telefonda",
    "prompt": "Message: \"Hi Mehmet, this is Kaan. I tried to call you, but your phone was off. Our basketball practice is at 5, not 4 tomorrow. Please call me back.\"\n\nWhat is the main purpose of the message?",
    "options": [
-    "To tell about a change in the practice time",
+    "To tell about a new practice time",
     "To cancel the practice",
-    "To invite Mehmet to a party",
+    "To invite Mehmet to a birthday party",
     "To complain about Mehmet"
    ],
    "explanation": "Kaan antrenman saatinin 4’ten 5’e değiştiğini haber vermek istiyor; antrenman iptal edilmemiştir."
@@ -1570,8 +1570,8 @@
    "theme": "İnternet",
    "prompt": "Which one is a safe behaviour on the internet?",
    "options": [
-    "Not sharing personal information with strangers",
-    "Telling everyone your password",
+    "Keeping personal information private",
+    "Telling everyone your new password",
     "Clicking on every link",
     "Meeting online friends alone"
    ],
@@ -1614,7 +1614,7 @@
    "theme": "İnternet",
    "prompt": "Online survey: \"What do you use the internet for?\"\nHomework: 35%  Social media: 30%  Games: 25%  Shopping: 10%\n\nWhich is TRUE?",
    "options": [
-    "Students use the internet for homework the most.",
+    "Homework is the most popular use.",
     "Shopping is the most popular use.",
     "Games are more popular than social media.",
     "Nobody uses the internet for homework."
@@ -1625,9 +1625,9 @@
    "theme": "İnternet",
    "prompt": "Ece: How do I download this file?\nCan: ----\n\nWhich option completes the dialogue?",
    "options": [
-    "Just click on the \"download\" button.",
+    "Click on the \"download\" button.",
     "Turn off the computer.",
-    "You should buy a printer.",
+    "You should buy a new printer for it.",
     "Close the website."
    ],
    "explanation": "“Bu dosyayı nasıl indiririm?” sorusuna uygun cevap “İndir düğmesine tıkla.”dır."
@@ -1636,7 +1636,7 @@
    "theme": "İnternet",
    "prompt": "Read: \"Cyberbullying means sending mean messages or sharing embarrassing photos of someone online. If you see it, don't reply. Save the messages and tell an adult you trust.\"\n\nWhat should you do if someone cyberbullies you?",
    "options": [
-    "Keep the messages and talk to a trusted adult.",
+    "Talk to an adult you trust.",
     "Send mean messages back.",
     "Share the photos with everyone.",
     "Delete your account and say nothing."
@@ -1735,8 +1735,8 @@
    "theme": "Maceralar",
    "prompt": "Which piece of equipment do you need for skiing?",
    "options": [
-    "a pair of skis and poles",
-    "a surfboard",
+    "a pair of skis",
+    "a big surfboard",
     "a parachute",
     "a tennis racket"
    ],
@@ -1768,7 +1768,7 @@
    "theme": "Maceralar",
    "prompt": "Which sentence gives a REASON?",
    "options": [
-    "I prefer hiking because it is cheaper than skiing.",
+    "I like hiking because it is cheap.",
     "I prefer hiking to skiing.",
     "Hiking and skiing are popular sports.",
     "Do you like hiking?"
@@ -1812,7 +1812,7 @@
    "theme": "Turizm",
    "prompt": "Receptionist: Welcome to Sea View Hotel. How can I help you?\nTourist: ----\n\nWhich option completes the dialogue?",
    "options": [
-    "I'd like to book a double room for three nights.",
+    "I'd like to book a double room.",
     "I'd like a cup of coffee with milk.",
     "Where can I buy a train ticket?",
     "Can I see the menu, please?"
@@ -1846,7 +1846,7 @@
    "prompt": "Which question asks for an opinion about a holiday?",
    "options": [
     "What did you think of the hotel?",
-    "Where did you stay?",
+    "Where did you stay last summer?",
     "How long did you stay?",
     "When did you arrive?"
    ],
@@ -1867,7 +1867,7 @@
    "theme": "Turizm",
    "prompt": "Ali: I've been to Antalya three times.\nCan: ----\nAli: Because it has amazing beaches and historical places.\n\nWhich option completes the dialogue?",
    "options": [
-    "Why do you like it so much?",
+    "Why do you like it?",
     "When did you go there?",
     "How did you go there?",
     "Who did you go with?"
@@ -1878,8 +1878,8 @@
    "theme": "Turizm",
    "prompt": "Read the sign: \"Please do not touch the paintings. Taking photos without flash is allowed.\"\n\nWhich is TRUE according to the sign?",
    "options": [
-    "You can take photos if you don't use flash.",
-    "You can touch the paintings.",
+    "You can take photos without flash.",
+    "You can touch all of the paintings.",
     "Taking photos is forbidden.",
     "You must use flash."
    ],
@@ -1922,8 +1922,8 @@
    "theme": "Ev İşleri",
    "prompt": "Mum: Can you take out the rubbish, please?\nOnur: ----\n\nWhich option shows that Onur ACCEPTS?",
    "options": [
-    "No problem, I'll do it now.",
-    "Sorry, I'm busy.",
+    "No problem, I'll do it.",
+    "Sorry, I'm too busy now.",
     "I hate doing that.",
     "Why should I?"
    ],
@@ -1933,7 +1933,7 @@
    "theme": "Ev İşleri",
    "prompt": "Chore chart:\nMonday: Leyla – wash the dishes\nTuesday: Kaan – vacuum the floor\nWednesday: Leyla – water the plants\nThursday: Kaan – wash the dishes\n\nWhich is TRUE?",
    "options": [
-    "Both children wash the dishes on different days.",
+    "Both children wash the dishes.",
     "Kaan waters the plants.",
     "Leyla vacuums the floor on Tuesday.",
     "Kaan has no chores."
@@ -1955,10 +1955,10 @@
    "theme": "Ev İşleri",
    "prompt": "Which sentence is about a responsibility?",
    "options": [
-    "I am responsible for feeding the cat.",
+    "I have to feed the cat.",
     "My cat is very cute.",
     "Cats like milk.",
-    "I bought a cat toy."
+    "I bought a nice cat toy."
    ],
    "explanation": "“Kediyi beslemekten ben sorumluyum.” bir sorumluluğu anlatır."
   },
@@ -1977,10 +1977,10 @@
    "theme": "Ev İşleri",
    "prompt": "Ayşe: You should tidy your room. It's really messy.\nBora: ----\n\nWhich option is a polite EXCUSE?",
    "options": [
-    "I'd like to, but I have to finish my homework first.",
+    "I'd like to, but I have homework.",
     "I don't care.",
     "It's not my room.",
-    "You do it!"
+    "Why don't you do it yourself, then?"
    ],
    "explanation": "Kibar bir bahane “İsterdim ama önce ödevimi bitirmem gerek.” biçimindedir. Diğerleri kaba cevaplardır."
   },
@@ -2043,7 +2043,7 @@
    "theme": "Bilim",
    "prompt": "Read: \"Aziz Sancar is a Turkish scientist. He won the Nobel Prize in Chemistry in 2015 for his work on DNA repair.\"\n\nWhat is the text mainly about?",
    "options": [
-    "A Turkish scientist and his award",
+    "A Turkish scientist",
     "How to repair a computer",
     "The history of chemistry",
     "A science fair at school"
@@ -2076,7 +2076,7 @@
    "theme": "Bilim",
    "prompt": "Ece: Why did you wear goggles during the experiment?\nOğuz: ----\n\nWhich option completes the dialogue?",
    "options": [
-    "To protect my eyes from chemicals.",
+    "To protect my eyes.",
     "Because I can't see the board.",
     "To look cool in the photo.",
     "Because it was very sunny."
@@ -2087,7 +2087,7 @@
    "theme": "Bilim",
    "prompt": "Read: \"Thomas Edison tried thousands of materials before he made a working light bulb. He said: 'I have not failed. I've just found 10,000 ways that won't work.'\"\n\nWhat does this story teach us?",
    "options": [
-    "Scientists learn from their mistakes and don't give up.",
+    "Scientists don't give up.",
     "Edison never made a light bulb.",
     "Scientists should stop after the first mistake.",
     "Light bulbs were invented in one day."
@@ -2164,7 +2164,7 @@
    "theme": "Doğa Olayları",
    "prompt": "Which item should NOT be in an emergency kit?",
    "options": [
-    "a video game console",
+    "a game console",
     "a torch",
     "bottled water",
     "a first aid kit"
@@ -2186,9 +2186,9 @@
    "theme": "Doğa Olayları",
    "prompt": "Read: \"Tsunamis are giant waves. They usually happen after an earthquake under the sea. The water first moves away from the beach, and then huge waves come.\"\n\nWhat is a warning sign of a tsunami?",
    "options": [
-    "The sea water suddenly moves away from the beach.",
+    "The sea water suddenly moves away.",
     "It starts to snow.",
-    "The wind stops completely.",
+    "The strong wind stops completely.",
     "The sun becomes very hot."
    ],
    "explanation": "Metne göre tsunamiden önce deniz suyu kıyıdan çekilir; bu bir uyarı işaretidir."
@@ -2197,7 +2197,7 @@
    "theme": "Doğa Olayları",
    "prompt": "Which sentence is a PREDICTION?",
    "options": [
-    "There will be heavy snow in the mountains tomorrow.",
+    "It will snow tomorrow.",
     "It snowed a lot last winter.",
     "Snow is white and cold.",
     "I like playing with snow."

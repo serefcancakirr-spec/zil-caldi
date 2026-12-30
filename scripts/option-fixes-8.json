@@ -1,0 +1,4529 @@
+{
+ "8-din": [
+  {
+   "prompt": "Hz. Muhammed’in “Kardeşine gülümsemen sadakadır.” sözü, sadaka ile ilgili aşağıdakilerden hangisini vurgular?",
+   "was": [
+    "Sadakanın yalnızca maddi yardımla sınırlı olmadığını",
+    "Sadakanın yalnızca zenginlerin görevi olduğunu",
+    "Sadakanın yılda bir kez verilmesi gerektiğini",
+    "Sadakanın yalnızca para ile verilebileceğini"
+   ],
+   "now": [
+    "Sadakanın maddi yardımla sınırlı olmadığını",
+    "Sadakanın yalnızca zenginlerin görevi olduğunu",
+    "Sadakanın yılda bir kez verilmesi gerektiğini",
+    "Sadakanın yalnızca para ile verilebileceğini"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi İslam dininin aklı korumaya yönelik yasaklarından biridir?",
+   "was": [
+    "Alkollü içki ve uyuşturucu kullanmanın yasaklanması",
+    "Hırsızlığın yasaklanması",
+    "Yalan söylemenin yasaklanması",
+    "İsrafın yasaklanması"
+   ],
+   "now": [
+    "Uyuşturucu kullanmanın yasaklanması",
+    "Başkasının malını çalmanın yasaklanması",
+    "Yalan söylemenin yasaklanması",
+    "Yiyecekleri israf etmenin yasaklanması"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed, Taif’te kendisini taşlayan insanlar için beddua etmemiş, onların doğru yolu bulması için dua etmiştir. Bu davranış onun hangi özelliğini gösterir?",
+   "was": [
+    "Merhametli ve affedici olmasını",
+    "İntikam almayı sevmesini",
+    "Ticarette başarılı olmasını",
+    "Yalnızlığı tercih etmesini"
+   ],
+   "now": [
+    "Merhametli olmasını",
+    "İntikam almak istemesini",
+    "Ticarette başarılı olmasını",
+    "Yalnızlığı tercih etmesini"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi Kur’an-ı Kerim’in ana konularından biri değildir?",
+   "was": [
+    "Bilimsel deneylerin ayrıntılı açıklamaları",
+    "İnanç esasları",
+    "İbadetler",
+    "Ahlak ilkeleri"
+   ],
+   "now": [
+    "Deneylerin anlatımı",
+    "İman ve inanç esasları",
+    "İbadetler",
+    "Güzel ahlak ilkeleri"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+   "was": [
+    "Yaklaşık 23 yılda parça parça indirilmiştir.",
+    "Tek seferde, bir günde indirilmiştir.",
+    "Hz. Musa’ya indirilmiştir.",
+    "İlk ayetler Medine’de indirilmiştir."
+   ],
+   "now": [
+    "Yaklaşık 23 yılda indirilmiştir.",
+    "Tek seferde, bir günde indirilmiştir.",
+    "Hz. Musa’ya indirilmiştir.",
+    "İlk ayetleri Medine’de indirilmiştir."
+   ]
+  },
+  {
+   "prompt": "Tevekkül kavramının doğru anlamı aşağıdakilerden hangisidir?",
+   "was": [
+    "Bir iş için gereken her şeyi yaptıktan sonra sonucu Allah’a bırakmak",
+    "Hiç çalışmadan sonucu beklemek",
+    "Başarısız olunca başkalarını suçlamak",
+    "İşleri sürekli ertelemek"
+   ],
+   "now": [
+    "Gerekeni yapıp sonucu Allah’a bırakmak",
+    "Hiç çalışmadan güzel bir sonuç beklemek",
+    "Başarısız olunca hep başkalarını suçlamak",
+    "Yapılması gereken işleri sürekli ertelemek"
+   ]
+  },
+  {
+   "prompt": "Allah’ın evrende koyduğu yasalar fiziki, biyolojik, toplumsal ve ahlaki yasalar olarak sınıflandırılır. Aşağıdakilerden hangisi ahlaki yasalarla ilgili bir örnektir?",
+   "was": [
+    "Dürüst davranan kişilere toplumda güven duyulması",
+    "Suyun 0 °C’de donması",
+    "Bitkilerin fotosentez yapması",
+    "Gezegenlerin Güneş’in etrafında dönmesi"
+   ],
+   "now": [
+    "Dürüst kişilere güven duyulması",
+    "Suyun 0 °C’de donması",
+    "Bitkilerin fotosentez yapması",
+    "Gezegenlerin Güneş’in çevresinde dönmesi"
+   ]
+  },
+  {
+   "prompt": "Ramazan ayında, bayram namazından önce ihtiyaç sahiplerine verilen yardıma ne ad verilir?",
+   "was": [
+    "Fitre (fıtır sadakası)",
+    "Zekât",
+    "Öşür",
+    "Sadaka-i câriye"
+   ],
+   "now": [
+    "Fitre",
+    "Zekât",
+    "Öşür",
+    "Sadaka-i câriye"
+   ]
+  },
+  {
+   "prompt": "Zekât vermekle yükümlü olmanın şartlarından biri aşağıdakilerden hangisidir?",
+   "was": [
+    "Temel ihtiyaçlarından fazla, nisap miktarı mala sahip olmak",
+    "Her ay düzenli maaş almak",
+    "Kendi evine sahip olmak",
+    "Bir işyerinde çalışıyor olmak"
+   ],
+   "now": [
+    "Nisap miktarı mala sahip olmak",
+    "Her ay düzenli olarak maaş almak",
+    "Kendi evine sahip olmak",
+    "Bir iş yerinde yıllarca çalışmış olmak"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi, sevabı uzun süre devam eden “sadaka-i câriye”ye örnektir?",
+   "was": [
+    "Köyüne herkesin kullanabileceği bir çeşme yaptırmak",
+    "Bir arkadaşına gülümsemek",
+    "Aç birine bir öğün yemek vermek",
+    "Bayramda büyükleri ziyaret etmek"
+   ],
+   "now": [
+    "Köyüne bir çeşme yaptırmak",
+    "Bir arkadaşına gülümsemek",
+    "Aç birine bir öğün yemek ısmarlamak",
+    "Bayramda büyükleri ziyaret etmek"
+   ]
+  },
+  {
+   "prompt": "“Mallarını Allah yolunda harcayanların durumu, yedi başak bitiren ve her başakta yüz tane bulunan bir tohum gibidir…” (Bakara suresi, 261. ayet) Bu ayetteki mesaj aşağıdakilerden hangisidir?",
+   "was": [
+    "Allah yolunda yapılan harcamaların karşılığı kat kat fazlasıyla verilir.",
+    "Tarımla uğraşmak en değerli iştir.",
+    "Yalnızca zenginler yardım etmelidir.",
+    "Harcanan malın hiçbir karşılığı yoktur."
+   ],
+   "now": [
+    "İyiliğin karşılığı kat kat verilir.",
+    "Tarımla uğraşmak en değerli iştir.",
+    "Yalnızca zenginler yardım etmelidir.",
+    "Harcanan malın hiçbir karşılığı olmaz."
+   ]
+  },
+  {
+   "prompt": "Zekât ve sadaka verirken dikkat edilmesi gereken davranışlardan biri aşağıdakilerden hangisidir?",
+   "was": [
+    "Yardım edilen kişiyi incitmemek ve yaptığı iyiliği başa kakmamak",
+    "Yaptığı yardımı herkese duyurmak",
+    "Yardım ettiği kişiden karşılık beklemek",
+    "Yalnızca tanıdığı kişilere yardım etmek"
+   ],
+   "now": [
+    "Yaptığı iyiliği başa kakmamak",
+    "Yaptığı yardımı herkese duyurmak",
+    "Yardım ettiği kişiden karşılık beklemek",
+    "Yalnızca tanıdığı kişilere yardım etmek"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi dinin çevreye ve doğaya bakışına uygun bir davranıştır?",
+   "was": [
+    "Suyu ve doğal kaynakları israf etmeden kullanmak",
+    "Piknikten sonra çöpleri yerde bırakmak",
+    "Ağaçların dallarını gereksiz yere kırmak",
+    "Musluğu açık bırakmak"
+   ],
+   "now": [
+    "Suyu israf etmeden kullanmak",
+    "Piknikten sonra çöpleri yerde bırakmak",
+    "Ağaçların dallarını gereksiz yere kırmak",
+    "Musluğu açık bırakmak"
+   ]
+  },
+  {
+   "prompt": "Ramazan’da komşuların iftara davet edilmesi, bayramlarda büyüklerin ziyaret edilmesi ve kandil gecelerinde komşulara ikramda bulunulması aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Dinin toplumun kültürünü ve geleneklerini etkilediğini",
+    "Dinin yalnızca bireysel bir inanç olduğunu",
+    "Geleneklerin dinle hiçbir ilgisi olmadığını",
+    "Bayramların yalnızca tatil günleri olduğunu"
+   ],
+   "now": [
+    "Dinin toplumun kültürünü etkilediğini",
+    "Dinin yalnızca bireysel bir inanç olduğunu",
+    "Geleneklerin dinle hiçbir ilgisi olmadığını",
+    "Bayramların yalnızca tatil günleri olduğunu"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed, çocuklarla selamlaşır, onlarla şakalaşır ve torunlarını sırtına alarak onlarla oynardı. Bu davranışlar onun hangi özelliğini gösterir?",
+   "was": [
+    "Çocuklara karşı sevgi ve şefkat dolu olduğunu",
+    "Çocuklarla ilgilenmediğini",
+    "Yalnızca büyüklere değer verdiğini",
+    "Oyunu her şeyden üstün tuttuğunu"
+   ],
+   "now": [
+    "Çocuklara sevgiyle yaklaştığını",
+    "Çocuklarla ilgilenmediğini",
+    "Yalnızca büyüklere değer verdiğini",
+    "Oyunu her işten üstün tuttuğunu"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed evde ailesine yardım eder, söküğünü kendisi diker, ayakkabısını kendisi tamir ederdi. Bu davranışlar onun hangi özelliğini gösterir?",
+   "was": [
+    "Alçakgönüllü ve yardımsever olduğunu",
+    "Ev işlerinden hoşlanmadığını",
+    "Zenginliğe önem verdiğini",
+    "Kimseyle ilgilenmediğini"
+   ],
+   "now": [
+    "Alçakgönüllü olduğunu",
+    "Ev işlerinden hoşlanmadığını",
+    "Zenginliğe önem verdiğini",
+    "Kimseyle ilgilenmediğini"
+   ]
+  },
+  {
+   "prompt": "Kâbe onarılırken Hacerülesved’i (siyah taşı) yerine kimin koyacağı konusunda kabileler arasında anlaşmazlık çıkmıştı. Hz. Muhammed taşı bir örtünün üzerine koydu ve her kabileden bir kişinin örtüyü tutmasını sağlayarak taşı yerine yerleştirdi. Bu olay onun hangi özelliğini gösterir?",
+   "was": [
+    "Sorunları barışçı ve adil bir şekilde çözdüğünü",
+    "Kendi kabilesini kayırdığını",
+    "Tartışmalardan kaçtığını",
+    "Kararlarını zorla kabul ettirdiğini"
+   ],
+   "now": [
+    "Sorunları adil bir şekilde çözdüğünü",
+    "Kendi kabilesini kayırdığını",
+    "Tartışmalardan kaçtığını",
+    "Kararlarını herkese zorla kabul ettirdiğini"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in “Komşusu açken tok yatan bizden değildir.” sözü aşağıdakilerden hangisini vurgular?",
+   "was": [
+    "Komşu hakkına ve yardımlaşmaya önem verilmesini",
+    "Yemek yemenin önemini",
+    "Komşularla ilişkinin gereksiz olduğunu",
+    "Çok yemek yemenin zararlarını"
+   ],
+   "now": [
+    "Komşu hakkına önem verilmesini",
+    "Yemek yemenin önemini",
+    "Komşularla ilişkinin gereksiz olduğunu",
+    "Çok yemek yemenin zararlarını"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed, Veda Hutbesi’nde “Arap’ın Arap olmayana, Arap olmayanın da Arap’a üstünlüğü yoktur. Üstünlük ancak takvadadır.” buyurmuştur. Bu söz aşağıdakilerden hangisini vurgular?",
+   "was": [
+    "İnsanların eşit olduğunu; üstünlüğün Allah’a saygı ve güzel davranışta olduğunu",
+    "Arapların diğer milletlerden üstün olduğunu",
+    "İnsanların soylarına göre değerlendirilmesi gerektiğini",
+    "Takvanın yalnızca bir millete ait olduğunu"
+   ],
+   "now": [
+    "Üstünlüğün soyda değil takvada olduğunu",
+    "Arapların diğer milletlerden üstün olduğunu",
+    "İnsanların soylarına göre değerlendirilmesi gerektiğini",
+    "Takvanın yalnızca bir millete ait olduğunu"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci, Kur’an’ın ayetlerinin yaklaşık 23 yıl boyunca, olaylar ve ihtiyaçlar ortaya çıktıkça parça parça indirildiğini öğreniyor. Kur’an’ın bu şekilde indirilmesinin hikmeti aşağıdakilerden hangisidir?",
+   "was": [
+    "İnsanların ayetleri daha kolay anlayıp hayatlarına uygulayabilmesi",
+    "Kur’an’ın yalnızca bir şehirde okunmasının sağlanması",
+    "Ayetlerin yazıya geçirilmesine gerek kalmaması",
+    "Kur’an’ın yalnızca belli bir topluluğa seslenmesi"
+   ],
+   "now": [
+    "Ayetlerin kolay anlaşılıp uygulanması",
+    "Kur’an’ın yalnızca bir şehirde okunmasının sağlanması",
+    "Ayetlerin yazıya geçirilmesine gerek kalmaması",
+    "Kur’an’ın yalnızca belli bir topluluğa seslenmesi"
+   ]
+  },
+  {
+   "prompt": "Hz. Osman döneminde Kur’an-ı Kerim çoğaltılarak (istinsah edilerek) İslam dünyasının önemli merkezlerine gönderilmiştir. Bunun amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Okunuşta ortaya çıkabilecek farklılıkları önleyerek Kur’an’ı korumak",
+    "Kur’an’a yeni ayetler eklemek",
+    "Kur’an’ı başka dillere çevirmek",
+    "Kur’an’ın yalnızca Medine’de okunmasını sağlamak"
+   ],
+   "now": [
+    "Okunuşta farklılıkları önlemek",
+    "Kur’an’a yeni ayetler eklemek",
+    "Kur’an’ı başka dillere çevirmek",
+    "Kur’an’ın yalnızca Medine’de okunması"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’de geçmiş peygamberlerin ve toplumların başından geçen olayların anlatıldığı bölümlere ne ad verilir ve bunların amacı nedir?",
+   "was": [
+    "Kıssa; insanların bu olaylardan ders çıkarması",
+    "Hadis; tarih bilgisini artırmak",
+    "Tefsir; ayetleri ezberletmek",
+    "Sure; yalnızca namazda okunmak"
+   ],
+   "now": [
+    "Kıssa; ders çıkarılması",
+    "Hadis; tarih bilgisini artırmak",
+    "Tefsir; ayetleri kolay ezberletmek",
+    "Sure; yalnızca namazda okunmak"
+   ]
+  },
+  {
+   "prompt": "“Kaza” kavramı için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Allah’ın önceden belirlediği şeylerin zamanı gelince gerçekleşmesidir.",
+    "İnsanın başına gelen her kötü olaydır.",
+    "Bir işin sonucunu Allah’a bırakmaktır.",
+    "Canlıların ömrünün sona ermesidir."
+   ],
+   "now": [
+    "Allah’ın takdirinin gerçekleşmesidir.",
+    "İnsanın başına gelen her kötü olaydır.",
+    "Bir işin sonucunu Allah’a bırakmaktır.",
+    "Canlıların ömrünün sona ermesidir."
+   ]
+  },
+  {
+   "prompt": "Güneşin her gün doğudan doğması, suyun 100 °C’de kaynaması gibi evrende değişmeden işleyen kurallara ne ad verilir?",
+   "was": [
+    "Sünnetullah (ilahi yasalar)",
+    "Tevekkül",
+    "Kaza",
+    "Ecel"
+   ],
+   "now": [
+    "Sünnetullah",
+    "Tevekkül",
+    "Kaza",
+    "Ecel"
+   ]
+  },
+  {
+   "prompt": "Sınava hiç çalışmayan bir öğrencinin “Kaderimde varsa geçerim.” demesi kader anlayışı açısından nasıl değerlendirilir?",
+   "was": [
+    "Yanlıştır; çünkü insan önce sorumluluğunu yerine getirip çalışmalıdır.",
+    "Doğrudur; çünkü sonuç her durumda aynıdır.",
+    "Doğrudur; çünkü çalışmak kadere aykırıdır.",
+    "Yanlıştır; çünkü kader diye bir şey yoktur."
+   ],
+   "now": [
+    "Yanlıştır; çünkü önce çalışması gerekir.",
+    "Doğrudur; çünkü sonuç her durumda aynıdır.",
+    "Doğrudur; çünkü çalışmak kadere aykırıdır.",
+    "Yanlıştır; çünkü kader diye bir şey yoktur."
+   ]
+  },
+  {
+   "prompt": "Kapalı bir alanda yangın çıkarsa oksijen azalır ve ateş söner. Bu örnek hangi tür ilahi yasaya örnektir?",
+   "was": [
+    "Fiziksel ve kimyasal yasalar",
+    "Toplumsal yasalar",
+    "Ahlaki yasalar",
+    "Biyolojik yasalar"
+   ],
+   "now": [
+    "Fiziksel yasalar",
+    "Toplumsal yasalar",
+    "Ahlaki yasalar",
+    "Biyolojik yasalar"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in devesini başıboş bırakıp “Allah’a tevekkül ettim.” diyen kişiye “Önce deveni bağla, sonra tevekkül et.” demesi neyi öğretir?",
+   "was": [
+    "Tevekkülün, gerekli önlemi aldıktan sonra yapılması gerektiğini",
+    "Develerin bağlanmaması gerektiğini",
+    "Tevekkülün gereksiz olduğunu",
+    "Önlem almanın kadere aykırı olduğunu"
+   ],
+   "now": [
+    "Önlem aldıktan sonra tevekkül edileceğini",
+    "Develerin bağlanmaması gerektiğini",
+    "Tevekkülün gereksiz olduğunu",
+    "Önlem almanın kader inancına aykırı olduğunu"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi toplumsal yasalara (sünnetullah) bir örnektir?",
+   "was": [
+    "Adaletin ve iş birliğinin hâkim olduğu toplumların güçlenmesi",
+    "Suyun yüksekten alçağa akması",
+    "Bitkilerin fotosentez yapması",
+    "Dünya’nın Güneş’in etrafında dönmesi"
+   ],
+   "now": [
+    "Adil toplumların güçlenmesi",
+    "Suyun yüksekten alçağa akması",
+    "Bitkilerin fotosentez yapması",
+    "Dünya’nın Güneş’in çevresinde dönmesi"
+   ]
+  },
+  {
+   "prompt": "Zekât ile fitrenin ortak özelliği aşağıdakilerden hangisidir?",
+   "was": [
+    "İkisi de ihtiyaç sahiplerine yapılan maddi yardımdır.",
+    "İkisi de yalnızca Ramazan ayında verilir.",
+    "İkisi de yalnızca sözle yapılır.",
+    "İkisi de yalnızca zenginlere verilir."
+   ],
+   "now": [
+    "İkisi de yoksullara yardımdır.",
+    "İkisi de yalnızca Ramazan ayında verilir.",
+    "İkisi de yalnızca sözle yapılır.",
+    "İkisi de yalnızca zenginlere verilir."
+   ]
+  },
+  {
+   "prompt": "Hz. Peygamber’e göre aşağıdakilerden hangisi de bir sadakadır?",
+   "was": [
+    "Gülümsemek ve yoldaki taşı kaldırmak",
+    "Kimseyle konuşmamak",
+    "Yalnızca para vermek",
+    "Başkalarını kırmak"
+   ],
+   "now": [
+    "Yoldaki taşı kaldırmak",
+    "Kimseyle konuşmadan durmak",
+    "Yalnızca para vermek",
+    "Başkalarını kırmak"
+   ]
+  },
+  {
+   "prompt": "Zekâtın toplumsal faydalarından biri aşağıdakilerden hangisidir?",
+   "was": [
+    "Zengin ile yoksul arasındaki farkı azaltıp toplumda dayanışmayı artırır.",
+    "Toplumda kıskançlığı artırır.",
+    "Zenginlerin malını tamamen ortadan kaldırır.",
+    "Yalnızca vereni ilgilendirir."
+   ],
+   "now": [
+    "Toplumda dayanışmayı artırır.",
+    "Toplumda kıskançlığı artırır.",
+    "Zenginlerin malını tamamen tüketir.",
+    "Yalnızca vereni ilgilendirir."
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’e göre aşağıdakilerden hangisi zekât verilebilecek kişilerden biri değildir?",
+   "was": [
+    "Zekâtı verenin annesi ve babası",
+    "Yoksullar",
+    "Borçlular",
+    "Yolda kalmış yolcular"
+   ],
+   "now": [
+    "Zekât verenin babası",
+    "Yoksullar",
+    "Borçlular",
+    "Yolda kalmış bir yolcu"
+   ]
+  },
+  {
+   "prompt": "“Veren el, alan elden üstündür.” hadisi aşağıdakilerden hangisini teşvik eder?",
+   "was": [
+    "Yardımlaşmayı ve çalışıp başkalarına destek olmayı",
+    "Başkalarından sürekli yardım istemeyi",
+    "Malı biriktirip kimseye vermemeyi",
+    "Yardım edenleri küçümsemeyi"
+   ],
+   "now": [
+    "Çalışıp başkalarına destek olmayı",
+    "Başkalarından sürekli yardım istemeyi",
+    "Malı biriktirip kimseye vermemeyi",
+    "Yardım edenleri küçümsemeyi"
+   ]
+  },
+  {
+   "prompt": "“Mallarını Allah yolunda harcayanların durumu, yedi başak bitiren ve her başakta yüz tane bulunan bir tohum gibidir…” ayetinin anlamı neyi anlatır?",
+   "was": [
+    "İyilik için harcananın bereketle karşılık bulacağını",
+    "Tarımın en önemli iş olduğunu",
+    "Malın biriktirilmesi gerektiğini",
+    "Tohumların korunması gerektiğini"
+   ],
+   "now": [
+    "İyiliğin karşılığının bol olacağını",
+    "Tarımın en önemli iş olduğunu",
+    "Malın biriktirilmesi gerektiğini",
+    "Tohumların iyi korunması gerektiğini"
+   ]
+  },
+  {
+   "prompt": "İslam dininin temel amaçlarından biri aşağıdakilerden hangisidir?",
+   "was": [
+    "Canı, aklı, nesli, malı ve dini korumak",
+    "İnsanları birbirinden ayırmak",
+    "Bilimden uzak durmak",
+    "Doğayı tüketmek"
+   ],
+   "now": [
+    "Canı, aklı ve malı korumak",
+    "İnsanları birbirinden ayırmak",
+    "Bilimden uzak durmak",
+    "Doğayı tüketmek"
+   ]
+  },
+  {
+   "prompt": "İslam dinine göre aklın korunması için aşağıdakilerden hangisi yasaklanmıştır?",
+   "was": [
+    "Alkol ve uyuşturucu kullanmak",
+    "Kitap okumak",
+    "Spor yapmak",
+    "Bilim öğrenmek"
+   ],
+   "now": [
+    "Alkol kullanmak",
+    "Bol bol kitap okumak",
+    "Spor yapmak",
+    "Bilimle uğraşmak"
+   ]
+  },
+  {
+   "prompt": "Din ile aile arasındaki ilişki için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Din, aile bireyleri arasında sevgi, saygı ve sorumluluk bilincini güçlendirir.",
+    "Din aileyi hiç ilgilendirmez.",
+    "Din aile içinde yalnızca büyüklere hak tanır.",
+    "Din aile bağlarını zayıflatır."
+   ],
+   "now": [
+    "Din, ailede sevgi ve saygıyı güçlendirir.",
+    "Din aileyi hiç ilgilendirmez.",
+    "Din, ailede yalnızca büyüklere hak tanır.",
+    "Din aile bağlarını zayıflatır."
+   ]
+  },
+  {
+   "prompt": "Dinin bilime bakışını en iyi anlatan ifade hangisidir?",
+   "was": [
+    "Din, insanı düşünmeye, araştırmaya ve öğrenmeye teşvik eder.",
+    "Din, bilimi yasaklar.",
+    "Din ile bilim arasında hiçbir ilişki yoktur.",
+    "Din yalnızca ibadetle ilgilenir, öğrenmeyi önemsemez."
+   ],
+   "now": [
+    "Din, insanı öğrenmeye teşvik eder.",
+    "Din, bilimi yasaklar.",
+    "Din ile bilim arasında hiçbir ilişki yoktur.",
+    "Din yalnızca ibadetle ilgilenir, öğrenmeyi önemsemez."
+   ]
+  },
+  {
+   "prompt": "Din ile kültür arasındaki ilişkiye örnek olan durum hangisidir?",
+   "was": [
+    "Bayramlarda büyüklerin ziyaret edilip ellerinin öpülmesi",
+    "Suyun 100 °C’de kaynaması",
+    "Dünya’nın dönmesi",
+    "Mevsimlerin oluşması"
+   ],
+   "now": [
+    "Bayramda büyükleri ziyaret etmek",
+    "Suyun 100 °C’de kaynaması",
+    "Dünya’nın kendi çevresinde dönmesi",
+    "Mevsimlerin oluşması"
+   ]
+  },
+  {
+   "prompt": "İslam’ın “nesli koruma” amacına uygun davranış hangisidir?",
+   "was": [
+    "Aile kurumunu korumak ve çocuklara iyi bir eğitim vermek",
+    "Akrabalarla ilişkiyi kesmek",
+    "Başkalarının malına zarar vermek",
+    "Sağlığa zarar veren maddeler kullanmak"
+   ],
+   "now": [
+    "Çocuklara iyi bir eğitim vermek",
+    "Akrabalarla ilişkiyi kesmek",
+    "Başkalarının malına zarar vermek",
+    "Sağlığa zarar veren maddeler kullanmak"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi dinin bireye kazandırdığı değerlerden biri değildir?",
+   "was": [
+    "Başkalarının haklarını görmezden gelmek",
+    "Hayata anlam katmak",
+    "Ahlaklı davranmayı öğretmek",
+    "Zor zamanlarda umut vermek"
+   ],
+   "now": [
+    "Başkalarının hakkını yemek",
+    "Hayata anlam katmak",
+    "Ahlaklı davranmayı öğretmek",
+    "Zor zamanlarda insana umut vermek"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in bir işe başlamadan önce arkadaşlarının görüşünü alması hangi değeri gösterir?",
+   "was": [
+    "İstişare (danışma)",
+    "Kibir",
+    "İsraf",
+    "Tembellik"
+   ],
+   "now": [
+    "İstişare",
+    "Kibir",
+    "İsraf",
+    "Üşengeçlik"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in Hacerülesved’in yerine konması sırasında kabileler arasında çıkan anlaşmazlığı çözmesi onun hangi özelliğini gösterir?",
+   "was": [
+    "Adaletli ve uzlaştırıcı olmasını",
+    "Sert ve öfkeli olmasını",
+    "İnsanlardan uzak durmasını",
+    "Kendi kabilesini kayırmasını"
+   ],
+   "now": [
+    "Uzlaştırıcı olmasını",
+    "Sert ve öfkeli olmasını",
+    "İnsanlardan uzak durmasını",
+    "Kendi kabilesini kayırmasını"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in Medine’de Müslümanlar ve diğer topluluklar arasında yaptığı Medine Sözleşmesi neyi amaçlamıştır?",
+   "was": [
+    "Farklı inançtaki insanların barış içinde birlikte yaşamasını",
+    "Mekke’ye savaş açmayı",
+    "Medine’den göç etmeyi",
+    "Ticareti yasaklamayı"
+   ],
+   "now": [
+    "Farklı inançların barış içinde yaşamasını",
+    "Mekke’ye karşı büyük bir savaş hazırlamayı",
+    "Müslümanların Medine’den göç etmesini",
+    "Ticareti yasaklamayı"
+   ]
+  },
+  {
+   "prompt": "Hz. Muhammed’in Mekke’nin fethinden sonra kendisine yıllarca eziyet edenleri affetmesi aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Bağışlayıcı ve merhametli olduğunu",
+    "Güçsüz olduğunu",
+    "Mekkelilerden korktuğunu",
+    "Fethi önemsemediğini"
+   ],
+   "now": [
+    "Bağışlayıcı olduğunu",
+    "Güçsüz olduğunu",
+    "Mekkelilerden çok korktuğunu",
+    "Fethi önemsemediğini"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim kaç sure ve yaklaşık kaç ayetten oluşur?",
+   "was": [
+    "114 sure, 6000’den fazla ayet",
+    "30 sure, 600 ayet",
+    "114 sure, 30 ayet",
+    "40 sure, 1000 ayet"
+   ],
+   "now": [
+    "114 sure, 6000’den çok ayet",
+    "30 sure, 1000’den az ayet",
+    "114 sure, yalnızca 30 ayet",
+    "40 sure, 10.000’den çok ayet"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’in Hz. Ebubekir döneminde kitap hâline getirilmesinin temel nedeni nedir?",
+   "was": [
+    "Kur’an’ı ezbere bilen birçok sahabenin Yemame Savaşı’nda şehit olması",
+    "Kur’an’ın yeni ayetlerinin inmesi",
+    "Kur’an’ın başka dillere çevrilmek istenmesi",
+    "Mekke’nin fethedilmesi"
+   ],
+   "now": [
+    "Birçok hafızın savaşta şehit olması",
+    "Kur’an’ın yeni ayetlerinin inmesi",
+    "Kur’an’ın başka dillere çevrilmek istenmesi",
+    "Mekke’nin fethedilmesi"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’in Hz. Osman döneminde çoğaltılarak farklı şehirlere gönderilmesinin amacı nedir?",
+   "was": [
+    "Okuyuş farklılıklarını önlemek ve birliği sağlamak",
+    "Kur’an’ı değiştirmek",
+    "Yeni sureler eklemek",
+    "Kur’an’ı yalnızca bir şehirde tutmak"
+   ],
+   "now": [
+    "Okuyuş farklılıklarını önlemek",
+    "Kur’an’ı değiştirmek",
+    "Yeni sureler eklemek",
+    "Kur’an’ı yalnızca bir şehirde tutmak"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’in ana konuları arasında aşağıdakilerden hangisi yer almaz?",
+   "was": [
+    "Modern teknolojik cihazların kullanım kılavuzu",
+    "İnanç esasları",
+    "İbadetler",
+    "Ahlak ve geçmiş toplumların kıssaları"
+   ],
+   "now": [
+    "Teknolojik cihazların kullanımı",
+    "İnanç esasları",
+    "İbadetler",
+    "Geçmiş toplumların ibretli kıssaları"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’in yaklaşık 23 yılda parça parça indirilmesinin nedenlerinden biri aşağıdakilerden hangisidir?",
+   "was": [
+    "İnsanların yeni hükümleri yavaş yavaş öğrenip uygulamasını kolaylaştırmak",
+    "Hz. Muhammed’in okuma bilmemesi",
+    "Kâğıdın bulunmaması",
+    "Ayetlerin unutulmasını sağlamak"
+   ],
+   "now": [
+    "Hükümlerin yavaş yavaş öğrenilmesi",
+    "Hz. Muhammed’in okuma yazma bilmemesi",
+    "Kâğıdın bulunmaması",
+    "Ayetlerin unutulmasını sağlamak"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’in evrensel bir kitap olması ne anlama gelir?",
+   "was": [
+    "Mesajının her çağa ve her topluma seslenmesi",
+    "Yalnızca Araplara gönderilmesi",
+    "Yalnızca bir dönemde geçerli olması",
+    "Yalnızca bilim insanlarına seslenmesi"
+   ],
+   "now": [
+    "Her çağa ve topluma seslenmesi",
+    "Yalnızca Araplara gönderilmesi",
+    "Yalnızca bir dönemde geçerli olması",
+    "Yalnızca bilim insanlarına seslenmesi"
+   ]
+  },
+  {
+   "prompt": "Kur’an-ı Kerim’de “Akıl etmez misiniz?”, “Düşünmez misiniz?” gibi ifadelerin sıkça geçmesi neyi gösterir?",
+   "was": [
+    "Kur’an’ın insanları akıllarını kullanmaya ve düşünmeye çağırdığını",
+    "Kur’an’ın aklı önemsiz gördüğünü",
+    "Bu ifadelerin yalnızca tek bir surede geçtiğini",
+    "Kur’an’ın sorgulamayı yasakladığını"
+   ],
+   "now": [
+    "Kur’an’ın düşünmeye çağırdığını",
+    "Kur’an’ın aklı önemsiz gördüğünü",
+    "Bu ifadelerin yalnızca tek bir surede geçtiğini",
+    "Kur’an’ın sorgulamayı yasakladığını"
+   ]
+  }
+ ],
+ "8-inkilap": [
+  {
+   "prompt": "Mustafa Kemal’in çocukluğunu geçirdiği Selanik’te farklı dinlerden ve milletlerden insanlar bir arada yaşıyordu. Avrupa’dan gelen yeni fikirler, gazeteler ve dernekler aracılığıyla şehirde hızla yayılıyordu. Bu bilgiler, Selanik’in Mustafa Kemal’e en çok hangi katkıyı sağladığını gösterir?",
+   "was": [
+    "Farklı fikirlere açık ve yenilikçi bir düşünce yapısı kazanmasına",
+    "Askerlik mesleğini seçmesinde annesinin etkili olmasına",
+    "Matematik öğretmeninin ona “Kemal” adını vermesine",
+    "Askerî başarılarının temelini Selanik’te atmasına"
+   ],
+   "now": [
+    "Yeniliklere açık bir düşünce yapısı kazanmasına",
+    "Askerlik mesleğini seçmesinde annesinin etkili olmasına",
+    "Matematik öğretmeninin ona “Kemal” adını vermesine",
+    "Askerî başarılarının temelini Selanik’te atmasına"
+   ]
+  },
+  {
+   "prompt": "Mondros Ateşkes Antlaşması’nın 7. maddesi, İtilaf Devletleri’ne güvenliklerini tehdit eden bir durum olursa herhangi bir stratejik noktayı işgal etme hakkı veriyordu. Bu madde, İtilaf Devletleri’nin aşağıdakilerden hangisini amaçladığını gösterir?",
+   "was": [
+    "İstedikleri zaman ve istedikleri yeri işgal edebilmeyi",
+    "Osmanlı ordusunu güçlendirmeyi",
+    "Türk milletinin bağımsızlığını tanımayı",
+    "Savaşı yeniden başlatmayı"
+   ],
+   "now": [
+    "İstedikleri yeri işgal edebilmeyi",
+    "Osmanlı ordusunu güçlendirmeyi",
+    "Türk milletinin bağımsızlığını tanımayı",
+    "Savaşı yeniden başlatmayı"
+   ]
+  },
+  {
+   "prompt": "Amasya Genelgesi’nde yer alan “Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.” ifadesi ilk kez neyin dile getirildiğini gösterir?",
+   "was": [
+    "Kurtuluşun millî irade ile sağlanacağının",
+    "Saltanatın kaldırıldığının",
+    "Cumhuriyetin ilan edildiğinin",
+    "Manda ve himayenin kabul edildiğinin"
+   ],
+   "now": [
+    "Kurtuluşu milletin sağlayacağının",
+    "Saltanatın kaldırıldığının",
+    "Cumhuriyetin ilan edildiğinin",
+    "Manda ve himayenin kabul edildiğinin"
+   ]
+  },
+  {
+   "prompt": "23 Nisan 1920’de Türkiye Büyük Millet Meclisinin açılması aşağıdakilerden hangisinin göstergesidir?",
+   "was": [
+    "Millî egemenliğe dayalı yeni bir yönetimin kurulmasının",
+    "Osmanlı Devleti’nin I. Dünya Savaşı’na girmesinin",
+    "Saltanatın güçlendirilmesinin",
+    "İtilaf Devletleri ile ittifak kurulmasının"
+   ],
+   "now": [
+    "Millî egemenliğe dayalı bir yönetim kurulduğunun",
+    "Osmanlı Devleti’nin I. Dünya Savaşı’na girmesinin",
+    "Saltanatın güçlendirilmesinin",
+    "İtilaf Devletleri ile ittifak kurulmasının"
+   ]
+  },
+  {
+   "prompt": "Kütahya-Eskişehir Savaşları’ndaki geri çekilmenin ardından TBMM, Başkomutanlık Kanunu ile Mustafa Kemal’e Meclisin yetkilerini üç ay süreyle kullanma yetkisi verdi. Bu kararın amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Ordunun ihtiyaçlarını hızla karşılamak ve orduyu tek elden yönetmek",
+    "Saltanatı kaldırmak",
+    "Hemen bir barış antlaşması imzalamak",
+    "Meclisi kapatmak"
+   ],
+   "now": [
+    "Orduyu tek elden hızla yönetmek",
+    "Saltanatı hemen ortadan kaldırmak",
+    "Hemen bir barış antlaşması imzalamak",
+    "Meclisi kapatmak"
+   ]
+  },
+  {
+   "prompt": "1928’de Latin harflerine dayalı yeni Türk alfabesinin kabul edilmesinin temel amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Okuma yazma öğrenmeyi kolaylaştırarak okuryazar oranını artırmak",
+    "Osmanlı Devleti’ni yeniden kurmak",
+    "Dış ticareti azaltmak",
+    "Eğitimi yalnızca şehirlerle sınırlamak"
+   ],
+   "now": [
+    "Okuma yazmayı kolaylaştırmak",
+    "Osmanlı Devleti’ni yeniden kurmak",
+    "Dış ticareti azaltmak",
+    "Eğitimi yalnızca şehirlerle sınırlamak"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’in 1930’da Serbest Cumhuriyet Fırkası’nın kurulmasını desteklemesinin amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Çok partili demokratik hayata geçişi sağlamak",
+    "Tek parti yönetimini güçlendirmek",
+    "Meclisi kapatmak",
+    "Saltanatı geri getirmek"
+   ],
+   "now": [
+    "Çok partili hayata geçmek",
+    "Tek parti yönetimini güçlendirmek",
+    "Meclisi kapatmak",
+    "Saltanatı geri getirmek"
+   ]
+  },
+  {
+   "prompt": "Atatürk’ün önemle takip ettiği Hatay sorunu, görüşmeler ve antlaşmalar yoluyla çözüldü ve Hatay 1939’da anavatana katıldı. Bu gelişme, Türk dış politikasında aşağıdakilerden hangisinin önemsendiğini gösterir?",
+   "was": [
+    "Sorunların barışçı yollarla ve diplomasiyle çözülmesinin",
+    "Savaş yoluyla toprak kazanılmasının",
+    "Uluslararası kuruluşlardan uzak durulmasının",
+    "Komşu ülkelerle tüm ilişkilerin kesilmesinin"
+   ],
+   "now": [
+    "Sorunların barışla çözülmesinin",
+    "Savaş yoluyla toprak kazanılmasının",
+    "Uluslararası kuruluşlardan uzak durulmasının",
+    "Komşu ülkelerle tüm ilişkilerin kesilmesinin"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’e “Kemal” adını veren kişi aşağıdakilerden hangisidir?",
+   "was": [
+    "Selanik Askerî Rüştiyesindeki matematik öğretmeni",
+    "Annesi Zübeyde Hanım",
+    "Babası Ali Rıza Efendi",
+    "Manastır’daki arkadaşı Ömer Naci"
+   ],
+   "now": [
+    "Rüştiyedeki matematik öğretmeni",
+    "Annesi Zübeyde Hanım",
+    "Babası Ali Rıza Efendi",
+    "Manastır’daki okul arkadaşı Ömer Naci"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal, Manastır Askerî İdadisinde okurken Namık Kemal’in şiirlerini okumuş; vatan sevgisi ve hürriyet düşüncelerinden etkilenmiştir. Bu bilgi aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Okuduğu edebî eserlerin fikir hayatını şekillendirdiğini",
+    "Asker olmaktan vazgeçtiğini",
+    "Yalnızca matematik derslerine ilgi duyduğunu",
+    "Hiçbir şairin eserini okumadığını"
+   ],
+   "now": [
+    "Okuduklarının fikirlerini etkilediğini",
+    "Asker olmaktan vazgeçtiğini",
+    "Yalnızca matematik derslerine ilgi duyduğunu",
+    "Hiçbir şairin eserini okumadığını"
+   ]
+  },
+  {
+   "prompt": "Balkan Savaşları sonunda Selanik’in Osmanlı Devleti’nin elinden çıkması Mustafa Kemal’i derinden üzmüştür. Bu olay Mustafa Kemal için aşağıdakilerden hangisini ifade eder?",
+   "was": [
+    "Doğduğu ve ailesinin yaşadığı şehrin kaybedilmesini",
+    "Askerlik mesleğine başlamasını",
+    "Trablusgarp’a gönüllü olarak gitmesini",
+    "Harp Okulundan mezun olmasını"
+   ],
+   "now": [
+    "Doğduğu şehrin kaybedilmesini",
+    "Askerlik mesleğine başlamasını",
+    "Trablusgarp’a gönüllü olarak gitmesini",
+    "Harp Okulundan mezun olmasını"
+   ]
+  },
+  {
+   "prompt": "Osmanlı Devleti’nde 19. yüzyılda ilan edilen Tanzimat ve Islahat fermanlarıyla Müslüman olmayan halka yeni haklar tanınmasının temel amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Azınlıkların ayrılma isteklerini önleyerek devleti dağılmaktan korumak",
+    "Padişahın yetkilerini artırmak",
+    "Avrupa devletlerine yeni topraklar vermek",
+    "Meclisi kapatmak"
+   ],
+   "now": [
+    "Devleti dağılmaktan korumak",
+    "Padişahın yetkilerini artırmak",
+    "Avrupa devletlerine yeni topraklar vermek",
+    "Meclisi kapatmak"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal, 1905’te kurmay yüzbaşı olarak Harp Akademisinden mezun oldu ve ilk görev yeri olan Şam’a gönderildi. Mustafa Kemal’in Şam’da arkadaşlarıyla birlikte kurduğu cemiyet aşağıdakilerden hangisidir?",
+   "was": [
+    "Vatan (ve Hürriyet) Cemiyeti",
+    "Müdafaa-i Hukuk Cemiyeti",
+    "Teâli-i İslam Cemiyeti",
+    "Redd-i İlhak Cemiyeti"
+   ],
+   "now": [
+    "Vatan ve Hürriyet Cemiyeti",
+    "Müdafaa-i Hukuk Cemiyeti",
+    "Teâli-i İslam Cemiyeti",
+    "Redd-i İlhak Cemiyeti"
+   ]
+  },
+  {
+   "prompt": "Havza Genelgesi’nde halktan işgalleri protesto etmek için mitingler düzenlemesi istenmiştir. Bu genelgenin önemi aşağıdakilerden hangisidir?",
+   "was": [
+    "Halkın işgallere karşı millî bilincinin uyandırılması",
+    "Düzenli ordunun kurulması",
+    "TBMM’nin açılması",
+    "Saltanatın kaldırılması"
+   ],
+   "now": [
+    "Halkta millî bilinci uyandırması",
+    "Düzenli ordunun hemen kurulması",
+    "TBMM’nin Ankara’da açılmasını sağlaması",
+    "Saltanatın kaldırılması"
+   ]
+  },
+  {
+   "prompt": "Son Osmanlı Mebusan Meclisi’nin 28 Ocak 1920’de kabul ettiği Misak-ı Millî kararlarının önemi aşağıdakilerden hangisidir?",
+   "was": [
+    "Türk milletinin vazgeçilmez sınırlarının ve bağımsızlık şartlarının belirlenmesi",
+    "Cumhuriyetin ilan edilmesi",
+    "Halifeliğin kaldırılması",
+    "Lozan Barış Antlaşması’nın imzalanması"
+   ],
+   "now": [
+    "Vazgeçilmez millî sınırların belirlenmesi",
+    "Cumhuriyetin ilan edilmesi",
+    "Halifeliğin tümüyle ortadan kaldırılması",
+    "Lozan Barış Antlaşması’nın imzalanması"
+   ]
+  },
+  {
+   "prompt": "Ekim 1919’da yapılan Amasya Görüşmeleri’nde İstanbul Hükûmeti, Temsil Heyeti ile görüşmeyi kabul etmiştir. Bu durum aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "İstanbul Hükûmeti’nin Temsil Heyetini ve Millî Mücadele’yi resmen tanıdığını",
+    "Saltanatın kaldırıldığını",
+    "Millî Mücadele’nin sona erdiğini",
+    "İtilaf Devletleri’nin işgalden vazgeçtiğini"
+   ],
+   "now": [
+    "Temsil Heyetinin resmen tanındığını",
+    "Saltanatın kaldırıldığını",
+    "Millî Mücadele’nin sona erdiğini",
+    "İtilaf Devletleri’nin işgalden vazgeçtiğini"
+   ]
+  },
+  {
+   "prompt": "Doğu Cephesi’nde Ermenilere karşı kazanılan başarıdan sonra imzalanan Gümrü Antlaşması’nın (1920) önemi aşağıdakilerden hangisidir?",
+   "was": [
+    "TBMM’nin uluslararası alanda imzaladığı ilk antlaşma olması",
+    "TBMM’nin imzaladığı son antlaşma olması",
+    "Saltanatın kaldırılmasını sağlaması",
+    "Musul sorununu çözmesi"
+   ],
+   "now": [
+    "TBMM’nin imzaladığı ilk antlaşma olması",
+    "TBMM’nin imzaladığı son antlaşma olması",
+    "Saltanatın kaldırılmasını sağlaması",
+    "Musul sorununu çözmesi"
+   ]
+  },
+  {
+   "prompt": "TBMM’nin 1921’de kabul ettiği ve “Egemenlik kayıtsız şartsız milletindir.” ilkesine yer veren ilk anayasa aşağıdakilerden hangisidir?",
+   "was": [
+    "Teşkilât-ı Esasiye Kanunu",
+    "Kanun-ı Esasi",
+    "Türk Medeni Kanunu",
+    "Takrir-i Sükûn Kanunu"
+   ],
+   "now": [
+    "Teşkilât-ı Esasiye",
+    "Kanun-ı Esasi (1876)",
+    "Türk Medeni Kanunu",
+    "Takrir-i Sükûn Kanunu"
+   ]
+  },
+  {
+   "prompt": "Mudanya Ateşkes Antlaşması (1922) ile Doğu Trakya savaş yapılmadan geri alınmıştır. Bu durum aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Askerî başarının diplomatik bir kazanıma dönüştürüldüğünü",
+    "Sevr Antlaşması’nın yürürlüğe girdiğini",
+    "Osmanlı Devleti’nin savaşı kaybettiğini",
+    "Lozan görüşmelerinin başarısız olduğunu"
+   ],
+   "now": [
+    "Askerî başarının diplomasiye yansıdığını",
+    "Sevr Antlaşması’nın yürürlüğe girdiğini",
+    "Osmanlı Devleti’nin savaşı kaybettiğini",
+    "Lozan görüşmelerinin başarısız olduğunu"
+   ]
+  },
+  {
+   "prompt": "Tevhid-i Tedrisat Kanunu (1924) ile aşağıdakilerden hangisi gerçekleştirilmiştir?",
+   "was": [
+    "Bütün eğitim ve öğretim kurumları Maarif Vekâletine (Millî Eğitim Bakanlığına) bağlandı.",
+    "Latin harfleri kabul edildi.",
+    "Kadınlara milletvekili seçme ve seçilme hakkı tanındı.",
+    "Soyadı Kanunu çıkarıldı."
+   ],
+   "now": [
+    "Bütün okullar tek bakanlığa bağlandı.",
+    "Latin harfleri kabul edildi.",
+    "Kadınlara milletvekili seçme ve seçilme hakkı tanındı.",
+    "Soyadı Kanunu çıkarıldı."
+   ]
+  },
+  {
+   "prompt": "1925’te Şapka Kanunu’nun çıkarılması ve tekke, zaviye ve türbelerin kapatılması gibi düzenlemeler hangi alanda yapılan inkılaplardır?",
+   "was": [
+    "Toplumsal hayat",
+    "Ekonomi",
+    "Hukuk",
+    "Dış politika"
+   ],
+   "now": [
+    "Toplumsal alan",
+    "Ekonomik alan",
+    "Dış ilişkiler alanı",
+    "Askerî alan"
+   ]
+  },
+  {
+   "prompt": "Türk Tarih Kurumu (1931) ve Türk Dil Kurumunun (1932) kurulmasının ortak amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Millî kültürü araştırarak millî bilinci güçlendirmek",
+    "Yabancı dillerin öğretimini yaygınlaştırmak",
+    "Ekonomiyi kalkındırmak",
+    "Dış politikada yeni ittifaklar kurmak"
+   ],
+   "now": [
+    "Millî kültürü araştırmak",
+    "Yabancı dillerin öğretimini yaygınlaştırmak",
+    "Ekonomiyi kalkındırmak",
+    "Dış politikada yeni ittifaklar kurmak"
+   ]
+  },
+  {
+   "prompt": "Cumhuriyetin ilanıyla aşağıdaki sorunlardan hangisi çözülmüştür?",
+   "was": [
+    "Devletin rejiminin ve devlet başkanlığının belirlenmesi sorunu",
+    "Musul sorunu",
+    "Halifelik sorunu",
+    "Harf sorunu"
+   ],
+   "now": [
+    "Devlet başkanlığı sorunu",
+    "Musul ve Irak sınırı sorunu",
+    "Halifelik sorunu",
+    "Harf sorunu"
+   ]
+  },
+  {
+   "prompt": "Terakkiperver Cumhuriyet Fırkasının 1925’te kapatılmasının nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Bazı üyelerinin Şeyh Sait İsyanı ile ilişkili görülmesi",
+    "Kurucularının yurt dışına gitmesi",
+    "Seçimleri kazanıp iktidar olması",
+    "Lozan Antlaşması’na karşı çıkması"
+   ],
+   "now": [
+    "Şeyh Sait İsyanı ile ilişkili görülmesi",
+    "Kurucularının yurt dışına gitmesi",
+    "Seçimleri kazanıp iktidar olması",
+    "Lozan Antlaşması’nın maddelerine karşı çıkması"
+   ]
+  },
+  {
+   "prompt": "1926’da İzmir’de Atatürk’e karşı düzenlenen suikast girişiminin amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Atatürk’ü ortadan kaldırarak inkılapları durdurmak",
+    "Lozan Antlaşması’nı yeniden görüşmek",
+    "Hatay’ı Türkiye’ye katmak",
+    "Yeni bir anayasa hazırlamak"
+   ],
+   "now": [
+    "İnkılapları durdurmak",
+    "Lozan Antlaşması’nı yeniden görüşmek",
+    "Hatay’ı Türkiye’ye katmak",
+    "Yeni bir anayasa hazırlamak"
+   ]
+  },
+  {
+   "prompt": "Atatürk döneminde çok partili hayata iki kez geçilmek istenmiş ama iki deneme de kısa sürmüştür. Bu denemelerin kısa sürmesinin ortak nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Muhalefet partilerinin, inkılaplara karşı olanların toplandığı bir yer hâline gelmesi",
+    "Halkın seçimlere hiç ilgi göstermemesi",
+    "Yabancı devletlerin baskı yapması",
+    "Anayasanın parti kurmayı yasaklaması"
+   ],
+   "now": [
+    "İnkılap karşıtlarının partilere sızması",
+    "Halkın seçimlere hiç ilgi göstermemesi",
+    "Yabancı devletlerin baskı yapması",
+    "Anayasanın yeni parti kurmayı yasaklaması"
+   ]
+  },
+  {
+   "prompt": "Takrir-i Sükûn Kanunu’nun hükûmete verdiği yetki aşağıdakilerden hangisidir?",
+   "was": [
+    "Rejime karşı olan yayınları ve örgütleri kapatabilme yetkisi",
+    "Savaş ilan etme yetkisi",
+    "Meclisi kapatma yetkisi",
+    "Yeni vergiler koyma yetkisi"
+   ],
+   "now": [
+    "Zararlı yayınları kapatma yetkisi",
+    "Başka devletlere savaş ilan etme yetkisi",
+    "Meclisi kapatma yetkisi",
+    "Yeni vergiler koyma yetkisi"
+   ]
+  },
+  {
+   "prompt": "1937’de Türkiye, İran, Irak ve Afganistan arasında imzalanan Sadabat Paktı’nın amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Orta Doğu’da barış ve güvenliği korumak",
+    "Balkanlarda ortak bir ordu kurmak",
+    "Boğazların yönetimini belirlemek",
+    "Hatay sorununu çözmek"
+   ],
+   "now": [
+    "Orta Doğu’da barışı korumak",
+    "Balkanlarda ortak bir ordu kurmak",
+    "Boğazların yönetimini belirlemek",
+    "Hatay sorununu çözmek"
+   ]
+  },
+  {
+   "prompt": "Lozan’da çözülemeyen Musul sorunu Milletler Cemiyetine götürüldü ve 1926 Ankara Antlaşması’yla Musul, İngiliz mandasındaki Irak’a bırakıldı. Türkiye’nin bu sonucu kabul etmesinde etkili olan anlayış aşağıdakilerden hangisidir?",
+   "was": [
+    "Yeni bir savaşı göze almak yerine sorunu barışçı yollarla çözmeyi tercih etmesi",
+    "Musul’un hiçbir ekonomik değerinin olmaması",
+    "Musul’da hiç Türk yaşamaması",
+    "Türkiye’nin o yıl Milletler Cemiyetine üye olması"
+   ],
+   "now": [
+    "Sorunu barışla çözmek istemesi",
+    "Musul’un hiçbir ekonomik değerinin olmaması",
+    "Musul’da hiç Türk yaşamaması",
+    "Türkiye’nin o yıl Milletler Cemiyetine üye olması"
+   ]
+  },
+  {
+   "prompt": "Lozan’da Osmanlı Devleti’nin borçlarının paylaştırılması ve taksitlerle ödenmesi kararlaştırılmıştır. Türkiye son taksiti 1954’te ödemiştir. Bu durum aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Türkiye’nin uluslararası yükümlülüklerini yerine getirdiğini",
+    "Türkiye’nin borçları ödemeyi reddettiğini",
+    "Lozan Antlaşması’nın yürürlüğe girmediğini",
+    "Osmanlı borçlarının tamamen silindiğini"
+   ],
+   "now": [
+    "Türkiye’nin yükümlülüklerine uyduğunu",
+    "Türkiye’nin borçları ödemeyi reddettiğini",
+    "Lozan Antlaşması’nın yürürlüğe girmediğini",
+    "Osmanlı borçlarının tamamen silindiğini"
+   ]
+  },
+  {
+   "prompt": "Lozan’da Türkiye’deki yabancı okulların Türk kanunlarına uymaları kararlaştırılmıştır. Bu karar aşağıdakilerden hangisiyle ilgilidir?",
+   "was": [
+    "Eğitim alanında devletin egemenliğinin sağlanması",
+    "Ekonomik bağımsızlığın sağlanması",
+    "Boğazlar sorununun çözülmesi",
+    "Nüfus mübadelesinin yapılması"
+   ],
+   "now": [
+    "Eğitimde devlet egemenliği",
+    "Ekonomik bağımsızlığın sağlanması",
+    "Boğazlar sorununun çözülmesi",
+    "Nüfus mübadelesinin yapılması"
+   ]
+  },
+  {
+   "prompt": "Türkiye’nin Şubat 1945’te Almanya ve Japonya’ya savaş ilan etmesinin temel nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Kurulacak Birleşmiş Milletlerin kurucu üyeleri arasında yer alabilmek",
+    "Savaşa fiilen katılıp toprak kazanmak",
+    "Almanya’nın Türkiye’ye saldırmış olması",
+    "Balkan Antantı’nın bunu zorunlu kılması"
+   ],
+   "now": [
+    "Birleşmiş Milletlerin kurucusu olabilmek",
+    "Savaşa fiilen katılıp toprak kazanmak",
+    "Almanya’nın Türkiye’ye saldırmış olması",
+    "Balkan Antantı’nın bunu zorunlu kılması"
+   ]
+  },
+  {
+   "prompt": "Atatürk’ün ölümünden sonra onun için “Ebedî Şef” unvanının kullanılması aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Atatürk’ün ilke ve inkılaplarının yol gösterici olmaya devam edeceğini",
+    "Cumhurbaşkanlığının kaldırıldığını",
+    "Atatürk’ten sonra cumhurbaşkanı seçilmediğini",
+    "Saltanatın geri getirildiğini"
+   ],
+   "now": [
+    "İlkelerinin yol gösterici kalacağını",
+    "Cumhurbaşkanlığının kaldırıldığını",
+    "Atatürk’ten sonra cumhurbaşkanı seçilmediğini",
+    "Saltanatın geri getirildiğini"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’in Manastır Askerî İdadisinde okurken ilgi duyup kendini geliştirdiği alanlar hangileridir?",
+   "was": [
+    "Edebiyat ve hitabet (güzel konuşma)",
+    "Resim ve heykel",
+    "Müzik ve dans",
+    "Tıp ve eczacılık"
+   ],
+   "now": [
+    "Edebiyat ve hitabet",
+    "Resim ve heykel sanatı",
+    "Müzik ve dans",
+    "Tıp ve eczacılık"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’in Trablusgarp Savaşı’nda görev yaptığı ve İtalyanlara karşı başarı kazandığı yer neresidir?",
+   "was": [
+    "Tobruk ve Derne",
+    "Çanakkale",
+    "Sakarya",
+    "Halep"
+   ],
+   "now": [
+    "Tobruk",
+    "Çanakkale",
+    "Sakarya",
+    "Halep"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’in, babasının isteğiyle Şemsi Efendi Okulu’na gönderilmesi aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Ailesinin onun modern bir eğitim almasını istediğini",
+    "Ailesinin onun asker olmasını istediğini",
+    "O dönemde başka okul olmadığını",
+    "Mustafa Kemal’in Fransızca öğrendiğini"
+   ],
+   "now": [
+    "Ailesinin modern eğitim istediğini",
+    "Ailesinin onun asker olmasını istediğini",
+    "O dönemde başka okul olmadığını",
+    "Mustafa Kemal’in Fransızca öğrendiğini"
+   ]
+  },
+  {
+   "prompt": "Fransız İhtilali’nin (1789) yaydığı milliyetçilik fikri Osmanlı Devleti’ni en çok nasıl etkilemiştir?",
+   "was": [
+    "Farklı milletlerin bağımsızlık için ayaklanmasına yol açmıştır.",
+    "Osmanlı topraklarını genişletmiştir.",
+    "Osmanlı Devleti’nin nüfusunu artırmıştır.",
+    "Osmanlı padişahlarının yetkisini artırmıştır."
+   ],
+   "now": [
+    "Milletlerin ayaklanmasına yol açmıştır.",
+    "Osmanlı topraklarını genişletmiştir.",
+    "Osmanlı Devleti’nin nüfusunu artırmıştır.",
+    "Osmanlı padişahlarının yetkisini artırmıştır."
+   ]
+  },
+  {
+   "prompt": "Birinci Dünya Savaşı’nda Osmanlı Devleti’nin Kafkas Cephesi’nde Ruslara karşı yenilmesinin sonuçlarından biri aşağıdakilerden hangisidir?",
+   "was": [
+    "Doğu Anadolu’nun bir bölümü Rus işgaline uğramıştır.",
+    "Osmanlı Devleti Mısır’ı geri almıştır.",
+    "Çanakkale Boğazı düşmana açılmıştır.",
+    "Osmanlı Devleti savaştan galip çıkmıştır."
+   ],
+   "now": [
+    "Doğu Anadolu’nun bir kısmı işgal edilmiştir.",
+    "Osmanlı Devleti Mısır’ı geri almıştır.",
+    "Çanakkale Boğazı düşmana açılmıştır.",
+    "Osmanlı Devleti savaştan galip olarak çıkmıştır."
+   ]
+  },
+  {
+   "prompt": "Birinci Dünya Savaşı’nda Osmanlı Devleti’nin Almanya’nın yanında savaşa girmesinin nedenleri arasında aşağıdakilerden hangisi yoktur?",
+   "was": [
+    "Almanya’nın Osmanlı topraklarını paylaşmak istemesi",
+    "Yalnızlıktan kurtulmak istemesi",
+    "Kaybedilen toprakları geri almak istemesi",
+    "Almanya’nın savaşı kazanacağına inanılması"
+   ],
+   "now": [
+    "Almanya’nın Osmanlı’yı paylaşmak istemesi",
+    "Yalnızlıktan kurtulmak istemesi",
+    "Kaybedilen toprakları geri almak istemesi",
+    "Savaşı Almanya’nın kazanacağına inanılması"
+   ]
+  },
+  {
+   "prompt": "Mondros Ateşkes Antlaşması’nın 7. maddesi Osmanlı Devleti için neden çok tehlikelidir?",
+   "was": [
+    "İtilaf Devletleri’ne güvenliklerini tehdit eden her yeri işgal etme hakkı verdiği için",
+    "Osmanlı ordusunun sayısını artırdığı için",
+    "Boğazları Türklere bıraktığı için",
+    "İstanbul’u başkent olarak koruduğu için"
+   ],
+   "now": [
+    "Her yerin işgaline yol açabildiği için",
+    "Osmanlı ordusunun sayısını artırdığı için",
+    "Boğazları Türklere bıraktığı için",
+    "İstanbul’u başkent olarak koruduğu için"
+   ]
+  },
+  {
+   "prompt": "Erzurum Kongresi’nin “bölgesel toplanıp ulusal kararlar alması” aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Millî Mücadele’nin bütün yurdu kapsayan bir hareket olarak görüldüğünü",
+    "Kongrenin yalnızca Erzurum’la ilgilendiğini",
+    "Kongrenin İstanbul Hükûmeti tarafından toplandığını",
+    "Kongrede padişahın kaldırılmasına karar verildiğini"
+   ],
+   "now": [
+    "Mücadelenin bütün yurdu kapsadığını",
+    "Kongrenin yalnızca Erzurum’la ilgilendiğini",
+    "Kongrenin İstanbul Hükûmeti tarafından toplandığını",
+    "Kongrede padişahın kaldırılmasına karar verildiğini"
+   ]
+  },
+  {
+   "prompt": "Amasya Genelgesi’nde “Sivas’ta millî bir kongre toplanacaktır.” denmesi aşağıdakilerden hangisini amaçlar?",
+   "was": [
+    "Bütün yurttan temsilcilerin katılımıyla ortak bir irade oluşturmayı",
+    "Padişahın yetkilerini artırmayı",
+    "Yalnızca doğu illerini korumayı",
+    "İtilaf Devletleri ile işbirliği yapmayı"
+   ],
+   "now": [
+    "Yurt genelinde ortak irade oluşturmayı",
+    "Padişahın yetkilerini artırmayı",
+    "Yalnızca doğu illerini korumayı",
+    "İtilaf Devletleri ile iş birliği yapmayı"
+   ]
+  },
+  {
+   "prompt": "Mondros Ateşkes Antlaşması’ndan sonra kurulan cemiyetlerden Kuvayımilliye’yi destekleyen “yararlı cemiyetler” için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Yurdun işgal edilen bölgelerini korumayı ve bölgesel direniş göstermeyi amaçlamışlardır.",
+    "Manda ve himayeyi savunmuşlardır.",
+    "İtilaf Devletleri tarafından kurulmuşlardır.",
+    "Osmanlı Devleti’ni yıkıp yeni devletler kurmayı amaçlamışlardır."
+   ],
+   "now": [
+    "İşgallere karşı direnmeyi amaçlamışlardır.",
+    "Manda ve himayeyi savunmuşlardır.",
+    "İtilaf Devletleri tarafından kurulmuşlardır.",
+    "Osmanlı Devleti’ni yıkıp yeni devletler kurmayı amaçlamışlardır."
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’in Sakarya Meydan Muharebesi sırasında söylediği “Hattı müdafaa yoktur, sathı müdafaa vardır.” sözü neyi anlatır?",
+   "was": [
+    "Savunmanın tek bir çizgide değil, bütün yurt toprağında yapılacağını",
+    "Savaşın yalnızca denizde yapılacağını",
+    "Ordunun saldırmayıp yalnızca bekleyeceğini",
+    "Savaşın kısa sürede biteceğini"
+   ],
+   "now": [
+    "Bütün yurdun savunulacağını",
+    "Savaşın yalnızca denizde yapılacağını",
+    "Ordunun saldırmayıp yalnızca bekleyeceğini",
+    "Savaşın kısa sürede biteceğini"
+   ]
+  },
+  {
+   "prompt": "Mustafa Kemal’e Başkomutanlık yetkisi verilirken bu yetkinin üç ay ile sınırlandırılmasının nedeni nedir?",
+   "was": [
+    "Meclis’in üstünlüğünü ve millî egemenliği korumak",
+    "Mustafa Kemal’in hasta olması",
+    "Ordunun dağıtılacak olması",
+    "Savaşın üç ayda bitecek olması"
+   ],
+   "now": [
+    "Millî egemenliği korumak",
+    "Mustafa Kemal’in hasta olması",
+    "Ordunun dağıtılacak olması",
+    "Savaşın üç ayda bitecek olması"
+   ]
+  },
+  {
+   "prompt": "Tekâlifimilliye Emirleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Ordunun ihtiyaçlarını halkın katkısıyla karşılamak için çıkarılmıştır.",
+    "Cumhuriyet’in ilanı için çıkarılmıştır.",
+    "Saltanatı kaldırmak için çıkarılmıştır.",
+    "Yeni Türk harflerini kabul etmek için çıkarılmıştır."
+   ],
+   "now": [
+    "Ordunun ihtiyaçları için çıkarılmıştır.",
+    "Cumhuriyet’in ilanı için çıkarılmıştır.",
+    "Saltanatı kaldırmak için çıkarılmıştır.",
+    "Yeni Türk harflerini kabul etmek için çıkarılmıştır."
+   ]
+  },
+  {
+   "prompt": "I. İnönü Muharebesi’nden sonra kabul edilen 1921 Anayasası (Teşkilatıesasiye) ile ilgili hangisi doğrudur?",
+   "was": [
+    "Egemenliğin kayıtsız şartsız millete ait olduğunu belirtmiştir.",
+    "Saltanatı kaldırmıştır.",
+    "Laikliği anayasaya eklemiştir.",
+    "Çok partili hayata geçişi sağlamıştır."
+   ],
+   "now": [
+    "Egemenliği millete vermiştir.",
+    "Saltanatı kaldırmıştır.",
+    "Laikliği anayasaya eklemiştir.",
+    "Çok partili hayata geçişi sağlamıştır."
+   ]
+  },
+  {
+   "prompt": "Kurtuluş Savaşı’nda Güney Cephesi’nde düzenli ordu yerine Kuvayımilliye ve halkın direniş göstermesi aşağıdakilerden hangisini kanıtlar?",
+   "was": [
+    "Millî Mücadele’nin halkın topyekûn katılımıyla yürütüldüğünü",
+    "Güney Cephesi’nde düşman olmadığını",
+    "Halkın savaşa ilgisiz kaldığını",
+    "Savaşın yalnızca deniz üzerinde yapıldığını"
+   ],
+   "now": [
+    "Mücadeleye halkın da katıldığını",
+    "Güney Cephesi’nde düşman olmadığını",
+    "Halkın savaşa ilgisiz kaldığını",
+    "Savaşın yalnızca deniz üzerinde yapıldığını"
+   ]
+  },
+  {
+   "prompt": "Büyük Taarruz’un ardından imzalanan Lozan Barış Antlaşması ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Yeni Türk devletinin bağımsızlığı uluslararası alanda tanınmıştır.",
+    "Musul sorunu Türkiye lehine kesin olarak çözülmüştür.",
+    "Hatay Türkiye’ye katılmıştır.",
+    "Boğazlar tamamen Türkiye’nin denetimine verilmiştir."
+   ],
+   "now": [
+    "Türkiye’nin bağımsızlığı tanınmıştır.",
+    "Musul sorunu Türkiye lehine kesin olarak çözülmüştür.",
+    "Hatay Türkiye’ye katılmıştır.",
+    "Boğazlar tamamen Türkiye’nin denetimine verilmiştir."
+   ]
+  },
+  {
+   "prompt": "Saltanatın kaldırılmasından kısa süre sonra son Osmanlı padişahı Vahdettin ne yapmıştır?",
+   "was": [
+    "Bir İngiliz gemisiyle yurt dışına gitmiştir.",
+    "TBMM Başkanı olmuştur.",
+    "Cumhurbaşkanı seçilmiştir.",
+    "Batı Cephesi’ne komutan olmuştur."
+   ],
+   "now": [
+    "Yurt dışına gitmiştir.",
+    "TBMM Başkanı olmuştur.",
+    "Cumhurbaşkanı seçilmiştir.",
+    "Batı Cephesi’ne komutan olmuştur."
+   ]
+  },
+  {
+   "prompt": "Türk Medenî Kanunu’nun (1926) kabulüyle aşağıdakilerden hangisi sağlanmıştır?",
+   "was": [
+    "Kadın ile erkeğin miras ve boşanma gibi konularda eşit haklar kazanması",
+    "Halifeliğin kaldırılması",
+    "Yeni Türk harflerinin kabul edilmesi",
+    "Aşar vergisinin kaldırılması"
+   ],
+   "now": [
+    "Kadın erkek eşitliğinin güçlenmesi",
+    "Halifeliğin kaldırılması",
+    "Yeni Türk harflerinin kabul edilmesi",
+    "Aşar vergisinin kaldırılması"
+   ]
+  },
+  {
+   "prompt": "Tevhid-i Tedrisat Kanunu (1924) ile aşağıdakilerden hangisi amaçlanmıştır?",
+   "was": [
+    "Bütün eğitim kurumlarını Millî Eğitim Bakanlığına bağlayarak eğitimde birlik sağlamak",
+    "Okullarda yabancı dil öğretimini yasaklamak",
+    "Yeni Türk harflerini kabul etmek",
+    "Üniversiteleri kapatmak"
+   ],
+   "now": [
+    "Eğitimde birliği sağlamak",
+    "Okullarda yabancı dil öğretimini yasaklamak",
+    "Yeni Türk harflerini kabul etmek",
+    "Üniversiteleri kapatmak"
+   ]
+  },
+  {
+   "prompt": "Soyadı Kanunu’nun (1934) çıkarılmasının temel amacı nedir?",
+   "was": [
+    "Toplumsal hayatta karışıklığı önlemek ve unvan ayrımını kaldırmak",
+    "Yabancı dil öğretimini artırmak",
+    "Ekonomiyi canlandırmak",
+    "Kadınlara seçme hakkı vermek"
+   ],
+   "now": [
+    "Toplumdaki karışıklığı önlemek",
+    "Yabancı dil öğretimini artırmak",
+    "Ekonomiyi canlandırmak",
+    "Kadınlara seçme hakkı vermek"
+   ]
+  },
+  {
+   "prompt": "Ölçü, tartı ve takvim alanındaki yenilikler (miladi takvim, metre ve kilogram) aşağıdakilerden hangisini kolaylaştırmıştır?",
+   "was": [
+    "Dünya ile ekonomik ve kültürel ilişkileri",
+    "Medreselerin yeniden açılmasını",
+    "Saltanatın geri getirilmesini",
+    "Çok partili hayata geçişi"
+   ],
+   "now": [
+    "Dünya ile ekonomik ilişkileri",
+    "Medreselerin yeniden açılmasını",
+    "Saltanatın geri getirilmesini",
+    "Çok partili hayata geçişi"
+   ]
+  },
+  {
+   "prompt": "“Hayatta en hakiki mürşit ilimdir.” sözü Atatürk ilkelerinden en çok hangisiyle ilişkilidir?",
+   "was": [
+    "Laiklik ve akılcılık",
+    "Devletçilik",
+    "Halkçılık",
+    "Cumhuriyetçilik"
+   ],
+   "now": [
+    "Laiklik",
+    "Devletçilik",
+    "Halkçılık",
+    "Cumhuriyetçilik"
+   ]
+  },
+  {
+   "prompt": "Devletçilik ilkesinin 1930’lardan sonra uygulanmasının en önemli nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "1929 Dünya Ekonomik Bunalımı ve özel sektörün yetersiz kalması",
+    "Lozan Antlaşması’nın imzalanması",
+    "Saltanatın kaldırılması",
+    "Harf İnkılabı’nın yapılması"
+   ],
+   "now": [
+    "Dünya Ekonomik Bunalımı",
+    "Lozan Antlaşması’nın imzalanması",
+    "Saltanat yönetiminin kaldırılması",
+    "Harf İnkılabı’nın yapılması"
+   ]
+  },
+  {
+   "prompt": "Türkiye Büyük Millet Meclisinde kurulan ilk siyasi parti hangisidir?",
+   "was": [
+    "Halk Fırkası (Cumhuriyet Halk Fırkası)",
+    "Demokrat Parti",
+    "Serbest Cumhuriyet Fırkası",
+    "Terakkiperver Cumhuriyet Fırkası"
+   ],
+   "now": [
+    "Halk Fırkası",
+    "Demokrat Parti",
+    "Serbest Cumhuriyet Fırkası",
+    "Terakkiperver Cumhuriyet Fırkası"
+   ]
+  },
+  {
+   "prompt": "Terakkiperver Cumhuriyet Fırkası’nın kapatılmasının nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Şeyh Sait İsyanı’na karışan kişilerin partiyi kendi amaçları için kullanması",
+    "Partinin seçimleri kazanması",
+    "Partinin kurucularının yurt dışına gitmesi",
+    "Partinin Cumhuriyet’i ilan etmesi"
+   ],
+   "now": [
+    "Şeyh Sait İsyanı’yla ilişkilendirilmesi",
+    "Partinin seçimleri kazanması",
+    "Partinin kurucularının yurt dışına yerleşmesi",
+    "Partinin Cumhuriyet’i ilan etmesi"
+   ]
+  },
+  {
+   "prompt": "Menemen Olayı (1930) ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Cumhuriyet’e ve inkılaplara karşı gericilerin çıkardığı bir isyandır.",
+    "Bir dış devletin Türkiye’ye savaş ilan etmesidir.",
+    "Kadınlara seçme hakkı veren yasadır.",
+    "Çok partili hayatın başladığı seçimdir."
+   ],
+   "now": [
+    "İnkılaplara karşı bir ayaklanmadır.",
+    "Bir dış devletin Türkiye’ye savaş ilan etmesidir.",
+    "Kadınlara seçme hakkı veren yasadır.",
+    "Çok partili hayatın başladığı seçimdir."
+   ]
+  },
+  {
+   "prompt": "Atatürk’ün çok partili hayata geçiş denemelerini desteklemesinin temel nedeni nedir?",
+   "was": [
+    "Demokrasinin gelişmesi için farklı görüşlerin Meclis’te temsil edilmesini istemesi",
+    "Seçimleri kaldırmak istemesi",
+    "Saltanatı geri getirmek istemesi",
+    "Meclis’i kapatmak istemesi"
+   ],
+   "now": [
+    "Farklı görüşlere yer vermek istemesi",
+    "Seçimleri kaldırmak istemesi",
+    "Saltanat yönetimini geri getirmek istemesi",
+    "Meclis’i kapatmak istemesi"
+   ]
+  },
+  {
+   "prompt": "Serbest Cumhuriyet Fırkası’nın kısa süre sonra kendini kapatmasının nedeni nedir?",
+   "was": [
+    "İnkılap karşıtlarının partinin çevresinde toplanması",
+    "Partinin seçimlerde tüm sandalyeleri kazanması",
+    "Partinin kurucusunun cumhurbaşkanı olması",
+    "Partinin yabancı devletlerce kurulması"
+   ],
+   "now": [
+    "İnkılap karşıtlarının partiye sızması",
+    "Partinin seçimlerde tüm sandalyeleri kazanması",
+    "Partinin kurucusunun cumhurbaşkanı olması",
+    "Partinin yabancı devletlerce kurulması"
+   ]
+  },
+  {
+   "prompt": "Çok partili hayata geçiş denemelerinin başarısız olması aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Toplumun bir kesiminin henüz inkılapları benimsemediğini",
+    "Halkın demokrasiye hiç ilgi duymadığını",
+    "Türkiye’nin dış savaşa girdiğini",
+    "Meclis’in kapatıldığını"
+   ],
+   "now": [
+    "İnkılapların henüz tam benimsenmediğini",
+    "Halkın demokrasiye hiç ilgi duymadığını",
+    "Türkiye’nin dış savaşa girdiğini",
+    "Meclis’in kapatıldığını"
+   ]
+  },
+  {
+   "prompt": "Şeyh Sait İsyanı’ndan sonra çıkarılan Takrir-i Sükûn Kanunu’nun amacı nedir?",
+   "was": [
+    "Ülkede asayişi sağlamak ve isyanı bastırmak",
+    "Yeni bir anayasa yapmak",
+    "Kadınlara seçme hakkı vermek",
+    "Halifeliği kaldırmak"
+   ],
+   "now": [
+    "Ülkede asayişi sağlamak",
+    "Yeni bir anayasa yapmak",
+    "Kadınlara seçme hakkı vermek",
+    "Halifeliği kaldırmak"
+   ]
+  },
+  {
+   "prompt": "Montrö Boğazlar Sözleşmesi (1936) ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Boğazlar üzerinde Türk egemenliği tam olarak sağlanmıştır.",
+    "Boğazlar uluslararası bir komisyona bırakılmıştır.",
+    "Hatay Türkiye’ye katılmıştır.",
+    "Musul sorunu çözülmüştür."
+   ],
+   "now": [
+    "Boğazlarda Türk egemenliği sağlanmıştır.",
+    "Boğazlar uluslararası bir komisyona bırakılmıştır.",
+    "Hatay Türkiye’ye katılmıştır.",
+    "Musul sorunu çözülmüştür."
+   ]
+  },
+  {
+   "prompt": "Balkan Antantı (1934) hangi amaçla kurulmuştur?",
+   "was": [
+    "Balkanlarda barışı korumak ve ortak tehlikelere karşı birlikte hareket etmek",
+    "Balkan devletlerini Osmanlı’ya katmak",
+    "Avrupa’ya savaş açmak",
+    "Musul sorununu çözmek"
+   ],
+   "now": [
+    "Balkanlarda barışı korumak",
+    "Balkan devletlerini Osmanlı’ya katmak",
+    "Avrupa’ya savaş açmak",
+    "Musul sorununu çözmek"
+   ]
+  },
+  {
+   "prompt": "Atatürk dönemi dış politikasında sorunların savaş yerine antlaşmalarla çözülmesi aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Barışçı ve gerçekçi bir dış politika izlendiğini",
+    "Türkiye’nin ordusunun olmadığını",
+    "Türkiye’nin bütün dünyayla savaştığını",
+    "Dış politikanın hiç önemsenmediğini"
+   ],
+   "now": [
+    "Barışçı bir politika izlendiğini",
+    "Türkiye’nin ordusunun olmadığını",
+    "Türkiye’nin bütün dünyayla savaştığını",
+    "Dış politikanın hiç önemsenmediğini"
+   ]
+  },
+  {
+   "prompt": "Montrö Boğazlar Sözleşmesi’nin Türkiye’ye sağladığı en önemli kazanç aşağıdakilerden hangisidir?",
+   "was": [
+    "Boğazlara asker yerleştirme ve savaş zamanında geçişleri denetleme hakkı",
+    "Musul’un geri alınması",
+    "Kapitülasyonların yeniden başlaması",
+    "Milletler Cemiyeti’nden çıkma hakkı"
+   ],
+   "now": [
+    "Boğazlara asker yerleştirme hakkı",
+    "Musul’un geri alınması",
+    "Kapitülasyonların yeniden başlaması",
+    "Milletler Cemiyetinden çıkma hakkı"
+   ]
+  },
+  {
+   "prompt": "Her yıl 10 Kasım’da saat 09.05’te ülke genelinde ne yapılır?",
+   "was": [
+    "Atatürk anısına saygı duruşunda bulunulur.",
+    "Bayram kutlaması yapılır.",
+    "Cumhurbaşkanı seçimi yapılır.",
+    "Yeni yıl kutlanır."
+   ],
+   "now": [
+    "Saygı duruşunda bulunulur.",
+    "Bayram kutlaması yapılır.",
+    "Cumhurbaşkanı seçimi yapılır.",
+    "Yeni yıl kutlanır."
+   ]
+  },
+  {
+   "prompt": "Atatürk’ün naaşı Anıtkabir’e taşınmadan önce 15 yıl boyunca nerede kaldı?",
+   "was": [
+    "Ankara Etnografya Müzesi",
+    "Dolmabahçe Sarayı",
+    "Çankaya Köşkü",
+    "Selanik’te doğduğu ev"
+   ],
+   "now": [
+    "Etnografya Müzesi",
+    "Dolmabahçe Sarayı",
+    "Çankaya Köşkü",
+    "Selanik’te doğduğu ev"
+   ]
+  },
+  {
+   "prompt": "İkinci Dünya Savaşı yıllarında Türkiye’de karne ile ekmek dağıtılmasının nedeni nedir?",
+   "was": [
+    "Savaş nedeniyle ekonominin zorlanması ve yiyeceğin azalması",
+    "Ekmek üretiminin çok artması",
+    "Halkın ekmek yememesi",
+    "Fırınların kapatılması"
+   ],
+   "now": [
+    "Savaş yüzünden yiyeceğin azalması",
+    "Ekmek üretiminin gereğinden çok artması",
+    "Halkın ekmek yememesi",
+    "Fırınların kapatılması"
+   ]
+  },
+  {
+   "prompt": "Atatürk’ün vasiyetinde mal varlığının bir bölümünü bıraktığı kurumlar aşağıdakilerden hangisidir?",
+   "was": [
+    "Türk Tarih Kurumu ve Türk Dil Kurumu",
+    "Bankalar ve fabrikalar",
+    "Yabancı devletler",
+    "Askerî okullar"
+   ],
+   "now": [
+    "Tarih ve Dil Kurumları",
+    "Bankalar ve fabrikalar",
+    "Yabancı devletler",
+    "Askerî okullar"
+   ]
+  },
+  {
+   "prompt": "1946 seçimleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Türkiye’de ilk kez çok partili bir genel seçim yapılmıştır.",
+    "Türkiye’de ilk kez kadınlar oy kullanmıştır.",
+    "Saltanat bu seçimle kaldırılmıştır.",
+    "Bu seçimde yalnızca bir parti yarışmıştır."
+   ],
+   "now": [
+    "İlk çok partili genel seçimdir.",
+    "Türkiye’de ilk kez kadınlar oy kullanmıştır.",
+    "Saltanat bu seçimle kaldırılmıştır.",
+    "Bu seçimde yalnızca bir parti yarışmıştır."
+   ]
+  },
+  {
+   "prompt": "Türkiye’nin İkinci Dünya Savaşı’ndan sonra NATO’ya katılmasının (1952) temel nedeni nedir?",
+   "was": [
+    "Sovyetler Birliği’nin Türkiye’den toprak ve Boğazlarda üs istemesi",
+    "Türkiye’nin Avrupa’yı işgal etmek istemesi",
+    "Türkiye’nin Milletler Cemiyeti’ni kapatmak istemesi",
+    "Türkiye’nin Balkan Antantı’ndan çıkmak istemesi"
+   ],
+   "now": [
+    "Sovyetler Birliği’nin toprak ve üs istemesi",
+    "Türkiye’nin Avrupa’yı işgal etmek istemesi",
+    "Türkiye’nin Milletler Cemiyeti’ni kapatmak istemesi",
+    "Türkiye’nin Balkan Antantı’ndan çıkmak istemesi"
+   ]
+  },
+  {
+   "prompt": "Atatürk’ün “Benim naçiz vücudum elbet bir gün toprak olacaktır, ancak Türkiye Cumhuriyeti ilelebet payidar kalacaktır.” sözü aşağıdakilerden hangisini vurgular?",
+   "was": [
+    "Cumhuriyet’in kişilere değil millete dayandığını ve kalıcı olduğunu",
+    "Cumhuriyet’in yalnızca Atatürk yaşadıkça süreceğini",
+    "Atatürk’ün yeni bir saltanat kurmak istediğini",
+    "Cumhuriyet’in kısa süreli bir yönetim olduğunu"
+   ],
+   "now": [
+    "Cumhuriyet’in kalıcı olduğunu",
+    "Cumhuriyet’in yalnızca Atatürk yaşadıkça süreceğini",
+    "Atatürk’ün yeni bir saltanat kurmak istediğini",
+    "Cumhuriyet’in kısa süreli bir yönetim olduğunu"
+   ]
+  }
+ ],
+ "8-fen": [
+  {
+   "prompt": "Türkiye’de kış aylarında Güneş ışınlarının yere daha eğik gelmesinin sonucu aşağıdakilerden hangisidir?",
+   "was": [
+    "Birim yüzeye düşen enerji miktarının azalması",
+    "Gündüz sürelerinin uzaması",
+    "Dünya’nın Güneş’ten uzaklaşması",
+    "Güneş’in daha fazla enerji yayması"
+   ],
+   "now": [
+    "Birim yüzeye düşen enerjinin azalması",
+    "Gündüz sürelerinin uzaması",
+    "Dünya’nın Güneş’ten uzaklaşması",
+    "Güneş’in yaydığı toplam enerjinin artması"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi iklim ile ilgili bir ifadedir?",
+   "was": [
+    "Akdeniz Bölgesi’nde yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.",
+    "Yarın İstanbul’da sağanak yağış bekleniyor.",
+    "Bugün Ankara’da hava sıcaklığı 5 °C.",
+    "Bu hafta sonu Erzurum’da kar yağacak."
+   ],
+   "now": [
+    "Akdeniz kıyılarında yazlar kurak geçer.",
+    "Yarın İstanbul’da sağanak yağış bekleniyor.",
+    "Bugün Ankara’da hava sıcaklığı 5 °C.",
+    "Bu hafta sonu Erzurum’da kar yağacak."
+   ]
+  },
+  {
+   "prompt": "DNA ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "was": [
+    "Hücrenin yönetimini sağlayan ve kalıtsal özellikleri taşıyan moleküldür.",
+    "Yalnızca insan hücrelerinde bulunur.",
+    "Nükleotitleri yalnızca adenin ve timin bazlarından oluşur.",
+    "Bir hücrede yalnızca bir tane gen bulunur."
+   ],
+   "now": [
+    "Kalıtsal bilgiyi taşıyan moleküldür.",
+    "Yalnızca insan hücrelerinde bulunur.",
+    "Nükleotitleri yalnızca adenin ve timin bazlarından oluşur.",
+    "Bir hücrede yalnızca bir tane gen bulunur."
+   ]
+  },
+  {
+   "prompt": "Periyodik tabloda aynı grupta (aynı dikey sütunda) bulunan elementlerle ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Kimyasal özellikleri birbirine benzerdir.",
+    "Atom numaraları aynıdır.",
+    "Hepsi metaldir.",
+    "Kütleleri birbirine eşittir."
+   ],
+   "now": [
+    "Kimyasal özellikleri benzerdir.",
+    "Atom numaraları birbirine eşittir.",
+    "Hepsi metaldir.",
+    "Kütleleri birbirine eşittir."
+   ]
+  },
+  {
+   "prompt": "Sabit makara ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Kuvvetin yönünü değiştirir, kuvvetten kazanç sağlamaz.",
+    "Kuvvetten iki kat kazanç sağlar.",
+    "Yükün daha kısa yoldan kaldırılmasını sağlar.",
+    "İşten kazanç sağlar."
+   ],
+   "now": [
+    "Yalnızca kuvvetin yönünü değiştirir.",
+    "Kuvvetten iki kat kazanç sağlar.",
+    "Yükün daha kısa yoldan kaldırılmasını sağlar.",
+    "İşten kazanç sağlar."
+   ]
+  },
+  {
+   "prompt": "Oksijenli solunum ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Besinlerdeki enerji açığa çıkar, karbondioksit ve su oluşur.",
+    "Yalnızca bitki hücrelerinde gerçekleşir.",
+    "Işık enerjisi olmadan gerçekleşemez.",
+    "Bu olay sonucunda oksijen üretilir."
+   ],
+   "now": [
+    "Karbondioksit ve su oluşur.",
+    "Yalnızca bitki hücrelerinde gerçekleşir.",
+    "Işık enerjisi olmadan gerçekleşemez.",
+    "Bu olay sonucunda oksijen üretilir."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi küresel ısınmayı azaltmaya yönelik bir davranıştır?",
+   "was": [
+    "Kısa mesafelerde araba yerine yürümeyi ya da bisikleti tercih etmek",
+    "Odadan çıkarken ışıkları açık bırakmak",
+    "Ağaç keserek yeni yollar açmak",
+    "Fosil yakıt kullanımını artırmak"
+   ],
+   "now": [
+    "Araba yerine bisiklet kullanmak",
+    "Odadan çıkarken ışıkları açık bırakmak",
+    "Ağaç keserek yeni yollar açmak",
+    "Fosil yakıt kullanımını artırmak"
+   ]
+  },
+  {
+   "prompt": "Can, saçına sürttüğü plastik tarağı küçük kâğıt parçalarına yaklaştırınca kâğıtların tarağa yapıştığını görüyor. Bu durumun doğru açıklaması aşağıdakilerden hangisidir?",
+   "was": [
+    "Tarak sürtünme ile elektrikle yüklenmiş ve nötr kâğıtları çekmiştir.",
+    "Tarak mıknatıslanmış ve kâğıtları çekmiştir.",
+    "Kâğıtlar tarakla aynı cins yükle yüklenmiştir.",
+    "Tarak sürtünme ile nötr hâle gelmiştir."
+   ],
+   "now": [
+    "Yüklenen tarak nötr kâğıtları çekmiştir.",
+    "Tarak mıknatıslanmış ve kâğıtları çekmiştir.",
+    "Kâğıtlar tarakla aynı cins yükle yüklenmiştir.",
+    "Tarak sürtünme ile nötr hâle gelmiştir."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki ev aletlerinden hangisi elektrik enerjisini çoğunlukla ısı enerjisine dönüştürür?",
+   "was": [
+    "Elektrikli su ısıtıcısı",
+    "Vantilatör",
+    "Televizyon",
+    "Mikser"
+   ],
+   "now": [
+    "Su ısıtıcısı",
+    "Tavan vantilatörü",
+    "Televizyon",
+    "Mutfak mikseri"
+   ]
+  },
+  {
+   "prompt": "Arjantin’de yaşayan bir öğrenci, okulların temmuz ayında kış tatiline girdiğini anlatıyor. Bunun nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Arjantin Güney Yarım Küre’de olduğu için temmuzda güneş ışınları oraya eğik gelir.",
+    "Temmuz ayında Dünya Güneş’ten en uzak konumdadır.",
+    "Arjantin’de Dünya’nın ekseni farklı yöne eğiktir.",
+    "Temmuz ayında Güney Yarım Küre’de gündüzler en uzundur."
+   ],
+   "now": [
+    "Güney Yarım Küre’ye ışınların eğik gelmesi",
+    "Dünya’nın temmuzda Güneş’ten en uzak olması",
+    "Dünya’nın ekseninin Arjantin’de farklı olması",
+    "Güney Yarım Küre’de gündüzlerin en uzun olması"
+   ]
+  },
+  {
+   "prompt": "21 Haziran günü öğle vakti, aynı boydaki iki çubuğun Ankara’daki ve Sidney’deki (Avustralya) gölgeleri karşılaştırılıyor. Aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Ankara’daki gölge daha kısadır, çünkü güneş ışınları Ankara’ya dike daha yakın gelir.",
+    "Sidney’deki gölge daha kısadır, çünkü orada yaz mevsimi yaşanır.",
+    "İki gölge eşittir, çünkü aynı gün ve aynı saattir.",
+    "Ankara’daki gölge daha uzundur, çünkü Ankara Ekvator’a daha uzaktır."
+   ],
+   "now": [
+    "Ankara’daki gölge kısadır, ışınlar daha dik gelir.",
+    "Sidney’deki gölge daha kısadır, çünkü orada yaz mevsimi yaşanır.",
+    "İki gölge eşittir, çünkü aynı gün ve aynı saattir.",
+    "Ankara’daki gölge daha uzundur, çünkü Ankara Ekvator’a daha uzaktır."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi genetik mühendisliği uygulamasına örnektir?",
+   "was": [
+    "İnsanın insülin genini bakteriye aktararak insülin ilacı üretmek",
+    "Sütün sıcakta bekleyince ekşimesi",
+    "Meyveleri kurutarak uzun süre saklamak",
+    "Bir bitkiyi güneşli bir yere koyarak daha hızlı büyütmek"
+   ],
+   "now": [
+    "Bakteriye insan geni aktararak insülin üretmek",
+    "Sütün sıcakta bekleyince ekşimesi",
+    "Meyveleri kurutarak uzun süre saklamak",
+    "Bir bitkiyi güneşli yere koyarak hızlı büyütmek"
+   ]
+  },
+  {
+   "prompt": "Katıların yaptığı basınç aşağıdakilerden hangilerine bağlıdır?",
+   "was": [
+    "Cismin ağırlığına ve yüzeye temas eden alanına",
+    "Yalnızca cismin hacmine",
+    "Cismin rengine ve sıcaklığına",
+    "Yalnızca cismin yüksekliğine"
+   ],
+   "now": [
+    "Cismin ağırlığına ve temas alanına",
+    "Yalnızca cismin hacmine",
+    "Cismin rengine ve sıcaklığına",
+    "Yalnızca cismin yerden yüksekliğine"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi eğik düzleme örnektir?",
+   "was": [
+    "Bir kamyona yük çıkarmak için kullanılan rampa",
+    "Tahterevalli",
+    "Fındık kıracağı",
+    "Sabit makara"
+   ],
+   "now": [
+    "Kamyona yük çıkarma rampası",
+    "Tahterevalli",
+    "Kollu fındık ve ceviz kıracağı",
+    "Sabit makara"
+   ]
+  },
+  {
+   "prompt": "El arabasında destek noktası tekerlektir, yük ortadaki kasadadır, kuvvet ise kolların ucundan uygulanır. El arabası için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Kuvvet kolu yük kolundan uzun olduğu için kuvvetten kazanç sağlanır.",
+    "Kuvvet kolu kısa olduğu için kuvvetten kayıp vardır.",
+    "Yük kolu kuvvet kolundan uzundur.",
+    "Yoldan kazanç sağlanır."
+   ],
+   "now": [
+    "Kuvvetten kazanç sağlanır.",
+    "Kuvvet kolu kısa olduğu için kuvvetten kayıp vardır.",
+    "Yük kolu kuvvet kolundan uzundur.",
+    "Yoldan kazanç sağlanır."
+   ]
+  },
+  {
+   "prompt": "Hamur mayalandığında kabarır. Hamurdaki maya mantarlarının hamuru kabartmasının nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Oksijensiz solunum (fermantasyon) ile karbondioksit gazı üretmeleri",
+    "Fotosentez yaparak oksijen gazı üretmeleri",
+    "Hamurdaki suyu buharlaştırmaları",
+    "Ayrıştırma yaparak azot gazı üretmeleri"
+   ],
+   "now": [
+    "Oksijensiz solunumla karbondioksit üretmeleri",
+    "Fotosentez yaparak bol oksijen gazı üretmeleri",
+    "Hamurdaki suyu buharlaştırmaları",
+    "Ayrıştırma yaparak azot gazı üretmeleri"
+   ]
+  },
+  {
+   "prompt": "Asit yağmurlarının oluşmasının temel nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Fosil yakıtların yakılmasıyla havaya karışan kükürt ve azot oksit gazları",
+    "Ozon tabakasının kalınlaşması",
+    "Ağaçlandırma çalışmaları",
+    "Rüzgâr santrallerinin çalışması"
+   ],
+   "now": [
+    "Fosil yakıtlardan çıkan gazlar",
+    "Ozon tabakasının kalınlaşması",
+    "Ağaçlandırma çalışmaları",
+    "Rüzgâr santrallerinin çalışması"
+   ]
+  },
+  {
+   "prompt": "Hava almayan iki cam fanustan birine yalnızca bir fare, diğerine bir fare ile yeşil bir bitki konuyor ve ikisi de aydınlık bir ortamda bırakılıyor. Bitkili fanustaki farenin daha uzun süre yaşamasının nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Bitkinin fotosentezle, farenin solunumunda kullandığı oksijeni üretmesi",
+    "Bitkinin fareye besin olması",
+    "Farenin bitkili fanusta hiç oksijen kullanmaması",
+    "Bitkinin fanustaki karbondioksiti artırması"
+   ],
+   "now": [
+    "Bitkinin fotosentezle oksijen üretmesi",
+    "Bitkinin fareye besin olması",
+    "Farenin bitkili fanusta hiç oksijen kullanmaması",
+    "Bitkinin fanustaki karbondioksiti artırması"
+   ]
+  },
+  {
+   "prompt": "Topraklama aşağıdakilerden hangisidir?",
+   "was": [
+    "Yüklü bir cismin fazla yükünü toprağa aktararak nötr hâle getirilmesi",
+    "Bir cismin daha fazla yükle yüklenmesi",
+    "Elektriğin bir pilde depolanması",
+    "Bir cismin mıknatıs hâline getirilmesi"
+   ],
+   "now": [
+    "Fazla yükün toprağa aktarılması",
+    "Bir cismin daha fazla yükle yüklenmesi",
+    "Elektriğin bir pilde depolanması",
+    "Bir cismin mıknatıs hâline getirilmesi"
+   ]
+  },
+  {
+   "prompt": "Mevsimlerin oluşmasının temel nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Dünya’nın dönme ekseninin eğik olması ve Güneş etrafında dolanması",
+    "Dünya’nın Güneş’e bazen çok yaklaşıp bazen çok uzaklaşması",
+    "Ay’ın Dünya etrafında dolanması",
+    "Dünya’nın kendi ekseni etrafında dönmesi"
+   ],
+   "now": [
+    "Dünya’nın eğik bir eksenle dolanması",
+    "Dünya’nın Güneş’e bazen çok yaklaşıp bazen çok uzaklaşması",
+    "Ay’ın Dünya etrafında dolanması",
+    "Dünya’nın kendi ekseni etrafında dönmesi"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci el fenerini masaya önce dik, sonra eğik tutuyor. Eğik tuttuğunda ışığın daha geniş bir alana yayıldığını görüyor.\nBu etkinlik mevsimlerle ilgili hangi durumu açıklar?",
+   "was": [
+    "Eğik gelen ışınlar birim alana daha az enerji verdiği için o yer daha az ısınır.",
+    "Eğik gelen ışınlar daha çok enerji taşır.",
+    "Işığın geldiği açı sıcaklığı etkilemez.",
+    "Dik gelen ışınlar daha geniş alanı aydınlatır."
+   ],
+   "now": [
+    "Eğik gelen ışınların yeri daha az ısıttığını",
+    "Eğik gelen ışınların daha çok enerji taşıdığını",
+    "Işığın geldiği açının sıcaklığı etkilemediğini",
+    "Dik gelen ışınların geniş alanı aydınlattığını"
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi iklim için söylenebilir?",
+   "was": [
+    "Antalya’da yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.",
+    "Bugün İzmir’de öğleden sonra sağanak yağış bekleniyor.",
+    "Yarın Erzurum’da kar yağışı olacak.",
+    "Bu akşam rüzgâr kuzeyden esecek."
+   ],
+   "now": [
+    "Antalya’da yazlar sıcak ve kurak geçer.",
+    "Bugün İzmir’de öğleden sonra sağanak yağış bekleniyor.",
+    "Yarın Erzurum’da kar yağışı olacak.",
+    "Bu akşam rüzgâr kuzeyden esecek."
+   ]
+  },
+  {
+   "prompt": "Dünya’nın dönme ekseninin eğikliği bugünkünden daha fazla olsaydı Türkiye’de aşağıdakilerden hangisi gerçekleşirdi?",
+   "was": [
+    "Yaz ile kış arasındaki sıcaklık farkı artardı.",
+    "Mevsimler tamamen ortadan kalkardı.",
+    "Gece ile gündüz oluşmazdı.",
+    "Bir yıl daha kısa sürerdi."
+   ],
+   "now": [
+    "Yaz ile kışın sıcaklık farkı artardı.",
+    "Mevsimler tamamen ortadan kalkardı.",
+    "Gece ile gündüz oluşmazdı.",
+    "Bir yıl daha kısa sürerdi."
+   ]
+  },
+  {
+   "prompt": "Aynı bitkiden alınan çeliklerle yetiştirilen iki fesleğenden biri gölgede, diğeri güneşli bir yerde büyütülüyor. Güneşteki fesleğenin yaprakları daha koyu yeşil oluyor.\nBu farkın nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Modifikasyon: çevre koşulları genlerin işleyişini etkilemiştir, kalıtsal değildir.",
+    "Mutasyon: bitkilerin DNA’sı değişmiştir.",
+    "Adaptasyon: bitki birkaç günde yeni bir türe dönüşmüştür.",
+    "Çaprazlama: iki bitkinin genleri karışmıştır."
+   ],
+   "now": [
+    "Modifikasyon: genlerin işleyişi değişmiştir.",
+    "Mutasyon: bitkilerin DNA’sı değişmiştir.",
+    "Adaptasyon: bitki birkaç günde yeni bir türe dönüşmüştür.",
+    "Çaprazlama: iki bitkinin genleri karışmıştır."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi mutasyona neden olabilecek etkenlerden biridir?",
+   "was": [
+    "Uzun süre koruyucusuz güneş ışığına (morötesi ışınlara) maruz kalmak",
+    "Düzenli spor yapmak",
+    "Bol su içmek",
+    "Dengeli beslenmek"
+   ],
+   "now": [
+    "Uzun süre morötesi ışın almak",
+    "Düzenli spor yapmak",
+    "Bol su içmek",
+    "Her öğünde dengeli beslenmek"
+   ]
+  },
+  {
+   "prompt": "Kar ayakkabılarının tabanının geniş yapılmasının amacı nedir?",
+   "was": [
+    "Kişinin kara uyguladığı basıncı azaltıp kara batmasını önlemek",
+    "Kişinin ağırlığını azaltmak",
+    "Kara uygulanan basıncı artırmak",
+    "Ayakkabının daha hızlı kaymasını sağlamak"
+   ],
+   "now": [
+    "Kara yapılan basıncı azaltmak",
+    "Kişinin ağırlığını azaltmak",
+    "Kara uygulanan basıncı artırmak",
+    "Ayakkabının daha hızlı kaymasını sağlamak"
+   ]
+  },
+  {
+   "prompt": "Barajların duvarları alt kısımlarda daha kalın yapılır.\nBunun nedeni aşağıdakilerden hangisidir?",
+   "was": [
+    "Sıvı basıncı derinlikle arttığı için alt kısımlar daha büyük basınca dayanmalıdır.",
+    "Suyun yüzeyindeki basınç daha büyük olduğu için",
+    "Açık hava basıncı en çok barajın tabanına etki ettiği için",
+    "Barajın üst kısmına daha çok su değdiği için"
+   ],
+   "now": [
+    "Sıvı basıncı derinlikle arttığı için",
+    "Suyun yüzeyindeki basınç daha büyük olduğu için",
+    "Açık hava basıncı en çok barajın tabanına etki ettiği için",
+    "Barajın üst kısmına daha çok su değdiği için"
+   ]
+  },
+  {
+   "prompt": "Pipetle meyve suyu içerken meyve suyunun ağza doğru yükselmesini sağlayan nedir?",
+   "was": [
+    "Pipetin içindeki hava çekilince açık hava basıncının sıvıyı yukarı itmesi",
+    "Ağzın sıvıyı mıknatıs gibi çekmesi",
+    "Sıvı basıncının yukarı doğru artması",
+    "Meyve suyunun ağırlığının azalması"
+   ],
+   "now": [
+    "Açık hava basıncının sıvıyı itmesi",
+    "Ağzın sıvıyı mıknatıs gibi çekmesi",
+    "Sıvı basıncının yukarı doğru artması",
+    "Meyve suyunun ağırlığının azalması"
+   ]
+  },
+  {
+   "prompt": "Aynı yükseklikte tatlı su ve tuzlu su ile dolu iki özdeş kabın tabanlarındaki sıvı basınçları karşılaştırılıyor.\nAşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Tuzlu suyun tabanındaki basınç daha büyüktür; çünkü yoğunluğu daha büyüktür.",
+    "Tatlı suyun tabanındaki basınç daha büyüktür; çünkü daha saftır.",
+    "Sıvı yükseklikleri aynı olduğu için basınçlar eşittir.",
+    "Basınç yalnızca kabın genişliğine bağlıdır."
+   ],
+   "now": [
+    "Yoğunluğu büyük olan tuzlu suyunki daha büyüktür.",
+    "Tatlı suyun tabanındaki basınç daha büyüktür; çünkü daha saftır.",
+    "Sıvı yükseklikleri aynı olduğu için basınçlar eşittir.",
+    "Basınç yalnızca kabın genişliğine bağlıdır."
+   ]
+  },
+  {
+   "prompt": "Hidrolik bir araba kaldırıcıda küçük pistona kuvvet uygulanınca büyük piston arabayı kaldırıyor.\nBu düzenek aşağıdaki ilkelerden hangisine dayanır?",
+   "was": [
+    "Sıvılar üzerlerine uygulanan basıncı her yöne aynen iletir.",
+    "Gazlar sıkıştırılınca basınçları azalır.",
+    "Katılar basıncı yalnızca kuvvetin yönünde iletir.",
+    "Sıvı basıncı yalnızca kabın tabanına etki eder."
+   ],
+   "now": [
+    "Sıvılar basıncı her yöne aynen iletir.",
+    "Gazlar sıkıştırılınca basınçları azalır.",
+    "Katılar basıncı yalnızca kuvvetin yönünde iletir.",
+    "Sıvı basıncı yalnızca kabın tabanına etki eder."
+   ]
+  },
+  {
+   "prompt": "Mide ekşimesi yaşayan bir kişiye doktor mide ilacı veriyor.\nBu ilacın etkisi aşağıdakilerden hangisi ile açıklanır?",
+   "was": [
+    "İlaçtaki baz, midedeki fazla asidi nötrleştirir.",
+    "İlaçtaki asit, midedeki bazı artırır.",
+    "İlaç midedeki asidi buharlaştırır.",
+    "İlaç mideyi soğutarak asidi dondurur."
+   ],
+   "now": [
+    "İlaçtaki baz, asidi nötrleştirir.",
+    "İlaçtaki asit, midedeki bazı artırır.",
+    "İlaç midedeki asidi buharlaştırır.",
+    "İlaç mideyi soğutarak asidi dondurur."
+   ]
+  },
+  {
+   "prompt": "Isı alan bir maddenin sıcaklığı için aşağıdakilerden hangisi her zaman doğrudur?",
+   "was": [
+    "Hâl değiştirirken sıcaklığı sabit kalır.",
+    "Isı aldıkça sıcaklığı hep artar.",
+    "Hâl değiştirirken sıcaklığı artar.",
+    "Isı alan maddenin sıcaklığı azalır."
+   ],
+   "now": [
+    "Hâl değiştirirken sıcaklığı sabit kalır.",
+    "Isı aldığı sürece sıcaklığı hep artar.",
+    "Hâl değiştirirken sıcaklığı artar.",
+    "Isı alan maddenin sıcaklığı azalır."
+   ]
+  },
+  {
+   "prompt": "Kütleleri eşit su ve zeytinyağına eşit süre aynı ısıtıcıyla ısı veriliyor. Zeytinyağının sıcaklığı daha çok artıyor.\nBu durum aşağıdakilerden hangisi ile açıklanır?",
+   "was": [
+    "Suyun öz ısısı zeytinyağının öz ısısından büyüktür.",
+    "Zeytinyağının kütlesi daha büyüktür.",
+    "Suya daha az ısı verilmiştir.",
+    "Zeytinyağı ısıyı hiç iletmez."
+   ],
+   "now": [
+    "Suyun öz ısısı daha büyüktür.",
+    "Zeytinyağının kütlesi daha büyüktür.",
+    "Suya daha az ısı verilmiştir.",
+    "Zeytinyağı ısıyı hiç iletmez."
+   ]
+  },
+  {
+   "prompt": "Kireç taşı (kalsiyum karbonat) ısıtılınca kalsiyum oksit ve karbondioksit gazı oluşuyor. Açık kapta ısıtılan 100 g kireç taşından 56 g katı kalıyor.\nBu deneyle ilgili hangisi doğrudur?",
+   "was": [
+    "Kütle korunmuştur; 44 g karbondioksit havaya karışmıştır.",
+    "Kütle korunmamıştır; 44 g madde yok olmuştur.",
+    "Tepkimede yalnızca fiziksel değişim olmuştur.",
+    "Oluşan karbondioksitin kütlesi 56 g’dır."
+   ],
+   "now": [
+    "Kütle korunmuştur; havaya gaz karışmıştır.",
+    "Kütle korunmamıştır; 44 g madde yok olmuştur.",
+    "Tepkimede yalnızca fiziksel değişim olmuştur.",
+    "Oluşan karbondioksitin kütlesi 56 g’dır."
+   ]
+  },
+  {
+   "prompt": "Sabit makara için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Yalnızca kuvvetin yönünü değiştirir; kuvvetten kazanç sağlamaz.",
+    "Kuvvetten iki kat kazanç sağlar.",
+    "Yükle birlikte hareket eder.",
+    "Yoldan kazanç sağlar."
+   ],
+   "now": [
+    "Yalnızca kuvvetin yönünü değiştirir.",
+    "Kuvvetten tam iki kat kazanç sağlar.",
+    "Yükle birlikte hareket eder.",
+    "Yoldan kazanç sağlar."
+   ]
+  },
+  {
+   "prompt": "Hücresel solunum ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Besinlerdeki enerji hücrede açığa çıkarılır ve canlılar bu enerjiyi kullanır.",
+    "Yalnızca bitkilerde ve yalnızca gündüz gerçekleşir.",
+    "Hücresel solunumda oksijen üretilir.",
+    "Hücresel solunumla besin üretilir."
+   ],
+   "now": [
+    "Besinlerdeki enerji açığa çıkarılır.",
+    "Yalnızca bitkilerde ve yalnızca gündüz gerçekleşir.",
+    "Hücresel solunumda oksijen üretilir.",
+    "Hücresel solunumla besin üretilir."
+   ]
+  },
+  {
+   "prompt": "Bir şehirde fabrikaların ve araçların çok fazla fosil yakıt kullandığı biliniyor.\nBu durumun uzun vadeli en olası sonucu aşağıdakilerden hangisidir?",
+   "was": [
+    "Atmosferdeki karbondioksit artar ve küresel ısınma hızlanır.",
+    "Atmosferdeki oksijen miktarı artar.",
+    "Ozon tabakası kalınlaşır.",
+    "Fotosentez yapan canlı sayısı kendiliğinden artar."
+   ],
+   "now": [
+    "Karbondioksit artar, küresel ısınma hızlanır.",
+    "Atmosferdeki oksijen miktarı artar.",
+    "Ozon tabakası kalınlaşır.",
+    "Fotosentez yapan canlı sayısı kendiliğinden artar."
+   ]
+  },
+  {
+   "prompt": "Yün kumaşa sürtülen bir plastik çubuğun küçük kâğıt parçalarını çekmesinin nedeni nedir?",
+   "was": [
+    "Çubuk sürtünme ile elektrik yüküyle yüklenmiştir.",
+    "Çubuk mıknatıs hâline gelmiştir.",
+    "Kâğıtların ağırlığı azalmıştır.",
+    "Çubuk ısınarak hava akımı oluşturmuştur."
+   ],
+   "now": [
+    "Çubuk elektrikle yüklenmiştir.",
+    "Çubuk mıknatıs hâline gelmiştir.",
+    "Kâğıtların ağırlığı azalmıştır.",
+    "Çubuk ısınarak hava akımı oluşturmuştur."
+   ]
+  },
+  {
+   "prompt": "Elektrik enerjisini tasarruflu kullanmak için aşağıdakilerden hangisi en etkilidir?",
+   "was": [
+    "Enerji verimliliği yüksek (A sınıfı) cihazlar seçmek ve kullanılmayan cihazları kapatmak",
+    "Gücü yüksek cihazları daha uzun süre çalıştırmak",
+    "Akkor lambaları kullanmayı sürdürmek",
+    "Bütün cihazları bekleme konumunda bırakmak"
+   ],
+   "now": [
+    "Verimliliği yüksek cihazlar kullanmak",
+    "Gücü yüksek cihazları daha uzun süre çalıştırmak",
+    "Akkor lambaları kullanmayı sürdürmek",
+    "Bütün cihazları bekleme konumunda bırakmak"
+   ]
+  }
+ ],
+ "8-turkce": [
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde “ağır” sözcüğü mecaz anlamda kullanılmıştır?",
+   "was": [
+    "Öğretmenimizin ağır sözleri hepimizi düşündürdü.",
+    "Bu çanta taşıyamayacağım kadar ağır.",
+    "Ağır yükleri asansörle taşıdık.",
+    "Masanın üstündeki ağır kitabı kaldıramadı."
+   ],
+   "now": [
+    "Ağır sözleri hepimizi düşündürdü.",
+    "Bu çanta taşıyamayacağım kadar ağır.",
+    "Ağır yükleri asansörle taşıdık.",
+    "Masanın üstündeki ağır kitabı kaldıramadı."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi yapısına göre birleşik bir cümledir?",
+   "was": [
+    "Okula giderken eski bir arkadaşımla karşılaştım.",
+    "Kitabımı aldım ve kütüphaneye gittim.",
+    "Hava soğuktu, kalın bir mont giydim.",
+    "Kardeşim bu sabah erkenden uyandı."
+   ],
+   "now": [
+    "Okula giderken arkadaşımla karşılaştım.",
+    "Kitabımı aldım ve hemen kütüphaneye gittim.",
+    "Hava soğuktu, kalın bir mont giydim.",
+    "Kardeşim bu sabah erkenden uyandı."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde kişileştirme (teşhis) vardır?",
+   "was": [
+    "Rüzgâr, pencerenin önünde bütün gece şarkı söyledi.",
+    "Gözleri deniz gibi maviydi.",
+    "Bin kere söyledim, yine dinlemedin.",
+    "Kar yağınca sokaklar bembeyaz oldu."
+   ],
+   "now": [
+    "Rüzgâr bütün gece şarkı söyledi.",
+    "Gözleri deniz gibi maviydi.",
+    "Bin kere söyledim, yine dinlemedin.",
+    "Kar yağınca sokaklar bembeyaz oldu."
+   ]
+  },
+  {
+   "prompt": "Zeytin ağacı yüzlerce yıl yaşayabilen bir ağaçtır. Kuraklığa dayanıklıdır ve az suyla yetinir. Meyvesi hem sofralarımızı süsler hem de yağı çıkarılarak kullanılır. Akdeniz kıyılarında binlerce yıldır yetiştirilen zeytin, bölge insanının geçim kaynaklarından biri olmuştur. Bu metnin konusu aşağıdakilerden hangisidir?",
+   "was": [
+    "Zeytin ağacının özellikleri ve faydaları",
+    "Akdeniz ikliminin özellikleri",
+    "Zeytinyağının nasıl üretildiği",
+    "Kuraklığa dayanıklı bütün bitkiler"
+   ],
+   "now": [
+    "Zeytin ağacının özellikleri",
+    "Akdeniz ikliminin özellikleri",
+    "Zeytinyağının nasıl üretildiği",
+    "Kuraklığa dayanıklı bütün bitkiler"
+   ]
+  },
+  {
+   "prompt": "Bir ülkenin geleceği, çocuklarına verdiği eğitimle şekillenir. ---- Bu yüzden öğretmenlerin yetiştirilmesine ve okulların donanımına yapılan her yatırım, aslında geleceğe yapılan bir yatırımdır. Bu metinde boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?",
+   "was": [
+    "İyi yetişmiş nesiller, ülkenin bilimde, sanatta ve ekonomide ilerlemesini sağlar.",
+    "Okulların çoğu şehir merkezlerinde bulunur.",
+    "Bazı öğrenciler matematik dersini çok sever.",
+    "Yaz tatilleri her yıl haziran ayında başlar."
+   ],
+   "now": [
+    "İyi yetişen nesiller ülkeyi ileri taşır.",
+    "Okulların çoğu şehir merkezlerinde bulunur.",
+    "Bazı öğrenciler matematik dersini çok sever.",
+    "Yaz tatilleri her yıl haziran ayında başlar."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde karşılaştırma yapılmıştır?",
+   "was": [
+    "Bu yılki kış, geçen yılkinden daha soğuk geçti.",
+    "Kış gelince kuşlar güneye göç etti.",
+    "Kar yağdığı için okullar tatil edildi.",
+    "Kışın sıcak çorba içmeyi severim."
+   ],
+   "now": [
+    "Bu kış, geçen kıştan daha soğuktu.",
+    "Kış gelince kuşlar güneye göç etti.",
+    "Kar yağdığı için okullar tatil edildi.",
+    "Kışın sıcak çorba içmeyi severim."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde ön yargı vardır?",
+   "was": [
+    "Bu çocuk köyden geldiği için bilgisayarı iyi kullanamaz.",
+    "Kitabı okuduktan sonra yazarı daha iyi anladım.",
+    "Filmi izlemeden önce yorumları okudum.",
+    "Yeni öğretmenimizle tanışınca çok sevindim."
+   ],
+   "now": [
+    "Köyden geldiği için bilgisayar kullanamaz.",
+    "Kitabı okuduktan sonra yazarı daha iyi anladım.",
+    "Filmi izlemeden önce yorumları okudum.",
+    "Yeni öğretmenimizle tanışınca çok sevindim."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde tahmin anlamı vardır?",
+   "was": [
+    "Bu gidişle kar, yarın akşama kadar bütün yolları kapatır.",
+    "Kar yağdığı için yollar kapandı.",
+    "Kardeşim karda oynamayı çok sever.",
+    "Dün gece kar yağmaya başladı."
+   ],
+   "now": [
+    "Bu gidişle kar yolları kapatır.",
+    "Kar yağdığı için yollar kapandı.",
+    "Kardeşim karda oynamayı çok sever.",
+    "Dün gece kar yağmaya başladı."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde gereklilik anlamı vardır?",
+   "was": [
+    "Sınava girerken kimlik kartını yanında bulundurmalısın.",
+    "Sınava girerken kimliğini yanına aldı.",
+    "Kimliğini unuttuğu için sınava giremedi.",
+    "Sınav sonuçları yarın açıklanacakmış."
+   ],
+   "now": [
+    "Kimliğini yanında bulundurmalısın.",
+    "Sınava girerken kimliğini yanına aldı.",
+    "Kimliğini unuttuğu için sınava giremedi.",
+    "Sınav sonuçları yarın açıklanacakmış."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde öneri bildirilmektedir?",
+   "was": [
+    "Ödevlerini akşama bırakmasan, okuldan gelir gelmez yapsan daha rahat edersin.",
+    "Ödevlerini her akşam düzenli olarak yapıyor.",
+    "Ödevlerini yaptığı için öğretmeni onu övdü.",
+    "Ödevlerini bitirdikten sonra parka gitti."
+   ],
+   "now": [
+    "Ödevlerini gelir gelmez yapsan rahat edersin.",
+    "Ödevlerini her akşam düzenli olarak yapıyor.",
+    "Ödevlerini yaptığı için öğretmeni onu övdü.",
+    "Ödevlerini bitirdikten sonra parka gitti."
+   ]
+  },
+  {
+   "prompt": "“Okuduğu her kitap, onun dünyasına yeni bir pencere açtı.” cümlesiyle anlatılmak istenen aşağıdakilerden hangisidir?",
+   "was": [
+    "Okudukça farklı bakış açıları ve bilgiler kazandığı",
+    "Kitap okumayı sevmediği",
+    "Odasına yeni bir pencere yaptırdığı",
+    "Okuduğu kitapların hep aynı konuyu anlattığı"
+   ],
+   "now": [
+    "Okudukça yeni bakış açıları kazandığı",
+    "Kitap okumayı sevmediği",
+    "Odasına yeni bir pencere yaptırdığı",
+    "Okuduğu kitapların hep aynı konuyu anlattığı"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde “kök” sözcüğü terim anlamında kullanılmıştır?",
+   "was": [
+    "Dil bilgisi dersinde “gözlük” sözcüğünün kökünün “göz” olduğunu öğrendik.",
+    "Bu sorunun kökünü iyi araştırmalıyız.",
+    "Ağacın kökleri toprağın derinlerine uzanıyordu.",
+    "Bu kötü alışkanlığı kökünden söküp atmalıyız."
+   ],
+   "now": [
+    "“Gözlük” sözcüğünün kökü “göz”dür.",
+    "Bu sorunun kökünü iyi araştırmalıyız.",
+    "Ağacın kökleri derinlere uzanıyordu.",
+    "Bu kötü alışkanlığı kökünden söküp atmalıyız."
+   ]
+  },
+  {
+   "prompt": "“Kulak asmamak” deyiminin anlamı aşağıdakilerden hangisidir?",
+   "was": [
+    "Söylenen sözü önemsememek, dikkate almamak",
+    "Bir sesi çok iyi duymak",
+    "Birine fısıldayarak bir şey söylemek",
+    "Bir sözü yanlış anlamak"
+   ],
+   "now": [
+    "Söylenen sözü önemsememek",
+    "Bir sesi çok iyi duymak",
+    "Birine fısıldayarak bir şey söylemek",
+    "Bir sözü yanlış anlamak"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde ikileme kullanılmıştır?",
+   "was": [
+    "Çocuklar bahçede koşa koşa oynuyordu.",
+    "Çocuklar bahçede hızlıca koştu.",
+    "Çocuklar bahçede top oynadı.",
+    "Bahçedeki çocuklar çok mutluydu."
+   ],
+   "now": [
+    "Çocuklar koşa koşa geldi.",
+    "Çocuklar bahçede hızlıca koştu.",
+    "Çocuklar bahçede top oynadı.",
+    "Bahçedeki çocuklar çok mutluydu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde “ince” sözcüğü “kırıcı olmayan, nazik” anlamında kullanılmıştır?",
+   "was": [
+    "Öğretmenimiz, hatamızı herkesin önünde söylemeyecek kadar ince bir insandır.",
+    "Kışın ince giyindiği için üşüdü.",
+    "Kalemin ucu çok ince açılmıştı.",
+    "Sabaha karşı ince bir yağmur yağmaya başladı."
+   ],
+   "now": [
+    "Hatamızı yüzümüze vurmayacak kadar incedir.",
+    "Kışın ince giyindiği için üşüdü.",
+    "Kalemin ucu çok ince açılmıştı.",
+    "Sabaha karşı köyde ince bir yağmur yağmaya başladı."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde benzetme (teşbih) vardır?",
+   "was": [
+    "Kardeşimin gözleri yıldız gibi parlıyordu.",
+    "Kardeşim her gece yıldızları izler.",
+    "Gökyüzünde binlerce yıldız vardı.",
+    "Yıldızlar sabaha doğru kayboldu."
+   ],
+   "now": [
+    "Gözleri yıldız gibi parlıyordu.",
+    "Kardeşim her gece yıldızları izler.",
+    "Gökyüzünde binlerce yıldız vardı.",
+    "Yıldızlar sabaha doğru kayboldu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde abartma (mübalağa) vardır?",
+   "was": [
+    "Seni bin kere aradım, bir kez olsun açmadın.",
+    "Seni iki kez aradım ama açmadın.",
+    "Telefonun şarjı bittiği için açamadım.",
+    "Akşam seni yeniden arayacağım."
+   ],
+   "now": [
+    "Seni bin kere aradım, açmadın.",
+    "Seni iki kez aradım ama açmadın.",
+    "Telefonun şarjı bittiği için açamadım.",
+    "Akşam seni yeniden arayacağım."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde konuşturma (intak) vardır?",
+   "was": [
+    "Yaşlı çınar, dallarını sallayarak “Yüz yıldır buradayım.” dedi.",
+    "Yaşlı çınarın dalları rüzgârda sallanıyordu.",
+    "Dedem, “Bu çınar yüz yaşında.” dedi.",
+    "Çınarın gölgesinde oturup dinlendik."
+   ],
+   "now": [
+    "Çınar, “Yüz yıldır buradayım.” dedi.",
+    "Yaşlı çınarın dalları rüzgârda sallanıyordu.",
+    "Dedem, “Bu çınar yüz yaşında.” dedi.",
+    "Çınarın gölgesinde oturup dinlendik."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde söz sanatı yoktur?",
+   "was": [
+    "Akşam olunca köyün ışıkları birer birer yandı.",
+    "Ay, gökyüzünden bize gülümsüyordu.",
+    "Kahkahası bütün şehri inletti.",
+    "Kar, beyaz bir yorgan gibi toprağı örttü."
+   ],
+   "now": [
+    "Köyün ışıkları birer birer yandı.",
+    "Ay, gökyüzünden bize gülümsüyordu.",
+    "Kahkahası bütün şehri inletti.",
+    "Kar, beyaz bir yorgan gibi toprağı örttü."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde bir ismi niteleyen fiilimsi (sıfat-fiil) kullanılmıştır?",
+   "was": [
+    "Bahçede koşan çocuklar çok neşeliydi.",
+    "Eve gelince seni aradım.",
+    "Kitap okumayı çok severim.",
+    "Yarın erkenden yola çıkacağız."
+   ],
+   "now": [
+    "Koşan çocuklar neşeliydi.",
+    "Eve gelince seni aradım.",
+    "Kitap okumayı çok severim.",
+    "Yarın erkenden yola çıkacağız."
+   ]
+  },
+  {
+   "prompt": "“Babam, akşam işten çok yorgun döndü.” cümlesinde “işten” sözcüğü hangi ögedir?",
+   "was": [
+    "Yer tamlayıcısı (dolaylı tümleç)",
+    "Belirtisiz nesne",
+    "Zarf tümleci",
+    "Özne"
+   ],
+   "now": [
+    "Yer tamlayıcısı",
+    "Belirtisiz nesne",
+    "Zarf tümleci",
+    "Özne"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde yer tamlayıcısı ile zarf tümleci birlikte kullanılmıştır?",
+   "was": [
+    "Akşamleyin eve döndük.",
+    "Kitabı okudum.",
+    "Ali çok güldü.",
+    "Kar yağıyor."
+   ],
+   "now": [
+    "Akşamleyin eve döndük.",
+    "Kardeşim kitabı okudu.",
+    "Ali çok güldü.",
+    "Kar yağıyor."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde yüklem, öznenin işi kendi üzerine yaptığını (dönüşlü çatıyı) gösterir?",
+   "was": [
+    "Ali aynanın karşısında taranıyordu.",
+    "Saçlar kuaförde özenle tarandı.",
+    "Annem kardeşimin saçını taradı.",
+    "Ali saçını taramayı unuttu."
+   ],
+   "now": [
+    "Ali aynanın karşısında tarandı.",
+    "Ali’nin saçı kuaförde özenle tarandı.",
+    "Annem kardeşimin saçını taradı.",
+    "Ali saçını taramayı unuttu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde geçişsiz bir fiil, ek alarak geçişli hâle gelmiştir?",
+   "was": [
+    "Annem bebeği erkenden uyuttu.",
+    "Bebek erkenden uyudu.",
+    "Kardeşim kitabı okudu.",
+    "Çocuklar bahçede koştu."
+   ],
+   "now": [
+    "Annem bebeği uyuttu.",
+    "Bebek erkenden uyudu.",
+    "Kardeşim kitabı okudu.",
+    "Çocuklar bahçede koştu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinin yüklemi hem geçişli hem de etken çatılıdır?",
+   "was": [
+    "Dedem bahçedeki elmaları topladı.",
+    "Elmalar dün toplandı.",
+    "Dedem bahçede dinlendi.",
+    "Elmalar ağaçtan düştü."
+   ],
+   "now": [
+    "Dedem elmaları topladı.",
+    "Elmalar dün toplandı.",
+    "Dedem bahçede dinlendi.",
+    "Elmalar ağaçtan düştü."
+   ]
+  },
+  {
+   "prompt": "“Sınav sonuçları yarın öğrencilere duyurulacak.” cümlesi anlamı korunarak etken çatılı bir cümleye dönüştürülürse aşağıdakilerden hangisi olur?",
+   "was": [
+    "Okul yönetimi sınav sonuçlarını yarın öğrencilere duyuracak.",
+    "Sınav sonuçları yarın öğrencilere duyurulmayacak.",
+    "Sınav sonuçları öğrencilere dün duyuruldu.",
+    "Öğrenciler sınav sonuçlarını yarın merak edecek."
+   ],
+   "now": [
+    "Okul yönetimi sonuçları yarın öğrencilere duyuracak.",
+    "Sınav sonuçları yarın öğrencilere henüz duyurulmayacak.",
+    "Sınav sonuçları öğrencilere dün duyuruldu.",
+    "Öğrenciler sınav sonuçlarını yarın merak edecek."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi fiil cümlesidir?",
+   "was": [
+    "Kardeşim okuldan erken döndü.",
+    "Kardeşim çok çalışkandır.",
+    "Bu kitap benim.",
+    "Hava bugün çok güzel."
+   ],
+   "now": [
+    "Kardeşim erken döndü.",
+    "Kardeşim çok çalışkandır.",
+    "Bu kitap benim.",
+    "Hava bugün çok güzel."
+   ]
+  },
+  {
+   "prompt": "Aşağıdakilerden hangisi sıralı bir cümledir?",
+   "was": [
+    "Kapıyı açtı, içeri girdi, ışığı yaktı.",
+    "Kapıyı açınca içeri girdi.",
+    "Kapıyı açıp içeri girdi.",
+    "Kapıyı açan çocuk içeri girdi."
+   ],
+   "now": [
+    "Kapıyı açtı, girdi, ışığı yaktı.",
+    "Kapıyı açınca içeri girdi.",
+    "Kapıyı açıp içeri girdi.",
+    "Kapıyı açan çocuk hemen içeri girdi."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde “de” bağlacının yazımı doğrudur?",
+   "was": [
+    "Ben de seninle sinemaya gelmek istiyorum.",
+    "Kardeşimde bizimle gelecek.",
+    "Sende mi bu kitabı okudun?",
+    "Annemde bu filmi çok sevdi."
+   ],
+   "now": [
+    "Ben de seninle gelmek istiyorum.",
+    "Kardeşimde bizimle gelecek.",
+    "Sende mi bu kitabı baştan sona okudun?",
+    "Annemde bu filmi çok sevdi."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde birleşik bir sözcüğün yazımı yanlıştır?",
+   "was": [
+    "Annem bahçeye birkaç tane hanım eli dikti.",
+    "Bu sene birçok kitap okudum.",
+    "Kahvaltıda zeytinyağlı börek yedik.",
+    "Bayramda büyükannemi ziyaret ettik."
+   ],
+   "now": [
+    "Bahçeye hanım eli diktik.",
+    "Bu sene birçok kitap okudum.",
+    "Kahvaltıda zeytinyağlı börek yedik.",
+    "Bayramda büyükannemi ziyaret ettik."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde kısaltmaya getirilen ekin yazımı yanlıştır?",
+   "was": [
+    "Bu sözcüğün anlamını TDK’ya göre araştırdım.",
+    "TBMM’de yeni bir yasa görüşüldü.",
+    "THY’nin uçağı tam vaktinde indi.",
+    "NATO’ya üye ülkeler toplandı."
+   ],
+   "now": [
+    "Bu sözcüğü TDK’ya göre araştırdım.",
+    "TBMM’de yeni bir yasa daha görüşüldü.",
+    "THY’nin uçağı tam vaktinde indi.",
+    "NATO’ya üye ülkeler toplandı."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?",
+   "was": [
+    "Herkes bu konuda farklı bir şey söyledi.",
+    "Herşey yolunda gidiyordu.",
+    "Bir kaç gün sonra döneceğim.",
+    "Bu yalnış anlaşılmaya neden oldu."
+   ],
+   "now": [
+    "Herkes farklı bir şey söyledi.",
+    "Herşey yolunda gidiyordu.",
+    "Bir kaç gün sonra döneceğim.",
+    "Bu yalnış anlaşılmaya neden oldu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde iki nokta (:) doğru kullanılmıştır?",
+   "was": [
+    "Çantama şunları koydum: defter, kalem ve silgi.",
+    "Kardeşim: okula gitti.",
+    "Bugün hava: çok güzel.",
+    "Annem: bana kek yaptı."
+   ],
+   "now": [
+    "Şunları koydum: defter, kalem.",
+    "Kardeşim: okula erkenden gitti.",
+    "Bugün hava: çok güzel.",
+    "Annem: bana kek yaptı."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
+   "was": [
+    "Kızlar Ayşe, Elif; erkekler Can, Emre idi.",
+    "Bugün; okula erken gittim.",
+    "Annem; bana kek yaptı.",
+    "Ne yapacağımı; bilmiyorum."
+   ],
+   "now": [
+    "Kızlar Ayşe, Elif; erkekler Can, Emre idi.",
+    "Bugün; okula erken gittim.",
+    "Annem; bana dün akşam çikolatalı ve cevizli kek yaptı.",
+    "Ne yapacağımı; bilmiyorum."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde virgül, yüklemden uzakta kalan özneyi belirtmek için kullanılmıştır?",
+   "was": [
+    "Dedem, bahçesindeki ağaçları her sonbahar özenle budardı.",
+    "Elma, armut ve kiraz aldık.",
+    "Evet, yarın geleceğim.",
+    "Ali, buraya gel."
+   ],
+   "now": [
+    "Dedem, ağaçları özenle budardı.",
+    "Pazardan elma, armut ve kiraz aldık.",
+    "Evet, yarın geleceğim.",
+    "Ali, buraya gel."
+   ]
+  },
+  {
+   "prompt": "Kitap okumak, başka hayatların içine kısa yolculuklar yapmaktır. Bir romanın kahramanıyla birlikte korkar, sevinir, kararsız kalırız. Böylece kendi yaşamadığımız deneyimlerden de bir şeyler öğreniriz.\nBu metnin ana düşüncesi aşağıdakilerden hangisidir?",
+   "was": [
+    "Kitap okumak, yaşamadığımız deneyimlerden öğrenmemizi sağlar.",
+    "Romanlar yalnızca korku duygusunu anlatır.",
+    "Kitap okumak için uzun yolculuklara çıkmak gerekir.",
+    "Roman kahramanları her zaman kararsızdır."
+   ],
+   "now": [
+    "Kitaplar bize yeni deneyimler kazandırır.",
+    "Romanlar yalnızca korku duygusunu anlatır.",
+    "Kitap okumak için uzun yolculuklara çıkmak gerekir.",
+    "Roman kahramanları her zaman kararsızdır."
+   ]
+  },
+  {
+   "prompt": "Eskiden mahallelerde herkes birbirini tanırdı. Bir evde düğün olsa bütün sokak sevinir, biri hastalansa komşular kapıya çorba bırakırdı. Bugün aynı apartmanda oturduğumuz insanların adını bile bilmiyoruz. Belki de yeniden “Günaydın” demekle başlamalıyız.\nBu metinde yazar asıl olarak neyi amaçlamaktadır?",
+   "was": [
+    "Komşuluk ilişkilerini yeniden güçlendirmeye çağırmayı",
+    "Eski düğünlerin nasıl yapıldığını anlatmayı",
+    "Hastalıklardan korunma yollarını göstermeyi",
+    "Apartman hayatının kolaylıklarını övmeyi"
+   ],
+   "now": [
+    "Komşuluğu yeniden canlandırmayı",
+    "Eski düğünlerin nasıl yapıldığını anlatmayı",
+    "Hastalıklardan korunma yollarını göstermeyi",
+    "Apartman hayatının kolaylıklarını övmeyi"
+   ]
+  },
+  {
+   "prompt": "Bazıları teknolojinin insanları yalnızlaştırdığını söylüyor. Oysa başka şehirde yaşayan torununu her akşam görüntülü arayan bir dedeye sorsanız size bambaşka bir şey anlatır. Teknoloji tek başına iyi ya da kötü değildir; onu nasıl kullandığımız önemlidir.\nBu metnin yazarının düşüncesi aşağıdakilerden hangisidir?",
+   "was": [
+    "Teknolojinin etkisi, onu nasıl kullandığımıza bağlıdır.",
+    "Teknoloji insanları kesinlikle yalnızlaştırır.",
+    "Görüntülü aramalar aile ilişkilerini bozar.",
+    "Yaşlıların teknoloji kullanmaması gerekir."
+   ],
+   "now": [
+    "Etkisi, nasıl kullandığımıza bağlıdır.",
+    "Teknoloji insanları kesinlikle yalnızlaştırır.",
+    "Görüntülü aramalar aile ilişkilerini bozar.",
+    "Yaşlıların teknoloji kullanmaması gerekir."
+   ]
+  },
+  {
+   "prompt": "Boş bırakılan yere aşağıdaki cümlelerden hangisi getirilmelidir?\n“Plastik şişeler doğada yüzlerce yıl yok olmadan kalabilir. Denize karışan küçük plastik parçaları balıkların midesine, oradan da sofralarımıza ulaşır. ---- Yanımızda kendi su mataramızı taşımak bile bu döngüyü küçültmeye yeter.”",
+   "was": [
+    "Bu yüzden tek kullanımlık plastiği azaltmak hepimizin sorumluluğudur.",
+    "Balıklar denizde çok hızlı yüzebilen canlılardır.",
+    "Plastik şişeler çok farklı renklerde üretilir.",
+    "Denizlerimiz yazın tatilcilerle dolar."
+   ],
+   "now": [
+    "Bu yüzden plastiği azaltmalıyız.",
+    "Balıklar denizde çok hızlı yüzebilen canlılardır.",
+    "Plastik şişeler çok farklı renklerde üretilir.",
+    "Denizlerimiz yazın tatilcilerle dolar."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde öznel bir yargı vardır?",
+   "was": [
+    "Bu film, izlediğim en sürükleyici filmdir.",
+    "Ankara, Türkiye’nin başkentidir.",
+    "Su, 100 °C’de kaynar.",
+    "Bir hafta yedi gündür."
+   ],
+   "now": [
+    "Bu, en sürükleyici filmdir.",
+    "Ankara, Türkiye’nin başkentidir.",
+    "Su, 100 °C’de kaynar.",
+    "Bir hafta yedi gündür."
+   ]
+  },
+  {
+   "prompt": "“Keşke o gün arkadaşımın sözünü dinleseydim.” cümlesindeki duygu, aşağıdakilerin hangisinde de vardır?",
+   "was": [
+    "Bu kadar geç kalmasaydım treni kaçırmazdım.",
+    "Yarın mutlaka spor salonuna gideceğim.",
+    "Bu kitap gerçekten çok güzeldi.",
+    "Kardeşim benden iki yaş küçük."
+   ],
+   "now": [
+    "Bu kadar geç kalmasaydım yetişirdim.",
+    "Yarın mutlaka spor salonuna gideceğim.",
+    "Bu kitap gerçekten çok güzeldi.",
+    "Kardeşim benden iki yaş küçük."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde terim anlamlı bir sözcük kullanılmıştır?",
+   "was": [
+    "Bu üçgenin hipotenüsü 10 santimetredir.",
+    "Akşam yemeğinde çorba içtik.",
+    "Bahçedeki gül açmış.",
+    "Kardeşimle parka gittik."
+   ],
+   "now": [
+    "Hipotenüs 10 santimetredir.",
+    "Akşam yemeğinde çorba içtik.",
+    "Bahçedeki kırmızı gül açmış.",
+    "Kardeşimle parka gittik."
+   ]
+  },
+  {
+   "prompt": "“Göz” sözcüğü aşağıdaki cümlelerin hangisinde yan anlamıyla kullanılmıştır?",
+   "was": [
+    "Dolabın üst gözüne havluları koydu.",
+    "Gözüne toz kaçtı.",
+    "Gözleri mavidir.",
+    "Gözlerini kapatıp dinlendi."
+   ],
+   "now": [
+    "Üst göze havluları koydu.",
+    "Gözüne toz kaçtı.",
+    "Gözleri mavidir.",
+    "Gözlerini kapatıp biraz dinlendi."
+   ]
+  },
+  {
+   "prompt": "“Sıcak” sözcüğü aşağıdaki cümlelerin hangisinde ötekilerden farklı bir anlamda kullanılmıştır?",
+   "was": [
+    "Bizi sıcak bir gülümsemeyle karşıladı.",
+    "Sıcak çorbayı üfleyerek içti.",
+    "Bugün hava çok sıcak.",
+    "Sıcak suyla elini yıkadı."
+   ],
+   "now": [
+    "Sıcak bir gülümsemesi vardı.",
+    "Sıcak çorbayı üfleyerek içti.",
+    "Bugün hava çok sıcak.",
+    "Sıcak suyla elini yıkadı."
+   ]
+  },
+  {
+   "prompt": "“Dökülmek” sözcüğü aşağıdaki cümlelerin hangisinde “bir yere toplu olarak çıkmak” anlamında kullanılmıştır?",
+   "was": [
+    "Zil çalınca öğrenciler bahçeye döküldü.",
+    "Bardaktaki su masaya döküldü.",
+    "Sonbaharda yapraklar döküldü.",
+    "Eski evin sıvaları dökülüyordu."
+   ],
+   "now": [
+    "Öğrenciler bahçeye döküldü.",
+    "Bardaktaki su masaya döküldü.",
+    "Sonbaharda yapraklar döküldü.",
+    "Eski evin sıvaları dökülüyordu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde eş anlamlı sözcükler bir arada kullanılmıştır?",
+   "was": [
+    "Bu yanıt da cevaplar arasında yer alsın.",
+    "Uzun ve kısa çubukları ayırdı.",
+    "Sıcak ile soğuk suyu karıştırdı.",
+    "Gece ile gündüz eşit oldu."
+   ],
+   "now": [
+    "Bu yanıt da cevaplar arasında.",
+    "Uzun ve kısa çubukları ayırdı.",
+    "Sıcak ile soğuk suyu karıştırdı.",
+    "Gece ile gündüz eşit oldu."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde isim-fiil vardır?",
+   "was": [
+    "Kitap okumak en sevdiğim etkinliktir.",
+    "Kitabı masaya bıraktı.",
+    "Okul yarın açılacak.",
+    "Kardeşim çok güldü."
+   ],
+   "now": [
+    "Kitap okumak güzeldir.",
+    "Kitabı masaya bıraktı.",
+    "Okul yarın açılacak.",
+    "Kardeşim çok güldü."
+   ]
+  },
+  {
+   "prompt": "“Yazılan mektup bir hafta sonra ulaştı.” cümlesindeki “yazılan” sözcüğü için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "-an ekiyle yapılmış, ismi niteleyen bir sıfat-fiildir.",
+    "-mak ekiyle yapılmış bir isim-fiildir.",
+    "Zaman bildiren bir zarf-fiildir.",
+    "Cümlenin yüklemidir."
+   ],
+   "now": [
+    "İsmi niteleyen bir sıfat-fiildir.",
+    "-mak ekiyle yapılmış bir isim-fiildir.",
+    "Zaman bildiren bir zarf-fiildir.",
+    "Cümlenin yüklemidir."
+   ]
+  },
+  {
+   "prompt": "“Ödevini bitirmeden dışarı çıkma.” cümlesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "“Bitirmeden” bir zarf-fiildir; “çıkma” ise çekimli bir fiildir.",
+    "“Bitirmeden” bir isim-fiildir; çünkü -ma eki almıştır.",
+    "“Çıkma” bir isim-fiildir; çünkü -ma eki almıştır.",
+    "Cümlede hiç fiilimsi yoktur."
+   ],
+   "now": [
+    "“Bitirmeden” sözcüğü bir zarf-fiildir.",
+    "“Bitirmeden” bir isim-fiildir; çünkü -ma eki almıştır.",
+    "“Çıkma” bir isim-fiildir; çünkü -ma eki almıştır.",
+    "Cümlede hiç fiilimsi yoktur."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde birden fazla zarf-fiil vardır?",
+   "was": [
+    "Kapıyı açıp içeri girince herkes susup bize baktı.",
+    "Kapıyı açan çocuk bize baktı.",
+    "Kapının açılması bizi şaşırttı.",
+    "Kapıyı açarken dikkat et."
+   ],
+   "now": [
+    "Kapıyı açıp girince susup baktılar.",
+    "Kapıyı yavaşça açan çocuk bize baktı.",
+    "Kapının açılması bizi şaşırttı.",
+    "Kapıyı açarken dikkat et."
+   ]
+  },
+  {
+   "prompt": "“Tatilde dedemlerin köyüne gideceğiz.” cümlesinde “dedemlerin köyüne” hangi ögedir?",
+   "was": [
+    "Yer tamlayıcısı",
+    "Nesne",
+    "Özne",
+    "Zarf tümleci"
+   ],
+   "now": [
+    "Yer tamlayıcısı",
+    "Nesne",
+    "Özne",
+    "Belirtisiz nesne"
+   ]
+  },
+  {
+   "prompt": "“Ödevini bitirince bize haber ver.” cümlesinin ögeleri ile ilgili hangisi doğrudur?",
+   "was": [
+    "“Ödevini bitirince” zarf tümleci, “bize” yer tamlayıcısı, “haber ver” yüklemdir.",
+    "“Ödevini” nesne, “bize” özne, “haber ver” yüklemdir.",
+    "“Ödevini bitirince” özne, “bize” nesne, “haber” yüklemdir.",
+    "Cümlede yüklem yoktur."
+   ],
+   "now": [
+    "“Bize” yer tamlayıcısı, “haber ver” yüklemdir.",
+    "“Ödevini” nesne, “bize” özne, “haber ver” yüklemdir.",
+    "“Ödevini bitirince” özne, “bize” nesne, “haber” yüklemdir.",
+    "Cümlede yüklem yoktur."
+   ]
+  },
+  {
+   "prompt": "“Bu güzel haberi en çok annem sevindi.” cümlesindeki öge yanlışlığı nasıl düzeltilir?",
+   "was": [
+    "“Bu güzel habere en çok annem sevindi.” denmelidir.",
+    "“Annem” sözcüğü çıkarılmalıdır.",
+    "“En çok” sözcükleri nesne yapılmalıdır.",
+    "Cümlede yanlışlık yoktur."
+   ],
+   "now": [
+    "“Haberi” yerine “habere” denmelidir.",
+    "“Annem” sözcüğü çıkarılmalıdır.",
+    "“En çok” sözcükleri nesne yapılmalıdır.",
+    "Cümlede yanlışlık yoktur."
+   ]
+  },
+  {
+   "prompt": "“Annem saçlarını taradı.” ve “Annem tarandı.” cümlelerindeki yüklemler için hangisi doğrudur?",
+   "was": [
+    "İlki etken ve geçişli, ikincisi dönüşlüdür.",
+    "İkisi de edilgendir.",
+    "İlki dönüşlü, ikincisi etkendir.",
+    "İkisi de işteştir."
+   ],
+   "now": [
+    "İlki etken, ikincisi dönüşlüdür.",
+    "İkisi de edilgendir.",
+    "İlki dönüşlü, ikincisi etkendir.",
+    "İkisi de işteş çatılı fiillerdir."
+   ]
+  },
+  {
+   "prompt": "“Öğretmen ödevleri öğrencilere yazdırdı.” cümlesinin yüklemi ile ilgili hangisi doğrudur?",
+   "was": [
+    "Ettirgen bir fiildir; işi başkasına yaptırmayı bildirir.",
+    "Edilgen bir fiildir; işi yapan belli değildir.",
+    "İşteş bir fiildir; iş birlikte yapılmıştır.",
+    "Geçişsiz bir fiildir."
+   ],
+   "now": [
+    "Ettirgendir; işi başkası yapmıştır.",
+    "Edilgen bir fiildir; işi yapan belli değildir.",
+    "İşteş bir fiildir; iş birlikte yapılmıştır.",
+    "Geçişsiz bir fiildir."
+   ]
+  },
+  {
+   "prompt": "“Arkadaşlar parkta buluştu.” cümlesinin yüklemi için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "İş birden fazla kişi tarafından birlikte yapılmıştır; fiil işteştir.",
+    "İşi yapan belli değildir; fiil edilgendir.",
+    "İş öznenin kendisine dönmüştür; fiil dönüşlüdür.",
+    "İş başkasına yaptırılmıştır; fiil ettirgendir."
+   ],
+   "now": [
+    "İş birlikte yapılmıştır; fiil işteştir.",
+    "İşi yapan belli değildir; fiil edilgendir.",
+    "İş öznenin kendisine dönmüştür; fiil dönüşlüdür.",
+    "İş başkasına yaptırılmıştır; fiil ettirgendir."
+   ]
+  },
+  {
+   "prompt": "“Giyinmek” fiili için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Öznenin işi kendi üzerine yapmasını bildiren dönüşlü bir fiildir.",
+    "İşi yapanın belli olmadığı edilgen bir fiildir.",
+    "İşin karşılıklı yapıldığını bildiren işteş bir fiildir.",
+    "İşi başkasına yaptırmayı bildiren ettirgen bir fiildir."
+   ],
+   "now": [
+    "İşi öznenin kendi üzerine yaptığı dönüşlü bir fiildir.",
+    "İşi yapanın belli olmadığı edilgen bir fiildir.",
+    "İşin karşılıklı yapıldığını bildiren işteş bir fiildir.",
+    "İşi başkasına yaptırmayı bildiren ettirgen bir fiildir."
+   ]
+  },
+  {
+   "prompt": "“Hava kararınca eve döndük.” cümlesi yapısına göre hangi türdür?",
+   "was": [
+    "Girişik birleşik cümle",
+    "Basit cümle",
+    "Sıralı cümle",
+    "Bağlı cümle"
+   ],
+   "now": [
+    "Birleşik cümle",
+    "Basit cümle",
+    "Sıralı isim cümlesi",
+    "Bağlı isim cümlesi"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisi biçimce olumsuz, anlamca olumludur?",
+   "was": [
+    "Bu soruyu çözemeyecek öğrenci yok.",
+    "Bu soruyu kimse çözemedi.",
+    "Bu soru çözülmeyecek.",
+    "Bu soruyu çözmedim."
+   ],
+   "now": [
+    "Bunu çözemeyecek öğrenci yok.",
+    "Bu soruyu hiç kimse çözemedi.",
+    "Bu soru çözülmeyecek.",
+    "Bu soruyu çözmedim."
+   ]
+  },
+  {
+   "prompt": "“Ders çalıştım ama sınavda zorlandım.” cümlesini bir sıralı cümleden ayıran özellik nedir?",
+   "was": [
+    "İki yargı bir bağlaçla birbirine bağlanmıştır.",
+    "Cümlenin yalnızca bir yüklemi vardır.",
+    "Cümlede bir fiilimsi grubu vardır.",
+    "Cümlede bir şart eki vardır."
+   ],
+   "now": [
+    "İki yargı bağlaçla bağlanmıştır.",
+    "Cümlenin yalnızca bir yüklemi vardır.",
+    "Cümlede bir fiilimsi grubu vardır.",
+    "Cümlede bir şart eki vardır."
+   ]
+  },
+  {
+   "prompt": "“Erken yatarsan sabah dinç uyanırsın.” cümlesi için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Fiil cümlesi, olumlu, şartlı birleşik cümle",
+    "İsim cümlesi, olumsuz, basit cümle",
+    "Fiil cümlesi, olumsuz, sıralı cümle",
+    "İsim cümlesi, olumlu, bağlı cümle"
+   ],
+   "now": [
+    "Olumlu, birleşik fiil cümlesi",
+    "Olumsuz, basit isim cümlesi",
+    "Olumsuz, sıralı fiil cümlesi",
+    "Olumlu, bağlı isim cümlesi"
+   ]
+  },
+  {
+   "prompt": "“Bu kadar emek boşa mı gitti?” cümlesinde aşağıdakilerden hangisi vardır?",
+   "was": [
+    "Soru biçiminde bir sitem ya da hayal kırıklığı",
+    "Kesin bir bilgi verme",
+    "Bir emir",
+    "Bir istek ve dilek"
+   ],
+   "now": [
+    "Hayal kırıklığı",
+    "Kesin bir bilgi verme",
+    "Bir emir",
+    "Bir istek ve dilek"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+   "was": [
+    "Herşeyi zamanında yapmaya çalışırım.",
+    "Hiçbir şey bizi yıldıramaz.",
+    "Birkaç gün sonra döneceğim.",
+    "Her şey yolunda gidiyor."
+   ],
+   "now": [
+    "Herşeyi zamanında yaparım.",
+    "Hiçbir şey bizi yıldıramaz.",
+    "Birkaç gün sonra döneceğim.",
+    "Her şey yolunda gidiyor."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde kısaltmaya getirilen ek yanlış yazılmıştır?",
+   "was": [
+    "TDK’nın yayımladığı sözlüğü inceledik.",
+    "TBMM’ye bir ziyaret yaptık.",
+    "MEB’in açıklamasını okuduk.",
+    "THY’nin uçağı indi."
+   ],
+   "now": [
+    "TDK’nın sözlüğünü inceledik.",
+    "TBMM’ye okulca bir ziyaret yaptık.",
+    "MEB’in açıklamasını okuduk.",
+    "THY’nin uçağı indi."
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinin sonuna soru işareti konmalıdır?",
+   "was": [
+    "Bu akşam hangi filmi izleyeceğiz",
+    "Bu akşam film izleyeceğiz",
+    "Lütfen sessiz olun",
+    "Ne güzel bir gün"
+   ],
+   "now": [
+    "Hangi filmi izleyeceğiz",
+    "Bu akşam film izleyeceğiz",
+    "Lütfen sessiz olun",
+    "Ne güzel bir gün"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde virgül, sıralı cümleleri ayırmak için kullanılmıştır?",
+   "was": [
+    "Çantamı hazırladım, otobüse bindim.",
+    "Evet, seninle geleceğim.",
+    "Ayşe, kitabını unutma.",
+    "Hayır, bunu ben yapmadım."
+   ],
+   "now": [
+    "Çantamı hazırladım, otobüse bindim.",
+    "Evet, yarın akşam ben de seninle geleceğim.",
+    "Ayşe, kitabını unutma.",
+    "Hayır, bunu ben yapmadım."
+   ]
+  },
+  {
+   "prompt": "“Babam ( Kenan Bey ) bu okulda öğretmendir.” cümlesinde yay ayraç neden kullanılmıştır?",
+   "was": [
+    "Cümlenin dışında kalan açıklayıcı bir bilgi vermek için",
+    "Bir soruyu belirtmek için",
+    "Bir sözü alıntılamak için",
+    "Cümleyi bitirmek için"
+   ],
+   "now": [
+    "Açıklayıcı bir bilgi vermek için",
+    "Bir soruyu belirtmek için",
+    "Bir başkasının sözünü aktarmak için",
+    "Cümleyi bitirmek için"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde kısa çizgi (-) doğru kullanılmıştır?",
+   "was": [
+    "Ankara-İstanbul seferleri yeniden başladı.",
+    "Bu-gün okula erken gittim.",
+    "Kitabı-masaya bıraktım.",
+    "Hava çok-güzeldi."
+   ],
+   "now": [
+    "Ankara-İstanbul treni kalktı.",
+    "Bu-gün okula çok erken gittim.",
+    "Kitabı-masaya bıraktım.",
+    "Hava çok-güzeldi."
+   ]
+  },
+  {
+   "prompt": "“Annesi, kızına aslan gibi sahip çıktı.” cümlesinde hangi söz sanatı vardır?",
+   "was": [
+    "Benzetme (teşbih)",
+    "Kişileştirme",
+    "Konuşturma",
+    "Abartma"
+   ],
+   "now": [
+    "Benzetme",
+    "Kişileştirme",
+    "Konuşturma",
+    "Abartma"
+   ]
+  },
+  {
+   "prompt": "“Gülerken ağlıyordu sanki; mutluluğu da hüznü de bir aradaydı.” cümlesinde hangi söz sanatı ağır basmaktadır?",
+   "was": [
+    "Karşıtlık (tezat)",
+    "Benzetme",
+    "Konuşturma",
+    "Kişileştirme"
+   ],
+   "now": [
+    "Karşıtlık",
+    "Benzetme",
+    "Konuşturma",
+    "Kişileştirme"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki cümlelerin hangisinde benzetme yapılmamıştır?",
+   "was": [
+    "Çocuklar bahçede neşeyle oynuyordu.",
+    "Kar, pamuk gibi yağıyordu.",
+    "Sesi bülbül gibi güzeldi.",
+    "Göl, ayna gibi parlıyordu."
+   ],
+   "now": [
+    "Çocuklar neşeyle oynuyordu.",
+    "Kar, pamuk gibi yağıyordu.",
+    "Sesi bülbül gibi güzeldi.",
+    "Göl, ayna gibi parlıyordu."
+   ]
+  },
+  {
+   "prompt": "“Kalem, defterin sayfalarında dans ederken kelimeler birer kuş olup uçuştu.” cümlesi için hangisi doğrudur?",
+   "was": [
+    "Kişileştirme ve benzetme birlikte kullanılmıştır.",
+    "Yalnızca abartma kullanılmıştır.",
+    "Yalnızca konuşturma kullanılmıştır.",
+    "Karşıtlık ve konuşturma kullanılmıştır."
+   ],
+   "now": [
+    "Hem kişileştirme hem benzetme vardır.",
+    "Yalnızca abartma kullanılmıştır.",
+    "Yalnızca konuşturma kullanılmıştır.",
+    "Hem karşıtlık hem konuşturma vardır."
+   ]
+  },
+  {
+   "prompt": "“Kitap okuyan herkes kelime haznesini geliştirir. Selin kelime haznesini geliştirmiştir.”\nBu bilgilere göre aşağıdakilerden hangisi kesinlikle söylenebilir?",
+   "was": [
+    "Selin’in kitap okuyup okumadığı kesin olarak bilinemez.",
+    "Selin kesinlikle kitap okur.",
+    "Selin hiç kitap okumaz.",
+    "Kelime haznesini geliştiren herkes kitap okur."
+   ],
+   "now": [
+    "Selin’in okuyup okumadığı bilinemez.",
+    "Selin kesinlikle kitap okur.",
+    "Selin hiç kitap okumaz.",
+    "Kelime haznesini geliştiren herkes kitap okur."
+   ]
+  }
+ ],
+ "8-ingilizce": [
+  {
+   "prompt": "Tourist: Excuse me, ----?\nGuide: It’s about ten minutes on foot. Go straight and turn left at the museum.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "how can I get to the castle",
+    "how much is the ticket",
+    "what time does it open",
+    "who built the castle"
+   ],
+   "now": [
+    "how can I get to the castle",
+    "how much is the ticket for the castle",
+    "what time does it open",
+    "who built the castle"
+   ]
+  },
+  {
+   "prompt": "Emre: I’m having a pizza party at my house on Friday evening. Would you like to join us?\nKaan: I’d love to, but ----.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "I have to look after my little sister that evening",
+    "I really like pizza",
+    "Friday is my favourite day",
+    "I can come at seven o’clock"
+   ],
+   "now": [
+    "I have to look after my sister",
+    "I really like pizza",
+    "Friday is my favourite day",
+    "I can come to your house at seven"
+   ]
+  },
+  {
+   "prompt": "Ece invites her classmates to a picnic. Which of the following is an invitation?",
+   "was": [
+    "Why don’t you join us at the picnic on Sunday?",
+    "I couldn’t go to the picnic last Sunday.",
+    "Picnics are fun because we eat outside.",
+    "Thank you for inviting me to the picnic."
+   ],
+   "now": [
+    "Why don’t you join us at the picnic?",
+    "I couldn’t go to the picnic last Sunday.",
+    "Picnics are fun because we eat outside.",
+    "Thank you for inviting me to the picnic."
+   ]
+  },
+  {
+   "prompt": "Zehra: Thanks for the invitation, but I can’t come to your graduation party. My grandparents are visiting us this weekend.\nWhich of the following is TRUE about Zehra?",
+   "was": [
+    "She refuses the invitation and gives a reason.",
+    "She accepts the invitation happily.",
+    "She invites her friend to a party.",
+    "She apologizes for being late."
+   ],
+   "now": [
+    "She refuses the invitation.",
+    "She accepts the invitation happily.",
+    "She invites her friend to a party.",
+    "She apologizes for being late."
+   ]
+  },
+  {
+   "prompt": "Kerem: What do you do in your free time?\nNil: ----\nWhich of the following best completes the dialogue?",
+   "was": [
+    "I usually hang out with my friends.",
+    "I’m fourteen years old.",
+    "I live in Bursa.",
+    "I’m in the eighth grade."
+   ],
+   "now": [
+    "I usually hang out with my friends.",
+    "I’m going to be fourteen years old soon.",
+    "I live in Bursa.",
+    "I’m in the eighth grade."
+   ]
+  },
+  {
+   "prompt": "Mom: The water is boiling. What should I do next?\nDeniz: ----, and cook it for ten minutes. Don’t forget to stir it.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "Put the pasta into the water",
+    "Wash the plates",
+    "Turn off the oven",
+    "Set the table for dinner"
+   ],
+   "now": [
+    "Put the pasta into the water",
+    "Wash the plates",
+    "Turn off the oven",
+    "Set the table for a big family dinner"
+   ]
+  },
+  {
+   "prompt": "Receptionist: Good afternoon, City Library. ----?\nAyşe: Hello, I’d like to learn your opening hours.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "How can I help you",
+    "Who are you",
+    "Where are you",
+    "How old are you"
+   ],
+   "now": [
+    "How can I help you",
+    "Who are you",
+    "Where are you",
+    "How old are you now"
+   ]
+  },
+  {
+   "prompt": "Can: Hi, Ela! What are you going to do this weekend?\nEla: ----. Do you want to come with me?\nWhich of the following best completes the dialogue?",
+   "was": [
+    "I’m going to visit the science museum on Saturday",
+    "I visited the museum last weekend",
+    "I don’t like weekends",
+    "I was at home all day"
+   ],
+   "now": [
+    "I’m going to visit the museum on Saturday",
+    "I visited the science museum last weekend",
+    "I don’t like weekends",
+    "I was at home all day"
+   ]
+  },
+  {
+   "prompt": "Message note:\nTo: Mrs. Yılmaz\nFrom: Bora (Doctor Aksoy’s office)\nMessage: Your appointment is changed to Monday at 10:30. Please call back.\nWhich of the following is TRUE according to the note?",
+   "was": [
+    "Mrs. Yılmaz should call Doctor Aksoy’s office.",
+    "Bora is the doctor.",
+    "The appointment is on Tuesday.",
+    "Mrs. Yılmaz left the message."
+   ],
+   "now": [
+    "Mrs. Yılmaz should call back.",
+    "Bora is the doctor.",
+    "The appointment is on Tuesday morning.",
+    "Mrs. Yılmaz left the message."
+   ]
+  },
+  {
+   "prompt": "Secretary: Good morning, Star School. How can I help you?\nMr. Kılıç: Hello. I’d like to talk to the principal.\nSecretary: I’m afraid she is in a meeting now. ----?\nMr. Kılıç: Yes, please. Tell her that Mr. Kılıç called.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "Would you like to leave a message",
+    "Can you call the wrong number",
+    "Is this Star School",
+    "Are you the principal"
+   ],
+   "now": [
+    "Would you like to leave a message",
+    "Can you please call the wrong number",
+    "Is this Star School",
+    "Are you the principal"
+   ]
+  },
+  {
+   "prompt": "Hacer uses the internet for her homework. She searches for information about volcanoes on a ----.\nWhich of the following best completes the sentence?",
+   "was": [
+    "search engine",
+    "printer",
+    "keyboard",
+    "charger"
+   ],
+   "now": [
+    "search engine",
+    "printer",
+    "computer keyboard",
+    "charger"
+   ]
+  },
+  {
+   "prompt": "Somebody keeps sending hurtful messages to Arda online, and he feels very upset. What is the best advice for Arda?",
+   "was": [
+    "Tell a parent or a teacher and block that person.",
+    "Send hurtful messages back.",
+    "Share your password with that person.",
+    "Keep it a secret from everyone."
+   ],
+   "now": [
+    "Tell an adult and block that person.",
+    "Send hurtful messages back.",
+    "Share your password with that person.",
+    "Keep it a secret from everyone."
+   ]
+  },
+  {
+   "prompt": "Baran: I think the internet is very useful. I can take online courses, read e-books and talk to my friends abroad. However, some people spend too much time online and don’t do any physical activity.\nWhat is Baran’s opinion about the internet?",
+   "was": [
+    "It has many advantages, but it can also cause problems.",
+    "It is completely harmful for teenagers.",
+    "It is only useful for playing games.",
+    "People should never use it."
+   ],
+   "now": [
+    "It can be both useful and harmful.",
+    "It is completely harmful for teenagers.",
+    "It is only useful for playing games.",
+    "People should never use it."
+   ]
+  },
+  {
+   "prompt": "Skydiving is ---- than walking in the park. You jump out of a plane!\nWhich of the following best completes the sentence?",
+   "was": [
+    "more dangerous",
+    "safer",
+    "more boring",
+    "easier"
+   ],
+   "now": [
+    "more dangerous",
+    "safer",
+    "more boring",
+    "much easier and safer"
+   ]
+  },
+  {
+   "prompt": "Ephesus is an ancient city near İzmir. Every year, thousands of tourists visit it to see the Library of Celsus and the Great Theatre.\nWhy do tourists visit Ephesus?",
+   "was": [
+    "To see its historical sites",
+    "To go skiing",
+    "To swim in a lake",
+    "To go shopping in a mall"
+   ],
+   "now": [
+    "To see its historical sites",
+    "To go skiing",
+    "To swim in a lake",
+    "To go shopping in a modern mall"
+   ]
+  },
+  {
+   "prompt": "Tour programme – Day 2\n09:00 Breakfast at the hotel\n10:00 Boat trip around the islands\n13:00 Lunch at a fish restaurant\n15:00 Free time on the beach\n19:00 Dinner\nWhich of the following is NOT correct according to the programme?",
+   "was": [
+    "The tourists will visit a museum in the afternoon.",
+    "They will have lunch at one o’clock.",
+    "They will take a boat trip in the morning.",
+    "They will have free time after lunch."
+   ],
+   "now": [
+    "They will visit a museum after lunch.",
+    "They will have lunch at one o’clock.",
+    "They will take a boat trip in the morning.",
+    "They will have free time after lunch."
+   ]
+  },
+  {
+   "prompt": "Tourist: Excuse me, ----?\nLocal: You can try Kebapçı Hasan. It’s cheap and the food is delicious.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "can you recommend a good restaurant",
+    "where is the museum",
+    "what time is it",
+    "how far is the airport"
+   ],
+   "now": [
+    "where can we eat",
+    "where is the museum",
+    "what time is it",
+    "how far is the airport"
+   ]
+  },
+  {
+   "prompt": "Reporter: How did you become a scientist?\nDr. Elif: ----. I always asked questions about nature.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "I was very curious as a child",
+    "I don’t like science",
+    "I will become a teacher",
+    "I work in a hospital now"
+   ],
+   "now": [
+    "I was a curious child",
+    "I don’t like science at all",
+    "I will become a teacher",
+    "I work in a hospital now"
+   ]
+  },
+  {
+   "prompt": "Experiment steps:\n1. Fill a glass with water.\n2. Put an egg into the water. → The egg sinks.\n3. Add a lot of salt and mix.\n4. Put the egg into the salty water. → The egg floats.\nWhat can we understand from the experiment?",
+   "was": [
+    "An egg floats in very salty water.",
+    "An egg always floats in water.",
+    "Salt makes the egg heavier.",
+    "An egg sinks in salty water."
+   ],
+   "now": [
+    "An egg floats in very salty water.",
+    "An egg always floats in any kind of water.",
+    "Salt makes the egg heavier.",
+    "An egg sinks in salty water."
+   ]
+  },
+  {
+   "prompt": "If people cut down too many trees, ----.\nWhich of the following best completes the sentence?",
+   "was": [
+    "there will be more floods and landslides",
+    "the air will become cleaner",
+    "animals will have more homes",
+    "the soil will be stronger"
+   ],
+   "now": [
+    "there will be more floods",
+    "the air will become cleaner",
+    "animals will have more homes",
+    "the soil will be stronger"
+   ]
+  },
+  {
+   "prompt": "Reporter: What do you think about global warming?\nScientist: ----. The ice at the poles will melt and sea levels will rise.\nWhich of the following best completes the dialogue?",
+   "was": [
+    "It is a big danger for our planet",
+    "It isn’t a serious problem",
+    "It will make the ice stronger",
+    "It only affects the Moon"
+   ],
+   "now": [
+    "It is a big danger for us",
+    "It isn’t a serious problem",
+    "It will make the ice stronger",
+    "It only affects the Moon"
+   ]
+  },
+  {
+   "prompt": "Which sentence describes a friend who is \"reliable\"?",
+   "was": [
+    "You can always count on her when you need help.",
+    "She always talks about herself.",
+    "She often forgets our plans.",
+    "She is very good at sports."
+   ],
+   "now": [
+    "You can always count on her.",
+    "She always talks about herself.",
+    "She often forgets our plans.",
+    "She is very good at team sports."
+   ]
+  },
+  {
+   "prompt": "Zeynep: I'm having a party on Friday. Can you come?\nDeniz: ----\nZeynep: Great! See you there.\n\nWhich option completes the dialogue?",
+   "was": [
+    "Sure, why not? I'd love to come.",
+    "Sorry, I have other plans.",
+    "No, I don't like parties.",
+    "I'm afraid I can't."
+   ],
+   "now": [
+    "Sure, I'd love to come.",
+    "Sorry, I have other plans.",
+    "No, I don't like parties.",
+    "I'm afraid I can't."
+   ]
+  },
+  {
+   "prompt": "Ahmet and Kerem are best friends. They both enjoy playing chess, and they go to the same school. But Ahmet is talkative, while Kerem is quiet.\n\nWhich is TRUE according to the text?",
+   "was": [
+    "They have different personalities but similar hobbies.",
+    "They go to different schools.",
+    "Kerem talks more than Ahmet.",
+    "They don't have any common interests."
+   ],
+   "now": [
+    "They have similar hobbies.",
+    "They go to different schools.",
+    "Kerem talks more than Ahmet.",
+    "They don't have any common interests."
+   ]
+  },
+  {
+   "prompt": "Which of these is a way to ACCEPT an invitation?",
+   "was": [
+    "That would be great. Thanks for asking.",
+    "I wish I could, but I'm busy.",
+    "Sorry, maybe next time.",
+    "I'm afraid I have homework."
+   ],
+   "now": [
+    "That would be great, thanks.",
+    "I wish I could, but I'm busy.",
+    "Sorry, maybe next time.",
+    "I'm afraid I have homework."
+   ]
+  },
+  {
+   "prompt": "Selin's message: \"Thanks for helping me with my science project, Arda. Without you, I couldn't have finished it on time. You're a true friend!\"\n\nWhat does Selin mean?",
+   "was": [
+    "Arda's help was necessary for her to finish the project.",
+    "She finished the project without any help.",
+    "Arda didn't help her at all.",
+    "She wants Arda to do her next project."
+   ],
+   "now": [
+    "Arda's help was very important.",
+    "She finished the project without any help.",
+    "Arda didn't help her at all.",
+    "She wants Arda to do her next project."
+   ]
+  },
+  {
+   "prompt": "Survey: What do students expect from a friend?\nHonesty: 45%  Being fun: 30%  Sharing hobbies: 15%  Being popular: 10%\n\nWhich is TRUE according to the survey?",
+   "was": [
+    "Most students think honesty is more important than being popular.",
+    "Being popular is the most important quality.",
+    "Sharing hobbies is more important than being fun.",
+    "Nobody cares about being fun."
+   ],
+   "now": [
+    "Honesty is the most important quality.",
+    "Being popular is the most important quality.",
+    "Sharing hobbies is more important than being fun.",
+    "Nobody cares about being fun."
+   ]
+  },
+  {
+   "prompt": "Emre: I'm sorry, but I can't come to your house tonight. ----\nBerk: No problem. Maybe another time.\n\nWhich option completes the dialogue best?",
+   "was": [
+    "I have to study for my maths exam tomorrow.",
+    "I'm very happy to come.",
+    "What time should I come?",
+    "Thank you for the nice dinner."
+   ],
+   "now": [
+    "I have to study for my exam.",
+    "I'm very happy to come.",
+    "What time should I come?",
+    "Thank you for the nice dinner."
+   ]
+  },
+  {
+   "prompt": "Which activity is usually done \"at the weekend\" by teenagers who like sports?",
+   "was": [
+    "playing basketball with friends",
+    "doing the washing up",
+    "sleeping all day",
+    "watching cartoons alone"
+   ],
+   "now": [
+    "playing basketball",
+    "doing the washing up",
+    "sleeping all day",
+    "watching cartoons alone"
+   ]
+  },
+  {
+   "prompt": "Recipe: Menemen\n1. Chop the onions, peppers and tomatoes.\n2. Fry the onions and peppers in olive oil.\n3. ----\n4. Break the eggs into the pan and stir.\n\nWhich step comes third?",
+   "was": [
+    "Add the tomatoes and cook for five minutes.",
+    "Serve it with bread.",
+    "Wash the dishes.",
+    "Put the eggs in the fridge."
+   ],
+   "now": [
+    "Add the tomatoes and cook.",
+    "Serve it with some fresh bread.",
+    "Wash the dishes.",
+    "Put the eggs in the fridge."
+   ]
+  },
+  {
+   "prompt": "Read the recipe: \"Put the pasta into boiling water. Cook it for 8–10 minutes. Then drain it and add the sauce.\"\n\nWhat does \"drain\" mean here?",
+   "was": [
+    "To take the water away from the pasta",
+    "To add more water",
+    "To cut the pasta",
+    "To put the pasta in the oven"
+   ],
+   "now": [
+    "To take the water away",
+    "To add more water",
+    "To cut the pasta",
+    "To put the pasta in the oven"
+   ]
+  },
+  {
+   "prompt": "Caller: Hello, is Kerem there?\nKerem's sister: ----. He's at football practice.\n\nWhich option completes the dialogue?",
+   "was": [
+    "Sorry, he's out at the moment",
+    "Yes, speaking",
+    "Hold on, I'll get him",
+    "Wrong number"
+   ],
+   "now": [
+    "Sorry, he's out now",
+    "Yes, speaking",
+    "Hold on, I'll get him",
+    "Wrong number"
+   ]
+  },
+  {
+   "prompt": "Message: \"Hi Mehmet, this is Kaan. I tried to call you, but your phone was off. Our basketball practice is at 5, not 4 tomorrow. Please call me back.\"\n\nWhat is the main purpose of the message?",
+   "was": [
+    "To tell about a change in the practice time",
+    "To cancel the practice",
+    "To invite Mehmet to a party",
+    "To complain about Mehmet"
+   ],
+   "now": [
+    "To tell about a new practice time",
+    "To cancel the practice",
+    "To invite Mehmet to a birthday party",
+    "To complain about Mehmet"
+   ]
+  },
+  {
+   "prompt": "Which one is a safe behaviour on the internet?",
+   "was": [
+    "Not sharing personal information with strangers",
+    "Telling everyone your password",
+    "Clicking on every link",
+    "Meeting online friends alone"
+   ],
+   "now": [
+    "Keeping personal information private",
+    "Telling everyone your new password",
+    "Clicking on every link",
+    "Meeting online friends alone"
+   ]
+  },
+  {
+   "prompt": "Online survey: \"What do you use the internet for?\"\nHomework: 35%  Social media: 30%  Games: 25%  Shopping: 10%\n\nWhich is TRUE?",
+   "was": [
+    "Students use the internet for homework the most.",
+    "Shopping is the most popular use.",
+    "Games are more popular than social media.",
+    "Nobody uses the internet for homework."
+   ],
+   "now": [
+    "Homework is the most popular use.",
+    "Shopping is the most popular use.",
+    "Games are more popular than social media.",
+    "Nobody uses the internet for homework."
+   ]
+  },
+  {
+   "prompt": "Ece: How do I download this file?\nCan: ----\n\nWhich option completes the dialogue?",
+   "was": [
+    "Just click on the \"download\" button.",
+    "Turn off the computer.",
+    "You should buy a printer.",
+    "Close the website."
+   ],
+   "now": [
+    "Click on the \"download\" button.",
+    "Turn off the computer.",
+    "You should buy a new printer for it.",
+    "Close the website."
+   ]
+  },
+  {
+   "prompt": "Read: \"Cyberbullying means sending mean messages or sharing embarrassing photos of someone online. If you see it, don't reply. Save the messages and tell an adult you trust.\"\n\nWhat should you do if someone cyberbullies you?",
+   "was": [
+    "Keep the messages and talk to a trusted adult.",
+    "Send mean messages back.",
+    "Share the photos with everyone.",
+    "Delete your account and say nothing."
+   ],
+   "now": [
+    "Talk to an adult you trust.",
+    "Send mean messages back.",
+    "Share the photos with everyone.",
+    "Delete your account and say nothing."
+   ]
+  },
+  {
+   "prompt": "Which piece of equipment do you need for skiing?",
+   "was": [
+    "a pair of skis and poles",
+    "a surfboard",
+    "a parachute",
+    "a tennis racket"
+   ],
+   "now": [
+    "a pair of skis",
+    "a big surfboard",
+    "a parachute",
+    "a tennis racket"
+   ]
+  },
+  {
+   "prompt": "Which sentence gives a REASON?",
+   "was": [
+    "I prefer hiking because it is cheaper than skiing.",
+    "I prefer hiking to skiing.",
+    "Hiking and skiing are popular sports.",
+    "Do you like hiking?"
+   ],
+   "now": [
+    "I like hiking because it is cheap.",
+    "I prefer hiking to skiing.",
+    "Hiking and skiing are popular sports.",
+    "Do you like hiking?"
+   ]
+  },
+  {
+   "prompt": "Receptionist: Welcome to Sea View Hotel. How can I help you?\nTourist: ----\n\nWhich option completes the dialogue?",
+   "was": [
+    "I'd like to book a double room for three nights.",
+    "I'd like a cup of coffee with milk.",
+    "Where can I buy a train ticket?",
+    "Can I see the menu, please?"
+   ],
+   "now": [
+    "I'd like to book a double room.",
+    "I'd like a cup of coffee with milk.",
+    "Where can I buy a train ticket?",
+    "Can I see the menu, please?"
+   ]
+  },
+  {
+   "prompt": "Which question asks for an opinion about a holiday?",
+   "was": [
+    "What did you think of the hotel?",
+    "Where did you stay?",
+    "How long did you stay?",
+    "When did you arrive?"
+   ],
+   "now": [
+    "What did you think of the hotel?",
+    "Where did you stay last summer?",
+    "How long did you stay?",
+    "When did you arrive?"
+   ]
+  },
+  {
+   "prompt": "Ali: I've been to Antalya three times.\nCan: ----\nAli: Because it has amazing beaches and historical places.\n\nWhich option completes the dialogue?",
+   "was": [
+    "Why do you like it so much?",
+    "When did you go there?",
+    "How did you go there?",
+    "Who did you go with?"
+   ],
+   "now": [
+    "Why do you like it?",
+    "When did you go there?",
+    "How did you go there?",
+    "Who did you go with?"
+   ]
+  },
+  {
+   "prompt": "Read the sign: \"Please do not touch the paintings. Taking photos without flash is allowed.\"\n\nWhich is TRUE according to the sign?",
+   "was": [
+    "You can take photos if you don't use flash.",
+    "You can touch the paintings.",
+    "Taking photos is forbidden.",
+    "You must use flash."
+   ],
+   "now": [
+    "You can take photos without flash.",
+    "You can touch all of the paintings.",
+    "Taking photos is forbidden.",
+    "You must use flash."
+   ]
+  },
+  {
+   "prompt": "Mum: Can you take out the rubbish, please?\nOnur: ----\n\nWhich option shows that Onur ACCEPTS?",
+   "was": [
+    "No problem, I'll do it now.",
+    "Sorry, I'm busy.",
+    "I hate doing that.",
+    "Why should I?"
+   ],
+   "now": [
+    "No problem, I'll do it.",
+    "Sorry, I'm too busy now.",
+    "I hate doing that.",
+    "Why should I?"
+   ]
+  },
+  {
+   "prompt": "Chore chart:\nMonday: Leyla – wash the dishes\nTuesday: Kaan – vacuum the floor\nWednesday: Leyla – water the plants\nThursday: Kaan – wash the dishes\n\nWhich is TRUE?",
+   "was": [
+    "Both children wash the dishes on different days.",
+    "Kaan waters the plants.",
+    "Leyla vacuums the floor on Tuesday.",
+    "Kaan has no chores."
+   ],
+   "now": [
+    "Both children wash the dishes.",
+    "Kaan waters the plants.",
+    "Leyla vacuums the floor on Tuesday.",
+    "Kaan has no chores."
+   ]
+  },
+  {
+   "prompt": "Which sentence is about a responsibility?",
+   "was": [
+    "I am responsible for feeding the cat.",
+    "My cat is very cute.",
+    "Cats like milk.",
+    "I bought a cat toy."
+   ],
+   "now": [
+    "I have to feed the cat.",
+    "My cat is very cute.",
+    "Cats like milk.",
+    "I bought a nice cat toy."
+   ]
+  },
+  {
+   "prompt": "Ayşe: You should tidy your room. It's really messy.\nBora: ----\n\nWhich option is a polite EXCUSE?",
+   "was": [
+    "I'd like to, but I have to finish my homework first.",
+    "I don't care.",
+    "It's not my room.",
+    "You do it!"
+   ],
+   "now": [
+    "I'd like to, but I have homework.",
+    "I don't care.",
+    "It's not my room.",
+    "Why don't you do it yourself, then?"
+   ]
+  },
+  {
+   "prompt": "Read: \"Aziz Sancar is a Turkish scientist. He won the Nobel Prize in Chemistry in 2015 for his work on DNA repair.\"\n\nWhat is the text mainly about?",
+   "was": [
+    "A Turkish scientist and his award",
+    "How to repair a computer",
+    "The history of chemistry",
+    "A science fair at school"
+   ],
+   "now": [
+    "A Turkish scientist",
+    "How to repair a computer",
+    "The history of chemistry",
+    "A science fair at school"
+   ]
+  },
+  {
+   "prompt": "Ece: Why did you wear goggles during the experiment?\nOğuz: ----\n\nWhich option completes the dialogue?",
+   "was": [
+    "To protect my eyes from chemicals.",
+    "Because I can't see the board.",
+    "To look cool in the photo.",
+    "Because it was very sunny."
+   ],
+   "now": [
+    "To protect my eyes.",
+    "Because I can't see the board.",
+    "To look cool in the photo.",
+    "Because it was very sunny."
+   ]
+  },
+  {
+   "prompt": "Read: \"Thomas Edison tried thousands of materials before he made a working light bulb. He said: 'I have not failed. I've just found 10,000 ways that won't work.'\"\n\nWhat does this story teach us?",
+   "was": [
+    "Scientists learn from their mistakes and don't give up.",
+    "Edison never made a light bulb.",
+    "Scientists should stop after the first mistake.",
+    "Light bulbs were invented in one day."
+   ],
+   "now": [
+    "Scientists don't give up.",
+    "Edison never made a light bulb.",
+    "Scientists should stop after the first mistake.",
+    "Light bulbs were invented in one day."
+   ]
+  },
+  {
+   "prompt": "Which item should NOT be in an emergency kit?",
+   "was": [
+    "a video game console",
+    "a torch",
+    "bottled water",
+    "a first aid kit"
+   ],
+   "now": [
+    "a game console",
+    "a torch",
+    "bottled water",
+    "a first aid kit"
+   ]
+  },
+  {
+   "prompt": "Read: \"Tsunamis are giant waves. They usually happen after an earthquake under the sea. The water first moves away from the beach, and then huge waves come.\"\n\nWhat is a warning sign of a tsunami?",
+   "was": [
+    "The sea water suddenly moves away from the beach.",
+    "It starts to snow.",
+    "The wind stops completely.",
+    "The sun becomes very hot."
+   ],
+   "now": [
+    "The sea water suddenly moves away.",
+    "It starts to snow.",
+    "The strong wind stops completely.",
+    "The sun becomes very hot."
+   ]
+  },
+  {
+   "prompt": "Which sentence is a PREDICTION?",
+   "was": [
+    "There will be heavy snow in the mountains tomorrow.",
+    "It snowed a lot last winter.",
+    "Snow is white and cold.",
+    "I like playing with snow."
+   ],
+   "now": [
+    "It will snow tomorrow.",
+    "It snowed a lot last winter.",
+    "Snow is white and cold.",
+    "I like playing with snow."
+   ]
+  }
+ ],
+ "8-matematik": [
+  {
+   "prompt": "Bir kırtasiyenin bir haftada sattığı defter sayıları şöyledir: Pazartesi 20, Salı 35, Çarşamba 15, Perşembe 30, Cuma 25. Bu verilere göre aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "En çok ve en az satış yapılan günler arasındaki fark 20’dir.",
+    "Haftalık toplam satış 120’dir.",
+    "Salı satışı, pazartesi satışının iki katıdır.",
+    "Satışlar her gün bir önceki güne göre artmıştır."
+   ],
+   "now": [
+    "En çok ve en az satışın farkı 20’dir.",
+    "Haftalık toplam satış 120’dir.",
+    "Salı satışı, pazartesi satışının iki katıdır.",
+    "Satışlar her gün bir önceki güne göre artmıştır."
+   ]
+  },
+  {
+   "prompt": "Bir dükkânın beş aylık satışları (bin TL) şöyledir: ocak 12, şubat 15, mart 15, nisan 10, mayıs 18. Bu verilerle çizilen çizgi grafiği için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Satışların azaldığı tek dönem mart ile nisan arasıdır.",
+    "Şubat ile mart arasında satışlar artmıştır.",
+    "Satışlar her ay bir önceki aya göre artmıştır.",
+    "En düşük satış ocak ayında yapılmıştır."
+   ],
+   "now": [
+    "Satışlar yalnızca nisanda azalmıştır.",
+    "Şubat ile mart arasında satışlar artmıştır.",
+    "Satışlar her ay bir önceki aya göre artmıştır.",
+    "En düşük satış ocak ayında yapılmıştır."
+   ]
+  },
+  {
+   "prompt": "Boş bir depoya her dakika 20 litre su dolduruluyor. Depodaki su miktarı y litre, geçen süre x dakika olarak alınıp grafik çiziliyor. Bu doğrunun eğimi neyi gösterir?",
+   "was": [
+    "Depoya bir dakikada giren su miktarını",
+    "Deponun toplam hacmini",
+    "Deponun dolma süresini",
+    "Başlangıçtaki su miktarını"
+   ],
+   "now": [
+    "Dakikada giren su miktarını",
+    "Deponun toplam hacmini",
+    "Deponun dolma süresini",
+    "Başlangıçtaki su miktarını"
+   ]
+  },
+  {
+   "prompt": "Bir üçgende kenarortay aşağıdakilerden hangisidir?",
+   "was": [
+    "Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası",
+    "Bir köşeden karşı kenara dik olarak inen doğru parçası",
+    "Bir açıyı iki eş açıya ayıran doğru parçası",
+    "İki kenarın orta noktalarını birleştiren doğru parçası"
+   ],
+   "now": [
+    "Köşeyi karşı kenarın orta noktasına birleştiren doğru parçası",
+    "Bir köşeden karşı kenara dik olarak inen bir doğru parçası",
+    "Bir açıyı iki eş açıya ayıran doğru parçası",
+    "İki kenarın orta noktalarını birleştiren doğru parçası"
+   ]
+  },
+  {
+   "prompt": "Eş iki üçgen için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Karşılıklı kenarlarının uzunlukları ve karşılıklı açılarının ölçüleri eşittir.",
+    "Yalnızca açıları eşittir; kenarları farklı olabilir.",
+    "Alanları farklı olabilir.",
+    "Birinin çevresi diğerinin iki katıdır."
+   ],
+   "now": [
+    "Karşılıklı kenarları ve açıları eşittir.",
+    "Yalnızca açıları eşittir; kenarları farklı olabilir.",
+    "Alanları farklı olabilir.",
+    "Birinin çevresi diğerinin iki katıdır."
+   ]
+  },
+  {
+   "prompt": "Bir şeklin bir doğruya göre yansıması için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Şeklin her noktası ve o noktanın görüntüsü, yansıma doğrusuna eşit uzaklıktadır.",
+    "Görüntü, şeklin kendisinden daha büyüktür.",
+    "Şekil ile görüntüsünün yönü her zaman aynıdır.",
+    "Yansıma doğrusu şeklin içinden geçmek zorundadır."
+   ],
+   "now": [
+    "Nokta ve görüntüsü doğruya eşit uzaklıktadır.",
+    "Görüntü, şeklin kendisinden daha büyüktür.",
+    "Şekil ile görüntüsünün yönü her zaman aynıdır.",
+    "Yansıma doğrusu şeklin içinden geçmek zorundadır."
+   ]
+  },
+  {
+   "prompt": "Bir şekil koordinat düzleminde ötelendiğinde aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Şeklin boyutları ve yönü değişmez, yalnızca yeri değişir.",
+    "Şekil ayna görüntüsü gibi ters döner.",
+    "Şeklin kenar uzunlukları büyür.",
+    "Şeklin açılarının ölçüleri değişir."
+   ],
+   "now": [
+    "Yalnızca şeklin yeri değişir.",
+    "Şekil ayna görüntüsü gibi ters döner.",
+    "Şeklin kenar uzunlukları büyür.",
+    "Şeklin açılarının ölçüleri değişir."
+   ]
+  },
+  {
+   "prompt": "Bir haber sitesi, bir ürünün fiyatlarını gösteren çizgi grafiğinde dikey ekseni 0’dan değil 50’den başlatmıştır.\nBu durumun okuyucu üzerindeki olası etkisi aşağıdakilerden hangisidir?",
+   "was": [
+    "Değerler arasındaki farklar olduğundan büyük görünür.",
+    "Değerler arasındaki farklar hiç görünmez.",
+    "Grafikteki fiyatlar değişmiş olur.",
+    "Grafik daire grafiğine dönüşür."
+   ],
+   "now": [
+    "Farklar olduğundan büyük görünür.",
+    "Değerler arasındaki farklar hiç görünmez.",
+    "Grafikteki fiyatlar değişmiş olur.",
+    "Grafik daire grafiğine dönüşür."
+   ]
+  },
+  {
+   "prompt": "Bir bitkinin boyu çizgi grafiğinde şöyle gösterilmiştir:\n1. hafta 4 cm, 2. hafta 7 cm, 3. hafta 9 cm, 4. hafta 10 cm\nBu grafiğe göre aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Bitkinin haftalık uzama miktarı giderek azalmıştır.",
+    "Bitki her hafta aynı miktarda uzamıştır.",
+    "Bitkinin boyu 3. haftadan sonra kısalmıştır.",
+    "Bitkinin haftalık uzaması giderek artmıştır."
+   ],
+   "now": [
+    "Haftalık uzama giderek azalmıştır.",
+    "Bitki her hafta aynı miktarda uzamıştır.",
+    "Bitkinin boyu 3. haftadan sonra kısalmıştır.",
+    "Bitkinin haftalık uzaması giderek artmıştır."
+   ]
+  },
+  {
+   "prompt": "Bir fotokopi makinesi bir resmi kenarları 2 katına çıkacak şekilde büyütüyor.\nBüyütülmüş resim ile ilk resim için aşağıdakilerden hangisi doğrudur?",
+   "was": [
+    "Benzerdir; kenarlar 2 katına çıkmış, açılar aynı kalmıştır.",
+    "Eştir; kenarlar ve açılar aynıdır.",
+    "Benzer değildir; açılar değişmiştir.",
+    "Benzerdir; açılar da 2 katına çıkmıştır."
+   ],
+   "now": [
+    "Benzerdir; açılar aynı kalmıştır.",
+    "Eştir; kenarlar ve açılar aynıdır.",
+    "Benzer değildir; açılar değişmiştir.",
+    "Benzerdir; açılar da 2 katına çıkmıştır."
+   ]
+  }
+ ]
+}

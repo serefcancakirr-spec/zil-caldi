@@ -36,7 +36,7 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Hz. Muhammed’in “Kardeşine gülümsemen sadakadır.” sözü, sadaka ile ilgili aşağıdakilerden hangisini vurgular?",
    "options": [
-    "Sadakanın yalnızca maddi yardımla sınırlı olmadığını",
+    "Sadakanın maddi yardımla sınırlı olmadığını",
     "Sadakanın yalnızca zenginlerin görevi olduğunu",
     "Sadakanın yılda bir kez verilmesi gerektiğini",
     "Sadakanın yalnızca para ile verilebileceğini"
@@ -58,10 +58,10 @@
    "theme": "Din ve Hayat",
    "prompt": "Aşağıdakilerden hangisi İslam dininin aklı korumaya yönelik yasaklarından biridir?",
    "options": [
-    "Alkollü içki ve uyuşturucu kullanmanın yasaklanması",
-    "Hırsızlığın yasaklanması",
+    "Uyuşturucu kullanmanın yasaklanması",
+    "Başkasının malını çalmanın yasaklanması",
     "Yalan söylemenin yasaklanması",
-    "İsrafın yasaklanması"
+    "Yiyecekleri israf etmenin yasaklanması"
    ],
    "explanation": "Alkol ve uyuşturucu aklın sağlıklı çalışmasını engeller; bu yasak aklı korur. Hırsızlık ve israf yasağı malı korumaya, yalan yasağı ise toplumdaki güveni korumaya yöneliktir."
   },
@@ -80,8 +80,8 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed, Taif’te kendisini taşlayan insanlar için beddua etmemiş, onların doğru yolu bulması için dua etmiştir. Bu davranış onun hangi özelliğini gösterir?",
    "options": [
-    "Merhametli ve affedici olmasını",
-    "İntikam almayı sevmesini",
+    "Merhametli olmasını",
+    "İntikam almak istemesini",
     "Ticarette başarılı olmasını",
     "Yalnızlığı tercih etmesini"
    ],
@@ -91,10 +91,10 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Aşağıdakilerden hangisi Kur’an-ı Kerim’in ana konularından biri değildir?",
    "options": [
-    "Bilimsel deneylerin ayrıntılı açıklamaları",
-    "İnanç esasları",
+    "Deneylerin anlatımı",
+    "İman ve inanç esasları",
     "İbadetler",
-    "Ahlak ilkeleri"
+    "Güzel ahlak ilkeleri"
    ],
    "explanation": "Kur’an’ın ana konuları inanç, ibadet, ahlak ve geçmiş toplumların kıssalarıdır. Kur’an insanı evreni düşünmeye çağırır ama bir bilim kitabı değildir."
   },
@@ -102,10 +102,10 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
    "options": [
-    "Yaklaşık 23 yılda parça parça indirilmiştir.",
+    "Yaklaşık 23 yılda indirilmiştir.",
     "Tek seferde, bir günde indirilmiştir.",
     "Hz. Musa’ya indirilmiştir.",
-    "İlk ayetler Medine’de indirilmiştir."
+    "İlk ayetleri Medine’de indirilmiştir."
    ],
    "explanation": "Kur’an, Hz. Muhammed’e yaklaşık 23 yıl boyunca olaylara ve ihtiyaçlara göre parça parça indirildi. İlk ayetler Mekke’de, Hira mağarasında indi."
   },
@@ -124,10 +124,10 @@
    "theme": "Kader İnancı",
    "prompt": "Tevekkül kavramının doğru anlamı aşağıdakilerden hangisidir?",
    "options": [
-    "Bir iş için gereken her şeyi yaptıktan sonra sonucu Allah’a bırakmak",
-    "Hiç çalışmadan sonucu beklemek",
-    "Başarısız olunca başkalarını suçlamak",
-    "İşleri sürekli ertelemek"
+    "Gerekeni yapıp sonucu Allah’a bırakmak",
+    "Hiç çalışmadan güzel bir sonuç beklemek",
+    "Başarısız olunca hep başkalarını suçlamak",
+    "Yapılması gereken işleri sürekli ertelemek"
    ],
    "explanation": "Tevekkül, önce elinden gelen bütün çabayı göstermek, sonra sonucu Allah’a bırakmaktır. Hiç çalışmadan beklemek tevekkül değildir."
   },
@@ -190,10 +190,10 @@
    "theme": "Kader İnancı",
    "prompt": "Allah’ın evrende koyduğu yasalar fiziki, biyolojik, toplumsal ve ahlaki yasalar olarak sınıflandırılır. Aşağıdakilerden hangisi ahlaki yasalarla ilgili bir örnektir?",
    "options": [
-    "Dürüst davranan kişilere toplumda güven duyulması",
+    "Dürüst kişilere güven duyulması",
     "Suyun 0 °C’de donması",
     "Bitkilerin fotosentez yapması",
-    "Gezegenlerin Güneş’in etrafında dönmesi"
+    "Gezegenlerin Güneş’in çevresinde dönmesi"
    ],
    "explanation": "Ahlaki yasalar, iyi ve kötü davranışların sonuçlarıyla ilgilidir: dürüstlük güveni doğurur. Suyun donması ve gezegenlerin dönmesi fiziki, fotosentez biyolojik yasalara örnektir."
   },
@@ -212,7 +212,7 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Ramazan ayında, bayram namazından önce ihtiyaç sahiplerine verilen yardıma ne ad verilir?",
    "options": [
-    "Fitre (fıtır sadakası)",
+    "Fitre",
     "Zekât",
     "Öşür",
     "Sadaka-i câriye"
@@ -223,10 +223,10 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Zekât vermekle yükümlü olmanın şartlarından biri aşağıdakilerden hangisidir?",
    "options": [
-    "Temel ihtiyaçlarından fazla, nisap miktarı mala sahip olmak",
-    "Her ay düzenli maaş almak",
+    "Nisap miktarı mala sahip olmak",
+    "Her ay düzenli olarak maaş almak",
     "Kendi evine sahip olmak",
-    "Bir işyerinde çalışıyor olmak"
+    "Bir iş yerinde yıllarca çalışmış olmak"
    ],
    "explanation": "Zekât, temel ihtiyaçları ve borçları dışında nisap denen belirli bir miktar malı olan ve bu malın üzerinden bir yıl geçen Müslümanlara farzdır."
   },
@@ -256,9 +256,9 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Aşağıdakilerden hangisi, sevabı uzun süre devam eden “sadaka-i câriye”ye örnektir?",
    "options": [
-    "Köyüne herkesin kullanabileceği bir çeşme yaptırmak",
+    "Köyüne bir çeşme yaptırmak",
     "Bir arkadaşına gülümsemek",
-    "Aç birine bir öğün yemek vermek",
+    "Aç birine bir öğün yemek ısmarlamak",
     "Bayramda büyükleri ziyaret etmek"
    ],
    "explanation": "Sadaka-i câriye, insanların uzun süre yararlandığı kalıcı iyiliklerdir: çeşme, okul, kütüphane gibi. Gülümsemek ve bir öğün yemek vermek de sadakadır ama kalıcı değildir."
@@ -267,10 +267,10 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "“Mallarını Allah yolunda harcayanların durumu, yedi başak bitiren ve her başakta yüz tane bulunan bir tohum gibidir…” (Bakara suresi, 261. ayet) Bu ayetteki mesaj aşağıdakilerden hangisidir?",
    "options": [
-    "Allah yolunda yapılan harcamaların karşılığı kat kat fazlasıyla verilir.",
+    "İyiliğin karşılığı kat kat verilir.",
     "Tarımla uğraşmak en değerli iştir.",
     "Yalnızca zenginler yardım etmelidir.",
-    "Harcanan malın hiçbir karşılığı yoktur."
+    "Harcanan malın hiçbir karşılığı olmaz."
    ],
    "explanation": "Ayette bir tohumun yedi yüz taneye dönüşmesi örneği verilir: Allah yolunda yapılan harcamaların sevabı kat kat artar."
   },
@@ -278,7 +278,7 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Zekât ve sadaka verirken dikkat edilmesi gereken davranışlardan biri aşağıdakilerden hangisidir?",
    "options": [
-    "Yardım edilen kişiyi incitmemek ve yaptığı iyiliği başa kakmamak",
+    "Yaptığı iyiliği başa kakmamak",
     "Yaptığı yardımı herkese duyurmak",
     "Yardım ettiği kişiden karşılık beklemek",
     "Yalnızca tanıdığı kişilere yardım etmek"
@@ -311,7 +311,7 @@
    "theme": "Din ve Hayat",
    "prompt": "Aşağıdakilerden hangisi dinin çevreye ve doğaya bakışına uygun bir davranıştır?",
    "options": [
-    "Suyu ve doğal kaynakları israf etmeden kullanmak",
+    "Suyu israf etmeden kullanmak",
     "Piknikten sonra çöpleri yerde bırakmak",
     "Ağaçların dallarını gereksiz yere kırmak",
     "Musluğu açık bırakmak"
@@ -344,7 +344,7 @@
    "theme": "Din ve Hayat",
    "prompt": "Ramazan’da komşuların iftara davet edilmesi, bayramlarda büyüklerin ziyaret edilmesi ve kandil gecelerinde komşulara ikramda bulunulması aşağıdakilerden hangisini gösterir?",
    "options": [
-    "Dinin toplumun kültürünü ve geleneklerini etkilediğini",
+    "Dinin toplumun kültürünü etkilediğini",
     "Dinin yalnızca bireysel bir inanç olduğunu",
     "Geleneklerin dinle hiçbir ilgisi olmadığını",
     "Bayramların yalnızca tatil günleri olduğunu"
@@ -399,10 +399,10 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed, çocuklarla selamlaşır, onlarla şakalaşır ve torunlarını sırtına alarak onlarla oynardı. Bu davranışlar onun hangi özelliğini gösterir?",
    "options": [
-    "Çocuklara karşı sevgi ve şefkat dolu olduğunu",
+    "Çocuklara sevgiyle yaklaştığını",
     "Çocuklarla ilgilenmediğini",
     "Yalnızca büyüklere değer verdiğini",
-    "Oyunu her şeyden üstün tuttuğunu"
+    "Oyunu her işten üstün tuttuğunu"
    ],
    "explanation": "Hz. Muhammed çocukları sever, onlara değer verir ve onlarla vakit geçirirdi. Bu davranışlar onun sevgi ve şefkatini gösterir."
   },
@@ -410,7 +410,7 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed evde ailesine yardım eder, söküğünü kendisi diker, ayakkabısını kendisi tamir ederdi. Bu davranışlar onun hangi özelliğini gösterir?",
    "options": [
-    "Alçakgönüllü ve yardımsever olduğunu",
+    "Alçakgönüllü olduğunu",
     "Ev işlerinden hoşlanmadığını",
     "Zenginliğe önem verdiğini",
     "Kimseyle ilgilenmediğini"
@@ -421,10 +421,10 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Kâbe onarılırken Hacerülesved’i (siyah taşı) yerine kimin koyacağı konusunda kabileler arasında anlaşmazlık çıkmıştı. Hz. Muhammed taşı bir örtünün üzerine koydu ve her kabileden bir kişinin örtüyü tutmasını sağlayarak taşı yerine yerleştirdi. Bu olay onun hangi özelliğini gösterir?",
    "options": [
-    "Sorunları barışçı ve adil bir şekilde çözdüğünü",
+    "Sorunları adil bir şekilde çözdüğünü",
     "Kendi kabilesini kayırdığını",
     "Tartışmalardan kaçtığını",
-    "Kararlarını zorla kabul ettirdiğini"
+    "Kararlarını herkese zorla kabul ettirdiğini"
    ],
    "explanation": "Hz. Muhammed, bütün kabilelerin onurunu gözeten bir çözüm bularak kavgayı önledi. Bu olay onun barışçı ve adil kişiliğini gösterir."
   },
@@ -432,7 +432,7 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed’in “Komşusu açken tok yatan bizden değildir.” sözü aşağıdakilerden hangisini vurgular?",
    "options": [
-    "Komşu hakkına ve yardımlaşmaya önem verilmesini",
+    "Komşu hakkına önem verilmesini",
     "Yemek yemenin önemini",
     "Komşularla ilişkinin gereksiz olduğunu",
     "Çok yemek yemenin zararlarını"
@@ -454,7 +454,7 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed, Veda Hutbesi’nde “Arap’ın Arap olmayana, Arap olmayanın da Arap’a üstünlüğü yoktur. Üstünlük ancak takvadadır.” buyurmuştur. Bu söz aşağıdakilerden hangisini vurgular?",
    "options": [
-    "İnsanların eşit olduğunu; üstünlüğün Allah’a saygı ve güzel davranışta olduğunu",
+    "Üstünlüğün soyda değil takvada olduğunu",
     "Arapların diğer milletlerden üstün olduğunu",
     "İnsanların soylarına göre değerlendirilmesi gerektiğini",
     "Takvanın yalnızca bir millete ait olduğunu"
@@ -487,7 +487,7 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Bir öğrenci, Kur’an’ın ayetlerinin yaklaşık 23 yıl boyunca, olaylar ve ihtiyaçlar ortaya çıktıkça parça parça indirildiğini öğreniyor. Kur’an’ın bu şekilde indirilmesinin hikmeti aşağıdakilerden hangisidir?",
    "options": [
-    "İnsanların ayetleri daha kolay anlayıp hayatlarına uygulayabilmesi",
+    "Ayetlerin kolay anlaşılıp uygulanması",
     "Kur’an’ın yalnızca bir şehirde okunmasının sağlanması",
     "Ayetlerin yazıya geçirilmesine gerek kalmaması",
     "Kur’an’ın yalnızca belli bir topluluğa seslenmesi"
@@ -520,10 +520,10 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Hz. Osman döneminde Kur’an-ı Kerim çoğaltılarak (istinsah edilerek) İslam dünyasının önemli merkezlerine gönderilmiştir. Bunun amacı aşağıdakilerden hangisidir?",
    "options": [
-    "Okunuşta ortaya çıkabilecek farklılıkları önleyerek Kur’an’ı korumak",
+    "Okunuşta farklılıkları önlemek",
     "Kur’an’a yeni ayetler eklemek",
     "Kur’an’ı başka dillere çevirmek",
-    "Kur’an’ın yalnızca Medine’de okunmasını sağlamak"
+    "Kur’an’ın yalnızca Medine’de okunması"
    ],
    "explanation": "İslam geniş bir alana yayılınca farklı okuyuşlar ortaya çıkmaya başladı. Çoğaltılan nüshalar merkezlere gönderilerek herkesin aynı metni okuması ve Kur’an’ın korunması sağlandı."
   },
@@ -542,9 +542,9 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’de geçmiş peygamberlerin ve toplumların başından geçen olayların anlatıldığı bölümlere ne ad verilir ve bunların amacı nedir?",
    "options": [
-    "Kıssa; insanların bu olaylardan ders çıkarması",
+    "Kıssa; ders çıkarılması",
     "Hadis; tarih bilgisini artırmak",
-    "Tefsir; ayetleri ezberletmek",
+    "Tefsir; ayetleri kolay ezberletmek",
     "Sure; yalnızca namazda okunmak"
    ],
    "explanation": "Kıssalar, geçmiş peygamberlerin ve toplumların hayatlarını anlatır. Amaç tarih anlatmak değil, insanların bu olaylardan ders ve ibret almasıdır. Hadis, Hz. Muhammed’in sözleridir."
@@ -553,7 +553,7 @@
    "theme": "Kader İnancı",
    "prompt": "“Kaza” kavramı için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Allah’ın önceden belirlediği şeylerin zamanı gelince gerçekleşmesidir.",
+    "Allah’ın takdirinin gerçekleşmesidir.",
     "İnsanın başına gelen her kötü olaydır.",
     "Bir işin sonucunu Allah’a bırakmaktır.",
     "Canlıların ömrünün sona ermesidir."
@@ -586,7 +586,7 @@
    "theme": "Kader İnancı",
    "prompt": "Güneşin her gün doğudan doğması, suyun 100 °C’de kaynaması gibi evrende değişmeden işleyen kurallara ne ad verilir?",
    "options": [
-    "Sünnetullah (ilahi yasalar)",
+    "Sünnetullah",
     "Tevekkül",
     "Kaza",
     "Ecel"
@@ -608,7 +608,7 @@
    "theme": "Kader İnancı",
    "prompt": "Sınava hiç çalışmayan bir öğrencinin “Kaderimde varsa geçerim.” demesi kader anlayışı açısından nasıl değerlendirilir?",
    "options": [
-    "Yanlıştır; çünkü insan önce sorumluluğunu yerine getirip çalışmalıdır.",
+    "Yanlıştır; çünkü önce çalışması gerekir.",
     "Doğrudur; çünkü sonuç her durumda aynıdır.",
     "Doğrudur; çünkü çalışmak kadere aykırıdır.",
     "Yanlıştır; çünkü kader diye bir şey yoktur."
@@ -630,7 +630,7 @@
    "theme": "Kader İnancı",
    "prompt": "Kapalı bir alanda yangın çıkarsa oksijen azalır ve ateş söner. Bu örnek hangi tür ilahi yasaya örnektir?",
    "options": [
-    "Fiziksel ve kimyasal yasalar",
+    "Fiziksel yasalar",
     "Toplumsal yasalar",
     "Ahlaki yasalar",
     "Biyolojik yasalar"
@@ -641,10 +641,10 @@
    "theme": "Kader İnancı",
    "prompt": "Hz. Muhammed’in devesini başıboş bırakıp “Allah’a tevekkül ettim.” diyen kişiye “Önce deveni bağla, sonra tevekkül et.” demesi neyi öğretir?",
    "options": [
-    "Tevekkülün, gerekli önlemi aldıktan sonra yapılması gerektiğini",
+    "Önlem aldıktan sonra tevekkül edileceğini",
     "Develerin bağlanmaması gerektiğini",
     "Tevekkülün gereksiz olduğunu",
-    "Önlem almanın kadere aykırı olduğunu"
+    "Önlem almanın kader inancına aykırı olduğunu"
    ],
    "explanation": "Hadis, önce gerekli tedbirin alınması, sonra sonucun Allah’a bırakılması gerektiğini öğretir. Tedbir almak tevekküle aykırı değildir."
   },
@@ -652,10 +652,10 @@
    "theme": "Kader İnancı",
    "prompt": "Aşağıdakilerden hangisi toplumsal yasalara (sünnetullah) bir örnektir?",
    "options": [
-    "Adaletin ve iş birliğinin hâkim olduğu toplumların güçlenmesi",
+    "Adil toplumların güçlenmesi",
     "Suyun yüksekten alçağa akması",
     "Bitkilerin fotosentez yapması",
-    "Dünya’nın Güneş’in etrafında dönmesi"
+    "Dünya’nın Güneş’in çevresinde dönmesi"
    ],
    "explanation": "Adalet, dayanışma ve iş birliği toplumları güçlendirir; haksızlık ve bencillik ise zayıflatır. Diğer örnekler fiziksel ve biyolojik yasalardır."
   },
@@ -674,7 +674,7 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Zekât ile fitrenin ortak özelliği aşağıdakilerden hangisidir?",
    "options": [
-    "İkisi de ihtiyaç sahiplerine yapılan maddi yardımdır.",
+    "İkisi de yoksullara yardımdır.",
     "İkisi de yalnızca Ramazan ayında verilir.",
     "İkisi de yalnızca sözle yapılır.",
     "İkisi de yalnızca zenginlere verilir."
@@ -685,8 +685,8 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Hz. Peygamber’e göre aşağıdakilerden hangisi de bir sadakadır?",
    "options": [
-    "Gülümsemek ve yoldaki taşı kaldırmak",
-    "Kimseyle konuşmamak",
+    "Yoldaki taşı kaldırmak",
+    "Kimseyle konuşmadan durmak",
     "Yalnızca para vermek",
     "Başkalarını kırmak"
    ],
@@ -696,9 +696,9 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Zekâtın toplumsal faydalarından biri aşağıdakilerden hangisidir?",
    "options": [
-    "Zengin ile yoksul arasındaki farkı azaltıp toplumda dayanışmayı artırır.",
+    "Toplumda dayanışmayı artırır.",
     "Toplumda kıskançlığı artırır.",
-    "Zenginlerin malını tamamen ortadan kaldırır.",
+    "Zenginlerin malını tamamen tüketir.",
     "Yalnızca vereni ilgilendirir."
    ],
    "explanation": "Zekât, yoksulların ihtiyaçlarını karşılar; zenginle yoksul arasında sevgi ve saygıyı güçlendirir. Böylece toplumda dayanışma artar."
@@ -707,10 +707,10 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "Kur’an-ı Kerim’e göre aşağıdakilerden hangisi zekât verilebilecek kişilerden biri değildir?",
    "options": [
-    "Zekâtı verenin annesi ve babası",
+    "Zekât verenin babası",
     "Yoksullar",
     "Borçlular",
-    "Yolda kalmış yolcular"
+    "Yolda kalmış bir yolcu"
    ],
    "explanation": "Kişi, bakmakla yükümlü olduğu anne, baba, çocuk ve eşine zekât veremez; onlara zaten bakması gerekir. Yoksullar, borçlular ve yolda kalanlar zekât verilebilecekler arasındadır."
   },
@@ -718,7 +718,7 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "“Veren el, alan elden üstündür.” hadisi aşağıdakilerden hangisini teşvik eder?",
    "options": [
-    "Yardımlaşmayı ve çalışıp başkalarına destek olmayı",
+    "Çalışıp başkalarına destek olmayı",
     "Başkalarından sürekli yardım istemeyi",
     "Malı biriktirip kimseye vermemeyi",
     "Yardım edenleri küçümsemeyi"
@@ -740,10 +740,10 @@
    "theme": "Zekât ve Sadaka",
    "prompt": "“Mallarını Allah yolunda harcayanların durumu, yedi başak bitiren ve her başakta yüz tane bulunan bir tohum gibidir…” ayetinin anlamı neyi anlatır?",
    "options": [
-    "İyilik için harcananın bereketle karşılık bulacağını",
+    "İyiliğin karşılığının bol olacağını",
     "Tarımın en önemli iş olduğunu",
     "Malın biriktirilmesi gerektiğini",
-    "Tohumların korunması gerektiğini"
+    "Tohumların iyi korunması gerektiğini"
    ],
    "explanation": "Ayet (Bakara suresi, 261. ayet), Allah yolunda yapılan harcamanın kat kat karşılık bulacağını bir benzetmeyle anlatır."
   },
@@ -762,7 +762,7 @@
    "theme": "Din ve Hayat",
    "prompt": "İslam dininin temel amaçlarından biri aşağıdakilerden hangisidir?",
    "options": [
-    "Canı, aklı, nesli, malı ve dini korumak",
+    "Canı, aklı ve malı korumak",
     "İnsanları birbirinden ayırmak",
     "Bilimden uzak durmak",
     "Doğayı tüketmek"
@@ -773,10 +773,10 @@
    "theme": "Din ve Hayat",
    "prompt": "İslam dinine göre aklın korunması için aşağıdakilerden hangisi yasaklanmıştır?",
    "options": [
-    "Alkol ve uyuşturucu kullanmak",
-    "Kitap okumak",
+    "Alkol kullanmak",
+    "Bol bol kitap okumak",
     "Spor yapmak",
-    "Bilim öğrenmek"
+    "Bilimle uğraşmak"
    ],
    "explanation": "Alkol ve uyuşturucu aklı ve sağlığı bozduğu için yasaklanmıştır. Okumak ve öğrenmek ise teşvik edilmiştir."
   },
@@ -784,9 +784,9 @@
    "theme": "Din ve Hayat",
    "prompt": "Din ile aile arasındaki ilişki için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Din, aile bireyleri arasında sevgi, saygı ve sorumluluk bilincini güçlendirir.",
+    "Din, ailede sevgi ve saygıyı güçlendirir.",
     "Din aileyi hiç ilgilendirmez.",
-    "Din aile içinde yalnızca büyüklere hak tanır.",
+    "Din, ailede yalnızca büyüklere hak tanır.",
     "Din aile bağlarını zayıflatır."
    ],
    "explanation": "İslam aileye büyük önem verir; anne babaya iyilik, çocuklara şefkat ve aile içinde yardımlaşma öğütlenir."
@@ -806,7 +806,7 @@
    "theme": "Din ve Hayat",
    "prompt": "Dinin bilime bakışını en iyi anlatan ifade hangisidir?",
    "options": [
-    "Din, insanı düşünmeye, araştırmaya ve öğrenmeye teşvik eder.",
+    "Din, insanı öğrenmeye teşvik eder.",
     "Din, bilimi yasaklar.",
     "Din ile bilim arasında hiçbir ilişki yoktur.",
     "Din yalnızca ibadetle ilgilenir, öğrenmeyi önemsemez."
@@ -817,9 +817,9 @@
    "theme": "Din ve Hayat",
    "prompt": "Din ile kültür arasındaki ilişkiye örnek olan durum hangisidir?",
    "options": [
-    "Bayramlarda büyüklerin ziyaret edilip ellerinin öpülmesi",
+    "Bayramda büyükleri ziyaret etmek",
     "Suyun 100 °C’de kaynaması",
-    "Dünya’nın dönmesi",
+    "Dünya’nın kendi çevresinde dönmesi",
     "Mevsimlerin oluşması"
    ],
    "explanation": "Bayram ziyaretleri dinî bir günün toplumda kültürel bir geleneğe dönüşmesine örnektir. Diğer seçenekler doğa yasalarıyla ilgilidir."
@@ -828,7 +828,7 @@
    "theme": "Din ve Hayat",
    "prompt": "İslam’ın “nesli koruma” amacına uygun davranış hangisidir?",
    "options": [
-    "Aile kurumunu korumak ve çocuklara iyi bir eğitim vermek",
+    "Çocuklara iyi bir eğitim vermek",
     "Akrabalarla ilişkiyi kesmek",
     "Başkalarının malına zarar vermek",
     "Sağlığa zarar veren maddeler kullanmak"
@@ -861,10 +861,10 @@
    "theme": "Din ve Hayat",
    "prompt": "Aşağıdakilerden hangisi dinin bireye kazandırdığı değerlerden biri değildir?",
    "options": [
-    "Başkalarının haklarını görmezden gelmek",
+    "Başkalarının hakkını yemek",
     "Hayata anlam katmak",
     "Ahlaklı davranmayı öğretmek",
-    "Zor zamanlarda umut vermek"
+    "Zor zamanlarda insana umut vermek"
    ],
    "explanation": "Din, insana anlam, umut ve ahlak kazandırır. Başkalarının haklarını gözetmeyi öğütler; görmezden gelmeyi değil."
   },
@@ -894,10 +894,10 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed’in bir işe başlamadan önce arkadaşlarının görüşünü alması hangi değeri gösterir?",
    "options": [
-    "İstişare (danışma)",
+    "İstişare",
     "Kibir",
     "İsraf",
-    "Tembellik"
+    "Üşengeçlik"
    ],
    "explanation": "Hz. Muhammed önemli kararlardan önce arkadaşlarına danışırdı; buna istişare denir."
   },
@@ -905,7 +905,7 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed’in Hacerülesved’in yerine konması sırasında kabileler arasında çıkan anlaşmazlığı çözmesi onun hangi özelliğini gösterir?",
    "options": [
-    "Adaletli ve uzlaştırıcı olmasını",
+    "Uzlaştırıcı olmasını",
     "Sert ve öfkeli olmasını",
     "İnsanlardan uzak durmasını",
     "Kendi kabilesini kayırmasını"
@@ -938,9 +938,9 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed’in Medine’de Müslümanlar ve diğer topluluklar arasında yaptığı Medine Sözleşmesi neyi amaçlamıştır?",
    "options": [
-    "Farklı inançtaki insanların barış içinde birlikte yaşamasını",
-    "Mekke’ye savaş açmayı",
-    "Medine’den göç etmeyi",
+    "Farklı inançların barış içinde yaşamasını",
+    "Mekke’ye karşı büyük bir savaş hazırlamayı",
+    "Müslümanların Medine’den göç etmesini",
     "Ticareti yasaklamayı"
    ],
    "explanation": "Medine Sözleşmesi, farklı inançlardaki toplulukların hak ve sorumluluklarını belirleyerek şehirde barış içinde bir arada yaşamayı sağlamıştır."
@@ -949,9 +949,9 @@
    "theme": "Hz. Muhammed’in Örnekliği",
    "prompt": "Hz. Muhammed’in Mekke’nin fethinden sonra kendisine yıllarca eziyet edenleri affetmesi aşağıdakilerden hangisini gösterir?",
    "options": [
-    "Bağışlayıcı ve merhametli olduğunu",
+    "Bağışlayıcı olduğunu",
     "Güçsüz olduğunu",
-    "Mekkelilerden korktuğunu",
+    "Mekkelilerden çok korktuğunu",
     "Fethi önemsemediğini"
    ],
    "explanation": "Güçlü olduğu bir anda intikam almak yerine affetmesi, Hz. Muhammed’in bağışlayıcılığını ve merhametini gösterir."
@@ -1004,10 +1004,10 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim kaç sure ve yaklaşık kaç ayetten oluşur?",
    "options": [
-    "114 sure, 6000’den fazla ayet",
-    "30 sure, 600 ayet",
-    "114 sure, 30 ayet",
-    "40 sure, 1000 ayet"
+    "114 sure, 6000’den çok ayet",
+    "30 sure, 1000’den az ayet",
+    "114 sure, yalnızca 30 ayet",
+    "40 sure, 10.000’den çok ayet"
    ],
    "explanation": "Kur’an-ı Kerim 114 sure ve 6000’den fazla (yaklaşık 6236) ayetten oluşur; 30 cüze ayrılır."
   },
@@ -1015,7 +1015,7 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’in Hz. Ebubekir döneminde kitap hâline getirilmesinin temel nedeni nedir?",
    "options": [
-    "Kur’an’ı ezbere bilen birçok sahabenin Yemame Savaşı’nda şehit olması",
+    "Birçok hafızın savaşta şehit olması",
     "Kur’an’ın yeni ayetlerinin inmesi",
     "Kur’an’ın başka dillere çevrilmek istenmesi",
     "Mekke’nin fethedilmesi"
@@ -1026,7 +1026,7 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’in Hz. Osman döneminde çoğaltılarak farklı şehirlere gönderilmesinin amacı nedir?",
    "options": [
-    "Okuyuş farklılıklarını önlemek ve birliği sağlamak",
+    "Okuyuş farklılıklarını önlemek",
     "Kur’an’ı değiştirmek",
     "Yeni sureler eklemek",
     "Kur’an’ı yalnızca bir şehirde tutmak"
@@ -1037,10 +1037,10 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’in ana konuları arasında aşağıdakilerden hangisi yer almaz?",
    "options": [
-    "Modern teknolojik cihazların kullanım kılavuzu",
+    "Teknolojik cihazların kullanımı",
     "İnanç esasları",
     "İbadetler",
-    "Ahlak ve geçmiş toplumların kıssaları"
+    "Geçmiş toplumların ibretli kıssaları"
    ],
    "explanation": "Kur’an’ın ana konuları inanç, ibadet, ahlak, kıssalar ve öğütlerdir. Teknolojik cihazların kullanımı gibi konular Kur’an’ın konuları arasında yoktur."
   },
@@ -1059,8 +1059,8 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’in yaklaşık 23 yılda parça parça indirilmesinin nedenlerinden biri aşağıdakilerden hangisidir?",
    "options": [
-    "İnsanların yeni hükümleri yavaş yavaş öğrenip uygulamasını kolaylaştırmak",
-    "Hz. Muhammed’in okuma bilmemesi",
+    "Hükümlerin yavaş yavaş öğrenilmesi",
+    "Hz. Muhammed’in okuma yazma bilmemesi",
     "Kâğıdın bulunmaması",
     "Ayetlerin unutulmasını sağlamak"
    ],
@@ -1070,7 +1070,7 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’in evrensel bir kitap olması ne anlama gelir?",
    "options": [
-    "Mesajının her çağa ve her topluma seslenmesi",
+    "Her çağa ve topluma seslenmesi",
     "Yalnızca Araplara gönderilmesi",
     "Yalnızca bir dönemde geçerli olması",
     "Yalnızca bilim insanlarına seslenmesi"
@@ -1081,12 +1081,584 @@
    "theme": "Kur’an-ı Kerim ve Özellikleri",
    "prompt": "Kur’an-ı Kerim’de “Akıl etmez misiniz?”, “Düşünmez misiniz?” gibi ifadelerin sıkça geçmesi neyi gösterir?",
    "options": [
-    "Kur’an’ın insanları akıllarını kullanmaya ve düşünmeye çağırdığını",
+    "Kur’an’ın düşünmeye çağırdığını",
     "Kur’an’ın aklı önemsiz gördüğünü",
     "Bu ifadelerin yalnızca tek bir surede geçtiğini",
     "Kur’an’ın sorgulamayı yasakladığını"
    ],
    "explanation": "Kur’an pek çok ayette insanları düşünmeye, evreni incelemeye ve akıl yürütmeye davet eder."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Bir müteahhit eksik demirle bina yapıyor ve “Kaderde varsa yıkılır.” diyor. Bu sözün yanlış olmasının nedeni nedir?",
+   "options": [
+    "İnsan kendi seçiminden sorumludur.",
+    "Kader yalnızca hastalıklarla ilgilidir.",
+    "Binaların sağlamlığı şansa bağlıdır.",
+    "Kader yalnızca geçmişte olanları kapsar."
+   ],
+   "explanation": "Eksik demir kullanmak kişinin kendi kararıdır. Kader inancı, önlem almamanın bahanesi olamaz."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Elif boyunu ve doğduğu şehri seçemedi. Arkadaşına yardım etmeyi ve derse çalışmayı ise kendisi seçti. Elif, bunlardan hangisinden sorumlu tutulur?",
+   "options": [
+    "Arkadaşına yardım edip etmemesinden",
+    "Boyunun uzun ya da kısa olmasından",
+    "Doğduğu şehrin büyüklüğünden",
+    "Göz renginin annesine benzemesinden"
+   ],
+   "explanation": "İnsan ancak iradesiyle yaptıklarından sorumludur. Boy, göz rengi ve doğum yeri seçilemez."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Bir öğretmen tahtaya üç örnek yazıyor: “Yer çekimi, canlıların doğup büyümesi, zulmün toplumları çökertmesi.” Bunlar sırasıyla hangi yasalara örnektir?",
+   "options": [
+    "Fiziksel – biyolojik – toplumsal",
+    "Biyolojik – fiziksel – toplumsal",
+    "Toplumsal – biyolojik – fiziksel",
+    "Fiziksel – toplumsal – biyolojik"
+   ],
+   "explanation": "Yer çekimi maddeyle, büyüme canlılarla, zulmün sonuçları ise toplumla ilgili ilahi yasalardandır."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Bir çiftçi tohum ekmeden tarlasının başında bereket için dua ediyor. Komşusu ona “Önce tohumunu ek.” diyor. Komşunun hatırlattığı ilke hangisidir?",
+   "options": [
+    "Dua, çalışmayla birlikte olmalıdır.",
+    "Dua yalnızca hasattan sonra edilir.",
+    "Tarım işlerinde dua etmeye gerek yoktur.",
+    "Bereket yalnızca komşuların yardımıyla olur."
+   ],
+   "explanation": "Rızık için önce emek harcanır, sonra sonuç Allah’tan beklenir. Emek olmadan beklemek tevekkül değildir."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Salgın döneminde biri maske takmıyor ve “Ecelim gelmediyse bir şey olmaz.” diyor. Bu kişinin hatası nedir?",
+   "options": [
+    "Ecel inancını önlem almamaya bahane etmesi",
+    "Hastalıkların bulaşıcı olduğunu kabul etmesi",
+    "Ölümün her canlı için olduğunu düşünmesi",
+    "Doktorların sözüne gereğinden fazla uyması"
+   ],
+   "explanation": "Ecelin olduğuna inanmak, sağlığı koruma görevini kaldırmaz. İnsan önlem almakla yükümlüdür."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Hz. Musa, Firavun’un zulmünden halkını kurtarmak için yola çıktı ve önlerine deniz çıkınca da Allah’a güvenini kaybetmedi. Bu davranışı en iyi hangi kavram anlatır?",
+   "options": [
+    "Tevekkül",
+    "Zekât",
+    "İsraf",
+    "Kıssa"
+   ],
+   "explanation": "Hz. Musa elinden geleni yapmış, sonucu Allah’a bırakmıştır. Buna tevekkül denir."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "“O; diridir, her şeyin varlığı O’na bağlıdır. Onu ne uyku tutar ne uyuklama.” Bakara suresinin 255. ayetinde geçen bu ifadeler hangi adla bilinir?",
+   "options": [
+    "Ayet el-Kürsi",
+    "Fatiha suresi",
+    "İhlas suresi",
+    "Kunut duaları"
+   ],
+   "explanation": "Ayet el-Kürsi, Bakara suresinin 255. ayetidir. Allah’ın bilgisini ve gücünü anlatır."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Bir öğrenci, “Allah ne yapacağımı biliyorsa beni o davranışa zorluyor demektir.” diyor. Öğretmen takvimdeki Güneş tutulması tarihini gösteriyor. Öğretmen ne anlatmak istiyor?",
+   "options": [
+    "Bir şeyi önceden bilmek onu yaptırmak değildir.",
+    "Gök olayları insanların kaderini belirler.",
+    "Tutulmanın tarihi yalnızca tahminle bulunur.",
+    "İnsanlar geleceği takvimden öğrenebilir."
+   ],
+   "explanation": "Takvim tutulmayı yazdığı için tutulma olmaz. Allah’ın bilmesi de insanın seçimini zorlamaz."
+  },
+  {
+   "theme": "Kader İnancı",
+   "prompt": "Bir işçi, “Rızkı Allah verir.” diyerek iş aramayı bırakıyor. İslam’ın rızık anlayışına göre bu kişi ne yapmalıdır?",
+   "options": [
+    "Helal yoldan çalışıp çaba göstermelidir.",
+    "Yalnızca başkalarının yardımını beklemelidir.",
+    "Eline geçen parayı hiç harcamadan saklamalıdır.",
+    "Rızkının artması için sürekli iş değiştirmelidir."
+   ],
+   "explanation": "Rızkı veren Allah’tır, fakat insan onu helal yoldan çalışarak aramakla görevlidir."
+  },
+  {
+   "theme": "Kader İnancı",
+   "type": "tf",
+   "prompt": "Uyuyan ya da aklı yerinde olmayan bir kişi, o sırada yaptıklarından dinen sorumlu tutulmaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sorumluluk için akıl ve irade gerekir. Bu durumda kişinin iradesi yoktur."
+  },
+  {
+   "theme": "Kader İnancı",
+   "type": "tf",
+   "prompt": "Kadere inanmak, insanın hiçbir seçim hakkı olmadığını kabul etmek demektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İnsana akıl ve irade verilmiştir. Seçim yapabildiği için yaptıklarından sorumludur."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Borcu olmayan Ayşe Hanım’ın bir yıldır duran ve nisabı aşan 800.000 lirası var. Parasının zekâtı kaç liradır?",
+   "options": [
+    "20.000",
+    "8.000",
+    "40.000",
+    "80.000"
+   ],
+   "explanation": "Paranın zekâtı kırkta birdir. 800.000 ÷ 40 = 20.000 lira eder."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Hasan Bey’in 120 koyunu var. Koyunda zekât, 40 koyundan 120 koyuna kadar 1 koyundur. Hasan Bey kaç koyun zekât verir?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "explanation": "Verilen bilgiye göre 40 ile 120 arasındaki bütün sayılarda zekât 1 koyundur; 120 de bu aralıktadır."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Yağmurla sulanan ürünün zekâtı onda birdir. Yağmurla sulanan tarlasından 5 ton buğday alan bir çiftçi kaç kilogram buğday zekât verir?",
+   "options": [
+    "500",
+    "50",
+    "250",
+    "1.000"
+   ],
+   "explanation": "5 ton 5.000 kilogramdır. Onda biri 500 kilogram eder."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Bir çiftçi tarlasını motorla, masraf yaparak suluyor. Bu ürünün zekâtı yirmide bir, yağmurla sulananınki onda birdir. Oranın farklı olması neyi gösterir?",
+   "options": [
+    "Zekâtta emek ve masrafın gözetildiğini",
+    "Sulanan ürünlerin daha değersiz olduğunu",
+    "Zekâtın yalnızca kurak yerlerde verildiğini",
+    "Yağmurla yetişen ürünün satılamadığını"
+   ],
+   "explanation": "Masraf yapan çiftçiden daha az istenir. Böylece kişinin yükü dikkate alınmış olur."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Bir kişi öğrenciye burs verirken onu herkesin önünde sahneye çıkarıp fotoğrafını paylaşıyor. Bu yardımda gözden kaçan ilke hangisidir?",
+   "options": [
+    "Yardım alanı incitmemek",
+    "Yardımı yılda bir yapmak",
+    "Yardımı nakit olarak vermek",
+    "Yardımı akrabaya ulaştırmak"
+   ],
+   "explanation": "Kur’an, yardımın gösterişe ve başa kakmaya dönüşmemesini ister. Alan kişinin onuru korunmalıdır."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Derya’nın parası yok ama her hafta yaşlı komşusuna kitap okuyor. Derya’nın yaptığı için hangisi doğrudur?",
+   "options": [
+    "Sadakadır, çünkü iyilik parayla sınırlı değildir.",
+    "Zekâttır, çünkü her hafta düzenli olarak yapılır.",
+    "Fitredir, çünkü komşular birbirine yakın oturur.",
+    "İbadet sayılmaz, çünkü para harcanmamıştır."
+   ],
+   "explanation": "Sadaka yalnızca maddi yardım değildir. Güler yüz, zaman ayırmak ve iyi söz de sadakadır."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Maun suresinde yetimi itip kakan, yoksulu doyurmaya teşvik etmeyen ve gösteriş yapan kişiler kınanır. Bu surenin ana konusu hangisidir?",
+   "options": [
+    "Yardımlaşma ve samimiyet",
+    "Hac ibadetinin yapılışı",
+    "Ticarette ölçü ve tartı",
+    "Yolculukta namaz kılmak"
+   ],
+   "explanation": "Sure, ibadetle yardımlaşmanın birbirinden ayrılamayacağını anlatır. Gösterişi de kınar."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "Hz. Şuayb, Medyen halkını “Ölçüyü ve tartıyı tam yapın.” diye uyardı. Bugün bu öğüde uymayan davranış hangisidir?",
+   "options": [
+    "Tartıyı bozuk ayarlayıp satış yapmak",
+    "Etiketteki fiyatı görünür yere asmak",
+    "Bozuk çıkan ürünü geri almak",
+    "Aldığı ürünün fişini müşteriye vermek"
+   ],
+   "explanation": "Tartıda hile yapmak, müşterinin hakkını yemektir. Hz. Şuayb halkını bu konuda uyarmıştır."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "prompt": "I. Okul yaptırmak II. Bir dilenciye ekmek vermek III. Ağaç dikmek IV. Kütüphaneye kitap bağışlamak. Bunlardan hangisi sadaka-i cariye sayılmaz?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "Sadaka-i cariyenin yararı uzun süre devam eder. Ekmek vermek güzel bir sadakadır ama yararı o anla sınırlıdır."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "type": "tf",
+   "prompt": "Bir yılı dolmamış ya da nisaba ulaşmamış birikim için zekât vermek farz değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Paranın zekâtı için malın nisaba ulaşması ve üzerinden bir yıl geçmesi gerekir."
+  },
+  {
+   "theme": "Zekât ve Sadaka",
+   "type": "tf",
+   "prompt": "Zekât, zengin Müslümanların isterse vereceği, farz olmayan bir yardımdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Zekât, şartlarını taşıyan Müslümanlara farzdır. İsteğe bağlı olan yardım sadakadır."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Hz. Yusuf’u kardeşleri kuyuya atmıştı. Yıllar sonra Mısır’da güçlü bir yönetici olunca onları cezalandırmadı ve “Bugün size kınama yok.” dedi. Bu davranış hangi değere örnektir?",
+   "options": [
+    "Affetmeye",
+    "Tutumluluğa",
+    "Misafirperverliğe",
+    "Çalışkanlığa"
+   ],
+   "explanation": "Gücü yettiği hâlde öç almamış, kardeşlerini bağışlamıştır."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Hz. Yusuf, bolluk yıllarında buğdayı depolatarak Mısır’ı kıtlıktan korudu. Bu olaydan çıkarılacak ders hangisidir?",
+   "options": [
+    "Bollukta geleceği düşünüp planlı davranmak",
+    "Kıtlık bitene kadar halktan durumu saklamak",
+    "Ürünü pahalanınca satmak için bekletmek",
+    "Tarım yerine yalnızca ticaretle uğraşmak"
+   ],
+   "explanation": "Depolanan buğday kıtlıkta halka dağıtıldı. Amaç kazanç değil, insanları korumaktı."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Asr suresi, insanın ziyanda olduğunu; iman eden, iyi işler yapan, hakkı ve sabrı tavsiye edenlerin bunun dışında olduğunu söyler. Hangisi bu sureye uygun bir davranıştır?",
+   "options": [
+    "Yanlış yapan arkadaşını nazikçe uyarmak",
+    "Arkadaşının hatasını herkese anlatmak",
+    "Zorlanınca başladığı işi bırakmak",
+    "Kavga edenleri uzaktan izlemek"
+   ],
+   "explanation": "Sure, hakkı ve sabrı birbirine tavsiye etmeyi ister. Nazik bir uyarı buna uygundur."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Bir kişi trafikte hız sınırını aşıyor. Bu davranış, dinin korunmasını istediği temel değerlerden en çok hangisini tehlikeye atar?",
+   "options": [
+    "Can",
+    "Akıl",
+    "Nesil",
+    "Din"
+   ],
+   "explanation": "Aşırı hız hem sürücünün hem başkalarının yaşamını tehlikeye atar."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Bir öğrenci internetten indirdiği korsan kitabı sınıfta satıyor. Bu davranış en çok hangi temel değere zarar verir?",
+   "options": [
+    "Malın korunmasına",
+    "Neslin korunmasına",
+    "Dinin korunmasına",
+    "Canın korunmasına"
+   ],
+   "explanation": "Kitapta yazarın ve yayınevinin emeği vardır. İzinsiz satmak onların hakkını almaktır."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Kimseyi bir dine girmeye ya da ibadete zorlamamak, İslam’ın korumak istediği değerlerden hangisiyle doğrudan ilgilidir?",
+   "options": [
+    "Dinin korunması",
+    "Malın korunması",
+    "Neslin korunması",
+    "Canın korunması"
+   ],
+   "explanation": "Dinin korunması, inanç ve ibadet özgürlüğünü de içine alır. “Dinde zorlama yoktur.” ayeti bunu anlatır."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Atasözlerimizden “Komşu komşunun külüne muhtaçtır.” ve türkülerimizdeki dualar aynı şeyi gösterir. Bu nedir?",
+   "options": [
+    "Dinî değerlerin kültüre yansıdığını",
+    "Dinin yalnızca ibadetten oluştuğunu",
+    "Kültürün zamanla hiç değişmediğini",
+    "Atasözlerinin ayetlerden alındığını"
+   ],
+   "explanation": "Komşuluk ve dua gibi dinî değerler, dilimize ve sanatımıza yerleşmiştir."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "prompt": "Hastalara kan bulunması için grup kuran, su kuyusu açtıran ve sokak hayvanlarına mama bırakan gençlerin ortak yönü nedir?",
+   "options": [
+    "Toplumsal sorumluluk duymaları",
+    "Ticaretle uğraşmak istemeleri",
+    "Yalnızca akrabalarını gözetmeleri",
+    "Boş zamanlarını oyunla geçirmeleri"
+   ],
+   "explanation": "Üç davranış da başkalarının sıkıntısını kendi sorumluluğu gibi görmektir."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "type": "tf",
+   "prompt": "Aklı korumak yalnızca zararlı maddelerden uzak durmak değil, okuyup öğrenerek onu geliştirmek demektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İslam aklı hem zarardan korumayı hem de bilgiyle geliştirmeyi ister."
+  },
+  {
+   "theme": "Din ve Hayat",
+   "type": "tf",
+   "prompt": "Din yalnızca kişinin iç dünyasıyla ilgilidir; ailesi, komşusu ve çevresiyle ilişkisi hakkında bir şey söylemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Din, aileye iyi davranmayı, komşu hakkını ve çevreyi korumayı da öğütler."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Hz. Muhammed, Hudeybiye’de o yıl umre yapmadan dönmeyi kabul edip Mekkelilerle antlaşma imzaladı. Bu davranışı en çok neyi gösterir?",
+   "options": [
+    "Barışa öncelik verdiğini",
+    "Yolculuktan yorulduğunu",
+    "Umreyi gereksiz gördüğünü",
+    "Ticareti bırakmak istediğini"
+   ],
+   "explanation": "İsteğini ertelemesi, savaş çıkmasını önledi. Antlaşma on yıllık bir barış öngörüyordu."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Hendek Savaşı öncesinde Hz. Muhammed, Medine’yi savunmak için Selman-ı Farisi’nin hendek kazma önerisini benimsedi. Bu olay onun hangi yönünü gösterir?",
+   "options": [
+    "Danışmaya önem verdiğini",
+    "Tek başına karar aldığını",
+    "Savaştan kazanç beklediğini",
+    "Yeni fikirlere kapalı olduğunu"
+   ],
+   "explanation": "Farklı bir ülkeden gelen arkadaşının fikrini dinleyip uygulamıştır. Buna istişare denir."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Soylu bir kadın hırsızlık yapınca bazıları ceza verilmemesi için araya girdi. Hz. Muhammed, “Kızım Fatıma bile olsa cezasını verirdim.” dedi. Bu söz neyi anlatır?",
+   "options": [
+    "Adalette ayrıcalık olmadığını",
+    "Akrabaların cezadan korunduğunu",
+    "Suçların aile içinde çözüldüğünü",
+    "Zenginlerin daha ağır ceza aldığını"
+   ],
+   "explanation": "Hz. Muhammed, soylu olsun olmasın herkese aynı kuralın uygulanmasını istemiştir."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Medine’de bir gece korkutucu bir ses duyuldu. Halk dışarı çıktığında Hz. Muhammed’in oraya çoktan gidip döndüğünü gördü. “Korkmayın.” dedi. Bu olay hangi özelliğini öne çıkarır?",
+   "options": [
+    "Cesaretini",
+    "Cömertliğini",
+    "Tutumluluğunu",
+    "Sır saklamasını"
+   ],
+   "explanation": "Herkes çekinirken o öne geçip durumu öğrenmiş ve halkı rahatlatmıştır."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Yavru kuşları yuvasından alan arkadaşlarına Hz. Muhammed, “Yavruları yerine koyun.” dedi. Bu davranış neyi gösterir?",
+   "options": [
+    "Merhametinin hayvanları da kapsadığını",
+    "Hayvan beslemeyi doğru bulmadığını",
+    "Kuşların evlerde büyütülmesini istediğini",
+    "Yolculukta hayvanlardan uzak durduğunu"
+   ],
+   "explanation": "Anne kuşun üzüntüsünü fark etmiş ve yavruların geri konmasını istemiştir."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Bir Yahudi’nin cenazesi geçerken Hz. Muhammed ayağa kalktı. Kendisine bunun bir Yahudi olduğu söylenince “O da bir insan değil mi?” dedi. Bu olay neyi öğretir?",
+   "options": [
+    "İnancı ne olsa da insana saygı duymayı",
+    "Yalnızca kendi inancından olana saygıyı",
+    "Cenaze törenlerinden uzak durmayı",
+    "Tanımadığı kişilerle hiç konuşmamayı"
+   ],
+   "explanation": "Hz. Muhammed, insana sırf insan olduğu için değer vermiştir."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Hz. Muhammed, Mekke’den ayrılırken yanındaki emanetleri sahiplerine vermesi için Hz. Ali’yi görevlendirdi. Emanetlerin bir kısmı, ona düşmanlık edenlere aitti. Bu davranış neyi gösterir?",
+   "options": [
+    "Zor durumda bile güvenilir kaldığını",
+    "Emanetleri taşımaktan çekindiğini",
+    "Mekke’ye bir daha dönmek istemediğini",
+    "Düşmanlarından yardım beklediğini"
+   ],
+   "explanation": "Hayatı tehlikedeyken bile emanete sahip çıkmıştır. Bu, güvenilirliğinin kanıtıdır."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "prompt": "Kureyş suresinde kabileye, yaz ve kış yolculuklarındaki güvenliği ile açlıktan korunması hatırlatılır. Bunun karşılığında onlardan ne istenir?",
+   "options": [
+    "Kâbe’nin Rabb’ine kulluk etmeleri",
+    "Yolculuklarını tamamen bırakmaları",
+    "Kışın yalnızca Mekke’de kalmaları",
+    "Ticaret mallarını hep saklamaları"
+   ],
+   "explanation": "Sure, verilen nimetlere karşılık şükretmeyi ve Allah’a kulluk etmeyi öğretir."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "type": "tf",
+   "prompt": "Hz. Muhammed, Uhud Savaşı öncesinde kendi görüşü farklı olduğu hâlde çoğunluğun görüşüne uymuştur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Şehirde kalıp savunma yapmayı düşünüyordu. Çoğunluk isteyince savaş için Uhud’a çıkıldı."
+  },
+  {
+   "theme": "Hz. Muhammed’in Örnekliği",
+   "type": "tf",
+   "prompt": "Hz. Muhammed ev işlerini hiç yapmaz, bütün işleri ailesine bırakırdı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ev işlerinde ailesine yardım ederdi. Bu, onun aile hayatındaki örnekliğindendir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "Kur’an “Namazı kılın.” der; namazın nasıl kılınacağını ise Müslümanlar Hz. Muhammed’in uygulamasından öğrenir. Bu durum neyi gösterir?",
+   "options": [
+    "Sünnetin Kur’an’ı açıkladığını",
+    "Sünnetin Kur’an’dan önce geldiğini",
+    "Namazın yalnızca sünnet olduğunu",
+    "Kur’an’da ibadetlerin geçmediğini"
+   ],
+   "explanation": "İslam’ın iki temel kaynağı Kur’an ve sünnettir. Sünnet, Kur’an’ın nasıl yaşanacağını gösterir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "“Rabb’in, yalnız kendisine ibadet etmenizi ve ana babaya iyi davranmanızı emretti.” (İsrâ, 23) Bu ayette Kur’an’ın hangi konuları birlikte yer alır?",
+   "options": [
+    "İbadet ve ahlak",
+    "Kıssa ve ticaret",
+    "Ahiret ve melekler",
+    "Evren ve kıyamet"
+   ],
+   "explanation": "Allah’a ibadet etmek ibadet konusuyla, ana babaya iyilik ise ahlakla ilgilidir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "Hz. Nuh, kavmini uzun yıllar sabırla uyardı. Alay edilmesine rağmen gemiyi yapmayı bırakmadı. Bu kıssadan çıkarılacak ders hangisidir?",
+   "options": [
+    "Doğru bildiği yolda sabırla devam etmek",
+    "Alay edenlere aynı şekilde karşılık vermek",
+    "Zor işleri başkalarına bırakıp beklemek",
+    "Kalabalığın görüşüne her zaman uymak"
+   ],
+   "explanation": "Hz. Nuh, engellere rağmen görevini sürdürmüştür. Kıssa sabrı ve kararlılığı öğretir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "“Ölçüp tartarken adaletli olun.” ve “Borcu yazın.” gibi ayetler, Kur’an’ın hangi konusuyla ilgilidir?",
+   "options": [
+    "Toplum hayatı ve insan ilişkileri",
+    "Geçmiş peygamberlerin hayatları",
+    "Ahiret günü ve sonrası",
+    "Meleklerin görev ve özellikleri"
+   ],
+   "explanation": "Alışveriş ve borç gibi konular, insanların birbiriyle ilişkilerini düzenler. Buna muamelat denir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "Kur’an’da ayetler hem yazıldı hem de çok sayıda kişi tarafından ezberlendi. İki yolun birlikte kullanılması neyi sağladı?",
+   "options": [
+    "Metnin değişmeden korunmasını",
+    "Ayetlerin sayısının artmasını",
+    "Surelerin kısaltılmasını",
+    "Yeni ayetler eklenmesini"
+   ],
+   "explanation": "Yazı ezberi, ezber de yazıyı doğruladı. Böylece metin bugüne aynı biçimde ulaştı."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "“Bu Kur’an; insanlar için bir açıklama, sakınanlar için bir yol gösterme ve öğüttür.” (Âl-i İmrân, 138) Ayette Kur’an’ın hangi yönü anlatılır?",
+   "options": [
+    "Yol gösterici olması",
+    "Kısa sürede yazılması",
+    "Sesli okunması gerektiği",
+    "Yalnızca bilginlere gelmesi"
+   ],
+   "explanation": "Ayet, Kur’an’ın bütün insanlara açıklama ve öğüt olduğunu söyler. Yani o bir rehberdir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "Kur’an’ın ilk ve son suresi sırasıyla hangisidir?",
+   "options": [
+    "Fatiha – Nâs",
+    "Bakara – İhlas",
+    "Alak – Fatiha",
+    "Nâs – Bakara"
+   ],
+   "explanation": "Mushaf Fatiha ile başlar, Nâs suresiyle biter. İlk inen ayetler ise Alak suresindedir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "prompt": "Bir kişi Kur’an’ı her gün güzel sesle okuyor ama yalan söylemeyi sürdürüyor. Bu kişi neyi eksik yapıyor?",
+   "options": [
+    "Okuduğunu davranışa dönüştürmeyi",
+    "Ayetleri daha hızlı okumayı",
+    "Uzun sureleri önce bitirmeyi",
+    "Yalnızca belirli günlerde okumayı"
+   ],
+   "explanation": "Kur’an okumanın amacı anlamak ve yaşamaktır. Doğruluk da onun temel öğütlerindendir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "type": "tf",
+   "prompt": "Kur’an’ın mushaftaki sure sırası, ayetlerin indiriliş sırasıyla aynı değildir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İlk inen ayetler Alak suresindedir, ama Alak mushafın 96. suresidir."
+  },
+  {
+   "theme": "Kur’an-ı Kerim ve Özellikleri",
+   "type": "tf",
+   "prompt": "Mekke’de inen ayetlerde daha çok miras ve ticaret kuralları, Medine’de inenlerde ise yalnızca inanç konuları yer alır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mekke’de inen ayetlerde daha çok inanç konuları, Medine’dekilerde toplum hayatı ve ibadet kuralları ağır basar."
   }
  ]
 }

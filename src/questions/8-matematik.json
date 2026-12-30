@@ -98,7 +98,7 @@
    "theme": "Veri Analizi",
    "prompt": "Bir kırtasiyenin bir haftada sattığı defter sayıları şöyledir: Pazartesi 20, Salı 35, Çarşamba 15, Perşembe 30, Cuma 25. Bu verilere göre aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "En çok ve en az satış yapılan günler arasındaki fark 20’dir.",
+    "En çok ve en az satışın farkı 20’dir.",
     "Haftalık toplam satış 120’dir.",
     "Salı satışı, pazartesi satışının iki katıdır.",
     "Satışlar her gün bir önceki güne göre artmıştır."
@@ -549,7 +549,7 @@
    "theme": "Veri Analizi",
    "prompt": "Bir dükkânın beş aylık satışları (bin TL) şöyledir: ocak 12, şubat 15, mart 15, nisan 10, mayıs 18. Bu verilerle çizilen çizgi grafiği için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Satışların azaldığı tek dönem mart ile nisan arasıdır.",
+    "Satışlar yalnızca nisanda azalmıştır.",
     "Şubat ile mart arasında satışlar artmıştır.",
     "Satışlar her ay bir önceki aya göre artmıştır.",
     "En düşük satış ocak ayında yapılmıştır."
@@ -835,7 +835,7 @@
    "theme": "Doğrusal Denklemler",
    "prompt": "Boş bir depoya her dakika 20 litre su dolduruluyor. Depodaki su miktarı y litre, geçen süre x dakika olarak alınıp grafik çiziliyor. Bu doğrunun eğimi neyi gösterir?",
    "options": [
-    "Depoya bir dakikada giren su miktarını",
+    "Dakikada giren su miktarını",
     "Deponun toplam hacmini",
     "Deponun dolma süresini",
     "Başlangıçtaki su miktarını"
@@ -967,8 +967,8 @@
    "theme": "Üçgenler",
    "prompt": "Bir üçgende kenarortay aşağıdakilerden hangisidir?",
    "options": [
-    "Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası",
-    "Bir köşeden karşı kenara dik olarak inen doğru parçası",
+    "Köşeyi karşı kenarın orta noktasına birleştiren doğru parçası",
+    "Bir köşeden karşı kenara dik olarak inen bir doğru parçası",
     "Bir açıyı iki eş açıya ayıran doğru parçası",
     "İki kenarın orta noktalarını birleştiren doğru parçası"
    ],
@@ -1044,7 +1044,7 @@
    "theme": "Eşlik ve Benzerlik",
    "prompt": "Eş iki üçgen için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Karşılıklı kenarlarının uzunlukları ve karşılıklı açılarının ölçüleri eşittir.",
+    "Karşılıklı kenarları ve açıları eşittir.",
     "Yalnızca açıları eşittir; kenarları farklı olabilir.",
     "Alanları farklı olabilir.",
     "Birinin çevresi diğerinin iki katıdır."
@@ -1165,7 +1165,7 @@
    "theme": "Dönüşüm Geometrisi",
    "prompt": "Bir şeklin bir doğruya göre yansıması için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Şeklin her noktası ve o noktanın görüntüsü, yansıma doğrusuna eşit uzaklıktadır.",
+    "Nokta ve görüntüsü doğruya eşit uzaklıktadır.",
     "Görüntü, şeklin kendisinden daha büyüktür.",
     "Şekil ile görüntüsünün yönü her zaman aynıdır.",
     "Yansıma doğrusu şeklin içinden geçmek zorundadır."
@@ -1187,7 +1187,7 @@
    "theme": "Dönüşüm Geometrisi",
    "prompt": "Bir şekil koordinat düzleminde ötelendiğinde aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Şeklin boyutları ve yönü değişmez, yalnızca yeri değişir.",
+    "Yalnızca şeklin yeri değişir.",
     "Şekil ayna görüntüsü gibi ters döner.",
     "Şeklin kenar uzunlukları büyür.",
     "Şeklin açılarının ölçüleri değişir."
@@ -1715,7 +1715,7 @@
    "theme": "Veri Analizi",
    "prompt": "Bir haber sitesi, bir ürünün fiyatlarını gösteren çizgi grafiğinde dikey ekseni 0’dan değil 50’den başlatmıştır.\nBu durumun okuyucu üzerindeki olası etkisi aşağıdakilerden hangisidir?",
    "options": [
-    "Değerler arasındaki farklar olduğundan büyük görünür.",
+    "Farklar olduğundan büyük görünür.",
     "Değerler arasındaki farklar hiç görünmez.",
     "Grafikteki fiyatlar değişmiş olur.",
     "Grafik daire grafiğine dönüşür."
@@ -1759,7 +1759,7 @@
    "theme": "Veri Analizi",
    "prompt": "Bir bitkinin boyu çizgi grafiğinde şöyle gösterilmiştir:\n1. hafta 4 cm, 2. hafta 7 cm, 3. hafta 9 cm, 4. hafta 10 cm\nBu grafiğe göre aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Bitkinin haftalık uzama miktarı giderek azalmıştır.",
+    "Haftalık uzama giderek azalmıştır.",
     "Bitki her hafta aynı miktarda uzamıştır.",
     "Bitkinin boyu 3. haftadan sonra kısalmıştır.",
     "Bitkinin haftalık uzaması giderek artmıştır."
@@ -2353,7 +2353,7 @@
    "theme": "Eşlik ve Benzerlik",
    "prompt": "Bir fotokopi makinesi bir resmi kenarları 2 katına çıkacak şekilde büyütüyor.\nBüyütülmüş resim ile ilk resim için aşağıdakilerden hangisi doğrudur?",
    "options": [
-    "Benzerdir; kenarlar 2 katına çıkmış, açılar aynı kalmıştır.",
+    "Benzerdir; açılar aynı kalmıştır.",
     "Eştir; kenarlar ve açılar aynıdır.",
     "Benzer değildir; açılar değişmiştir.",
     "Benzerdir; açılar da 2 katına çıkmıştır."

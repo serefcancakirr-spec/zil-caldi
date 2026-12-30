@@ -38,13 +38,18 @@ for (const f of readdirSync(DATA).filter((f) => f.endsWith('outcomes.json'))) wa
 
 // Options of the site's questions made equally long here (the right one stood out as the longest); the site itself stays unchanged.
 type Fix = { prompt: string; was: string[]; now: string[]; used?: boolean };
-const fixes: Fix[] = ['9', '10-11'].flatMap((g) =>
+const fixes: Fix[] = ['8', '9', '10-11'].flatMap((g) =>
   Object.values(JSON.parse(readFileSync(`${process.env.OWN_DIR}/../option-fixes-${g}.json`, 'utf8')) as Record<string, Fix[]>).flat());
 const balanced = (prompt: string, options: string[]): string[] => {
   const fix = fixes.find((f) => f.prompt === prompt && f.was.join('|') === options.join('|'));
   if (fix) fix.used = true;
   return fix ? fix.now : options;
 };
+
+// The game mixes the options, so an explanation must not say "the first sentence" for an option.
+const placeless = (prompt: string, text: string): string => !prompt.includes('Aşağıdaki cümle') && !prompt.startsWith('Aşağıdakilerden') ? text
+  : text.replace(/İlk cümle/g, 'Doğru cevaptaki cümle').replace(/([^“”])ilk cümle/g, '$1doğru cevaptaki cümle')
+    .replace('sonuncusu ise basit bir cümledir', 'tek yargılı olan ise basit bir cümledir').replace('sonuncusunda söz sanatı yoktur', 'karla ilgili cümlede söz sanatı yoktur');
 
 const wanted = (q: QuizQuestion): boolean => {
   if (q.grade === '8') return !(q.subject === 'English') || q.topic.startsWith('A2 · LGS · ');
@@ -66,7 +71,7 @@ for (const grade of ['8', '9', '10', '11'])
     const questions = mine.flatMap((q) => {
       const outcome = mebOutcome(q);
       const right = q.options.find((o) => o.id === q.correctOptionId)!;
-      const row = { theme: topicName(q.topic), ...(outcome ? { outcome } : {}), prompt: q.prompt, options: balanced(q.prompt, [right.text, ...q.options.filter((o) => o !== right).map((o) => o.text)]), explanation: q.explanation };
+      const row = { theme: topicName(q.topic), ...(outcome ? { outcome } : {}), prompt: q.prompt, options: balanced(q.prompt, [right.text, ...q.options.filter((o) => o !== right).map((o) => o.text)]), explanation: placeless(q.prompt, q.explanation) };
       const fits = row.prompt.length <= MAX_PROMPT && row.options.every((o) => o.length <= MAX_OPTION) && row.explanation.length <= MAX_EXPLANATION;
       return [{ row, fits }];
     }).filter(({ row, fits }, _, rows) => {

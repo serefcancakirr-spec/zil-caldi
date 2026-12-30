@@ -1,0 +1,224 @@
+# @ Bir Kahraman Doğuyor
+? Selanik’in bir limanı ve Avrupa’ya uzanan demir yolu vardı. Şehirde Türkler, Rumlar, Yahudiler ve Bulgarlar bir arada yaşıyordu. Bu bilgilere göre Selanik için hangisi söylenebilir?
+= Ticareti canlı, çok kültürlü bir şehirdi. | Dış dünyaya kapalı küçük bir kasabaydı. | Yalnızca tarımla geçinen bir yerleşimdi. | Tek bir milletin yaşadığı bir şehirdi.
+> Liman ve demir yolu ticareti geliştirmiş, farklı milletler bir arada yaşamıştır.
+? Mustafa Kemal, annesinden habersiz askerî okul sınavına girdi ve kazandıktan sonra ailesine haber verdi. Bu davranışı en çok hangi özelliğini gösterir?
+= Kararlılığını | Alçakgönüllülüğünü | Tutumluluğunu | Hoşgörüsünü
+> Ne istediğini bilen Mustafa Kemal, hedefi için kendi adımını atmıştır.
+? Mustafa Kemal, askerî okulda Fransızcasını yetersiz bulunca tatilde özel ders aldı. Bu bilgiye göre onun için hangisi söylenir?
+= Eksiğini görüp kendini geliştirirdi. | Yalnızca sevdiği derslere çalışırdı. | Okulda dil öğrenmeyi gereksiz bulurdu. | Tatillerini hep ailesiyle geçirirdi.
+> Eksiğini fark etmiş ve boş zamanını onu gidermek için kullanmıştır.
+? 1909’da İstanbul’da çıkan 31 Mart Olayı’nı bastırmak için Selanik’ten yola çıkan birliğin kurmay başkanı Mustafa Kemal’di. Bu birliğin adı nedir?
+= Hareket Ordusu | Yıldırım Orduları | Kuvayımilliye | Kafkas İslam Ordusu
+> Hareket Ordusu, meşrutiyet yönetimine karşı çıkan ayaklanmayı bastırmıştır.
+? Trablusgarp’a Osmanlı ordusu karadan ve denizden gönderilemedi. Mustafa Kemal ve bazı subaylar oraya gizlice, gönüllü olarak gitti. Bu durum neyi gösterir?
+= Subayların vatan sevgisiyle hareket ettiğini | Osmanlı donanmasının çok güçlü olduğunu | Trablusgarp halkının savaşmak istemediğini | İtalya’nın bölgeden hemen çekildiğini
+> Zorunlu olmadıkları hâlde tehlikeyi göze alıp gittiler. Yerli halkı örgütleyip savaştılar.
+? Mustafa Kemal, 1913’te Sofya’ya askerî ataşe olarak gönderildi. Orada Bulgar meclisini izledi, operaya gitti ve yöneticilerle tanıştı. Bu görev ona en çok ne kazandırdı?
+= Batı tarzı yaşamı ve siyaseti tanımayı | Büyük bir savaşta ordu yönetmeyi | Selanik’teki okul arkadaşlarını bulmayı | Yeni bir askerî okul açmayı
+> Sofya’da diplomasi, meclis ve sosyal hayatı yakından gözlemledi.
+? “Osmanlı Devleti’nde yaşayan herkes; dini ve dili ne olursa olsun eşit vatandaştır, birlikte devleti yaşatmalıdır.” diyen biri hangi fikir akımını savunur?
+= Osmanlıcılık | Türkçülük | İslamcılık | Batıcılık
+> Osmanlıcılık, bütün halkları eşit vatandaşlıkla bir arada tutmayı amaçlamıştır.
+? Balkan Savaşları’ndan sonra yüz binlerce Müslüman Türk, Rumeli’den Anadolu’ya göç etti. Bu göçün Osmanlı Devleti’ne ilk etkisi hangisidir?
+= Barınma ve yiyecek sorunlarının artması | Balkan topraklarının geri alınması | Ordunun asker ihtiyacının bitmesi | Anadolu’da nüfusun hızla azalması
+> Kısa sürede gelen çok sayıda göçmene ev, iş ve yiyecek bulmak gerekti.
+? Mustafa Kemal’in öğrenim gördüğü okullar hangi sırayla verilmiştir?
+= Şemsi Efendi – Selanik Askerî Rüştiyesi – Manastır Askerî İdadisi – Harp Okulu | Harp Okulu – Şemsi Efendi – Manastır Askerî İdadisi – Selanik Askerî Rüştiyesi | Manastır Askerî İdadisi – Harp Okulu – Şemsi Efendi – Selanik Askerî Rüştiyesi | Selanik Askerî Rüştiyesi – Manastır Askerî İdadisi – Harp Okulu – Şemsi Efendi
+> İlkokulu Selanik’te Şemsi Efendi’de okudu. Ardından ortaokul, lise ve Harp Okulu geldi.
+? Mustafa Kemal, Harp Akademisi’nde arkadaşlarıyla el yazısıyla bir gazete çıkardı ve ülke sorunlarını yazdı. Bu davranışı neyi gösterir?
+= Ülke sorunlarına duyarlı olduğunu | Askerlikten ayrılmak istediğini | Gazeteciliği meslek edindiğini | Derslerine hiç çalışmadığını
+> Daha öğrenciyken ülkenin durumunu düşünmüş ve fikirlerini başkalarıyla paylaşmıştır.
+T Mustafa Kemal, Harp Akademisi’nden kurmay yüzbaşı olarak mezun olmuştur.
+> 1905’te kurmay yüzbaşı rütbesiyle mezun oldu ve ilk görev yeri olan Şam’a gitti.
+F Osmanlı Devleti, Balkan Savaşları sonunda Selanik’i topraklarında tutmayı başarmıştır.
+> Selanik, 1912’de Yunanistan’ın eline geçti. Mustafa Kemal’in ailesi İstanbul’a göç etmek zorunda kaldı.
+
+# @ Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar
+? Mustafa Kemal, Erzurum Kongresi’nden önce askerlikten istifa etti. Resmî görevi kalmadığı hâlde kongreye başkan seçildi. Bu durum neyi gösterir?
+= Ona duyulan güvenin makama bağlı olmadığını | Kongreye yalnızca askerlerin katıldığını | İstanbul Hükûmetinin kongreyi desteklediğini | Kongrenin savaş kararını ertelediğini
+> Rütbesi ve makamı yokken seçilmesi, delegelerin doğrudan ona ve düşüncelerine güvendiğini gösterir.
+? Sivas Kongresi’nde yurdun farklı yerlerindeki yararlı cemiyetler “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” adıyla birleştirildi. Bunun amacı neydi?
+= Mücadeleyi tek elden yürütmek | Cemiyetlerin çalışmasını bitirmek | Ordunun asker sayısını azaltmak | Kongreleri İstanbul’a taşımak
+> Dağınık güçler tek çatı altında toplanınca bölgesel direniş ulusal bir harekete dönüştü.
+? Mondros’tan sonra İtilaf Devletleri orduyu terhis ettirdi, telgraf hatlarına ve demir yollarına el koydu. Bu uygulamaların ortak amacı neydi?
+= Halkın direnmesini zorlaştırmak | Anadolu’nun ulaşımını geliştirmek | Osmanlı ordusunu modernleştirmek | Şehirler arası ticareti artırmak
+> Ordusu, haberleşmesi ve ulaşımı elinden alınan bir ülkenin karşı koyması güçleşir.
+? Wilson İlkeleri, savaşı kazanan devletlerin toprak almamasını istiyordu. İtilaf Devletleri ise Anadolu’yu işgal ederken “manda” sözünü kullanmaya başladı. Bunun nedeni hangisidir?
+= İşgalleri başka bir ad altında sürdürmek | Osmanlı topraklarından tamamen çekilmek | Yenilen devletlere yardım parası vermek | Anadolu’da serbest seçimler yaptırmak
+> Toprak alma yasağını aşmak için sömürgecilik “manda” adıyla gizlenmeye çalışılmıştır.
+? 15 Mayıs 1919’da İzmir işgal edilince yurdun birçok yerinde mitingler yapıldı. Sultanahmet’te Halide Edip kalabalığa konuştu. Bu olaylar neyi gösterir?
+= İşgallerin millî bilinci uyandırdığını | Halkın işgalleri olağan karşıladığını | Mitinglerin İtilaflarca düzenlendiğini | İşgalin İstanbul’da sevinç yarattığını
+> İzmir’in işgali halkı ayağa kaldırdı. Kadın erkek binlerce kişi tepkisini gösterdi.
+? Düzenli ordu kurulana kadar işgallere karşı koyan, halkın kendi bölgesinde kurduğu silahlı birliklere ne ad verilir?
+= Kuvayımilliye | Temsil Heyeti | Hareket Ordusu | Mebusan Meclisi
+> Kuvayımilliye işgalleri yavaşlatmış, düzenli orduya zaman kazandırmıştır.
+? Mustafa Kemal, Amasya Genelgesi’ni tek başına yayımlamadı; Rauf Bey, Ali Fuat Paşa ve Refet Bey’e de imzalattı. Bununla neyi amaçlamış olabilir?
+= Hareketi kişisel olmaktan çıkarmak | Sorumluluktan tamamen kurtulmak | Genelgeyi İtilaflara onaylatmak | Kongrenin yapılmasını geciktirmek
+> Farklı komutanların imzası, kararın tek kişiye değil ortak bir harekete ait olduğunu gösterdi.
+? Çanakkale Savaşı’nda Boğaz geçilemeyince İtilaf Devletleri, müttefikleri Rusya’ya yardım ulaştıramadı. Bu durumun sonucu hangisidir?
+= Rusya’daki ekonomik sıkıntı arttı. | Osmanlı Devleti savaştan çekildi. | Birinci Dünya Savaşı hemen bitti. | Rusya, Boğazları ele geçirdi.
+> Yardım alamayan Rusya zor duruma düştü. 1917’deki ihtilalden sonra savaştan çekildi.
+T Mustafa Kemal, Millî Mücadele sırasında halkı bilgilendirmek için “İrade-i Milliye” gazetesinin çıkarılmasını sağlamıştır.
+> Gazete Sivas’ta çıkarılmaya başlandı. Kongre kararları halka bu yolla duyuruldu.
+F Mustafa Kemal’e Samsun’a giderken verilen resmî görev, Anadolu’da direniş başlatmaktı.
+> Resmî görevi 9. Ordu Müfettişi olarak bölgede güvenliği sağlamaktı. Direnişi örgütlemek kendi amacıydı.
+
+# @ Millî Bir Destan: Ya İstiklal Ya Ölüm!
+? Sakarya Savaşı’ndan önce halk, elindeki kumaş, yiyecek ve taşıtların bir kısmını bedeli sonra ödenmek üzere orduya verdi. Bu durum Millî Mücadele’nin hangi yönünü gösterir?
+= Milletçe birlikte yürütüldüğünü | Yalnızca düzenli orduyla kazanıldığını | Dışarıdan alınan borçla sürdürüldüğünü | Savaşa ara verilerek yönetildiğini
+> Tekâlif-i Milliye Emirleri ile cephe ve cephe gerisi birleşti. Halk, ordunun ihtiyaçlarını paylaştı.
+? Kütahya-Eskişehir Savaşları sürerken Ankara’da Maarif Kongresi toplandı ve öğretmenlerle eğitim konuşuldu. Bu durum neyi gösterir?
+= Eğitime savaş sırasında bile önem verildiğini | Savaşın kazanıldığının düşünüldüğünü | Öğretmenlerin cepheye gönderilmediğini | Okulların savaş yüzünden kapatıldığını
+> Top sesleri arasında bile geleceğin eğitimi planlanmıştır.
+? TBMM açıldıktan sonra Anadolu’da ayaklanmalar çıktı. Meclis buna karşı Hıyanet-i Vataniye Kanunu’nu çıkardı. Kanunun amacı hangisidir?
+= Meclisin otoritesini korumak | Padişahın yetkilerini artırmak | Yeni bir seçim yapmak | Kongreleri yasaklamak
+> Meclise karşı gelenler vatan haini sayıldı. Böylece ülkede birliği sağlamak amaçlandı.
+? Sevr Antlaşması’nı Osmanlı Hükûmeti’nin temsilcileri imzaladı ama Mebusan Meclisi kapalı olduğu için onaylanmadı. TBMM de antlaşmayı tanımadı. Bu durumda Sevr için hangisi söylenir?
+= Hukuken geçerlilik kazanmamıştır. | Anadolu’nun tamamında uygulanmıştır. | Osmanlı topraklarını genişletmiştir. | TBMM tarafından onaylanmıştır.
+> Meclis onayı olmadığı için “ölü doğmuş antlaşma” diye anılır.
+? Antep “Gazi”, Maraş “Kahraman”, Urfa “Şanlı” unvanını aldı. Bu unvanların verilme nedeni nedir?
+= Halkın işgale karşı direnişi | Savaşta başkentlik yapmaları | Düzenli ordunun kurulduğu yer olmaları | Kongrelerin bu illerde toplanması
+> Güney Cephesi’nde düzenli ordu yoktu. Halk, Fransızlara karşı kendi gücüyle savaştı.
+? Sakarya Zaferi’nden sonra Fransa, TBMM ile Ankara Antlaşması’nı imzaladı ve Anadolu’dan çekildi. Bu antlaşmanın en önemli sonucu hangisidir?
+= İtilaf Devletleri arasındaki birliğin bozulması | Birinci Dünya Savaşı’nın sona ermesi | Hatay’ın Türkiye sınırlarına katılması | Saltanat yönetiminin sona ermesi
+> Bir İtilaf Devleti, TBMM’yi tanıyıp savaştan çekilmiştir. Böylece Güney Cephesi kapanmıştır.
+? İtilaf Devletleri Londra Konferansı’na hem İstanbul Hükûmetini hem TBMM’yi çağırdı. Osmanlı temsilcisi Tevfik Paşa ise “Söz, milletin asıl temsilcisi olan TBMM’nindir.” dedi. Bu söz neyi gösterir?
+= TBMM’nin temsil gücünün kabul edildiğini | İki hükûmetin birbirine düştüğünü | İstanbul Hükûmetinin Sevr’i savunduğunu | TBMM’nin konferansa katılmadığını
+> Ayrılık çıkarma planı boşa çıkmış, TBMM’nin milletin temsilcisi olduğu anlaşılmıştır.
+? Mustafa Kemal, Büyük Taarruz hazırlığını gizlemek için Ankara’da bir çay daveti verileceğini duyurdu; kendisi ise cepheye gitti. Bu davranışın amacı neydi?
+= Düşmanı hazırlıksız yakalamak | Meclisin toplanmasını önlemek | Halkın moralini bozmak | Yabancı elçileri ağırlamak
+> Baskın etkisi için saldırı zamanı gizli tutuldu. Taarruz 26 Ağustos 1922’de başladı.
+? Lozan’a giden Türk heyetine iki konuda hiç taviz vermemesi söylendi: kapitülasyonlar ve Ermeni yurdu. Bu iki konunun ortak yönü hangisidir?
+= Bağımsızlık ve vatanın bütünlüğü | Yabancı okulların eğitim dili | Boğazlardan geçen gemi sayısı | Savaş sonrası nüfus sayımı
+> Kapitülasyonlar ekonomik bağımsızlığı, Ermeni yurdu ise toprak bütünlüğünü ilgilendiriyordu.
+T I. İnönü Zaferi’nden sonra halkın düzenli orduya güveni artmıştır.
+> Düzenli ordunun Batı Cephesi’ndeki ilk zaferidir. Orduya katılım da hızlanmıştır.
+F Mehmet Âkif Ersoy, İstiklal Marşı için konulan para ödülünü kendisi için kullanmıştır.
+> Ödülü kendisi için almadı, bir hayır kurumuna bağışladı.
+
+# @ Atatürkçülük ve Çağdaşlaşan Türkiye
+? 1928’de yeni harfler kabul edilince Atatürk kara tahta başına geçip halka ders verdi, her yerde Millet Mektepleri açıldı. Bu okullar kimler için açılmıştı?
+= Yeni harfleri öğrenecek yetişkinler | Yurt dışına gidecek öğretmenler | Askerlik çağına gelen gençler | Üniversiteyi bitiren memurlar
+> Millet Mektepleri, okul çağını geçmiş halka okuma yazma öğretmek için kuruldu.
+? 1923’teki İzmir İktisat Kongresi’ne çiftçi, tüccar, sanayici ve işçi temsilcileri çağrıldı. Bu katılım neyi gösterir?
+= Ekonominin ortak akılla planlandığını | Kararların yalnızca tüccarlarca alındığını | Tarımın ülke için önemsiz sayıldığını | Yabancı şirketlere yetki verildiğini
+> Farklı kesimlerin görüşü alınarak millî bir ekonominin yolu çizilmiştir.
+? 1 Temmuz 1926’da yürürlüğe giren bir kanunla Türk limanları arasında yük ve yolcu taşıma hakkı yalnızca Türk gemilerine verildi. Bugün bayram olarak kutlanan bu kanun hangisidir?
+= Kabotaj Kanunu | Soyadı Kanunu | Medeni Kanun | Teşvik-i Sanayi Kanunu
+> Kabotaj hakkı, denizlerimizde ekonomik bağımsızlığın kazanılması demektir.
+? Medeni Kanun’dan sonra bir kadın mahkemede tanıklık yapıyor, mirastan eşit pay alıyor ve istediği mesleği seçiyor. Bu haklar en çok hangi ilkeyle ilgilidir?
+= Halkçılık | Devletçilik | Milliyetçilik | İnkılapçılık
+> Halkçılık, herkesin kanun önünde eşit olmasını ister. Kadın erkek eşitliği de buna girer.
+? 1933’te Beş Yıllık Sanayi Planı hazırlandı, Kayseri ve Nazilli’de devlet eliyle dokuma fabrikaları kuruldu. Bu uygulamalar hangi ilkenin sonucudur?
+= Devletçilik | Laiklik | Milliyetçilik | Cumhuriyetçilik
+> Özel girişimin gücü yetmeyince büyük yatırımları devlet yaptı. Bu, devletçiliktir.
+? “İnkılaplar tamamlandı diye durmayacağız, çağın gerektirdiği yenilikleri sürdüreceğiz.” diyen biri hangi Atatürk ilkesini anlatır?
+= İnkılapçılık | Halkçılık | Devletçilik | Laiklik
+> İnkılapçılık, yenilikleri korumayı ve çağa göre sürekli gelişmeyi ister.
+? I. Halifeliğin kaldırılması II. Medreselerin kapatılması III. Tekke ve zaviyelerin kapatılması. Bu inkılapların ortak ilkesi hangisidir?
+= Laiklik | Devletçilik | Halkçılık | Milliyetçilik
+> Üçü de devlet, eğitim ve toplum düzeninin akla ve bilime dayanmasını amaçlar.
+? Yeni devletin başkenti olarak İstanbul değil Ankara seçildi. Hangisi bu seçimin nedenlerinden biri değildir?
+= Ankara’nın deniz kıyısında olması | Ankara’nın yurdun ortasında bulunması | Ankara’nın savunmasının kolay olması | Ankara’nın Millî Mücadele’nin merkezi olması
+> Ankara’nın denize kıyısı yoktur. Konumu ve Millî Mücadele’deki rolü seçilmesini sağlamıştır.
+T Türk kadını belediye seçimlerine 1930’da, milletvekili seçimlerine 1934’te katılma hakkı kazanmıştır.
+> Önce belediye, sonra muhtarlık, 1934’te de milletvekili seçme ve seçilme hakkı verildi.
+F Saltanat, halifelik kaldırıldıktan sonra kaldırılmıştır.
+> Saltanat 1 Kasım 1922’de, halifelik ise 3 Mart 1924’te kaldırıldı.
+
+# @ Demokratikleşme Çabaları
+? Bir mecliste tek parti varken hükûmeti eleştiren sesler az çıkıyor. Muhalefet partisi kurulunca hükûmet, yaptığı işleri daha sık açıklamak zorunda kalıyor. Bu örnek muhalefetin hangi görevini gösterir?
+= Hükûmeti denetlemek | Kanunları uygulamak | Seçimleri iptal etmek | Orduya komuta etmek
+> Muhalefet, sorular sorarak ve eleştirerek iktidarı denetler. Demokrasi için gereklidir.
+? Atatürk, Serbest Cumhuriyet Fırkası kurulurken kız kardeşi Makbule Hanım’ın da partiye üye olmasını istedi. Bu davranışı neyi gösterir?
+= Muhalefeti içtenlikle desteklediğini | Partiyi kendisinin yöneteceğini | Seçimleri ertelemek istediğini | Ailesini siyasetten uzak tuttuğunu
+> Kendi ailesinden birinin yeni partiye girmesi, çok partili hayata güven veren bir adımdı.
+? 1924’te milletvekili olan komutanlardan ya askerliği ya da milletvekilliğini seçmeleri istendi. Bu kararın amacı neydi?
+= Orduyu siyasetten ayırmak | Ordudaki asker sayısını artırmak | Meclisteki üye sayısını azaltmak | Komutanları yurt dışına göndermek
+> Ordunun siyasete karışması hem orduya hem demokrasiye zarar verir. Bu yüzden iki görev ayrıldı.
+? Şeyh Sait İsyanı, Türkiye’nin Musul için İngiltere ile görüştüğü sırada çıktı. İsyanın dış politikaya etkisi hangisidir?
+= Türkiye’nin Musul’daki elini zayıflattı. | İngiltere’nin Musul’dan çekilmesini sağladı. | Türkiye’nin Hatay’ı almasını hızlandırdı. | Boğazların Türkiye’ye geçmesini sağladı.
+> Ordu isyanla uğraşmak zorunda kaldı. Musul 1926’da Irak’a bırakıldı.
+? “Benim naçiz vücudum elbet bir gün toprak olacaktır; fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.” Atatürk bu sözü hangi olaydan sonra söylemiştir?
+= İzmir suikastı girişiminden | Menemen Olayı’ndan | Şeyh Sait İsyanı’ndan | Sakarya Zaferi’nden
+> 1926’da kendisine yönelik suikast planı ortaya çıkınca Cumhuriyet’in kişilere bağlı olmadığını söylemiştir.
+? I. Şeyh Sait İsyanı II. Menemen Olayı III. İzmir suikastı girişimi. Bu olaylar gerçekleşme sırasına göre nasıl dizilir?
+= I – III – II | I – II – III | II – I – III | III – II – I
+> Şeyh Sait İsyanı 1925, İzmir suikastı girişimi 1926, Menemen Olayı 1930 yılındadır.
+? Terakkiperver Cumhuriyet Fırkası’nın kurucuları arasında Kâzım Karabekir, Rauf Bey ve Ali Fuat Paşa vardı. Bu kişilerin ortak özelliği nedir?
+= Millî Mücadele’de görev almaları | Halk Fırkası’nı yönetmeleri | İstanbul Hükûmetinde bakan olmaları | Menemen Olayı’na karışmaları
+> Üçü de Millî Mücadele’nin öncülerindendi. Partiyi farklı düşündükleri için kurdular.
+? Serbest Cumhuriyet Fırkası kısa sürede büyük ilgi gördü ama rejim karşıtları partiye sızmaya başladı. Fethi Bey bunun üzerine partisini kendisi kapattı. Fethi Bey’in bu kararında öncelik verdiği nedir?
+= Cumhuriyet’in korunması | Partisinin iktidara gelmesi | Üye sayısının artması | Yeni bir seçim yapılması
+> Partisinin rejime karşı kullanılmasını istemediği için kendi kararıyla kapatmıştır.
+? Kubilay’ın şehit edildiği Menemen Olayı’ndan sonra suçlular yargılandı ve olay yerine bir anıt dikildi. Anıtın dikilme amacı en çok hangisidir?
+= Cumhuriyet’e sahip çıkma bilincini yaşatmak | Menemen’e gelen turist sayısını artırmak | Yeni bir partinin kuruluşunu kutlamak | Savaşta kazanılan bir zaferi anmak
+> Kubilay, Cumhuriyet uğruna can vermiştir. Anıt bu bilinci gelecek kuşaklara aktarır.
+T Şeyh Sait İsyanı’ndan sonra Terakkiperver Cumhuriyet Fırkası kapatılmıştır.
+> Parti, isyanla ilişkisi olduğu gerekçesiyle Haziran 1925’te kapatıldı.
+F Atatürk döneminde yapılan iki çok partili hayat denemesi de başarılı olmuş ve kalıcı hâle gelmiştir.
+> İki parti de kısa süre sonra kapandı. Kalıcı çok partili hayata 1946’da geçildi.
+
+# @ Atatürk Dönemi Türk Dış Politikası
+? Türkiye, Milletler Cemiyetine üye olmak için başvuruda bulunmadı; örgüt Türkiye’yi üyeliğe davet etti. Bu durum neyi gösterir?
+= Türkiye’nin saygınlığının arttığını | Türkiye’nin yalnız bırakıldığını | Türkiye’nin savaşa hazırlandığını | Türkiye’nin borçlarını ödeyemediğini
+> Barışçı politikası sayesinde Türkiye, uluslararası alanda güvenilir bir devlet olarak görülmüştür.
+? Lozan’a göre Boğazları başkanı Türk olan uluslararası bir komisyon yönetiyordu ve bölgede Türk askeri bulunamıyordu. Türkiye 1936’da bu durumu değiştirdi. Türkiye’nin rahatsızlık duyduğu konu hangisidir?
+= Egemenlik haklarının kısıtlanması | Boğazlarda balıkçılığın azalması | Komisyonda çok sayıda Türk olması | Boğazlara köprü yapılamaması
+> Kendi toprağında asker bulunduramamak egemenliğe aykırıydı. Montrö bu durumu sona erdirdi.
+? 1930’larda İtalya ve Almanya saldırgan bir politika izlemeye başladı. Türkiye batıda Balkan Antantı’nı, doğuda Sadabat Paktı’nı kurdu. Türkiye bu adımlarla neyi amaçladı?
+= Sınırlarını iş birliğiyle güvene almak | Komşularından yeni topraklar kazanmak | İtalya ve Almanya’nın yanında yer almak | Uzak ülkelerde sömürgeler kurmak
+> Yaklaşan savaş tehlikesine karşı komşularla dostluk kurup barışı korumak istemiştir.
+? Atatürk, sağlığı bozulduğu hâlde 1938’de Mersin ve Adana’ya gidip askerî birlikleri denetledi. Bu gezi hangi sorunla ilgili kararlılığı göstermek için yapıldı?
+= Hatay | Musul | Boğazlar | Nüfus mübadelesi
+> “Kırk asırlık Türk yurdu düşman elinde kalamaz.” diyen Atatürk, Hatay konusundaki kararlılığını göstermiştir.
+? Mübadelede “İstanbul’da yerleşik” Rumların kimler olduğu tartışma çıkardı. Sorun yıllar sonra iki ülkenin anlaşmasıyla çözüldü ve Venizelos Ankara’ya geldi. Bu gelişme neyi gösterir?
+= Eski düşmanların dost olabileceğini | Mübadelenin tamamen iptal edildiğini | Sorunun savaşla sonuçlandığını | Yunanistan’ın görüşmelere katılmadığını
+> 1930’da yapılan anlaşmayla iki ülke arasında dostluk dönemi başlamıştır.
+? Hangisi Lozan’da çözülemeyip sonraki yıllara kalan bir sorundur?
+= Irak sınırı ve Musul | Kapitülasyonlar | Doğu Trakya’nın durumu | Savaş tazminatı
+> Musul için anlaşma sağlanamadı. Konu 1926’da İngiltere ile yapılan antlaşmayla sonuçlandı.
+? I. Musul’un Irak’a bırakılması II. Montrö Boğazlar Sözleşmesi III. Hatay’ın Türkiye’ye katılması. Bu olayların doğru sırası hangisidir?
+= I – II – III | I – III – II | II – I – III | III – II – I
+> Musul 1926, Montrö 1936, Hatay’ın katılması 1939 yılındadır.
+? Yabancı okullar sorununda bazı devletler görüşme istedi. Türkiye ise “Bu bizim iç meselemizdir.” diyerek görüşmeyi kabul etmedi. Türkiye’nin bu tutumu hangi ilkeye dayanır?
+= Tam bağımsızlık | Karşılıklı ticaret | Tarafsızlık | Sömürgecilik
+> Ülkedeki okulları denetlemek devletin kendi hakkıdır. Başka devletler buna karışamaz.
+T Hatay, Türkiye’ye katılmadan önce kısa bir süre bağımsız bir devlet olmuştur.
+> Hatay Devleti 1938’de kuruldu. Meclisi 1939’da Türkiye’ye katılma kararı aldı.
+F Montrö Boğazlar Sözleşmesi ile Boğazların yönetimi uluslararası bir komisyona bırakılmıştır.
+> Komisyon Lozan’da kurulmuştu. Montrö ile kaldırıldı ve yetkileri Türkiye’ye geçti.
+
+# @ Atatürk’ün Ölümü ve Sonrası
+? Atatürk’ün cenazesine birçok ülke temsilci ve askerî birlik gönderdi, dünya basını onu övgüyle andı. Savaştığı ülkelerin de katılması neyi gösterir?
+= Dünyada saygı duyulan bir önder olduğunu | Cenazenin yurt dışında yapıldığını | Türkiye’nin yeni bir savaşa girdiğini | Yabancı ülkelerin Türkiye’yi yönettiğini
+> Eski düşmanları bile onun kişiliğine ve barışçı politikasına saygı göstermiştir.
+? UNESCO, Atatürk’ün doğumunun 100. yılı olan 1981’i bütün üye ülkelerde anma yılı ilan etti. Bu karar en çok neyi gösterir?
+= Düşüncelerinin evrensel değer taşıdığını | Türkiye’nin UNESCO’yu kurduğunu | Atatürk’ün UNESCO’da çalıştığını | Kararın yalnızca Türkiye’yi ilgilendirdiğini
+> Barış, eğitim ve eşitlik konusundaki düşünceleri başka milletler için de değerli bulunmuştur.
+? II. Dünya Savaşı’nda Türkiye savaşa girmedi. Yine de ekmek karneyle dağıtıldı, birçok genç uzun süre askerde kaldı. Bu bilgilerden hangisi çıkarılır?
+= Savaşa girmeyen ülkeler de savaştan etkilenir. | Türkiye savaşın sonunda toprak kaybetmiştir. | Türkiye’de savaş yıllarında üretim artmıştır. | Karne uygulaması yalnızca askerler içindir.
+> Savaş tehlikesi yüzünden ordu hazır tutuldu, üretim düştü ve yiyecek sıkıntısı yaşandı.
+? Türkiye, II. Dünya Savaşı’nın sonuna doğru San Francisco Konferansı’na katıldı ve barışı korumak için kurulan bir örgütün kurucu üyesi oldu. Bu örgüt hangisidir?
+= Birleşmiş Milletler | Milletler Cemiyeti | Balkan Antantı | Avrupa Birliği
+> Birleşmiş Milletler 1945’te kuruldu. Türkiye de kurucu üyeler arasında yer aldı.
+? 14 Mayıs 1950 seçimlerini Demokrat Parti kazandı. 27 yıldır iktidarda olan parti yönetimi seçim sonucuna uyarak devretti. Bu olay neden önemlidir?
+= İktidar seçimle el değiştirdiği için | Ülkede ilk kez meclis açıldığı için | Muhalefet partileri yasaklandığı için | Cumhurbaşkanlığı kaldırıldığı için
+> İktidarın halkın oyuyla ve barış içinde değişmesi, demokrasinin önemli bir adımıdır.
+? Atatürk, Gençliğe Hitabe’de gençlere birinci görev olarak neyi vermiştir?
+= Bağımsızlığı ve Cumhuriyet’i korumayı | Yeni fabrikalar ve yollar yapmayı | Yurt dışında öğrenim görmeyi | Tarımda verimi artırmayı
+> “Birinci vazifen; Türk istiklalini, Türk Cumhuriyeti’ni ilelebet muhafaza ve müdafaa etmektir.” der.
+? Atatürk, 1927’de altı gün süren bir konuşmada 1919’dan 1927’ye kadar yaşananları belgeleriyle anlattı. Sonra kitap olan bu eser hangisidir?
+= Nutuk | Geometri | Medeni Bilgiler | Zabit ve Kumandan ile Hasbihâl
+> Nutuk, Millî Mücadele’nin ve Cumhuriyet’in kuruluşunun birinci elden kaynağıdır.
+? Anıtkabir’in Aslanlı Yolu’nda iki yanda aslan heykelleri bulunur. Mozolenin çevresinde Kurtuluş Savaşı’nı anlatan kabartmalar vardır. Bu ögeler ne amaçla yapılmıştır?
+= Türk tarihini ve millî gücü yansıtmak | Ziyaretçileri yağmurdan korumak | Yalnızca hayvan sevgisini anlatmak | Yabancı devletlerin gücünü göstermek
+> Aslan, eski Türk kültüründe gücü simgeler. Kabartmalar da bağımsızlık mücadelesini anlatır.
+? Türkiye, 1950’de Kore’ye asker gönderdi, 1952’de NATO’ya üye oldu. Bu iki gelişme arasındaki ilişki nasıl açıklanır?
+= Kore’ye katılım, üyeliği kolaylaştırdı. | NATO üyeliği, Kore Savaşı’nı başlattı. | Kore Savaşı, üyelikten sonra çıktı. | Üyelik, asker gönderilmesini engelledi.
+> Türk askerinin Kore’deki başarısı, Batılı ülkelerin Türkiye’nin üyeliğine bakışını olumlu etkiledi.
+T Atatürk’ün naaşı, ölümünden 15 yıl sonra, 10 Kasım 1953’te Anıtkabir’e taşınmıştır.
+> Anıtkabir’in yapımı bu sürede tamamlandı. Naaş o zamana kadar Etnografya Müzesi’nde kaldı.
+F Türkiye, II. Dünya Savaşı’na savaşın ilk günlerinde Almanya’nın yanında girmiştir.
+> Türkiye uzun süre savaş dışı kaldı. 1945’te Almanya’ya savaş ilan etti ama fiilen savaşmadı.
