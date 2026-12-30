@@ -70,7 +70,7 @@ test('choosing questions: every chosen outcome once before any comes twice, new 
 });
 
 test('question files: format, themes, and every outcome code belongs to its grade', () => {
-  assert.equal(pools.length, 35);
+  assert.equal(pools.length, 41);
   for (const { id, pool } of pools) {
     const seen = new Set<string>();
     for (const x of pool.questions) {
@@ -83,14 +83,14 @@ test('question files: format, themes, and every outcome code belongs to its grad
       if (x.outcome) {
         assert.ok(pool.outcomes[x.outcome], `${where}: no text for ${x.outcome}`);
         assert.ok(x.outcome.startsWith('TDE') || x.outcome.split('.')[1] === pool.grade, where);
-      } else assert.ok(pool.grade === '8' || pool.subject === 'İngilizce', where);
+      } else assert.ok(pool.grade === '8' || id === '7-turkce' || pool.subject === 'İngilizce', where);
     }
   }
 });
 
-test('own questions for grades 10 and 11: 3 multiple choice + 1 true/false per outcome, 10 per theme, short, no look-alikes', () => {
-  const PER_OUTCOME = ['10', '11'].flatMap((g) => ['matematik', 'fizik', 'kimya', 'biyoloji', 'tarih', 'cografya', 'felsefe', 'din'].map((x) => `${g}-${x}`));
-  const PER_THEME: Record<string, number> = { '10-edebiyat': 4, '11-edebiyat': 4, '10-ingilizce': 8, '11-ingilizce': 10 };
+test('own questions for grades 7, 10 and 11: 3 multiple choice + 1 true/false per outcome, 10 per theme, short, no look-alikes', () => {
+  const PER_OUTCOME = ['10', '11'].flatMap((g) => ['matematik', 'fizik', 'kimya', 'biyoloji', 'tarih', 'cografya', 'felsefe', 'din'].map((x) => `${g}-${x}`)).concat('7-matematik', '7-fen', '7-sosyal', '7-din');
+  const PER_THEME: Record<string, number> = { '7-turkce': 10, '7-ingilizce': 10, '10-edebiyat': 4, '11-edebiyat': 4, '10-ingilizce': 8, '11-ingilizce': 10 };
   const words = (x: { prompt: string; options: string[]; type?: string }) =>
     new Set(`${x.prompt} ${x.type === 'tf' ? '' : x.options.join(' ')}`.toLocaleLowerCase('tr').match(/[\p{L}\p{N}]+/gu) ?? []);
   let total = 0;
@@ -127,5 +127,11 @@ test('own questions for grades 10 and 11: 3 multiple choice + 1 true/false per o
       }
     }
   }
-  assert.equal(total, 1440);
+  assert.equal(total, 2036);
+  // Every official grade 7 outcome is covered, and no explanation points at an option by its place (options are mixed).
+  const official = JSON.parse(readFileSync(new URL('../scripts/own/outcomes-7.json', import.meta.url), 'utf8')) as Record<string, [string, string]>;
+  const seven = pools.filter((p) => p.pool.grade === '7');
+  assert.deepEqual(seven.flatMap((p) => Object.keys(p.pool.outcomes)).sort(), Object.keys(official).sort());
+  assert.equal(Object.keys(official).length, 99);
+  for (const { id, pool } of seven) for (const x of pool.questions) assert.doesNotMatch(x.explanation, /(birinci|ikinci|üçüncü|dördüncü|ilk|son) (seçenek|şık)/i, id);
 });

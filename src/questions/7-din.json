@@ -1,0 +1,848 @@
+{
+ "grade": "7",
+ "subject": "Din Kültürü ve Ahlak Bilgisi",
+ "themes": [
+  "Melek ve Ahiret İnancı",
+  "Hac, Umre ve Kurban",
+  "İslam Düşüncesinde Yorumlar",
+  "Peygamber Olarak Hz. Muhammed",
+  "Yaşayan Dünya Dinleri"
+ ],
+ "outcomes": {
+  "DKAB.7.1.1": "Melekleri sınıflandırabilme",
+  "DKAB.7.1.2": "Ahiret hayatının aşamalarını çözümleyebilme",
+  "DKAB.7.1.3": "Melek ve ahiret inancının insana kazandırdıkları konusunda analitik düşünebilme",
+  "DKAB.7.1.4": "Nâs suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.7.2.1": "Hac ve umre ibadetlerini çözümleyebilme",
+  "DKAB.7.2.2": "Kurban ibadetini yapılandırabilme",
+  "DKAB.7.2.3": "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme",
+  "DKAB.7.2.4": "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.7.3.1": "Din anlayışındaki yorum farklılıklarının sebeplerini anlayabilme",
+  "DKAB.7.3.2": "İslam düşüncesindeki yorum biçimlerini sınıflandırabilme",
+  "DKAB.7.3.3": "Kültürümüzdeki tasavvufi yorumları çözümleyebilme",
+  "DKAB.7.3.4": "Alevilik Bektaşilik ile ilgili temel kavramlar ve cem erkânları hakkında bilgi toplayabilme",
+  "DKAB.7.4.1": "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme",
+  "DKAB.7.4.2": "Hicret konusunu tarihsel bağlamda değerlendirebilme",
+  "DKAB.7.4.3": "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme",
+  "DKAB.7.4.4": "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+  "DKAB.7.5.1": "Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinleri hakkında bilgi toplayabilme"
+ },
+ "questions": [
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.1",
+   "prompt": "Peygamberlere vahiy getirmekle görevli melek hangisidir?",
+   "options": [
+    "Cebrail",
+    "Mikail",
+    "İsrafil",
+    "Azrail"
+   ],
+   "explanation": "Vahiy meleği Cebrail’dir. Azrail ölüm meleği olarak bilinir."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.1",
+   "prompt": "Kıyamet günü sura üflemekle görevli melek hangisidir?",
+   "options": [
+    "İsrafil",
+    "Kirâmen Kâtibîn",
+    "Mikail",
+    "Münker ve Nekir"
+   ],
+   "explanation": "Mikail doğa olaylarıyla, Kirâmen Kâtibîn insanların yaptıklarını yazmakla görevlidir."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.1",
+   "prompt": "İslam inancına göre melekler neden yaratılmıştır?",
+   "options": [
+    "Nurdan",
+    "Topraktan",
+    "Ateşten",
+    "Sudan"
+   ],
+   "explanation": "Hz. Peygamber’in hadisinde meleklerin nurdan yaratıldığı bildirilir. Yemezler, içmezler, uyumazlar."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.1",
+   "type": "tf",
+   "prompt": "Melekler gözle görülen varlıklardandır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Melekler gözle görülemez. Onların varlığını Kur’an-ı Kerim’den öğreniriz."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.2",
+   "prompt": "Dünya hayatının sona ermesine ne ad verilir?",
+   "options": [
+    "Kıyamet",
+    "Cennet",
+    "Berzah",
+    "Mizan"
+   ],
+   "explanation": "Kıyametten sonra insanlar diriltilir ve ahiret hayatı başlar."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.2",
+   "prompt": "Ölümden sonra yeniden dirilmeye ne ad verilir?",
+   "options": [
+    "Ba’s",
+    "Haşir",
+    "Mizan",
+    "Amel defteri"
+   ],
+   "explanation": "Haşir, diriltilen insanların mahşerde toplanmasıdır. Mizan amellerin tartılmasıdır."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.2",
+   "prompt": "Hangisi ahiret hayatının aşamalarının doğru sırasıdır?",
+   "options": [
+    "Dirilme – mahşerde toplanma – hesap",
+    "Hesap – dirilme – mahşerde toplanma",
+    "Mahşerde toplanma – hesap – dirilme",
+    "Hesap – mahşerde toplanma – dirilme"
+   ],
+   "explanation": "İnsanlar önce diriltilir (ba’s), toplanır (haşir), sonra yaptıklarının hesabını verir."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.2",
+   "type": "tf",
+   "prompt": "İnsanın ölümü ile yeniden dirilmesi arasındaki döneme kabir (berzah) hayatı denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Berzah “iki şey arasındaki engel” demektir."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.3",
+   "prompt": "Yazıcı meleklere inanan bir insandan en çok hangi davranış beklenir?",
+   "options": [
+    "Kimse görmese de dürüst davranmak",
+    "Yalnızca övülünce iyilik yapmak",
+    "Hatasını gizlemek",
+    "Başkalarını gözetlemek"
+   ],
+   "explanation": "Yaptıklarının kaydedildiğine inanan kişi her zaman sorumlu davranır."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.3",
+   "prompt": "“Kim zerre miktarı hayır işlerse onu görür.” (Zilzâl, 7) ayeti neyi öğretir?",
+   "options": [
+    "Küçük iyiliklerin de karşılıksız kalmayacağını",
+    "Yalnızca büyük işlerin önemli olduğunu",
+    "İyiliğin gizlenemeyeceğini",
+    "Herkesin zengin olacağını"
+   ],
+   "explanation": "Ahiret inancı, küçük görünen iyilikleri de değerli kılar."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.3",
+   "prompt": "Ahirete inanmak, yakınını kaybeden bir insana en çok ne sağlar?",
+   "options": [
+    "Teselli ve umut",
+    "Üstünlük duygusu",
+    "Rekabet isteği",
+    "Unutkanlık"
+   ],
+   "explanation": "Ölümün bir son olmadığına inanmak acıya sabretmeyi kolaylaştırır."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.3",
+   "type": "tf",
+   "prompt": "Ahiret inancı, insanın dünyadaki işlerini bırakmasını gerektirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İslam dünya ile ahiret arasında denge kurmayı, çalışmayı ve faydalı olmayı öğütler."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.4",
+   "prompt": "Nâs suresinde kötülüklerden kime sığınılması öğütlenir?",
+   "options": [
+    "Allah’a",
+    "Meleklere",
+    "Peygamberlere",
+    "Âlimlere"
+   ],
+   "explanation": "Sure “De ki: İnsanların Rabb’ine sığınırım.” anlamındaki sözlerle başlar."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.4",
+   "prompt": "“Nâs” kelimesinin anlamı nedir?",
+   "options": [
+    "İnsanlar",
+    "Melekler",
+    "Sabah",
+    "Yardım"
+   ],
+   "explanation": "Sure adını, içinde sık geçen “nâs” (insanlar) kelimesinden alır. “Nasr” ise yardım demektir."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.4",
+   "prompt": "Nâs suresinde sinsice kötülük fısıldamak hangi kelimeyle anlatılır?",
+   "options": [
+    "Vesvese",
+    "Tevekkül",
+    "Şükür",
+    "Sabır"
+   ],
+   "explanation": "Vesvese, insanın içine gelen kötü ve şüphe veren düşüncedir."
+  },
+  {
+   "theme": "Melek ve Ahiret İnancı",
+   "outcome": "DKAB.7.1.4",
+   "type": "tf",
+   "prompt": "Nâs suresi Kur’an-ı Kerim’in son suresidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kur’an-ı Kerim’de 114 sure vardır. İlk sure Fâtiha, son sure Nâs’tır."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.1",
+   "prompt": "Hac ibadetinde Kâbe’nin çevresinde yedi kez dönmeye ne denir?",
+   "options": [
+    "Tavaf",
+    "Sa’y",
+    "Vakfe",
+    "İhram"
+   ],
+   "explanation": "Sa’y ise Safa ile Merve tepeleri arasında yedi kez gidip gelmektir."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.1",
+   "prompt": "Hacda Arefe günü bulunulması farz olan yer neresidir?",
+   "options": [
+    "Arafat",
+    "Medine",
+    "Hira",
+    "Mescid-i Aksâ"
+   ],
+   "explanation": "Arafat’ta bir süre bulunmaya vakfe denir. Vakfe haccın farzlarındandır."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.1",
+   "prompt": "İhrama giren bir erkek ne giyer?",
+   "options": [
+    "Dikişsiz iki parça beyaz örtü",
+    "Günlük kıyafetlerini",
+    "Siyah cübbe",
+    "Renkli bayramlık"
+   ],
+   "explanation": "Herkesin sade ve benzer giyinmesi Allah katında insanların eşitliğini hatırlatır."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.1",
+   "type": "tf",
+   "prompt": "Umre de hac gibi yalnızca yılın belirli günlerinde yapılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hac yılın belirli günlerinde yapılır. Umrenin hac gibi belirlenmiş tek bir zamanı yoktur."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.2",
+   "prompt": "Kurban ibadeti hangi peygamberlerin kıssasıyla ilişkilidir?",
+   "options": [
+    "Hz. İbrahim ve Hz. İsmail",
+    "Hz. Musa ve Hz. Harun",
+    "Hz. Yakup ve Hz. Yusuf",
+    "Hz. Davut ve Hz. Süleyman"
+   ],
+   "explanation": "Kıssa, Allah’a bağlılığı ve teslimiyeti anlatır."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.2",
+   "prompt": "Kurban kelimesinin sözlük anlamı hangisidir?",
+   "options": [
+    "Yaklaşmak",
+    "Ayrılmak",
+    "Yolculuk etmek",
+    "Susmak"
+   ],
+   "explanation": "Kurban, Allah’a yakınlaşmak amacıyla kesilir."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.2",
+   "prompt": "“Onların etleri ve kanları Allah’a ulaşmaz, O’na ancak takvanız ulaşır.” (Hac, 37) ayeti neyi vurgular?",
+   "options": [
+    "Niyet ve samimiyetin önemini",
+    "Kurbanın büyük olması gerektiğini",
+    "Etin saklanması gerektiğini",
+    "Kurbanın gösteriş için kesildiğini"
+   ],
+   "explanation": "İbadette önemli olan gösteriş değil, Allah’ın rızasını kazanma niyetidir."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.2",
+   "type": "tf",
+   "prompt": "Kurban etinin bir bölümünün ihtiyaç sahiplerine verilmesi öğütlenir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Paylaşma, kurban ibadetinin dayanışmayı güçlendiren yönüdür."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.3",
+   "prompt": "Hacca gidenleri uğurlarken dua etmek ve dönüşte ziyaret etmek neyin örneğidir?",
+   "options": [
+    "Hac ibadetinin kültürümüze yansımasının",
+    "Haccın farzlarının",
+    "Umrenin şartlarının",
+    "Kurbanın vaciplerinin"
+   ],
+   "explanation": "Bu gelenekler ibadetin toplumda birlik duygusunu artırdığını gösterir."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.3",
+   "prompt": "Hacdan dönenlerin misafirlerine sık ikram ettiği içecek ve yiyecek hangisidir?",
+   "options": [
+    "Zemzem ve hurma",
+    "Şerbet ve aşure",
+    "Çay ve simit",
+    "Ayran ve helva"
+   ],
+   "explanation": "Zemzem Mekke’deki kutsal kabul edilen sudur."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.3",
+   "prompt": "Kurban Bayramı’nda hangi davranış bayramın amacına en uygundur?",
+   "options": [
+    "Komşu ve akrabaları ziyaret edip paylaşmak",
+    "Kurbanın büyüklüğüyle övünmek",
+    "Bütün eti saklamak",
+    "Çevreyi kirli bırakmak"
+   ],
+   "explanation": "Bayram paylaşma, ziyaret ve küslerin barışması için bir fırsattır."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.3",
+   "type": "tf",
+   "prompt": "Osmanlı döneminde Mekke ve Medine’ye armağan götüren Surre alayları kurban satmak için düzenlenirdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Surre alayları kutsal topraklardaki halka para ve hediye götürmek için gönderilirdi."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.4",
+   "prompt": "“Sizin dininiz size, benim dinim banadır.” anlamındaki ayet hangi suredendir?",
+   "options": [
+    "Kâfirun",
+    "Nasr",
+    "Nâs",
+    "Fâtiha"
+   ],
+   "explanation": "Bu, surenin son ayetidir."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.4",
+   "prompt": "Kâfirun suresinin “De ki:” hitabı kime yöneliktir?",
+   "options": [
+    "Hz. Muhammed’e",
+    "Hz. Musa’ya",
+    "Hz. İsa’ya",
+    "Hz. İbrahim’e"
+   ],
+   "explanation": "Mekkeli müşriklerin teklifine karşı Hz. Muhammed’in vereceği cevap bildirilir."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.4",
+   "prompt": "Mekkeli müşriklerin, bu surenin inmesine sebep olan teklifi neydi?",
+   "options": [
+    "Sırayla birbirlerinin tanrılarına tapmak",
+    "Birlikte hacca gitmek",
+    "Ticaret ortağı olmak",
+    "Medine’ye göç etmek"
+   ],
+   "explanation": "Sure bu teklifi kesin olarak reddeder. İnançta böyle bir pazarlık olmaz."
+  },
+  {
+   "theme": "Hac, Umre ve Kurban",
+   "outcome": "DKAB.7.2.4",
+   "type": "tf",
+   "prompt": "Kâfirun suresi, Allah’a ibadetle putlara tapmanın birleştirilebileceğini anlatır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sure tam tersini söyler: “Ben sizin taptıklarınıza tapmam.”"
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.1",
+   "prompt": "“Din” ile “din anlayışı” arasındaki fark hangisidir?",
+   "options": [
+    "Dinin kaynağı ilahidir, din anlayışı insanların yorumudur",
+    "İkisi aynı şeydir",
+    "Din insan yorumudur, anlayış ilahidir",
+    "Din anlayışı hiç değişmez"
+   ],
+   "explanation": "Aynı dine inananlar bazı konuları farklı anlayıp yorumlayabilir."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.1",
+   "prompt": "Hangisi din anlayışındaki farklılıkların sebeplerinden biri değildir?",
+   "options": [
+    "Kur’an-ı Kerim’in değişmesi",
+    "İnsanların farklı düşünmesi",
+    "Coğrafya ve kültür farkları",
+    "Yeni sorunların ortaya çıkması"
+   ],
+   "explanation": "Kur’an-ı Kerim değişmemiştir. Farklılık onu anlama ve yorumlamadadır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.1",
+   "prompt": "Sıcak ve soğuk ülkelerdeki Müslümanların bazı uygulamalarının farklı olması en çok hangi sebeple açıklanır?",
+   "options": [
+    "Coğrafi çevre",
+    "Dil bilgisi",
+    "Peygamberlerin farklılığı",
+    "Kutsal kitabın farklılığı"
+   ],
+   "explanation": "İklim, geçim biçimi ve gelenekler günlük hayatı ve yorumları etkiler."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.1",
+   "type": "tf",
+   "prompt": "Din anlayışındaki yorum farklılıkları düşünce zenginliği sağlayabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Farklı yorumlar yeni sorunlara çözüm bulmayı kolaylaştırır. Önemli olan birbirine saygı göstermektir."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.2",
+   "prompt": "Matüridilik ve Eşarilik hangi tür yorumlardır?",
+   "options": [
+    "İtikadi (inançla ilgili)",
+    "Fıkhi (ibadet ve uygulamayla ilgili)",
+    "Tasavvufi",
+    "Sanatsal"
+   ],
+   "explanation": "İtikadi yorumlar inanç konularını açıklar. Hanefilik ve Şafiilik ise fıkhidir."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.2",
+   "prompt": "Aşağıdakilerden hangisi fıkhi bir yorum biçimidir?",
+   "options": [
+    "Hanefilik",
+    "Matüridilik",
+    "Mevlevilik",
+    "Eşarilik"
+   ],
+   "explanation": "Fıkhi yorumlar ibadet ve günlük uygulamalarla ilgilidir. Mevlevilik tasavvufi bir yorumdur."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.2",
+   "prompt": "İmam Şafii hangi alandaki görüşleriyle tanınır?",
+   "options": [
+    "Fıkıh",
+    "Tıp",
+    "Mimarlık",
+    "Astronomi"
+   ],
+   "explanation": "Şafiilik onun görüşlerine dayanır. Diğer yaygın fıkhi mezhepler Hanefilik, Malikilik, Hanbelilik ve Caferiliktir."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.2",
+   "type": "tf",
+   "prompt": "Mezhepler birbirinden ayrı dinlerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Mezhepler aynı dinin farklı yorumlarıdır. Hepsi Allah’a, Kur’an’a ve Hz. Muhammed’e inanır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.3",
+   "prompt": "“Gel, gel, ne olursan ol yine gel” sözüyle birlikte anılan ve türbesi Konya’da olan mutasavvıf kimdir?",
+   "options": [
+    "Mevlânâ",
+    "Hacı Bayram Veli",
+    "Ahmet Yesevi",
+    "Hacı Bektaş Veli"
+   ],
+   "explanation": "Mevlânâ’nın en ünlü eseri Mesnevi’dir. Mevlevilik onun düşüncelerine dayanır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.3",
+   "prompt": "Divan-ı Hikmet’in sahibi olan ve Yeseviliğin kendisine dayandığı kişi kimdir?",
+   "options": [
+    "Ahmet Yesevi",
+    "Yunus Emre",
+    "Mevlânâ",
+    "Ahi Evran"
+   ],
+   "explanation": "Türkistan’da yaşayan Ahmet Yesevi’nin öğrencileri Anadolu’da İslam’ın yayılmasında etkili oldu."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.3",
+   "prompt": "Tasavvufun temel amacı hangisidir?",
+   "options": [
+    "Kalbi kötülüklerden arındırıp Allah sevgisine ulaşmak",
+    "Zengin olmak",
+    "Ünlü olmak",
+    "Ülkeler fethetmek"
+   ],
+   "explanation": "Tasavvuf güzel ahlakı, sevgiyi ve nefsi eğitmeyi öne çıkarır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.3",
+   "type": "tf",
+   "prompt": "Mevlevilikte yapılan törene sema denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sema, UNESCO’nun somut olmayan kültürel miras listesinde yer alır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.4",
+   "prompt": "Hacı Bektaş Veli’nin görüşlerinin derlendiği ve ona ait olduğu kabul edilen eser hangisidir?",
+   "options": [
+    "Makalat",
+    "Mesnevi",
+    "Divan-ı Hikmet",
+    "Kutadgu Bilig"
+   ],
+   "explanation": "Makalat “dört kapı kırk makam” öğretisini anlatır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.4",
+   "prompt": "Alevi-Bektaşi geleneğinde cem törenini yöneten kişiye ne denir?",
+   "options": [
+    "Dede",
+    "Semazen",
+    "Müezzin",
+    "Ozan"
+   ],
+   "explanation": "Cemde on iki hizmet yapılır. Dede töreni yönetir ve öğüt verir."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.4",
+   "prompt": "Cem töreninde saz eşliğinde yapılan dinî nitelikli dönüşlere ne denir?",
+   "options": [
+    "Semah",
+    "Horon",
+    "Zeybek",
+    "Halay"
+   ],
+   "explanation": "Semah bir halk oyunu değildir, cemin bir parçasıdır."
+  },
+  {
+   "theme": "İslam Düşüncesinde Yorumlar",
+   "outcome": "DKAB.7.3.4",
+   "type": "tf",
+   "prompt": "“Eline, beline, diline sahip ol” ilkesi yalnızca az konuşmayı öğütler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İlke daha geniştir: zarar vermemeyi, namuslu yaşamayı ve kötü söz söylememeyi öğütler."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.1",
+   "prompt": "İlk vahiy Hz. Muhammed’e nerede gelmiştir?",
+   "options": [
+    "Hira Mağarası’nda",
+    "Sevr Mağarası’nda",
+    "Kâbe’de",
+    "Medine’de"
+   ],
+   "explanation": "İlk inen ayetler Alak suresinin “Oku!” emriyle başlayan ayetleridir. Yıl 610’dur."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.1",
+   "prompt": "Hz. Muhammed’e ilk inanan kişi kimdir?",
+   "options": [
+    "Hz. Hatice",
+    "Hz. Ömer",
+    "Hz. Osman",
+    "Hz. Aişe"
+   ],
+   "explanation": "Hz. Hatice onun eşidir ve ilk vahiyden sonra ona destek olmuştur."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.1",
+   "prompt": "Mekkelilerin baskısından kurtulmak için bazı Müslümanlar ilk olarak nereye göç etti?",
+   "options": [
+    "Habeşistan",
+    "Medine",
+    "Taif",
+    "Kudüs"
+   ],
+   "explanation": "Habeşistan’ın adil hükümdarı Necaşi onları korudu. Medine’ye hicret 622’dedir."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.1",
+   "type": "tf",
+   "prompt": "Mekkeli müşrikler Müslümanlara ticaret ve evlilik yasağı içeren bir boykot uygulamıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Boykot yaklaşık üç yıl sürdü. Müslümanlar bu dönemde büyük sıkıntı çekti."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.2",
+   "prompt": "Müslümanlar 622’de Mekke’den hangi şehre hicret etmiştir?",
+   "options": [
+    "Medine (Yesrib)",
+    "Taif",
+    "Şam",
+    "Kudüs"
+   ],
+   "explanation": "Yesrib halkı Akabe’de Hz. Muhammed’e bağlılık sözü vermişti."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.2",
+   "prompt": "Mekke’den göç eden Müslümanlara ne ad verilir?",
+   "options": [
+    "Muhacir",
+    "Ensar",
+    "Suffe",
+    "Ehlibeyt"
+   ],
+   "explanation": "Onlara kucak açan Medineli Müslümanlara ise ensar denir."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.2",
+   "prompt": "Hicret yolculuğunda Hz. Muhammed’e kim eşlik etmiştir?",
+   "options": [
+    "Hz. Ebu Bekir",
+    "Hz. Ali",
+    "Hz. Hamza",
+    "Hz. Bilal"
+   ],
+   "explanation": "İkisi bir süre Sevr Mağarası’nda saklandı. Hz. Ali emanetleri sahiplerine vermek için Mekke’de kaldı."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.2",
+   "type": "tf",
+   "prompt": "Hicret’in asıl sebebi Medine’de daha çok para kazanmaktı.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Asıl sebep baskı ve işkenceydi. Müslümanlar inançlarını özgürce yaşamak istiyordu."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.3",
+   "prompt": "Medine’de Yahudiler ve diğer topluluklarla birlikte yaşamak için yapılan antlaşma hangisidir?",
+   "options": [
+    "Medine Sözleşmesi",
+    "Hudeybiye Antlaşması",
+    "Akabe Biatı",
+    "Veda Hutbesi"
+   ],
+   "explanation": "Sözleşme farklı inançtaki insanların haklarını ve sorumluluklarını belirledi."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.3",
+   "prompt": "Mescid-i Nebi’nin yanında eğitim gören öğrencilerin kaldığı yere ne denir?",
+   "options": [
+    "Suffe",
+    "Mihrap",
+    "Minber",
+    "Revak"
+   ],
+   "explanation": "Suffe’de okuma yazma ve Kur’an öğretilirdi. İslam’ın ilk yatılı okulu sayılır."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.3",
+   "prompt": "Mekke hangi yıl fethedilmiştir?",
+   "options": [
+    "630",
+    "622",
+    "610",
+    "632"
+   ],
+   "explanation": "610 ilk vahyin, 622 hicretin, 632 Hz. Muhammed’in vefatının yılıdır."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.3",
+   "type": "tf",
+   "prompt": "Mekke’nin fethinde Hz. Muhammed genel af ilan etmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kendisine yıllarca eziyet edenlerin çoğunu bağışlaması hoşgörüsünü gösterir."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.4",
+   "prompt": "“Nasr” kelimesinin anlamı nedir?",
+   "options": [
+    "Yardım",
+    "İnsanlar",
+    "Sabah",
+    "Örümcek"
+   ],
+   "explanation": "Sure “Allah’ın yardımı ve fetih geldiğinde” anlamındaki sözlerle başlar."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.4",
+   "prompt": "Nasr suresinde başarı ve zafer gelince ne yapılması istenir?",
+   "options": [
+    "Allah’ı övgüyle anıp bağışlanma dilemek",
+    "Övünmek",
+    "İntikam almak",
+    "Çalışmayı bırakmak"
+   ],
+   "explanation": "Sure başarı karşısında kibirlenmemeyi ve şükretmeyi öğretir."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.4",
+   "prompt": "Nasr suresi kaç ayettir?",
+   "options": [
+    "3",
+    "7",
+    "6",
+    "11"
+   ],
+   "explanation": "Kısa surelerdendir. Fâtiha 7, Nâs 6 ayettir."
+  },
+  {
+   "theme": "Peygamber Olarak Hz. Muhammed",
+   "outcome": "DKAB.7.4.4",
+   "type": "tf",
+   "prompt": "Nasr suresinde insanların akın akın İslam’a girdiği anlatılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkinci ayette insanların bölük bölük Allah’ın dinine girdiği bildirilir."
+  },
+  {
+   "theme": "Yaşayan Dünya Dinleri",
+   "outcome": "DKAB.7.5.1",
+   "prompt": "Yahudiliğin kutsal kitabı hangisidir?",
+   "options": [
+    "Tevrat (Tanah)",
+    "İncil",
+    "Vedalar",
+    "Tripitaka"
+   ],
+   "explanation": "Tevrat, Tanah’ın ilk bölümüdür. Yahudilerin ibadet yeri sinagogdur (havra)."
+  },
+  {
+   "theme": "Yaşayan Dünya Dinleri",
+   "outcome": "DKAB.7.5.1",
+   "prompt": "Hinduizmin kutsal metinleri hangisidir?",
+   "options": [
+    "Vedalar",
+    "İncil",
+    "Talmud",
+    "Tevrat"
+   ],
+   "explanation": "Hinduizm Hindistan’da doğmuştur ve dünyanın en eski dinlerindendir."
+  },
+  {
+   "theme": "Yaşayan Dünya Dinleri",
+   "outcome": "DKAB.7.5.1",
+   "prompt": "Budizmin kurucusu kabul edilen kişi kimdir?",
+   "options": [
+    "Siddhartha Gautama",
+    "Konfüçyüs",
+    "Pavlus",
+    "Hz. Musa"
+   ],
+   "explanation": "“Buda” aydınlanmış kişi demektir. Budizmde istekleri dizginleyip acıdan kurtulmak amaçlanır."
+  },
+  {
+   "theme": "Yaşayan Dünya Dinleri",
+   "outcome": "DKAB.7.5.1",
+   "type": "tf",
+   "prompt": "Hristiyanların toplu ibadet günü cumartesidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hristiyanlar pazar günü kilisede toplanır. Cumartesi (Şabat) Yahudilerin kutsal günüdür."
+  }
+ ]
+}

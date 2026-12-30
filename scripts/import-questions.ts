@@ -80,5 +80,17 @@ for (const grade of ['8', '9', '10', '11'])
     const was = new Set(mine.map((q) => mebOutcome(q)).filter(Boolean));
     console.log(id, `${questions.length}/${mine.length}`, `themes ${themes.length}`, `outcomes ${codes.length}/${was.size}`, `no text ${codes.filter((c) => !texts[c]).length}`, 'min/theme', Math.min(...themes.map((t) => [...questions, ...own].filter((q) => q.theme === t).length)), `own ${own.length}`);
   }
+// Grade 7: the site has no questions for it, everything is written for this app (scripts/own/7-*.txt; official outcomes in outcomes-7.json).
+const OUTCOMES_7: Record<string, [theme: string, text: string]> = JSON.parse(readFileSync(`${process.env.OWN_DIR}/outcomes-7.json`, 'utf8'));
+const GRADE_7: Array<[slug: string, name: string]> = [['turkce', 'Türkçe'], ['matematik', 'Matematik'], ['fen', 'Fen Bilimleri'], ['sosyal', 'Sosyal Bilgiler'], ['din', 'Din Kültürü ve Ahlak Bilgisi'], ['ingilizce', 'İngilizce']];
+index.unshift(...GRADE_7.map(([slug, subject]) => {
+  const id = `7-${slug}`;
+  const questions = readOwn(id, (code) => OUTCOMES_7[code]?.[0]);
+  const themes = [...new Set(questions.map((q) => q.theme))];
+  const outcomes = Object.fromEntries([...new Set(questions.flatMap((q) => q.outcome ?? []))].map((c) => [c, OUTCOMES_7[c][1]]));
+  writeFileSync(`${OUT}/${id}.json`, JSON.stringify({ grade: '7', subject, themes, outcomes, questions }, null, 1) + '\n');
+  console.log(id, `own ${questions.length}`, `themes ${themes.length}`, `outcomes ${Object.keys(outcomes).length}`);
+  return { id, grade: '7', subject, count: questions.length };
+}));
 writeFileSync(`${OUT}/index.json`, JSON.stringify(index, null, 1) + '\n');
 console.log('total', index.reduce((n, r) => n + r.count, 0), 'left out', left.length);

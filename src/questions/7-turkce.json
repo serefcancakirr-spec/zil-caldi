@@ -1,0 +1,1119 @@
+{
+ "grade": "7",
+ "subject": "Türkçe",
+ "themes": [
+  "Sözcükte Anlam",
+  "Cümlede Anlam",
+  "Paragraf",
+  "Söz Sanatları",
+  "Zaman ve Kip",
+  "Zarflar",
+  "Fiilimsiler",
+  "Özne-Yüklem Uyumu ve Çatı",
+  "Sebep-Sonuç ve Koşul",
+  "Yazım ve Noktalama"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Bu soğuk cevabı beni çok üzdü.” cümlesinde “soğuk” sözcüğü hangi anlamda kullanılmıştır?",
+   "options": [
+    "Mecaz",
+    "Gerçek",
+    "Terim",
+    "Eş sesli"
+   ],
+   "explanation": "“Soğuk” burada havayla ilgili değildir, “ilgisiz, sevgisiz” demektir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Üçgenin bir açısı 60 derecedir.” cümlesindeki “açı” sözcüğünün anlamı nasıldır?",
+   "options": [
+    "Terim",
+    "Mecaz",
+    "Deyim",
+    "Yansıma"
+   ],
+   "explanation": "Terimler bir bilim, sanat ya da spor alanına özgü sözcüklerdir. “Açı” matematik terimidir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Cimri” sözcüğünün zıt anlamlısı hangisidir?",
+   "options": [
+    "Cömert",
+    "Pinti",
+    "Tutumlu",
+    "Zengin"
+   ],
+   "explanation": "“Pinti” cimrinin eş anlamlısıdır. Cömert, elindekini kolayca paylaşan kişidir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Kulak misafiri olmak” deyiminin anlamı hangisidir?",
+   "options": [
+    "Yanında konuşulanı istemeden duymak",
+    "Eve habersiz gitmek",
+    "Bir sözü önemsememek",
+    "Çok dikkatli dinlemek"
+   ],
+   "explanation": "Deyimler çoğunlukla gerçek anlamının dışında kullanılır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "Hangi cümlede “yüz” sözcüğü sayı bildirir?",
+   "options": [
+    "Kitapta yüz sayfa var.",
+    "Yüzünü yıkadı.",
+    "Çocuk denizde yüzüyor.",
+    "Yastığın yüzünü değiştirdi."
+   ],
+   "explanation": "“Yüz” eş sesli bir sözcüktür. “Yüzünü yıkadı” sözünde organ, “yüzüyor” sözünde eylem anlamındadır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Pencereden baktı.” ile “Çocuklara dedesi baktı.” cümlelerinde “bakmak” sözcüğünün özelliği nedir?",
+   "options": [
+    "Çok anlamlı olması",
+    "Eş sesli olması",
+    "Zıt anlamlı olması",
+    "Terim olması"
+   ],
+   "explanation": "İlkinde “gözlerini yöneltmek”, ikincisinde “ilgilenmek” anlamındadır. Anlamlar birbiriyle ilgilidir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "prompt": "“Damlaya damlaya göl olur.” atasözü hangi konuda öğüt verir?",
+   "options": [
+    "Tutumluluk",
+    "Cesaret",
+    "Arkadaşlık",
+    "Sabırsızlık"
+   ],
+   "explanation": "Küçük birikimlerin zamanla büyüyeceğini anlatır."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "type": "tf",
+   "prompt": "“Miyavlamak” ve “şırıltı” yansıma sözcüklerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yansıma sözcükler doğadaki seslerin taklidiyle oluşur."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "type": "tf",
+   "prompt": "“Yaşlı” ile “ihtiyar” zıt anlamlı sözcüklerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu iki sözcük eş (yakın) anlamlıdır. Yaşlının zıt anlamlısı “genç”tir."
+  },
+  {
+   "theme": "Sözcükte Anlam",
+   "type": "tf",
+   "prompt": "“Yavaş yavaş” bir ikilemedir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İkilemeler anlatımı güçlendirir ve ayrı yazılır: “yavaş yavaş, eğri büğrü” gibi."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "Aşağıdaki cümlelerden hangisi özneldir?",
+   "options": [
+    "Bu film çok sürükleyici.",
+    "Film iki saat sürüyor.",
+    "Film 2020’de çekildi.",
+    "Filmde dört oyuncu var."
+   ],
+   "explanation": "Öznel cümle kişiye göre değişen bir görüş bildirir. Diğerleri kanıtlanabilir bilgidir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Bugünkü deneme, geçen haftakinden daha kolaydı.” cümlesinde hangi anlam vardır?",
+   "options": [
+    "Karşılaştırma",
+    "Tanım",
+    "Öneri",
+    "Pişmanlık"
+   ],
+   "explanation": "İki deneme kolaylık bakımından karşılaştırılmıştır. “Daha” sözcüğü ipucudur."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Sıfat, isimleri niteleyen ya da belirten sözcüktür.” Bu nasıl bir cümledir?",
+   "options": [
+    "Tanım cümlesi",
+    "Eleştiri cümlesi",
+    "Tahmin cümlesi",
+    "Öneri cümlesi"
+   ],
+   "explanation": "“Sıfat nedir?” sorusuna cevap verdiği için tanımdır."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Keşke dün gece erken yatsaydım.” cümlesinde hangi duygu vardır?",
+   "options": [
+    "Pişmanlık",
+    "Sevinç",
+    "Merak",
+    "Şaşırma"
+   ],
+   "explanation": "“Keşke” ile geçmişte yapılmayan bir iş için duyulan üzüntü anlatılır."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Her sabah yarım saat yürürsen kendini daha iyi hissedersin.” diyen biri ne yapmaktadır?",
+   "options": [
+    "Öneride bulunmaktadır",
+    "Eleştirmektedir",
+    "Tanım yapmaktadır",
+    "Pişman olmaktadır"
+   ],
+   "explanation": "Karşısındakine yararlı olacağını düşündüğü bir davranışı önermektedir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Bardakta yalnızca yarım yudum su kalmıştı.” cümlesinde asıl anlatılmak istenen nedir?",
+   "options": [
+    "Suyun çok az kaldığı",
+    "Bardağın kırıldığı",
+    "Suyun soğuk olduğu",
+    "Bardağın dolu olduğu"
+   ],
+   "explanation": "“Yalnızca” ve “yarım yudum” sözleri azlığı vurgular."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "prompt": "“Bulutlara bakılırsa birazdan yağmur başlar.” cümlesi ne bildirir?",
+   "options": [
+    "Tahmin",
+    "Kesin bilgi",
+    "Tanım",
+    "Eleştiri"
+   ],
+   "explanation": "Kişi bir ipucundan yola çıkarak olacak şey hakkında tahminde bulunmuştur."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "type": "tf",
+   "prompt": "“Türkiye’nin başkenti Ankara’dır.” cümlesi öznel bir yargıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kişiden kişiye değişmez, kanıtlanabilir. Bu yüzden nesnel bir yargıdır."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "type": "tf",
+   "prompt": "“Yazar olayları anlatırken gereksiz ayrıntıya giriyor.” cümlesinde eleştiri vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bir eserin olumsuz bir yönü değerlendirilmiştir. Eleştiri olumlu da olabilir."
+  },
+  {
+   "theme": "Cümlede Anlam",
+   "type": "tf",
+   "prompt": "“Ağır ol da molla desinler.” sözü, acele etmeyi öğütler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu atasözü tam tersine ağırbaşlı davranan kişinin saygı göreceğini anlatır."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Kitap okuyan çocuk yeni sözcükler öğrenir, kendini daha iyi anlatır, başkalarını daha kolay anlar.” Bu metnin konusu nedir?",
+   "options": [
+    "Okumanın yararları",
+    "Kitapların fiyatı",
+    "Yazarların hayatı",
+    "Çocuk oyunları"
+   ],
+   "explanation": "Bütün cümleler okumanın kazandırdıklarını anlatıyor."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Kaplumbağa yavaştı ama hiç durmadı. Tavşan hızlıydı ama uyudu. Yarışı kaplumbağa kazandı.” Metnin ana fikri hangisidir?",
+   "options": [
+    "Kararlı çalışan başarır.",
+    "Hızlı koşan hep kazanır.",
+    "Uyumak yararlıdır.",
+    "Hayvanlar yarışmayı sever."
+   ],
+   "explanation": "Ana fikir, metinde verilmek istenen asıl mesajdır."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Sabah erkenden kalktık. Çantalarımızı hazırladık. Otobüse binip göle vardık.” Bu metinde hangi anlatım biçimi vardır?",
+   "options": [
+    "Öyküleme",
+    "Tartışma",
+    "Açıklama",
+    "Tanımlama"
+   ],
+   "explanation": "Olaylar oluş sırasına göre anlatılmıştır. Öyküleme, bir olayı anlatır."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Küçük, taş bir evdi. Penceresinde kırmızı sardunyalar, kapısında uyuyan sarı bir kedi vardı.” Bu metinde yazar ne yapmıştır?",
+   "options": [
+    "Betimleme yapmıştır",
+    "Bir görüşü çürütmüştür",
+    "Sayısal veri vermiştir",
+    "Tanım yapmıştır"
+   ],
+   "explanation": "Betimleme, varlıkları okuyanın gözünde canlandıracak biçimde anlatmaktır."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Su hayattır. Vücudumuzun büyük bölümü sudur. Dün sinemaya gittik. Suyu boşa harcamamalıyız.” Hangi cümle anlatımın akışını bozar?",
+   "options": [
+    "Dün sinemaya gittik.",
+    "Su hayattır.",
+    "Suyu boşa harcamamalıyız.",
+    "Vücudumuzun büyük bölümü sudur."
+   ],
+   "explanation": "Metnin konusu sudur. Sinemaya gitmek bu konuyla ilgili değildir."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“Uzmanlara göre çocukların günde 9-12 saat uyuması gerekir. Dr. Aksoy, ‘Uyku beynin temizlik saatidir.’ diyor.” Son cümlede hangi düşünceyi geliştirme yolu kullanılmıştır?",
+   "options": [
+    "Tanık gösterme",
+    "Karşılaştırma",
+    "Örneklendirme",
+    "Sayısal veriden yararlanma"
+   ],
+   "explanation": "Bir uzmanın sözüne yer vererek düşünceyi inandırıcı kılmaya tanık gösterme denir."
+  },
+  {
+   "theme": "Paragraf",
+   "prompt": "“…… Örneğin arılar olmasaydı pek çok meyve yetişmezdi.” Boşluğa hangi cümle gelmelidir?",
+   "options": [
+    "Küçük canlıların doğada büyük görevleri vardır.",
+    "Meyveler çok pahalıdır.",
+    "Arılar sarı renklidir.",
+    "Kışın arı görmek zordur."
+   ],
+   "explanation": "“Örneğin” ile başlayan cümle, önceki genel düşünceyi örnekler."
+  },
+  {
+   "theme": "Paragraf",
+   "type": "tf",
+   "prompt": "Bir metnin başlığı, metnin konusuyla ilgili olmalıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İyi bir başlık metinde neyin anlatıldığı hakkında ipucu verir."
+  },
+  {
+   "theme": "Paragraf",
+   "type": "tf",
+   "prompt": "Yardımcı fikirler, metnin ana fikriyle ilgisiz cümlelerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yardımcı fikirler ana fikri destekler ve açıklar."
+  },
+  {
+   "theme": "Paragraf",
+   "type": "tf",
+   "prompt": "Hikâyede olayın geçtiği yere “kahraman” denir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Olayın geçtiği yer “mekân”dır. Kahraman olayı yaşayan kişidir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Rüzgâr, ağaçlara fısıldıyordu.” cümlesinde hangi söz sanatı vardır?",
+   "options": [
+    "Kişileştirme",
+    "Abartma",
+    "Benzetme",
+    "Karşıtlık"
+   ],
+   "explanation": "Fısıldamak insana özgüdür. Bu özellik rüzgâra verilmiştir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Pamuk gibi elleri vardı.” cümlesindeki söz sanatı hangisidir?",
+   "options": [
+    "Benzetme",
+    "Konuşturma",
+    "Abartma",
+    "Karşıtlık"
+   ],
+   "explanation": "El, yumuşaklığı yönünden pamuğa benzetilmiştir. “Gibi” benzetme edatıdır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Bir ah çeksem karşıki dağlar yıkılır.” dizesinde hangi söz sanatı kullanılmıştır?",
+   "options": [
+    "Abartma",
+    "Konuşturma",
+    "Kişileştirme",
+    "Karşıtlık"
+   ],
+   "explanation": "Bir ah ile dağların yıkılması olmayacak kadar büyütülmüş bir anlatımdır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Tilki, ‘Sesin ne kadar güzel, karga kardeş!’ dedi.” Bu cümlede hangi söz sanatı vardır?",
+   "options": [
+    "Konuşturma",
+    "Benzetme",
+    "Abartma",
+    "Karşıtlık"
+   ],
+   "explanation": "İnsan dışındaki varlıkların konuşturulmasıdır. Fabllarda sık görülür."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Ağlarım hatıra geldikçe gülüştüklerimiz.” dizesinde hangi sözcükler karşıtlık oluşturur?",
+   "options": [
+    "Ağlarım – gülüştüklerimiz",
+    "Ağlarım – hatıra",
+    "Hatıra – geldikçe",
+    "Geldikçe – gülüştüklerimiz"
+   ],
+   "explanation": "Karşıtlıkta (tezat) birbirine zıt kavramlar bir arada kullanılır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "“Aslan gibi güçlü bir asker” sözünde benzetme yönü hangisidir?",
+   "options": [
+    "Güçlü",
+    "Aslan",
+    "Asker",
+    "Gibi"
+   ],
+   "explanation": "Asker benzeyen, aslan kendisine benzetilen, “gibi” benzetme edatıdır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "prompt": "Hangi cümlede abartma vardır?",
+   "options": [
+    "Açlıktan bir fırın ekmek yiyebilirim.",
+    "Sabah iki dilim ekmek yedim.",
+    "Ekmek fırında pişiyor.",
+    "Fırın köşede açıldı."
+   ],
+   "explanation": "Bir insanın bir fırın ekmek yemesi mümkün değildir."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "type": "tf",
+   "prompt": "“Ay, bulutların arkasına saklandı.” cümlesinde söz sanatı yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Saklanmak insana özgü bir davranıştır. Cümlede kişileştirme vardır."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "type": "tf",
+   "prompt": "Konuşturma sanatı olan yerde kişileştirme de vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Konuşmak insana özgüdür. Konuşturulan varlık aynı zamanda kişileştirilmiş olur."
+  },
+  {
+   "theme": "Söz Sanatları",
+   "type": "tf",
+   "prompt": "“Buz gibi su içtim.” cümlesinde karşıtlık sanatı vardır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Su soğukluğu yönünden buza benzetilmiştir. Bu bir benzetmedir."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "“Yarın müzeye gideceğiz.” cümlesindeki eylem ne zaman gerçekleşir?",
+   "options": [
+    "Gelecekte",
+    "Geçmişte",
+    "Şu anda",
+    "Her zaman"
+   ],
+   "explanation": "“-ecek / -acak” eki gelecek zamanı bildirir."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "“Meğer kapıyı açık bırakmışım.” cümlesindeki “-mış” eki hangi anlamı verir?",
+   "options": [
+    "Sonradan fark etme",
+    "Şu anda yapma",
+    "Emir",
+    "Gereklilik"
+   ],
+   "explanation": "Kişi durumu yaşarken değil, sonradan fark etmiştir."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "Hangi cümlede eylem alışkanlık bildirir?",
+   "options": [
+    "Her akşam kitap okurum.",
+    "Dün kitap okudum.",
+    "Şu an kitap okuyorum.",
+    "Yarın kitap okuyacağım."
+   ],
+   "explanation": "Geniş zaman eki (-r) “her akşam” sözüyle birlikte sürekli yapılan işi anlatır."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "“Ödevimi bitirmeliyim.” cümlesindeki “-meli” eki ne bildirir?",
+   "options": [
+    "Gereklilik",
+    "İstek",
+    "Emir",
+    "Geçmiş zaman"
+   ],
+   "explanation": "Bir işin yapılmasının gerekli olduğunu anlatır."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "Hangisi emir bildiren bir cümledir?",
+   "options": [
+    "Kapıyı kapat.",
+    "Kapıyı kapattı.",
+    "Kapı kapanıyor.",
+    "Kapıyı kapatalım mı?"
+   ],
+   "explanation": "Emir kipinde eylem birine doğrudan buyrulur."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "“Hafta sonu pikniğe gidelim.” cümlesindeki “-elim” eki hangi anlamı katar?",
+   "options": [
+    "İstek, öneri",
+    "Gereklilik",
+    "Koşul",
+    "Geçmiş zaman"
+   ],
+   "explanation": "Konuşan kişi birlikte yapılacak bir işi istemekte ve önermektedir."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "prompt": "“2015’ten beri bu şehirde yaşıyoruz.” cümlesinde “-ten beri” sözü neyi belirtir?",
+   "options": [
+    "İşin başladığı zamanı",
+    "İşin bittiği zamanı",
+    "İşin nedenini",
+    "İşin yerini"
+   ],
+   "explanation": "“-den beri” başlangıcı, “-e kadar” ise bitişi gösterir."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "type": "tf",
+   "prompt": "“Öğretmenimiz şu anda tahtaya yazdı.” cümlesinde zaman uyumu doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Şu anda” şimdiki zamanla kullanılır: “Şu anda tahtaya yazıyor.”"
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "type": "tf",
+   "prompt": "“Dünya, Güneş’in çevresinde döner.” cümlesinde geniş zaman kullanılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Her zaman geçerli olan bilgiler geniş zamanla anlatılır."
+  },
+  {
+   "theme": "Zaman ve Kip",
+   "type": "tf",
+   "prompt": "“Akşama kadar bekledik.” cümlesinde “-a kadar” bir bitiş sınırı bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Beklemenin akşam olunca bittiği anlaşılır."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "“Kardeşim dün kapıyı yavaşça açtı.” cümlesinde işin nasıl yapıldığını bildiren sözcük hangisidir?",
+   "options": [
+    "yavaşça",
+    "dün",
+    "kapıyı",
+    "Kardeşim"
+   ],
+   "explanation": "“Nasıl açtı?” sorusunun cevabı “yavaşça”dır. “Dün” ise işin zamanını bildirir."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "“Lütfen içeri girin.” cümlesinde “içeri” sözcüğü eylemin nesini belirtir?",
+   "options": [
+    "Yönünü",
+    "Zamanını",
+    "Miktarını",
+    "Nedenini"
+   ],
+   "explanation": "“Nereye girin?” sorusunun cevabıdır. Ek almadan kullanıldığı için yer-yön zarfıdır."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "“Bugün çok yoruldum.” cümlesinde eylemin miktarını bildiren sözcük hangisidir?",
+   "options": [
+    "çok",
+    "bugün",
+    "yoruldum",
+    "Hiçbiri"
+   ],
+   "explanation": "“Ne kadar yoruldum?” sorusunun cevabı “çok”tur. “Bugün” zamanı bildirir."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "Hangi cümlede “güzel” sözcüğü zarf olarak kullanılmıştır?",
+   "options": [
+    "Çok güzel konuştu.",
+    "Güzel bir gün geçirdik.",
+    "Güzel kitaplar aldı.",
+    "Bu güzel kimin?"
+   ],
+   "explanation": "“Nasıl konuştu?” sorusuna cevap verir ve eylemi niteler. İsmi niteleseydi sıfat olurdu."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "“Bu soruyu nasıl çözdün?” cümlesindeki soru anlamını hangi sözcük sağlar?",
+   "options": [
+    "nasıl",
+    "bu",
+    "soruyu",
+    "çözdün"
+   ],
+   "explanation": "“Nasıl” burada eylemi sorduğu için soru zarfıdır."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "“Akşamları balkonda otururuz.” cümlesinde zaman bildiren sözcük hangisidir?",
+   "options": [
+    "Akşamları",
+    "balkonda",
+    "otururuz",
+    "Hiçbiri"
+   ],
+   "explanation": "“Ne zaman otururuz?” sorusunun cevabıdır."
+  },
+  {
+   "theme": "Zarflar",
+   "prompt": "“Uçak alçaktan, ______ uçuyordu.” Boşluğa hangi sözcük gelirse eylemin durumu belirtilmiş olur?",
+   "options": [
+    "sessizce",
+    "bugün",
+    "orada",
+    "üçüncü"
+   ],
+   "explanation": "“Nasıl uçuyordu?” sorusunun cevabı “sessizce”dir. “Bugün” zaman, “orada” yer bildirir."
+  },
+  {
+   "theme": "Zarflar",
+   "type": "tf",
+   "prompt": "“Yukarı kat boyandı.” cümlesinde “yukarı” sözcüğü zarftır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Hangi kat?” sorusuna cevap verip ismi belirttiği için sıfattır."
+  },
+  {
+   "theme": "Zarflar",
+   "type": "tf",
+   "prompt": "“Hızlı koşan çocuk” sözünde “hızlı” sözcüğü “koşan” sözünü niteler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Nasıl koşan?” sorusunun cevabıdır, bu yüzden zarf görevindedir."
+  },
+  {
+   "theme": "Zarflar",
+   "type": "tf",
+   "prompt": "“Çok çalışkan bir öğrenci” sözünde “çok”, çalışkanlığın derecesini artırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Miktar zarfları eylemleri, sıfatları ve başka zarfları da belirtebilir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "“Koşarak yanımıza geldi.” cümlesinde “koşarak” sözcüğü neyi belirtir?",
+   "options": [
+    "Gelmenin nasıl olduğunu",
+    "Gelmenin nedenini",
+    "Gelenin kim olduğunu",
+    "Gelinen yeri"
+   ],
+   "explanation": "“Nasıl geldi?” sorusunun cevabıdır. “-arak” eki durum bildirir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "“Eve varınca beni ara.” cümlesinde “varınca” sözcüğü ne bildirir?",
+   "options": [
+    "Zaman",
+    "Yer",
+    "Miktar",
+    "Karşılaştırma"
+   ],
+   "explanation": "“Ne zaman ara?” sorusunun cevabı “eve varınca”dır."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "Aşağıdaki sözcüklerden hangisi fiilimsidir?",
+   "options": [
+    "gülerek",
+    "güldü",
+    "gülüyor",
+    "gülecekti"
+   ],
+   "explanation": "Fiilimsiler fiilden türer ama tek başına kip ve kişi bildirmez. Diğerleri çekimli fiildir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "“Yağmur yağarken pencereyi kapattık.” cümlesinde “-ken” ekinin görevi nedir?",
+   "options": [
+    "İki işin aynı anda olduğunu bildirmek",
+    "İşin yapılmadığını bildirmek",
+    "İşin yerini göstermek",
+    "İşi yapanı göstermek"
+   ],
+   "explanation": "Yağmurun yağması ile pencerenin kapatılması aynı zamandadır."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "“Ona bakmadan geçip gitti.” cümlesinde “bakmadan” sözcüğü hangi soruya cevap verir?",
+   "options": [
+    "Nasıl?",
+    "Nerede?",
+    "Kaç tane?",
+    "Kim?"
+   ],
+   "explanation": "Gitmenin durumunu anlatır, “-madan” olumsuzluk bildirir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "“Telefon çalar çalmaz açtı.” cümlesinde “çalar çalmaz” sözü ne anlatır?",
+   "options": [
+    "İşin hemen ardından yapıldığını",
+    "İşin hiç yapılmadığını",
+    "İşin çok yavaş yapıldığını",
+    "İşin her gün yapıldığını"
+   ],
+   "explanation": "“-r … -maz” yapısı iki işin peş peşe olduğunu bildirir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "prompt": "Hangi cümlede fiilimsi yoktur?",
+   "options": [
+    "Dün akşam erken uyudum.",
+    "Gülerek konuştu.",
+    "Okula giderken düştü.",
+    "Ders bitince çıktık."
+   ],
+   "explanation": "Diğer cümlelerde “gülerek, giderken, bitince” fiilimsidir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "type": "tf",
+   "prompt": "“Kitabı bitirince sana vereceğim.” cümlesinde “bitirince” sözü zaman bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Ne zaman vereceğim?” sorusunun cevabı “bitirince”dir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "type": "tf",
+   "prompt": "“Çocuk ağlaya ağlaya anlattı.” cümlesinde “ağlaya ağlaya” sözü anlatmanın yerini bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Nasıl anlattı?” sorusunun cevabıdır. Eylemin durumunu bildirir."
+  },
+  {
+   "theme": "Fiilimsiler",
+   "type": "tf",
+   "prompt": "“Bu şehre geleli iki yıl oldu.” cümlesinde “geleli” sözü bir başlangıç zamanı bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“-eli / -alı” eki işin ne zamandan beri sürdüğünü anlatır."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "Hangi cümlede özne ile yüklem kişi bakımından uyumludur?",
+   "options": [
+    "Sen ve ben sinemaya gideceğiz.",
+    "Sen ve ben sinemaya gidecekler.",
+    "Sen ve ben sinemaya gideceksiniz.",
+    "Sen ve ben sinemaya gidecek."
+   ],
+   "explanation": "Özneler arasında “ben” varsa yüklem “biz”e göre çekimlenir."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "“Sen ve Ali bu işi güzel ______.” Boşluğa hangisi gelmelidir?",
+   "options": [
+    "yaptınız",
+    "yaptık",
+    "yaptılar",
+    "yaptın"
+   ],
+   "explanation": "“Sen” ile başka bir kişi birlikte “siz” olur."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "“Bahçedeki çiçekler sulandı.” cümlesi için hangisi doğrudur?",
+   "options": [
+    "Çiçekleri kimin suladığı belli değildir.",
+    "Çiçekler kendi kendini sulamıştır.",
+    "Sulama işi yapılmamıştır.",
+    "İşi yapan kişi söylenmiştir."
+   ],
+   "explanation": "“-n” ekiyle işin başkası tarafından yapıldığı ama yapanın söylenmediği anlaşılır."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "“İki arkadaş mektuplaştı.” cümlesinde eylem nasıl yapılmıştır?",
+   "options": [
+    "Karşılıklı",
+    "Tek başına",
+    "Başkasına yaptırılarak",
+    "Kendiliğinden"
+   ],
+   "explanation": "“-ş” eki işin karşılıklı yapıldığını gösterir: İkisi de birbirine yazmıştır."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "“Annem terziye elbise diktirdi.” cümlesinde elbiseyi kim dikmiştir?",
+   "options": [
+    "Terzi",
+    "Annem",
+    "Elbise",
+    "Belli değil"
+   ],
+   "explanation": "“-tir” eki işin başkasına yaptırıldığını gösterir. İsteyen anne, yapan terzidir."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "Hangi cümlede eylem birlikte yapılmıştır?",
+   "options": [
+    "Çocuklar bu şakaya gülüştü.",
+    "Çocuk şakaya güldü.",
+    "Babam arabayı yıkattı.",
+    "Cam kırıldı."
+   ],
+   "explanation": "“Gülüştü” eylemi, birden çok kişinin birlikte güldüğünü anlatır."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "prompt": "“Ayşe aynanın karşısında uzun uzun tarandı.” Bu cümlede eylemden kim etkilenmiştir?",
+   "options": [
+    "Ayşe’nin kendisi",
+    "Ayna",
+    "Ayşe’nin kardeşi",
+    "Belli değil"
+   ],
+   "explanation": "Ayşe kendi saçını taramıştır. İşi yapan da etkilenen de odur."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "type": "tf",
+   "prompt": "“Kuşlar, sabahları öterler.” cümlesi, “Kuşlar sabahları öter.” cümlesinden daha doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bitki, hayvan ve cansız varlıklar çoğul özne olunca yüklem genellikle tekil kullanılır."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "type": "tf",
+   "prompt": "“Dün evin duvarları boyandı.” cümlesinde boyayan kişi söylenmemiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Kim boyadı?” sorusunun cevabı cümlede yoktur."
+  },
+  {
+   "theme": "Özne-Yüklem Uyumu ve Çatı",
+   "type": "tf",
+   "prompt": "“Babam bisikletimi tamir ettirdi.” cümlesinde bisikleti babam kendi elleriyle onarmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Ettirdi” işin başkasına, örneğin bir ustaya yaptırıldığını gösterir."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "“Hasta olduğu için okula gelmedi.” cümlesinde okula gelmemenin sebebi nedir?",
+   "options": [
+    "Hasta olması",
+    "Okulun kapanması",
+    "Geç kalması",
+    "Yağmur yağması"
+   ],
+   "explanation": "“-dığı için” sözü sebebi bildirir. Sonuç, okula gelmemesidir."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "“Düzenli çalışırsan başarırsın.” cümlesinde başarmanın koşulu nedir?",
+   "options": [
+    "Düzenli çalışmak",
+    "Çok uyumak",
+    "Şanslı olmak",
+    "Yarışmak"
+   ],
+   "explanation": "“-ırsa” eki koşul bildirir: Bir işin olması başka bir işe bağlıdır."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "“Yolda kaldık ______ benzin bitmişti.” Boşluğa hangi sözcük gelmelidir?",
+   "options": [
+    "çünkü",
+    "ama",
+    "yoksa",
+    "hâlbuki"
+   ],
+   "explanation": "“Çünkü” kendinden sonra sebep açıklar."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "Hangi cümlede amaç bildirilmiştir?",
+   "options": [
+    "Dil öğrenmek için kursa yazıldı.",
+    "Yorulduğu için erken yattı.",
+    "Kar yağınca yollar kapandı.",
+    "Acıkırsan yemek ye."
+   ],
+   "explanation": "“Hangi amaçla yazıldı?” sorusunun cevabı vardır. “Yorulduğu için erken yattı.” ise sebep bildirir."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "“Anahtarını unutmuş, dolayısıyla kapıda kalmış.” cümlesinde “dolayısıyla” sözcüğü ne bildirir?",
+   "options": [
+    "Sonuç",
+    "Karşıtlık",
+    "Koşul",
+    "Benzetme"
+   ],
+   "explanation": "Kapıda kalması anahtarı unutmasının sonucudur."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "“Yalnızca bu kitabı okudum.” cümlesindeki “yalnızca” sözcüğü hangi anlamı katar?",
+   "options": [
+    "Sınırlama",
+    "Abartma",
+    "Sebep",
+    "Zaman"
+   ],
+   "explanation": "Başka kitap okunmadığını, yalnız birinin okunduğunu belirtir. “Sadece” ile aynı görevdedir."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "prompt": "“Bilet bulabilirsek ______.” Cümle koşula uygun olarak nasıl tamamlanır?",
+   "options": [
+    "maça gideceğiz",
+    "maça gittik",
+    "maç dün bitti",
+    "maçı izlemiştik"
+   ],
+   "explanation": "Koşul henüz gerçekleşmediği için sonuç da geleceğe ait olmalıdır."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "type": "tf",
+   "prompt": "“Kar yağdığından yollar kapandı.” cümlesinde sebep yolların kapanmasıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sebep karın yağması, sonuç yolların kapanmasıdır."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "type": "tf",
+   "prompt": "“Ödevini bitirmeden dışarı çıkamazsın.” cümlesinde dışarı çıkmak bir koşula bağlanmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Koşul ödevin bitirilmesidir."
+  },
+  {
+   "theme": "Sebep-Sonuç ve Koşul",
+   "type": "tf",
+   "prompt": "“Çok çalıştı ama kazanamadı.” cümlesindeki “ama” sözcüğü sebep bildirir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Ama” karşıtlık bildirir: Beklenen sonuç gerçekleşmemiştir."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi cümlede “de” sözcüğünün yazımı doğrudur?",
+   "options": [
+    "Ben de geleceğim.",
+    "Bende geleceğim.",
+    "Kalemim sen de kaldı.",
+    "Ev de kimse yok."
+   ],
+   "explanation": "“Dahi, bile” anlamındaki “de” ayrı yazılır. Bulunma bildiren “-de” eki bitişiktir: evde, sende."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi sözcüğün yazımı doğrudur?",
+   "options": [
+    "yalnız",
+    "yanlız",
+    "yalnış",
+    "herkez"
+   ],
+   "explanation": "Doğru yazımlar “yalnız, yanlış, herkes” biçimindedir. “Yalnız” yalın, “yanlış” yanılmak sözüyle ilgilidir."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "“Pazardan elma, armut ve üzüm aldık.” cümlesinde virgülün görevi nedir?",
+   "options": [
+    "Eş görevli sözcükleri ayırmak",
+    "Soru bildirmek",
+    "Cümleyi bitirmek",
+    "Eki ayırmak"
+   ],
+   "explanation": "Sıralanan sözcüklerin arasına virgül konur, “ve”den önce konmaz."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangisinde kesme işareti doğru kullanılmıştır?",
+   "options": [
+    "Ankara’ya gittik.",
+    "Kitap’ı okudum.",
+    "Okul’a gittik.",
+    "Türkçe’yi seviyorum."
+   ],
+   "explanation": "Özel adlara gelen çekim ekleri ayrılır. “Türkçe” sözü yapım eki aldığı için gelen ek ayrılmaz."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "“Eyvah, otobüsü kaçırdım” cümlesinin sonuna hangi işaret konmalıdır?",
+   "options": [
+    "Ünlem işareti",
+    "Soru işareti",
+    "Noktalı virgül",
+    "İki nokta"
+   ],
+   "explanation": "Korku, şaşkınlık, sevinç gibi duygu bildiren cümlelerin sonuna ünlem konur."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangi cümlede “ki” sözcüğünün yazımı yanlıştır?",
+   "options": [
+    "Evde ki hesap tutmadı.",
+    "Bir baktım ki gitmiş.",
+    "Seninki daha güzel.",
+    "Duydum ki hastaymışsın."
+   ],
+   "explanation": "“Evdeki” sözünde “-ki” ektir ve bitişik yazılır. Bağlaç olan “ki” ayrı yazılır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "prompt": "Hangisinde büyük harf kullanımı doğrudur?",
+   "options": [
+    "Ahmet Bey, Van Gölü’nü gezdi.",
+    "Ahmet bey, Van Gölü’nü gezdi.",
+    "Ahmet Bey, van gölünü gezdi.",
+    "Ahmet bey, Van gölünü gezdi."
+   ],
+   "explanation": "Özel adla birlikte kullanılan “Bey” unvanı ve yer adlarının bütün sözcükleri büyük harfle başlar."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "type": "tf",
+   "prompt": "Soru bildiren “mi” sözcüğü ayrı yazılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Geldin mi?” ve “Güzel mi güzel!” gibi. Kendinden sonraki ekler ona bitişir: “Geliyor musun?”"
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "type": "tf",
+   "prompt": "“Hiç bir” ve “bir kaç” sözleri ayrı yazılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Doğrusu bitişiktir: “hiçbir” ve “birkaç”. “Her şey” ise ayrı yazılır."
+  },
+  {
+   "theme": "Yazım ve Noktalama",
+   "type": "tf",
+   "prompt": "Başkasından olduğu gibi aktarılan sözler tırnak içine alınır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Atatürk, “Yurtta sulh, cihanda sulh.” demiştir."
+  }
+ ]
+}

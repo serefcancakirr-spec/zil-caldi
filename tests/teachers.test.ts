@@ -32,7 +32,7 @@ test('asking to join, saying yes, taking out', { timeout: 60000 }, async () => {
   await fresh.page.getByRole('link', { name: 'Nasıl kullanılır?' }).click();
   await fresh.page.getByText('Zili çal').waitFor();
   await shot(fresh.page, 'o3-rehber');
-  await fresh.page.getByRole('button', { name: 'Geri' }).click();
+  await fresh.page.getByRole('button', { name: 'Geri', exact: true }).click();
   await fresh.signIn();
   await fresh.page.getByRole('button', { name: 'Katılmak istiyorum' }).click();
   await fresh.page.getByText('Adını ve branşını yaz.').waitFor();

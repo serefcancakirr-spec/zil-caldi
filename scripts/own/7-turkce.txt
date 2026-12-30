@@ -1,0 +1,280 @@
+# @ Sözcükte Anlam
+? “Bu soğuk cevabı beni çok üzdü.” cümlesinde “soğuk” sözcüğü hangi anlamda kullanılmıştır?
+= Mecaz | Gerçek | Terim | Eş sesli
+> “Soğuk” burada havayla ilgili değildir, “ilgisiz, sevgisiz” demektir.
+? “Üçgenin bir açısı 60 derecedir.” cümlesindeki “açı” sözcüğünün anlamı nasıldır?
+= Terim | Mecaz | Deyim | Yansıma
+> Terimler bir bilim, sanat ya da spor alanına özgü sözcüklerdir. “Açı” matematik terimidir.
+? “Cimri” sözcüğünün zıt anlamlısı hangisidir?
+= Cömert | Pinti | Tutumlu | Zengin
+> “Pinti” cimrinin eş anlamlısıdır. Cömert, elindekini kolayca paylaşan kişidir.
+? “Kulak misafiri olmak” deyiminin anlamı hangisidir?
+= Yanında konuşulanı istemeden duymak | Eve habersiz gitmek | Bir sözü önemsememek | Çok dikkatli dinlemek
+> Deyimler çoğunlukla gerçek anlamının dışında kullanılır.
+? Hangi cümlede “yüz” sözcüğü sayı bildirir?
+= Kitapta yüz sayfa var. | Yüzünü yıkadı. | Çocuk denizde yüzüyor. | Yastığın yüzünü değiştirdi.
+> “Yüz” eş sesli bir sözcüktür. “Yüzünü yıkadı” sözünde organ, “yüzüyor” sözünde eylem anlamındadır.
+? “Pencereden baktı.” ile “Çocuklara dedesi baktı.” cümlelerinde “bakmak” sözcüğünün özelliği nedir?
+= Çok anlamlı olması | Eş sesli olması | Zıt anlamlı olması | Terim olması
+> İlkinde “gözlerini yöneltmek”, ikincisinde “ilgilenmek” anlamındadır. Anlamlar birbiriyle ilgilidir.
+? “Damlaya damlaya göl olur.” atasözü hangi konuda öğüt verir?
+= Tutumluluk | Cesaret | Arkadaşlık | Sabırsızlık
+> Küçük birikimlerin zamanla büyüyeceğini anlatır.
+T “Miyavlamak” ve “şırıltı” yansıma sözcüklerdir.
+> Yansıma sözcükler doğadaki seslerin taklidiyle oluşur.
+F “Yaşlı” ile “ihtiyar” zıt anlamlı sözcüklerdir.
+> Bu iki sözcük eş (yakın) anlamlıdır. Yaşlının zıt anlamlısı “genç”tir.
+T “Yavaş yavaş” bir ikilemedir.
+> İkilemeler anlatımı güçlendirir ve ayrı yazılır: “yavaş yavaş, eğri büğrü” gibi.
+# @ Cümlede Anlam
+? Aşağıdaki cümlelerden hangisi özneldir?
+= Bu film çok sürükleyici. | Film iki saat sürüyor. | Film 2020’de çekildi. | Filmde dört oyuncu var.
+> Öznel cümle kişiye göre değişen bir görüş bildirir. Diğerleri kanıtlanabilir bilgidir.
+? “Bugünkü deneme, geçen haftakinden daha kolaydı.” cümlesinde hangi anlam vardır?
+= Karşılaştırma | Tanım | Öneri | Pişmanlık
+> İki deneme kolaylık bakımından karşılaştırılmıştır. “Daha” sözcüğü ipucudur.
+? “Sıfat, isimleri niteleyen ya da belirten sözcüktür.” Bu nasıl bir cümledir?
+= Tanım cümlesi | Eleştiri cümlesi | Tahmin cümlesi | Öneri cümlesi
+> “Sıfat nedir?” sorusuna cevap verdiği için tanımdır.
+? “Keşke dün gece erken yatsaydım.” cümlesinde hangi duygu vardır?
+= Pişmanlık | Sevinç | Merak | Şaşırma
+> “Keşke” ile geçmişte yapılmayan bir iş için duyulan üzüntü anlatılır.
+? “Her sabah yarım saat yürürsen kendini daha iyi hissedersin.” diyen biri ne yapmaktadır?
+= Öneride bulunmaktadır | Eleştirmektedir | Tanım yapmaktadır | Pişman olmaktadır
+> Karşısındakine yararlı olacağını düşündüğü bir davranışı önermektedir.
+? “Bardakta yalnızca yarım yudum su kalmıştı.” cümlesinde asıl anlatılmak istenen nedir?
+= Suyun çok az kaldığı | Bardağın kırıldığı | Suyun soğuk olduğu | Bardağın dolu olduğu
+> “Yalnızca” ve “yarım yudum” sözleri azlığı vurgular.
+? “Bulutlara bakılırsa birazdan yağmur başlar.” cümlesi ne bildirir?
+= Tahmin | Kesin bilgi | Tanım | Eleştiri
+> Kişi bir ipucundan yola çıkarak olacak şey hakkında tahminde bulunmuştur.
+F “Türkiye’nin başkenti Ankara’dır.” cümlesi öznel bir yargıdır.
+> Kişiden kişiye değişmez, kanıtlanabilir. Bu yüzden nesnel bir yargıdır.
+T “Yazar olayları anlatırken gereksiz ayrıntıya giriyor.” cümlesinde eleştiri vardır.
+> Bir eserin olumsuz bir yönü değerlendirilmiştir. Eleştiri olumlu da olabilir.
+F “Ağır ol da molla desinler.” sözü, acele etmeyi öğütler.
+> Bu atasözü tam tersine ağırbaşlı davranan kişinin saygı göreceğini anlatır.
+# @ Paragraf
+? “Kitap okuyan çocuk yeni sözcükler öğrenir, kendini daha iyi anlatır, başkalarını daha kolay anlar.” Bu metnin konusu nedir?
+= Okumanın yararları | Kitapların fiyatı | Yazarların hayatı | Çocuk oyunları
+> Bütün cümleler okumanın kazandırdıklarını anlatıyor.
+? “Kaplumbağa yavaştı ama hiç durmadı. Tavşan hızlıydı ama uyudu. Yarışı kaplumbağa kazandı.” Metnin ana fikri hangisidir?
+= Kararlı çalışan başarır. | Hızlı koşan hep kazanır. | Uyumak yararlıdır. | Hayvanlar yarışmayı sever.
+> Ana fikir, metinde verilmek istenen asıl mesajdır.
+? “Sabah erkenden kalktık. Çantalarımızı hazırladık. Otobüse binip göle vardık.” Bu metinde hangi anlatım biçimi vardır?
+= Öyküleme | Tartışma | Açıklama | Tanımlama
+> Olaylar oluş sırasına göre anlatılmıştır. Öyküleme, bir olayı anlatır.
+? “Küçük, taş bir evdi. Penceresinde kırmızı sardunyalar, kapısında uyuyan sarı bir kedi vardı.” Bu metinde yazar ne yapmıştır?
+= Betimleme yapmıştır | Bir görüşü çürütmüştür | Sayısal veri vermiştir | Tanım yapmıştır
+> Betimleme, varlıkları okuyanın gözünde canlandıracak biçimde anlatmaktır.
+? “Su hayattır. Vücudumuzun büyük bölümü sudur. Dün sinemaya gittik. Suyu boşa harcamamalıyız.” Hangi cümle anlatımın akışını bozar?
+= Dün sinemaya gittik. | Su hayattır. | Suyu boşa harcamamalıyız. | Vücudumuzun büyük bölümü sudur.
+> Metnin konusu sudur. Sinemaya gitmek bu konuyla ilgili değildir.
+? “Uzmanlara göre çocukların günde 9-12 saat uyuması gerekir. Dr. Aksoy, ‘Uyku beynin temizlik saatidir.’ diyor.” Son cümlede hangi düşünceyi geliştirme yolu kullanılmıştır?
+= Tanık gösterme | Karşılaştırma | Örneklendirme | Sayısal veriden yararlanma
+> Bir uzmanın sözüne yer vererek düşünceyi inandırıcı kılmaya tanık gösterme denir.
+? “…… Örneğin arılar olmasaydı pek çok meyve yetişmezdi.” Boşluğa hangi cümle gelmelidir?
+= Küçük canlıların doğada büyük görevleri vardır. | Meyveler çok pahalıdır. | Arılar sarı renklidir. | Kışın arı görmek zordur.
+> “Örneğin” ile başlayan cümle, önceki genel düşünceyi örnekler.
+T Bir metnin başlığı, metnin konusuyla ilgili olmalıdır.
+> İyi bir başlık metinde neyin anlatıldığı hakkında ipucu verir.
+F Yardımcı fikirler, metnin ana fikriyle ilgisiz cümlelerdir.
+> Yardımcı fikirler ana fikri destekler ve açıklar.
+F Hikâyede olayın geçtiği yere “kahraman” denir.
+> Olayın geçtiği yer “mekân”dır. Kahraman olayı yaşayan kişidir.
+# @ Söz Sanatları
+? “Rüzgâr, ağaçlara fısıldıyordu.” cümlesinde hangi söz sanatı vardır?
+= Kişileştirme | Abartma | Benzetme | Karşıtlık
+> Fısıldamak insana özgüdür. Bu özellik rüzgâra verilmiştir.
+? “Pamuk gibi elleri vardı.” cümlesindeki söz sanatı hangisidir?
+= Benzetme | Konuşturma | Abartma | Karşıtlık
+> El, yumuşaklığı yönünden pamuğa benzetilmiştir. “Gibi” benzetme edatıdır.
+? “Bir ah çeksem karşıki dağlar yıkılır.” dizesinde hangi söz sanatı kullanılmıştır?
+= Abartma | Konuşturma | Kişileştirme | Karşıtlık
+> Bir ah ile dağların yıkılması olmayacak kadar büyütülmüş bir anlatımdır.
+? “Tilki, ‘Sesin ne kadar güzel, karga kardeş!’ dedi.” Bu cümlede hangi söz sanatı vardır?
+= Konuşturma | Benzetme | Abartma | Karşıtlık
+> İnsan dışındaki varlıkların konuşturulmasıdır. Fabllarda sık görülür.
+? “Ağlarım hatıra geldikçe gülüştüklerimiz.” dizesinde hangi sözcükler karşıtlık oluşturur?
+= Ağlarım – gülüştüklerimiz | Ağlarım – hatıra | Hatıra – geldikçe | Geldikçe – gülüştüklerimiz
+> Karşıtlıkta (tezat) birbirine zıt kavramlar bir arada kullanılır.
+? “Aslan gibi güçlü bir asker” sözünde benzetme yönü hangisidir?
+= Güçlü | Aslan | Asker | Gibi
+> Asker benzeyen, aslan kendisine benzetilen, “gibi” benzetme edatıdır.
+? Hangi cümlede abartma vardır?
+= Açlıktan bir fırın ekmek yiyebilirim. | Sabah iki dilim ekmek yedim. | Ekmek fırında pişiyor. | Fırın köşede açıldı.
+> Bir insanın bir fırın ekmek yemesi mümkün değildir.
+F “Ay, bulutların arkasına saklandı.” cümlesinde söz sanatı yoktur.
+> Saklanmak insana özgü bir davranıştır. Cümlede kişileştirme vardır.
+T Konuşturma sanatı olan yerde kişileştirme de vardır.
+> Konuşmak insana özgüdür. Konuşturulan varlık aynı zamanda kişileştirilmiş olur.
+F “Buz gibi su içtim.” cümlesinde karşıtlık sanatı vardır.
+> Su soğukluğu yönünden buza benzetilmiştir. Bu bir benzetmedir.
+# @ Zaman ve Kip
+? “Yarın müzeye gideceğiz.” cümlesindeki eylem ne zaman gerçekleşir?
+= Gelecekte | Geçmişte | Şu anda | Her zaman
+> “-ecek / -acak” eki gelecek zamanı bildirir.
+? “Meğer kapıyı açık bırakmışım.” cümlesindeki “-mış” eki hangi anlamı verir?
+= Sonradan fark etme | Şu anda yapma | Emir | Gereklilik
+> Kişi durumu yaşarken değil, sonradan fark etmiştir.
+? Hangi cümlede eylem alışkanlık bildirir?
+= Her akşam kitap okurum. | Dün kitap okudum. | Şu an kitap okuyorum. | Yarın kitap okuyacağım.
+> Geniş zaman eki (-r) “her akşam” sözüyle birlikte sürekli yapılan işi anlatır.
+? “Ödevimi bitirmeliyim.” cümlesindeki “-meli” eki ne bildirir?
+= Gereklilik | İstek | Emir | Geçmiş zaman
+> Bir işin yapılmasının gerekli olduğunu anlatır.
+? Hangisi emir bildiren bir cümledir?
+= Kapıyı kapat. | Kapıyı kapattı. | Kapı kapanıyor. | Kapıyı kapatalım mı?
+> Emir kipinde eylem birine doğrudan buyrulur.
+? “Hafta sonu pikniğe gidelim.” cümlesindeki “-elim” eki hangi anlamı katar?
+= İstek, öneri | Gereklilik | Koşul | Geçmiş zaman
+> Konuşan kişi birlikte yapılacak bir işi istemekte ve önermektedir.
+? “2015’ten beri bu şehirde yaşıyoruz.” cümlesinde “-ten beri” sözü neyi belirtir?
+= İşin başladığı zamanı | İşin bittiği zamanı | İşin nedenini | İşin yerini
+> “-den beri” başlangıcı, “-e kadar” ise bitişi gösterir.
+F “Öğretmenimiz şu anda tahtaya yazdı.” cümlesinde zaman uyumu doğrudur.
+> “Şu anda” şimdiki zamanla kullanılır: “Şu anda tahtaya yazıyor.”
+T “Dünya, Güneş’in çevresinde döner.” cümlesinde geniş zaman kullanılmıştır.
+> Her zaman geçerli olan bilgiler geniş zamanla anlatılır.
+T “Akşama kadar bekledik.” cümlesinde “-a kadar” bir bitiş sınırı bildirir.
+> Beklemenin akşam olunca bittiği anlaşılır.
+# @ Zarflar
+? “Kardeşim dün kapıyı yavaşça açtı.” cümlesinde işin nasıl yapıldığını bildiren sözcük hangisidir?
+= yavaşça | dün | kapıyı | Kardeşim
+> “Nasıl açtı?” sorusunun cevabı “yavaşça”dır. “Dün” ise işin zamanını bildirir.
+? “Lütfen içeri girin.” cümlesinde “içeri” sözcüğü eylemin nesini belirtir?
+= Yönünü | Zamanını | Miktarını | Nedenini
+> “Nereye girin?” sorusunun cevabıdır. Ek almadan kullanıldığı için yer-yön zarfıdır.
+? “Bugün çok yoruldum.” cümlesinde eylemin miktarını bildiren sözcük hangisidir?
+= çok | bugün | yoruldum | Hiçbiri
+> “Ne kadar yoruldum?” sorusunun cevabı “çok”tur. “Bugün” zamanı bildirir.
+? Hangi cümlede “güzel” sözcüğü zarf olarak kullanılmıştır?
+= Çok güzel konuştu. | Güzel bir gün geçirdik. | Güzel kitaplar aldı. | Bu güzel kimin?
+> “Nasıl konuştu?” sorusuna cevap verir ve eylemi niteler. İsmi niteleseydi sıfat olurdu.
+? “Bu soruyu nasıl çözdün?” cümlesindeki soru anlamını hangi sözcük sağlar?
+= nasıl | bu | soruyu | çözdün
+> “Nasıl” burada eylemi sorduğu için soru zarfıdır.
+? “Akşamları balkonda otururuz.” cümlesinde zaman bildiren sözcük hangisidir?
+= Akşamları | balkonda | otururuz | Hiçbiri
+> “Ne zaman otururuz?” sorusunun cevabıdır.
+? “Uçak alçaktan, ______ uçuyordu.” Boşluğa hangi sözcük gelirse eylemin durumu belirtilmiş olur?
+= sessizce | bugün | orada | üçüncü
+> “Nasıl uçuyordu?” sorusunun cevabı “sessizce”dir. “Bugün” zaman, “orada” yer bildirir.
+F “Yukarı kat boyandı.” cümlesinde “yukarı” sözcüğü zarftır.
+> “Hangi kat?” sorusuna cevap verip ismi belirttiği için sıfattır.
+T “Hızlı koşan çocuk” sözünde “hızlı” sözcüğü “koşan” sözünü niteler.
+> “Nasıl koşan?” sorusunun cevabıdır, bu yüzden zarf görevindedir.
+T “Çok çalışkan bir öğrenci” sözünde “çok”, çalışkanlığın derecesini artırır.
+> Miktar zarfları eylemleri, sıfatları ve başka zarfları da belirtebilir.
+# @ Fiilimsiler
+? “Koşarak yanımıza geldi.” cümlesinde “koşarak” sözcüğü neyi belirtir?
+= Gelmenin nasıl olduğunu | Gelmenin nedenini | Gelenin kim olduğunu | Gelinen yeri
+> “Nasıl geldi?” sorusunun cevabıdır. “-arak” eki durum bildirir.
+? “Eve varınca beni ara.” cümlesinde “varınca” sözcüğü ne bildirir?
+= Zaman | Yer | Miktar | Karşılaştırma
+> “Ne zaman ara?” sorusunun cevabı “eve varınca”dır.
+? Aşağıdaki sözcüklerden hangisi fiilimsidir?
+= gülerek | güldü | gülüyor | gülecekti
+> Fiilimsiler fiilden türer ama tek başına kip ve kişi bildirmez. Diğerleri çekimli fiildir.
+? “Yağmur yağarken pencereyi kapattık.” cümlesinde “-ken” ekinin görevi nedir?
+= İki işin aynı anda olduğunu bildirmek | İşin yapılmadığını bildirmek | İşin yerini göstermek | İşi yapanı göstermek
+> Yağmurun yağması ile pencerenin kapatılması aynı zamandadır.
+? “Ona bakmadan geçip gitti.” cümlesinde “bakmadan” sözcüğü hangi soruya cevap verir?
+= Nasıl? | Nerede? | Kaç tane? | Kim?
+> Gitmenin durumunu anlatır, “-madan” olumsuzluk bildirir.
+? “Telefon çalar çalmaz açtı.” cümlesinde “çalar çalmaz” sözü ne anlatır?
+= İşin hemen ardından yapıldığını | İşin hiç yapılmadığını | İşin çok yavaş yapıldığını | İşin her gün yapıldığını
+> “-r … -maz” yapısı iki işin peş peşe olduğunu bildirir.
+? Hangi cümlede fiilimsi yoktur?
+= Dün akşam erken uyudum. | Gülerek konuştu. | Okula giderken düştü. | Ders bitince çıktık.
+> Diğer cümlelerde “gülerek, giderken, bitince” fiilimsidir.
+T “Kitabı bitirince sana vereceğim.” cümlesinde “bitirince” sözü zaman bildirir.
+> “Ne zaman vereceğim?” sorusunun cevabı “bitirince”dir.
+F “Çocuk ağlaya ağlaya anlattı.” cümlesinde “ağlaya ağlaya” sözü anlatmanın yerini bildirir.
+> “Nasıl anlattı?” sorusunun cevabıdır. Eylemin durumunu bildirir.
+T “Bu şehre geleli iki yıl oldu.” cümlesinde “geleli” sözü bir başlangıç zamanı bildirir.
+> “-eli / -alı” eki işin ne zamandan beri sürdüğünü anlatır.
+# @ Özne-Yüklem Uyumu ve Çatı
+? Hangi cümlede özne ile yüklem kişi bakımından uyumludur?
+= Sen ve ben sinemaya gideceğiz. | Sen ve ben sinemaya gidecekler. | Sen ve ben sinemaya gideceksiniz. | Sen ve ben sinemaya gidecek.
+> Özneler arasında “ben” varsa yüklem “biz”e göre çekimlenir.
+? “Sen ve Ali bu işi güzel ______.” Boşluğa hangisi gelmelidir?
+= yaptınız | yaptık | yaptılar | yaptın
+> “Sen” ile başka bir kişi birlikte “siz” olur.
+? “Bahçedeki çiçekler sulandı.” cümlesi için hangisi doğrudur?
+= Çiçekleri kimin suladığı belli değildir. | Çiçekler kendi kendini sulamıştır. | Sulama işi yapılmamıştır. | İşi yapan kişi söylenmiştir.
+> “-n” ekiyle işin başkası tarafından yapıldığı ama yapanın söylenmediği anlaşılır.
+? “İki arkadaş mektuplaştı.” cümlesinde eylem nasıl yapılmıştır?
+= Karşılıklı | Tek başına | Başkasına yaptırılarak | Kendiliğinden
+> “-ş” eki işin karşılıklı yapıldığını gösterir: İkisi de birbirine yazmıştır.
+? “Annem terziye elbise diktirdi.” cümlesinde elbiseyi kim dikmiştir?
+= Terzi | Annem | Elbise | Belli değil
+> “-tir” eki işin başkasına yaptırıldığını gösterir. İsteyen anne, yapan terzidir.
+? Hangi cümlede eylem birlikte yapılmıştır?
+= Çocuklar bu şakaya gülüştü. | Çocuk şakaya güldü. | Babam arabayı yıkattı. | Cam kırıldı.
+> “Gülüştü” eylemi, birden çok kişinin birlikte güldüğünü anlatır.
+? “Ayşe aynanın karşısında uzun uzun tarandı.” Bu cümlede eylemden kim etkilenmiştir?
+= Ayşe’nin kendisi | Ayna | Ayşe’nin kardeşi | Belli değil
+> Ayşe kendi saçını taramıştır. İşi yapan da etkilenen de odur.
+F “Kuşlar, sabahları öterler.” cümlesi, “Kuşlar sabahları öter.” cümlesinden daha doğrudur.
+> Bitki, hayvan ve cansız varlıklar çoğul özne olunca yüklem genellikle tekil kullanılır.
+T “Dün evin duvarları boyandı.” cümlesinde boyayan kişi söylenmemiştir.
+> “Kim boyadı?” sorusunun cevabı cümlede yoktur.
+F “Babam bisikletimi tamir ettirdi.” cümlesinde bisikleti babam kendi elleriyle onarmıştır.
+> “Ettirdi” işin başkasına, örneğin bir ustaya yaptırıldığını gösterir.
+# @ Sebep-Sonuç ve Koşul
+? “Hasta olduğu için okula gelmedi.” cümlesinde okula gelmemenin sebebi nedir?
+= Hasta olması | Okulun kapanması | Geç kalması | Yağmur yağması
+> “-dığı için” sözü sebebi bildirir. Sonuç, okula gelmemesidir.
+? “Düzenli çalışırsan başarırsın.” cümlesinde başarmanın koşulu nedir?
+= Düzenli çalışmak | Çok uyumak | Şanslı olmak | Yarışmak
+> “-ırsa” eki koşul bildirir: Bir işin olması başka bir işe bağlıdır.
+? “Yolda kaldık ______ benzin bitmişti.” Boşluğa hangi sözcük gelmelidir?
+= çünkü | ama | yoksa | hâlbuki
+> “Çünkü” kendinden sonra sebep açıklar.
+? Hangi cümlede amaç bildirilmiştir?
+= Dil öğrenmek için kursa yazıldı. | Yorulduğu için erken yattı. | Kar yağınca yollar kapandı. | Acıkırsan yemek ye.
+> “Hangi amaçla yazıldı?” sorusunun cevabı vardır. “Yorulduğu için erken yattı.” ise sebep bildirir.
+? “Anahtarını unutmuş, dolayısıyla kapıda kalmış.” cümlesinde “dolayısıyla” sözcüğü ne bildirir?
+= Sonuç | Karşıtlık | Koşul | Benzetme
+> Kapıda kalması anahtarı unutmasının sonucudur.
+? “Yalnızca bu kitabı okudum.” cümlesindeki “yalnızca” sözcüğü hangi anlamı katar?
+= Sınırlama | Abartma | Sebep | Zaman
+> Başka kitap okunmadığını, yalnız birinin okunduğunu belirtir. “Sadece” ile aynı görevdedir.
+? “Bilet bulabilirsek ______.” Cümle koşula uygun olarak nasıl tamamlanır?
+= maça gideceğiz | maça gittik | maç dün bitti | maçı izlemiştik
+> Koşul henüz gerçekleşmediği için sonuç da geleceğe ait olmalıdır.
+F “Kar yağdığından yollar kapandı.” cümlesinde sebep yolların kapanmasıdır.
+> Sebep karın yağması, sonuç yolların kapanmasıdır.
+T “Ödevini bitirmeden dışarı çıkamazsın.” cümlesinde dışarı çıkmak bir koşula bağlanmıştır.
+> Koşul ödevin bitirilmesidir.
+F “Çok çalıştı ama kazanamadı.” cümlesindeki “ama” sözcüğü sebep bildirir.
+> “Ama” karşıtlık bildirir: Beklenen sonuç gerçekleşmemiştir.
+# @ Yazım ve Noktalama
+? Hangi cümlede “de” sözcüğünün yazımı doğrudur?
+= Ben de geleceğim. | Bende geleceğim. | Kalemim sen de kaldı. | Ev de kimse yok.
+> “Dahi, bile” anlamındaki “de” ayrı yazılır. Bulunma bildiren “-de” eki bitişiktir: evde, sende.
+? Hangi sözcüğün yazımı doğrudur?
+= yalnız | yanlız | yalnış | herkez
+> Doğru yazımlar “yalnız, yanlış, herkes” biçimindedir. “Yalnız” yalın, “yanlış” yanılmak sözüyle ilgilidir.
+? “Pazardan elma, armut ve üzüm aldık.” cümlesinde virgülün görevi nedir?
+= Eş görevli sözcükleri ayırmak | Soru bildirmek | Cümleyi bitirmek | Eki ayırmak
+> Sıralanan sözcüklerin arasına virgül konur, “ve”den önce konmaz.
+? Hangisinde kesme işareti doğru kullanılmıştır?
+= Ankara’ya gittik. | Kitap’ı okudum. | Okul’a gittik. | Türkçe’yi seviyorum.
+> Özel adlara gelen çekim ekleri ayrılır. “Türkçe” sözü yapım eki aldığı için gelen ek ayrılmaz.
+? “Eyvah, otobüsü kaçırdım” cümlesinin sonuna hangi işaret konmalıdır?
+= Ünlem işareti | Soru işareti | Noktalı virgül | İki nokta
+> Korku, şaşkınlık, sevinç gibi duygu bildiren cümlelerin sonuna ünlem konur.
+? Hangi cümlede “ki” sözcüğünün yazımı yanlıştır?
+= Evde ki hesap tutmadı. | Bir baktım ki gitmiş. | Seninki daha güzel. | Duydum ki hastaymışsın.
+> “Evdeki” sözünde “-ki” ektir ve bitişik yazılır. Bağlaç olan “ki” ayrı yazılır.
+? Hangisinde büyük harf kullanımı doğrudur?
+= Ahmet Bey, Van Gölü’nü gezdi. | Ahmet bey, Van Gölü’nü gezdi. | Ahmet Bey, van gölünü gezdi. | Ahmet bey, Van gölünü gezdi.
+> Özel adla birlikte kullanılan “Bey” unvanı ve yer adlarının bütün sözcükleri büyük harfle başlar.
+T Soru bildiren “mi” sözcüğü ayrı yazılır.
+> “Geldin mi?” ve “Güzel mi güzel!” gibi. Kendinden sonraki ekler ona bitişir: “Geliyor musun?”
+F “Hiç bir” ve “bir kaç” sözleri ayrı yazılır.
+> Doğrusu bitişiktir: “hiçbir” ve “birkaç”. “Her şey” ise ayrı yazılır.
+T Başkasından olduğu gibi aktarılan sözler tırnak içine alınır.
+> Atatürk, “Yurtta sulh, cihanda sulh.” demiştir.

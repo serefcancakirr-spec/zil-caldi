@@ -92,11 +92,11 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await p1.getByText('Oyundan çıkmak istiyor musun?').waitFor();
   await p1.getByRole('button', { name: 'Hayır, devam et' }).click();
   await p1.getByText('Cevabın alındı').waitFor();
-  await p1.getByRole('button', { name: 'Geri' }).click();
+  await p1.getByRole('button', { name: 'Geri', exact: true }).click();
   await p1.getByRole('button', { name: 'Evet, çık' }).click();
   await join(p1, 'Papatya', /Cevabın alındı/);
   // The teacher's arrow asks too, and the game stays.
-  await teacher.getByRole('button', { name: 'Geri' }).click();
+  await teacher.getByRole('button', { name: 'Geri', exact: true }).click();
   await shot(teacher, '6b-ogretmen-cikis');
   await teacher.getByRole('button', { name: 'Hayır, devam et' }).click();
 

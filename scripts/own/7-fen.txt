@@ -1,0 +1,420 @@
+# FB.7.1.1
+? Dünya’nın çevresinde dolanarak haberleşme ve görüntü sağlayan insan yapımı araç hangisidir?
+= Yapay uydu | Meteor | Uzay sondası | Roket
+> Yapay uydular bir yörüngede dolanır. Roket, uyduyu uzaya taşıyan araçtır.
+? Astronotların aylarca kalıp deney yaptığı, Dünya’nın yörüngesindeki araç hangisidir?
+= Uzay istasyonu | Teleskop | Uzay sondası | Gözlemevi
+> Uluslararası Uzay İstasyonu böyle bir araçtır. Uzay sondaları insansızdır.
+? Uzay sondasını yapay uydudan ayıran özellik hangisidir?
+= Uzak gök cisimlerini incelemek için gönderilmesi | Uzaya roketle taşınması | İnsan yapımı olması | Veri göndermesi
+> İkisi de insan yapımıdır, roketle gider ve veri gönderir. Sondalar Dünya’dan uzaklara yol alır.
+T GÖKTÜRK uyduları Türkiye’nin gözlem uydularındandır.
+> GÖKTÜRK uyduları yeryüzünden görüntü alır. TÜRKSAT uyduları ise haberleşme içindir.
+# FB.7.1.2
+? Gök cisimlerini gözlemek için uzaktan gelen ışığı toplayan araç hangisidir?
+= Teleskop | Mikroskop | Periskop | Barometre
+> Mikroskop çok küçük varlıkları, teleskop uzaktaki gök cisimlerini görmemizi sağlar.
+? Gözlemevleri neden şehirlerden uzak, yüksek yerlere kurulur?
+= Işık kirliliği az, hava temiz olduğu için | Yer çekimi daha fazla olduğu için | Hava daha sıcak olduğu için | Yıldızlara çok yaklaşıldığı için
+> Yüksek ve karanlık yerlerde gök cisimleri daha net görülür. Yıldızlara uzaklık pek değişmez.
+? Bir öğrenci basit bir mercekli teleskop modeli yapacak. Işığı toplamak için hangisini kullanmalıdır?
+= İnce kenarlı mercek | Düz ayna | Renkli cam | Karton levha
+> İnce kenarlı mercek ışığı bir noktada toplar. Mercekli teleskoplarda ışığı bu mercek toplar.
+F Yalnızca Güneş ışığını yansıtan gök cisimleri teleskopla gözlenebilir.
+> Teleskopla kendi ışığını yayan yıldızlar da, ışığı yansıtan gezegenler de gözlenir.
+# FB.7.1.3
+? Görevi biten uydular ve kopan roket parçaları uzayda hangi soruna yol açar?
+= Uzay kirliliği | Işık kirliliği | Asit yağmuru | Ses kirliliği
+> Kullanılmayan bu parçalara uzay çöpü denir. Yörüngede dolanmaya devam ederler.
+? Uzay çöplerinin en önemli tehlikesi hangisidir?
+= Çalışan uydulara çarpıp zarar vermesi | Güneş’i söndürmesi | Ay’ı yörüngesinden çıkarması | Denizleri tuzlandırması
+> Küçük bir parça bile çok hızlı hareket ettiği için çarptığında büyük hasar verir.
+? Uzay kirliliğini azaltmak için hangi çözüm uygundur?
+= Tekrar kullanılabilen roketler üretmek | Daha çok uyduyu yörüngede bırakmak | Uyduları yörüngede patlatmak | Uzay çöplerini takip etmemek
+> Tekrar kullanılan roketler daha az parça bırakır. Patlatmak ise parça sayısını artırır.
+F Uzay çöpleri yalnızca uzaydaki kaya parçalarından oluşur.
+> Uzay çöpleri insan yapımıdır: eski uydular, roket parçaları, boya kırıntıları gibi.
+# FB.7.1.4
+? Yıldızlar aşağıdakilerin hangisinin içinde oluşur?
+= Bulutsu (nebula) | Kara delik | Kuyruklu yıldız | Gezegen
+> Bulutsular gaz ve toz bulutlarıdır. Madde sıkışıp ısınınca yıldız doğar.
+? Güneş’ten çok daha büyük kütleli bir yıldızın ömrünün sonunda neye dönüşmesi beklenir?
+= Kara delik ya da nötron yıldızı | Gezegen | Kuyruklu yıldız | Uydu
+> Çok büyük kütleli yıldızlar süpernova patlamasından sonra bu cisimlere dönüşür.
+? En sıcak yıldızlar genellikle hangi renkte görünür?
+= Mavi | Kırmızı | Turuncu | Sarı
+> Mavi yıldızlar en sıcak, kırmızı yıldızlar daha soğuk olanlardır.
+T Güneş orta büyüklükte bir yıldızdır ve bir gün ömrü bitecektir.
+> Yıldızlar da doğar, yaşar ve ölür. Güneş’in önünde milyarlarca yıl vardır.
+# FB.7.1.5
+? Güneş Sistemi hangi galakside bulunur?
+= Samanyolu | Andromeda | Büyük Ayı | Orion
+> Samanyolu bizim galaksimizdir. Büyük Ayı bir takımyıldızıdır.
+? Hangi sıralama küçükten büyüğe doğrudur?
+= Yıldız – galaksi – evren | Galaksi – yıldız – evren | Evren – galaksi – yıldız | Yıldız – evren – galaksi
+> Milyarlarca yıldız bir galaksiyi, milyarlarca galaksi de evrenin bir bölümünü oluşturur.
+? Dünya’dan bakınca belirli bir şekle benzetilen yıldız grubuna ne denir?
+= Takımyıldız | Galaksi | Güneş Sistemi | Meteor yağmuru
+> Büyük Ayı ve Orion takımyıldıza örnektir. Yıldızları aslında birbirinden çok uzak olabilir.
+F Işık yılı bir zaman birimidir.
+> Işık yılı uzaklık birimidir: ışığın bir yılda aldığı yoldur.
+# FB.7.2.1
+? Hangi durumda fiziksel anlamda iş yapılmış olur?
+= Market arabasını iterek ilerletmek | Duvarı itmek ama hareket ettirememek | Çantayla ayakta beklemek | Kitap okumak
+> İş için kuvvet uygulanmalı ve cisim kuvvetin yönünde yol almalıdır.
+? Bir kutuya 20 N kuvvet uygulanıp kutu kuvvet yönünde 3 m hareket ettiriliyor. Yapılan iş kaç J’dür?
+= 60 | 23 | 17 | 6
+> İş = kuvvet · yol = 20 · 3 = 60 J.
+? Aynı kuvvet uygulanırken alınan yol 2 katına çıkarsa yapılan iş nasıl değişir?
+= 2 katına çıkar | Yarıya iner | Değişmez | 4 katına çıkar
+> İş, kuvvet ve yolla doğru orantılıdır.
+T Var gücünle ittiğin duvar hiç hareket etmezse fiziksel anlamda iş yapmış olmazsın.
+> İş için cismin kuvvet doğrultusunda yol alması gerekir. Duvar yer değiştirmediği için iş sıfırdır.
+# FB.7.2.2
+? Bir cismin hareketinden dolayı sahip olduğu enerjiye ne denir?
+= Kinetik enerji | Çekim potansiyel enerjisi | Esneklik potansiyel enerjisi | Işık enerjisi
+> Hareket eden her cismin kinetik enerjisi vardır. Hız ve kütle artınca kinetik enerji de artar.
+? Aynı raftaki hangi kitabın çekim potansiyel enerjisi en fazladır?
+= 3 kg’lık ansiklopedinin | 1 kg’lık sözlüğün | 500 g’lık romanın | 200 g’lık defterin
+> Yükseklikler eşitse kütlesi büyük olanın çekim potansiyel enerjisi daha fazladır.
+? Hangisinde esneklik potansiyel enerjisi vardır?
+= Gerilmiş yayda | Masadaki bardakta | Yerde yuvarlanan topta | Uçan kuşun kanadında
+> Yay ve lastik gibi esnek cisimler gerilince ya da sıkışınca bu enerjiyi depolar.
+F Süratleri aynı olan kamyon ile bisikletin kinetik enerjileri de aynıdır.
+> Kinetik enerji kütleye de bağlıdır. Kütlesi büyük olan kamyonunki çok daha fazladır.
+# FB.7.2.3
+? Salıncak en yüksek noktadan aşağı inerken hangi enerji dönüşümü olur?
+= Çekim potansiyel → kinetik | Kinetik → çekim potansiyel | Isı → kinetik | Kinetik → esneklik potansiyel
+> Yükseklik azalırken potansiyel enerji azalır, sürat arttığı için kinetik enerji artar.
+? Sürtünmesiz bir rampanın tepesinde duran topun 50 J potansiyel enerjisi var. Yere ulaştığı anda kinetik enerjisi kaç J olur?
+= 50 | 25 | 0 | 100
+> Enerji yok olmaz. Potansiyel enerjinin tamamı kinetik enerjiye dönüşür.
+? Kaydıraktan kayan çocuğun kinetik enerjisinin bir kısmı sürtünmeyle hangi enerjiye dönüşür?
+= Isı enerjisine | Kimyasal enerjiye | Elektrik enerjisine | Çekim potansiyel enerjisine
+> Bu yüzden kayarken kıyafet ve kaydırak biraz ısınır.
+F Yere bırakılan top gittikçe daha az zıpladığı için enerjisi yok olur.
+> Enerji yok olmaz. Bir kısmı sürtünmeyle ısı ve ses enerjisine dönüşür.
+# FB.7.3.1
+? Sindirim kanalında besinlerin izlediği yol hangi sırayla verilmiştir?
+= Ağız – yutak – yemek borusu – mide | Ağız – mide – yutak – yemek borusu | Yutak – ağız – yemek borusu – mide | Ağız – yemek borusu – yutak – mide
+> Besinler mideden sonra ince bağırsağa, kalın bağırsağa ve anüse geçer.
+? Sindirilen besinlerin kana geçtiği asıl yer neresidir?
+= İnce bağırsak | Mide | Yemek borusu | Yutak
+> İnce bağırsaktaki villuslar emilim yüzeyini artırır.
+? Safra sıvısını üreten yardımcı organ hangisidir?
+= Karaciğer | Pankreas | Tükürük bezi | Kalın bağırsak
+> Safra yağların fiziksel sindirimine yardım eder. Pankreas ise enzim içeren pankreas özsuyunu üretir.
+T Besinlerin dişlerle parçalanması fiziksel (mekanik) sindirimdir.
+> Fiziksel sindirimde besinler yalnızca küçülür. Kimyasal sindirimde enzimler görev alır.
+# FB.7.3.2
+? Bağırsakların düzenli çalışması için hangisini bol yemek yararlıdır?
+= Sebze ve meyve | Şekerleme | Cips | Kızartma
+> Sebze ve meyvelerdeki lif (posa) bağırsak hareketlerine yardım eder.
+? Yemek yerken hangi alışkanlık sindirimi kolaylaştırır?
+= Lokmaları iyi çiğnemek | Çok hızlı yemek | Lokmaları çiğnemeden yutmak | Çok sıcak yemek
+> İyi çiğnenen besin küçülür ve enzimler onu daha kolay parçalar.
+? “Sindirim sağlığı” ödevi hazırlayan Ece için en güvenilir kaynak hangisidir?
+= Sağlık Bakanlığının sitesi | Takipçisi çok bir sosyal medya hesabı | Bir ürün reklamı | Arkadaşından duydukları
+> Uzman kurumların bilgileri denetlenir. Bilgiyi ikinci bir kaynaktan da kontrol etmek gerekir.
+F Sindirim sağlığı için su içmek gerekli değildir.
+> Yeterli su içmek kabızlığı önlemeye yardım eder.
+# FB.7.3.3
+? Kanı vücuda pompalayan organ hangisidir?
+= Kalp | Akciğer | Karaciğer | Böbrek
+> Kalp kasılıp gevşeyerek kanı damarlarda dolaştırır. İnsan kalbi 4 odacıklıdır.
+? Kanı kalpten vücuda ve akciğerlere götüren damarlar hangileridir?
+= Atardamarlar | Toplardamarlar | Kılcal damarlar | Lenf damarları
+> Toplardamarlar kanı kalbe getirir. Kılcal damarlarda madde alışverişi yapılır.
+? Kanda oksijeni taşıyan hücreler hangileridir?
+= Alyuvarlar | Akyuvarlar | Kan pulcukları | Sinir hücreleri
+> Akyuvarlar vücudu mikroplara karşı savunur, kan pulcukları kanamayı durdurur.
+T Küçük kan dolaşımında kan, akciğerlerde oksijen alır.
+> Küçük dolaşım kalp ile akciğerler, büyük dolaşım kalp ile vücut arasındadır.
+# FB.7.3.4
+? Kan bağışı en çok hangi değeri güçlendirir?
+= Toplumsal dayanışma | Rekabet | Tutumluluk | Merak
+> Bağışlanan kan, hiç tanımadığımız bir insanın hayatını kurtarabilir.
+? Türkiye’de kan bağışı toplayan en bilinen kuruluş hangisidir?
+= Türk Kızılay | TEMA Vakfı | Yeşilay | TÜBİTAK
+> Yeşilay bağımlılıklarla mücadele eder, TEMA toprak ve ormanlar için çalışır.
+? Kan bağışı neden sürekli yapılmalıdır?
+= Bağışlanan kanın saklama süresi sınırlı olduğu için | Kan grupları her ay değiştiği için | Kan fabrikada üretildiği için | Bağışçının kanı bittiği için
+> Kan yapay olarak üretilemez ve uzun süre saklanamaz. İhtiyaç ise her gün sürer.
+F Sağlıklı bir yetişkin bir kez kan bağışlarsa verdiği kan bir daha yerine gelmez.
+> Vücut verilen kanı bir süre sonra yeniden üretir. Uygun yetişkinler aralıklarla tekrar bağışlayabilir.
+# FB.7.3.5
+? Kalp ve damar sağlığını olumlu etkileyen davranış hangisidir?
+= Düzenli yürüyüş yapmak | Sigara içmek | Çok tuzlu yemek | Hareketsiz kalmak
+> Hareket kalbi güçlendirir. Sigara ve aşırı tuz kalp ve damarlara zarar verir.
+? Koşu yaptıktan sonra nabzın artmasının nedeni nedir?
+= Kasların daha çok oksijene ihtiyaç duyması | Kanın azalması | Kalbin küçülmesi | Vücudun soğuması
+> Kalp daha hızlı atarak kaslara daha çok oksijen ve besin gönderir.
+? Çok yağlı besinlerle beslenmek uzun sürede hangi soruna yol açabilir?
+= Damarların daralmasına | Kemiklerin uzamasına | Görmenin keskinleşmesine | Nabzın hiç değişmemesine
+> Damar duvarında yağ birikince kan akışı zorlaşır.
+T Nabız, bilekten ya da boyundan parmakla ölçülebilir.
+> Nabız, kalp atışının atardamarlarda hissedilmesidir. 1 dakikadaki vuruş sayılır.
+# FB.7.3.6
+? Akciğerlerde gaz alışverişinin yapıldığı küçük kesecikler hangileridir?
+= Alveoller | Bronşlar | Villuslar | Nefronlar
+> Alveollerde oksijen kana, karbondioksit havaya geçer. Nefron böbrekte, villus ince bağırsaktadır.
+? Nefes alırken diyafram nasıl hareket eder?
+= Kasılıp düzleşir | Gevşeyip kubbeleşir | Hiç hareket etmez | Yukarı itilir
+> Diyafram düzleşince göğüs boşluğu genişler ve akciğerlere hava dolar.
+? Havanın ısıtılıp nemlendirildiği ve tozlardan süzüldüğü organ hangisidir?
+= Burun | Gırtlak | Yutak | Diyafram
+> Burundaki kıllar ve nemli yüzey havayı temizler. Bu yüzden burundan nefes almalıyız.
+F Ses telleri soluk borusunun akciğere giren uçlarında bulunur.
+> Ses telleri gırtlaktadır. Soluk borusunun akciğere giren kolları bronşlardır.
+# FB.7.3.7
+? Türkiye’de sigara gibi bağımlılıklarla mücadele eden kuruluş hangisidir?
+= Yeşilay | AFAD | TÜBİTAK | Kızılay
+> Yeşilay tütün, alkol, madde ve teknoloji bağımlılığına karşı çalışır.
+? Solunum sağlığı için sınıfta hangisi yapılmalıdır?
+= Teneffüste pencereyi açıp havalandırmak | Pencereleri hep kapalı tutmak | Tozlu bezi silkelemek | Ağzı kapatmadan öksürmek
+> Temiz hava, mikrop ve karbondioksit miktarını azaltır.
+? Sigara dumanı solunum yollarında en çok neye zarar verir?
+= Havayı temizleyen titrek tüylere ve alveollere | Yalnızca dişlere | Yalnızca saç tellerine | Diyaframın rengine
+> Titrek tüyler bozulunca toz ve mikroplar akciğere daha kolay ulaşır.
+T Sigara içmeyen biri de sigara dumanı olan yerde zarar görür.
+> Buna pasif içicilik denir. Kapalı yerlerde sigara yasağının nedenlerinden biri budur.
+# FB.7.3.8
+? Kanı süzerek idrarı oluşturan organ hangisidir?
+= Böbrek | Karaciğer | İdrar kesesi | Mide
+> Böbreklerdeki süzme birimlerine nefron denir. İdrar kesesi idrarı depolar.
+? İdrarın vücuttaki yolu hangi sırayla verilmiştir?
+= Böbrek – idrar borusu – idrar kesesi – idrar kanalı | İdrar kesesi – böbrek – idrar borusu – idrar kanalı | Böbrek – idrar kanalı – idrar kesesi – idrar borusu | İdrar borusu – böbrek – idrar kanalı – idrar kesesi
+> İdrar borusunun diğer adı üreter, idrar kanalının diğer adı üretradır.
+? Su ve tuzun fazlasının bir kısmını terle atan organ hangisidir?
+= Deri | Kalp | Pankreas | Yutak
+> Ter bezleri derimizdedir. Terleme vücudun serinlemesine de yardım eder.
+F Karbondioksit vücuttan yalnızca böbreklerle atılır.
+> Karbondioksidi akciğerler dışarı atar. Böbrekler üre, su ve tuzun fazlasını atar.
+# FB.7.3.9
+? Böbrek sağlığı için en yararlı alışkanlık hangisidir?
+= Yeterince su içmek | İdrarı uzun süre tutmak | Çok tuzlu yemek | Gelişigüzel ilaç kullanmak
+> Su, zararlı maddelerin idrarla atılmasını kolaylaştırır.
+? Böbrekleri çalışmayan bir hastanın kanı hangi yöntemle temizlenir?
+= Diyaliz | Aşı | Röntgen | Anjiyo
+> Diyaliz makinesi böbrek gibi kanı süzer. Kalıcı çözüm böbrek naklidir.
+? İdrar kesesi ve idrar yolları iltihabından korunmak için hangisi önemlidir?
+= Tuvalet temizliğine dikkat etmek | Az su içmek | İdrarı saatlerce tutmak | Islak giysiyle oturmak
+> Temizlik mikropların idrar yollarına ulaşmasını zorlaştırır.
+F Sağlıklı bir insan tek böbrekle yaşayamaz.
+> İnsan tek sağlıklı böbrekle yaşayabilir. Bu sayede böbrek bağışı yapılabilir.
+# FB.7.4.1
+? Işığın bir saydam ortamdan başka bir saydam ortama geçerken doğrultu değiştirmesine ne denir?
+= Kırılma | Yansıma | Soğurulma | Gölge oluşumu
+> Işığın ortam değiştirince sürati değişir. Bu yüzden eğik gelen ışın kırılır.
+? Su dolu bardaktaki kaşığın kırıkmış gibi görünmesinin nedeni nedir?
+= Işığın sudan havaya geçerken kırılması | Kaşığın suda eğilmesi | Suyun kaşığı ısıtması | Işığın camda yansıması
+> Kaşık bükülmez. Işınlar yön değiştirdiği için gözümüz onu farklı yerde görür.
+? Işık havadan suya eğik geçerse kırılan ışın nasıl ilerler?
+= Normale yaklaşarak | Normalden uzaklaşarak | Geldiği yoldan geri dönerek | Hiç yön değiştirmeden
+> Su havadan daha yoğun bir ortamdır. Az yoğundan çok yoğuna geçen ışın normale yaklaşır.
+T Yüzeye dik gelen ışın, başka bir ortama geçerken doğrultu değiştirmez.
+> Dik gelen ışının sürati değişir ama yönü değişmez, düz ilerler.
+# FB.7.4.2
+? Paralel gelen ışınları bir noktada toplayan mercek hangisidir?
+= İnce kenarlı mercek | Kalın kenarlı mercek | Düz cam | Buzlu cam
+> Işınların toplandığı noktaya odak noktası denir. Kalın kenarlı mercek ışığı dağıtır.
+? Ortası ince, kenarları kalın olan merceğe paralel ışınlar gelirse ne olur?
+= Işınlar dağılır | Işınlar bir noktada toplanır | Işınlar geri yansır | Işınlar yok olur
+> Bu mercek kalın kenarlı mercektir. Işınlar odaktan geliyormuş gibi dağılır.
+? Bir merceğe yakındaki yazıya bakınca yazı büyük görünüyor. Bu mercek hangisidir?
+= İnce kenarlı mercek | Kalın kenarlı mercek | Çukur ayna | Pencere camı
+> Büyüteç ince kenarlı mercektir. Kalın kenarlı mercek yazıyı küçük gösterir.
+F İnce kenarlı merceğin ortası kenarlarından daha incedir.
+> Adı üzerinde: kenarları incedir, ortası kalındır.
+# FB.7.4.3
+? Hangisinde mercek kullanılmaz?
+= Boy aynası | Büyüteç | Fotoğraf makinesi | Mikroskop
+> Boy aynası düz aynadır ve ışığı yansıtır. Diğerleri merceklerle ışığı kırar.
+? Uzağı göremeyen (miyop) kişinin gözlüğünde hangi mercek kullanılır?
+= Kalın kenarlı mercek | İnce kenarlı mercek | Düz ayna | Renkli cam
+> Hipermetrop, yani yakını net göremeyen kişi ise ince kenarlı mercek kullanır.
+? Yakını net göremeyen (hipermetrop) dedenin gözlüğü ile hangisi aynı tür mercektir?
+= Büyüteç | Kapı dürbününün dış camı | Miyop gözlüğü | Güneş gözlüğü camı
+> İkisi de ince kenarlı mercektir ve ışığı toplar.
+T Ormana atılan cam şişe, güneş ışığını toplayarak yangına yol açabilir.
+> Cam parçaları ince kenarlı mercek gibi davranıp ışığı bir noktada toplayabilir.
+# FB.7.5.1
+? Atomun çekirdeğinde hangi parçacıklar bulunur?
+= Proton ve nötron | Proton ve elektron | Elektron ve nötron | Yalnızca elektron
+> Elektronlar çekirdeğin çevresindeki katmanlarda bulunur.
+? Negatif yüklü olan parçacık hangisidir?
+= Elektron | Proton | Nötron | Çekirdek
+> Proton pozitif yüklüdür, nötron yüksüzdür.
+? 8 protonu olan nötr bir oksijen atomunun kaç elektronu vardır?
+= 8 | 16 | 4 | 0
+> Nötr atomda proton ve elektron sayıları eşittir.
+F Atomun kütlesinin büyük bölümünü elektronlar oluşturur.
+> Elektronun kütlesi çok küçüktür. Kütlenin neredeyse tamamı çekirdektedir.
+# FB.7.5.2
+? Atomu “içi dolu, bölünemeyen berk küre” olarak düşünen bilim insanı kimdir?
+= John Dalton | Niels Bohr | Ernest Rutherford | J. J. Thomson
+> Dalton’dan sonra atomun daha küçük parçacıklardan oluştuğu anlaşıldı.
+? “Üzümlü kek modeli” hangi bilim insanının atom modelidir?
+= J. J. Thomson | John Dalton | Niels Bohr | Ernest Rutherford
+> Thomson, elektronların pozitif yüklü gövdenin içinde üzüm gibi dağıldığını düşündü.
+? Atom modellerinin zamanla değişmesi neyi gösterir?
+= Bilimsel bilginin yeni kanıtlarla değişebildiğini | Eski bilim insanlarının çalışmadığını | Atomun her yıl değiştiğini | Bilime güvenilemeyeceğini
+> Her yeni deney modeli geliştirmiştir. Değişen atom değil, onun hakkındaki bilgimizdir.
+T Bohr’a göre elektronlar çekirdeğin çevresinde belirli katmanlarda dolanır.
+> Bohr modeli elektronların belirli uzaklıklarda bulunduğunu söyler. Bugünkü model ise elektron bulutudur.
+# FB.7.5.3
+? En az iki atomun bir araya gelmesiyle oluşan gruba ne denir?
+= Molekül | Proton | Çekirdek | Katman
+> Atomlar aynı ya da farklı türden olabilir: O₂ ve H₂O gibi.
+? Bir su molekülü (H₂O) modeli için kaç top gerekir?
+= 2 hidrojen, 1 oksijen | 1 hidrojen, 2 oksijen | 2 hidrojen, 2 oksijen | 1 hidrojen, 1 oksijen
+> Formüldeki küçük 2, hidrojen atomunun sayısını gösterir. Toplam 3 top gerekir.
+? Hangi molekül aynı tür atomlardan oluşur?
+= O₂ | CO₂ | H₂O | NH₃
+> O₂ iki oksijen atomundan oluşur. Diğerlerinde farklı element atomları vardır.
+F Karbondioksit (CO₂) molekülünde toplam 2 atom vardır.
+> 1 karbon ve 2 oksijen olmak üzere 3 atom vardır.
+# FB.7.5.4
+? Aynı tür atomlardan oluşan saf maddeye ne denir?
+= Element | Bileşik | Karışım | Çözelti
+> Bileşikte ise en az iki farklı element belirli oranda birleşir.
+? Aşağıdakilerden hangisi bileşiktir?
+= Su | Demir | Altın | Oksijen gazı
+> Su, hidrojen ve oksijenden oluşur. Demir, altın ve oksijen elementtir.
+? Aşağıdakilerin hangisi saf madde değildir?
+= Limonata | Bakır tel | Damıtılmış su | Karbondioksit
+> Limonata bir karışımdır: su, limon suyu ve şeker içerir.
+T Elementler sembollerle, bileşikler formüllerle gösterilir.
+> Örneğin demirin sembolü Fe, suyun formülü H₂O’dur.
+# FB.7.5.5
+? “Na” hangi elementin sembolüdür?
+= Sodyum | Azot | Neon | Nikel
+> Sodyumun sembolü Latince “natrium” adından gelir. Azotunki N, neonunki Ne’dir.
+? Karbon elementinin sembolü hangisidir?
+= C | K | Ca | Kr
+> Karbon C ile gösterilir. K potasyumun, Ca kalsiyumun sembolüdür.
+? Hangi eşleştirme yanlıştır?
+= Azot – A | Helyum – He | Oksijen – O | Magnezyum – Mg
+> Azotun sembolü N’dir (nitrojen).
+F Element sembolü iki harfliyse iki harf de büyük yazılır.
+> Yalnızca ilk harf büyük yazılır: Al, Cl, Si gibi.
+# FB.7.5.6
+? Periyodik tabloda yatay sıralara ne ad verilir?
+= Periyot | Grup | Sembol | Katman
+> Dikey sütunlara grup denir. Tabloda 7 periyot vardır.
+? Hangi elementler benzer kimyasal özellik gösterir?
+= Aynı gruptakiler | Aynı periyottakiler | Sembolü tek harfli olanlar | Yan yana duranlar
+> Örneğin helyum, neon ve argon aynı gruptadır, hepsi soy gazdır.
+? Periyodik tabloda elementler hangi özelliğe göre sıralanmıştır?
+= Artan proton sayısına | Alfabeye | Bulunuş yılına | Rengine
+> Proton sayısına atom numarası da denir. Hidrojenin atom numarası 1’dir.
+T Periyodik tabloda 18 tane dikey sütun (grup) vardır.
+> Yatay sıra olan periyot sayısı ise 7’dir.
+# FB.7.5.7
+? Sofra tuzunun formülü hangisidir?
+= NaCl | CaO | HCl | NH₃
+> Sodyum ile klorun birleşmesiyle oluşur: sodyum klorür. HCl hidroklorik asittir.
+? CO₂ formülü hangi bileşiğe aittir?
+= Karbondioksit | Karbonmonoksit | Kalsiyum oksit | Amonyak
+> “Di” iki demektir: 1 karbon ve 2 oksijen vardır. Karbonmonoksidin formülü CO’dur.
+? Amonyağın formülü hangisidir?
+= NH₃ | NO₂ | HNO₃ | N₂
+> Amonyak molekülü 1 azot ve 3 hidrojen atomundan oluşur.
+F CO ve CO₂ aynı bileşiğin iki farklı yazılışıdır.
+> Farklı bileşiklerdir. CO (karbonmonoksit) çok zehirlidir, CO₂ ise soluk verirken çıkar.
+# FB.7.5.8
+? Aşağıdakilerden hangisi heterojen karışımdır?
+= Ayran | Tuzlu su | Kolonya | Çelik
+> Ayranın tanecikleri her yere eşit dağılmaz, beklediğinde dibe çöker. Diğerleri homojendir.
+? Homojen karışımların diğer adı nedir?
+= Çözelti | Bileşik | Element | Molekül
+> Çözeltinin her yeri aynı özelliktedir. Şekerli su buna örnektir.
+? Tuzlu suda çözücü ve çözünen hangisidir?
+= Çözücü su, çözünen tuz | Çözücü tuz, çözünen su | İkisi de çözücü | İkisi de çözünen
+> Çözücü genellikle miktarı çok olandır. Tuz suyun içinde dağılır.
+T Temiz ve tozsuz hava homojen bir karışımdır.
+> Hava azot, oksijen ve başka gazların her yere eşit dağıldığı bir karışımdır.
+# FB.7.5.9
+? Hangi şeker aynı miktardaki sıcak çayda en hızlı çözünür?
+= Toz şeker | Küp şeker | Büyük parça akide şekeri | Hiçbiri çözünmez
+> Tanecik küçüldükçe suyla temas yüzeyi artar ve çözünme hızlanır.
+? Elif, “Sıcaklık çözünme hızını etkiler mi?” sorusunu araştırıyor. İki bardakta neyi farklı tutmalıdır?
+= Suyun sıcaklığını | Şekerin miktarını | Suyun miktarını | Şekerin cinsini
+> Yalnızca araştırılan değişken değiştirilir, diğerleri aynı tutulur.
+? Bir bardak suya atılan tuzun daha hızlı çözünmesi için ne yapılmalıdır?
+= Su karıştırılmalı | Su soğutulmalı | Tuz iri parçalar hâlinde atılmalı | Bardak hareketsiz bırakılmalı
+> Karıştırmak tuz taneciklerinin suya daha çabuk dağılmasını sağlar.
+F Soğuk suda şeker, sıcak sudakinden daha hızlı çözünür.
+> Sıcaklık arttıkça tanecikler hızlanır ve şeker daha çabuk çözünür.
+# FB.7.5.10
+? Tuzlu sudan yalnızca tuzu elde etmek için hangi yöntem kullanılır?
+= Buharlaştırma | Mıknatısla ayırma | Yoğunluk farkı | Eleme
+> Su buharlaşınca tuz kapta kalır. Tuz Gölü’nde tuz böyle elde edilir.
+? Su ile zeytinyağı karışımını ayırmada hangi özellikten yararlanılır?
+= Yoğunluk farkından | Mıknatıslanmadan | Renk farkından | Tat farkından
+> Zeytinyağının yoğunluğu daha az olduğu için üstte kalır. Ayırma hunisiyle ayrılır.
+? Kaynama noktaları farklı iki sıvının homojen karışımı hangi yöntemle ayrılır?
+= Damıtma | Eleme | Süzme | Mıknatısla ayırma
+> Önce kaynama noktası düşük olan buharlaşır, sonra soğutulup yeniden sıvı hâle getirilir.
+T Deniz suyundan içme suyu damıtma ile elde edilebilir.
+> Su buharlaşır, tuz geride kalır. Buhar soğutulunca tuzsuz su elde edilir.
+# FB.7.6.1
+? Yün kazağı çıkarırken duyulan çıtırtının nedeni nedir?
+= Elektriklenme | Mıknatıslanma | Buharlaşma | Yankı
+> Sürtünen yüzeylerde yük birikir, küçük kıvılcımlar oluşur.
+? Doğadaki en büyük elektriklenme olaylarından biri hangisidir?
+= Yıldırım | Gökkuşağı | Rüzgâr | Deprem
+> Bulutlardaki yüklerin yeryüzüne boşalması yıldırımdır.
+? Binaları yıldırımdan koruyan araç hangisidir?
+= Paratoner | Barometre | Elektroskop | Ampul
+> Paratoner yükü iletken bir telle toprağa aktarır. Elektroskop cisimlerin yüklü olup olmadığını gösterir.
+F Yıldırım düşerken tek başına duran yüksek bir ağacın altı en güvenli yerdir.
+> Yıldırım çoğu zaman yüksek noktalara düşer. Kapalı bir bina ya da araba daha güvenlidir.
+# FB.7.6.2
+? Balonu saçına sürüp kâğıt parçalarına yaklaştıran öğrenci, balonu hangi yolla elektriklemiştir?
+= Sürtünmeyle | Dokunmayla | Etkiyle | Isıtmayla
+> Sürtünme sırasında elektronlar bir cisimden diğerine geçer.
+? Yüklü bir cisim, nötr iletken bir küreye değdirilirse küre hangi yolla elektriklenir?
+= Dokunmayla | Sürtünmeyle | Etkiyle | Mıknatıslanmayla
+> Yükün bir kısmı küreye geçer. Küre, değen cisimle aynı cins yükle yüklenir.
+? Yüklü çubuk nötr küreye değdirilmeden yaklaştırılıyor ve küredeki yükler iki uçta toplanıyor. Bu hangi elektriklenmedir?
+= Etkiyle elektriklenme | Sürtünmeyle elektriklenme | Dokunmayla elektriklenme | Akımla elektriklenme
+> Cisimler birbirine değmediği için temassız elektriklenmedir.
+F Cisimler elektriklenirken protonlar bir cisimden diğerine geçer.
+> Geçen parçacıklar elektronlardır. Protonlar çekirdektedir ve yer değiştirmez.
+# FB.7.6.3
+? Elektron sayısı proton sayısından fazla olan cismin yükü nedir?
+= Negatif | Pozitif | Nötr | Yüksüz
+> Elektronlar negatif yüklüdür. Fazla olunca cisim de negatif yüklü olur.
+? Birbirini iten iki yüklü balon için ne söylenebilir?
+= Aynı cins yüklüdürler | Zıt cins yüklüdürler | İkisi de nötrdür | Biri nötr, biri yüklüdür
+> Aynı cins yükler birbirini iter, zıt cins yükler birbirini çeker.
+? Nötr bir cisim elektron verirse nasıl yüklenir?
+= Pozitif | Negatif | Yine nötr kalır | Önce negatif, sonra nötr
+> Elektron verince proton sayısı elektron sayısından fazla olur.
+T Nötr bir cisimde de pozitif ve negatif yükler vardır.
+> Nötr cisimde bu yüklerin sayısı eşittir, bu yüzden dışarıya yüksüz görünür.
+# FB.7.7.1
+? Besin zincirinin ilk halkasında her zaman hangi canlılar bulunur?
+= Üreticiler | Otçullar | Etçiller | Ayrıştırıcılar
+> Üreticiler, örneğin bitkiler, fotosentezle kendi besinini yapar.
+? “Ot → çekirge → kurbağa → yılan” zincirinde enerji en çok hangisindedir?
+= Otta | Çekirgede | Kurbağada | Yılanda
+> Her basamakta enerjinin çoğu harcanır. Üst basamaklara az bir kısmı geçer.
+? Aynı zincirde yılanlar azalırsa kısa sürede ilk olarak ne beklenir?
+= Kurbağaların artması | Çekirgelerin artması | Otların yok olması | Kurbağaların azalması
+> Kurbağayı yiyen canlı azalınca kurbağa sayısı artar. Bu da çekirgeleri azaltabilir.
+T Zehirli maddeler besin zincirinin üst basamaklarındaki canlılarda daha çok birikir.
+> Buna biyolojik birikim denir. Üstteki canlı, çok sayıda canlıdan zehri toplar.
+# FB.7.7.2
+? Hangi davranış evde suyu tasarruflu kullanmaya örnektir?
+= Diş fırçalarken musluğu kapatmak | Meyveleri akan suda uzun süre yıkamak | Bulaşığı elde, akan suda yıkamak | Damlayan musluğu bırakmak
+> Diş fırçalarken açık kalan musluk her seferinde litrelerce suyu boşa akıtır.
+? Bir ürünün üretiminden tüketimine kadar harcanan toplam su miktarına ne denir?
+= Su ayak izi | Su döngüsü | Atık su | Yer altı suyu
+> Bir hamburger ya da pamuklu tişört için bile yüzlerce litreden fazla su harcanır.
+? Kaynakları gelecek nesilleri de düşünerek kullanmaya ne denir?
+= Sürdürülebilir yaşam | Sınırsız tüketim | Biyolojik birikim | Enerji akışı
+> Tasarruf, geri dönüşüm ve yenilenebilir enerji bunun parçalarıdır.
+F Dünya’daki suyun büyük bölümü içilebilir tatlı sudur.
+> Suyun yaklaşık %97’si tuzludur. Tatlı suyun da çoğu buzullardadır.

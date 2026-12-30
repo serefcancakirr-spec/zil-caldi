@@ -1,0 +1,360 @@
+# MAT.7.1.1
+? −7 sayısının mutlak değeri kaçtır?
+= 7 | −7 | 0 | 1/7
+> Mutlak değer, sayının sıfıra uzaklığıdır. −7’nin sıfıra uzaklığı 7 birimdir.
+? Aşağıdaki sayılardan hangisi rasyonel sayıdır ama tam sayı değildir?
+= −3/4 | −5 | 0 | 12/4
+> −3/4 iki tam sayının arasındadır. 12/4 sadeleşince 3 olur, yani tam sayıdır.
+? −11/4 rasyonel sayısı sayı doğrusunda hangi iki tam sayının arasındadır?
+= −3 ile −2 | −2 ile −1 | −4 ile −3 | 2 ile 3
+> −11/4 = −2,75’tir. Bu sayı −3 ile −2 arasında yer alır.
+T Her tam sayı aynı zamanda bir rasyonel sayıdır.
+> Her tam sayı, paydası 1 olan bir kesir olarak yazılabilir. Örneğin −5 = −5/1.
+# MAT.7.1.2
+? 3/8 rasyonel sayısının ondalık gösterimi hangisidir?
+= 0,375 | 0,38 | 3,8 | 0,83
+> 3 ÷ 8 = 0,375. Ondalık gösterimi bulmak için payı paydaya böleriz.
+? Aşağıdaki kesirlerden hangisinin ondalık gösterimi devirlidir?
+= 1/3 | 1/4 | 1/5 | 1/8
+> 1 ÷ 3 = 0,333… olur ve 3 rakamı sürekli tekrarlar. Diğerlerinde bölme işlemi biter.
+? 0,777… devirli ondalık gösterimi hangi rasyonel sayıya eşittir?
+= 7/9 | 7/10 | 77/100 | 7/99
+> 7 ÷ 9 = 0,777… 7/10 ise 0,7’dir, yani devretmez.
+F Her rasyonel sayının ondalık gösterimi sonlu bir basamakta biter.
+> Bazıları devirlidir. Örneğin 2/3 = 0,666… hiç bitmez, 6 rakamı tekrarlar.
+# MAT.7.1.3
+? −1/2, −3/4 ve 1/4 sayılarının küçükten büyüğe sıralanışı hangisidir?
+= −3/4 < −1/2 < 1/4 | −1/2 < −3/4 < 1/4 | 1/4 < −1/2 < −3/4 | −3/4 < 1/4 < −1/2
+> Negatif sayılarda sıfırdan uzak olan daha küçüktür. −0,75 < −0,5 < 0,25.
+? Aşağıdaki sayılardan hangisi 2/5 ile 3/5 arasındadır?
+= 1/2 | 1/5 | 3/4 | 7/10
+> 2/5 = 0,4 ve 3/5 = 0,6’dır. 1/2 = 0,5 bu iki sayının arasındadır.
+? Dört şehrin sıcaklıkları −3,5 °C, −1,2 °C, −4,1 °C ve 0,6 °C ölçülmüştür. En soğuk şehrin sıcaklığı kaç °C’dir?
+= −4,1 | −3,5 | −1,2 | 0,6
+> En küçük sayı, sayı doğrusunda en solda olandır: −4,1.
+F −5/6 sayısı −1/6 sayısından büyüktür.
+> −5/6 sayı doğrusunda daha solda, sıfırdan daha uzaktadır. Bu yüzden −1/6’dan küçüktür.
+# MAT.7.1.4
+? 60 sayfalık kitabının önce 1/3’ünü, sonra 1/4’ünü okuyan Defne’nin kaç sayfası kalmıştır? (İki kesir de kitabın tamamına göredir.)
+= 25 | 30 | 35 | 20
+> 60’ın 1/3’ü 20, 1/4’ü 15 sayfadır. 60 − 20 − 15 = 25 sayfa kalır.
+? 4,5 metrelik bir kumaştan her biri 3/4 metre olan kaç parça kesilebilir?
+= 6 | 5 | 4 | 8
+> 4,5 ÷ 3/4 = 9/2 · 4/3 = 6 parça.
+? Sabah −2,5 °C olan sıcaklık öğleye kadar 6 °C artıyor, akşama kadar 4,5 °C azalıyor. Akşam sıcaklık kaç °C olur?
+= −1 | 1 | −8 | 4
+> −2,5 + 6 = 3,5 ve 3,5 − 4,5 = −1 °C.
+T Bir sayıyı 1/2’ye bölmek, o sayıyı 2 ile çarpmakla aynı sonucu verir.
+> Bir kesre bölerken kesri ters çevirip çarparız: 6 ÷ 1/2 = 6 · 2 = 12.
+# MAT.7.1.5
+? Bir sınıfta 12 kız ve 16 erkek öğrenci var. Kızların erkeklere oranı en sade hâliyle nedir?
+= 3/4 | 4/3 | 3/7 | 4/7
+> 12/16 kesri 4 ile sadeleşir: 3/4. 3/7 ise kızların tüm sınıfa oranıdır.
+? Bir araç 4 saatte 280 km yol alıyor. Yolun süreye oranı kaç km/sa’tir?
+= 70 | 7 | 284 | 1120
+> 280 ÷ 4 = 70. Araç bir saatte ortalama 70 km yol almıştır.
+? Limonata için 2 bardak limon suyuna 5 bardak su konuyor. Limon suyunun karışımın tamamına oranı kaçtır?
+= 2/7 | 2/5 | 5/2 | 5/7
+> Karışım 2 + 5 = 7 bardaktır. Oran 2/7 olur. 2/5, limon suyunun suya oranıdır.
+F Bir oranın iki terimine de aynı sayıyı eklersek oran değişmez.
+> Oran, terimler aynı sayıyla çarpılınca ya da bölününce değişmez. 1/2’de terimlere 1 eklersek 2/3 olur.
+# MAT.7.1.6
+? Aşağıdaki durumların hangisinde iki çokluk doğru orantılıdır?
+= Alınan ekmek sayısı ile ödenen ücret | Bir kişinin yaşı ile boyu | İşçi sayısı ile işin bitme süresi | Aracın hızı ile yolculuk süresi
+> Ekmek sayısı 2 katına çıkınca ücret de 2 katına çıkar. Oran hep aynı kalır.
+? x ile y doğru orantılıdır. x = 4 iken y = 10 ise orantı sabiti (y/x) kaçtır?
+= 2,5 | 6 | 40 | 0,4
+> y/x = 10/4 = 2,5. Doğru orantıda bu oran hiç değişmez.
+? 3/5 = x/20 orantısında x kaçtır?
+= 12 | 15 | 18 | 8
+> Payda 5’ten 20’ye 4 katına çıkmış. Pay da 4 katına çıkar: 3 · 4 = 12.
+T İki çokluk doğru orantılıysa grafikleri orijinden (başlangıç noktasından) geçen bir doğrudur.
+> Çokluklardan biri 0 iken diğeri de 0’dır ve ikisi aynı oranda artar.
+# MAT.7.1.7
+? 3 kg elma 90 TL ise aynı elmanın 5 kilogramı kaç TL’dir?
+= 150 | 92 | 120 | 180
+> 1 kg elma 90 ÷ 3 = 30 TL’dir. 5 kg elma 5 · 30 = 150 TL eder.
+? Bir musluk 6 dakikada 48 litre su akıtıyor. Aynı hızla 10 dakikada kaç litre su akıtır?
+= 80 | 52 | 60 | 96
+> Dakikada 48 ÷ 6 = 8 litre akar. 10 dakikada 80 litre eder.
+? 4 kişilik kek için 6 yumurta gerekiyor. Aynı tarifle 10 kişilik kek için kaç yumurta gerekir?
+= 15 | 12 | 16 | 20
+> Kişi başına 6 ÷ 4 = 1,5 yumurta düşer. 10 · 1,5 = 15 yumurta.
+F Ölçeği 1/1000 olan bir planda 3 cm görünen yol, gerçekte 300 metredir.
+> 3 · 1000 = 3000 cm = 30 metre. 300 metre için planda 30 cm gerekirdi.
+# MAT.7.2.1
+? 3x + 5 + 2x − 1 ifadesinin en sade hâli hangisidir?
+= 5x + 4 | 5x + 6 | 9x | 6x + 4
+> Benzer terimler toplanır: 3x + 2x = 5x ve 5 − 1 = 4.
+? 4 · (2x − 3) işleminin sonucu hangisidir?
+= 8x − 12 | 8x − 3 | 6x − 12 | 8x + 12
+> 4, parantezin içindeki iki terimle de çarpılır: 4 · 2x = 8x ve 4 · 3 = 12.
+? Kenar uzunluğu (x + 2) cm olan bir karenin çevresi kaç cm’dir?
+= 4x + 8 | 4x + 2 | x + 8 | 2x + 4
+> Karenin 4 kenarı eşittir: 4 · (x + 2) = 4x + 8.
+F 5x − (x + 3) ifadesi 4x + 3 ifadesine eşittir.
+> Parantezin önündeki eksi iki terimin de işaretini değiştirir: 5x − x − 3 = 4x − 3.
+# MAT.7.2.2
+? Hangi sayının 3 katının 7 fazlası 34’tür?
+= 9 | 11 | 27 | 13
+> 3x + 7 = 34 ise 3x = 27 ve x = 9 olur.
+? Kumbarasında 40 TL olan Can her hafta 15 TL ekliyor. Kaçıncı haftanın sonunda parası 130 TL olur?
+= 6 | 5 | 8 | 9
+> 40 + 15x = 130 ise 15x = 90 ve x = 6.
+? 2x + 1 < 9 eşitsizliğini sağlayan en büyük tam sayı kaçtır?
+= 3 | 4 | 5 | 8
+> 2x < 8 olduğundan x < 4 olur. 4 dâhil değildir, en büyük tam sayı 3’tür.
+T Lunaparkta “boyu en az 120 cm olanlar binebilir” kuralı h ≥ 120 eşitsizliğiyle gösterilir.
+> “En az” sözü 120’yi de içine alır. Bu yüzden ≥ işareti kullanılır.
+# MAT.7.2.3
+? Ardışık iki tam sayının toplamı her zaman nasıl bir sayıdır?
+= Tek sayı | Çift sayı | Asal sayı | 3’ün katı
+> n + (n + 1) = 2n + 1 olur. Bir çift sayının 1 fazlası her zaman tektir.
+? “İki asal sayının toplamı her zaman çifttir.” iddiasını çürüten örnek hangisidir?
+= 2 + 3 = 5 | 3 + 5 = 8 | 5 + 7 = 12 | 7 + 11 = 18
+> Bir iddiayı çürütmek için tek bir ters örnek yeter. 2 ve 3 asaldır ama toplamları tektir.
+? n bir tam sayı olmak üzere, her zaman çift olan ifade hangisidir?
+= 2n + 4 | 2n + 1 | n + 2 | 3n
+> 2n + 4 = 2 · (n + 2) yazılabilir, yani hep 2’nin katıdır.
+F Bir kuralın 3 örnekte doğru çıkması, kuralın her zaman doğru olduğunu kanıtlar.
+> Örnekler tahmin yapmayı sağlar ama kanıt değildir. Kanıt için bütün durumları açıklamak gerekir.
+# MAT.7.2.4
+? Algoritma: “Sayıyı 2 ile çarp, 6 ekle, 2’ye böl.” Bu algoritmaya 5 sayısı girilirse sonuç kaç olur?
+= 8 | 11 | 16 | 5
+> 5 · 2 = 10, 10 + 6 = 16, 16 ÷ 2 = 8.
+? Algoritma: “x’i al, 3 ile çarp, sonuçtan 4 çıkar.” Bu işlemleri gösteren cebirsel ifade hangisidir?
+= 3x − 4 | 3 · (x − 4) | 4 − 3x | x − 12
+> Önce çarpma yapılır: 3x. Sonra 4 çıkarılır: 3x − 4.
+? Algoritma: “Sayı 10’dan büyükse 5 çıkar, değilse 2 ile çarp.” 10 girilirse sonuç kaçtır?
+= 20 | 5 | 15 | 12
+> 10, 10’dan büyük değildir. Bu yüzden “değilse” adımı uygulanır: 10 · 2 = 20.
+T Algoritmada adımların sırasını değiştirmek sonucu değiştirebilir.
+> “3 ekle, 2 ile çarp” ile “2 ile çarp, 3 ekle” farklı sonuç verir: 1 için 8 ve 5.
+# MAT.7.3.1
+? Bir şeklin yansıma dönüşümü sonunda hangisi değişir?
+= Yönü | Alanı | Kenar uzunlukları | Açı ölçüleri
+> Yansımada şekil eş kalır, yalnızca ayna görüntüsü gibi yönü değişir.
+? Simetri doğrusuna 4 cm uzaklıktaki bir nokta ile yansıması arasındaki uzaklık kaç cm’dir?
+= 8 | 4 | 2 | 16
+> Nokta ve yansıması doğruya eşit uzaklıktadır: 4 + 4 = 8 cm.
+? Aynaya tutulan bir kâğıtta “p” harfi, dikey aynada hangi harf gibi görünür?
+= q | b | d | p
+> Dikey aynada sağ ile sol yer değiştirir. “p” harfinin yuvarlağı sola geçer ve “q” olur.
+F Karenin yalnızca 2 simetri doğrusu vardır.
+> Karenin 4 simetri doğrusu vardır: iki köşegeni ve karşılıklı kenarların orta noktalarından geçen iki doğru.
+# MAT.7.3.2
+? Bir doğru parçasını ortasından dik kesen doğruya ne ad verilir?
+= Orta dikme | Açıortay | Köşegen | Teğet
+> Orta dikme, doğru parçasının aynı zamanda simetri doğrusudur.
+? 70°’lik bir açının açıortayı çizilirse oluşan açılardan her biri kaç derece olur?
+= 35 | 70 | 140 | 20
+> Açıortay açıyı iki eş açıya ayırır: 70 ÷ 2 = 35.
+? AB doğru parçasının orta dikmesi üzerindeki bir K noktasının A’ya uzaklığı 9 cm ise B’ye uzaklığı kaç cm’dir?
+= 9 | 4,5 | 18 | 3
+> Orta dikme üzerindeki her nokta doğru parçasının iki ucuna eşit uzaklıktadır.
+T Bir kâğıda çizilen açı, kolları üst üste gelecek şekilde katlanırsa kat izi açıortayı gösterir.
+> Kollar üst üste gelince açı iki eş parçaya ayrılır. Kat izi açının simetri doğrusudur.
+# MAT.7.4.1
+? 3 katlı ve her katında 4 birimküp bulunan bir yapı kaç birimküpten oluşur?
+= 12 | 7 | 16 | 9
+> 3 · 4 = 12 birimküp vardır.
+? Yan yana 3 küp dizilip ortadaki küpün üstüne 1 küp konuyor. Bu yapıya tam üstten bakınca kaç kare görünür?
+= 3 | 4 | 1 | 2
+> Üstteki küp ortadakini kapatır. Üstten yine yan yana 3 kare görünür.
+? Üstten bakınca yan yana 2 kare görünen bir yapının yüksekliği 5 küptür. Bu yapıda en fazla kaç küp olabilir?
+= 10 | 7 | 5 | 25
+> İki sütun vardır ve her biri en fazla 5 küp yüksekliğindedir: 2 · 5 = 10.
+F Önden görünümleri aynı olan iki yapı kesinlikle aynı sayıda küpten oluşur.
+> Arkada kalan küpler önden görünmez. Yapıyı belirlemek için başka yönlerden de bakmak gerekir.
+# MAT.7.4.2
+? Ayrıtları 2 cm, 3 cm ve 4 cm olan dikdörtgenler prizmasının yüzey alanı kaç cm²’dir?
+= 52 | 24 | 26 | 48
+> 2 · (2·3 + 2·4 + 3·4) = 2 · 26 = 52 cm². 24, prizmanın hacmidir.
+? Bir ayrıtı 5 cm olan küpün yüzey alanı kaç cm²’dir?
+= 150 | 125 | 100 | 25
+> Küpün 6 eş yüzü vardır: 6 · 25 = 150 cm².
+? Dikdörtgenler prizmasının açınımında kaç dikdörtgensel bölge bulunur?
+= 6 | 4 | 8 | 12
+> Prizmanın 6 yüzü vardır. 8 köşe, 12 ise ayrıt sayısıdır.
+T Dikdörtgenler prizmasında karşılıklı yüzlerin alanları eşittir.
+> Karşılıklı yüzler eş dikdörtgenlerdir. Bu yüzden üç farklı alan bulunup 2 ile çarpılır.
+# MAT.7.4.3
+? Bir kutunun tabanına 6 eş küp sığıyor ve kutu 4 kat küple tam doluyor. Kutunun hacmi kaç küptür?
+= 24 | 10 | 12 | 20
+> Her katta 6 küp vardır: 6 · 4 = 24 küp.
+? 30 eş küple dolan bir kutunun her katında 10 küp var. Kutu kaç katla dolmuştur?
+= 3 | 20 | 40 | 5
+> 30 ÷ 10 = 3 kat.
+? A kutusu 18, B kutusu 24 eş küple tam doluyor. B’nin hacmi A’nınkinden kaç küp fazladır?
+= 6 | 42 | 8 | 4
+> Aynı büyüklükte küpler kullanıldığı için hacimler karşılaştırılabilir: 24 − 18 = 6.
+F Bir kutu küçük küplerle de büyük küplerle de doldurulsa gereken küp sayısı aynıdır.
+> Küp büyüdükçe daha az küp gerekir. Kutunun hacmi aynı kalır ama küp sayısı değişir.
+# MAT.7.4.4
+? Taban alanı 15 cm² ve yüksekliği 6 cm olan dikdörtgenler prizmasının hacmi kaç cm³’tür?
+= 90 | 21 | 45 | 180
+> Hacim = taban alanı · yükseklik = 15 · 6 = 90 cm³.
+? Hacmi 120 cm³ olan bir prizmanın taban ayrıtları 4 cm ve 6 cm’dir. Yüksekliği kaç cm’dir?
+= 5 | 12 | 20 | 10
+> Taban alanı 4 · 6 = 24 cm². 120 ÷ 24 = 5 cm.
+? Bir küpün bütün ayrıtları 2 katına çıkarılırsa hacmi kaç katına çıkar?
+= 8 | 2 | 4 | 6
+> Üç boyut da 2 katına çıkar: 2 · 2 · 2 = 8.
+T Hacimleri eşit olan iki prizmanın yüzey alanları farklı olabilir.
+> 1×1×8 ile 2×2×2 prizmalarının hacmi 8’dir ama yüzey alanları 34 ve 24’tür.
+# MAT.7.4.5
+? 1 desimetreküp kaç litredir?
+= 1 | 10 | 100 | 1000
+> 1 dm³ = 1 litre. Bir kenarı 10 cm olan küp tam 1 litre su alır.
+? 2,5 metreküp su kaç litredir?
+= 2500 | 250 | 25 | 25 000
+> 1 m³ = 1000 litre olduğundan 2,5 · 1000 = 2500 litre.
+? 330 mL’lik bir içecek kutusunun hacmi kaç cm³’tür?
+= 330 | 33 | 3300 | 3,3
+> 1 mL = 1 cm³ olduğundan sayı değişmez.
+F 1 metreküp, 100 santimetreküpe eşittir.
+> 1 m = 100 cm’dir. 1 m³ = 100 · 100 · 100 = 1 000 000 cm³ eder.
+# MAT.7.4.6
+? Tabanı 50 cm × 40 cm olan akvaryuma 30 cm yüksekliğinde su konuyor. Akvaryumda kaç litre su vardır?
+= 60 | 6 | 600 | 120
+> 50 · 40 · 30 = 60 000 cm³. 1 litre 1000 cm³ olduğundan 60 litre eder.
+? Ayrıtları 10 cm, 20 cm ve 30 cm olan hediye kutusunu tam kaplamak için en az kaç cm² kâğıt gerekir?
+= 2200 | 6000 | 1100 | 3000
+> 2 · (10·20 + 10·30 + 20·30) = 2 · 1100 = 2200 cm². Kaplamada yüzey alanı bulunur.
+? Ayrıtları 40 cm, 30 cm ve 20 cm olan bir koliye, bir ayrıtı 10 cm olan küp kutulardan en çok kaç tane sığar?
+= 24 | 9 | 12 | 90
+> Ayrıtlara sırayla 4, 3 ve 2 kutu sığar: 4 · 3 · 2 = 24.
+T Üstü açık bir kutuyu boyarken gereken boya hesaplanırken 5 yüzün alanı toplanır.
+> Kapalı kutunun 6 yüzü vardır. Üst yüz olmadığı için 5 yüz kalır.
+# MAT.7.4.7
+? Yarıçapı 10 cm olan dairenin alanı kaç cm²’dir? (π = 3 alınız.)
+= 300 | 60 | 30 | 900
+> Alan = π · r² = 3 · 100 = 300 cm². 60, çemberin uzunluğudur.
+? Alanı 48 cm² olan bir dairenin yarıçapı kaç cm’dir? (π = 3 alınız.)
+= 4 | 8 | 16 | 6
+> 3 · r² = 48 ise r² = 16 ve r = 4 cm.
+? Daire çok sayıda eş dilime ayrılıp yan yana dizilirse paralelkenara benzer. Bu şeklin yüksekliği dairenin nesine eşittir?
+= Yarıçapına | Çapına | Çevresine | Alanına
+> Taban çevrenin yarısı (πr), yükseklik ise yarıçaptır (r). Alan πr · r = πr² olur.
+F Bir dairenin yarıçapı 2 katına çıkarsa alanı da 2 katına çıkar.
+> Alan yarıçapın karesine bağlıdır. Yarıçap 2 katına çıkınca alan 4 katına çıkar.
+# MAT.7.4.8
+? Merkez açısı 90° olan daire diliminin alanı, tüm dairenin alanının kaçta kaçıdır?
+= 1/4 | 1/2 | 1/3 | 1/9
+> Tam daire 360°’dir. 90/360 = 1/4.
+? Alanı 120 cm² olan bir dairede 60°’lik dilimin alanı kaç cm²’dir?
+= 20 | 60 | 30 | 2
+> 60/360 = 1/6’dır. 120 ÷ 6 = 20 cm².
+? Uzunluğu 36 cm olan bir çemberde 120°’lik merkez açının gördüğü yay kaç cm’dir?
+= 12 | 18 | 9 | 30
+> 120/360 = 1/3’tür. 36 ÷ 3 = 12 cm.
+T Aynı dairede merkez açısı 2 katına çıkan dilimin alanı da 2 katına çıkar.
+> Dilimin alanı merkez açısıyla doğru orantılıdır.
+# MAT.7.4.9
+? Köşegenleri 6 cm ve 10 cm olan eşkenar dörtgenin alanı kaç cm²’dir?
+= 30 | 60 | 16 | 32
+> Eşkenar dörtgenin alanı köşegenlerin çarpımının yarısıdır: 60 ÷ 2 = 30 cm².
+? Paralel kenarları 5 cm ve 9 cm, yüksekliği 4 cm olan yamuğun alanı kaç cm²’dir?
+= 28 | 56 | 18 | 180
+> (5 + 9) · 4 ÷ 2 = 28 cm².
+? İki eş yamuk uygun şekilde birleştirilirse alan bağıntısını bulmaya yarayan hangi şekil oluşur?
+= Paralelkenar | Üçgen | Daire | Beşgen
+> Paralelkenarın tabanı iki paralel kenarın toplamıdır. Yamuğun alanı bunun yarısıdır.
+F Eşkenar dörtgenin alanı, iki köşegeninin toplamına eşittir.
+> Köşegenler toplanmaz: alan, köşegenlerin çarpımının yarısıdır.
+# MAT.7.4.10
+? Yarıçapı 5 m olan daire biçimindeki havuzun yüzeyi kaç m²’dir? (π = 3 alınız.)
+= 75 | 30 | 15 | 225
+> Alan = 3 · 5 · 5 = 75 m².
+? Yamuk biçimindeki bir tarlanın paralel kenarları 30 m ve 50 m, yüksekliği 20 m’dir. Tarlanın alanı kaç m²’dir?
+= 800 | 1600 | 100 | 1000
+> (30 + 50) · 20 ÷ 2 = 800 m².
+? Alanı 600 cm² olan bir pizza 8 eş dilime ayrılıyor. 3 dilimin alanı kaç cm²’dir?
+= 225 | 75 | 200 | 180
+> Bir dilim 600 ÷ 8 = 75 cm²’dir. 3 dilim 225 cm² eder.
+T Köşegenleri 40 cm ve 60 cm olan eşkenar dörtgen biçimindeki uçurtma için 1200 cm² kâğıt gerekir.
+> 40 · 60 ÷ 2 = 1200 cm². Yapıştırma payı hesaba katılmamıştır.
+# MAT.7.5.1
+? Üçgende bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası hangisidir?
+= Kenarortay | Açıortay | Yükseklik | Orta dikme
+> Kenarortay karşı kenarı iki eş parçaya böler.
+? Bir köşeden karşı kenara çizilen ve bu kenara dik olan doğru parçası hangisidir?
+= Yükseklik | Kenarortay | Açıortay | Köşegen
+> Yükseklik karşı kenarla ya da uzantısıyla 90° yapar.
+? Hangi üçgende bir köşeden çizilen kenarortay, açıortay ve yükseklik her köşe için aynı doğru parçasıdır?
+= Eşkenar üçgen | Dik üçgen | Çeşitkenar üçgen | Geniş açılı üçgen
+> İkizkenar üçgende bu yalnızca bir köşe için, eşkenar üçgende üç köşe için de doğrudur.
+F Bir üçgende yükseklik her zaman üçgenin içinde kalır.
+> Geniş açılı üçgende iki yükseklik dışarıda kalır. Dik üçgende ise dik kenarlar yüksekliktir.
+# MAT.7.5.2
+? ABC üçgeninde BC kenarına ait kenarortayı çizmek için önce ne bulunmalıdır?
+= BC’nin orta noktası | A açısının yarısı | A’dan BC’ye inen dikme | AB’nin uzunluğu
+> Orta nokta bulununca A köşesiyle birleştirilir ve kenarortay çizilmiş olur.
+? Pergel ve cetvelle bir kenarın orta noktasını bulmak için hangi çizimden yararlanılır?
+= Kenarın orta dikmesi | Karşı açının açıortayı | Kenara paralel bir doğru | Üçgenin çevresi
+> Orta dikme kenarı tam ortasından keser. Kesim noktası kenarın orta noktasıdır.
+? ABC üçgeninde AD kenarortay ve BC = 14 cm ise BD kaç cm’dir?
+= 7 | 14 | 28 | 3,5
+> D noktası BC’nin orta noktasıdır: 14 ÷ 2 = 7 cm.
+T Bir üçgenin üç kenarortayı vardır.
+> Her köşeden karşı kenarın orta noktasına bir kenarortay çizilebilir.
+# MAT.7.6.1
+? 4, 6, 7, 7, 11 veri grubunun ortancası kaçtır?
+= 7 | 6 | 11 | 5
+> Sıralı 5 sayının ortasındaki (3.) sayı 7’dir.
+? 5, 8, 10, 13 sayılarının aritmetik ortalaması kaçtır?
+= 9 | 8 | 10 | 36
+> Toplam 36, sayı adedi 4’tür: 36 ÷ 4 = 9.
+? Bir bitkinin boyunun haftalara göre değişimini göstermek için en uygun grafik hangisidir?
+= Çizgi grafiği | Daire grafiği | Çetele tablosu | Venn şeması
+> Çizgi grafiği zamanla değişen sürekli verileri göstermek için uygundur.
+F “Sınıfımızdaki öğrencilerin göz rengi” nicel (sayısal) bir veridir.
+> Göz rengi bir kategoridir. Boy, kütle ve sıcaklık ise nicel veridir.
+# MAT.7.6.2
+? Yalnızca basketbol takımının boyları ölçülüp “Okulumuzun boy ortalaması 185 cm.” deniyor. Buradaki hata nedir?
+= Seçilen grubun okulu temsil etmemesi | Ortalamanın toplanarak bulunması | Boyun santimetreyle ölçülmesi | Verinin nicel olması
+> Basketbolcular genelde uzundur. Örneklem okulun her kesiminden seçilmelidir.
+? 5 kişinin harçlıkları 50, 50, 60, 60 ve 480 TL’dir. Ortalama 140 TL çıkıyor. Tipik harçlığı hangisi daha iyi gösterir?
+= Ortanca (60 TL) | Ortalama (140 TL) | Açıklık (430 TL) | En büyük değer (480 TL)
+> 480 TL gibi uç bir değer ortalamayı yükseltir ama ortancayı pek etkilemez.
+? Bir sütun grafiğinde dikey eksen 0 yerine 90’dan başlıyor. Bu durum okuyucuyu nasıl yanıltabilir?
+= Farklar olduğundan büyük görünür | Sütun sayısı artar | Veriler silinir | Ortalama değişir
+> 92 ile 96 arasındaki küçük fark, sütunların boyunda çok büyük görünür.
+T Ankette “Bu harika kitabı beğendiniz mi?” diye sormak yanlı bir sorudur.
+> “Harika” sözü cevabı yönlendirir. Tarafsız soru şöyledir: “Kitap hakkında ne düşünüyorsunuz?”
+# MAT.7.7.1
+? Bir zar atıldığında 4’ten büyük sayı gelme olasılığı kaçtır?
+= 1/3 | 1/2 | 1/6 | 2/3
+> 4’ten büyük sayılar 5 ve 6’dır: 2/6 = 1/3.
+? Yarın yağmur yağma olasılığı %35 ise yağmama olasılığı yüzde kaçtır?
+= 65 | 35 | 100 | 55
+> İki olasılığın toplamı %100’dür: 100 − 35 = 65.
+? İçinde 3 kırmızı, 5 mavi top olan torbadan bir top çekiliyor. Topun kırmızı olmama olasılığı kaçtır?
+= 5/8 | 3/8 | 3/5 | 5/3
+> Toplam 8 toptan 5’i kırmızı değildir: 1 − 3/8 = 5/8.
+T Bir olayın olma olasılığı 2/5 ise olmama olasılığı 3/5’tir.
+> Bir olayın olma ve olmama olasılıklarının toplamı 1’dir: 1 − 2/5 = 3/5.
+# MAT.7.7.2
+? Bir zar atılıyor. Aşağıdaki olay çiftlerinden hangisi eşit olasılıklıdır?
+= Tek sayı gelmesi – çift sayı gelmesi | 6 gelmesi – 6 gelmemesi | Asal gelmesi – 1 gelmesi | 2’den küçük – 2’den büyük gelmesi
+> 3 tek, 3 çift sayı vardır. İkisinin de olasılığı 3/6 = 1/2’dir.
+? Torbada 4 sarı, 6 yeşil bilye var. Sarı ve yeşil çekme olasılığının eşit olması için torbaya ne eklenmelidir?
+= 2 sarı bilye | 2 yeşil bilye | 4 sarı bilye | 6 yeşil bilye
+> 4 + 2 = 6 sarı olur ve iki rengin sayısı eşitlenir.
+? Bir çark 8 eş bölmeye ayrılmış: 4 kırmızı, 2 mavi, 2 sarı. Hangi iki rengin gelme olasılığı eşittir?
+= Mavi ile sarı | Kırmızı ile mavi | Kırmızı ile sarı | Üçü de eşit
+> Mavi ve sarının ikişer bölmesi vardır, olasılıkları 2/8’dir. Kırmızınınki 4/8’dir.
+F Bir torbada iki renk top varsa bu iki rengin çekilme olasılığı kesinlikle eşittir.
+> Olasılık topların sayısına bağlıdır. 9 mavi, 1 beyaz top varsa olasılıklar eşit olmaz.
+# MAT.7.7.3
+? Bir zar atılıyor. Aşağıdakilerden hangileri ayrık olaylardır?
+= 2 gelmesi – tek sayı gelmesi | Çift sayı – 3’ten büyük sayı gelmesi | Asal sayı – tek sayı gelmesi | 6 gelmesi – çift sayı gelmesi
+> 2 tek sayı değildir, bu iki olayın ortak çıktısı yoktur. Diğerlerinde ortak çıktı vardır.
+? “Zarın üst yüzüne çift sayı gelmesi” ile “asal sayı gelmesi” olaylarının ortak çıktısı kaçtır?
+= 2 | 3 | 4 | 6
+> Çiftler 2, 4, 6; asallar 2, 3, 5’tir. Ortak olan 2’dir, yani olaylar ayrık değildir.
+? 1’den 10’a kadar numaralı kartlardan biri çekiliyor. “5’in katı” olayı hangi olayla ayrıktır?
+= 4’ten küçük sayı | Çift sayı | Tek sayı | 7’den büyük sayı
+> 5’in katları 5 ve 10’dur. 1, 2, 3 ile ortak elemanı yoktur.
+F Ortak çıktısı olan iki olaya ayrık olay denir.
+> Ayrık olayların ortak çıktısı yoktur, aynı anda gerçekleşemezler.

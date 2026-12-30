@@ -1,0 +1,1119 @@
+{
+ "grade": "7",
+ "subject": "İngilizce",
+ "themes": [
+  "1. Appearance and Personality",
+  "2. Sports",
+  "3. Biographies",
+  "4. Wild Animals",
+  "5. Television",
+  "6. Celebrations",
+  "7. Dreams",
+  "8. Public Buildings",
+  "9. Environment",
+  "10. Planets"
+ ],
+ "outcomes": {},
+ "questions": [
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "Ada is ____ than her sister. She makes new friends easily.",
+   "options": [
+    "more outgoing",
+    "outgoing",
+    "the most outgoing",
+    "as outgoing"
+   ],
+   "explanation": "“Than” iki kişiyi karşılaştırır. Uzun sıfatlarda “more” kullanılır: more outgoing than."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "Mert always shares his snacks and helps everyone. He is very ____.",
+   "options": [
+    "generous",
+    "selfish",
+    "stubborn",
+    "punctual"
+   ],
+   "explanation": "“Generous” cömert demektir. Zıt anlamlısı “selfish” (bencil) sözcüğüdür."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "“What does your best friend look like?” Which answer is correct?",
+   "options": [
+    "She is slim with curly hair.",
+    "She likes pizza.",
+    "She is very honest.",
+    "She looks at the board."
+   ],
+   "explanation": "“What … look like?” dış görünüşü sorar. Kişiliği sormak için “What is she like?” deriz."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "Zeynep never comes late to class. She is ____.",
+   "options": [
+    "punctual",
+    "plump",
+    "selfish",
+    "easy-going"
+   ],
+   "explanation": "“Punctual” dakik, yani zamanında gelen kişidir."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "Can is 170 cm and Efe is 160 cm. Which sentence is true?",
+   "options": [
+    "Can is taller than Efe.",
+    "Efe is taller than Can.",
+    "Can is shorter than Efe.",
+    "Efe is as tall as Can."
+   ],
+   "explanation": "Kısa sıfatlara “-er” eklenir: tall → taller than."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "My uncle never changes his mind. He is really ____.",
+   "options": [
+    "stubborn",
+    "honest",
+    "smart",
+    "cute"
+   ],
+   "explanation": "“Stubborn” inatçı demektir. “Change your mind” ise fikrini değiştirmektir."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "“____ is your new teacher like?” “She is friendly and smart.”",
+   "options": [
+    "What",
+    "Who",
+    "Where",
+    "When"
+   ],
+   "explanation": "“What is she like?” bir kişinin nasıl biri olduğunu sorar."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "prompt": "My grandfather has got short ____ and a grey beard.",
+   "options": [
+    "hair",
+    "eyes",
+    "height",
+    "weight"
+   ],
+   "explanation": "Kısa ya da uzun olan “hair” (saç) sözcüğüdür. “Beard” sakal demektir."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "type": "tf",
+   "prompt": "An honest person often tells lies.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Honest” dürüst demektir. Dürüst insanlar yalan söylemez (tell lies)."
+  },
+  {
+   "theme": "1. Appearance and Personality",
+   "type": "tf",
+   "prompt": "“Easy-going” people are usually relaxed and calm.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Easy-going” rahat, uyumlu ve kolay kızmayan kişileri anlatır."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "“How often do you go swimming?” Which answer is correct?",
+   "options": [
+    "Twice a week.",
+    "At the pool.",
+    "With my cousin.",
+    "For two hours."
+   ],
+   "explanation": "“How often” ne sıklıkta demektir. “Twice a week” haftada iki kez anlamına gelir."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "Selin ____ jogging in the park every morning.",
+   "options": [
+    "goes",
+    "go",
+    "going",
+    "is go"
+   ],
+   "explanation": "Özne “Selin” (she) olduğu için geniş zamanda fiil “-es” alır: goes."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "Our team scored 3 goals and the other team scored 1. We ____ them.",
+   "options": [
+    "beat",
+    "lost",
+    "drew",
+    "hurt"
+   ],
+   "explanation": "“Beat” yenmek, “lose” kaybetmek, “draw” berabere kalmaktır."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "The people who watch a match at the stadium are ____.",
+   "options": [
+    "spectators",
+    "referees",
+    "coaches",
+    "players"
+   ],
+   "explanation": "“Spectator” seyirci demektir. “Referee” hakem, “coach” antrenördür."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "Basketball is ____ sport because we play it in a sports hall.",
+   "options": [
+    "an indoor",
+    "an outdoor",
+    "a winter",
+    "a water"
+   ],
+   "explanation": "“Indoor” kapalı alanda, “outdoor” açık havada yapılan demektir."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "Which one is NOT sports equipment?",
+   "options": [
+    "A blanket",
+    "A racket",
+    "A helmet",
+    "Goggles"
+   ],
+   "explanation": "“Equipment” malzeme demektir. “Blanket” battaniyedir."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "He trains hard because he wants to win a gold ____.",
+   "options": [
+    "medal",
+    "goal",
+    "point",
+    "match"
+   ],
+   "explanation": "“Gold medal” altın madalyadır."
+  },
+  {
+   "theme": "2. Sports",
+   "prompt": "“I never eat fast food.” Which sentence has the same meaning?",
+   "options": [
+    "I don’t eat fast food at any time.",
+    "I eat fast food every day.",
+    "I sometimes eat fast food.",
+    "I often eat fast food."
+   ],
+   "explanation": "“Never” hiçbir zaman demektir. Fiil olumlu yazılır ama anlam olumsuzdur."
+  },
+  {
+   "theme": "2. Sports",
+   "type": "tf",
+   "prompt": "“The match ended in a draw” means one team won.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Draw” beraberliktir, yani iki takım da kazanmamıştır."
+  },
+  {
+   "theme": "2. Sports",
+   "type": "tf",
+   "prompt": "“She always is late for training.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Sıklık zarfı “am/is/are”dan sonra gelir: She is always late for training."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "Aziz Sancar ____ in Mardin in 1946.",
+   "options": [
+    "was born",
+    "born",
+    "is born",
+    "were born"
+   ],
+   "explanation": "Doğum için geçmiş zamanda “was / were born” kullanılır. Özne tekil olduğu için “was”."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "Marie Curie ____ to Paris to study at university.",
+   "options": [
+    "moved",
+    "moves",
+    "is moving",
+    "move"
+   ],
+   "explanation": "Geçmişte bitmiş bir olay anlatılıyor. Düzenli fiile “-ed” eklenir: moved."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "“When did she graduate from university?” Which answer is correct?",
+   "options": [
+    "In 1998.",
+    "In Ankara.",
+    "With her friends.",
+    "Because she studied hard."
+   ],
+   "explanation": "“When” zamanı sorar. Yıllarla “in” kullanılır."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "They got married in 2005 and ____ two children.",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "having"
+   ],
+   "explanation": "“Have” fiilinin geçmiş zaman hâli “had”dir."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "The scientist won an important ____ for his work.",
+   "options": [
+    "award",
+    "child",
+    "wedding",
+    "street"
+   ],
+   "explanation": "“Award” ödül demektir. “Prize” de benzer anlamdadır."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "“Did Barış Manço write songs?” Choose the correct short answer.",
+   "options": [
+    "Yes, he did.",
+    "Yes, he was.",
+    "Yes, he does.",
+    "Yes, he wrote."
+   ],
+   "explanation": "“Did” ile başlayan sorulara “did” ile kısa cevap verilir."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "Which is the correct order in a person’s life?",
+   "options": [
+    "be born – grow up – graduate",
+    "graduate – be born – grow up",
+    "grow up – be born – graduate",
+    "graduate – grow up – be born"
+   ],
+   "explanation": "Önce doğar (be born), sonra büyür (grow up), sonra mezun oluruz (graduate)."
+  },
+  {
+   "theme": "3. Biographies",
+   "prompt": "He ____ up in a small village and went to school on foot.",
+   "options": [
+    "grew",
+    "grow",
+    "growed",
+    "grown"
+   ],
+   "explanation": "“Grow” düzensiz bir fiildir. Geçmiş zamanı “grew” olur."
+  },
+  {
+   "theme": "3. Biographies",
+   "type": "tf",
+   "prompt": "“She didn’t went to school.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Didn’t”ten sonra fiil yalın hâlde kullanılır: She didn’t go to school."
+  },
+  {
+   "theme": "3. Biographies",
+   "type": "tf",
+   "prompt": "A biography tells the life story of a real person.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Biography” biyografi, yani bir kişinin yaşam öyküsüdür."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "Dinosaurs are ____. They don’t live on Earth today.",
+   "options": [
+    "extinct",
+    "poisonous",
+    "enormous",
+    "hungry"
+   ],
+   "explanation": "“Extinct” nesli tükenmiş demektir."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "Which animal is a reptile?",
+   "options": [
+    "A crocodile",
+    "A dolphin",
+    "An owl",
+    "A giraffe"
+   ],
+   "explanation": "“Reptile” sürüngendir. Yunus ve zürafa memeli, baykuş kuştur."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "Forests are the natural ____ of many animals.",
+   "options": [
+    "habitats",
+    "cages",
+    "zoos",
+    "prey"
+   ],
+   "explanation": "“Habitat” bir canlının doğal yaşam alanıdır. “Cage” kafestir."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "We ____ hunt wild animals. It is wrong.",
+   "options": [
+    "shouldn’t",
+    "should",
+    "must",
+    "can"
+   ],
+   "explanation": "“Shouldn’t” yapılmaması gereken şeyler için kullanılır."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "“Why did some animals become extinct?” Which answer is correct?",
+   "options": [
+    "Because people hunted them.",
+    "In the jungle.",
+    "Last summer.",
+    "Yes, they did."
+   ],
+   "explanation": "“Why” neden diye sorar, cevap “because” ile başlar."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "A lion hunts zebras. The zebra is the lion’s ____.",
+   "options": [
+    "prey",
+    "habitat",
+    "friend",
+    "cage"
+   ],
+   "explanation": "“Prey” av demektir. Avlanan hayvana denir."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "Some snakes are ____. Their bite can kill a person.",
+   "options": [
+    "poisonous",
+    "friendly",
+    "tiny",
+    "extinct"
+   ],
+   "explanation": "“Poisonous” zehirli demektir. “Bite” ısırık anlamındadır."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "prompt": "“What should we do to protect wildlife?” Choose the best answer.",
+   "options": [
+    "We should protect forests.",
+    "We should cut down trees.",
+    "We should put them in cages.",
+    "We should buy fur coats."
+   ],
+   "explanation": "“Protect” korumaktır. Ormanlar yok olursa hayvanlar yuvasız kalır."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "type": "tf",
+   "prompt": "Dolphins and elephants are mammals.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Mammal” memeli demektir. İkisi de yavrularını sütle besler."
+  },
+  {
+   "theme": "4. Wild Animals",
+   "type": "tf",
+   "prompt": "“Tigers lives in Asia.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Özne çoğul (tigers) olduğu için fiile “-s” eklenmez: Tigers live in Asia."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "I prefer documentaries ____ soap operas.",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "then"
+   ],
+   "explanation": "“Prefer A to B” A’yı B’ye tercih etmek demektir."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "A programme about real animals, places or history is a ____.",
+   "options": [
+    "documentary",
+    "sitcom",
+    "quiz show",
+    "commercial"
+   ],
+   "explanation": "“Documentary” belgesel demektir. “Sitcom” durum komedisidir."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "Contestants answer questions and win money. What are you watching?",
+   "options": [
+    "A quiz show",
+    "The news",
+    "A cartoon",
+    "A documentary"
+   ],
+   "explanation": "“Contestant” yarışmacıdır. “Quiz show” bilgi yarışmasıdır."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "“____ you watch the match last night?” “Yes, it was fantastic!”",
+   "options": [
+    "Did",
+    "Do",
+    "Are",
+    "Were"
+   ],
+   "explanation": "“Last night” geçmiş zamanı gösterir. Soru “Did” ile kurulur."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "I want to change the channel. Where is the ____?",
+   "options": [
+    "remote control",
+    "director",
+    "series",
+    "sitcom"
+   ],
+   "explanation": "“Remote control” uzaktan kumandadır. “Channel” kanal demektir."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "The companies use ____ to sell their products on TV.",
+   "options": [
+    "commercials",
+    "episodes",
+    "talk shows",
+    "cartoons"
+   ],
+   "explanation": "“Commercial” televizyon reklamıdır."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "“What do you think about reality shows?” Choose the best answer.",
+   "options": [
+    "I think they are boring.",
+    "I watched it at nine.",
+    "They are on the table.",
+    "Yes, I do."
+   ],
+   "explanation": "“What do you think about…?” görüş sorar. Cevap “I think…” ile başlar."
+  },
+  {
+   "theme": "5. Television",
+   "prompt": "My sister can’t ____ for the new episode. She is very excited.",
+   "options": [
+    "wait",
+    "watch",
+    "want",
+    "walk"
+   ],
+   "explanation": "“I can’t wait for it” sabırsızlıkla bekliyorum demektir."
+  },
+  {
+   "theme": "5. Television",
+   "type": "tf",
+   "prompt": "A director is a person who only watches films.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Director” yönetmendir: filmi ya da diziyi yönetir."
+  },
+  {
+   "theme": "5. Television",
+   "type": "tf",
+   "prompt": "You can learn what happened in the world today from the news.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“News” haberler demektir ve tekil fiille kullanılır: The news is on."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "“Would you like some cake?” Choose the polite refusal.",
+   "options": [
+    "No, thanks. I’m full.",
+    "Yes, please.",
+    "I like cakes.",
+    "Here you are."
+   ],
+   "explanation": "“Refuse” geri çevirmek demektir. “I’m full” tokum anlamına gelir."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "First, write the guest list. ____, send the invitations.",
+   "options": [
+    "Then",
+    "Finally",
+    "Because",
+    "But"
+   ],
+   "explanation": "“First – then – finally” işlerin sırasını anlatır."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "A person who comes to your party is a ____.",
+   "options": [
+    "guest",
+    "host",
+    "waiter",
+    "present"
+   ],
+   "explanation": "“Guest” misafir, “host” ev sahibidir."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "Let’s ____ the room with balloons and lights.",
+   "options": [
+    "decorate",
+    "refuse",
+    "attend",
+    "invite"
+   ],
+   "explanation": "“Decorate” süslemek demektir."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "We need ____ lemonade for the party, but only one cake.",
+   "options": [
+    "some",
+    "many",
+    "a",
+    "an"
+   ],
+   "explanation": "“Lemonade” sayılamaz bir isimdir. Olumlu cümlede “some” kullanılır."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "I bought a present for Ela. Can you help me ____ it?",
+   "options": [
+    "wrap",
+    "attend",
+    "invite",
+    "drink"
+   ],
+   "explanation": "“Wrap” paketlemek, hediyeyi kâğıda sarmaktır."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "“Would you like to come to my birthday party?” Choose the best answer.",
+   "options": [
+    "I’d love to. When is it?",
+    "I like your birthday.",
+    "No, I didn’t.",
+    "It was great."
+   ],
+   "explanation": "Davet kabul ederken “I’d love to” deriz."
+  },
+  {
+   "theme": "6. Celebrations",
+   "prompt": "There aren’t ____ glasses on the table. We need more.",
+   "options": [
+    "many",
+    "much",
+    "a",
+    "some"
+   ],
+   "explanation": "“Glasses” sayılabilir ve çoğuldur. Olumsuz cümlede “many” kullanılır."
+  },
+  {
+   "theme": "6. Celebrations",
+   "type": "tf",
+   "prompt": "Tea and lemonade are kinds of decorations.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bunlar “beverage”, yani içecektir. Süslemeye “decoration” denir."
+  },
+  {
+   "theme": "6. Celebrations",
+   "type": "tf",
+   "prompt": "If you “attend” a party, you go to it.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Attend” katılmak demektir."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "I think people ____ on Mars in the future.",
+   "options": [
+    "will live",
+    "lived",
+    "live yesterday",
+    "are living now"
+   ],
+   "explanation": "Gelecekle ilgili tahminlerde “will + fiil” kullanılır."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "“Will it rain tomorrow?” “I hope ____. We want to go on a picnic.”",
+   "options": [
+    "not",
+    "so",
+    "yes",
+    "too"
+   ],
+   "explanation": "“I hope not” umarım öyle olmaz, “I hope so” umarım öyle olur demektir."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "I’m not sure, but I ____ become an engineer.",
+   "options": [
+    "may",
+    "will definitely",
+    "must",
+    "did"
+   ],
+   "explanation": "“May” emin olmadığımız olasılıklar için kullanılır."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "My ____ for the future is to be a pilot.",
+   "options": [
+    "dream",
+    "trick",
+    "guess",
+    "channel"
+   ],
+   "explanation": "“Dream” hem rüya hem de hayal demektir."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "In 2050, books ____ disappear. I’m sure people will always read.",
+   "options": [
+    "won’t",
+    "will",
+    "may",
+    "can"
+   ],
+   "explanation": "“Won’t = will not”. İkinci cümle kitapların kaybolmayacağını gösterir."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "“What will your life be like in ten years?” Choose the best answer.",
+   "options": [
+    "I will probably have a good job.",
+    "I had a good job.",
+    "I have a good job now.",
+    "I was a good student."
+   ],
+   "explanation": "“Will” ile sorulan soruya “will” ile cevap verilir. “Probably” muhtemelen demektir."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "There won’t be any wars. The world will be a ____ place.",
+   "options": [
+    "peaceful",
+    "dangerous",
+    "noisy",
+    "polluted"
+   ],
+   "explanation": "“Peaceful” barış dolu, huzurlu demektir."
+  },
+  {
+   "theme": "7. Dreams",
+   "prompt": "To “predict” means to say what will happen in the ____.",
+   "options": [
+    "future",
+    "past",
+    "morning",
+    "kitchen"
+   ],
+   "explanation": "“Predict” tahmin etmek, önceden söylemektir."
+  },
+  {
+   "theme": "7. Dreams",
+   "type": "tf",
+   "prompt": "“She will goes to university.” is a correct sentence.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Will”den sonra fiil yalın kullanılır: She will go to university."
+  },
+  {
+   "theme": "7. Dreams",
+   "type": "tf",
+   "prompt": "“I will definitely pass the exam” means the speaker is sure.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Definitely” kesinlikle demektir. “Probably”den daha güçlüdür."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "Why did you go to the post office? — I went there ____ a letter.",
+   "options": [
+    "to send",
+    "sent",
+    "for send",
+    "sends"
+   ],
+   "explanation": "Bir işi hangi amaçla yaptığımızı “to + fiil” ile anlatırız: to send (göndermek için)."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "I have a headache. I’m going to the ____ to get some medicine.",
+   "options": [
+    "chemist’s",
+    "bakery",
+    "city hall",
+    "art gallery"
+   ],
+   "explanation": "“Chemist’s” eczanedir. “Bakery” fırın demektir."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "Where can you buy fresh bread?",
+   "options": [
+    "At a bakery",
+    "At a fire station",
+    "At a bus stop",
+    "At a library"
+   ],
+   "explanation": "“Bakery” ekmek ve pasta satılan yerdir."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "Someone stole my bike. I should go to the ____.",
+   "options": [
+    "police station",
+    "amusement park",
+    "music store",
+    "bookshop"
+   ],
+   "explanation": "“Steal – stole” çalmaktır. Hırsızlık polis merkezine bildirilir."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "They went to the art gallery ____ the paintings.",
+   "options": [
+    "to see",
+    "saw",
+    "for see",
+    "seeing to"
+   ],
+   "explanation": "Amaç bildirmek için “to + yalın fiil” kullanılır."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "Which place is the best for riding a roller coaster?",
+   "options": [
+    "An amusement park",
+    "A municipality",
+    "A grocery",
+    "A hospital"
+   ],
+   "explanation": "“Amusement park” lunapark demektir. “Roller coaster” hız trenidir."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "Firefighters work at a ____.",
+   "options": [
+    "fire station",
+    "movie theater",
+    "coffee shop",
+    "department store"
+   ],
+   "explanation": "“Firefighter” itfaiyeci, “fire station” itfaiye binasıdır."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "prompt": "“____ did you go to the library?” “To borrow a book.”",
+   "options": [
+    "Why",
+    "Where",
+    "Who",
+    "When"
+   ],
+   "explanation": "Cevap bir amaç bildirdiği için soru “Why” (neden) ile kurulur."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "type": "tf",
+   "prompt": "You can buy clothes, shoes and toys in a department store.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Department store” farklı bölümleri olan büyük mağazadır."
+  },
+  {
+   "theme": "8. Public Buildings",
+   "type": "tf",
+   "prompt": "People go to the bakery to watch a film.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Film izlemek için “movie theater / cinema”ya gidilir."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "We should ____ paper, glass and plastic to reduce waste.",
+   "options": [
+    "recycle",
+    "pollute",
+    "destroy",
+    "burn"
+   ],
+   "explanation": "“Recycle” geri dönüştürmektir. “Waste” atık demektir."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "Wind and solar energy are ____ energy sources.",
+   "options": [
+    "renewable",
+    "dirty",
+    "extinct",
+    "noisy"
+   ],
+   "explanation": "“Renewable” yenilenebilir demektir. Rüzgâr ve güneş tükenmez."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "We ____ stop polluting the rivers. It is very important!",
+   "options": [
+    "must",
+    "mustn’t",
+    "can’t",
+    "don’t"
+   ],
+   "explanation": "“Must” zorunluluk bildirir. “Pollute” kirletmektir."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "The Earth is getting hotter. What is the name of this problem?",
+   "options": [
+    "Global warming",
+    "Recycling",
+    "Solar energy",
+    "Clean air"
+   ],
+   "explanation": "“Global warming” küresel ısınmadır."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "Which one is an eco-friendly habit?",
+   "options": [
+    "Going to school by bike",
+    "Leaving the lights on",
+    "Using a new plastic bag every day",
+    "Throwing litter in the sea"
+   ],
+   "explanation": "“Eco-friendly” çevre dostu demektir."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "Put the steps in order to grow a plant: water it / get a seed / plant it.",
+   "options": [
+    "get a seed – plant it – water it",
+    "water it – get a seed – plant it",
+    "plant it – water it – get a seed",
+    "water it – plant it – get a seed"
+   ],
+   "explanation": "Önce tohum alınır, ekilir, sonra sulanır."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "Turn off the tap while you brush your teeth. You will ____ water.",
+   "options": [
+    "save",
+    "waste",
+    "drink",
+    "boil"
+   ],
+   "explanation": "“Save water” su tasarrufu yapmak, “waste water” suyu boşa harcamaktır."
+  },
+  {
+   "theme": "9. Environment",
+   "prompt": "Forests are important ____ they give us oxygen.",
+   "options": [
+    "because",
+    "but",
+    "so",
+    "or"
+   ],
+   "explanation": "“Because” sebep bildirir: Çünkü bize oksijen verirler."
+  },
+  {
+   "theme": "9. Environment",
+   "type": "tf",
+   "prompt": "Using cars more helps to reduce air pollution.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Arabalar havayı kirletir. Toplu taşıma (public transportation) kullanmak kirliliği azaltır."
+  },
+  {
+   "theme": "9. Environment",
+   "type": "tf",
+   "prompt": "“Protect the environment” means to keep nature safe.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Protect” korumak, “environment” çevre demektir."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "Jupiter is the ____ planet in our solar system.",
+   "options": [
+    "largest",
+    "larger",
+    "large",
+    "most large"
+   ],
+   "explanation": "Bütün gezegenler arasında en büyük olduğu için “the largest” kullanılır."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "Mars is ____ than Jupiter.",
+   "options": [
+    "smaller",
+    "small",
+    "the smallest",
+    "more small"
+   ],
+   "explanation": "İki gezegen karşılaştırılıyor. Kısa sıfata “-er” eklenir: smaller than."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "The Earth goes round the Sun. This path is its ____.",
+   "options": [
+    "orbit",
+    "surface",
+    "gravity",
+    "meteor"
+   ],
+   "explanation": "“Orbit” yörünge demektir. “Surface” yüzeydir."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "Astronauts float in the space station. On Earth, ____ pulls us down.",
+   "options": [
+    "gravity",
+    "light",
+    "evidence",
+    "the galaxy"
+   ],
+   "explanation": "“Gravity” yer çekimidir."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "“____ there any water on the surface of Mars?” “Yes, there is some ice.”",
+   "options": [
+    "Is",
+    "Are",
+    "Has",
+    "Does"
+   ],
+   "explanation": "“Water” sayılamaz bir isimdir, bu yüzden “Is there any…?” kullanılır."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "Which planet is the closest to the Sun?",
+   "options": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Neptune"
+   ],
+   "explanation": "“The closest” en yakın demektir. Güneş’e en uzak gezegen Neptune’dür."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "Astronomers use telescopes to ____ the stars.",
+   "options": [
+    "observe",
+    "rescue",
+    "wrap",
+    "attend"
+   ],
+   "explanation": "“Observe” gözlemlemek demektir. “Rescue” kurtarmaktır."
+  },
+  {
+   "theme": "10. Planets",
+   "prompt": "Scientists ____ Pluto in 1930.",
+   "options": [
+    "discovered",
+    "discover",
+    "are discovering",
+    "will discover"
+   ],
+   "explanation": "1930 geçmişte olduğu için geçmiş zaman kullanılır: discovered."
+  },
+  {
+   "theme": "10. Planets",
+   "type": "tf",
+   "prompt": "The Moon is a planet.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ay, Dünya’nın uydusudur. İngilizcede “moon” uydu anlamına da gelir."
+  },
+  {
+   "theme": "10. Planets",
+   "type": "tf",
+   "prompt": "Our solar system is bigger than our galaxy.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Güneş Sistemi, Samanyolu Galaksisi’nin (the Milky Way) küçük bir parçasıdır."
+  }
+ ]
+}

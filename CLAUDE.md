@@ -73,5 +73,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   subject teachers' check still open (PDFs from make-review; with a git ref it prints only the questions added after it). New blocks go at the END
   of a file so the review codes (e.g. KİM10-5) never change.
 - Practising alone and QR codes: built and tested; tested and approved by the teacher.
-- Wishes of the teacher for later (plan and samples first): more questions, and grades 5-7 (middle school).
-- Next: 2C trial in class; proposed order for questions: grade 7, then 6 and 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.
+- Grade 7 (30 Dec 2026, list and 12 samples approved, 1A 2A): 596 own questions, the site has none for this grade. Maarif: Matematik 30,
+  Fen 35, Sosyal Bilgiler 17, Din Kültürü 17 outcomes, 4 questions each (3 + 1 Doğru/Yanlış); outcome texts and themes in
+  `scripts/own/outcomes-7.json`. Türkçe 10 language topics and İngilizce 10 units, 10 questions each. İngilizce follows the 10 units of the
+  2026-2027 frame plan (Appearance and Personality … Planets), not the 8 Maarif themes (teacher's choice). Subject teachers' check open.
+  Never name an option by its place in an explanation ("ikinci cümle"): options are mixed.
+- Wishes of the teacher for later (plan and samples first): more questions, and grades 5-6.
+- Next: 2C trial in class; proposed order for questions: grade 6, then 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

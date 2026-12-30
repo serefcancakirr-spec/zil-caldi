@@ -1,0 +1,849 @@
+{
+ "grade": "7",
+ "subject": "Sosyal Bilgiler",
+ "themes": [
+  "Birlikte Yaşamak",
+  "Evimiz Dünya",
+  "Ortak Mirasımız",
+  "Yaşayan Demokrasimiz",
+  "Hayatımızdaki Ekonomi",
+  "Teknoloji ve Sosyal Bilimler"
+ ],
+ "outcomes": {
+  "SB.7.1.1": "Dâhil olduğu gruplarda ve sosyal hayatta etkili iletişimin önemini sorgulayabilme",
+  "SB.7.1.2": "Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme",
+  "SB.7.1.3": "Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme",
+  "SB.7.2.1": "Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme",
+  "SB.7.2.2": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme",
+  "SB.7.3.1": "Osmanlı Devleti’nin cihan devleti hâline gelmesini sağlayan politikaları sorgulayabilme",
+  "SB.7.3.2": "Değişen dünya dengeleri karşısında Osmanlı Devleti’nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme",
+  "SB.7.3.3": "Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme",
+  "SB.7.4.1": "Türkiye Cumhuriyeti’nin temel niteliklerini özetleyebilme",
+  "SB.7.4.2": "Türkiye Cumhuriyeti Devleti’nin yönetim yapısını çözümleyebilme",
+  "SB.7.4.3": "Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme",
+  "SB.7.4.4": "Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme",
+  "SB.7.5.1": "Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme",
+  "SB.7.5.2": "Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme",
+  "SB.7.6.1": "Bilimsel ve teknolojik gelişmelerin gelecekteki toplum hayatına etkilerine ilişkin öngörüde bulunabilme",
+  "SB.7.6.2": "Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme",
+  "SB.7.6.3": "Toplumsal hayatta karşılaşabileceği bir probleme yönelik bilimsel sorgulama yapabilme"
+ },
+ "questions": [
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.1",
+   "prompt": "Karşımızdakinin duygusunu onun yerine kendimizi koyarak anlamaya ne denir?",
+   "options": [
+    "Empati",
+    "Ön yargı",
+    "Eleştiri",
+    "Rekabet"
+   ],
+   "explanation": "Empati, iletişimde karşıdakinin kendini anlaşılmış hissetmesini sağlar."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.1",
+   "prompt": "Hangisi etkin (iyi) bir dinleyicinin davranışıdır?",
+   "options": [
+    "Göz teması kurup sözü kesmeden dinlemek",
+    "Dinlerken telefona bakmak",
+    "Sözü yarıda kesmek",
+    "Hemen öğüt vermek"
+   ],
+   "explanation": "Etkin dinleyen kişi karşıdakine değer verdiğini gösterir ve anlamadığını sorar."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.1",
+   "prompt": "Jest, mimik ve duruş hangi iletişim türünün ögeleridir?",
+   "options": [
+    "Sözsüz iletişim",
+    "Yazılı iletişim",
+    "Sözlü iletişim",
+    "Kitle iletişimi"
+   ],
+   "explanation": "Beden dilimiz de mesaj verir. Kollarını kavuşturup başını çevirmek ilgisizlik gösterebilir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.1",
+   "type": "tf",
+   "prompt": "“Beni hiç dinlemiyorsun!” demek, ben diline örnektir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu cümle karşıdakini suçlayan sen dilidir. Ben dili duyguyu anlatır: “Dinlenmediğimde üzülüyorum.”"
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.2",
+   "prompt": "Kaldırımlardaki kabartmalı sarı çizgiler en çok kimlerin yolunu bulmasını kolaylaştırır?",
+   "options": [
+    "Görme engelli bireylerin",
+    "Bisiklet sürenlerin",
+    "Otobüs şoförlerinin",
+    "İşitme engelli bireylerin"
+   ],
+   "explanation": "Bu çizgilere hissedilebilir yüzey denir. Üzerlerine araç ya da eşya bırakılmamalıdır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.2",
+   "prompt": "Herkesin eğitim, iş ve hizmetlere erişmede aynı imkâna sahip olmasına ne denir?",
+   "options": [
+    "Fırsat eşitliği",
+    "Rekabet",
+    "Tüketim",
+    "Ayrıcalık"
+   ],
+   "explanation": "Bunun için bazı kişilere ek destek gerekebilir: rampa, sesli kitap, işaret dili gibi."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.2",
+   "prompt": "İşitme engelli bir arkadaşın konferansa eşit katılması için en uygun çözüm hangisidir?",
+   "options": [
+    "İşaret dili çevirmeni ve alt yazı",
+    "Salona rampa yapılması",
+    "Kabartma (Braille) yazılı kitap",
+    "Mikrofon sesinin açılması"
+   ],
+   "explanation": "Her ihtiyaç farklıdır. Rampa tekerlekli sandalye, Braille yazı ise görme engelliler içindir."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.2",
+   "type": "tf",
+   "prompt": "Okula rampa yapmak, yürüyebilen öğrencilere haksızlıktır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Rampa herkesin okula girebilmesini sağlar. Bebek arabası olan ya da ayağı incinen biri de kullanır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.3",
+   "prompt": "Tekâlif-i Millîye Emirleri’nde halkın elindeki malzemeyi orduyla paylaşması hangi değerin göstergesidir?",
+   "options": [
+    "Dayanışma ve vatanseverlik",
+    "Rekabet",
+    "Tüketim alışkanlığı",
+    "Tarafsızlık"
+   ],
+   "explanation": "Sakarya Savaşı öncesinde halk yiyecek, giyecek ve araçlarıyla orduya destek oldu."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.3",
+   "prompt": "6 Şubat 2023 depremlerinden sonra halkın yardım toplaması ve bölgeye koşması neyi gösterir?",
+   "options": [
+    "Millî birlik ve yardımlaşmayı",
+    "Küresel rekabeti",
+    "Tüketim artışını",
+    "Göçün azaldığını"
+   ],
+   "explanation": "Türk toplumu zor günlerde bir araya gelerek yaraları birlikte sarar."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.3",
+   "prompt": "15 Temmuz 2016’da halk hangi amaçla meydanlara çıkmıştır?",
+   "options": [
+    "Darbe girişimine karşı demokrasiyi savunmak",
+    "Seçim sonucunu kutlamak",
+    "Bayram törenine katılmak",
+    "Vergileri protesto etmek"
+   ],
+   "explanation": "15 Temmuz, Demokrasi ve Millî Birlik Günü olarak anılır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.3",
+   "type": "tf",
+   "prompt": "Millî Mücadele’de kadınlar cepheye cephane taşıyarak da görev almıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Şerife Bacı ve Kara Fatma gibi isimler bu fedakârlığın simgelerindendir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.1",
+   "prompt": "Ülkelerin ekonomik, kültürel ve teknolojik olarak birbirine daha çok bağlanmasına ne denir?",
+   "options": [
+    "Küreselleşme",
+    "Kentleşme",
+    "Merkezîleşme",
+    "Sömürgecilik"
+   ],
+   "explanation": "İletişim ve ulaşım araçlarının gelişmesi küreselleşmeyi hızlandırmıştır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.1",
+   "prompt": "Hangisi küreselleşmenin olumsuz etkilerinden biri olabilir?",
+   "options": [
+    "Yerel kültürlerin zayıflaması",
+    "Bilgiye hızlı ulaşılması",
+    "Ülkeler arası ticaretin artması",
+    "Yurt dışında eğitim imkânı"
+   ],
+   "explanation": "Dünyanın her yerinde aynı ürün ve alışkanlıklar yayılınca yerel olanlar unutulabilir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.1",
+   "prompt": "Bir öğrencinin Japonya’daki arkadaşıyla çevrim içi proje yapması hangi gelişmenin sonucudur?",
+   "options": [
+    "İletişim teknolojilerinin gelişmesi",
+    "Nüfusun azalması",
+    "Sınırların kapanması",
+    "Tarımın yaygınlaşması"
+   ],
+   "explanation": "İnternet, uzaklıkları önemsiz hâle getirerek insanları birbirine bağlar."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.1",
+   "type": "tf",
+   "prompt": "Küreselleşme yalnızca ekonomiyi etkiler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kültür, eğitim, moda, müzik, bilim ve günlük yaşam da küreselleşmeden etkilenir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.2",
+   "prompt": "Afet yaşayan ülkelere arama kurtarma ekibi gönderen kurumumuz hangisidir?",
+   "options": [
+    "AFAD",
+    "RTÜK",
+    "TÜİK",
+    "ÖSYM"
+   ],
+   "explanation": "Türkiye afetlerde AFAD, Türk Kızılay ve sivil toplum kuruluşlarıyla başka ülkelere yardım eder."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.2",
+   "prompt": "Türkiye’nin 1952’de üye olduğu savunma örgütü hangisidir?",
+   "options": [
+    "NATO",
+    "UNESCO",
+    "UNICEF",
+    "Avrupa Birliği"
+   ],
+   "explanation": "NATO üyeleri birbirinin güvenliğini korumayı kabul eder. Türkiye Avrupa Birliği üyesi değildir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.2",
+   "prompt": "Hangisi tüm dünyayı ilgilendiren küresel bir sorundur?",
+   "options": [
+    "İklim değişikliği",
+    "Bir mahallenin su kesintisi",
+    "Bir okulun boya ihtiyacı",
+    "Bir caddenin trafik yoğunluğu"
+   ],
+   "explanation": "Küresel sorunları tek bir ülke çözemez, ülkelerin iş birliği gerekir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.7.2.2",
+   "type": "tf",
+   "prompt": "Türkiye, gelişmekte olan ülkelere TİKA aracılığıyla kalkınma yardımı yapar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "TİKA okul, hastane ve su kuyusu gibi projeleri destekleyen kurumumuzdur."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.1",
+   "prompt": "Osmanlı Devleti’nin fethettiği yerlerdeki halka hoşgörülü davranma politikasına ne denir?",
+   "options": [
+    "İstimalet",
+    "İskân",
+    "Tımar",
+    "Devşirme"
+   ],
+   "explanation": "İnanç ve geleneklerine karışılmayan halk Osmanlı yönetimini daha kolay benimsedi."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.1",
+   "prompt": "Fethedilen topraklara Türk ailelerin yerleştirilmesi hangi politikadır?",
+   "options": [
+    "İskân",
+    "İstimalet",
+    "Lonca",
+    "Kapitülasyon"
+   ],
+   "explanation": "İskân, yeni alınan bölgelerin Türkleşmesini ve kalıcı olmasını sağladı."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.1",
+   "prompt": "1453’te İstanbul’u fethederek Osmanlı’nın cihan devleti olma yolunu açan padişah kimdir?",
+   "options": [
+    "Fatih Sultan Mehmet",
+    "Yavuz Sultan Selim",
+    "Orhan Bey",
+    "Kanuni Sultan Süleyman"
+   ],
+   "explanation": "Fetihle İstanbul başkent oldu ve ticaret yollarının denetimi Osmanlı’ya geçti."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.1",
+   "type": "tf",
+   "prompt": "Osmanlı Devleti fethettiği yerlerde halkın hepsini din değiştirmeye zorlamıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İstimalet politikası gereği halk kendi dinini ve geleneğini yaşamayı sürdürdü."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.2",
+   "prompt": "Osmanlı’da ilk Türkçe kitapları basan matbaa hangi dönemde açılmıştır?",
+   "options": [
+    "Lale Devri",
+    "Kuruluş Dönemi",
+    "Tanzimat Dönemi",
+    "Fetret Devri"
+   ],
+   "explanation": "İbrahim Müteferrika ile Said Efendi’nin matbaası 1727’de kuruldu. İlk kitap 1729’da basıldı."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.2",
+   "prompt": "1839’da ilan edilen ve herkesin can, mal ve namus güvenliğini güvence altına alan belge hangisidir?",
+   "options": [
+    "Tanzimat Fermanı",
+    "Kanunuesasi",
+    "Sened-i İttifak",
+    "Karlofça Antlaşması"
+   ],
+   "explanation": "Ferman, padişahın gücünün kanunla sınırlanması yolunda önemli bir adımdır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.2",
+   "prompt": "III. Selim’in kurduğu Batı tarzı eğitimli ordunun adı nedir?",
+   "options": [
+    "Nizam-ı Cedit",
+    "Yeniçeri Ocağı",
+    "Akıncılar",
+    "Sipahiler"
+   ],
+   "explanation": "“Yeni düzen” demektir. Amaç, askerî alanda geri kalmanın önüne geçmekti."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.2",
+   "type": "tf",
+   "prompt": "Osmanlı yeniliklerinin önemli bir nedeni, savaşlarda alınan yenilgilerdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu yüzden ilk yenilikler çoğunlukla askerî alanda yapılmıştır."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.3",
+   "prompt": "Süleymaniye ve Selimiye camilerinin mimarı kimdir?",
+   "options": [
+    "Mimar Sinan",
+    "Sedefkâr Mehmet Ağa",
+    "Mimar Kemaleddin",
+    "Itri"
+   ],
+   "explanation": "Mimar Sinan, Selimiye için “ustalık eserim” demiştir. Itri ünlü bir bestecidir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.3",
+   "prompt": "Kitap sayfalarını altın ve boyayla süsleme sanatına ne denir?",
+   "options": [
+    "Tezhip",
+    "Ebru",
+    "Çini",
+    "Hat"
+   ],
+   "explanation": "Ebru suyun üstünde yapılan desenin kâğıda alınmasıdır. Hat güzel yazı, çini süslü seramiktir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.3",
+   "prompt": "Osmanlı’da cami, medrese, aşevi ve hastane gibi yapıların bir arada bulunduğu yapı topluluğuna ne denir?",
+   "options": [
+    "Külliye",
+    "Kervansaray",
+    "Bedesten",
+    "Hisar"
+   ],
+   "explanation": "Külliyeler çoğunlukla vakıfların geliriyle yaşardı. Kervansaray yolcuların konakladığı yerdir."
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.3",
+   "type": "tf",
+   "prompt": "Minyatür, Osmanlı’da taş oyma sanatına verilen addır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Minyatür, kitaplardaki konuları anlatan küçük ve ayrıntılı resimlerdir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.1",
+   "prompt": "Devletin kendi koyduğu kurallara uyması ve herkesin yargı önünde eşit olması hangi niteliktir?",
+   "options": [
+    "Hukuk devleti",
+    "Sosyal devlet",
+    "Laik devlet",
+    "Üniter devlet"
+   ],
+   "explanation": "Hukuk devletinde yöneticiler de kanunlara uymak zorundadır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.1",
+   "prompt": "İhtiyacı olanlara sağlık ve eğitim desteği vermek devletin hangi niteliğinin gereğidir?",
+   "options": [
+    "Sosyal devlet",
+    "Laik devlet",
+    "Hukuk devleti",
+    "Millî devlet"
+   ],
+   "explanation": "Sosyal devlet, vatandaşların insanca yaşamasını sağlamaya çalışır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.1",
+   "prompt": "Devletin bütün inançlara eşit uzaklıkta durması hangi ilkenin gereğidir?",
+   "options": [
+    "Laiklik",
+    "Halkçılık",
+    "Devletçilik",
+    "Milliyetçilik"
+   ],
+   "explanation": "Laiklik, herkesin inancını özgürce yaşamasını güvence altına alır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.1",
+   "type": "tf",
+   "prompt": "Türkiye Cumhuriyeti’nin yönetim biçiminin cumhuriyet olduğu maddesi değiştirilemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Anayasa’nın ilk üç maddesinin değiştirilmesi teklif bile edilemez."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.2",
+   "prompt": "Türkiye Cumhuriyeti’nde kanun yapma yetkisi hangi kurumundur?",
+   "options": [
+    "Türkiye Büyük Millet Meclisi",
+    "Anayasa Mahkemesi",
+    "Cumhurbaşkanlığı",
+    "Yargıtay"
+   ],
+   "explanation": "Kanun yapmak yasama yetkisidir. Bu yetkiyi millet adına Türkiye Büyük Millet Meclisi kullanır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.2",
+   "prompt": "Yürütme yetkisi ve görevi kime aittir?",
+   "options": [
+    "Cumhurbaşkanına",
+    "Bağımsız mahkemelere",
+    "Valilere",
+    "Muhtarlara"
+   ],
+   "explanation": "Yürütme, kanunların uygulanmasıdır. Yasama Meclise, yargı ise mahkemelere aittir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.2",
+   "prompt": "Yasama, yürütme ve yargının farklı organlarda olmasına ne denir?",
+   "options": [
+    "Kuvvetler ayrılığı",
+    "Kuvvetler birliği",
+    "Genel oy",
+    "Çoğulculuk"
+   ],
+   "explanation": "Böylece güç tek elde toplanmaz ve organlar birbirini dengeler."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.2",
+   "type": "tf",
+   "prompt": "Bir ildeki vali, o ilde yaşayanların oyuyla seçilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Valiler atanır. Belediye başkanı ve muhtar ise seçimle göreve gelir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.3",
+   "prompt": "Osmanlı Devleti’nin 1876’da ilan edilen ilk anayasası hangisidir?",
+   "options": [
+    "Kanunuesasi",
+    "Tanzimat Fermanı",
+    "Teşkilatıesasiye",
+    "Islahat Fermanı"
+   ],
+   "explanation": "Bu anayasayla halk ilk kez padişahın yanında yönetime katılmaya başladı (I. Meşrutiyet)."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.3",
+   "prompt": "Türkiye’de kadınlar milletvekili seçme ve seçilme hakkını hangi yıl kazanmıştır?",
+   "options": [
+    "1934",
+    "1920",
+    "1950",
+    "1961"
+   ],
+   "explanation": "Türk kadını bu hakkı birçok Avrupa ülkesindeki kadınlardan önce aldı."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.3",
+   "prompt": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+   "options": [
+    "23 Nisan 1920",
+    "29 Ekim 1923",
+    "19 Mayıs 1919",
+    "30 Ağustos 1922"
+   ],
+   "explanation": "Meclisin açılmasıyla egemenlik millete geçti. Cumhuriyet ise 29 Ekim 1923’te ilan edildi."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.3",
+   "type": "tf",
+   "prompt": "Millî egemenlik, yönetme gücünün millete ait olmasıdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Egemenlik kayıtsız şartsız milletindir.” sözü bu ilkeyi anlatır."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.4",
+   "prompt": "Seçimlere katılımın çok düşük olması demokrasi için neden sorundur?",
+   "options": [
+    "Halkın iradesi tam yansımaz",
+    "Oy sayımı daha uzun sürer",
+    "Kanunlar geçersiz olur",
+    "Parti sayısı artar"
+   ],
+   "explanation": "Katılım arttıkça seçilenler halkın görüşünü daha iyi temsil eder."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.4",
+   "prompt": "Sosyal medyada doğruluğu araştırılmadan yayılan seçim haberleri hangi soruna yol açar?",
+   "options": [
+    "Seçmenin yanlış bilgiyle karar vermesine",
+    "Seçmen yaşının değişmesine",
+    "Oy pusulasının büyümesine",
+    "Kuvvetler ayrılığına"
+   ],
+   "explanation": "Bilgiyi paylaşmadan önce resmî ya da güvenilir kaynaklardan kontrol etmek gerekir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.4",
+   "prompt": "Farklı düşünen birinin konuşmasına izin verilmemesi demokrasinin hangi ilkesine aykırıdır?",
+   "options": [
+    "Düşünceyi ifade özgürlüğüne",
+    "Genel oy ilkesine",
+    "Kuvvetler ayrılığına",
+    "Gizli oy ilkesine"
+   ],
+   "explanation": "Demokraside herkes görüşünü başkasının hakkına saygı göstererek söyleyebilir."
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.4",
+   "type": "tf",
+   "prompt": "Demokraside çoğunluk istediği için azınlıkta kalanların hakları yok sayılabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Demokrasi çoğunluğun yönetimi ama herkesin haklarının korunmasıdır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.1",
+   "prompt": "Cumhuriyet’in ekonomi hedeflerinin konuşulduğu ilk büyük kongre 1923’te nerede toplandı?",
+   "options": [
+    "İzmir",
+    "Ankara",
+    "Erzurum",
+    "Sivas"
+   ],
+   "explanation": "İzmir İktisat Kongresi’nde yerli üretimin desteklenmesi istendi. Erzurum ve Sivas kongreleri 1919’dadır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.1",
+   "prompt": "Türk karasularında yük ve yolcu taşıma hakkını Türk gemilerine veren kanun hangisidir?",
+   "options": [
+    "Kabotaj Kanunu",
+    "Medeni Kanun",
+    "Soyadı Kanunu",
+    "Teşvik-i Sanayi Kanunu"
+   ],
+   "explanation": "1 Temmuz 1926’da yürürlüğe girdi. 1 Temmuz, Denizcilik ve Kabotaj Bayramı’dır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.1",
+   "prompt": "Kendi otomobilini ve savunma araçlarını üretmek bir ülkeye en çok ne kazandırır?",
+   "options": [
+    "Dışa bağımlılığın azalması",
+    "İthalatın artması",
+    "Üretimin durması",
+    "Nitelikli iş gücünün azalması"
+   ],
+   "explanation": "Yerli üretim iş imkânı da oluşturur ve paranın ülkede kalmasını sağlar."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.1",
+   "type": "tf",
+   "prompt": "Aşar vergisinin 1925’te kaldırılması çiftçinin yükünü hafifletmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Aşar, tarım ürünlerinden alınan bir vergiydi. Kaldırılması tarımsal üretimi destekledi."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.2",
+   "prompt": "Buğdayın un, unun ekmek hâline getirilmesi ekonomik döngünün hangi aşamasıdır?",
+   "options": [
+    "Üretim",
+    "Dağıtım",
+    "Tüketim",
+    "Tasarruf"
+   ],
+   "explanation": "Ekmeğin markete taşınması dağıtım, satın alınıp yenmesi tüketimdir."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.2",
+   "prompt": "Ürünün fabrikadan markete ulaştırılmasını kolaylaştıran en önemli etken hangisidir?",
+   "options": [
+    "Gelişmiş ulaşım ağı",
+    "Yüksek dağlar",
+    "Az nüfus",
+    "Eski makineler"
+   ],
+   "explanation": "Yol, liman ve demir yolu dağıtımı hızlandırır ve maliyeti azaltır."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.2",
+   "prompt": "Bir ülkede yapılan yatırımların artması genellikle hangi sonucu doğurur?",
+   "options": [
+    "Üretim ve istihdam artar",
+    "İşsizlik mutlaka artar",
+    "Tüketim tamamen durur",
+    "Nüfus azalır"
+   ],
+   "explanation": "Yeni fabrika ve iş yerleri insanlara iş, ülkeye gelir sağlar."
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.2",
+   "type": "tf",
+   "prompt": "Bir ülkenin yer altı kaynakları çoksa ülke mutlaka gelişmiştir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kaynağı işleyecek bilgi, teknoloji ve yatırım da gerekir. Kaynağı az olan gelişmiş ülkeler vardır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.1",
+   "prompt": "Yapay zekâ ve robotların yaygınlaşmasıyla gelecekte ne olması beklenir?",
+   "options": [
+    "Bazı mesleklerin değişmesi, yenilerinin doğması",
+    "Bütün mesleklerin yok olması",
+    "Eğitimin gereksiz hâle gelmesi",
+    "İnternetin kullanılmaması"
+   ],
+   "explanation": "Tekrara dayalı işleri makineler yapabilir. Bu yüzden yeni beceriler öğrenmek önemlidir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.1",
+   "prompt": "Bir araştırmacının başkasının buluşunu kendi buluşu gibi göstermesi neye aykırıdır?",
+   "options": [
+    "Bilimsel etiğe",
+    "Bilimsel meraka",
+    "Teknolojik gelişmeye",
+    "Serbest ticarete"
+   ],
+   "explanation": "Bilim insanı yararlandığı kaynakları açıkça belirtmelidir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.1",
+   "prompt": "Uzaktan sağlık hizmeti (çevrim içi muayene) en çok hangi soruna çözüm olur?",
+   "options": [
+    "Uzaktaki hastaların doktora ulaşma güçlüğüne",
+    "Trafik levhalarının azlığına",
+    "Kitap basımının pahalılığına",
+    "Deniz kirliliğine"
+   ],
+   "explanation": "Köyde yaşayan bir hasta bile uzman doktora görüntülü danışabilir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.1",
+   "type": "tf",
+   "prompt": "Teknolojik bir gelişmenin hem yararlı hem zararlı sonuçları olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Örneğin akıllı telefon bilgiye ulaştırır ama aşırı kullanımı uykuyu ve dersleri etkiler."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.2",
+   "prompt": "Kazılarla ortaya çıkan eşya ve yapıları inceleyen bilim dalı hangisidir?",
+   "options": [
+    "Arkeoloji",
+    "Sosyoloji",
+    "Psikoloji",
+    "Ekonomi"
+   ],
+   "explanation": "Göbeklitepe ve Çatalhöyük arkeologların çalıştığı yerlerdir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.2",
+   "prompt": "“Kalabalık şehirlerde komşuluk ilişkileri nasıl değişiyor?” sorusunu en çok hangi bilim araştırır?",
+   "options": [
+    "Sosyoloji",
+    "Coğrafya",
+    "Arkeoloji",
+    "Felsefe"
+   ],
+   "explanation": "Sosyoloji toplumu ve insanlar arası ilişkileri inceler."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.2",
+   "prompt": "İnsan davranışlarını ve duygularını inceleyen bilim dalı hangisidir?",
+   "options": [
+    "Psikoloji",
+    "Tarih",
+    "Hukuk",
+    "Ekonomi"
+   ],
+   "explanation": "“Sınavdan önce neden heyecanlanırız?” sorusu psikolojinin konusudur."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.2",
+   "type": "tf",
+   "prompt": "Coğrafya yalnızca geçmişteki olayları inceler.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Geçmişi tarih inceler. Coğrafya insan ile doğal çevre arasındaki ilişkiyi araştırır."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.3",
+   "prompt": "Bilimsel araştırmanın ilk adımı hangisidir?",
+   "options": [
+    "Problemi belirlemek",
+    "Sonucu paylaşmak",
+    "Verileri yorumlamak",
+    "Grafik çizmek"
+   ],
+   "explanation": "Neyi araştırdığımızı bilmeden doğru veriyi toplayamayız."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.3",
+   "prompt": "“Okul bahçesinde neden çok çöp var?” sorusunu araştıran öğrenciler önce ne yapmalıdır?",
+   "options": [
+    "Gözlem ve anketle veri toplamak",
+    "Birini hemen suçlamak",
+    "Çöpleri saklamak",
+    "Sonucu tahmin edip yayımlamak"
+   ],
+   "explanation": "Çözüm, toplanan kanıtlara dayanmalıdır. Örneğin çöp kutusunun azlığı neden olabilir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.3",
+   "prompt": "Araştırma başında yapılan ve doğruluğu sınanacak tahmine ne denir?",
+   "options": [
+    "Hipotez",
+    "Kaynakça",
+    "Sonuç",
+    "Anket"
+   ],
+   "explanation": "Örneğin “Çöp kutusu artarsa yerdeki çöp azalır.” bir hipotezdir."
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.3",
+   "type": "tf",
+   "prompt": "Araştırma sonucu tahminimize uymazsa verileri değiştirmemiz gerekir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Veriler değiştirilmez, bu etik değildir. Tahmin gözden geçirilir ve yeniden araştırılır."
+  }
+ ]
+}

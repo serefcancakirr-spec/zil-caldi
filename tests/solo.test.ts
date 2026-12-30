@@ -75,7 +75,7 @@ test('a student practises alone and clears the mistakes', { timeout: 90000 }, as
   await answer(page, fizik, true);
   await page.getByRole('button', { name: 'Sıradaki soru' }).click();
   // Leaving asks first: the arrow on the page and the phone's own back key.
-  await page.getByRole('button', { name: 'Geri' }).click();
+  await page.getByRole('button', { name: 'Geri', exact: true }).click();
   await shot(page, 's8-cikis-sorusu');
   await page.getByRole('button', { name: 'Hayır, devam et' }).click();
   await page.getByText('Soru 2 / 10').waitFor();
@@ -93,9 +93,9 @@ test('a student practises alone and clears the mistakes', { timeout: 90000 }, as
   await page.getByRole('button', { name: 'Fizik' }).click();
   await page.getByRole('button', { name: '10 soruya başla' }).click();
   await page.getByText('Soru 1 / 10').waitFor();
-  await page.getByRole('button', { name: 'Geri' }).click();
+  await page.getByRole('button', { name: 'Geri', exact: true }).click();
   await page.getByRole('button', { name: 'Evet, çık' }).click();
-  await page.getByRole('button', { name: 'Geri' }).click();
+  await page.getByRole('button', { name: 'Geri', exact: true }).click();
   await page.getByLabel('Oyun kodu').waitFor();
   assert.deepEqual(errors, []);
 });

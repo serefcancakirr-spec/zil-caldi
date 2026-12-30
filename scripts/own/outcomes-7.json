@@ -1,0 +1,398 @@
+{
+ "MAT.7.1.1": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam ya da matematiksel durumlarda doğal sayı, tam sayı ve rasyonel sayıları yorumlayabilme"
+ ],
+ "MAT.7.1.2": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam durumlarında rasyonel sayıların ondalık gösterimlerini yansıtabilme"
+ ],
+ "MAT.7.1.3": [
+  "Sayılar ve Nicelikler",
+  "Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini yorumlayabilme"
+ ],
+ "MAT.7.1.4": [
+  "Sayılar ve Nicelikler",
+  "Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme"
+ ],
+ "MAT.7.1.5": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam durumları üzerinden oran ilişkileri hakkında muhakeme yapabilme"
+ ],
+ "MAT.7.1.6": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam durumları üzerinden orantılı durumları yorumlayabilme"
+ ],
+ "MAT.7.1.7": [
+  "Sayılar ve Nicelikler",
+  "Gerçek yaşam durumları üzerinden doğru orantılı durumlara ilişkin problemleri çözebilme"
+ ],
+ "MAT.7.2.1": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Gerçek yaşam durumları ya da matematiksel durumlar üzerinden cebirsel ifadelerle toplama, çıkarma ve bir rasyonel sayıyla çarpma işlemlerini yorumlayabilme"
+ ],
+ "MAT.7.2.2": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Birinci dereceden bir bilinmeyenli denklem ve birinci dereceden bir bilinmeyenli eşitsizlik içeren gerçek yaşam problemlerini çözebilme"
+ ],
+ "MAT.7.2.3": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Sayılar ve özelliklerini içeren ispatlara ilişkin matematiksel muhakeme yapabilme"
+ ],
+ "MAT.7.2.4": [
+  "İşlemlerle Cebirsel Düşünme ve Değişimler",
+  "Temel aritmetik ve cebirsel ifadelerle işlem içeren durumlardaki süreci algoritma ifade yöntemlerini kullanarak yapılandırabilme"
+ ],
+ "MAT.7.3.1": [
+  "Dönüşüm",
+  "Şekillerin yansıma dönüşümü altındaki görüntülerinin oluşturulmasına dair çıkarım yapabilme"
+ ],
+ "MAT.7.3.2": [
+  "Dönüşüm",
+  "Yansıma dönüşümündeki deneyimlerini orta dikme ve açıortay inşasına yansıtabilme"
+ ],
+ "MAT.7.4.1": [
+  "Geometrik Nicelikler",
+  "Eş küplerle oluşturulan yapılar ile görünümleri arasındaki ilişkiyi çözümleyebilme"
+ ],
+ "MAT.7.4.2": [
+  "Geometrik Nicelikler",
+  "Dikdörtgenler prizmasının yüzey alanını yorumlayabilme"
+ ],
+ "MAT.7.4.3": [
+  "Geometrik Nicelikler",
+  "Dikdörtgenler prizmasının hacmini eş nesneler aracılığıyla yorumlayabilme"
+ ],
+ "MAT.7.4.4": [
+  "Geometrik Nicelikler",
+  "Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme"
+ ],
+ "MAT.7.4.5": [
+  "Geometrik Nicelikler",
+  "Hacim ölçme birimleri arasındaki ilişkileri değerlendirebilme"
+ ],
+ "MAT.7.4.6": [
+  "Geometrik Nicelikler",
+  "Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme"
+ ],
+ "MAT.7.4.7": [
+  "Geometrik Nicelikler",
+  "Dikdörtgenin, paralelkenarın alanına ve çemberin uzunluğuna ilişkin deneyimlerini dairenin alan bağıntısına yansıtabilme"
+ ],
+ "MAT.7.4.8": [
+  "Geometrik Nicelikler",
+  "Çemberde merkez açı ve gördüğü yay uzunluğu arasındaki ilişkiden yola çıkarak daire ve daire diliminin alanları arasındaki ilişkiye yönelik analojik akıl yürütebilme"
+ ],
+ "MAT.7.4.9": [
+  "Geometrik Nicelikler",
+  "Eşkenar dörtgen ve yamuğun alan bağıntılarına dair çıkarım yapabilme"
+ ],
+ "MAT.7.4.10": [
+  "Geometrik Nicelikler",
+  "Günlük hayat durumlarında daire, daire dilimi, eşkenar dörtgen ve yamuğun alanına ilişkin problem çözebilme"
+ ],
+ "MAT.7.5.1": [
+  "Geometrik Şekiller",
+  "Matematiksel araç ve teknolojiden yararlanarak üçgende kenarortayı, açıortayı ve yüksekliği çözümleyebilme"
+ ],
+ "MAT.7.5.2": [
+  "Geometrik Şekiller",
+  "Orta dikme inşasına yönelik deneyimlerini üçgende kenarortay inşasına yansıtabilme"
+ ],
+ "MAT.7.6.1": [
+  "İstatistiksel Araştırma Süreci",
+  "Kategorik veya nicel (sürekli) veri ile çalışabilme ve veriye dayalı karar verebilme"
+ ],
+ "MAT.7.6.2": [
+  "İstatistiksel Araştırma Süreci",
+  "Başkaları tarafından oluşturulan kategorik veya nicel (sürekli) veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+ ],
+ "MAT.7.7.1": [
+  "Veriden Olasılığa",
+  "Bir olayın ve tümleyeninin olasılığına ilişkin tümevarımsal akıl yürütebilme"
+ ],
+ "MAT.7.7.2": [
+  "Veriden Olasılığa",
+  "Aynı deneye ait olayların eşit olasılıklı olma durumlarını değerlendirebilme"
+ ],
+ "MAT.7.7.3": [
+  "Veriden Olasılığa",
+  "Olayları ayrık olma ve ayrık olmama durumlarına göre sınıflandırabilme"
+ ],
+ "FB.7.1.1": [
+  "Uzay Çağı",
+  "Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme"
+ ],
+ "FB.7.1.2": [
+  "Uzay Çağı",
+  "Uzay gözlem araçları ile ilgili bilimsel model oluşturabilme"
+ ],
+ "FB.7.1.3": [
+  "Uzay Çağı",
+  "Uzay araştırmalarının yol açabileceği problemleri çözebilme"
+ ],
+ "FB.7.1.4": [
+  "Uzay Çağı",
+  "Yıldızların yaşamını açıklayarak yapılandırabilme"
+ ],
+ "FB.7.1.5": [
+  "Uzay Çağı",
+  "Yıldız, galaksi ve evren kavramlarını açıklayarak yapılandırabilme"
+ ],
+ "FB.7.2.1": [
+  "Kuvvet ve Enerjiyi Keşfedelim",
+  "Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım yapabilme"
+ ],
+ "FB.7.2.2": [
+  "Kuvvet ve Enerjiyi Keşfedelim",
+  "Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme"
+ ],
+ "FB.7.2.3": [
+  "Kuvvet ve Enerjiyi Keşfedelim",
+  "Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik tümevarımsal akıl yürütebilme"
+ ],
+ "FB.7.3.1": [
+  "Vücudumuzdaki Sistemler",
+  "Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.7.3.2": [
+  "Vücudumuzdaki Sistemler",
+  "Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+ ],
+ "FB.7.3.3": [
+  "Vücudumuzdaki Sistemler",
+  "Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.7.3.4": [
+  "Vücudumuzdaki Sistemler",
+  "Kan bağışının toplumsal dayanışma açısından önemini tartışabilme"
+ ],
+ "FB.7.3.5": [
+  "Vücudumuzdaki Sistemler",
+  "Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+ ],
+ "FB.7.3.6": [
+  "Vücudumuzdaki Sistemler",
+  "Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.7.3.7": [
+  "Vücudumuzdaki Sistemler",
+  "Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+ ],
+ "FB.7.3.8": [
+  "Vücudumuzdaki Sistemler",
+  "Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme"
+ ],
+ "FB.7.3.9": [
+  "Vücudumuzdaki Sistemler",
+  "Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+ ],
+ "FB.7.4.1": [
+  "Işığın Kırılması ve Mercekler",
+  "Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik bilimsel çıkarım yapabilme"
+ ],
+ "FB.7.4.2": [
+  "Işığın Kırılması ve Mercekler",
+  "Mercek çeşitlerine yönelik bilimsel çıkarım yapabilme"
+ ],
+ "FB.7.4.3": [
+  "Işığın Kırılması ve Mercekler",
+  "Merceklerin günlük hayatta kullanım alanlarını örneklerle sınıflandırabilme"
+ ],
+ "FB.7.5.1": [
+  "Maddenin Doğasına Yolculuk",
+  "Atomun yapısını ve yapısındaki temel parçacıkları çözümleyebilme"
+ ],
+ "FB.7.5.2": [
+  "Maddenin Doğasına Yolculuk",
+  "Geçmişten günümüze atom kavramı ile ilgili bilimsel bilgilerin değişebileceğini sorgulayabilme"
+ ],
+ "FB.7.5.3": [
+  "Maddenin Doğasına Yolculuk",
+  "Farklı moleküllere ait bilimsel model oluşturabilme"
+ ],
+ "FB.7.5.4": [
+  "Maddenin Doğasına Yolculuk",
+  "Saf maddeleri element ve bileşik olarak sınıflandırabilme"
+ ],
+ "FB.7.5.5": [
+  "Maddenin Doğasına Yolculuk",
+  "Periyodik tablodaki ilk 18 elementin isimlerini sembolleriyle yapılandırabilme"
+ ],
+ "FB.7.5.6": [
+  "Maddenin Doğasına Yolculuk",
+  "Periyodik tabloda grup ve periyotları karşılaştırabilme"
+ ],
+ "FB.7.5.7": [
+  "Maddenin Doğasına Yolculuk",
+  "Bileşiklerin isimlerini formülleriyle yapılandırabilme"
+ ],
+ "FB.7.5.8": [
+  "Maddenin Doğasına Yolculuk",
+  "Karışımları homojen ve heterojen olarak sınıflandırabilme"
+ ],
+ "FB.7.5.9": [
+  "Maddenin Doğasına Yolculuk",
+  "Çözünme hızına etki eden faktörler ile ilgili hipotez oluşturabilme"
+ ],
+ "FB.7.5.10": [
+  "Maddenin Doğasına Yolculuk",
+  "Karışımları ayırmak için deney yapabilme"
+ ],
+ "FB.7.6.1": [
+  "Elektriklenme",
+  "Elektriklenme ile ilgili bilgi toplayabilme"
+ ],
+ "FB.7.6.2": [
+  "Elektriklenme",
+  "Elektriklenme çeşitlerini belirlemeye yönelik deney yapabilme"
+ ],
+ "FB.7.6.3": [
+  "Elektriklenme",
+  "Cisimlerin elektrik yüklerini sınıflandırabilme"
+ ],
+ "FB.7.7.1": [
+  "Sürdürülebilir Yaşam ve Enerji",
+  "Besin zincirindeki canlılar arasındaki ilişkileri yapılandırabilme"
+ ],
+ "FB.7.7.2": [
+  "Sürdürülebilir Yaşam ve Enerji",
+  "Kaynakların tasarruflu kullanımının önemini sorgulayabilme"
+ ],
+ "SB.7.1.1": [
+  "Birlikte Yaşamak",
+  "Dâhil olduğu gruplarda ve sosyal hayatta etkili iletişimin önemini sorgulayabilme"
+ ],
+ "SB.7.1.2": [
+  "Birlikte Yaşamak",
+  "Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme"
+ ],
+ "SB.7.1.3": [
+  "Birlikte Yaşamak",
+  "Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme"
+ ],
+ "SB.7.2.1": [
+  "Evimiz Dünya",
+  "Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme"
+ ],
+ "SB.7.2.2": [
+  "Evimiz Dünya",
+  "Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme"
+ ],
+ "SB.7.3.1": [
+  "Ortak Mirasımız",
+  "Osmanlı Devleti’nin cihan devleti hâline gelmesini sağlayan politikaları sorgulayabilme"
+ ],
+ "SB.7.3.2": [
+  "Ortak Mirasımız",
+  "Değişen dünya dengeleri karşısında Osmanlı Devleti’nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme"
+ ],
+ "SB.7.3.3": [
+  "Ortak Mirasımız",
+  "Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme"
+ ],
+ "SB.7.4.1": [
+  "Yaşayan Demokrasimiz",
+  "Türkiye Cumhuriyeti’nin temel niteliklerini özetleyebilme"
+ ],
+ "SB.7.4.2": [
+  "Yaşayan Demokrasimiz",
+  "Türkiye Cumhuriyeti Devleti’nin yönetim yapısını çözümleyebilme"
+ ],
+ "SB.7.4.3": [
+  "Yaşayan Demokrasimiz",
+  "Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme"
+ ],
+ "SB.7.4.4": [
+  "Yaşayan Demokrasimiz",
+  "Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme"
+ ],
+ "SB.7.5.1": [
+  "Hayatımızdaki Ekonomi",
+  "Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme"
+ ],
+ "SB.7.5.2": [
+  "Hayatımızdaki Ekonomi",
+  "Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme"
+ ],
+ "SB.7.6.1": [
+  "Teknoloji ve Sosyal Bilimler",
+  "Bilimsel ve teknolojik gelişmelerin gelecekteki toplum hayatına etkilerine ilişkin öngörüde bulunabilme"
+ ],
+ "SB.7.6.2": [
+  "Teknoloji ve Sosyal Bilimler",
+  "Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme"
+ ],
+ "SB.7.6.3": [
+  "Teknoloji ve Sosyal Bilimler",
+  "Toplumsal hayatta karşılaşabileceği bir probleme yönelik bilimsel sorgulama yapabilme"
+ ],
+ "DKAB.7.1.1": [
+  "Melek ve Ahiret İnancı",
+  "Melekleri sınıflandırabilme"
+ ],
+ "DKAB.7.1.2": [
+  "Melek ve Ahiret İnancı",
+  "Ahiret hayatının aşamalarını çözümleyebilme"
+ ],
+ "DKAB.7.1.3": [
+  "Melek ve Ahiret İnancı",
+  "Melek ve ahiret inancının insana kazandırdıkları konusunda analitik düşünebilme"
+ ],
+ "DKAB.7.1.4": [
+  "Melek ve Ahiret İnancı",
+  "Nâs suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+ ],
+ "DKAB.7.2.1": [
+  "Hac, Umre ve Kurban",
+  "Hac ve umre ibadetlerini çözümleyebilme"
+ ],
+ "DKAB.7.2.2": [
+  "Hac, Umre ve Kurban",
+  "Kurban ibadetini yapılandırabilme"
+ ],
+ "DKAB.7.2.3": [
+  "Hac, Umre ve Kurban",
+  "Hac ve kurban ibadetinin kültürümüze yansımalarını müşahede edebilme"
+ ],
+ "DKAB.7.2.4": [
+  "Hac, Umre ve Kurban",
+  "Kâfirun suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+ ],
+ "DKAB.7.3.1": [
+  "İslam Düşüncesinde Yorumlar",
+  "Din anlayışındaki yorum farklılıklarının sebeplerini anlayabilme"
+ ],
+ "DKAB.7.3.2": [
+  "İslam Düşüncesinde Yorumlar",
+  "İslam düşüncesindeki yorum biçimlerini sınıflandırabilme"
+ ],
+ "DKAB.7.3.3": [
+  "İslam Düşüncesinde Yorumlar",
+  "Kültürümüzdeki tasavvufi yorumları çözümleyebilme"
+ ],
+ "DKAB.7.3.4": [
+  "İslam Düşüncesinde Yorumlar",
+  "Alevilik Bektaşilik ile ilgili temel kavramlar ve cem erkânları hakkında bilgi toplayabilme"
+ ],
+ "DKAB.7.4.1": [
+  "Peygamber Olarak Hz. Muhammed",
+  "Hz. Muhammed’in (sav) Mekke’de yaşadıklarını yorumlayabilme"
+ ],
+ "DKAB.7.4.2": [
+  "Peygamber Olarak Hz. Muhammed",
+  "Hicret konusunu tarihsel bağlamda değerlendirebilme"
+ ],
+ "DKAB.7.4.3": [
+  "Peygamber Olarak Hz. Muhammed",
+  "Hz. Muhammed’in (sav) Medine Dönemi konusunu yapılandırabilme"
+ ],
+ "DKAB.7.4.4": [
+  "Peygamber Olarak Hz. Muhammed",
+  "Nasr suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+ ],
+ "DKAB.7.5.1": [
+  "Yaşayan Dünya Dinleri",
+  "Yahudilik, Hristiyanlık, Hinduizm ve Budizm dinleri hakkında bilgi toplayabilme"
+ ]
+}
