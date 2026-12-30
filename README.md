@@ -5,6 +5,7 @@ telefon ya da tabletlerinden kodla katılıp cevap verir. Öğrenciler hesap aç
 
 - Sorular sınıfa, derse, temaya ve öğrenme çıktısına göre seçilir (yazılı çalışması için).
 - Oyun sonunda öğretmen, sınıfın hangi öğrenme çıktılarında zorlandığını görür.
+- Öğrenciler oyun yokken tek başına çalışabilir; yanlışları yalnızca kendi cihazında durur.
 - Oyun kapatılınca takma adlar, cevaplar ve puanlar silinir.
 
 Bir okulun AI Kulübü tarafından hazırlanıyor. Sorular MEB tarafından hazırlanmamış ve onaylanmamıştır.

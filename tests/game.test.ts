@@ -1,9 +1,8 @@
 // A whole game: the teacher's tablet, the board and two phones in real browsers, plus 28 virtual students.
 import assert from 'node:assert/strict';
-import { createRequire } from 'node:module';
 import { test } from 'node:test';
 import { onValue, ref, serverTimestamp, set } from 'firebase/database';
-import { crowd, errors, open, shot, type Page } from './browser.ts';
+import { crowd, errors, open, scan, shot, type Page } from './browser.ts';
 import { admin, connect, peek } from './virtual.ts';
 
 test('a game with 30 students', { timeout: 180000 }, async () => {
@@ -11,6 +10,12 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await teacher.getByRole('button', { name: 'Google ile gir' }).click();
   const uid = await teacher.locator('.uid').innerText();
   await admin(`teachers/${uid}`, true);
+  // The QR code that students use without a game.
+  await teacher.getByText('Öğrencilere çalışma karekodu ver').click();
+  assert.ok((await scan(teacher, '.qr'))?.endsWith('/#/calis'));
+  await shot(teacher, '0-ogretmen-karekod');
+  const [file] = await Promise.all([teacher.waitForEvent('download'), teacher.getByRole('link', { name: 'Karekodu indir' }).click()]);
+  assert.equal(file.suggestedFilename(), 'zil-caldi-karekod.png');
   await teacher.getByRole('button', { name: '9. sınıf' }).click();
   await teacher.getByRole('button', { name: 'Matematik' }).click();
   await teacher.getByRole('checkbox', { name: /Sayılar/ }).check();
@@ -61,16 +66,9 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await board.getByText('30 kişi hazır').waitFor();
   await shot(board, '3-tahta-lobi');
   // The QR code on the board really opens this game.
-  await board.addScriptTag({ path: createRequire(import.meta.url).resolve('jsqr') });
-  const scanned = await board.evaluate(() => {
-    const img = document.querySelector('.b-code img') as HTMLImageElement;
-    const canvas = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight });
-    const context = canvas.getContext('2d')!;
-    context.drawImage(img, 0, 0);
-    const pixels = context.getImageData(0, 0, canvas.width, canvas.height);
-    return (window as never as { jsQR: (d: Uint8ClampedArray, w: number, h: number) => { data: string } | null }).jsQR(pixels.data, canvas.width, canvas.height)?.data;
-  });
-  assert.ok(scanned?.endsWith(`/#/oyna/${code}`), scanned);
+  assert.ok((await scan(board, '.b-code img'))?.endsWith(`/#/oyna/${code}`));
+  await teacher.getByText('Karekodu burada göster').click();
+  assert.ok((await scan(teacher, '.qr'))?.endsWith(`/#/oyna/${code}`));
   await teacher.getByRole('button', { name: 'Çıkarılacak, oyundan çıkar' }).click();
   await teacher.getByRole('button', { name: 'Çıkarılacak çıksın' }).click();
   await board.getByText('29 kişi hazır').waitFor();

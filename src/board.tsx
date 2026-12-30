@@ -2,10 +2,10 @@ import QRCode from 'qrcode';
 import { useEffect, useRef, useState } from 'react';
 import type { GameState, Live } from './game-data.ts';
 import { cleanCode, showCode, showPoints } from './game-model.ts';
+import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
 import { Bell, Brand, LETTERS, Message, Offline, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
 
-const siteAddress = () => location.href.split('#')[0].replace(/index\.html$/, '');
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
 
 /** Long texts get a smaller size so that everything stays on the screen. */

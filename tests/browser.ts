@@ -37,3 +37,16 @@ export const shot = async (page: Page, name: string) => {
   await fits(page, name);
   await page.screenshot({ path: `${OUT}${name}.png` });
 };
+/** What a phone reads from a QR code on the page. */
+export const scan = async (page: Page, image: string): Promise<string | undefined> => {
+  await page.locator(image).waitFor();
+  await page.addScriptTag({ path: createRequire(import.meta.url).resolve('jsqr') });
+  return page.evaluate((selector: string) => {
+    const img = document.querySelector(selector) as HTMLImageElement;
+    const canvas = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight });
+    const context = canvas.getContext('2d')!;
+    context.drawImage(img, 0, 0);
+    const pixels = context.getImageData(0, 0, canvas.width, canvas.height);
+    return (window as never as { jsQR: (d: Uint8ClampedArray, w: number, h: number) => { data: string } | null }).jsQR(pixels.data, canvas.width, canvas.height)?.data;
+  }, image);
+};

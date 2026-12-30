@@ -75,6 +75,21 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .weak { color: var(--red); } .strong-row { color: var(--green); }
 .two { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 
+/* Practising alone. */
+.wide { width: 100%; }
+.brand-right .quiet, .brand-right a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 800; }
+.solo .choices { flex: none; }
+.solo .time-bar div { background: #45c4b0; }
+.tile.right-one { background: var(--green); } .tile.wrong-one { background: var(--red); }
+.tile.other { background: #fff; color: var(--ink); font-weight: 600; } .other .letter { background: var(--pale); }
+.tile small { display: block; font-size: 16px; font-weight: 600; }
+.told { scroll-margin-bottom: 110px; } .told .added { margin-top: 6px; color: #ffd96b; }
+.line { display: flex; justify-content: space-between; align-items: center; gap: 14px; text-align: left; }
+.line > :last-child { flex: none; white-space: nowrap; }
+.done { min-height: 100vh; min-height: 100dvh; } .done .quiet { color: #fff; }
+.qr { display: block; width: min(240px, 100%); height: auto; margin: 10px auto; }
+.address { overflow-wrap: anywhere; user-select: all; }
+
 /* The board: every size follows the screen, 16px on 1280 × 720. */
 .board { font-size: min(1.25vw, 2.222vh); width: 100vw; height: 100vh; overflow: hidden; display: flex; flex-direction: column; gap: 1.4em; padding: 1.75em 2.75em 2.25em; }
 .board .brand { font-size: 1em; } .board .brand-name { font-size: 2.25em; } .board .brand-right { font-size: 1.6em; }

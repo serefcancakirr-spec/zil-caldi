@@ -1,32 +1,8 @@
 import { onValue, ref } from 'firebase/database';
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState } from 'react';
 import { db, ensureUser, serverNow } from './firebase.ts';
 
-export const LETTERS = ['A', 'B', 'C', 'D'];
-
-export const Bell = ({ size, tone = 'red' }: { size: string; tone?: 'red' | 'yellow' }) => {
-  const [m, d, l, h] = tone === 'red' ? ['#D7263D', '#A81830', '#F0606F', '#1A1A1A'] : ['#FFC93C', '#DFA218', '#FFE9A8', '#ffffff'];
-  return (
-    <svg className="bell" aria-hidden="true" viewBox="0 0 100 100" style={{ width: size, height: size }}>
-      <rect x="43" y="4" width="14" height="30" rx="7" fill={h} />
-      <circle cx="50" cy="86" r="9" fill={h} />
-      <path d="M50 26C31 26 26 42 25 56C24 67 20 72 13 78L87 78C80 72 76 67 75 56C74 42 69 26 50 26Z" fill={m} />
-      <path d="M58 27C69 31 74 44 75 56C76 67 80 72 87 78L66 78C67 62 66 42 58 27Z" fill={d} />
-      <path d="M36 38C32 45 31 53 31 60" fill="none" stroke={l} strokeWidth="5" strokeLinecap="round" />
-      <rect x="10" y="74" width="80" height="9" rx="4.5" fill={d} />
-    </svg>
-  );
-};
-
-export const Brand = ({ right }: { right?: ReactNode }) => (
-  <header className="brand">
-    <span className="brand-name">
-      <Bell size="1.5em" />
-      Zil Çaldı
-    </span>
-    <span className="brand-right">{right}</span>
-  </header>
-);
+export * from './look.tsx';
 
 /** undefined = loading, null = nothing there. */
 export function useValue<T>(path: string | null): T | null | undefined {
@@ -62,12 +38,6 @@ export function useTimeLeft(startedAt?: number, durationMs?: number): number {
   }, [running, startedAt]);
   return running ? Math.min(durationMs, Math.max(0, startedAt + durationMs - serverNow())) : 0;
 }
-
-export const TimeBar = ({ left, of }: { left: number; of: number }) => (
-  <div className="time-bar">
-    <div style={{ width: `${of > 0 ? (left / of) * 100 : 0}%` }} />
-  </div>
-);
 
 export const Offline = () => {
   const connected = useValue<boolean>('.info/connected');
@@ -108,11 +78,3 @@ export function useAwake() {
     };
   }, []);
 }
-
-export const Message = ({ title, children }: { title: string; children?: ReactNode }) => (
-  <main className="page narrow center">
-    <Bell size="7rem" />
-    <h1>{title}</h1>
-    {children}
-  </main>
-);

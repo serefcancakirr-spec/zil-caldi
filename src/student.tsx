@@ -41,7 +41,7 @@ function Join({ uid, code: given = '' }: { uid: string | null; code?: string }) 
 
   return (
     <main className="page narrow center">
-      <Bell size="9rem" />
+      <Bell size="6rem" />
       <h1 className="big-name">Zil Çaldı</h1>
       <form
         className="card form"
@@ -65,6 +65,10 @@ function Join({ uid, code: given = '' }: { uid: string | null; code?: string }) 
         </button>
       </form>
       <Offline />
+      <p className="strong">Canlı oyun yok mu?</p>
+      <a className="btn light wide" href="#/calis">
+        Tek başına çalış
+      </a>
       <a className="quiet" href="#/ogretmen">
         Öğretmen girişi
       </a>

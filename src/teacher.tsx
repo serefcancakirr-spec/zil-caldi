@@ -5,7 +5,8 @@ import { auth, db, signInTeacher } from './firebase.ts';
 import { pickQuestions, showCode, targetOf, type Pool } from './game-model.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed } from './question-pools.ts';
-import { Brand, Message, Offline, TimeBar, useAwake, useTimeLeft } from './shared.tsx';
+import { SoloQr, JoinQr } from './qr.tsx';
+import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft } from './shared.tsx';
 
 export function Teacher() {
   const [user, setUser] = useState<User | null | undefined>(undefined);
@@ -234,26 +235,12 @@ function Setup({ preset, error, start }: { preset: Preset | null; error: string;
           </div>
         </>
       )}
+      <SoloQr />
       <Offline />
       <button className="quiet" onClick={() => void signOut(auth)}>
         Çıkış yap
       </button>
     </main>
-  );
-}
-
-function Picks<T extends string | number>({ label, values, value, show, choose }: { label: string; values: T[]; value: T; show: (v: T) => string; choose: (v: T) => void }) {
-  return (
-    <section className="block" role="group" aria-label={label}>
-      <h2>{label}</h2>
-      <div className="picks">
-        {values.map((v) => (
-          <button key={v} aria-pressed={v === value} onClick={() => choose(v)}>
-            {show(v)}
-          </button>
-        ))}
-      </div>
-    </section>
   );
 }
 
@@ -290,6 +277,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
             <p>
               Kod: <strong className="code-big">{showCode(code)}</strong>
             </p>
+            <JoinQr code={code} />
           </div>
         </>
       )}
