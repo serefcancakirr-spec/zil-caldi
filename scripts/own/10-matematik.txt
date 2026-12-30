@@ -51,7 +51,7 @@ T Kosinüs teoreminde iki kenar arasındaki açı 90° alınırsa Pisagor teorem
 = Geç kalma oranı servisle gelenlerde daha yüksektir. | Geç kalma oranı yürüyerek gelenlerde daha yüksektir. | İki grubun geç kalma oranı eşittir. | Yürüyenlerin yarısı geç kalmıştır.
 > Servisle gelenlerde oran 10/40 = %25, yürüyenlerde 6/60 = %10’dur.
 ? Aşağıdaki değişken çiftlerinden hangisinin ikisi de kategoriktir?
-= Ulaşım aracı ve en sevilen ders | Boy uzunluğu ve kütle | Sınav puanı ve uyku süresi | Yaş ve günlük adım sayısı
+= Ulaşım aracı, sevilen ders | Boy uzunluğu ve kütle | Sınav puanı ve uyku süresi | Yaş ve günlük adım sayısı
 > Kategorik değişkenler sayıyla ölçülmez, gruplara ayrılır. Öbür seçeneklerdeki değişkenler sayısaldır.
 ? 50 kız öğrencinin 20’si, 30 erkek öğrencinin 12’si gözlük kullanıyor. Bu verilere göre hangisi söylenebilir?
 = İki grupta oran eşittir, ilişki görülmüyor. | Kızlarda gözlük kullanma oranı daha yüksektir. | Erkeklerde gözlük kullanma oranı daha yüksektir. | Gruplar eşit olmadığı için oran bulunamaz.
@@ -60,7 +60,7 @@ F Kişi sayıları farklı iki grubu karşılaştırırken yalnızca sıklıklar
 > Grupların büyüklüğü farklıysa göreli sıklıklar, yani oranlar karşılaştırılmalıdır.
 # MAT.10.2.2
 ? Bir haberde “A kursundan 90, B kursundan 30 kişi sınavı kazandı; A kursu daha başarılı.” deniyor. Bu yorumu değerlendirmek için önce hangi bilgi gerekir?
-= Her kursa giden toplam kişi sayısı | Kursların açıldığı yıllar | Kazananların yaş ortalaması | Kursların bulunduğu ilçeler
+= Her kursun toplam kişi sayısı | Kursların açıldığı yıllar | Sınavı kazananların yaş ortalaması | Kursların bulunduğu ilçeler
 > Başarıyı karşılaştırmak için kazananların oranı gerekir. Bunun için kurslara giden toplam kişi sayısı bilinmelidir.
 ? A kursuna giden 300 kişinin 90’ı, B kursuna giden 50 kişinin 30’u sınavı kazanmıştır. Hangi yorum doğrudur?
 = B kursunda kazanma oranı A’nın iki katıdır. | A kursunda kazanma oranı daha yüksektir. | İki kursta kazanma oranı eşittir. | A kursunda kazanma oranı B’nin üç katıdır.
@@ -195,7 +195,7 @@ T 5 kişiden 2 kişi seçmenin yolu sayısı, 5 kişiden 3 kişi seçmenin yolu 
 = 15 | 5 | 10 | 120
 > 1 + 2 + 3 + 4 + 5 = 15. 120, bu sayıların çarpımıdır.
 ? Algoritma: “x’i al. x < 0 ise −x yaz, değilse x yaz.” Bu algoritma neyi hesaplar?
-= x’in mutlak değerini | x’in karesini | x’in tersini | x’in karekökünü
+= x’in mutlak değerini | x’in karesini | x’in çarpmaya göre tersini | x’in karekökünü
 > Negatif sayıların işareti değiştirilir, öbürleri aynen yazılır. Bu mutlak değerdir.
 ? Algoritma: “a = 2 al. Şu işlemi 4 kez yap: a’yı 2 ile çarp. a’yı yaz.” Ekrana ne yazılır?
 = 32 | 16 | 8 | 10

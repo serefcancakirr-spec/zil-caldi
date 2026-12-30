@@ -39,7 +39,7 @@
     "İnsan-çevre etkileşimi",
     "Matematik konum",
     "Harita ölçeği",
-    "Yerel saat farkı"
+    "Yerel saat farkının oluşması"
    ],
    "explanation": "İnsanların doğal çevreyi kullanması ve değiştirmesi, çevrenin de insan yaşamını etkilemesi insan-çevre etkileşimidir."
   },
@@ -144,7 +144,7 @@
    "outcome": "COĞ.10.3.4",
    "prompt": "Bir öğrenci grubu, yakınlarındaki bir derenin vadisini incelemek için saha çalışması yapacak. Çalışmaya başlamadan önce yapılması gereken en uygun hazırlık hangisidir?",
    "options": [
-    "Amacı belirleyip harita, gözlem formu ve güvenlik planı hazırlamak",
+    "Amacı belirleyip harita ve güvenlik planı hazırlamak",
     "Hiç plan yapmadan vadide rastgele dolaşmak",
     "Yalnızca fotoğraf çekmek için en riskli noktalara gitmek",
     "Sonuçları sahaya gitmeden önce yazıp bitirmek"
@@ -156,7 +156,7 @@
    "outcome": "COĞ.10.3.5",
    "prompt": "Doğu Karadeniz’de evlerin çoğu yamaçlara dağınık biçimde kurulmuştur. Bunun yer şekilleriyle ilgili temel nedeni nedir?",
    "options": [
-    "Arazinin engebeli olması ve düz alanların az bulunması",
+    "Arazinin engebeli olması",
     "Bölgede hiç yağış görülmemesi",
     "Bölgenin tamamının geniş ovalardan oluşması",
     "Kıyıların buzullarla kaplı olması"
@@ -264,7 +264,7 @@
    "outcome": "COĞ.10.6.3",
    "prompt": "Dere kenarındaki bir evde yaşayan aile için şiddetli yağış uyarısı yapıldı. Sel riskine karşı en doğru davranış hangisidir?",
    "options": [
-    "Resmî uyarıları izleyip önceden belirlenen yüksek bir yere geçmek",
+    "Uyarıları izleyip yüksek bir yere geçmek",
     "Selin nasıl aktığını görmek için dere kenarına gitmek",
     "Evin bodrum katına inip orada beklemek",
     "Su basmış yoldan araçla hızla geçmeye çalışmak"
@@ -276,7 +276,7 @@
    "outcome": "COĞ.10.6.4",
    "prompt": "Bir okulda öğrencilere deprem çantası hazırlatılıyor ve yılda birkaç kez tatbikat yapılıyor. Bu çalışmaların en önemli faydası nedir?",
    "options": [
-    "Afet anında paniği azaltıp doğru davranışları hızlandırması",
+    "Paniği azaltıp doğru davranışı hızlandırması",
     "Depremlerin daha seyrek olmasını sağlaması",
     "Okul binasını otomatik olarak sağlamlaştırması",
     "Deprem dalgalarını okula ulaşmadan durdurması"
@@ -337,7 +337,7 @@
    "prompt": "Antalya’da yetişen domatesin İstanbul’daki pazarlara taşınması en çok hangi kavrama örnektir?",
    "options": [
     "Mekânlar arası etkileşim",
-    "Doğal afet",
+    "Doğal afetlerin etkisi",
     "Mutlak konum",
     "Jeolojik zaman"
    ],
@@ -421,7 +421,7 @@
    "prompt": "CBS’de bir göl, büyük ölçekli bir haritada hangi vektör veri türüyle gösterilir?",
    "options": [
     "Alan (poligon)",
-    "Nokta",
+    "Nokta (tek konum)",
     "Çizgi",
     "Metin"
    ],
@@ -432,7 +432,7 @@
    "outcome": "COĞ.10.2.2",
    "prompt": "Altlık harita nedir?",
    "options": [
-    "Üzerine yeni verilerin eklendiği temel harita",
+    "Verilerin eklendiği temel harita",
     "Yalnızca denizlerin gösterildiği harita",
     "Ölçeği bulunmayan kroki",
     "Yalnızca nüfusu gösteren harita"
@@ -469,8 +469,8 @@
    "prompt": "Yer içinde depremin başladığı noktaya ne ad verilir?",
    "options": [
     "İç merkez (odak)",
-    "Dış merkez",
-    "Fay aynası",
+    "Dış merkez (episantr)",
+    "Fay aynası düzlemi",
     "Krater"
    ],
    "explanation": "Odağın yeryüzündeki en yakın noktası dış merkezdir (episantr)."
@@ -482,7 +482,7 @@
    "options": [
     "Mantodaki konveksiyon akımları",
     "Ay’ın çekim gücü",
-    "Rüzgârların yönü",
+    "Rüzgârların esme yönü ve hızı",
     "Akarsuların akış hızı"
    ],
    "explanation": "Isınan malzemenin yükselip soğuyanın alçalmasıyla oluşan akımlar levhaları hareket ettirir."
@@ -564,9 +564,9 @@
    "outcome": "COĞ.10.3.3",
    "prompt": "Kıyılarda dalgaların kara kenarını aşındırmasıyla oluşan dik yamaca ne ad verilir?",
    "options": [
-    "Falez (yalıyar)",
+    "Falez",
     "Kumsal",
-    "Delta",
+    "Delta ovası",
     "Tombolo"
    ],
    "explanation": "Dalgalar yamacın altını oyar, üst kısım çöker ve dik bir yamaç oluşur."
@@ -576,7 +576,7 @@
    "outcome": "COĞ.10.3.3",
    "prompt": "Aşağıdakilerden hangisi buzul biriktirme şeklidir?",
    "options": [
-    "Moren (buzul taş)",
+    "Moren",
     "Sirk",
     "Hörgüç kaya",
     "Tekne vadi"
@@ -601,7 +601,7 @@
    "prompt": "Uzaktaki bir vadiyi sınıftan incelemek isteyen öğrenciler için en uygun araç hangisidir?",
    "options": [
     "Dijital yerküre",
-    "Barometre",
+    "Cıvalı barometre",
     "Sismograf",
     "Anemometre"
    ],
@@ -624,7 +624,7 @@
    "outcome": "COĞ.10.3.4",
    "prompt": "Saha çalışmasında veriler toplandıktan sonra sıradaki adım hangisidir?",
    "options": [
-    "Verileri sınıflandırıp yorumlamak",
+    "Verileri yorumlamak",
     "Araştırma sorusunu belirlemek",
     "Gezi güzergâhını seçmek",
     "Gerekli izinleri almak"
@@ -720,7 +720,7 @@
    "outcome": "COĞ.10.4.1",
    "prompt": "İç Anadolu’da kırsal yerleşmelerin genellikle toplu olmasının temel nedeni nedir?",
    "options": [
-    "Su kaynaklarının belirli yerlerde bulunması",
+    "Suyun belirli yerlerde bulunması",
     "Yağışın her mevsim bol olması",
     "Arazinin çok engebeli olması",
     "Ormanların geniş yer kaplaması"
@@ -864,7 +864,7 @@
    "outcome": "COĞ.10.5.2",
    "prompt": "Ülkelerin gelişmişliğini karşılaştırırken sektör dağılımının yanında hangi gösterge de kullanılır?",
    "options": [
-    "Kişi başına düşen millî gelir",
+    "Kişi başına düşen gelir",
     "Ülkenin bayrak rengi",
     "Ülkenin komşu sayısı",
     "Ülkenin en yüksek dağı"
@@ -936,7 +936,7 @@
    "outcome": "COĞ.10.6.1",
    "prompt": "Hollanda’nın deniz taşkınlarına karşı yaptığı uygulama hangisidir?",
    "options": [
-    "Setler ve hareketli deniz bariyerleri",
+    "Setler ve deniz bariyerleri",
     "Yangın kuleleri ve şeritleri",
     "Çığ tünelleri",
     "Kum fırtınası perdeleri"
@@ -1008,7 +1008,7 @@
    "outcome": "COĞ.10.6.2",
    "prompt": "Afete dirençli bir şehirde aşağıdakilerden hangisi bulunmalıdır?",
    "options": [
-    "Ulaşımı kolay toplanma alanları",
+    "Geniş toplanma alanları",
     "Dere yatağında konutlar",
     "Tek çıkışlı dar sokaklar",
     "Denetimsiz kaçak katlar"
@@ -1056,7 +1056,7 @@
    "outcome": "COĞ.10.6.3",
    "prompt": "Orman yangını sırasında ormanda kalan bir kişi hangi yöne gitmelidir?",
    "options": [
-    "Rüzgârın geldiği yöne, yangının yanından",
+    "Yangının yanından, rüzgâra karşı",
     "Rüzgârın estiği yöne, yokuş yukarı",
     "Dumanın yoğun olduğu yöne",
     "Sık çalılıkların içine"

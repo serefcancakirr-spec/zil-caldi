@@ -1,12 +1,12 @@
 # BİY.11.1.1
 ? Aşağıdakilerden hangisi iç uyarana örnektir?
-= Kandaki glikozun azalması | Yüksek bir ses | Işığın artması | Bir yiyeceğin kokusu
+= Kandaki glikozun azalması | Yüksek bir ses | Işığın artması | Bir yiyeceğin güzel kokusu
 > İç uyaranlar vücudun içindeki değişimlerdir. Glikoz azalınca açlık hissi oluşur.
 ? Öglenanın ışığa doğru yüzmesi hangi davranışa örnektir?
 = Pozitif fototaksi | Negatif fototaksi | Pozitif fototropizma | Fotonasti
 > Bir hücrelilerin uyarana doğru yer değiştirmesine pozitif taksi denir. Tropizma ve nasti bitkilere özgüdür.
 ? Canlıların uyaranlara tepki vermesinin en temel yararı nedir?
-= Değişen koşullarda yaşamını sürdürebilmesi | Enerji harcamadan yaşaması | Çevresini hiç değiştirmemesi | Bütün uyaranlardan kaçabilmesi
+= Yaşamını sürdürebilmesi | Enerji harcamadan yaşaması | Çevresini hiç değiştirmemesi | Bütün uyaranlardan kaçabilmesi
 > Tepkiler besine ulaşmayı, tehlikeden korunmayı ve iç dengeyi sağlar.
 F Bitkiler hareket etmedikleri için uyaranlara tepki veremez.
 > Bitkiler yer değiştirmez ama ışığa, yer çekimine ve dokunmaya yönelerek ya da hareket ederek tepki verir.
@@ -39,7 +39,7 @@ T Tropizmada hareketin yönü uyaranın yönüne bağlıdır, nastide bağlı de
 = Deliğe doğru | Deliğin ters yönüne | Yalnızca aşağıya | Hiç büyümeden kalması
 > Işık yalnızca delikten girer. Gövde ışığa doğru pozitif fototropizma gösterir.
 ? Bu deneyde kontrol grubu nasıl olmalıdır?
-= Aynı tür fide, her yönden ışık alacak biçimde | Farklı tür fide, karanlıkta | Aynı tür fide, hiç sulanmadan | Aynı tür fide, daha büyük saksıda
+= Aynı tür fide, her yönden ışıkta | Farklı tür fide, karanlıkta | Aynı tür fide, hiç sulanmadan | Aynı tür fide, daha büyük saksıda
 > Kontrol grubunda yalnızca incelenen etken, yani ışığın tek yönden gelmesi farklı olmalıdır.
 ? Yan yatırılan saksıdaki bitkinin gövdesi birkaç gün sonra yukarı kıvrılıyor. Gövde yer çekimine karşı hangi yönelmeyi göstermiştir?
 = Negatif gravitropizma | Pozitif gravitropizma | Negatif hidrotropizma | Pozitif kemotropizma
@@ -72,7 +72,7 @@ F Süngerlerin gelişmiş bir beyni vardır.
 > Süngerlerde sinir hücresi ve sinir sistemi bulunmaz.
 # BİY.11.1.7
 ? Solunum, kalp atışı ve yutma gibi yaşamsal olayları denetleyen beyin bölümü hangisidir?
-= Omurilik soğanı | Beyincik | Uç beyin | Talamus
+= Omurilik soğanı | Beyincik | Uç beyin kabuğu | Talamus
 > Omurilik soğanının zedelenmesi solunumun durmasına yol açabilir.
 ? Vücut sıcaklığı, açlık ve susama gibi iç dengeyle ilgili olayları düzenleyen merkez hangisidir?
 = Hipotalamus | Beyincik | Orta beyin | Beyin kabuğu
@@ -198,7 +198,7 @@ T Otonom sinir sistemi, iç organların çalışmasını istek dışı düzenler
 = Tiroksin | Adrenalin | Oksitosin | Aldosteron
 > Tiroit bezinden salgılanır. İyot eksikliği guatra yol açabilir.
 ? Hormonların hedef hücreleri tanımasını sağlayan nedir?
-= Hedef hücrenin reseptörleri | Hormonun rengi | Kanın akış yönü | Sinir uçlarının uzunluğu
+= Hedef hücrenin reseptörleri | Hormonun rengi | Kanın damardaki akış yönü | Sinir uçlarının uzunluğu
 > Hormon kanla her yere gider ama yalnızca uygun reseptörü olan hücreyi etkiler.
 F Hormonlar, sinir uyarılarından daha hızlı ama daha kısa süreli etki eder.
 > Tam tersine hormonların etkisi genellikle daha yavaş başlar ve daha uzun sürer.
@@ -234,7 +234,7 @@ F Nefes uzun süre tutulursa kandaki CO₂ miktarı azalır.
 = Suyun geri emilimini | Glikozun atılmasını | Suyun atılmasını | Proteinin süzülmesini
 > ADH artınca idrar az ve derişik olur.
 ? İdrarda sürekli protein bulunması en çok neyi düşündürür?
-= Süzme yapısında bir hasar olabileceğini | Böbreklerin çok iyi çalıştığını | Kişinin çok su içtiğini | Kan şekerinin normal olduğunu
+= Süzme yapısının hasarını | Böbreklerin çok iyi çalıştığını | Kişinin çok su içtiğini | Kan şekerinin normal olduğunu
 > Büyük proteinler sağlıklı nefronda süzülmez. Böyle bir durumda doktora gidilmelidir.
 T Böbrekler, H⁺ iyonlarını atarak kanın pH dengesine katkı sağlar.
 > Akciğerler CO₂’yi, böbrekler H⁺ ve fazla tuzu atar.
@@ -246,7 +246,7 @@ T Böbrekler, H⁺ iyonlarını atarak kanın pH dengesine katkı sağlar.
 = Karaciğer | Akciğer | Dalak | Mide
 > Karaciğer glikojeni parçalar, gerekirse amino asitlerden glikoz yapar.
 ? Çok tuzlu yiyen birinde susama hissinin yararı nedir?
-= Kanın yoğunluğunu normale döndürmek | Kan şekerini yükseltmek | Vücut sıcaklığını artırmak | Kemik yapımını hızlandırmak
+= Kanı normal yoğunluğa döndürmek | Kan şekerini yükseltmek | Vücut sıcaklığını artırmak | Kemiklerin yapımını hızlandırmak
 > Hipotalamus derişimi algılar, su içilir ve böbrekler fazla tuzu atar.
 F Bir organ sistemindeki bozukluk öbür sistemleri etkilemez.
 > Sistemler bağlantılıdır. Örneğin böbrek yetmezliği tansiyonu ve alyuvar yapımını da etkiler.
@@ -255,7 +255,7 @@ F Bir organ sistemindeki bozukluk öbür sistemleri etkilemez.
 = Dehidrasyon | Guatr | Miyop | Raşitizm
 > Bol sıvı alınmalıdır. İshal ve kusmada su ile birlikte tuz kaybı da karşılanmalıdır.
 ? Tip 2 diyabette hücrelerin insüline yeterince yanıt vermemesine ne ad verilir?
-= İnsülin direnci | Bağışıklık | Alerji | Kansızlık
+= İnsülin direnci | Bağışıklık | Alerjik tepki | Kansızlık
 > Dengeli beslenme ve düzenli hareket riski azaltır.
 ? “Böbrekler yeterince çalışmazsa kanda ... birikir.” cümlesi hangisiyle tamamlanırsa uygun bir hipotez olur?
 = üre | oksijen | hemoglobin | vitamin

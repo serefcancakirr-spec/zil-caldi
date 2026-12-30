@@ -57,7 +57,7 @@
    "outcome": "DKAB.10.1.2",
    "prompt": "Güneşin her gün doğudan doğması, suyun belli bir sıcaklıkta kaynaması, mevsimlerin düzenli olarak birbirini izlemesi gibi evrendeki değişmeyen düzene İslam düşüncesinde “sünnetullah” (Allah’ın evrene koyduğu yasalar) denir. Bu kavram bize ne düşündürür?",
    "options": [
-    "Evrenin Allah’ın koyduğu bir düzen ve yasalar içinde işlediğini",
+    "Evrenin bir düzen içinde işlediğini",
     "Evrenin rastgele ve düzensiz işlediğini",
     "Doğa yasalarının her gün değiştiğini",
     "İnsanın doğayı anlamaya çalışmasının gereksiz olduğunu"
@@ -69,7 +69,7 @@
    "outcome": "DKAB.10.1.3",
    "prompt": "İsra suresinin 36. ayetinde “Hakkında bilgin olmayan şeyin ardına düşme. Çünkü kulak, göz ve kalp; bunların hepsi ondan sorumludur.” buyrulur. Bu ayetin mesajına en uygun davranış aşağıdakilerden hangisidir?",
    "options": [
-    "Sosyal medyada gördüğü bir haberi doğruluğunu araştırmadan paylaşmamak",
+    "Bir haberi araştırmadan paylaşmamak",
     "Duyduğu her söylentiyi araştırmadan hemen başkalarına anlatmak",
     "Bilmediği bir konuda kesin yargılarla ve ısrarla konuşmak",
     "Bir kişi hakkında görmeden ve duymadan kesin hüküm vermek"
@@ -93,7 +93,7 @@
    "outcome": "DKAB.10.2.1",
    "prompt": "Bir delile göre evrendeki her şey sonradan var olmuştur; sonradan var olan her şeyin onu var eden bir sebebi bulunur. Bu sebepler sonsuza kadar geriye gidemeyeceğine göre, kendisi sonradan olmayan ilk bir yaratıcı vardır. Bu delil aşağıdakilerden hangisidir?",
    "options": [
-    "Yaratılış (hudus) delili",
+    "Hudus delili",
     "Düzen (nizam) delili",
     "Ahlak delili",
     "Peygamberlik delili"
@@ -105,7 +105,7 @@
    "outcome": "DKAB.10.2.2",
    "prompt": "Allah’ın sıfatlarından “Semi” her şeyi işitmesi, “Basar” her şeyi görmesi anlamına gelir. Bu sıfatları bilen bir öğrencinin davranışına hangisi yansır?",
    "options": [
-    "Kimse duymasa ve görmese de söz ve davranışlarına dikkat etmesi",
+    "Yalnızken de sözüne ve davranışına dikkat etmesi",
     "Yalnızca başkaları onu izlerken dürüst davranması",
     "Sözlerinin hiçbir sonucu olmadığını düşünmesi",
     "Yalnız kaldığında sorumluluklarını unutması"
@@ -189,7 +189,7 @@
    "outcome": "DKAB.10.4.2",
    "prompt": "Bir öğrenci, sınıf arkadaşının izni olmadan çektiği bir fotoğrafını alay eden bir yorumla sosyal medyada paylaşıyor. İslam ahlakı açısından bu davranışın en önemli sorunu aşağıdakilerden hangisidir?",
    "options": [
-    "Bir insanın onurunu zedelemesi ve mahremiyetine saygısızlık etmesi",
+    "Bir insanın onurunu zedelemesi",
     "Çekilen fotoğrafın kalitesinin düşük olması",
     "Paylaşımın yeterince çok kişiye ulaşmaması",
     "Paylaşım yaparken telefonun pilinin harcanması"
@@ -201,7 +201,7 @@
    "outcome": "DKAB.10.4.3",
    "prompt": "Eskiyen telefonlar ve piller rastgele çöpe atıldığında içlerindeki zararlı maddeler toprağa ve suya karışır. Bu durumda bir öğrencinin yapabileceği en uygun davranış aşağıdakilerden hangisidir?",
    "options": [
-    "Atık pilleri ve elektronik eşyaları toplama noktalarına götürmek",
+    "Atık pilleri toplama noktalarına götürmek",
     "Eski pilleri bahçede toprağa gömerek saklamak",
     "Kullanılmayan telefonları denize ya da dereye atmak",
     "Bütün atıkları aynı çöp kutusuna karışık atmak"
@@ -213,7 +213,7 @@
    "outcome": "DKAB.10.4.4",
    "prompt": "Rum suresinin 41. ayetinde “İnsanların kendi elleriyle yaptıkları yüzünden karada ve denizde bozulma ortaya çıktı. Belki dönerler diye Allah, yaptıklarının bir kısmını onlara tattıracaktır.” buyrulur. Bu ayetten çıkarılabilecek mesaj aşağıdakilerden hangisidir?",
    "options": [
-    "Doğadaki bozulmalarda insanın sorumluluğu vardır ve insan bu davranışlarından dönmelidir.",
+    "Doğadaki bozulmada insanın sorumluluğu vardır.",
     "Doğadaki bozulmaların insanların davranışlarıyla hiçbir ilgisi yoktur.",
     "Denizlerin ve toprağın kirlenmesi hiçbir şekilde önlenemez.",
     "İnsan, doğayı hiçbir sınır tanımadan istediği gibi kullanabilir."
@@ -297,7 +297,7 @@
    "outcome": "DKAB.10.1.1",
    "prompt": "Vahiy, İslam’a göre hangi bilgi kaynağı içinde yer alır?",
    "options": [
-    "Doğru (sadık) haber",
+    "Doğru haber",
     "Beş duyu",
     "Deney ve gözlem",
     "Tahmin"
@@ -321,7 +321,7 @@
    "outcome": "DKAB.10.1.2",
    "prompt": "İslam düşüncesinde “âlem” kavramı neyi ifade eder?",
    "options": [
-    "Allah’ın dışındaki bütün varlıkları",
+    "Allah’tan başka her şeyi",
     "Yalnızca insanları",
     "Yalnızca gökyüzünü",
     "Yalnızca ahiret hayatını"
@@ -417,7 +417,7 @@
    "outcome": "DKAB.10.2.1",
    "prompt": "“Evrende büyük bir düzen ve amaç vardır; bu düzenin bir düzenleyeni olmalıdır.” Bu, Allah’ın varlığına ilişkin hangi delildir?",
    "options": [
-    "Gaye ve nizam delili",
+    "Nizam delili",
     "Hudus delili",
     "İmkân delili",
     "Fıtrat delili"
@@ -441,8 +441,8 @@
    "outcome": "DKAB.10.2.1",
    "prompt": "İmkân delilinde “mümkün varlık” ne anlama gelir?",
    "options": [
-    "Var olması da olmaması da düşünülebilen varlık",
-    "Yok olması hiç düşünülemeyen varlık",
+    "Varlığı da yokluğu da düşünülebilen varlık",
+    "Yok olması hiçbir biçimde düşünülemeyen varlık",
     "Var olması imkânsız olan varlık",
     "Yalnızca zihinde bulunan varlık"
    ],
@@ -516,7 +516,7 @@
     "Allah’ın isim ve sıfatları",
     "Mirasın paylaşılması",
     "Hac ibadetinin yapılışı",
-    "Bir peygamberin hayatı"
+    "Bir peygamberin hayat hikâyesi"
    ],
    "explanation": "Bu ayetlerde Allah’ın er-Rahmân, el-Melik, el-Kuddûs ve es-Selâm gibi birçok ismi geçer."
   },
@@ -671,7 +671,7 @@
    "options": [
     "Hudeybiye Antlaşması",
     "Akabe Biatı",
-    "Medine Sözleşmesi",
+    "Medine Sözleşmesi (622)",
     "Veda Hutbesi"
    ],
    "explanation": "Bazı şartları ağır görünse de antlaşma barış dönemini başlattı ve İslam’ın yayılmasını kolaylaştırdı."
@@ -681,7 +681,7 @@
    "outcome": "DKAB.10.3.3",
    "prompt": "İki arkadaşı arasındaki küslüğü gidermeye çalışan bir öğrencinin davranışı İslam’da hangi kavramla anlatılır?",
    "options": [
-    "Islah (ara bulma)",
+    "Islah",
     "Riya",
     "Gıybet",
     "Haset"
@@ -705,7 +705,7 @@
    "outcome": "DKAB.10.3.4",
    "prompt": "Nahl suresinin 90. ayetinde aşağıdakilerden hangisi emredilir?",
    "options": [
-    "Adalet, iyilik ve akrabaya yardım",
+    "Adalet ve iyilik",
     "Hac, umre ve kurban",
     "Ticaret, ziraat ve sanat",
     "Oruç, zekât ve cihat"
@@ -729,7 +729,7 @@
    "outcome": "DKAB.10.3.4",
    "prompt": "Bakara suresinin 208. ayetinde iman edenlerden hep birlikte neye girmeleri istenir?",
    "options": [
-    "Barış ve esenliğe (silm)",
+    "Barışa (silm)",
     "Büyük bir yarışa",
     "Uzun bir yolculuğa",
     "Sessiz bir inzivaya"
@@ -765,7 +765,7 @@
    "outcome": "DKAB.10.4.1",
    "prompt": "Hz. Peygamber “Kıyamet kopuyor olsa bile elinizdeki fidanı dikin.” anlamında bir öğüt vermiştir. Bu öğüt neyi vurgular?",
    "options": [
-    "Çevre için her koşulda çaba göstermeyi",
+    "Her koşulda çaba göstermeyi",
     "Yalnızca meyve ağacı dikmeyi",
     "Tarımı bırakıp ibadete yönelmeyi",
     "Kıyametin zamanını araştırmayı"
@@ -864,7 +864,7 @@
     "İsraftan kaçınma",
     "Sılayırahim",
     "Sabır",
-    "Tevekkül"
+    "Tevekkül etme"
    ],
    "explanation": "Gereksiz tüketim hem paranın hem de telefonun üretiminde kullanılan madenlerin israfına yol açar."
   },
@@ -897,7 +897,7 @@
    "outcome": "DKAB.10.4.4",
    "prompt": "Rûm suresinin 41. ayetinde geçen “fesat” kavramı ne anlama gelir?",
    "options": [
-    "Bozulma ve düzensizlik",
+    "Bozulma, düzensizlik",
     "Bolluk ve bereket",
     "Barış ve esenlik",
     "Yolculuk ve ticaret"
@@ -921,7 +921,7 @@
    "outcome": "DKAB.10.4.4",
    "prompt": "Rûm suresinin 41. ayetinin mesajına aşağıdaki güncel olaylardan hangisi örnek gösterilebilir?",
    "options": [
-    "Atıklar yüzünden denizde canlıların azalması",
+    "Kirlilikle denizde canlıların azalması",
     "Ay’ın Dünya çevresinde dönmesi",
     "Mevsimlerin birbirini izlemesi",
     "Yağmurun toprağı canlandırması"

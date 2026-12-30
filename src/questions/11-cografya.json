@@ -85,7 +85,7 @@
    "outcome": "COĞ.11.3.1",
    "prompt": "Yeryüzündeki suyun çok küçük bir bölümü tatlı sudur. Bu tatlı suyun en büyük kısmı nerede bulunur?",
    "options": [
-    "Buzullarda ve kalıcı kar örtüsünde",
+    "Buzullarda ve karlarda",
     "Akarsularda ve derelerde",
     "Tatlı su göllerinde",
     "Atmosferdeki su buharında"
@@ -97,7 +97,7 @@
    "outcome": "COĞ.11.3.2",
    "prompt": "Güneydoğu Anadolu Projesi (GAP) kapsamında Fırat ve Dicle üzerinde barajlar kuruldu. Bu barajların etkilerinden biri hangisidir?",
    "options": [
-    "Sulama ile tarımsal üretim ve elektrik üretimi arttı.",
+    "Tarımsal üretim ve elektrik üretimi arttı.",
     "Bölgedeki tarım alanları tamamen kurudu.",
     "Bölgede elektrik üretimi tamamen durdu.",
     "Akarsular komşu ülkelere hiç ulaşmaz oldu."
@@ -169,7 +169,7 @@
    "outcome": "COĞ.11.5.3",
    "prompt": "Son yıllarda lityum madenine olan talep hızla arttı ve lityum yatağı olan ülkelerle ticaret anlaşmaları önem kazandı. Bu talep artışının temel nedeni hangisidir?",
    "options": [
-    "Elektrikli araç ve telefon bataryalarında kullanılması",
+    "Araç ve telefon bataryalarında kullanılması",
     "Bina temellerinde kum yerine kullanılması",
     "Tarımda gübre olarak kullanılmaya başlanması",
     "Yalnızca takı yapımında kullanılması"
@@ -181,7 +181,7 @@
    "outcome": "COĞ.11.5.4",
    "prompt": "Dünyada son yıllarda güneş ve rüzgâr enerjisinin kullanımı hızla artarken kömür, petrol ve doğal gaz hâlâ önemli enerji kaynakları olmaya devam ediyor. Bu durum neyi gösterir?",
    "options": [
-    "Enerji kullanımında hem değişim hem süreklilik olduğunu",
+    "Değişim ile sürekliliğin birlikte sürdüğünü",
     "Fosil yakıtların artık hiç kullanılmadığını",
     "Yenilenebilir enerjinin hiç kullanılmadığını",
     "Enerji kullanımının hiç değişmediğini"
@@ -217,7 +217,7 @@
    "outcome": "COĞ.11.6.2",
    "prompt": "İklim değişikliğiyle mücadelede “azaltma” sera gazı salımını düşürmeyi, “uyum” ise değişimin etkilerine hazırlanmayı ifade eder. Hangisi bir uyum stratejisidir?",
    "options": [
-    "Kuraklığa dayanıklı tohum çeşitleri kullanmak",
+    "Kuraklığa dayanıklı tohum kullanmak",
     "Yenilenebilir enerji kaynaklarına geçmek",
     "Toplu taşımayı yaygınlaştırmak",
     "Fosil yakıt tüketimini azaltmak"
@@ -229,7 +229,7 @@
    "outcome": "COĞ.11.6.3",
    "prompt": "Bir öğrenci “Türkiye su zengini bir ülkedir.” diyor. Bu yorumun neden yanlış olduğunu en iyi açıklayan ifade hangisidir?",
    "options": [
-    "Kişi başına kullanılabilir su miktarı düşüktür, Türkiye su stresi yaşar.",
+    "Kişi başına kullanılabilir su miktarı düşüktür.",
     "Türkiye’de hiç akarsu, göl ve yeraltı suyu yoktur.",
     "Türkiye’de yağışların tamamı kara yerine denizlere düşer.",
     "Türkiye’de su yalnızca sanayide kullanıldığı için azdır."
@@ -241,7 +241,7 @@
    "outcome": "COĞ.11.6.3",
    "prompt": "Bir ovada tarımsal sulama için çok sayıda kaçak kuyu açılıyor ve yeraltı suyu seviyesi her yıl düşüyor. Su kaynaklarının sürdürülebilir kullanımı için hangisi yapılmalıdır?",
    "options": [
-    "Kuyuları denetlemek, damla sulamayı yaygınlaştırmak ve atık suyu arıtıp kullanmak",
+    "Kuyuları denetleyip damla sulamayı yaygınlaştırmak",
     "Daha derin ve daha çok kuyu açarak yeraltından daha fazla su çekmek",
     "Su tüketimini hiç denetlemeden herkesin isteğine bırakmak",
     "Yağmur sularını toplamadan hemen kanalizasyona vermek"
@@ -265,7 +265,7 @@
    "outcome": "COĞ.11.7.2",
    "prompt": "Hollanda, yüz ölçümü küçük olmasına rağmen dünyanın önde gelen tarım ürünü ihracatçıları arasındadır. Bunu sağlayan en önemli etken hangisidir?",
    "options": [
-    "Seracılık, yüksek teknoloji ve verimli tarım yöntemleri",
+    "Yüksek teknoloji ve verimli tarım",
     "Ülkenin tamamının yüksek dağlarla kaplı olması",
     "Çok geniş çöl alanlarına sahip olması",
     "Tarımda hiç makine kullanılmaması"
@@ -277,7 +277,7 @@
    "outcome": "COĞ.11.7.3",
    "prompt": "İngiltere ve Güney Kore’nin sanayileşme süreçleri karşılaştırılıyor. Hangisi bu iki ülkenin sanayileşmesini doğru biçimde karşılaştırır?",
    "options": [
-    "İngiltere 18. yüzyılda kömürle, Güney Kore 20. yüzyılda devlet desteğiyle sanayileşti.",
+    "İngiltere kömürle, Güney Kore devlet desteğiyle sanayileşti.",
     "İki ülke de 21. yüzyılda tarım ürünü satarak sanayileşti.",
     "İngiltere 20. yüzyılda, Güney Kore 18. yüzyılda sanayileşti.",
     "İki ülkenin sanayileşmesinde enerji kaynaklarının hiç rolü olmadı."
@@ -337,7 +337,7 @@
    "outcome": "COĞ.11.1.1",
    "prompt": "Coğrafyacı, bir ilçede orman yangını riskini harita üzerinde gösteriyor. Bu çalışmanın topluma en önemli katkısı nedir?",
    "options": [
-    "Önlemlerin riskli alanlara öncelikle alınması",
+    "Önlemin önce riskli yerlere alınması",
     "Yangınların bütünüyle ortadan kalkması",
     "Ormanların yerinin değiştirilmesi",
     "İlçenin ikliminin değiştirilmesi"
@@ -361,7 +361,7 @@
    "outcome": "COĞ.11.2.1",
    "prompt": "Web tabanlı CBS’nin masaüstü programlara göre önemli bir üstünlüğü nedir?",
    "options": [
-    "Haritanın internetten kolayca paylaşılabilmesi",
+    "Haritanın kolayca paylaşılması",
     "İnternet olmadan her zaman çalışması",
     "Hiç veri kullanmadan harita yapması",
     "Yalnızca kâğıt harita üretmesi"
@@ -373,7 +373,7 @@
    "outcome": "COĞ.11.2.1",
    "prompt": "Bir okulun 500 metre çevresindeki bütün durakları bulmak için hangi CBS aracı en uygundur?",
    "options": [
-    "Tampon bölge (buffer) analizi",
+    "Tampon bölge analizi",
     "Renk değiştirme",
     "Ekran görüntüsü alma",
     "Harita başlığı ekleme"
@@ -469,7 +469,7 @@
    "outcome": "COĞ.11.3.2",
    "prompt": "Fırat ve Dicle’nin Türkiye’den doğup Suriye ve Irak’a geçmesi hangi sonucu doğurur?",
    "options": [
-    "Ülkeler arasında su paylaşımının önem kazanması",
+    "Su paylaşımının önem kazanması",
     "Bu akarsuların suyunun tuzlanması",
     "Türkiye’nin deniz sınırının genişlemesi",
     "Bu akarsularda ulaşımın gelişmesi"
@@ -505,9 +505,9 @@
    "outcome": "COĞ.11.4.1",
    "prompt": "Dağınık yerleşmelerin Doğu Karadeniz’de yaygın olmasının nedeni nedir?",
    "options": [
-    "Suyun bol, arazinin engebeli olması",
+    "Suyun bol, yerin engebeli olması",
     "Arazinin geniş ve düz olması",
-    "Su kaynaklarının çok az olması",
+    "Su kaynaklarının yetersiz kalması",
     "Yağışın yalnızca kışın düşmesi"
    ],
    "explanation": "Her yerde su bulunması ve tarım arazilerinin küçük, parçalı olması evlerin dağılmasına yol açar."
@@ -601,7 +601,7 @@
    "outcome": "COĞ.11.5.1",
    "prompt": "Gıda güvencesi neyi ifade eder?",
    "options": [
-    "Herkesin yeterli ve sağlıklı gıdaya her zaman ulaşabilmesini",
+    "Yeterli gıdaya her zaman ulaşmayı",
     "Bütün gıdaların yurt dışından alınmasını",
     "Yalnızca paketli gıda tüketilmesini",
     "Gıda fiyatlarının sürekli artmasını"
@@ -613,7 +613,7 @@
    "outcome": "COĞ.11.5.1",
    "prompt": "Hasattan sofraya kadar gıda kaybını azaltmak için hangisi yapılmalıdır?",
    "options": [
-    "Depolama ve soğuk taşıma koşullarının iyileştirilmesi",
+    "Depolama ve taşımanın iyileştirilmesi",
     "Ürünlerin tarlada uzun süre bekletilmesi",
     "İhtiyaçtan çok yiyecek satın alınması",
     "Şekli bozuk ürünlerin atılması"
@@ -651,7 +651,7 @@
    "options": [
     "Nöbetleşe ekim",
     "Nadas",
-    "Monokültür",
+    "Monokültür tarım",
     "Seracılık"
    ],
    "explanation": "Nöbetleşe ekim (münavebe) toprağın besin dengesini korur ve zararlıları azaltır."
@@ -709,7 +709,7 @@
    "outcome": "COĞ.11.5.3",
    "prompt": "Aşağıdakilerden hangisi bir madenin “kritik” sayılmasında temel ölçüttür?",
    "options": [
-    "Ekonomik önemi ve tedarik riskinin yüksek olması",
+    "Tedarik riskinin yüksek olması",
     "Renginin parlak olması",
     "Yalnızca süs eşyasında kullanılması",
     "Dünyanın her yerinde bol bulunması"
@@ -722,8 +722,8 @@
    "prompt": "Rüzgâr türbini ve elektrikli araç motorlarının güçlü mıknatıslarında hangi grup kullanılır?",
    "options": [
     "Nadir toprak elementleri",
-    "Soy gazlar",
-    "Kaya tuzu ve jips",
+    "Soy gazlar grubu",
+    "Kaya tuzu, jips ve kireç taşı",
     "Linyit ve turba"
    ],
    "explanation": "Neodimyum gibi elementler güçlü mıknatıslarda kullanılır. Üretimin birkaç ülkede toplanması tedarik riskini artırır."
@@ -805,7 +805,7 @@
    "outcome": "COĞ.11.5.5",
    "prompt": "Sanayinin yoğunlaştığı bir şehirde aşağıdakilerden hangisi beklenmez?",
    "options": [
-    "Tarım alanlarının genişlemesi",
+    "Tarım alanının artması",
     "Hava kirliliğinin artması",
     "Trafiğin yoğunlaşması",
     "İş olanaklarının artması"
@@ -913,7 +913,7 @@
    "outcome": "COĞ.11.6.2",
    "prompt": "“Net sıfır emisyon” hedefi ne demektir?",
    "options": [
-    "Salınan sera gazı kadarının geri tutulması",
+    "Salınan gaz kadarının tutulması",
     "Hiçbir ülkede enerji kullanılmaması",
     "Yalnızca kömürle üretim yapılması",
     "Ormanların tamamının kesilmesi"
@@ -937,7 +937,7 @@
    "outcome": "COĞ.11.6.3",
    "prompt": "Türkiye’de su en çok hangi alanda kullanılır?",
    "options": [
-    "Tarım (sulama)",
+    "Tarım",
     "Evler",
     "Sanayi",
     "Turizm"
@@ -949,7 +949,7 @@
    "outcome": "COĞ.11.6.3",
    "prompt": "Konya Ovası’nda obrukların artmasında insan etkisi nedir?",
    "options": [
-    "Yer altı suyunun aşırı çekilmesi",
+    "Yer altı suyunun çekilmesi",
     "Nadasın azaltılması",
     "Ormanların genişletilmesi",
     "Yağışların çoğaltılması"
@@ -997,7 +997,7 @@
    "outcome": "COĞ.11.7.1",
    "prompt": "Balkanlardaki Osmanlı köprüleri, camileri ve ortak yemekler neyi gösterir?",
    "options": [
-    "Türkiye ile tarihî ve kültürel bağları",
+    "Tarihî ve kültürel bağları",
     "Bölgenin iklim benzerliğini",
     "Bölgede hiç göç yaşanmadığını",
     "Yalnızca ticaretin geliştiğini"
@@ -1009,7 +1009,7 @@
    "outcome": "COĞ.11.7.1",
    "prompt": "Türk dizilerinin Balkanlarda ve Orta Asya’da izlenmesinin Türkiye’ye etkisi nedir?",
    "options": [
-    "Kültürel etkileşimi ve turizmi artırması",
+    "Turizmi ve etkileşimi artırması",
     "Ülkenin yüz ölçümünü büyütmesi",
     "Ülkenin iklimini değiştirmesi",
     "Ülkenin nüfusunu azaltması"
@@ -1057,7 +1057,7 @@
    "outcome": "COĞ.11.7.2",
    "prompt": "Yeni Zelanda’da hayvancılığın gelişmesinin en önemli nedeni nedir?",
    "options": [
-    "Yıl boyu yağışla yeşil kalan çayırlar",
+    "Yıl boyu yeşil kalan çayırlar",
     "Geniş kum çöllerinin bulunması",
     "Nüfusun çok kalabalık olması",
     "Tarım dışı kaynağın olmaması"
@@ -1106,7 +1106,7 @@
    "prompt": "Almanya’nın Ruhr Bölgesi’nin sanayileşmesinde ilk etkili olan kaynak hangisidir?",
    "options": [
     "Taş kömürü",
-    "Petrol",
+    "Ham petrol",
     "Bor",
     "Altın"
    ],

@@ -6,13 +6,13 @@
 = Mütevatir haber | Asılsız haber | Kişisel görüş | Zannî yorum
 > Kur’an-ı Kerim de mütevatir olarak nesilden nesile aktarılmıştır.
 ? Vahiy, İslam’a göre hangi bilgi kaynağı içinde yer alır?
-= Doğru (sadık) haber | Beş duyu | Deney ve gözlem | Tahmin
+= Doğru haber | Beş duyu | Deney ve gözlem | Tahmin
 > Sadık haber, vahye dayanan peygamber haberi ile mütevatir haberi içerir.
 T İslam’da akıl, vahyi anlamak ve üzerinde düşünmek için gerekli görülür.
 > Kur’an birçok ayette insanı akletmeye çağırır. Aklı olmayan kişi dinen sorumlu tutulmaz.
 # DKAB.10.1.2
 ? İslam düşüncesinde “âlem” kavramı neyi ifade eder?
-= Allah’ın dışındaki bütün varlıkları | Yalnızca insanları | Yalnızca gökyüzünü | Yalnızca ahiret hayatını
+= Allah’tan başka her şeyi | Yalnızca insanları | Yalnızca gökyüzünü | Yalnızca ahiret hayatını
 > Âlem; canlı cansız, görünen görünmeyen bütün yaratılmışları kapsar.
 ? Allah’ın evrene koyduğu değişmez düzen ve yasalara ne ad verilir?
 = Sünnetullah | İcma | Tefsir | Kıyas
@@ -36,13 +36,13 @@ T Kur’an-ı Kerim’in anlamının başka bir dile aktarılmasına meal denir.
 > Meal, ayetlerin anlamını yaklaşık olarak aktarır. Ayrıntılı açıklama ve yorum ise tefsirdir.
 # DKAB.10.2.1
 ? “Evrende büyük bir düzen ve amaç vardır; bu düzenin bir düzenleyeni olmalıdır.” Bu, Allah’ın varlığına ilişkin hangi delildir?
-= Gaye ve nizam delili | Hudus delili | İmkân delili | Fıtrat delili
+= Nizam delili | Hudus delili | İmkân delili | Fıtrat delili
 > Gezegenlerin hareketi, mevsimler ve canlıların yapısı bu delile örnek gösterilir.
 ? “Âlem sonradan var olmuştur; sonradan var olan her şeyin bir var edeni vardır.” Bu düşünce hangi delile aittir?
 = Hudus delili | Gaye ve nizam delili | Fıtrat delili | İmkân delili
 > Hudus, sonradan var olma demektir.
 ? İmkân delilinde “mümkün varlık” ne anlama gelir?
-= Var olması da olmaması da düşünülebilen varlık | Yok olması hiç düşünülemeyen varlık | Var olması imkânsız olan varlık | Yalnızca zihinde bulunan varlık
+= Varlığı da yokluğu da düşünülebilen varlık | Yok olması hiçbir biçimde düşünülemeyen varlık | Var olması imkânsız olan varlık | Yalnızca zihinde bulunan varlık
 > Mümkün varlıkların var olması için, varlığı zorunlu bir varlığa ihtiyaç vardır. Bu varlık Allah’tır.
 F Hudus delili, evrenin başlangıcının olmadığı düşüncesine dayanır.
 > Tam tersine, evrenin sonradan var olduğu, yani bir başlangıcı bulunduğu düşüncesine dayanır.
@@ -60,7 +60,7 @@ T Semi sıfatı, Allah’ın her şeyi işittiğini ifade eder.
 > Basar her şeyi görmesini, ilim her şeyi bilmesini ifade eder.
 # DKAB.10.2.3
 ? Haşr suresinin 22-24. ayetlerinde en çok hangi konu üzerinde durulur?
-= Allah’ın isim ve sıfatları | Mirasın paylaşılması | Hac ibadetinin yapılışı | Bir peygamberin hayatı
+= Allah’ın isim ve sıfatları | Mirasın paylaşılması | Hac ibadetinin yapılışı | Bir peygamberin hayat hikâyesi
 > Bu ayetlerde Allah’ın er-Rahmân, el-Melik, el-Kuddûs ve es-Selâm gibi birçok ismi geçer.
 ? Haşr suresinde Allah için “görülmeyeni de görüleni de bilendir” buyrulur. Bu ifade hangi sıfatla ilgilidir?
 = İlim | Kudret | Tekvin | Kelam
@@ -99,22 +99,22 @@ F İslam’a göre yalnızca Müslümanlara karşı adil olmak yeterlidir.
 = Barış ve esenlik | Savaş ve zafer | Bilgi ve hikmet | Yolculuk ve göç
 > Aynı kökten gelen “selam” da barış ve esenlik dileğidir.
 ? Hz. Peygamber’in Mekkelilerle 628’de yaptığı, savaşı önleyip barış ortamı sağlayan antlaşma hangisidir?
-= Hudeybiye Antlaşması | Akabe Biatı | Medine Sözleşmesi | Veda Hutbesi
+= Hudeybiye Antlaşması | Akabe Biatı | Medine Sözleşmesi (622) | Veda Hutbesi
 > Bazı şartları ağır görünse de antlaşma barış dönemini başlattı ve İslam’ın yayılmasını kolaylaştırdı.
 ? İki arkadaşı arasındaki küslüğü gidermeye çalışan bir öğrencinin davranışı İslam’da hangi kavramla anlatılır?
-= Islah (ara bulma) | Riya | Gıybet | Haset
+= Islah | Riya | Gıybet | Haset
 > Hucurat suresinin 10. ayetinde “Kardeşlerinizin arasını düzeltin.” buyrulur.
 T Medine Sözleşmesi, farklı inançtan toplulukların bir arada yaşamasına ilişkin kurallar içerir.
 > Sözleşme, Medine’deki Müslümanlar ile Yahudilerin hak ve sorumluluklarını düzenlemiştir.
 # DKAB.10.3.4
 ? Nahl suresinin 90. ayetinde aşağıdakilerden hangisi emredilir?
-= Adalet, iyilik ve akrabaya yardım | Hac, umre ve kurban | Ticaret, ziraat ve sanat | Oruç, zekât ve cihat
+= Adalet ve iyilik | Hac, umre ve kurban | Ticaret, ziraat ve sanat | Oruç, zekât ve cihat
 > Aynı ayette hayâsızlık, kötülük ve azgınlık yasaklanır.
 ? Nisa suresinin 58. ayetinde emanetlerin kime verilmesi emredilir?
 = Ehline | En zengine | En yaşlıya | Akrabaya
 > Görevlerin de bir emanet olduğu düşünülürse ayet, işi hak edene ve yapabilene vermeyi gerektirir.
 ? Bakara suresinin 208. ayetinde iman edenlerden hep birlikte neye girmeleri istenir?
-= Barış ve esenliğe (silm) | Büyük bir yarışa | Uzun bir yolculuğa | Sessiz bir inzivaya
+= Barışa (silm) | Büyük bir yarışa | Uzun bir yolculuğa | Sessiz bir inzivaya
 > Ayetin devamında şeytanın adımlarını izlememek öğütlenir.
 F Nisa suresinin 58. ayetine göre insanlar arasında hükmederken yakınları kayırmak uygundur.
 > Ayette insanlar arasında hükmedildiğinde adaletle hükmedilmesi emredilir.
@@ -123,7 +123,7 @@ F Nisa suresinin 58. ayetine göre insanlar arasında hükmederken yakınları k
 = Halife | Tüccar | Misafir | Seyyah
 > Bakara suresinin 30. ayetinde yeryüzünde bir halife yaratılacağı bildirilir. Bu, insana yeryüzünü koruma ve imar etme sorumluluğu yükler.
 ? Hz. Peygamber “Kıyamet kopuyor olsa bile elinizdeki fidanı dikin.” anlamında bir öğüt vermiştir. Bu öğüt neyi vurgular?
-= Çevre için her koşulda çaba göstermeyi | Yalnızca meyve ağacı dikmeyi | Tarımı bırakıp ibadete yönelmeyi | Kıyametin zamanını araştırmayı
+= Her koşulda çaba göstermeyi | Yalnızca meyve ağacı dikmeyi | Tarımı bırakıp ibadete yönelmeyi | Kıyametin zamanını araştırmayı
 > Sonuç görülmese bile iyilik yapmanın değerli olduğu anlatılır.
 ? İslam’da ihtiyaçtan fazlasını tüketmek ve kaynakları boşa harcamak hangi kavramla ifade edilir?
 = İsraf | İnfak | İhsan | İktisat
@@ -147,7 +147,7 @@ T Lisanslı bir programı ya da kitabı izinsiz kopyalamak kul hakkı açısınd
 = Damla sulamayla su tasarrufu | Elektronik atıkların çoğalması | Fabrika atıklarının nehre verilmesi | Tek kullanımlık ürünlerin artması
 > Teknoloji doğru kullanıldığında kaynakların korunmasına yardım eder.
 ? Çalışan telefonunu yalnızca yeni modeli çıktığı için değiştiren kişi hangi ilkeye aykırı davranmış olur?
-= İsraftan kaçınma | Sılayırahim | Sabır | Tevekkül
+= İsraftan kaçınma | Sılayırahim | Sabır | Tevekkül etme
 > Gereksiz tüketim hem paranın hem de telefonun üretiminde kullanılan madenlerin israfına yol açar.
 ? İslam ahlakına göre teknoloji geliştirirken hangi ölçü gözetilmelidir?
 = İnsana ve doğaya zarar vermemesi | Yalnızca kâr sağlaması | Yalnızca güçlülere yaraması | Olabildiğince çok tüketilmesi
@@ -156,13 +156,13 @@ F Teknolojik gelişme arttıkça çevre sorunları kendiliğinden ortadan kalkar
 > Teknoloji çözüm de sorun da üretebilir. Sonucu belirleyen, insanın onu sorumlulukla kullanıp kullanmamasıdır.
 # DKAB.10.4.4
 ? Rûm suresinin 41. ayetinde geçen “fesat” kavramı ne anlama gelir?
-= Bozulma ve düzensizlik | Bolluk ve bereket | Barış ve esenlik | Yolculuk ve ticaret
+= Bozulma, düzensizlik | Bolluk ve bereket | Barış ve esenlik | Yolculuk ve ticaret
 > Ayet, karada ve denizde ortaya çıkan bozulmanın insanların yaptıklarından kaynaklandığını bildirir.
 ? Rûm suresinin 41. ayetine göre insanların yaptıklarının bir kısmını tatmasının amacı nedir?
 = Yanlıştan dönmelerini sağlamak | Yeryüzünü terk etmelerini sağlamak | Onları çalışmaktan alıkoymak | Aralarında yarış başlatmak
 > Ayet “Belki dönerler.” ifadesiyle insana hatasını düzeltme fırsatı verildiğini gösterir.
 ? Rûm suresinin 41. ayetinin mesajına aşağıdaki güncel olaylardan hangisi örnek gösterilebilir?
-= Atıklar yüzünden denizde canlıların azalması | Ay’ın Dünya çevresinde dönmesi | Mevsimlerin birbirini izlemesi | Yağmurun toprağı canlandırması
+= Kirlilikle denizde canlıların azalması | Ay’ın Dünya çevresinde dönmesi | Mevsimlerin birbirini izlemesi | Yağmurun toprağı canlandırması
 > İnsan eliyle ortaya çıkan kirlilik, ayette söz edilen bozulmanın bir örneğidir.
 T Rûm suresinin 41. ayetinde hem karadaki hem denizdeki bozulmadan söz edilir.
 > Ayet, insanın etkisinin bütün çevreye ulaştığını hatırlatır.

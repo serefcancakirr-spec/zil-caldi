@@ -65,7 +65,7 @@
    "outcome": "FEL.11.2.1",
    "prompt": "Bir uygulama, kullanıcılarının izni olmadan konum bilgilerini toplayıp reklam şirketlerine satıyor. Bu durumla ilgili en temel felsefi soru aşağıdakilerden hangisidir?",
    "options": [
-    "Kişisel verilerin ve mahremiyetin korunması bir hak mıdır?",
+    "Mahremiyetin korunması bir hak mıdır?",
     "Telefonun ekranı ne kadar büyük olmalıdır?",
     "Uygulamanın renkleri estetik midir?",
     "Uygulama hangi programlama diliyle yazılmıştır?"
@@ -89,7 +89,7 @@
    "outcome": "FEL.11.2.2",
    "prompt": "Bazı düşünürler, gelecekte genetik ve teknolojik müdahalelerle insanın zihinsel ve bedensel sınırlarının aşılması gerektiğini savunur. Bu görüşe yöneltilebilecek felsefi bir itiraz aşağıdakilerden hangisidir?",
    "options": [
-    "Bu imkânlar herkese ulaşmazsa insanlar arasında yeni eşitsizlikler doğabilir.",
+    "İnsanlar arasında yeni eşitsizlikler doğabilir.",
     "İnsan bedeni hiçbir teknolojik araçla değiştirilemez.",
     "Teknoloji tarih boyunca hiç değişmemiş ve gelişmemiştir.",
     "Genetik bilimi insan hakkında hiçbir bilgi veremez."
@@ -125,7 +125,7 @@
    "outcome": "FEL.11.3.2",
    "prompt": "Gazali, gençliğinde duyuların ve aklın verdiği bilgilerden şüphe ettiğini, sonunda kesin bilgiye ancak kalbe doğan bir ışık (sezgi) ile ulaştığını yazar. Gazali’nin bu düşüncesi aşağıdakilerden hangisini gösterir?",
    "options": [
-    "Aklın sınırları olduğunu ve sezginin de bir bilgi yolu sayıldığını",
+    "Aklın sınırlı, sezginin de bilgi yolu olduğunu",
     "Aklın her konuda tek ve yeterli bilgi kaynağı olduğunu",
     "Duyuların verdiği bilgilerin hiçbir zaman yanılmadığını",
     "Şüphe etmenin her zaman bilgisizliğe yol açtığını"
@@ -149,7 +149,7 @@
    "outcome": "FEL.11.4.1",
    "prompt": "Bir öğretmen şöyle diyor: “Felsefe düşüncelerini kavramlar ve akıl yürütmelerle açıklar; edebiyat ise aynı soruları karakterler, olaylar ve imgeler aracılığıyla yaşatır.” Öğretmen, edebiyat ile felsefe arasındaki hangi ilişkiye dikkat çekiyor?",
    "options": [
-    "Benzer sorulara farklı anlatım yollarıyla yaklaştıklarına",
+    "Benzer sorulara farklı yollarla yaklaştıklarına",
     "Hiçbir ortak konularının bulunmadığına",
     "Edebiyatın yalnızca eğlence amacı taşıdığına",
     "Felsefenin hiç metin üretmediğine"
@@ -161,7 +161,7 @@
    "outcome": "FEL.11.4.1",
    "prompt": "Platon düşüncelerini çoğunlukla Sokrates’in başkalarıyla konuştuğu karşılıklı konuşmalar biçiminde yazmıştır. Platon’un bu tercihi, edebiyat ve felsefe ilişkisi açısından neyi gösterir?",
    "options": [
-    "Felsefi düşüncenin edebî bir anlatım biçimiyle de aktarılabildiğini",
+    "Felsefenin edebî bir biçimle de aktarılabildiğini",
     "Felsefenin yalnızca şiir biçiminde yazılabileceğini",
     "Platon’un felsefeye değil yalnızca edebiyata ilgi duyduğunu",
     "Diyaloğun bilimsel bir deney yöntemi olduğunu"
@@ -221,7 +221,7 @@
    "outcome": "FEL.11.5.2",
    "prompt": "Psikiyatrist ve düşünür Viktor Frankl, toplama kampında yaşadıklarına dayanarak “Yaşamak için bir nedeni olan insan, her türlü nasıla katlanabilir.” düşüncesini savunur. Bu düşünceden hangi sonuç çıkarılabilir?",
    "options": [
-    "Anlam duygusu, insanın zorluklara dayanma gücünü artırır.",
+    "Anlam, zorluğa dayanma gücünü artırır.",
     "Zor koşullar her zaman anlamı yok eder.",
     "İnsan ancak rahat koşullarda anlam bulabilir.",
     "Anlam arayışı insanı zayıflatır."
@@ -245,7 +245,7 @@
    "outcome": "FEL.11.6.1",
    "prompt": "Doğal hukuk savunucularına göre insanın doğuştan sahip olduğu haklar vardır ve devletin koyduğu yasalar bu haklara uygun olmalıdır. Hukuki pozitivistlere göre ise hukuk, devletin usulüne uygun koyduğu yasalardan ibarettir. Bu iki görüşün ayrıldığı temel soru aşağıdakilerden hangisidir?",
    "options": [
-    "Yasaların geçerliliği ahlaki ilkelere bağlı mıdır?",
+    "Yasalar ahlaka bağlı mıdır?",
     "Mahkemeler hangi binada kurulmalıdır?",
     "Bir yasa kaç maddeden oluşmalıdır?",
     "Avukatlar hangi üniversitelerde okumalıdır?"
@@ -257,7 +257,7 @@
    "outcome": "FEL.11.6.1",
    "prompt": "Sophokles’in tragedyasında Antigone, kralın yasağına rağmen kardeşini gömer ve “Tanrıların yazılı olmayan yasaları, bir kralın emrinden üstündür.” der. Antigone’nin bu tavrı hangi felsefi soruyu gündeme getirir?",
    "options": [
-    "Adaletsiz bulduğumuz bir yasaya uymak zorunda mıyız?",
+    "Adaletsiz yasaya uymak zorunda mıyız?",
     "Doğru bilgi yalnızca duyularla mı elde edilir?",
     "Sanat eseri doğanın bir taklidi midir?",
     "Evren sonlu mudur yoksa sonsuz mu?"
@@ -281,7 +281,7 @@
    "outcome": "FEL.11.6.2",
    "prompt": "Henry David Thoreau, haksız bulduğu bir savaşa vergileriyle destek olmamak için vergisini ödemeyi reddeder ve bunun cezasını açıkça kabul eder. Bu tutum hangi kavramla açıklanır ve en önemli özelliği nedir?",
    "options": [
-    "Sivil itaatsizlik; şiddete başvurmadan ve cezayı göze alarak açıkça yapılması",
+    "Sivil itaatsizlik; şiddetsiz ve açıkça yapılması",
     "Anarşi; bütün devlet kurumlarının şiddetle yıkılmasını istemesi",
     "Faydacılık; en çok insana en fazla yararı hesaplaması",
     "Şüphecilik; hiçbir bilginin mümkün olmadığını savunması"
@@ -317,7 +317,7 @@
    "outcome": "FEL.11.1.1",
    "prompt": "Aşağıdaki sorulardan hangisi çevre etiğinin sorusudur?",
    "options": [
-    "Doğanın insandan bağımsız bir değeri var mıdır?",
+    "Doğanın kendi başına değeri var mıdır?",
     "Bir ağaç günde kaç litre su tüketir?",
     "Ozon tabakası yerden kaç km yüksektedir?",
     "Hangi ülke en çok ağaç dikmiştir?"
@@ -401,7 +401,7 @@
    "outcome": "FEL.11.2.1",
    "prompt": "“Sürücüsüz araç kaza anında kimi korumalı?” sorusu teknolojiyle ilgili hangi tür bir problemdir?",
    "options": [
-    "Ahlaki (aksiyolojik) problem",
+    "Ahlaki problem",
     "Matematiksel problem",
     "Estetik problem",
     "Dil bilgisi problemi"
@@ -449,7 +449,7 @@
    "outcome": "FEL.11.2.2",
    "prompt": "“Bir şeyi yapabiliyor olmamız, yapmamız gerektiği anlamına gelmez.” sözü teknoloji konusunda neyi vurgular?",
    "options": [
-    "Teknik imkânın ahlaki sorgulamadan geçmesi gerektiğini",
+    "Teknik imkânın ahlakça sorgulanmasını",
     "Teknolojinin tamamen yasaklanması gerektiğini",
     "Her yeni buluşun yararlı olduğunu",
     "Bilimin ahlakla ilgisinin olmadığını"
@@ -497,7 +497,7 @@
    "outcome": "FEL.11.3.1",
    "prompt": "İnancın akla dayandırılamayacağını, akla ihtiyaç duymadığını savunan görüş hangisidir?",
    "options": [
-    "Fideizm (imancılık)",
+    "Fideizm",
     "Rasyonalizm",
     "Empirizm",
     "Pozitivizm"
@@ -510,7 +510,7 @@
    "prompt": "İslam düşüncesinde akıl ile vahyin uyumunu “Faslu’l-Makâl” adlı eserinde savunan filozof kimdir?",
    "options": [
     "İbn Rüşd",
-    "Gazali",
+    "İmam Gazali",
     "Pyrrhon",
     "Platon"
    ],
@@ -545,7 +545,7 @@
    "outcome": "FEL.11.3.2",
    "prompt": "William Paley’nin saat benzetmesi hangi düşünceyi destekler?",
    "options": [
-    "Düzenli bir yapının bir tasarımcısı olduğunu",
+    "Düzenin bir tasarımcısı olduğunu",
     "Zamanın gerçek olmadığını",
     "Evrenin bir amacı bulunmadığını",
     "Duyuların bizi hep yanılttığını"
@@ -607,7 +607,7 @@
    "options": [
     "Hay bin Yakzan",
     "Siyasetname",
-    "Mesnevi",
+    "Mesnevi-i Manevi",
     "Kutadgu Bilig"
    ],
    "explanation": "Felsefi romanın ilk örneklerinden sayılır. Robinson Crusoe’yu etkilediği düşünülür."
@@ -641,7 +641,7 @@
    "outcome": "FEL.11.4.2",
    "prompt": "George Orwell’in 1984 adlı romanı en çok hangi felsefi sorunu düşündürür?",
    "options": [
-    "İktidarın bireyin özgürlüğünü sınırlaması",
+    "İktidarın özgürlüğü sınırlaması",
     "Güzelliğin göreceli olması",
     "Evrenin ilk maddesinin ne olduğu",
     "Sanatın taklit olup olmadığı"
@@ -701,7 +701,7 @@
    "outcome": "FEL.11.5.1",
    "prompt": "Stoacılara göre huzurlu bir yaşamın yolu nedir?",
    "options": [
-    "Elimizde olmayanı kabullenip aklımıza uygun yaşamak",
+    "Elimizde olmayanı kabullenmek",
     "Bütün isteklerimizi hemen gerçekleştirmek",
     "Toplumdan tümüyle kopup yalnız yaşamak",
     "Başkalarının beğenisini kazanmak"
@@ -737,7 +737,7 @@
    "outcome": "FEL.11.5.2",
    "prompt": "Farabi’ye göre insanın en yüksek amacı nedir?",
    "options": [
-    "Mutluluğa (saadete) ulaşmak",
+    "Mutluluğa ulaşmak",
     "Servet biriktirmek",
     "Başkalarına üstün gelmek",
     "Bedensel hazları çoğaltmak"
@@ -797,7 +797,7 @@
    "outcome": "FEL.11.6.1",
    "prompt": "Hukuk felsefesinin temel sorularından biri hangisidir?",
    "options": [
-    "Bir yasa ne zaman adil sayılır?",
+    "Adil yasa nedir?",
     "Bu davanın duruşması ne zaman?",
     "Trafik cezası kaç liradır?",
     "Avukat sayısı kaçtır?"
@@ -845,7 +845,7 @@
    "outcome": "FEL.11.6.2",
    "prompt": "“Suçu ispatlanana kadar herkes masumdur.” ilkesi en çok neyi korur?",
    "options": [
-    "Bireyin haksız yere cezalandırılmamasını",
+    "Haksız yere ceza almamayı",
     "Davaların gizli tutulmasını",
     "Suçun mutlaka cezasız kalmasını",
     "Hâkimin istediği kararı vermesini"
@@ -863,6 +863,318 @@
    ],
    "correct": 0,
    "explanation": "Sorumluluk için bilinç ve irade gerekip gerekmediği tartışılır."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "“Bir nehrin de insan gibi hakları olabilir mi?” sorusu çevre etiğinde neyi tartışmaya açar?",
+   "options": [
+    "Kimlerin hak sahibi sayılacağını",
+    "Nehirlerin kaç metre derin olduğunu",
+    "Suyun hangi derecede donduğunu",
+    "Balık tutmanın kolay yollarını"
+   ],
+   "explanation": "Bazı ülkelerde nehirlere yasal kişilik tanınmıştır. Soru, hakların yalnızca insana ait olup olmadığını düşündürür."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.1",
+   "prompt": "“Derin ekoloji”yi savunan birinin hangi sözü söylemesi beklenir?",
+   "options": [
+    "Doğadaki her varlık kendi başına değerlidir.",
+    "Orman, kereste sağladığı ölçüde değerlidir.",
+    "Doğayı korumak yalnızca turizm içindir.",
+    "İnsan, öbür canlıların hepsinden daha değerlidir."
+   ],
+   "explanation": "Derin ekoloji, doğaya insan için taşıdığı yararın ötesinde bir değer verir."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "type": "tf",
+   "prompt": "“Bugün doğmamış insanların da temiz havaya hakkı vardır.” savı, gelecek kuşaklara karşı sorumluluğumuz olduğunu ileri sürer.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Bu sav, bugünkü kararlarımızın yalnızca bizi değil, bizden sonra yaşayacakları da etkilediğini vurgular."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "prompt": "“Tek başıma çöp atmasam ne değişir ki?” diyen birine felsefi açıdan en uygun karşılık hangisidir?",
+   "options": [
+    "Herkes böyle düşünürse sonuç ne olur?",
+    "Çöpü gece atarsan kimse görmez.",
+    "Başkaları da yapıyorsa bunda sorun yoktur.",
+    "Bunu yalnızca belediye düşünmelidir."
+   ],
+   "explanation": "Kant’ın evrensellik ölçütüne benzeyen bu soru, tek bir davranışın herkes için kural olsa neye yol açacağını sordurur."
+  },
+  {
+   "theme": "Çevre Sorunları ve Felsefe",
+   "outcome": "FEL.11.1.2",
+   "prompt": "“Et üretimi çok su harcadığı için daha az et yemeliyiz.” savının gizli (söylenmemiş) öncülü hangisidir?",
+   "options": [
+    "Suyu korumak bizim ödevimizdir.",
+    "Et her zaman pahalı bir besindir.",
+    "Hayvanlar suyu hiç sevmez.",
+    "Bitkiler susuz da yetişir."
+   ],
+   "explanation": "Çok su harcanması tek başına bir ödev doğurmaz. Sonuca varmak için suyun korunması gerektiği de kabul edilmelidir."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "“Bir sonraki videoyu ben mi seçiyorum, uygulama mı?” diye soran kişi hangi felsefi sorunu düşünmektedir?",
+   "options": [
+    "Özgür seçimin sınırlarını",
+    "Evrenin nasıl başladığını",
+    "Güzelliğin ölçüsünü",
+    "Sayıların var olup olmadığını"
+   ],
+   "explanation": "Öneri sistemleri seçimlerimizi yönlendirebilir. Bu, “Kararlarımızda ne kadar özgürüz?” sorusunu doğurur."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "Bir sohbet robotu “Üzüldüm.” yazıyor. “Bu robot gerçekten üzülebilir mi?” sorusu hangi konuyla ilgilidir?",
+   "options": [
+    "Bilinç ve duygunun niteliğiyle",
+    "Klavyenin nasıl çalıştığıyla",
+    "Yazım kurallarının doğruluğuyla",
+    "Robotun satış fiyatıyla"
+   ],
+   "explanation": "Bir duyguyu ifade etmek ile onu gerçekten yaşamak aynı şey midir? Zihin felsefesi bunu tartışır."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.1",
+   "prompt": "Yaşlı bir kişiye bakan robot, onu “iyiliği için” kapıyı kilitleyerek dışarı çıkarmıyor. Burada hangi iki değer çatışır?",
+   "options": [
+    "Güvenlik ile özgürlük",
+    "Güzellik ile yarar",
+    "Hız ile ucuzluk",
+    "Bilgi ile eğlenme isteği"
+   ],
+   "explanation": "Robot güvenliği seçiyor ama kişinin kendi kararını verme hakkını elinden alıyor."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "“Telefonumu kapatınca kendimi eksik hissediyorum.” diyen biri için hangi felsefi yorum uygundur?",
+   "options": [
+    "Araç, kişinin benliğine karışmış olabilir.",
+    "Telefonun bataryası bozulmuş olabilir.",
+    "Kişi, telefonu nasıl kullanacağını bilmiyordur.",
+    "Teknoloji hayatımızda hiç yer tutmaz."
+   ],
+   "explanation": "Teknoloji yalnızca kullandığımız bir araç olmaktan çıkıp kendimizi algılayışımızı da değiştirebilir."
+  },
+  {
+   "theme": "Teknoloji ve Hayat",
+   "outcome": "FEL.11.2.2",
+   "prompt": "“Okulda her köşeye kamera konulsun; suç işlemeyen niye rahatsız olsun?” savına en güçlü felsefi itiraz hangisidir?",
+   "options": [
+    "Sürekli izlenmek özgür davranışı kısıtlar.",
+    "Kameralar okulun bütçesini zorlayabilir.",
+    "Kameralar bazen bozulabilir.",
+    "Kayıtları izlemek çok zaman alabilir."
+   ],
+   "explanation": "Mahremiyet yalnızca suçu saklamak değildir. İzlendiğini bilen insan, davranışını değiştirir."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "“Mucizelere inanıyorum ama bunu kanıtlayamam.” diyen biri ile “Kanıtsız hiçbir şeye inanmam.” diyen biri hangi konuda ayrılır?",
+   "options": [
+    "İnanç için kanıt gerekip gerekmediğinde",
+    "Kötülüğün dünyada nasıl ortaya çıktığında",
+    "Güzelliğin kişiye göre değişmesinde",
+    "Devletin nasıl kurulduğunda"
+   ],
+   "explanation": "Birinci kişi inancı kanıtın dışında tutar, ikinci kişi inancı akılla temellendirmek ister."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.1",
+   "prompt": "Farabi’ye göre filozof ile peygamber aynı hakikate ulaşır; biri akılla, öbürü vahiyle. Bu düşünce hangi soruya cevap verir?",
+   "options": [
+    "Akıl ile vahiy bağdaşır mı?",
+    "İnsan neden rüya görür?",
+    "Dil nasıl ortaya çıkmıştır?",
+    "Hangi yasa daha adildir?"
+   ],
+   "explanation": "Farabi, iki yolun aynı gerçeğe çıktığını söyleyerek akıl ile vahyi uzlaştırır."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "prompt": "“Tanrı yoksa evrendeki düzen nereden geliyor?” diyen birine karşı çıkan kişi hangi gerekçeyi ileri sürebilir?",
+   "options": [
+    "Düzen, doğa yasalarıyla da açıklanabilir.",
+    "Evrende düzen sayılacak hiçbir şey yoktur.",
+    "Düzen, onu isteyen insanın eseridir.",
+    "Soru sormak her zaman yanlıştır."
+   ],
+   "explanation": "Düzen kanıtına yöneltilen bilinen bir itiraz, düzenin doğal süreçlerle açıklanabileceğidir. Tartışma felsefede sürer."
+  },
+  {
+   "theme": "Akıl ve İnanç",
+   "outcome": "FEL.11.3.2",
+   "type": "tf",
+   "prompt": "Bir düşünür hem inançlı olabilir hem de inancını akıl yürütmelerle temellendirmeye çalışabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "İbn Sina, Aquinolu Thomas ve Gazali gibi birçok düşünür inançla ilgili konularda akıl yürütmüştür."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "“Bir roman okuyunca hiç yaşamadığım bir hayatı anladım.” sözü, edebiyatın felsefe açısından hangi katkısını anlatır?",
+   "options": [
+    "Farklı bakış açılarını yaşatması",
+    "Yazım kurallarını öğretmesi",
+    "Kesin yasalar ortaya koyması",
+    "Geçmişi tarih kitabı gibi anlatması"
+   ],
+   "explanation": "Kurgu, okuru başkasının yerine koyar. Böylece ahlak ve insan üzerine düşünmek için örnekler sunar."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.1",
+   "prompt": "Mevlânâ’nın Mesnevi’sinde düşüncelerin hikâyelerle anlatılması hangi amaca hizmet eder?",
+   "options": [
+    "Soyut düşünceyi somutlaştırmaya",
+    "Okuru düşünmekten uzaklaştırmaya",
+    "Tarihî olayları belgelemeye",
+    "Bilimsel deneyleri açıklamaya"
+   ],
+   "explanation": "Hikâyedeki kişiler ve olaylar, anlaşılması zor bir düşünceyi gözde canlandırır."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "“Küçük Prens”te “Asıl önemli olan göze görünmez.” denir. Bu söz üzerine en uygun felsefi yorum hangisidir?",
+   "options": [
+    "Değer, dış görünüşle ölçülmeyebilir.",
+    "Görme duyusu bütün gerçeği verir.",
+    "Güzel görünen her şey iyidir.",
+    "Küçük şeyler hayatta her zaman önemsizdir."
+   ],
+   "explanation": "Söz, sevgi ve dostluk gibi değerlerin gözle değil, kalple kavrandığını düşündürür."
+  },
+  {
+   "theme": "Edebiyat ve Felsefe",
+   "outcome": "FEL.11.4.2",
+   "prompt": "“Kader mi beni buraya getirdi, yoksa attığım adımlar mı?” diyen bir roman kahramanı hangi felsefi problemi yaşar?",
+   "options": [
+    "Özgürlük ve belirlenmişlik",
+    "Madde ve düşünce ayrımı",
+    "Sanat ve doğa karşılaştırması",
+    "Bilgi ve deney ilişkisi"
+   ],
+   "explanation": "Kahraman, hayatının önceden belirlenmiş mi yoksa kendi seçimi mi olduğunu sorguluyor."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "“Bütün hayallerime kavuştum ama içim boş.” diyen kişinin durumu hangi soruyu gündeme getirir?",
+   "options": [
+    "Anlam ile başarı aynı şey midir?",
+    "Zengin olmanın en kısa yolu nedir?",
+    "Hayaller kaç yılda gerçekleşir?",
+    "İnsan günde kaç saat uyumalıdır?"
+   ],
+   "explanation": "Kişi istediklerini elde etmiş ama anlam bulamamıştır. Başarının hayata tek başına anlam verip vermediği sorgulanır."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.1",
+   "prompt": "“Sonsuza kadar yaşasaydık her şeyi yarına bırakırdık.” sözü, ölüm hakkında hangi düşünceyi dile getirir?",
+   "options": [
+    "Sınırlı olmak hayata değer katar.",
+    "Ölüm üzerine düşünmek gereksizdir.",
+    "İnsan bir gün ölümsüz olacaktır.",
+    "Yarını planlamak yanlıştır."
+   ],
+   "explanation": "Zamanın sınırlı olduğunu bilmek, bugünkü seçimlerimizi önemli kılar."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "prompt": "Bir filozof, bağlanan kişiye yalnızca mutluluk yaşatan bir “deneyim makinesi” hayal ediyor. Çoğu kişinin bağlanmak istememesi neyi gösterir?",
+   "options": [
+    "Hazdan başka değerler de aradığımızı",
+    "Makinelerden hiç anlamadığımızı",
+    "Mutluluğun imkânsız olduğunu",
+    "Herkesin yalnız yaşamak istediğini"
+   ],
+   "explanation": "Robert Nozick’in bu düşünce deneyi, gerçekliği ve kendi başarımızı da önemsediğimizi düşündürür."
+  },
+  {
+   "theme": "Hayatın Anlamı",
+   "outcome": "FEL.11.5.2",
+   "type": "tf",
+   "prompt": "Hayatın hazır bir anlamı olmadığını düşünen biri, kendi anlamını kurabileceğini de savunabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Varoluşçu düşünürler buna örnektir. Hazır bir anlamın olmaması, insana anlam kurma sorumluluğu verir."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "“Parka araç giremez.” kuralı varken yaralıya yetişen ambulans parka giriyor. Bu olay hangi hukuk felsefesi sorusunu doğurur?",
+   "options": [
+    "Kuralın sözü mü, amacı mı önemlidir?",
+    "Parklar hangi renkte boyanmalıdır?",
+    "Ambulanslar kaç kilometre hız yapar?",
+    "Yaralıyı en iyi hangi doktor iyileştirir?"
+   ],
+   "explanation": "Kural parktakileri korumak için konmuştur. Yorumda yasanın sözü ile amacı çatışabilir."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.1",
+   "prompt": "Hukuki pozitivizmi savunan biri hangi görüşü ileri sürer?",
+   "options": [
+    "Yasa, yetkili organ koyduğu için geçerlidir.",
+    "Yasa, herkes sevdiği sürece geçerlidir.",
+    "Adil olmayan kural hiçbir zaman yasa değildir.",
+    "Yasalar doğada hazır bulunur."
+   ],
+   "explanation": "Hukuki pozitivizmde yasanın geçerliliği, ahlaka uygunluğundan ayrı bir sorudur."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "prompt": "Aynı suçu işleyen iki kişiden zengin olan para cezasını kolayca ödüyor, yoksul olan borçlanıyor. Bu durum hangi soruyu doğurur?",
+   "options": [
+    "Eşit ceza her zaman adil midir?",
+    "Suçu kim soruşturmalıdır?",
+    "Yasaları kimin yazması gerekir?",
+    "Ceza ne zaman ödenmelidir?"
+   ],
+   "explanation": "Aynı ceza iki kişiyi farklı etkiler. Bazı ülkeler bu yüzden para cezasını kişinin gelirine göre belirler."
+  },
+  {
+   "theme": "Hukuk ve Felsefe",
+   "outcome": "FEL.11.6.2",
+   "type": "tf",
+   "prompt": "“Göze göz” anlayışı, cezanın amacını suçluyu eğitip topluma kazandırmak olarak görür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu anlayış cezayı suçun karşılığı (ödeşme) sayar. Topluma kazandırmayı ise ıslah edici ceza anlayışı savunur."
   }
  ]
 }

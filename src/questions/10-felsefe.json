@@ -66,7 +66,7 @@
    "outcome": "FEL.10.2.1",
    "prompt": "Gündelik dilde “ağır” kelimesi hem “ağır bir çanta” hem de “ağır bir söz” için kullanılır. Felsefede ise kavramların anlamı açık ve tek anlamlı olacak biçimde tanımlanmaya çalışılır. Bunun temel amacı aşağıdakilerden hangisidir?",
    "options": [
-    "Anlam karışıklığını önleyerek düşünceyi açık ve tutarlı hâle getirmek",
+    "Anlam karışıklığını önleyip düşünceyi netleştirmek",
     "Felsefi metinleri herkesin anlayamayacağı kadar zorlaştırmak",
     "Gündelik dildeki bütün kelimeleri kullanımdan kaldırmak",
     "Kavramların duygusal etkisini artırmak"
@@ -90,7 +90,7 @@
    "outcome": "FEL.10.2.2",
    "prompt": "Bir öğrenci, gözlemlediği on kuğunun beyaz olduğunu görüp “Bütün kuğular beyazdır.” sonucuna varıyor. Daha sonra Avustralya’da siyah kuğuların yaşadığını öğreniyor. Bu durum, kullanılan akıl yürütme türüyle ilgili neyi gösterir?",
    "options": [
-    "Tümevarımla ulaşılan genel sonuçlar kesin değil, olasılıklıdır.",
+    "Tümevarımla ulaşılan sonuçlar kesin değildir.",
     "Tümdengelimle ulaşılan sonuçlar her zaman yanlıştır.",
     "Gözlem, bilgi edinmede hiçbir işe yaramaz.",
     "Analojiyle ulaşılan sonuçlar her zaman kesindir."
@@ -114,7 +114,7 @@
    "outcome": "FEL.10.3.1",
    "prompt": "Bir filozof “Gerçekten var olan nedir? Varlık değişir mi, yoksa hep aynı mı kalır?” sorularını soruyor. Bu sorular felsefenin hangi alanına aittir?",
    "options": [
-    "Varlık felsefesi (ontoloji)",
+    "Varlık felsefesi",
     "Ahlak felsefesi",
     "Estetik",
     "Siyaset felsefesi"
@@ -126,7 +126,7 @@
    "outcome": "FEL.10.3.1",
    "prompt": "Herakleitos “Aynı nehirde iki kez yıkanılmaz.” derken, Parmenides değişimin duyuların bir yanılsaması olduğunu ve gerçek varlığın değişmediğini savunur. İki filozofun tartıştığı varlık problemi aşağıdakilerden hangisidir?",
    "options": [
-    "Varlığın değişen mi yoksa değişmeyen mi olduğu",
+    "Varlığın değişip değişmediği",
     "Doğru bilginin kaynağının ne olduğu",
     "İyi eylemin ölçütünün ne olduğu",
     "Devletin nasıl yönetilmesi gerektiği"
@@ -162,7 +162,7 @@
    "outcome": "FEL.10.5.1",
    "prompt": "Kant’a göre bir eylemin ahlaki değeri, sonuçlarına değil, ödev bilinciyle ve iyi niyetle yapılmasına bağlıdır. Buna göre aşağıdaki davranışlardan hangisi Kant’ın ahlak anlayışına en uygundur?",
    "options": [
-    "Kimse görmese de doğru olduğu için bulduğu cüzdanı sahibine vermek",
+    "Doğru olduğu için cüzdanı sahibine vermek",
     "Ödül alacağını bildiği için bulduğu cüzdanı teslim etmek",
     "Ceza almaktan korktuğu için yalan söylememek",
     "Sonucu herkesi mutlu edecekse yalan söylemek"
@@ -186,7 +186,7 @@
    "outcome": "FEL.10.6.1",
    "prompt": "Bir sergide iki ziyaretçi aynı tablo hakkında tartışıyor. Biri “Bu tablo herkes için güzeldir, çünkü uyumu ve oranları kusursuz.” derken diğeri “Güzellik bakanın gözündedir.” diyor. Tartışılan problem aşağıdakilerden hangisidir?",
    "options": [
-    "Güzelin nesnel mi yoksa öznel mi olduğu",
+    "Güzelin nesnel mi öznel mi olduğu",
     "Bilginin sınırının ne olduğu",
     "Varlığın ana maddesinin ne olduğu",
     "Devletin meşruiyetinin kaynağı"
@@ -282,7 +282,7 @@
    "outcome": "FEL.10.1.1",
    "prompt": "“Yeni bir felsefi görüş, öncekileri geçersiz kılmaz; Platon bugün de okunur.” cümlesi felsefenin hangi özelliğini anlatır?",
    "options": [
-    "Birikimli (yığılan) olması",
+    "Birikimli olması",
     "Deneye dayanması",
     "Kesin sonuçlar vermesi",
     "Pratik fayda sağlaması"
@@ -330,7 +330,7 @@
    "outcome": "FEL.10.2.1",
    "prompt": "Wittgenstein “Dilimin sınırları dünyamın sınırlarıdır.” der. Bu sözde ne vurgulanır?",
    "options": [
-    "Dilin düşünme ve anlama ufkumuzu belirlediği",
+    "Dilin düşünme ufkumuzu belirlediği",
     "Dilin düşünceden bağımsız olduğu",
     "Herkesin aynı dili konuşması gerektiği",
     "Dünyanın yalnızca sözcüklerden oluştuğu"
@@ -511,7 +511,7 @@
    "prompt": "Epikuros’a göre mutluluğun temelinde ne vardır?",
    "options": [
     "Acıdan uzak, dingin bir haz",
-    "Sınırsız para ve zenginlik",
+    "Sınırsız zenginlik ve şöhret",
     "Koşulsuz ödev",
     "Başkalarına egemen olma"
    ],
@@ -573,7 +573,7 @@
     "Bir insanın ürünü olması",
     "Göze hoş görünmesi",
     "Renkli olması",
-    "Zamanla değişmesi"
+    "Zamanla biçim değiştirmesi"
    ],
    "explanation": "Doğa güzelliği insan eliyle oluşmaz. Sanat eseri ise bir sanatçının ürünüdür."
   },
@@ -666,7 +666,7 @@
    "outcome": "FEL.10.8.1",
    "prompt": "Din felsefesini teolojiden ayıran temel özellik nedir?",
    "options": [
-    "Dini akılla ve eleştirel biçimde ele alması",
+    "Dini eleştirel biçimde ele alması",
     "Belirli bir dini savunmak zorunda olması",
     "Yalnızca ibadetleri öğretmesi",
     "Kutsal metinleri tartışmasız kabul etmesi"
@@ -732,6 +732,258 @@
    ],
    "correct": 1,
    "explanation": "Bilim felsefesi deney yapmaz. Bilimin ne olduğunu, yöntemini ve değerini sorgular."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "“Adil bir sınav nasıl olur?” sorusunu tartışan öğrenciler bir sonuca varıyor, ertesi gün yeni gerekçelerle yeniden tartışıyor. Bu durum felsefenin hangi yönünü gösterir?",
+   "options": [
+    "Sorgulamanın sürekli olduğunu",
+    "Cevapların hiçbir önemi olmadığını",
+    "Tartışmanın yasak olduğunu",
+    "Sonucun deneyle bulunduğunu"
+   ],
+   "explanation": "Felsefede cevaplar yeni sorular doğurur. Bir sonuca varmak, sorgulamayı bitirmez."
+  },
+  {
+   "theme": "Felsefenin Doğası",
+   "outcome": "FEL.10.1.1",
+   "prompt": "Sokrates pazar yerinde insanlara “Cesaret nedir?” diye sorar, cevaplardaki çelişkileri gösterirdi. Bununla neyi amaçlıyordu?",
+   "options": [
+    "Kişinin kendi bilgisini sorgulamasını",
+    "İnsanların ona para ödemesini",
+    "Hazır tanımların kolayca ezberlenmesini",
+    "Tartışmayı güçlü olanın kazanmasını"
+   ],
+   "explanation": "Sokrates hazır cevap vermez. Sorularla kişinin bildiğini sandığı şeyi yeniden düşünmesini sağlar."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "“Özgürlük” kelimesini biri “canının istediğini yapmak”, öbürü “kendi kurallarını koymak” anlamında kullanıyor. Tartışmaya başlamadan önce ne yapmalıdırlar?",
+   "options": [
+    "Kavramı ortak biçimde tanımlamalı",
+    "Konuyu tartışmadan oylamaya sunmalı",
+    "Kelimeyi tartışmadan çıkarmalı",
+    "Sesini yükselten haklı saymalı"
+   ],
+   "explanation": "Aynı kelimeye farklı anlam verenler, farkında olmadan ayrı şeyleri tartışır."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.1",
+   "prompt": "Kar için birçok ayrı sözcüğü bulunan bir dilde konuşanların kar çeşitlerini kolayca ayırt etmesi neyi düşündürür?",
+   "options": [
+    "Dilin algımızı etkileyebildiğini",
+    "Dilin düşünceyle hiç ilgisi olmadığını",
+    "Bütün dillerin aynı olduğunu",
+    "Karın her yerde aynı yağdığını"
+   ],
+   "explanation": "Bir şeyin adı varsa ona dikkat etmek kolaylaşır. Bu örnek, dil ile düşünmenin ilişkisini gösterir."
+  },
+  {
+   "theme": "Felsefe, Mantık ve Argümantasyon",
+   "outcome": "FEL.10.2.2",
+   "prompt": "“Bu telefonu herkes alıyor, demek ki en iyi telefon bu.” Bu akıl yürütmedeki hata nedir?",
+   "options": [
+    "Çoğunluğu kanıt saymak",
+    "Karşıdakinin kişiliğine saldırmak",
+    "Konuyu değiştirmek",
+    "Kanıtı gizlemek"
+   ],
+   "explanation": "Bir şeyin çok kişi tarafından seçilmesi, onun en iyi olduğunu tek başına kanıtlamaz."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "Bir öğrenci “Sınıftaki sandalye, onu kimse görmese de var mıdır?” diye soruyor. Bu soru hangi problemi tartışır?",
+   "options": [
+    "Varlığın bilinçten bağımsızlığını",
+    "Güzelliğin kişiden kişiye değişimini",
+    "Devletin gücünün kaynağını",
+    "Ahlaki eylemin amacını"
+   ],
+   "explanation": "Varlığın onu algılayan zihinden bağımsız olup olmadığı, varlık felsefesinin temel problemlerindendir."
+  },
+  {
+   "theme": "Varlık Felsefesi",
+   "outcome": "FEL.10.3.1",
+   "prompt": "“Bir geminin bütün tahtaları tek tek değiştirilirse o hâlâ aynı gemi midir?” sorusu hangi iki kavramı tartışmaya açar?",
+   "options": [
+    "Değişim ve aynı kalma",
+    "Güzellik ve çirkinlik",
+    "Hak ve ödev",
+    "İnanç ve şüphe"
+   ],
+   "explanation": "Theseus’un gemisi diye bilinen bu örnek, değişen bir varlığın aynı kalıp kalmadığını sorgulatır."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "“Termometre 20 derece gösteriyor, dışarı çıkıp bakıyorum, gerçekten 20 derece.” Bu kişi bilgisinin doğruluğunu hangi ölçüte göre denetler?",
+   "options": [
+    "Gerçeğe uygunluğa",
+    "Çoğunluğun kabulüne",
+    "Sağladığı yarara",
+    "Söyleyenin ününe"
+   ],
+   "explanation": "Bir bilginin gerçekteki durumla örtüşmesi uygunluk ölçütüdür."
+  },
+  {
+   "theme": "Bilgi Felsefesi",
+   "outcome": "FEL.10.4.1",
+   "prompt": "Bir filozof “İşe yarayan bilgi doğrudur.” diyor. Bu görüşe yöneltilebilecek en uygun eleştiri hangisidir?",
+   "options": [
+    "Yanlış bir inanç da işe yarayabilir.",
+    "Yararlı bilgi hiç yoktur.",
+    "Doğru bilgi hiçbir zaman işe yaramaz.",
+    "Herkes aynı şeyi yararlı bulur."
+   ],
+   "explanation": "Pragmatizme göre ölçüt yarardır. Ama bazen yanlış bir inanç da kişiye fayda sağlayabilir."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "Biri yalan söyleyerek arkadaşını üzülmekten koruyor. Kant’ın ödev ahlakına göre bu davranış nasıl değerlendirilir?",
+   "options": [
+    "Yalan yanlıştır, evrensel yasa olamaz.",
+    "Arkadaşı mutlu ettiği için ahlakidir.",
+    "Kimse öğrenmezse sorun yoktur.",
+    "Yalan, büyüklere söylenmezse uygundur."
+   ],
+   "explanation": "Kant, “Herkes böyle davransa ne olur?” diye sordurur. Herkes yalan söylerse söze güven kalmaz."
+  },
+  {
+   "theme": "Ahlak Felsefesi",
+   "outcome": "FEL.10.5.1",
+   "prompt": "“Kimse zarar görmediği hâlde sözünü tutmayan biri yanlış mı yapmıştır?” Bu soruda ahlakın hangi problemi tartışılır?",
+   "options": [
+    "Eylemin değeri neye göre ölçülür?",
+    "Doğru bilginin kaynağı akıl mıdır?",
+    "Sanat eseri nasıl oluşur?",
+    "Bilgi duyulardan mı gelir?"
+   ],
+   "explanation": "Bir görüşe göre sonuç, başka bir görüşe göre ilke ve niyet önemlidir."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Yapay zekânın çizdiği bir resim yarışmada ödül alıyor. “Bu bir sanat eseri midir?” sorusu en çok neyi tartıştırır?",
+   "options": [
+    "Sanat için insan niyeti gerekir mi?",
+    "Güzel bir manzara sanat eseri midir?",
+    "Yarışmalarda ödül vermek adil midir?",
+    "Sanat eserleri pahalı olmalı mıdır?"
+   ],
+   "explanation": "Sanat eserinin arkasında bir duygu, niyet ve yaratıcı bulunması gerekip gerekmediği sorgulanır."
+  },
+  {
+   "theme": "Estetik ve Sanat Felsefesi",
+   "outcome": "FEL.10.6.1",
+   "prompt": "Eski bir çeşme hem su verir hem insanların durup baktığı bir güzelliğe sahiptir. Bu örnek hangi iki kavramın birlikte bulunabileceğini gösterir?",
+   "options": [
+    "Yarar ve güzellik",
+    "Yalan ve doğruluk",
+    "Madde ve ruh",
+    "Bilgi ve inanç"
+   ],
+   "explanation": "Bazı filozoflar güzelliği yarardan ayırır. Çeşme gibi eserler ise ikisini bir arada taşıyabilir."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "“Herkes istediğini yaparsa en güçlü olan kazanır.” diyen biri, devletin varlığını hangi gerekçeyle savunmaktadır?",
+   "options": [
+    "Zayıfı korumak için kural gerekir.",
+    "Güçlü olan her zaman haklıdır.",
+    "Devlet doğada kendiliğinden vardır.",
+    "Kurallar yalnızca süs içindir."
+   ],
+   "explanation": "Toplum sözleşmesi düşünürlerine göre insanlar güvenlik ve haklar için ortak kurallarda anlaşır."
+  },
+  {
+   "theme": "Siyaset Felsefesi",
+   "outcome": "FEL.10.7.1",
+   "prompt": "Bir ülkede yasaları yapan, uygulayan ve yargılayan aynı kişidir. Kuvvetler ayrılığını savunan biri burada hangi tehlikeyi görür?",
+   "options": [
+    "Gücün denetimsiz kalması",
+    "Yasaların çok hızlı yapılması",
+    "Mahkemelerin kalabalık olması",
+    "Halkın fazla özgür olması"
+   ],
+   "explanation": "Güçler ayrı ellerdeyse birbirini denetler. Tek elde toplanırsa keyfî yönetim doğabilir."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "prompt": "“Dünyada bunca kötülük varken iyi ve güçlü bir Tanrı nasıl düşünülür?” sorusu din felsefesinde hangi adla bilinir?",
+   "options": [
+    "Kötülük problemi",
+    "Bilgi problemi",
+    "Estetik yargı problemi",
+    "Toplum sözleşmesi"
+   ],
+   "explanation": "Filozoflar bu soruya özgür irade ve sınanma gibi farklı cevaplar vermiştir."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "prompt": "Tek ve kişisel bir Tanrı’nın evreni yarattığını ve onunla ilgilendiğini kabul eden görüş hangisidir?",
+   "options": [
+    "Teizm",
+    "Deizm",
+    "Ateizm",
+    "Agnostisizm"
+   ],
+   "explanation": "Teizmde Tanrı evreni yaratmakla kalmaz, evrenle ilişkisini de sürdürür. Deizm ise bu müdahaleyi kabul etmez."
+  },
+  {
+   "theme": "Din Felsefesi",
+   "outcome": "FEL.10.8.1",
+   "type": "tf",
+   "prompt": "Din felsefesi, yalnızca tek bir dinin ibadet kurallarını öğretir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Din felsefesi ibadet öğretmez. İnanç, Tanrı ve ölümsüzlük gibi konuları akılla sorgular."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "prompt": "Bir bilim insanı, deneyi beklediği sonucu vermeyince verileri gizliyor. Bu davranış bilimin hangi ilkesine aykırıdır?",
+   "options": [
+    "Sonuçların denetime açık olması",
+    "Deneylerin çok pahalı olmaması",
+    "Herkesin aynı konuyu seçmesi",
+    "Çalışmanın kısa sürmesi"
+   ],
+   "explanation": "Bilimsel bilgi, başkalarınca sınanabildiği ölçüde güvenilirdir. Veri gizlemek bu denetimi engeller."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "prompt": "“Bugün şansın açık, sürprizlere hazır ol.” sözünün bilimsel sayılmamasının nedeni nedir?",
+   "options": [
+    "Yanlışlanması mümkün değildir.",
+    "Çok az kişi okumuştur.",
+    "Geçmişteki olaylarla ilgili bir sözdür.",
+    "Matematiksel terim içerir."
+   ],
+   "explanation": "Gün nasıl geçerse geçsin söz doğru gibi görünür. Popper’a göre yanlışlanamayan bir sav bilimsel değildir."
+  },
+  {
+   "theme": "Bilim Felsefesi",
+   "outcome": "FEL.10.9.1",
+   "type": "tf",
+   "prompt": "Kuhn’a göre bir paradigma, açıklayamadığı sorunlar çoğalınca yerini yeni bir paradigmaya bırakabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Buna bilimsel devrim denir. Dünya merkezli evren görüşünden Güneş merkezli görüşe geçiş buna örnektir."
   }
  ]
 }

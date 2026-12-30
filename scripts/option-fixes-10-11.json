@@ -1,0 +1,1523 @@
+{
+ "10-biyoloji": [
+  {
+   "prompt": "Okyanus tabanındaki sıcak su bacalarında güneş ışığı hiç yoktur; buna rağmen burada besin üreten bakteriler yaşar. Bu bakteriler besin üretmek için gereken enerjiyi nereden sağlar?",
+   "was": [
+    "İnorganik maddelerin (ör. hidrojen sülfür) oksitlenmesinden",
+    "Derin sudaki zayıf güneş ışığından",
+    "Başka canlıları yiyerek elde ettikleri besinlerden",
+    "Sıcak suyun hareket enerjisinden"
+   ],
+   "now": [
+    "İnorganik maddelerin oksitlenmesinden",
+    "Derin sudaki zayıf güneş ışığından",
+    "Başka canlıları yiyerek elde ettikleri besinlerden",
+    "Sıcak suyun hareket enerjisinden"
+   ]
+  },
+  {
+   "prompt": "Bir beslenme etiketinde 1 g yağın yaklaşık 9 kcal, 1 g karbonhidratın yaklaşık 4 kcal enerji verdiği yazıyor. Bu bilgiye göre hangisi söylenebilir?",
+   "was": [
+    "Aynı kütlede yağ, karbonhidrattan iki katından fazla enerji verir.",
+    "Aynı kütlede karbonhidrat, yağdan daha fazla enerji verir.",
+    "Yağ ve karbonhidrat aynı kütlede eşit enerji verir.",
+    "Yağlar vücutta hiç enerji kaynağı olarak kullanılmaz."
+   ],
+   "now": [
+    "Aynı kütlede yağ, karbonhidrattan çok enerji verir.",
+    "Aynı kütlede karbonhidrat, yağdan daha fazla enerji verir.",
+    "Yağ ve karbonhidrat aynı kütlede eşit enerji verir.",
+    "Yağlar vücutta hiç enerji kaynağı olarak kullanılmaz."
+   ]
+  },
+  {
+   "prompt": "Bir orman yangınından sonra yanan alan önce otlarla, birkaç yıl sonra çalılarla, onlarca yıl sonra da yeniden ağaçlarla kaplanıyor. Bu süreç nedir?",
+   "was": [
+    "Süksesyon (ekolojik ardışıklık)",
+    "Mutasyon (kalıtsal değişim)",
+    "Fotosentez (besin üretimi)",
+    "Göç (yer değiştirme)"
+   ],
+   "now": [
+    "Süksesyon (ardışıklık)",
+    "Mutasyon (kalıtsal değişim)",
+    "Fotosentez (besin üretimi)",
+    "Göç (yer değiştirme)"
+   ]
+  }
+ ],
+ "10-cografya": [
+  {
+   "prompt": "Bir köyün halkı yıllarca çevredeki ormanı yakacak olarak kullanmış ve orman alanı küçülmüştür. Bu durum coğrafyanın hangi temel kavramıyla en çok ilgilidir?",
+   "was": [
+    "İnsan-çevre etkileşimi",
+    "Matematik konum",
+    "Harita ölçeği",
+    "Yerel saat farkı"
+   ],
+   "now": [
+    "İnsan-çevre etkileşimi",
+    "Matematik konum",
+    "Harita ölçeği",
+    "Yerel saat farkının oluşması"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci grubu, yakınlarındaki bir derenin vadisini incelemek için saha çalışması yapacak. Çalışmaya başlamadan önce yapılması gereken en uygun hazırlık hangisidir?",
+   "was": [
+    "Amacı belirleyip harita, gözlem formu ve güvenlik planı hazırlamak",
+    "Hiç plan yapmadan vadide rastgele dolaşmak",
+    "Yalnızca fotoğraf çekmek için en riskli noktalara gitmek",
+    "Sonuçları sahaya gitmeden önce yazıp bitirmek"
+   ],
+   "now": [
+    "Amacı belirleyip harita ve güvenlik planı hazırlamak",
+    "Hiç plan yapmadan vadide rastgele dolaşmak",
+    "Yalnızca fotoğraf çekmek için en riskli noktalara gitmek",
+    "Sonuçları sahaya gitmeden önce yazıp bitirmek"
+   ]
+  },
+  {
+   "prompt": "Doğu Karadeniz’de evlerin çoğu yamaçlara dağınık biçimde kurulmuştur. Bunun yer şekilleriyle ilgili temel nedeni nedir?",
+   "was": [
+    "Arazinin engebeli olması ve düz alanların az bulunması",
+    "Bölgede hiç yağış görülmemesi",
+    "Bölgenin tamamının geniş ovalardan oluşması",
+    "Kıyıların buzullarla kaplı olması"
+   ],
+   "now": [
+    "Arazinin engebeli olması",
+    "Bölgede hiç yağış görülmemesi",
+    "Bölgenin tamamının geniş ovalardan oluşması",
+    "Kıyıların buzullarla kaplı olması"
+   ]
+  },
+  {
+   "prompt": "Dere kenarındaki bir evde yaşayan aile için şiddetli yağış uyarısı yapıldı. Sel riskine karşı en doğru davranış hangisidir?",
+   "was": [
+    "Resmî uyarıları izleyip önceden belirlenen yüksek bir yere geçmek",
+    "Selin nasıl aktığını görmek için dere kenarına gitmek",
+    "Evin bodrum katına inip orada beklemek",
+    "Su basmış yoldan araçla hızla geçmeye çalışmak"
+   ],
+   "now": [
+    "Uyarıları izleyip yüksek bir yere geçmek",
+    "Selin nasıl aktığını görmek için dere kenarına gitmek",
+    "Evin bodrum katına inip orada beklemek",
+    "Su basmış yoldan araçla hızla geçmeye çalışmak"
+   ]
+  },
+  {
+   "prompt": "Bir okulda öğrencilere deprem çantası hazırlatılıyor ve yılda birkaç kez tatbikat yapılıyor. Bu çalışmaların en önemli faydası nedir?",
+   "was": [
+    "Afet anında paniği azaltıp doğru davranışları hızlandırması",
+    "Depremlerin daha seyrek olmasını sağlaması",
+    "Okul binasını otomatik olarak sağlamlaştırması",
+    "Deprem dalgalarını okula ulaşmadan durdurması"
+   ],
+   "now": [
+    "Paniği azaltıp doğru davranışı hızlandırması",
+    "Depremlerin daha seyrek olmasını sağlaması",
+    "Okul binasını otomatik olarak sağlamlaştırması",
+    "Deprem dalgalarını okula ulaşmadan durdurması"
+   ]
+  }
+ ],
+ "10-din": [
+  {
+   "prompt": "Güneşin her gün doğudan doğması, suyun belli bir sıcaklıkta kaynaması, mevsimlerin düzenli olarak birbirini izlemesi gibi evrendeki değişmeyen düzene İslam düşüncesinde “sünnetullah” (Allah’ın evrene koyduğu yasalar) denir. Bu kavram bize ne düşündürür?",
+   "was": [
+    "Evrenin Allah’ın koyduğu bir düzen ve yasalar içinde işlediğini",
+    "Evrenin rastgele ve düzensiz işlediğini",
+    "Doğa yasalarının her gün değiştiğini",
+    "İnsanın doğayı anlamaya çalışmasının gereksiz olduğunu"
+   ],
+   "now": [
+    "Evrenin bir düzen içinde işlediğini",
+    "Evrenin rastgele ve düzensiz işlediğini",
+    "Doğa yasalarının her gün değiştiğini",
+    "İnsanın doğayı anlamaya çalışmasının gereksiz olduğunu"
+   ]
+  },
+  {
+   "prompt": "İsra suresinin 36. ayetinde “Hakkında bilgin olmayan şeyin ardına düşme. Çünkü kulak, göz ve kalp; bunların hepsi ondan sorumludur.” buyrulur. Bu ayetin mesajına en uygun davranış aşağıdakilerden hangisidir?",
+   "was": [
+    "Sosyal medyada gördüğü bir haberi doğruluğunu araştırmadan paylaşmamak",
+    "Duyduğu her söylentiyi araştırmadan hemen başkalarına anlatmak",
+    "Bilmediği bir konuda kesin yargılarla ve ısrarla konuşmak",
+    "Bir kişi hakkında görmeden ve duymadan kesin hüküm vermek"
+   ],
+   "now": [
+    "Bir haberi araştırmadan paylaşmamak",
+    "Duyduğu her söylentiyi araştırmadan hemen başkalarına anlatmak",
+    "Bilmediği bir konuda kesin yargılarla ve ısrarla konuşmak",
+    "Bir kişi hakkında görmeden ve duymadan kesin hüküm vermek"
+   ]
+  },
+  {
+   "prompt": "Bir delile göre evrendeki her şey sonradan var olmuştur; sonradan var olan her şeyin onu var eden bir sebebi bulunur. Bu sebepler sonsuza kadar geriye gidemeyeceğine göre, kendisi sonradan olmayan ilk bir yaratıcı vardır. Bu delil aşağıdakilerden hangisidir?",
+   "was": [
+    "Yaratılış (hudus) delili",
+    "Düzen (nizam) delili",
+    "Ahlak delili",
+    "Peygamberlik delili"
+   ],
+   "now": [
+    "Hudus delili",
+    "Düzen (nizam) delili",
+    "Ahlak delili",
+    "Peygamberlik delili"
+   ]
+  },
+  {
+   "prompt": "Allah’ın sıfatlarından “Semi” her şeyi işitmesi, “Basar” her şeyi görmesi anlamına gelir. Bu sıfatları bilen bir öğrencinin davranışına hangisi yansır?",
+   "was": [
+    "Kimse duymasa ve görmese de söz ve davranışlarına dikkat etmesi",
+    "Yalnızca başkaları onu izlerken dürüst davranması",
+    "Sözlerinin hiçbir sonucu olmadığını düşünmesi",
+    "Yalnız kaldığında sorumluluklarını unutması"
+   ],
+   "now": [
+    "Yalnızken de sözüne ve davranışına dikkat etmesi",
+    "Yalnızca başkaları onu izlerken dürüst davranması",
+    "Sözlerinin hiçbir sonucu olmadığını düşünmesi",
+    "Yalnız kaldığında sorumluluklarını unutması"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci, sınıf arkadaşının izni olmadan çektiği bir fotoğrafını alay eden bir yorumla sosyal medyada paylaşıyor. İslam ahlakı açısından bu davranışın en önemli sorunu aşağıdakilerden hangisidir?",
+   "was": [
+    "Bir insanın onurunu zedelemesi ve mahremiyetine saygısızlık etmesi",
+    "Çekilen fotoğrafın kalitesinin düşük olması",
+    "Paylaşımın yeterince çok kişiye ulaşmaması",
+    "Paylaşım yaparken telefonun pilinin harcanması"
+   ],
+   "now": [
+    "Bir insanın onurunu zedelemesi",
+    "Çekilen fotoğrafın kalitesinin düşük olması",
+    "Paylaşımın yeterince çok kişiye ulaşmaması",
+    "Paylaşım yaparken telefonun pilinin harcanması"
+   ]
+  },
+  {
+   "prompt": "Eskiyen telefonlar ve piller rastgele çöpe atıldığında içlerindeki zararlı maddeler toprağa ve suya karışır. Bu durumda bir öğrencinin yapabileceği en uygun davranış aşağıdakilerden hangisidir?",
+   "was": [
+    "Atık pilleri ve elektronik eşyaları toplama noktalarına götürmek",
+    "Eski pilleri bahçede toprağa gömerek saklamak",
+    "Kullanılmayan telefonları denize ya da dereye atmak",
+    "Bütün atıkları aynı çöp kutusuna karışık atmak"
+   ],
+   "now": [
+    "Atık pilleri toplama noktalarına götürmek",
+    "Eski pilleri bahçede toprağa gömerek saklamak",
+    "Kullanılmayan telefonları denize ya da dereye atmak",
+    "Bütün atıkları aynı çöp kutusuna karışık atmak"
+   ]
+  },
+  {
+   "prompt": "Rum suresinin 41. ayetinde “İnsanların kendi elleriyle yaptıkları yüzünden karada ve denizde bozulma ortaya çıktı. Belki dönerler diye Allah, yaptıklarının bir kısmını onlara tattıracaktır.” buyrulur. Bu ayetten çıkarılabilecek mesaj aşağıdakilerden hangisidir?",
+   "was": [
+    "Doğadaki bozulmalarda insanın sorumluluğu vardır ve insan bu davranışlarından dönmelidir.",
+    "Doğadaki bozulmaların insanların davranışlarıyla hiçbir ilgisi yoktur.",
+    "Denizlerin ve toprağın kirlenmesi hiçbir şekilde önlenemez.",
+    "İnsan, doğayı hiçbir sınır tanımadan istediği gibi kullanabilir."
+   ],
+   "now": [
+    "Doğadaki bozulmada insanın sorumluluğu vardır.",
+    "Doğadaki bozulmaların insanların davranışlarıyla hiçbir ilgisi yoktur.",
+    "Denizlerin ve toprağın kirlenmesi hiçbir şekilde önlenemez.",
+    "İnsan, doğayı hiçbir sınır tanımadan istediği gibi kullanabilir."
+   ]
+  }
+ ],
+ "10-edebiyat": [
+  {
+   "prompt": "Bir öğrenci bir gazeli ilk okuyuşta anlamakta zorlandığını fark ediyor. Okuma sürecini değerlendirdikten sonra atabileceği en yararlı adım hangisidir?",
+   "was": [
+    "Bilmediği kelimelere sözlükten bakıp beyitleri yeniden okumak",
+    "Anlamadığı beyitleri atlayıp okumayı hemen bitirmek",
+    "Gazeli hiç okumadan yalnızca başlığını ezberlemek",
+    "Metni hızla bir kez daha okuyup bırakmak"
+   ],
+   "now": [
+    "Sözlüğe bakıp beyitleri yeniden okumak",
+    "Anlamadığı beyitleri atlayıp okumayı hemen bitirmek",
+    "Gazeli hiç okumadan yalnızca başlığını ezberlemek",
+    "Metni hızla bir kez daha okuyup bırakmak"
+   ]
+  },
+  {
+   "prompt": "Aşağıdaki fablı okuyunuz: “Bir saksağan, parlak bir boncuğu almak için yuvasını boş bıraktı. Uzun süre boncuğun peşinden uçtu. Döndüğünde yumurtalarının yağmurda ıslandığını gördü ve ‘Parlayan her şey değerli değilmiş.’ dedi.” Bu fablın vermek istediği ders hangisidir?",
+   "was": [
+    "Gösterişli şeyler uğruna asıl önemli olanı ihmal etmemek gerekir.",
+    "Saksağanlar parlak şeyleri her zaman yuvalarına götürür.",
+    "Yağmurlu havalarda kuşlar yuvalarından çıkmamalıdır.",
+    "Boncuklar yumurtalardan daha değerli eşyalardır."
+   ],
+   "now": [
+    "Gösteriş uğruna önemli olan ihmal edilmemelidir.",
+    "Saksağanlar parlak şeyleri her zaman yuvalarına götürür.",
+    "Yağmurlu havalarda kuşlar yuvalarından çıkmamalıdır.",
+    "Boncuklar yumurtalardan daha değerli eşyalardır."
+   ]
+  }
+ ],
+ "10-felsefe": [
+  {
+   "prompt": "Gündelik dilde “ağır” kelimesi hem “ağır bir çanta” hem de “ağır bir söz” için kullanılır. Felsefede ise kavramların anlamı açık ve tek anlamlı olacak biçimde tanımlanmaya çalışılır. Bunun temel amacı aşağıdakilerden hangisidir?",
+   "was": [
+    "Anlam karışıklığını önleyerek düşünceyi açık ve tutarlı hâle getirmek",
+    "Felsefi metinleri herkesin anlayamayacağı kadar zorlaştırmak",
+    "Gündelik dildeki bütün kelimeleri kullanımdan kaldırmak",
+    "Kavramların duygusal etkisini artırmak"
+   ],
+   "now": [
+    "Anlam karışıklığını önleyip düşünceyi netleştirmek",
+    "Felsefi metinleri herkesin anlayamayacağı kadar zorlaştırmak",
+    "Gündelik dildeki bütün kelimeleri kullanımdan kaldırmak",
+    "Kavramların duygusal etkisini artırmak"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci, gözlemlediği on kuğunun beyaz olduğunu görüp “Bütün kuğular beyazdır.” sonucuna varıyor. Daha sonra Avustralya’da siyah kuğuların yaşadığını öğreniyor. Bu durum, kullanılan akıl yürütme türüyle ilgili neyi gösterir?",
+   "was": [
+    "Tümevarımla ulaşılan genel sonuçlar kesin değil, olasılıklıdır.",
+    "Tümdengelimle ulaşılan sonuçlar her zaman yanlıştır.",
+    "Gözlem, bilgi edinmede hiçbir işe yaramaz.",
+    "Analojiyle ulaşılan sonuçlar her zaman kesindir."
+   ],
+   "now": [
+    "Tümevarımla ulaşılan sonuçlar kesin değildir.",
+    "Tümdengelimle ulaşılan sonuçlar her zaman yanlıştır.",
+    "Gözlem, bilgi edinmede hiçbir işe yaramaz.",
+    "Analojiyle ulaşılan sonuçlar her zaman kesindir."
+   ]
+  },
+  {
+   "prompt": "Bir filozof “Gerçekten var olan nedir? Varlık değişir mi, yoksa hep aynı mı kalır?” sorularını soruyor. Bu sorular felsefenin hangi alanına aittir?",
+   "was": [
+    "Varlık felsefesi (ontoloji)",
+    "Ahlak felsefesi",
+    "Estetik",
+    "Siyaset felsefesi"
+   ],
+   "now": [
+    "Varlık felsefesi",
+    "Ahlak felsefesi",
+    "Estetik",
+    "Siyaset felsefesi"
+   ]
+  },
+  {
+   "prompt": "Herakleitos “Aynı nehirde iki kez yıkanılmaz.” derken, Parmenides değişimin duyuların bir yanılsaması olduğunu ve gerçek varlığın değişmediğini savunur. İki filozofun tartıştığı varlık problemi aşağıdakilerden hangisidir?",
+   "was": [
+    "Varlığın değişen mi yoksa değişmeyen mi olduğu",
+    "Doğru bilginin kaynağının ne olduğu",
+    "İyi eylemin ölçütünün ne olduğu",
+    "Devletin nasıl yönetilmesi gerektiği"
+   ],
+   "now": [
+    "Varlığın değişip değişmediği",
+    "Doğru bilginin kaynağının ne olduğu",
+    "İyi eylemin ölçütünün ne olduğu",
+    "Devletin nasıl yönetilmesi gerektiği"
+   ]
+  },
+  {
+   "prompt": "Kant’a göre bir eylemin ahlaki değeri, sonuçlarına değil, ödev bilinciyle ve iyi niyetle yapılmasına bağlıdır. Buna göre aşağıdaki davranışlardan hangisi Kant’ın ahlak anlayışına en uygundur?",
+   "was": [
+    "Kimse görmese de doğru olduğu için bulduğu cüzdanı sahibine vermek",
+    "Ödül alacağını bildiği için bulduğu cüzdanı teslim etmek",
+    "Ceza almaktan korktuğu için yalan söylememek",
+    "Sonucu herkesi mutlu edecekse yalan söylemek"
+   ],
+   "now": [
+    "Doğru olduğu için cüzdanı sahibine vermek",
+    "Ödül alacağını bildiği için bulduğu cüzdanı teslim etmek",
+    "Ceza almaktan korktuğu için yalan söylememek",
+    "Sonucu herkesi mutlu edecekse yalan söylemek"
+   ]
+  },
+  {
+   "prompt": "Bir sergide iki ziyaretçi aynı tablo hakkında tartışıyor. Biri “Bu tablo herkes için güzeldir, çünkü uyumu ve oranları kusursuz.” derken diğeri “Güzellik bakanın gözündedir.” diyor. Tartışılan problem aşağıdakilerden hangisidir?",
+   "was": [
+    "Güzelin nesnel mi yoksa öznel mi olduğu",
+    "Bilginin sınırının ne olduğu",
+    "Varlığın ana maddesinin ne olduğu",
+    "Devletin meşruiyetinin kaynağı"
+   ],
+   "now": [
+    "Güzelin nesnel mi öznel mi olduğu",
+    "Bilginin sınırının ne olduğu",
+    "Varlığın ana maddesinin ne olduğu",
+    "Devletin meşruiyetinin kaynağı"
+   ]
+  }
+ ],
+ "10-fizik": [
+  {
+   "prompt": "Bir binanın doğal titreşim frekansı, depremde yer sarsıntısının frekansına çok yakınsa ne olması beklenir?",
+   "was": [
+    "Rezonans oluşur; binanın salınımı büyür ve hasar riski artar.",
+    "Binanın salınımı tamamen durur, hiç hasar oluşmaz.",
+    "Deprem dalgaları binaya hiç ulaşamaz.",
+    "Binanın kütlesi azalır ve daha hafif hâle gelir."
+   ],
+   "now": [
+    "Rezonansla salınım büyür, hasar riski artar.",
+    "Binanın salınımı tamamen durur, hiç hasar oluşmaz.",
+    "Deprem dalgaları binaya hiç ulaşamaz.",
+    "Binanın kütlesi azalır ve daha hafif hâle gelir."
+   ]
+  }
+ ],
+ "10-kimya": [
+  {
+   "prompt": "Ucu kapatılmış hava dolu bir şırınganın pistonu itilince hava sıkışıyor; aynı şırınga suyla doldurulunca piston neredeyse hiç ilerlemiyor. Bu gözlem gazlarla ilgili neyi gösterir?",
+   "was": [
+    "Gaz tanecikleri arasında çok fazla boşluk vardır.",
+    "Gaz taneciklerinin kütlesi sudan büyüktür.",
+    "Gazların belirli bir hacmi ve şekli vardır.",
+    "Gaz tanecikleri hiç hareket etmez."
+   ],
+   "now": [
+    "Tanecikler arasında çok fazla boşluk vardır.",
+    "Gaz taneciklerinin kütlesi sudan büyüktür.",
+    "Gazların belirli bir hacmi ve şekli vardır.",
+    "Gaz tanecikleri hiç hareket etmez."
+   ]
+  },
+  {
+   "prompt": "Sofra tuzu (NaCl) suya atılınca bir süre sonra gözden kayboluyor. Çözünme sürecini en iyi açıklayan model hangisidir?",
+   "was": [
+    "Su molekülleri Na⁺ ve Cl⁻ iyonlarını sararak birbirinden ayırır.",
+    "Tuz tanecikleri suda yok olur ve kütlesi sıfırlanır.",
+    "Tuz, su ile yanarak yeni bir maddeye dönüşür.",
+    "Su molekülleri tuzun içine girip donar."
+   ],
+   "now": [
+    "Su molekülleri iyonları sarıp birbirinden ayırır.",
+    "Tuz tanecikleri suda yok olur ve kütlesi sıfırlanır.",
+    "Tuz, su ile yanarak yeni bir maddeye dönüşür.",
+    "Su molekülleri tuzun içine girip donar."
+   ]
+  },
+  {
+   "prompt": "Giysiye bulaşan yağ lekesi suyla çıkmazken, aseton gibi apolar bir çözücüyle daha kolay çıkıyor. Bu durum hangi ilkeyle açıklanır?",
+   "was": [
+    "Benzer benzeri çözer: apolar yağ apolar çözücüde çözünür.",
+    "Yağ, polar olduğu için polar suda çözünür.",
+    "Tüm maddeler her çözücüde aynı ölçüde çözünür.",
+    "Aseton yağı yakarak yok eder."
+   ],
+   "now": [
+    "Apolar yağ, apolar çözücüde çözünür.",
+    "Yağ, polar olduğu için polar suda çözünür.",
+    "Tüm maddeler her çözücüde aynı ölçüde çözünür.",
+    "Aseton yağı yakarak yok eder."
+   ]
+  },
+  {
+   "prompt": "Bir kimya öğretmeni, deneyleri büyük beherler yerine çok küçük miktarlarla yapılan mikro ölçekli deneylerle yaptırmaya karar veriyor. Bu tercihin ekosistem açısından en önemli sonucu hangisidir?",
+   "was": [
+    "Daha az kimyasal kullanılır ve daha az atık oluşur.",
+    "Deneylerde daha fazla tehlikeli atık oluşur.",
+    "Kimyasalların doğaya etkisi hiç önemsenmez.",
+    "Deneylerin sonuçları her zaman yanlış çıkar."
+   ],
+   "now": [
+    "Daha az atık oluşur.",
+    "Deneylerde daha fazla tehlikeli atık oluşur.",
+    "Kimyasalların doğaya etkisi hiç önemsenmez.",
+    "Deneylerin sonuçları her zaman yanlış çıkar."
+   ]
+  },
+  {
+   "prompt": "Fosil yakıtların yakılmasıyla atmosfere karışan bazı gazlar yağmur suyuyla tepkimeye girerek asit yağmurlarına neden olur. Bu gazlar başlıca hangileridir?",
+   "was": [
+    "Kükürt dioksit ve azot oksitler",
+    "Oksijen ve azot gazları",
+    "Argon ve helyum gazları",
+    "Su buharı ve oksijen gazı"
+   ],
+   "now": [
+    "Kükürt ve azot oksitleri",
+    "Oksijen ve azot gazları",
+    "Argon ve helyum gazları",
+    "Su buharı ve oksijen gazı"
+   ]
+  }
+ ],
+ "10-matematik": [
+  {
+   "prompt": "Bir haber sitesinde “Araştırmaya göre çok kahve içen öğrencilerin notları daha yüksek. Demek ki kahve başarıyı artırıyor.” yazıyor. Bu yoruma yöneltilebilecek en uygun eleştiri hangisidir?",
+   "was": [
+    "İki değişken arasında ilişki olması, birinin diğerine neden olduğunu göstermez.",
+    "Kahve ile not arasında hiçbir zaman ilişki bulunamaz.",
+    "Araştırmada yüzde kullanılmadığı için sonuç kesinlikle yanlıştır.",
+    "Haber sitesinde yayımlandığı için sonuç kesinlikle doğrudur."
+   ],
+   "now": [
+    "İlişki, birinin diğerine neden olduğunu göstermez.",
+    "Kahve ile not arasında hiçbir zaman ilişki bulunamaz.",
+    "Araştırmada yüzde kullanılmadığı için sonuç kesinlikle yanlıştır.",
+    "Haber sitesinde yayımlandığı için sonuç kesinlikle doğrudur."
+   ]
+  }
+ ],
+ "10-tarih": [
+  {
+   "prompt": "Yunus Emre şiirlerini halkın konuştuğu sade Türkçeyle yazmış, bu şiirler Anadolu’nun dört bir yanında okunup ezberlenmiştir. Bu durum hangi sürece katkı sağlamıştır?",
+   "was": [
+    "Türkçenin yaygınlaşmasına ve Anadolu’nun Türkleşmesine",
+    "Arapçanın Anadolu’da tek dil hâline gelmesine",
+    "Halkın şiirden tamamen uzaklaşmasına",
+    "Medreselerin kapatılmasına"
+   ],
+   "now": [
+    "Türkçenin Anadolu’da yaygınlaşmasına",
+    "Arapçanın Anadolu’da tek dil hâline gelmesine",
+    "Halkın şiirden tamamen uzaklaşmasına",
+    "Medreselerin kapatılmasına"
+   ]
+  },
+  {
+   "prompt": "Büyük Selçuklu veziri Nizamülmülk, Bağdat başta olmak üzere birçok şehirde devlet desteğiyle eğitim veren kurumlar açtırmıştır. Bu kurumlara ne ad verilir?",
+   "was": [
+    "Nizamiye Medreseleri",
+    "Enderun Mektebi",
+    "Darülfünun Okulu",
+    "Lonca Teşkilatı"
+   ],
+   "now": [
+    "Nizamiye Medreseleri",
+    "Enderun Mektepleri",
+    "Darülfünun Okulu",
+    "Lonca Teşkilatı"
+   ]
+  },
+  {
+   "prompt": "Osmanlı Devleti, fethettiği Balkan topraklarına Anadolu’dan Türkmen aileleri göç ettirip yerleştirmiştir. Bu politikanın adı ve amacı nedir?",
+   "was": [
+    "İskân; fethedilen yerleri Türkleştirip kalıcı kılmak",
+    "İstimalet; yerli halkı topraklarından çıkarmak",
+    "Müsadere; halkın mallarına el koymak",
+    "Kapitülasyon; yabancılara ayrıcalık vermek"
+   ],
+   "now": [
+    "İskân; fethedilen yerleri kalıcı kılmak",
+    "İstimalet; yerli halkı topraklarından çıkarmak",
+    "Müsadere; halkın mallarına el koymak",
+    "Kapitülasyon; yabancılara ayrıcalık vermek"
+   ]
+  }
+ ],
+ "11-biyoloji": [
+  {
+   "prompt": "Küstüm otunun yaprağına dokunulunca yapraklar kısa sürede kapanıyor; bir kedi ise bir ses duyunca kulaklarını sesin geldiği yöne çeviriyor. Bu iki örnekten hangi sonuç çıkarılabilir?",
+   "was": [
+    "Bitkiler ve hayvanlar uyaranlara farklı mekanizmalarla tepki verir.",
+    "Yalnızca hayvanlar uyaranlara tepki verebilir.",
+    "Bitkilerdeki tepkiler de sinir sistemiyle sağlanır.",
+    "Tepki verebilmek için her canlının kas dokusu olmalıdır."
+   ],
+   "now": [
+    "Bitki ve hayvanların tepki yolları farklıdır.",
+    "Yalnızca hayvanlar uyaranlara tepki verebilir.",
+    "Bitkilerdeki tepkiler de sinir sistemiyle sağlanır.",
+    "Tepki verebilmek için her canlının kas dokusu olmalıdır."
+   ]
+  },
+  {
+   "prompt": "Fasulye tohumlarını yatay konumda çimlendiren bir öğrenci, kökün aşağı, gövdenin yukarı yöneldiğini görüyor. Bu yönelimin yer çekiminden kaynaklandığını göstermek için deneye hangi grup eklenmelidir?",
+   "was": [
+    "Yavaşça döndürülen bir düzenekte çimlendirilen ve yer çekimi etkisinin her yönde eşitlendiği bir grup",
+    "Daha fazla su verilen ve aynı konumda çimlendirilen bir grup",
+    "Farklı renkte saksılarda, aynı konumda çimlendirilen bir grup",
+    "Aynı düzeneğin iki gün sonra tekrar fotoğraflandığı bir grup"
+   ],
+   "now": [
+    "Yavaşça döndürülerek çimlendirilen bir grup",
+    "Daha fazla su verilen ve aynı konumda çimlendirilen bir grup",
+    "Farklı renkte saksılarda, aynı konumda çimlendirilen bir grup",
+    "Aynı düzeneğin iki gün sonra tekrar fotoğraflandığı bir grup"
+   ]
+  },
+  {
+   "prompt": "Denizanasında vücuda yayılmış ağ şeklinde bir sinir sistemi, insanda ise beyin ve omurilikten oluşan merkezî bir sinir sistemi bulunur. Bu farkın sonucu hangisidir?",
+   "was": [
+    "İnsanda uyarılar merkezde işlenir, daha karmaşık tepkiler verilebilir.",
+    "Denizanası insandan daha karmaşık davranışlar gösterebilir.",
+    "Ağ şeklindeki sinir sisteminde uyarı hiçbir şekilde iletilmez.",
+    "İki canlı da uyaranlara aynı karmaşıklıkta tepki verir."
+   ],
+   "now": [
+    "İnsanda daha karmaşık tepkiler verilebilir.",
+    "Denizanası insandan daha karmaşık davranışlar gösterebilir.",
+    "Ağ şeklindeki sinir sisteminde uyarı hiçbir şekilde iletilmez.",
+    "İki canlı da uyaranlara aynı karmaşıklıkta tepki verir."
+   ]
+  },
+  {
+   "prompt": "Kayan iplikler modeline göre bir iskelet kası kasılırken sarkomerde hangisi gerçekleşir?",
+   "was": [
+    "Aktin iplikleri miyozin üzerinde kayar; sarkomer kısalır, ipliklerin boyu değişmez.",
+    "Aktin ve miyozin iplikleri kısalarak sarkomerin boyunu kısaltır.",
+    "Aktin iplikleri birbirinden uzaklaşır ve sarkomer uzar.",
+    "Miyozin iplikleri parçalanarak yok olur, sarkomer kısalır."
+   ],
+   "now": [
+    "Aktin, miyozin üzerinde kayar; sarkomer kısalır.",
+    "Aktin ve miyozin iplikleri kısalarak sarkomerin boyunu kısaltır.",
+    "Aktin iplikleri birbirinden uzaklaşır ve sarkomer uzar.",
+    "Miyozin iplikleri parçalanarak yok olur, sarkomer kısalır."
+   ]
+  },
+  {
+   "prompt": "Polen alerjisi olan bir kişi baharda hapşırma, burun akıntısı ve göz kaşıntısı yaşıyor. Bu belirtilerin nedeni hangisidir?",
+   "was": [
+    "Bağışıklık sisteminin zararsız bir maddeye aşırı tepki vermesi",
+    "Polenlerin vücutta çoğalan mikroorganizmalar olması",
+    "Bağışıklık sisteminin hiç çalışmaması",
+    "Polenlerin kana karışarak vücudu zehirlemesi"
+   ],
+   "now": [
+    "Zararsız bir maddeye aşırı bağışıklık tepkisi",
+    "Polenlerin vücutta çoğalan mikroorganizmalar olması",
+    "Bağışıklık sisteminin hiç çalışmaması",
+    "Polenlerin kana karışarak vücudu zehirlemesi"
+   ]
+  },
+  {
+   "prompt": "Sıcak havada terlememiz ve soğukta titrememiz aynı ortak amaca hizmet eder. Bu amaç hangisidir?",
+   "was": [
+    "Vücut sıcaklığını belirli bir aralıkta tutmak",
+    "Kas kütlesini artırmak",
+    "Kan şekerini yükseltmek",
+    "Sindirimi hızlandırmak"
+   ],
+   "now": [
+    "Vücut sıcaklığını dengelemek",
+    "Kas kütlesini artırmak",
+    "Kan şekerini yükseltmek",
+    "Sindirimi hızlandırmak"
+   ]
+  },
+  {
+   "prompt": "Sıcak bir yaz gününde koşan bir öğrencinin yüzü kızarıyor, çünkü deri yüzeyine yakın damarlar genişliyor. Bu durum homeostaziye nasıl katkı sağlar?",
+   "was": [
+    "Deriye daha çok kan gelir, ısı vücuttan daha kolay atılır.",
+    "Kan dolaşımı yavaşlar ve vücut ısısı korunur.",
+    "Kandaki oksijen miktarı azalarak vücut serinler.",
+    "Kan basıncı sıfıra iner ve kalp dinlenir."
+   ],
+   "now": [
+    "Deriye çok kan gelir, ısı kolay atılır.",
+    "Kan dolaşımı yavaşlar ve vücut ısısı korunur.",
+    "Kandaki oksijen miktarı azalarak vücut serinler.",
+    "Kan basıncı sıfıra iner ve kalp dinlenir."
+   ]
+  },
+  {
+   "prompt": "Böbreklerde kanla birlikte glikoz da süzülür; ancak sağlıklı bir kişinin idrarında glikoz bulunmaz. Bu durum neyi gösterir?",
+   "was": [
+    "Süzülen glikoz böbrek kanalcıklarında geri emilerek kana döner.",
+    "Glikoz böbreklerde hiçbir zaman süzülmez.",
+    "Glikoz idrar kesesinde parçalanarak yok olur.",
+    "Glikoz böbrekler yerine akciğerlerden atılır."
+   ],
+   "now": [
+    "Süzülen glikoz kana geri emilir.",
+    "Glikoz böbreklerde hiçbir zaman süzülmez.",
+    "Glikoz idrar kesesinde parçalanarak yok olur.",
+    "Glikoz böbrekler yerine akciğerlerden atılır."
+   ]
+  },
+  {
+   "prompt": "Uzun süre su içemeyen bir kişide vücut suyu azalıyor. Bu durumda sistemlerin birlikte çalışmasını en doğru anlatan hangisidir?",
+   "was": [
+    "Hipotalamus su azlığını algılar, hipofizden ADH salınır, böbrekler daha az su atar.",
+    "Böbrekler daha çok su atar, böylece kan sulanır ve dengelenir.",
+    "Yalnızca sindirim sistemi çalışır, diğer sistemler etkilenmez.",
+    "Kalp atışı durur, böylece vücuttaki su korunmuş olur."
+   ],
+   "now": [
+    "ADH salınır, böbrekler daha az su atar.",
+    "Böbrekler daha çok su atar, böylece kan sulanır ve dengelenir.",
+    "Yalnızca sindirim sistemi çalışır, diğer sistemler etkilenmez.",
+    "Kalp atışı durur, böylece vücuttaki su korunmuş olur."
+   ]
+  },
+  {
+   "prompt": "Tip 1 diyabette pankreas yeterli insülin üretemez. Bu bilgiye dayanarak kurulabilecek en uygun hipotez hangisidir?",
+   "was": [
+    "İnsülin olmazsa hücreler kandaki glikozu alamaz, kan şekeri yüksek kalır.",
+    "İnsülin olmadığında kan şekeri sürekli olarak düşük kalır.",
+    "Diyabet yalnızca kas sistemini etkiler, kan şekeri değişmez.",
+    "İnsülin eksikliği vücut sıcaklığını düşürerek hastalık yapar."
+   ],
+   "now": [
+    "İnsülin olmazsa kan şekeri yüksek kalır.",
+    "İnsülin olmadığında kan şekeri sürekli olarak düşük kalır.",
+    "Diyabet yalnızca kas sistemini etkiler, kan şekeri değişmez.",
+    "İnsülin eksikliği vücut sıcaklığını düşürerek hastalık yapar."
+   ]
+  }
+ ],
+ "11-cografya": [
+  {
+   "prompt": "Yeryüzündeki suyun çok küçük bir bölümü tatlı sudur. Bu tatlı suyun en büyük kısmı nerede bulunur?",
+   "was": [
+    "Buzullarda ve kalıcı kar örtüsünde",
+    "Akarsularda ve derelerde",
+    "Tatlı su göllerinde",
+    "Atmosferdeki su buharında"
+   ],
+   "now": [
+    "Buzullarda ve karlarda",
+    "Akarsularda ve derelerde",
+    "Tatlı su göllerinde",
+    "Atmosferdeki su buharında"
+   ]
+  },
+  {
+   "prompt": "Güneydoğu Anadolu Projesi (GAP) kapsamında Fırat ve Dicle üzerinde barajlar kuruldu. Bu barajların etkilerinden biri hangisidir?",
+   "was": [
+    "Sulama ile tarımsal üretim ve elektrik üretimi arttı.",
+    "Bölgedeki tarım alanları tamamen kurudu.",
+    "Bölgede elektrik üretimi tamamen durdu.",
+    "Akarsular komşu ülkelere hiç ulaşmaz oldu."
+   ],
+   "now": [
+    "Tarımsal üretim ve elektrik üretimi arttı.",
+    "Bölgedeki tarım alanları tamamen kurudu.",
+    "Bölgede elektrik üretimi tamamen durdu.",
+    "Akarsular komşu ülkelere hiç ulaşmaz oldu."
+   ]
+  },
+  {
+   "prompt": "Son yıllarda lityum madenine olan talep hızla arttı ve lityum yatağı olan ülkelerle ticaret anlaşmaları önem kazandı. Bu talep artışının temel nedeni hangisidir?",
+   "was": [
+    "Elektrikli araç ve telefon bataryalarında kullanılması",
+    "Bina temellerinde kum yerine kullanılması",
+    "Tarımda gübre olarak kullanılmaya başlanması",
+    "Yalnızca takı yapımında kullanılması"
+   ],
+   "now": [
+    "Araç ve telefon bataryalarında kullanılması",
+    "Bina temellerinde kum yerine kullanılması",
+    "Tarımda gübre olarak kullanılmaya başlanması",
+    "Yalnızca takı yapımında kullanılması"
+   ]
+  },
+  {
+   "prompt": "Dünyada son yıllarda güneş ve rüzgâr enerjisinin kullanımı hızla artarken kömür, petrol ve doğal gaz hâlâ önemli enerji kaynakları olmaya devam ediyor. Bu durum neyi gösterir?",
+   "was": [
+    "Enerji kullanımında hem değişim hem süreklilik olduğunu",
+    "Fosil yakıtların artık hiç kullanılmadığını",
+    "Yenilenebilir enerjinin hiç kullanılmadığını",
+    "Enerji kullanımının hiç değişmediğini"
+   ],
+   "now": [
+    "Değişim ile sürekliliğin birlikte sürdüğünü",
+    "Fosil yakıtların artık hiç kullanılmadığını",
+    "Yenilenebilir enerjinin hiç kullanılmadığını",
+    "Enerji kullanımının hiç değişmediğini"
+   ]
+  },
+  {
+   "prompt": "İklim değişikliğiyle mücadelede “azaltma” sera gazı salımını düşürmeyi, “uyum” ise değişimin etkilerine hazırlanmayı ifade eder. Hangisi bir uyum stratejisidir?",
+   "was": [
+    "Kuraklığa dayanıklı tohum çeşitleri kullanmak",
+    "Yenilenebilir enerji kaynaklarına geçmek",
+    "Toplu taşımayı yaygınlaştırmak",
+    "Fosil yakıt tüketimini azaltmak"
+   ],
+   "now": [
+    "Kuraklığa dayanıklı tohum kullanmak",
+    "Yenilenebilir enerji kaynaklarına geçmek",
+    "Toplu taşımayı yaygınlaştırmak",
+    "Fosil yakıt tüketimini azaltmak"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci “Türkiye su zengini bir ülkedir.” diyor. Bu yorumun neden yanlış olduğunu en iyi açıklayan ifade hangisidir?",
+   "was": [
+    "Kişi başına kullanılabilir su miktarı düşüktür, Türkiye su stresi yaşar.",
+    "Türkiye’de hiç akarsu, göl ve yeraltı suyu yoktur.",
+    "Türkiye’de yağışların tamamı kara yerine denizlere düşer.",
+    "Türkiye’de su yalnızca sanayide kullanıldığı için azdır."
+   ],
+   "now": [
+    "Kişi başına kullanılabilir su miktarı düşüktür.",
+    "Türkiye’de hiç akarsu, göl ve yeraltı suyu yoktur.",
+    "Türkiye’de yağışların tamamı kara yerine denizlere düşer.",
+    "Türkiye’de su yalnızca sanayide kullanıldığı için azdır."
+   ]
+  },
+  {
+   "prompt": "Bir ovada tarımsal sulama için çok sayıda kaçak kuyu açılıyor ve yeraltı suyu seviyesi her yıl düşüyor. Su kaynaklarının sürdürülebilir kullanımı için hangisi yapılmalıdır?",
+   "was": [
+    "Kuyuları denetlemek, damla sulamayı yaygınlaştırmak ve atık suyu arıtıp kullanmak",
+    "Daha derin ve daha çok kuyu açarak yeraltından daha fazla su çekmek",
+    "Su tüketimini hiç denetlemeden herkesin isteğine bırakmak",
+    "Yağmur sularını toplamadan hemen kanalizasyona vermek"
+   ],
+   "now": [
+    "Kuyuları denetleyip damla sulamayı yaygınlaştırmak",
+    "Daha derin ve daha çok kuyu açarak yeraltından daha fazla su çekmek",
+    "Su tüketimini hiç denetlemeden herkesin isteğine bırakmak",
+    "Yağmur sularını toplamadan hemen kanalizasyona vermek"
+   ]
+  },
+  {
+   "prompt": "Hollanda, yüz ölçümü küçük olmasına rağmen dünyanın önde gelen tarım ürünü ihracatçıları arasındadır. Bunu sağlayan en önemli etken hangisidir?",
+   "was": [
+    "Seracılık, yüksek teknoloji ve verimli tarım yöntemleri",
+    "Ülkenin tamamının yüksek dağlarla kaplı olması",
+    "Çok geniş çöl alanlarına sahip olması",
+    "Tarımda hiç makine kullanılmaması"
+   ],
+   "now": [
+    "Yüksek teknoloji ve verimli tarım",
+    "Ülkenin tamamının yüksek dağlarla kaplı olması",
+    "Çok geniş çöl alanlarına sahip olması",
+    "Tarımda hiç makine kullanılmaması"
+   ]
+  },
+  {
+   "prompt": "İngiltere ve Güney Kore’nin sanayileşme süreçleri karşılaştırılıyor. Hangisi bu iki ülkenin sanayileşmesini doğru biçimde karşılaştırır?",
+   "was": [
+    "İngiltere 18. yüzyılda kömürle, Güney Kore 20. yüzyılda devlet desteğiyle sanayileşti.",
+    "İki ülke de 21. yüzyılda tarım ürünü satarak sanayileşti.",
+    "İngiltere 20. yüzyılda, Güney Kore 18. yüzyılda sanayileşti.",
+    "İki ülkenin sanayileşmesinde enerji kaynaklarının hiç rolü olmadı."
+   ],
+   "now": [
+    "İngiltere kömürle, Güney Kore devlet desteğiyle sanayileşti.",
+    "İki ülke de 21. yüzyılda tarım ürünü satarak sanayileşti.",
+    "İngiltere 20. yüzyılda, Güney Kore 18. yüzyılda sanayileşti.",
+    "İki ülkenin sanayileşmesinde enerji kaynaklarının hiç rolü olmadı."
+   ]
+  }
+ ],
+ "11-din": [
+  {
+   "prompt": "Bakara suresinin 286. ayetinde “Allah hiç kimseye gücünün yetmediği bir şeyi yüklemez. Herkesin kazandığı iyilik kendi yararına, işlediği kötülük de kendi zararınadır.” buyrulur. Bu ayetten çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
+   "was": [
+    "İnsanın sorumluluğu gücüyle sınırlıdır ve herkes kendi yaptığının sonucunu görür.",
+    "İnsan, başkalarının yaptığı kötülüklerden de sorumlu tutulur.",
+    "İnsana çoğu zaman gücünün yetmeyeceği görevler yüklenir.",
+    "Yapılan iyilik ve kötülüklerin insan için hiçbir sonucu yoktur."
+   ],
+   "now": [
+    "Herkes, gücü ölçüsünde yaptığından sorumludur.",
+    "İnsan, başkalarının yaptığı kötülüklerden de sorumlu tutulur.",
+    "İnsana çoğu zaman gücünün yetmeyeceği görevler yüklenir.",
+    "Yapılan iyilik ve kötülüklerin insan için hiçbir sonucu yoktur."
+   ]
+  },
+  {
+   "prompt": "Al-i İmran suresinin 190-191. ayetlerinde göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için ayetler (işaretler) olduğu; bu kişilerin ayaktayken, otururken ve yanları üzerine yatarken Allah’ı andıkları ve göklerin ve yerin yaratılışı üzerine düşündükleri bildirilir. Bu ayetlerin vurguladığı tutum aşağıdakilerden hangisidir?",
+   "was": [
+    "Evreni gözlemleyip üzerinde düşünmek ve Allah’ı anmak",
+    "Evreni incelemekten ve düşünmekten uzak durmak",
+    "Yalnızca belli zamanlarda ve yerlerde düşünmek",
+    "Aklı kullanmadan, alışkanlıklarla yaşamak"
+   ],
+   "now": [
+    "Evreni düşünmek ve Allah’ı anmak",
+    "Evreni incelemekten ve düşünmekten uzak durmak",
+    "Yalnızca belli zamanlarda ve yerlerde düşünmek",
+    "Aklı kullanmadan, alışkanlıklarla yaşamak"
+   ]
+  },
+  {
+   "prompt": "Bir medeniyetin oluşmasında inanç ve değerler, dil, bilim ve sanat, ekonomik hayat ve coğrafya gibi unsurlar etkilidir. İslam medeniyetinin oluşmasında en belirleyici unsur olarak aşağıdakilerden hangisi gösterilebilir?",
+   "was": [
+    "Kur’an ve sünnetin ortaya koyduğu inanç ve değerler",
+    "Yalnızca ticaret yollarının bulunduğu yer",
+    "Yalnızca bölgenin iklim koşulları",
+    "Yalnızca orduların askerî gücü"
+   ],
+   "now": [
+    "Kur’an ve sünnetin değerleri",
+    "Yalnızca ticaret yollarının bulunduğu yer",
+    "Yalnızca bölgenin iklim koşulları",
+    "Yalnızca orduların askerî gücü"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci “İslam medeniyetinin geleceği” konulu bir sunum hazırlıyor. Aşağıdaki önerilerden hangisi geçmişteki medeniyet birikimini bugüne taşımak için en uygun yaklaşımdır?",
+   "was": [
+    "Bilime, eğitime ve ahlaka önem verip geçmişin birikiminden yararlanmak",
+    "Geçmişin başarılarıyla övünüp yeni bir çalışma yapmamak",
+    "Bütün yenilikleri hiç düşünmeden ve incelemeden reddetmek",
+    "Geçmişin birikimini tamamen unutup her şeye sıfırdan başlamak"
+   ],
+   "now": [
+    "Bilime önem verip geçmişin birikiminden yararlanmak",
+    "Geçmişin başarılarıyla övünüp yeni bir çalışma yapmamak",
+    "Bütün yenilikleri hiç düşünmeden ve incelemeden reddetmek",
+    "Geçmişin birikimini tamamen unutup her şeye sıfırdan başlamak"
+   ]
+  },
+  {
+   "prompt": "“Allah her şeye gücü yeten ve sonsuz merhamet sahibi ise dünyada neden kötülükler var?” sorusuna İslam düşüncesinde verilen cevaplardan biri aşağıdakilerden hangisidir?",
+   "was": [
+    "Dünya bir imtihan yeridir; insan kötülükleri özgür iradesiyle seçer.",
+    "Kötülük diye bir şey yoktur, yaşananların hepsi hayaldir.",
+    "Allah dünyada olan kötülüklerden haberdar değildir.",
+    "İnsanın hiçbir davranışında seçme özgürlüğü yoktur."
+   ],
+   "now": [
+    "Dünya bir imtihan yeridir, insan özgürce seçer.",
+    "Kötülük diye bir şey yoktur, yaşananların hepsi hayaldir.",
+    "Allah dünyada olan kötülüklerden haberdar değildir.",
+    "İnsanın hiçbir davranışında seçme özgürlüğü yoktur."
+   ]
+  }
+ ],
+ "11-edebiyat": [
+  {
+   "prompt": "Bir öğrenci aynı tema içindeki bir mektup ile bir dilekçeyi karşılaştırıyor. Dilekçeyi özel mektuptan ayıran özellik hangisidir?",
+   "was": [
+    "Resmî bir kuruma, bir istek veya şikâyeti bildirmek için yazılması",
+    "Samimi bir dille yakın arkadaşlara ve akrabalara yazılması",
+    "Ölçülü ve uyaklı dizelerle, şiir biçiminde yazılması",
+    "Yazarın bütün hayatını doğumundan itibaren anlatması"
+   ],
+   "now": [
+    "Resmî bir kuruma istek bildirmek için yazılması",
+    "Samimi bir dille yakın arkadaşlara ve akrabalara yazılması",
+    "Ölçülü ve uyaklı dizelerle, şiir biçiminde yazılması",
+    "Yazarın bütün hayatını doğumundan itibaren anlatması"
+   ]
+  },
+  {
+   "prompt": "Orhun Abideleri’nde Bilge Kağan şöyle seslenir: “Üstte gök çökmedikçe, altta yer delinmedikçe, Türk milleti, senin ilini ve töreni kim bozabilir?” Bu sözlerde vurgulanan düşünce hangisidir?",
+   "was": [
+    "Birlik içinde olan milletin devletini kimse yıkamaz.",
+    "Gökyüzü ve yer her zaman değişir.",
+    "Devletin kuralları sık sık değiştirilmelidir.",
+    "Türk milleti başka ülkelere göç etmelidir."
+   ],
+   "now": [
+    "Birlik olan milletin devleti yıkılmaz.",
+    "Gökyüzü ve yer her zaman değişir.",
+    "Devletin kuralları sık sık değiştirilmelidir.",
+    "Türk milleti başka ülkelere göç etmelidir."
+   ]
+  },
+  {
+   "prompt": "Kâşgarlı Mahmud, 11. yüzyılda yazdığı Dîvânu Lugâti’t-Türk’te Türkçe kelimeleri Arapça açıklamış ve atasözü, şiir gibi örnekler vermiştir. Eserin yazılış amacı hangisidir?",
+   "was": [
+    "Araplara Türkçeyi öğretmek ve Türkçenin zenginliğini göstermek",
+    "Türklere Arapça şiir ve mektup yazmayı öğretmek",
+    "Osmanlı padişahlarının hayatını sırayla anlatmak",
+    "Türk dünyasına ait masalları bir kitapta derlemek"
+   ],
+   "now": [
+    "Araplara Türkçeyi öğretmek",
+    "Türklere Arapça şiir ve mektup yazmayı öğretmek",
+    "Osmanlı padişahlarının hayatını sırayla anlatmak",
+    "Türk dünyasına ait masalları bir kitapta derlemek"
+   ]
+  },
+  {
+   "prompt": "Türk dünyasından bir hikâyede misafire sofrada en güzel yerin verildiği ve atın ailenin bir üyesi gibi görüldüğü anlatılıyor. Bu ayrıntılar okura en çok neyi gösterir?",
+   "was": [
+    "Türk dünyasında ortak olan misafirperverlik ve ata verilen değeri",
+    "Hikâyenin tamamen hayal ürünü olduğunu",
+    "Hikâyenin yalnızca bir şehirde geçtiğini",
+    "Hikâye kişilerinin birbirini tanımadığını"
+   ],
+   "now": [
+    "Misafire ve ata verilen ortak değeri",
+    "Hikâyenin tamamen hayal ürünü olduğunu",
+    "Hikâyenin yalnızca bir şehirde geçtiğini",
+    "Hikâye kişilerinin birbirini tanımadığını"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci, ünlü bir bilim insanının hayatını başka bir yazarın kaleminden okuyor. Okuduğu metnin türünü otobiyografiden ayıran özellik hangisidir?",
+   "was": [
+    "Bir kişinin hayatının başka biri tarafından anlatılması",
+    "Kişinin kendi hayatını kendisinin anlatması",
+    "Olayların tamamen hayal ürünü olması",
+    "Metnin ölçülü ve uyaklı dizelerle yazılması"
+   ],
+   "now": [
+    "Hayatı başka birinin anlatması",
+    "Kişinin kendi hayatını kendisinin anlatması",
+    "Olayların tamamen hayal ürünü olması",
+    "Metnin ölçülü ve uyaklı dizelerle yazılması"
+   ]
+  },
+  {
+   "prompt": "Bir küçürek hikâye: “Asansörde her sabah karşılaştığı komşusuna yıllarca yalnızca başıyla selam verdi. Taşınma kamyonu kapıya geldiğinde, onun adını hiç sormadığını fark etti.” Bu hikâyede eleştirilen durum hangisidir?",
+   "was": [
+    "İnsanların yanı başındakilerle bile gerçek bir iletişim kuramaması",
+    "Asansörlerin sık sık bozulması",
+    "Taşınma işlerinin çok uzun sürmesi",
+    "Komşuların birbirine fazla müdahale etmesi"
+   ],
+   "now": [
+    "İnsanların yakınındakini tanımaması",
+    "Asansörlerin sık sık bozulması",
+    "Taşınma işlerinin çok uzun sürmesi",
+    "Komşuların birbirine fazla müdahale etmesi"
+   ]
+  },
+  {
+   "prompt": "Bir tiyatro metninde “(Kapıya doğru yürür, sesini alçaltarak)” gibi ayraç içinde verilen açıklamalar bulunuyor. Bu açıklamalara ne ad verilir?",
+   "was": [
+    "Sahne yönergesi",
+    "Monolog",
+    "Perde",
+    "Dekor"
+   ],
+   "now": [
+    "Sahne yönergesi",
+    "Monolog",
+    "Perde",
+    "Dekor düzeni"
+   ]
+  }
+ ],
+ "11-felsefe": [
+  {
+   "prompt": "Bir uygulama, kullanıcılarının izni olmadan konum bilgilerini toplayıp reklam şirketlerine satıyor. Bu durumla ilgili en temel felsefi soru aşağıdakilerden hangisidir?",
+   "was": [
+    "Kişisel verilerin ve mahremiyetin korunması bir hak mıdır?",
+    "Telefonun ekranı ne kadar büyük olmalıdır?",
+    "Uygulamanın renkleri estetik midir?",
+    "Uygulama hangi programlama diliyle yazılmıştır?"
+   ],
+   "now": [
+    "Mahremiyetin korunması bir hak mıdır?",
+    "Telefonun ekranı ne kadar büyük olmalıdır?",
+    "Uygulamanın renkleri estetik midir?",
+    "Uygulama hangi programlama diliyle yazılmıştır?"
+   ]
+  },
+  {
+   "prompt": "Bazı düşünürler, gelecekte genetik ve teknolojik müdahalelerle insanın zihinsel ve bedensel sınırlarının aşılması gerektiğini savunur. Bu görüşe yöneltilebilecek felsefi bir itiraz aşağıdakilerden hangisidir?",
+   "was": [
+    "Bu imkânlar herkese ulaşmazsa insanlar arasında yeni eşitsizlikler doğabilir.",
+    "İnsan bedeni hiçbir teknolojik araçla değiştirilemez.",
+    "Teknoloji tarih boyunca hiç değişmemiş ve gelişmemiştir.",
+    "Genetik bilimi insan hakkında hiçbir bilgi veremez."
+   ],
+   "now": [
+    "İnsanlar arasında yeni eşitsizlikler doğabilir.",
+    "İnsan bedeni hiçbir teknolojik araçla değiştirilemez.",
+    "Teknoloji tarih boyunca hiç değişmemiş ve gelişmemiştir.",
+    "Genetik bilimi insan hakkında hiçbir bilgi veremez."
+   ]
+  },
+  {
+   "prompt": "Gazali, gençliğinde duyuların ve aklın verdiği bilgilerden şüphe ettiğini, sonunda kesin bilgiye ancak kalbe doğan bir ışık (sezgi) ile ulaştığını yazar. Gazali’nin bu düşüncesi aşağıdakilerden hangisini gösterir?",
+   "was": [
+    "Aklın sınırları olduğunu ve sezginin de bir bilgi yolu sayıldığını",
+    "Aklın her konuda tek ve yeterli bilgi kaynağı olduğunu",
+    "Duyuların verdiği bilgilerin hiçbir zaman yanılmadığını",
+    "Şüphe etmenin her zaman bilgisizliğe yol açtığını"
+   ],
+   "now": [
+    "Aklın sınırlı, sezginin de bilgi yolu olduğunu",
+    "Aklın her konuda tek ve yeterli bilgi kaynağı olduğunu",
+    "Duyuların verdiği bilgilerin hiçbir zaman yanılmadığını",
+    "Şüphe etmenin her zaman bilgisizliğe yol açtığını"
+   ]
+  },
+  {
+   "prompt": "Bir öğretmen şöyle diyor: “Felsefe düşüncelerini kavramlar ve akıl yürütmelerle açıklar; edebiyat ise aynı soruları karakterler, olaylar ve imgeler aracılığıyla yaşatır.” Öğretmen, edebiyat ile felsefe arasındaki hangi ilişkiye dikkat çekiyor?",
+   "was": [
+    "Benzer sorulara farklı anlatım yollarıyla yaklaştıklarına",
+    "Hiçbir ortak konularının bulunmadığına",
+    "Edebiyatın yalnızca eğlence amacı taşıdığına",
+    "Felsefenin hiç metin üretmediğine"
+   ],
+   "now": [
+    "Benzer sorulara farklı yollarla yaklaştıklarına",
+    "Hiçbir ortak konularının bulunmadığına",
+    "Edebiyatın yalnızca eğlence amacı taşıdığına",
+    "Felsefenin hiç metin üretmediğine"
+   ]
+  },
+  {
+   "prompt": "Platon düşüncelerini çoğunlukla Sokrates’in başkalarıyla konuştuğu karşılıklı konuşmalar biçiminde yazmıştır. Platon’un bu tercihi, edebiyat ve felsefe ilişkisi açısından neyi gösterir?",
+   "was": [
+    "Felsefi düşüncenin edebî bir anlatım biçimiyle de aktarılabildiğini",
+    "Felsefenin yalnızca şiir biçiminde yazılabileceğini",
+    "Platon’un felsefeye değil yalnızca edebiyata ilgi duyduğunu",
+    "Diyaloğun bilimsel bir deney yöntemi olduğunu"
+   ],
+   "now": [
+    "Felsefenin edebî bir biçimle de aktarılabildiğini",
+    "Felsefenin yalnızca şiir biçiminde yazılabileceğini",
+    "Platon’un felsefeye değil yalnızca edebiyata ilgi duyduğunu",
+    "Diyaloğun bilimsel bir deney yöntemi olduğunu"
+   ]
+  },
+  {
+   "prompt": "Psikiyatrist ve düşünür Viktor Frankl, toplama kampında yaşadıklarına dayanarak “Yaşamak için bir nedeni olan insan, her türlü nasıla katlanabilir.” düşüncesini savunur. Bu düşünceden hangi sonuç çıkarılabilir?",
+   "was": [
+    "Anlam duygusu, insanın zorluklara dayanma gücünü artırır.",
+    "Zor koşullar her zaman anlamı yok eder.",
+    "İnsan ancak rahat koşullarda anlam bulabilir.",
+    "Anlam arayışı insanı zayıflatır."
+   ],
+   "now": [
+    "Anlam, zorluğa dayanma gücünü artırır.",
+    "Zor koşullar her zaman anlamı yok eder.",
+    "İnsan ancak rahat koşullarda anlam bulabilir.",
+    "Anlam arayışı insanı zayıflatır."
+   ]
+  },
+  {
+   "prompt": "Doğal hukuk savunucularına göre insanın doğuştan sahip olduğu haklar vardır ve devletin koyduğu yasalar bu haklara uygun olmalıdır. Hukuki pozitivistlere göre ise hukuk, devletin usulüne uygun koyduğu yasalardan ibarettir. Bu iki görüşün ayrıldığı temel soru aşağıdakilerden hangisidir?",
+   "was": [
+    "Yasaların geçerliliği ahlaki ilkelere bağlı mıdır?",
+    "Mahkemeler hangi binada kurulmalıdır?",
+    "Bir yasa kaç maddeden oluşmalıdır?",
+    "Avukatlar hangi üniversitelerde okumalıdır?"
+   ],
+   "now": [
+    "Yasalar ahlaka bağlı mıdır?",
+    "Mahkemeler hangi binada kurulmalıdır?",
+    "Bir yasa kaç maddeden oluşmalıdır?",
+    "Avukatlar hangi üniversitelerde okumalıdır?"
+   ]
+  },
+  {
+   "prompt": "Sophokles’in tragedyasında Antigone, kralın yasağına rağmen kardeşini gömer ve “Tanrıların yazılı olmayan yasaları, bir kralın emrinden üstündür.” der. Antigone’nin bu tavrı hangi felsefi soruyu gündeme getirir?",
+   "was": [
+    "Adaletsiz bulduğumuz bir yasaya uymak zorunda mıyız?",
+    "Doğru bilgi yalnızca duyularla mı elde edilir?",
+    "Sanat eseri doğanın bir taklidi midir?",
+    "Evren sonlu mudur yoksa sonsuz mu?"
+   ],
+   "now": [
+    "Adaletsiz yasaya uymak zorunda mıyız?",
+    "Doğru bilgi yalnızca duyularla mı elde edilir?",
+    "Sanat eseri doğanın bir taklidi midir?",
+    "Evren sonlu mudur yoksa sonsuz mu?"
+   ]
+  },
+  {
+   "prompt": "Henry David Thoreau, haksız bulduğu bir savaşa vergileriyle destek olmamak için vergisini ödemeyi reddeder ve bunun cezasını açıkça kabul eder. Bu tutum hangi kavramla açıklanır ve en önemli özelliği nedir?",
+   "was": [
+    "Sivil itaatsizlik; şiddete başvurmadan ve cezayı göze alarak açıkça yapılması",
+    "Anarşi; bütün devlet kurumlarının şiddetle yıkılmasını istemesi",
+    "Faydacılık; en çok insana en fazla yararı hesaplaması",
+    "Şüphecilik; hiçbir bilginin mümkün olmadığını savunması"
+   ],
+   "now": [
+    "Sivil itaatsizlik; şiddetsiz ve açıkça yapılması",
+    "Anarşi; bütün devlet kurumlarının şiddetle yıkılmasını istemesi",
+    "Faydacılık; en çok insana en fazla yararı hesaplaması",
+    "Şüphecilik; hiçbir bilginin mümkün olmadığını savunması"
+   ]
+  }
+ ],
+ "11-fizik": [
+  {
+   "prompt": "Serbest bırakılan bir topun 0,1 s aralıklarla fotoğrafı çekiliyor. Ardışık görüntüler arasındaki uzaklıklar sırasıyla 5 cm, 15 cm, 25 cm ve 35 cm ölçülüyor. Bu veriler hangi iddiayı destekler?",
+   "was": [
+    "Top sabit ivmeyle hızlanan bir hareket yapmaktadır.",
+    "Top sabit hızla düşmektedir.",
+    "Topun ivmesi her aralıkta artmaktadır.",
+    "Topun hızı her aralıkta azalmaktadır."
+   ],
+   "now": [
+    "Top sabit ivmeyle hızlanmaktadır.",
+    "Top sabit hızla düşmektedir.",
+    "Topun ivmesi her aralıkta artmaktadır.",
+    "Topun hızı her aralıkta azalmaktadır."
+   ]
+  },
+  {
+   "prompt": "Ağır bir dolabı yerinden oynatmak, kaymaya başladıktan sonra itmeye devam etmekten daha zordur. Bunun nedeni hangisidir?",
+   "was": [
+    "En büyük statik sürtünme kuvveti, kinetik sürtünme kuvvetinden büyüktür.",
+    "Kinetik sürtünme kuvveti, statik sürtünme kuvvetinden büyüktür.",
+    "Dolap kaymaya başlayınca ağırlığı azalır.",
+    "Hareket eden cisimlere hiçbir sürtünme kuvveti etki etmez."
+   ],
+   "now": [
+    "Statik sürtünmenin en büyük değeri kinetikten büyüktür.",
+    "Kinetik sürtünme kuvveti, statik sürtünme kuvvetinden büyüktür.",
+    "Dolap kaymaya başlayınca ağırlığı azalır.",
+    "Hareket eden cisimlere hiçbir sürtünme kuvveti etki etmez."
+   ]
+  },
+  {
+   "prompt": "Bir paraşütçü paraşütünü açtıktan bir süre sonra sabit hızla inmeye başlıyor. Bu sabit hıza (limit hız) ulaşılmasının nedeni hangisidir?",
+   "was": [
+    "Hava direnci ağırlığa eşitlenir ve net kuvvet sıfır olur.",
+    "Paraşütçünün ağırlığı sıfıra iner.",
+    "Yer çekimi ivmesi yere yaklaştıkça sıfırlanır.",
+    "Hava direnci ağırlıktan büyük kalmaya devam eder."
+   ],
+   "now": [
+    "Hava direnci ağırlığa eşitlenir.",
+    "Paraşütçünün ağırlığı sıfıra iner.",
+    "Yer çekimi ivmesi yere yaklaştıkça sıfırlanır.",
+    "Hava direnci ağırlıktan büyük kalmaya devam eder."
+   ]
+  },
+  {
+   "prompt": "İki noktasal elektrik yükü arasındaki uzaklık 2 katına çıkarılıyor; yüklerin büyüklüğü değişmiyor. Yükler arasındaki elektriksel kuvvet nasıl değişir?",
+   "was": [
+    "Dörtte birine iner.",
+    "Yarıya iner.",
+    "2 katına çıkar.",
+    "Değişmez."
+   ],
+   "now": [
+    "Dörtte birine iner.",
+    "Yarısına kadar iner.",
+    "2 katına çıkar.",
+    "Değişmez."
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci oyuncak arabanın küçük elektrik motorunu söküyor; içinde mıknatıslar ve tel sarılı bir bobin görüyor. Motorda bobinin dönmesini sağlayan temel etki hangisidir?",
+   "was": [
+    "Manyetik alanda akım taşıyan tellere etki eden kuvvet",
+    "Bobinin akımla ısınarak genleşmesi",
+    "Mıknatısın bobini elektrostatik olarak itmesi",
+    "Akımın bobinin kütlesini azaltması"
+   ],
+   "now": [
+    "Akım taşıyan tele etki eden manyetik kuvvet",
+    "Bobinin akımla ısınarak genleşmesi",
+    "Mıknatısın bobini elektrostatik olarak itmesi",
+    "Akımın bobinin kütlesini azaltması"
+   ]
+  },
+  {
+   "prompt": "Bir jeneratörde bobin, düzgün bir manyetik alan içinde sabit hızla döndürülüyor. Bobinde oluşan akım için hangisi doğrudur?",
+   "was": [
+    "Yönü ve büyüklüğü periyodik olarak değişen alternatif akımdır.",
+    "Yönü hiç değişmeyen, büyüklüğü sabit doğru akımdır.",
+    "Bobin döndükçe büyüklüğü sürekli artan bir akımdır.",
+    "Akım yalnızca bobin durduğu anlarda oluşur."
+   ],
+   "now": [
+    "Yönü ve büyüklüğü düzenli değişen bir akımdır.",
+    "Yönü hiç değişmeyen, büyüklüğü sabit doğru akımdır.",
+    "Bobin döndükçe büyüklüğü sürekli artan bir akımdır.",
+    "Akım yalnızca bobin durduğu anlarda oluşur."
+   ]
+  },
+  {
+   "prompt": "Beyaz ışık cam bir prizmadan geçtiğinde renklerine ayrılıyor. Bu durumun nedeni hangisidir?",
+   "was": [
+    "Camın kırılma indisi her renk için farklıdır, renkler farklı açılarla kırılır.",
+    "Prizma, beyaz ışığa kendi içindeki renkleri ekler.",
+    "Bütün renkler aynı açıyla kırılır ama farklı açılarla yansır.",
+    "Prizma yalnızca kırmızı ışığı geçirip diğer renkleri boyar."
+   ],
+   "now": [
+    "Camın kırılma indisi her renk için farklıdır.",
+    "Prizma, beyaz ışığa kendi içindeki renkleri ekler.",
+    "Bütün renkler aynı açıyla kırılır ama farklı açılarla yansır.",
+    "Prizma yalnızca kırmızı ışığı geçirip diğer renkleri boyar."
+   ]
+  }
+ ],
+ "11-kimya": [
+  {
+   "prompt": "Kapalı bir kapta gerçekleşen bir tepkimede tepkenlerin derişimi zamanla ölçülüyor. Tepkime ilerledikçe tepkime hızının nasıl değişmesi beklenir?",
+   "was": [
+    "Tepken derişimi azaldığı için hız azalır.",
+    "Ürünler arttığı için hız artar.",
+    "Tepkime boyunca hız hiç değişmez.",
+    "Hız önce sıfır olur, sonra artar."
+   ],
+   "now": [
+    "Tepken azaldığı için hız azalır.",
+    "Ürünler arttığı için hız artar.",
+    "Tepkime boyunca hız hiç değişmez.",
+    "Hız önce sıfır olur, sonra artar."
+   ]
+  },
+  {
+   "prompt": "Ağzı kapalı, sabit sıcaklıktaki bir şişede su ve su buharı uzun süredir bulunuyor; sıvı miktarı artık değişmiyor. Bu durum için hangisi doğrudur?",
+   "was": [
+    "Buharlaşma ve yoğuşma eşit hızla sürer; miktarlar değişmez.",
+    "Buharlaşma ve yoğuşma tamamen durmuştur.",
+    "Yalnızca buharlaşma sürmekte, yoğuşma durmuştur.",
+    "Sıvı miktarı yavaş ama sürekli olarak azalmaktadır."
+   ],
+   "now": [
+    "Buharlaşma ve yoğuşma eşit hızla sürmektedir.",
+    "Buharlaşma ve yoğuşma tamamen durmuştur.",
+    "Yalnızca buharlaşma sürmekte, yoğuşma durmuştur.",
+    "Sıvı miktarı yavaş ama sürekli olarak azalmaktadır."
+   ]
+  },
+  {
+   "prompt": "Mermer bir mutfak tezgâhındaki leke temizlenecek. Mermerin ana bileşeni olan CaCO₃ asitlerle tepkimeye girerek aşınır. Hangi ürün en uygundur?",
+   "was": [
+    "Nötr ya da hafif bazik bir temizleyici",
+    "Sirke (asetik asit içerir)",
+    "Tuz ruhu (HCl içerir)",
+    "Limon suyu (sitrik asit içerir)"
+   ],
+   "now": [
+    "Nötr bir temizleyici",
+    "Sirke (asetik asit içerir)",
+    "Tuz ruhu (HCl içerir)",
+    "Limon suyu (sitrik asit içerir)"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci grubu meyve-sebze atıklarını oksijensiz ortamda bakterilerle bekleterek (fermantasyon) hidrojen gazı elde etmeyi planlıyor. Aşağıdakilerden hangisi deneyle test edilebilir bir hipotezdir?",
+   "was": [
+    "Ortam sıcaklığı 35 °C’ye çıkarılırsa bir günde oluşan hidrojen miktarı artar.",
+    "Hidrojen gelecekte bütün yakıtların yerini alacak en iyi yakıttır.",
+    "Meyve ve sebze atıkları bekletildiğinde kötü koku yayar.",
+    "Fermantasyon doğal bir süreç olduğu için her zaman verimlidir."
+   ],
+   "now": [
+    "Sıcaklık 35 °C olursa oluşan hidrojen miktarı artar.",
+    "Hidrojen gelecekte bütün yakıtların yerini alacak en iyi yakıttır.",
+    "Meyve ve sebze atıkları bekletildiğinde kötü koku yayar.",
+    "Fermantasyon doğal bir süreç olduğu için her zaman verimlidir."
+   ]
+  },
+  {
+   "prompt": "Evsel atıklardan fermantasyonla elde edilen hidrojen sürdürülebilir bir enerji seçeneği olarak görülür. Bunun en önemli nedeni hangisidir?",
+   "was": [
+    "Fosil yakıt yerine yenilenebilir bir kaynaktan, atıktan üretilmesi",
+    "Hidrojen gazının yeşil renkli olması",
+    "Hidrojen yandığında karbondioksit oluşturması",
+    "Hidrojenin yalnızca bitkilerin içinde bulunması"
+   ],
+   "now": [
+    "Yenilenebilir bir kaynaktan üretilmesi",
+    "Hidrojen gazının yeşil renkli olması",
+    "Hidrojen yandığında karbondioksit oluşturması",
+    "Hidrojenin yalnızca bitkilerin içinde bulunması"
+   ]
+  },
+  {
+   "prompt": "Bir çorap reklamında “Nano gümüş parçacıkları sayesinde %100 kokusuz ve tamamen zararsız!” yazıyor. Eleştirel düşünen bir tüketicinin soracağı en uygun soru hangisidir?",
+   "was": [
+    "Bu iddiayı destekleyen bağımsız testler var mı, nano gümüş yıkamada suya karışıyor mu?",
+    "Reklamda tanınmış bir kişi oynuyor mu?",
+    "Ürünün adında “nano” kelimesi geçtiğine göre daha iyi değil mi?",
+    "Çorabın kaç farklı renk seçeneği var?"
+   ],
+   "now": [
+    "Bu iddiayı destekleyen bağımsız testler var mı?",
+    "Reklamda tanınmış bir kişi oynuyor mu?",
+    "Ürünün adında “nano” kelimesi geçtiğine göre daha iyi değil mi?",
+    "Çorabın kaç farklı renk seçeneği var?"
+   ]
+  }
+ ],
+ "11-matematik": [
+  {
+   "prompt": "Bir haberde “Dondurma satışlarının arttığı aylarda denizde boğulma olayları da artıyor; boğulmaları önlemek için dondurma satışı yasaklanmalı.” deniyor. Bu yoruma yöneltilebilecek en uygun eleştiri hangisidir?",
+   "was": [
+    "İki değişken de sıcak havayla artıyor olabilir; ilişki nedensellik göstermez.",
+    "Dondurma ile boğulma arasında hiçbir ilişki bulunamaz.",
+    "Veriler aylık toplandığı için hiçbir yorum yapılamaz.",
+    "Haberde sayılar verildiği için sonuç kesinlikle doğrudur."
+   ],
+   "now": [
+    "İkisini de sıcak hava artırıyor olabilir.",
+    "Dondurma ile boğulma arasında hiçbir ilişki bulunamaz.",
+    "Veriler aylık toplandığı için hiçbir yorum yapılamaz.",
+    "Haberde sayılar verildiği için sonuç kesinlikle doğrudur."
+   ]
+  }
+ ],
+ "11-tarih": [
+  {
+   "prompt": "Lale Devri’nde (1718-1730) Paris’e geçici elçi gönderildi ve Avrupa’dan etkilenen köşk, saray ve bahçeler yapıldı. Bu gelişmeler hangi değişimi gösterir?",
+   "was": [
+    "Avrupa ile ilişkilerin kültür ve yaşam tarzına da yansımaya başladığını",
+    "Osmanlı’nın Avrupa ile bütün ilişkilerini kestiğini",
+    "Osmanlı’da ilk anayasanın ilan edildiğini",
+    "Yeniçeri Ocağı’nın kaldırılarak yeni bir ordu kurulduğunu"
+   ],
+   "now": [
+    "Avrupa etkisinin yaşam tarzına yansıdığını",
+    "Osmanlı’nın Avrupa ile bütün ilişkilerini kestiğini",
+    "Osmanlı’da ilk anayasanın ilan edildiğini",
+    "Yeniçeri Ocağı’nın kaldırılarak yeni bir ordu kurulduğunu"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci 1755 Lizbon ve 1766 İstanbul depremlerini karşılaştıran bir tablo hazırlıyor. Tablonun “iki depremin ortak sonucu” sütununa hangisini yazması doğrudur?",
+   "was": [
+    "Şehirlerde büyük yıkım oldu ve yeniden yapılanma çalışmaları başladı.",
+    "İki deprem de yalnızca kırsal alanları etkiledi.",
+    "İki depremden sonra şehirler tamamen terk edildi.",
+    "İki deprem de hiçbir can kaybına ve hasara yol açmadı."
+   ],
+   "now": [
+    "Büyük yıkımın ardından şehirler yeniden kuruldu.",
+    "İki deprem de yalnızca kırsal alanları etkiledi.",
+    "İki depremden sonra şehirler tamamen terk edildi.",
+    "İki deprem de hiçbir can kaybına ve hasara yol açmadı."
+   ]
+  },
+  {
+   "prompt": "1755 Lizbon depremi Avrupa’da Voltaire gibi düşünürlerin de yazılarına konu oldu. Bu deprem Avrupa’da en çok hangi tartışmayı alevlendirmiştir?",
+   "was": [
+    "Doğal afetlerin nedenleri üzerine bilim ve felsefe tartışmalarını",
+    "Buhar makinesinin fabrikalarda kullanılması tartışmasını",
+    "Amerika kıtasının keşfedilmesi tartışmasını",
+    "Matbaanın Avrupa’da yasaklanması tartışmasını"
+   ],
+   "now": [
+    "Afetlerin nedenleri üzerine felsefe tartışmasını",
+    "Buhar makinesinin fabrikalarda kullanılması tartışmasını",
+    "Amerika kıtasının keşfedilmesi tartışmasını",
+    "Matbaanın Avrupa’da yasaklanması tartışmasını"
+   ]
+  },
+  {
+   "prompt": "Sanayi Devrimi 18. yüzyılın ikinci yarısında İngiltere’de başladı. Bunun nedenlerinden biri hangisidir?",
+   "was": [
+    "Zengin kömür ve demir yatakları ile sömürgelerden gelen sermaye",
+    "Tarımın tamamen bırakılmış ve köylerin boşalmış olması",
+    "Nüfusun çok az ve kırsal alanlara dağınık olması",
+    "Deniz ticaretine ve sömürgelere tamamen kapalı olması"
+   ],
+   "now": [
+    "Zengin kömür yatakları ve sermaye birikimi",
+    "Tarımın tamamen bırakılmış ve köylerin boşalmış olması",
+    "Nüfusun çok az ve kırsal alanlara dağınık olması",
+    "Deniz ticaretine ve sömürgelere tamamen kapalı olması"
+   ]
+  },
+  {
+   "prompt": "Fransız İhtilali’nin (1789) yaydığı milliyetçilik fikri, farklı milletlerden oluşan Osmanlı Devleti’ni nasıl etkilemiştir?",
+   "was": [
+    "Farklı milletlerin bağımsızlık isyanlarını hızlandırdı.",
+    "Osmanlı’nın nüfusunu tek bir millete dönüştürdü.",
+    "Osmanlı’nın Avrupa’daki topraklarını genişletti.",
+    "Osmanlı’yı hiçbir şekilde etkilemedi."
+   ],
+   "now": [
+    "Bağımsızlık isyanlarını hızlandırdı.",
+    "Osmanlı’nın nüfusunu tek bir millete dönüştürdü.",
+    "Osmanlı’nın Avrupa’daki topraklarını genişletti.",
+    "Osmanlı’yı hiçbir şekilde etkilemedi."
+   ]
+  },
+  {
+   "prompt": "19. yüzyılda Osmanlı Devleti telgraf hatları kurdu ve demiryolları yaptırdı. Bu teknolojik yatırımların temel amacı hangisidir?",
+   "was": [
+    "Haberleşmeyi ve ulaşımı hızlandırıp merkezî yönetimi güçlendirmek",
+    "Taşradaki halkın başkentle bağını tamamen koparmak",
+    "Avrupa ile ticareti tamamen sona erdirmek",
+    "Askerlerin cephelere ulaşmasını yavaşlatmak"
+   ],
+   "now": [
+    "Haberleşmeyi hızlandırıp yönetimi güçlendirmek",
+    "Taşradaki halkın başkentle bağını tamamen koparmak",
+    "Avrupa ile ticareti tamamen sona erdirmek",
+    "Askerlerin cephelere ulaşmasını yavaşlatmak"
+   ]
+  },
+  {
+   "prompt": "1838 Balta Limanı Ticaret Antlaşması ile yabancı tüccarlara düşük gümrük vergisi uygulandı ve yerli üretici zor duruma düştü. Bu soruna yönelik en uygun öneri hangisi olurdu?",
+   "was": [
+    "Yerli üretimi korumak için gümrük vergilerini artırmak ve fabrikaları desteklemek",
+    "Yabancı malların gümrük vergisini tamamen kaldırarak ithalatı artırmak",
+    "Yerli üreticilerden yabancı tüccarlardan daha yüksek vergi almak",
+    "Bütün fabrikaları kapatıp Avrupa’ya yalnızca hammadde satmak"
+   ],
+   "now": [
+    "Gümrük vergilerini artırıp yerli üretimi desteklemek",
+    "Yabancı malların gümrük vergisini tamamen kaldırarak ithalatı artırmak",
+    "Yerli üreticilerden yabancı tüccarlardan daha yüksek vergi almak",
+    "Bütün fabrikaları kapatıp Avrupa’ya yalnızca hammadde satmak"
+   ]
+  },
+  {
+   "prompt": "Balkan Savaşları (1912-1913) ile ilgili bir sunum hazırlayan öğrenci, savaşların sonuçlarına hangisini yazmalıdır?",
+   "was": [
+    "Osmanlı, Balkanlardaki topraklarının çoğunu kaybetti; Edirne geri alındı.",
+    "Osmanlı, Balkanlardaki topraklarını Tuna’ya kadar genişletti.",
+    "Osmanlı, Kırım’ı yeniden topraklarına kattı.",
+    "Balkan devletleri Osmanlı’ya yeniden bağlandı."
+   ],
+   "now": [
+    "Osmanlı, Balkanlardaki topraklarının çoğunu kaybetti.",
+    "Osmanlı, Balkanlardaki topraklarını Tuna’ya kadar genişletti.",
+    "Osmanlı, Kırım’ı yeniden topraklarına kattı.",
+    "Balkan devletleri Osmanlı’ya yeniden bağlandı."
+   ]
+  },
+  {
+   "prompt": "I. Dünya Savaşı’nda Çanakkale Cephesi’nde kazanılan zafer, savaşın gidişatını da etkiledi. Bu zaferin sonuçlarından biri hangisidir?",
+   "was": [
+    "İtilaf Devletlerinin Boğazlardan Rusya’ya yardım ulaştırması engellendi.",
+    "Osmanlı Devleti savaşı kazanan taraf olarak bitirdi.",
+    "Rusya savaşın sonuna kadar daha da güçlenerek savaştı.",
+    "Osmanlı, savaşın sonunda Mondros Ateşkesi’ni imzalamadı."
+   ],
+   "now": [
+    "Rusya’ya Boğazlardan yardım ulaştırılamadı.",
+    "Osmanlı Devleti savaşı kazanan taraf olarak bitirdi.",
+    "Rusya savaşın sonuna kadar daha da güçlenerek savaştı.",
+    "Osmanlı, savaşın sonunda Mondros Ateşkesi’ni imzalamadı."
+   ]
+  },
+  {
+   "prompt": "Balkan Savaşları sırasında yüz binlerce kişi Balkanlardan Anadolu’ya göç etti. Bu göçün Osmanlı Devleti’nde ortaya çıkardığı sorunlardan biri hangisidir?",
+   "was": [
+    "Göçmenlerin barınma, beslenme ve sağlık ihtiyaçlarının karşılanması",
+    "Anadolu’daki şehirlerin nüfusunun birden yarıya inmesi",
+    "Göçmenlerin tamamının kısa sürede Avrupa’ya geri dönmesi",
+    "Şehirlerde boş kalan konut ve dükkân sayısının artması"
+   ],
+   "now": [
+    "Göçmenlerin barınma ve beslenme ihtiyacı",
+    "Anadolu’daki şehirlerin nüfusunun birden yarıya inmesi",
+    "Göçmenlerin tamamının kısa sürede Avrupa’ya geri dönmesi",
+    "Şehirlerde boş kalan konut ve dükkân sayısının artması"
+   ]
+  },
+  {
+   "prompt": "I. Dünya Savaşı yıllarında cephelerde ve şehirlerde tifüs ve kolera gibi salgınlar yayıldı. Bu salgınların yayılmasını kolaylaştıran etken hangisidir?",
+   "was": [
+    "Kalabalık ortamlar, temiz su eksikliği ve beslenme yetersizliği",
+    "Şehirlerdeki nüfusun çok azalmış ve dağılmış olması",
+    "Hastane ve doktor sayısının ihtiyaçtan fazla olması",
+    "Askerlerin cephelerde hiç bir araya gelmemesi"
+   ],
+   "now": [
+    "Kalabalık ortamlar ve temiz su eksikliği",
+    "Şehirlerdeki nüfusun çok azalmış ve dağılmış olması",
+    "Hastane ve doktor sayısının ihtiyaçtan fazla olması",
+    "Askerlerin cephelerde hiç bir araya gelmemesi"
+   ]
+  },
+  {
+   "prompt": "Bir öğrenci “Osmanlı’nın insanlığa katkıları” konulu bir afiş hazırlıyor. Afişe hangi örneği eklemesi en uygundur?",
+   "was": [
+    "Vakıflarla kurulup herkese açık hizmet veren imaret, darüşşifa ve çeşmeler",
+    "Yalnızca saray halkının kullanabildiği özel bahçeler",
+    "Sadece askerî amaçla yapılan gözetleme kuleleri",
+    "Yabancıların girmesinin yasak olduğu çarşılar"
+   ],
+   "now": [
+    "Herkese açık imaret, darüşşifa ve çeşmeler",
+    "Yalnızca saray halkının kullanabildiği özel bahçeler",
+    "Sadece askerî amaçla yapılan gözetleme kuleleri",
+    "Yabancıların girmesinin yasak olduğu çarşılar"
+   ]
+  }
+ ]
+}

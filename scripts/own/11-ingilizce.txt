@@ -34,7 +34,7 @@ F In a job interview, it is a good idea to arrive an hour late.
 = stay | to stay | staying | stayed
 > “Would rather” kalıbından sonra fiil yalın hâlde gelir.
 ? “She is keen on calligraphy.” What does “keen on” mean?
-= Very interested in | Afraid of | Bored with | Bad at
+= Interested in | Afraid of | Bored with | Bad at
 > “Keen on” bir şeye çok meraklı, düşkün olmaktır.
 ? “When he was five, Mozart ____ play the piano very well.” Which one is correct?
 = could | can | is able to | must
@@ -62,10 +62,10 @@ T “I’d rather have tea” expresses a preference.
 = While | Before | Until | Although
 > “While” aynı anda süren iki eylemi bağlar.
 ? “People used to wash their clothes in the river.” What does this sentence tell us?
-= They did it in the past but not now. | They are doing it now. | They will do it soon. | They have never done it.
+= They did it only in the past. | They are doing it at the moment. | They will do it soon. | They have never done it.
 > “Used to” geçmişteki, artık sürmeyen alışkanlıkları anlatır.
 ? Which one was a hard time for people in the past?
-= Living without electricity | Winning a prize | Going on holiday | Celebrating a birthday
+= Living without electricity | Winning a prize | Going on holiday | Celebrating a birthday party
 > Elektriksiz yaşam birçok günlük işi zorlaştırıyordu.
 ? Choose the correct negative sentence.
 = She didn’t use to have a phone. | She didn’t used to have a phone. | She doesn’t used to have a phone. | She not used to have a phone.
@@ -74,7 +74,7 @@ T “I’d rather have tea” expresses a preference.
 = were watching | watched | watch | are watching
 > Işıklar sönerken devam eden eylem past continuous ile anlatılır.
 ? “The family lost everything in the flood.” What is a “flood”?
-= A large amount of water covering dry land | A strong shaking of the ground | A long time without rain | A very big fire
+= Water covering dry land | A strong shaking of the ground | A long time without rain | A very big fire
 > “Flood” sel demektir. “Drought” ise kuraklıktır.
 T In “When the phone rang, I was sleeping”, the sleeping started before the phone rang.
 > Uyuma eylemi sürerken telefon çalmıştır.
@@ -118,7 +118,7 @@ F “By the time I got home, my mother has cooked dinner” is a correct sentenc
 = hadn’t moved | don’t move | haven’t moved | won’t move
 > Geçmişteki bir olaydan pişmanlık “wish + had (not) V3” ile anlatılır.
 ? “I wish I had seen that concert.” What does the speaker mean?
-= The speaker didn’t see the concert and is sorry. | The speaker saw the concert and liked it. | The speaker will see the concert soon. | The speaker is at the concert now.
+= The speaker didn’t see the concert. | The speaker saw the concert and liked it. | The speaker will see the concert soon. | The speaker is at the concert now.
 > “I wish I had …” geçmişte yapılmayan bir şey için duyulan pişmanlığı anlatır.
 ? “If she had taken an umbrella, she ____ wet.” Which one is correct?
 = wouldn’t have got | won’t get | didn’t get | doesn’t get
@@ -149,7 +149,7 @@ F “I wish you had come” means that you came.
 = might have | must have | shouldn’t have | can’t have
 > “I’m not sure” dendiği için zayıf olasılık bildiren “might have” uygundur.
 ? “I could have studied more for the exam.” What does the speaker mean?
-= I had the chance, but I didn’t do it. | I studied as much as possible. | I am going to study tomorrow. | I wasn’t allowed to study.
+= I had the chance, but I didn’t. | I studied as much as possible. | I am going to study tomorrow. | I wasn’t allowed to study.
 > “Could have + V3” geçmişte mümkün olan ama gerçekleşmeyen bir işi anlatır.
 ? “Ali ____ stolen the bike. He was abroad with us that day.” Which one is correct?
 = can’t have | must have | should have | might have
@@ -183,7 +183,7 @@ T “They could’ve been nicer” is the short form of “They could have been 
 = seeing | see | to see | seen
 > “Worth” sözcüğünden sonra fiil -ing alır: görmeye değer.
 ? What does “a must-see attraction” mean?
-= A place that you should definitely visit | A place that is closed to visitors | A place that nobody knows | A place that you must not enter
+= A place that you should visit | A place that is closed to visitors | A place that nobody knows | A place that you must not enter
 > “Must-see” mutlaka görülmesi gereken demektir.
 ? You are a tourist and want more detailed information. Which question is best?
 = Could you tell me more about its history? | Could you lend me your new shoes, please? | How old is your sister? | Why are you late today?
@@ -208,10 +208,10 @@ F A “monument” is a kind of traditional food.
 = A parachute | A racket | A helmet light | A pair of skates
 > “Parachute” paraşüttür.
 ? The Paralympic Games are for ____.
-= athletes with disabilities | children under ten | retired coaches | only football players
+= athletes with disabilities | children under ten | retired coaches | only professional football players
 > Paralimpik Oyunları’nda engelli sporcular yarışır.
 ? You are interviewing a champion. Which question is the most suitable?
-= How did you start this sport? | How much is this ticket? | Can you open the window? | Where is the bus stop?
+= How did you start this sport? | How much is this ticket? | Can you open the window, please? | Where is the bus stop?
 > Röportajda kişinin deneyimiyle ilgili açık uçlu sorular sorulur.
 ? “The coach has announced that the match ____ on Sunday.” Which one is best?
 = will be | being | be | to be
@@ -261,10 +261,10 @@ F A “reliable” friend is someone you can never trust.
 = both | either | neither | nor
 > “Both … and …” hem … hem de … demektir.
 ? What is “discrimination”?
-= Treating people unfairly for being different | Sharing your food with your neighbours | Listening to older people carefully | Helping someone cross the street
+= Treating some people unfairly | Sharing your food with your neighbours | Listening to older people carefully | Helping someone cross the street
 > “Discrimination” ayrımcılık demektir.
 ? Which sentence expresses an opinion?
-= I believe honesty is the most important value. | The meeting starts at ten o’clock. | There are thirty students in the class. | The shop is next to the bank.
+= I believe honesty is very important. | The meeting starts at ten o’clock. | There are thirty students in the class. | The shop is next to the bank.
 > “I believe / I think / In my opinion” görüş bildirir. Öbürleri bilgi verir.
 ? “You can have ____ tea or coffee, not the two together.” Which word is correct?
 = either | both | neither | not only

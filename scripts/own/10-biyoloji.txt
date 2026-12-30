@@ -42,7 +42,7 @@ T Yapraklar, klorofil yeşil ışığın önemli bir kısmını yansıttığı i
 = İnorganik maddeden organik madde üretilmesi | Enerji kaynağı olarak ışığın kullanılması | Klorofil pigmentinin mutlaka görev alması | Suyun parçalanıp oksijenin açığa çıkması
 > Her ikisinde de CO₂ kullanılarak organik besin üretilir. Farkları enerji kaynağıdır.
 ? Topraktaki nitrifikasyon bakterileri azot döngüsüne nasıl katkı sağlar?
-= Amonyağı nitrit ve nitrata dönüştürerek | Nitratı havadaki azota çevirerek | Proteinleri amonyağa parçalayarak | Havadaki azotu proteine çevirerek
+= Amonyağı nitrata dönüştürerek | Nitratı havadaki azota çevirerek | Proteinleri amonyağa parçalayarak | Havadaki azotu proteine çevirerek
 > Bitkiler azotu çoğunlukla nitrat hâlinde alır. Bu dönüşüm toprağın verimini artırır.
 F Kemosentez yapan bakterilerin besin üretebilmesi için klorofile ihtiyacı vardır.
 > Kemosentezde ışık ve klorofil kullanılmaz. Enerji, inorganik maddelerin oksitlenmesinden sağlanır.
@@ -54,7 +54,7 @@ F Kemosentez yapan bakterilerin besin üretebilmesi için klorofile ihtiyacı va
 = Besinleri öğütür. | Besinleri kana emer. | Safra üretir. | Suyu geri emer.
 > Kuşların dişi yoktur. Kaslı taşlık, yutulan küçük taşların da yardımıyla besini öğütür.
 ? İnekler selülozu nasıl sindirebilir?
-= Midelerindeki mikroorganizmaların enzimleriyle | Tükürüklerindeki pepsinle | Karaciğerlerinde üretilen selülazla | İnce bağırsaktaki safra tuzlarıyla
+= Midelerindeki mikroorganizmalarla | Tükürüklerindeki pepsinle | Karaciğerlerinde üretilen selülazla | İnce bağırsaktaki safra tuzlarıyla
 > Geviş getirenlerin selülaz enzimi yoktur. Selülozu midelerinde yaşayan mikroorganizmalar parçalar.
 T Çürükçül mantarlar, enzimlerini dış ortama salgılayıp besinlerini hücre dışında sindirir.
 > Oluşan küçük moleküller daha sonra hücre içine alınır.
@@ -72,7 +72,7 @@ F Safra, yağları kimyasal olarak sindiren bir enzimdir.
 > Safrada sindirim enzimi yoktur. Safra yağları küçük damlacıklara ayırır, böylece lipazın işi kolaylaşır.
 # BİY.10.1.7
 ? Ökaryot hücrelerde sitrik asit döngüsü nerede gerçekleşir?
-= Mitokondri matriksinde | Sitoplazmada | Kloroplastta | Ribozomda
+= Mitokondri matriksinde | Sitoplazmada | Kloroplastta | Golgi cisimciğinin içinde
 > Glikoliz sitoplazmada, sitrik asit döngüsü mitokondri matriksinde, elektron taşıma sistemi iç zarda gerçekleşir.
 ? Oksijenli solunumda ATP’nin büyük kısmı hangi evrede üretilir?
 = Elektron taşıma sisteminde | Glikolizde | Sitrik asit döngüsünde | Pirüvik asitten asetil-CoA oluşurken
@@ -96,10 +96,10 @@ F Vitaminler, hücresel solunumda parçalanarak enerji veren besinlerdir.
 > Vitaminler enerji vermez, düzenleyicidir. Birçoğu enzimlerin çalışmasına yardım eder.
 # BİY.10.1.9
 ? Etil alkol fermantasyonunun son ürünleri hangileridir?
-= Etil alkol ve karbondioksit | Laktik asit ve oksijen | Etil alkol ve oksijen | Glikoz ve su
+= Alkol ve karbondioksit | Laktik asit ve karbondioksit | Etil alkol ve oksijen | Glikoz ve su
 > Mayalar glikozu etil alkol ve CO₂’ye dönüştürür. Hamuru kabartan CO₂’dir.
 ? Sütün yoğurda dönüşmesini hangi canlılar sağlar?
-= Laktik asit bakterileri | Bira mayaları | Nitrit bakterileri | Küf mantarları
+= Laktik asit bakterileri | Bira mayaları ve virüsler | Nitrit bakterileri | Küf mantarları
 > Bu bakteriler süt şekerinden laktik asit üretir. Asitlik artınca süt proteinleri pıhtılaşır.
 ? Eşit miktarda maya, farklı miktarlarda şekerle ılık suya konuyor ve balonların şişmesi ölçülüyor. Bu deneyin bağımsız değişkeni hangisidir?
 = Şeker miktarı | Balonun hacmi | Suyun sıcaklığı | Maya miktarı
@@ -108,13 +108,13 @@ T Fermantasyonda bir glikozdan net 2 ATP kazanılır.
 > ATP yalnızca glikolizde üretilir. Bu yüzden kazanç oksijenli solunumdan çok daha azdır.
 # BİY.10.1.10
 ? Bazal metabolizma hızı neyi ifade eder?
-= Dinlenirken yaşamsal olaylara harcanan enerjiyi | Spor yaparken harcanan en yüksek enerjiyi | Bir öğünde alınan toplam enerjiyi | Yalnızca sindirim için harcanan enerjiyi
+= Dinlenirken harcanan enerjiyi | Spor yaparken harcanan en yüksek enerjiyi | Bir öğünde alınan toplam enerjiyi | Yalnızca sindirim için harcanan enerjiyi
 > Solunum, dolaşım ve vücut sıcaklığının korunması gibi olaylar dinlenirken de enerji harcar.
 ? Aşağıdakilerden hangisi yapım (anabolizma) olayıdır?
 = Amino asitlerden protein sentezlenmesi | Glikojenin glikoza parçalanması | Glikozun solunumda yıkılması | Yağın yağ asidi ve gliserole ayrılması
 > Küçük moleküllerden büyük molekül üretilmesi anabolizmadır ve enerji harcar.
 ? Soğukta istemsizce titrememizin vücuda yararı nedir?
-= Kas çalışmasıyla ısı üretilmesi | Enerji harcamasının durması | Terlemenin artması | Kan şekerinin depolanması
+= Kasların ısı üretmesi | Enerji harcamasının durması | Terlemenin artması | Kan şekerinin depolanması
 > Kasılan kaslar ATP harcar, bu sırada açığa çıkan ısı vücut sıcaklığını korumaya yardım eder.
 F Harcadığından daha fazla enerji alan bir kişinin vücut yağı zamanla azalır.
 > Fazla enerji vücutta yağ olarak depolanır. Yağın azalması için harcanan enerji alınandan fazla olmalıdır.
@@ -171,7 +171,7 @@ F Fosfor döngüsünün en büyük deposu atmosferdir.
 = Kesim hızı yenilenme hızını aşmamalı | Yalnızca genç ağaçlar kesilmeli | Ormanın tamamı bir yılda kesilmeli | Yerine tek tür ağaç dikilmeli
 > Kaynak, kendini yenileyebileceği hızda kullanılırsa gelecek kuşaklara kalır.
 ? Tür çeşitliliği yüksek bir ekosistemin üstünlüğü nedir?
-= Değişimlere karşı daha dayanıklı olması | Hiç enerji kaybetmemesi | Ayrıştırıcıya ihtiyaç duymaması | Hiçbir türün azalmaması
+= Değişimlere daha dayanıklı olması | Hiç enerji kaybetmemesi | Ayrıştırıcıya hiç ihtiyaç duymaması | Hiçbir türün azalmaması
 > Bir tür azaldığında görevini başka türler üstlenebilir. Böylece denge daha kolay korunur.
 ? Aşırı avlanma bir balık türünü en çok nasıl etkiler?
 = Üreyecek birey kalmadığı için popülasyon çöker. | Balıkların besini azaldığı için boyları uzar. | Balıkların üreme hızı sınırsız artar. | Balıklar üretici canlıya dönüşür.
@@ -222,7 +222,7 @@ F Bir tür hayvanat bahçesinde korunuyorsa doğadaki yaşam alanını korumaya 
 = Kâğıt-karton | Cam | Organik atık | Pil
 > Renkler: kâğıt mavi, plastik sarı, cam yeşil. Atıkların kaynağında ayrılması geri dönüşümü kolaylaştırır.
 ? Bitkisel atık yağların lavaboya dökülmemesinin en önemli nedeni nedir?
-= Suyu kirletip arıtmayı zorlaştırması | Suyun sıcaklığını düşürmesi | Lavabonun rengini açması | Suyu asitli hâle getirmesi
+= Suyu ve toprağı kirletmesi | Suyun sıcaklığını düşürmesi | Lavabonun rengini açması | Suyu asitli hâle getirmesi
 > Yağ su yüzeyini kaplayıp oksijen geçişini de engeller. Toplanan atık yağdan biyodizel üretilebilir.
 F Geri dönüşüm, atık oluşumunu baştan önlemekten daha önceliklidir.
 > Önce atığı önlemek ve azaltmak gerekir. Geri dönüşüm de enerji ve su harcar.

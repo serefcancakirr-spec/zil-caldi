@@ -313,7 +313,7 @@
    "outcome": "FİZ.10.4.6",
    "prompt": "Bir binanın doğal titreşim frekansı, depremde yer sarsıntısının frekansına çok yakınsa ne olması beklenir?",
    "options": [
-    "Rezonans oluşur; binanın salınımı büyür ve hasar riski artar.",
+    "Rezonansla salınım büyür, hasar riski artar.",
     "Binanın salınımı tamamen durur, hiç hasar oluşmaz.",
     "Deprem dalgaları binaya hiç ulaşamaz.",
     "Binanın kütlesi azalır ve daha hafif hâle gelir."
@@ -986,7 +986,7 @@
    "prompt": "Çoklu bir prize aynı anda ısıtıcı, ütü ve fırın takılması neden tehlikelidir?",
    "options": [
     "Kablodan geçen toplam akım çok artar.",
-    "Prizin gerilimi sıfıra düşer.",
+    "Prizdeki gerilim aniden sıfıra düşer.",
     "Cihazlar birbirini mıknatıslar.",
     "Kablodaki direnç yok olur."
    ],
@@ -1009,7 +1009,7 @@
    "outcome": "FİZ.10.3.7",
    "prompt": "Topraklı bir fişi topraksız prizden ayıran özellik nedir?",
    "options": [
-    "Üçüncü bir iletken bağlantısının olması",
+    "Üçüncü bir bağlantısının olması",
     "Daha renkli bir gövdesinin olması",
     "Yalnızca pille çalışması",
     "Gerilimi yarıya indirmesi"
@@ -1033,7 +1033,7 @@
    "outcome": "FİZ.10.3.7",
    "prompt": "Akaryakıt tankerlerinin arkasından yere değen zincir sarkıtılmasının amacı nedir?",
    "options": [
-    "Biriken elektrik yükünü toprağa aktarmak",
+    "Elektrik yükünü toprağa aktarmak",
     "Tankerin hızını düşürmek",
     "Tankerin ağırlığını azaltmak",
     "Yolun ıslak olup olmadığını ölçmek"

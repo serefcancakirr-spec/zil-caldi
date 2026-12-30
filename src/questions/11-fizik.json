@@ -59,7 +59,7 @@
    "outcome": "FİZ.11.1.2",
    "prompt": "Serbest bırakılan bir topun 0,1 s aralıklarla fotoğrafı çekiliyor. Ardışık görüntüler arasındaki uzaklıklar sırasıyla 5 cm, 15 cm, 25 cm ve 35 cm ölçülüyor. Bu veriler hangi iddiayı destekler?",
    "options": [
-    "Top sabit ivmeyle hızlanan bir hareket yapmaktadır.",
+    "Top sabit ivmeyle hızlanmaktadır.",
     "Top sabit hızla düşmektedir.",
     "Topun ivmesi her aralıkta artmaktadır.",
     "Topun hızı her aralıkta azalmaktadır."
@@ -131,7 +131,7 @@
    "outcome": "FİZ.11.1.6",
    "prompt": "Ağır bir dolabı yerinden oynatmak, kaymaya başladıktan sonra itmeye devam etmekten daha zordur. Bunun nedeni hangisidir?",
    "options": [
-    "En büyük statik sürtünme kuvveti, kinetik sürtünme kuvvetinden büyüktür.",
+    "Statik sürtünmenin en büyük değeri kinetikten büyüktür.",
     "Kinetik sürtünme kuvveti, statik sürtünme kuvvetinden büyüktür.",
     "Dolap kaymaya başlayınca ağırlığı azalır.",
     "Hareket eden cisimlere hiçbir sürtünme kuvveti etki etmez."
@@ -155,7 +155,7 @@
    "outcome": "FİZ.11.1.8",
    "prompt": "Bir paraşütçü paraşütünü açtıktan bir süre sonra sabit hızla inmeye başlıyor. Bu sabit hıza (limit hız) ulaşılmasının nedeni hangisidir?",
    "options": [
-    "Hava direnci ağırlığa eşitlenir ve net kuvvet sıfır olur.",
+    "Hava direnci ağırlığa eşitlenir.",
     "Paraşütçünün ağırlığı sıfıra iner.",
     "Yer çekimi ivmesi yere yaklaştıkça sıfırlanır.",
     "Hava direnci ağırlıktan büyük kalmaya devam eder."
@@ -216,7 +216,7 @@
    "prompt": "İki noktasal elektrik yükü arasındaki uzaklık 2 katına çıkarılıyor; yüklerin büyüklüğü değişmiyor. Yükler arasındaki elektriksel kuvvet nasıl değişir?",
    "options": [
     "Dörtte birine iner.",
-    "Yarıya iner.",
+    "Yarısına kadar iner.",
     "2 katına çıkar.",
     "Değişmez."
    ],
@@ -311,7 +311,7 @@
    "outcome": "FİZ.11.2.9",
    "prompt": "Bir öğrenci oyuncak arabanın küçük elektrik motorunu söküyor; içinde mıknatıslar ve tel sarılı bir bobin görüyor. Motorda bobinin dönmesini sağlayan temel etki hangisidir?",
    "options": [
-    "Manyetik alanda akım taşıyan tellere etki eden kuvvet",
+    "Akım taşıyan tele etki eden manyetik kuvvet",
     "Bobinin akımla ısınarak genleşmesi",
     "Mıknatısın bobini elektrostatik olarak itmesi",
     "Akımın bobinin kütlesini azaltması"
@@ -347,7 +347,7 @@
    "outcome": "FİZ.11.2.12",
    "prompt": "Bir jeneratörde bobin, düzgün bir manyetik alan içinde sabit hızla döndürülüyor. Bobinde oluşan akım için hangisi doğrudur?",
    "options": [
-    "Yönü ve büyüklüğü periyodik olarak değişen alternatif akımdır.",
+    "Yönü ve büyüklüğü düzenli değişen bir akımdır.",
     "Yönü hiç değişmeyen, büyüklüğü sabit doğru akımdır.",
     "Bobin döndükçe büyüklüğü sürekli artan bir akımdır.",
     "Akım yalnızca bobin durduğu anlarda oluşur."
@@ -467,7 +467,7 @@
    "outcome": "FİZ.11.3.8",
    "prompt": "Beyaz ışık cam bir prizmadan geçtiğinde renklerine ayrılıyor. Bu durumun nedeni hangisidir?",
    "options": [
-    "Camın kırılma indisi her renk için farklıdır, renkler farklı açılarla kırılır.",
+    "Camın kırılma indisi her renk için farklıdır.",
     "Prizma, beyaz ışığa kendi içindeki renkleri ekler.",
     "Bütün renkler aynı açıyla kırılır ama farklı açılarla yansır.",
     "Prizma yalnızca kırmızı ışığı geçirip diğer renkleri boyar."
@@ -551,10 +551,10 @@
    "outcome": "FİZ.11.1.2",
    "prompt": "Havası boşaltılmış bir tüpte tüy ile metal bilye aynı anda bırakılınca birlikte düşüyor. Bu deney neyi kanıtlar?",
    "options": [
-    "Düşme ivmesinin kütleye bağlı olmadığını",
-    "Tüyün kütlesinin olmadığını",
-    "Boşlukta yer çekiminin olmadığını",
-    "Ağır cismin daha hızlı düştüğünü"
+    "Düşme ivmesi kütleye bağlı değildir",
+    "Tüyün kütlesi sıfıra eşittir",
+    "Boşlukta yer çekimi hiç yoktur",
+    "Ağır cisim her zaman daha hızlı düşer"
    ],
    "explanation": "Hava direnci ortadan kalkınca iki cisim de aynı ivmeyle düşer."
   },
@@ -707,7 +707,7 @@
    "outcome": "FİZ.11.1.5",
    "prompt": "Eğik düzlemde duran bir kutunun serbest cisim diyagramında yüzeyin uyguladığı normal kuvvet hangi yöndedir?",
    "options": [
-    "Yüzeye dik ve yüzeyden dışarı",
+    "Yüzeye dik, dışarı doğru",
     "Düşey yukarı",
     "Eğik düzlem boyunca aşağı",
     "Yatay"
@@ -767,7 +767,7 @@
    "outcome": "FİZ.11.1.6",
    "prompt": "Duran bir kutuya uygulanan yatay kuvvet yavaş yavaş artırılıyor. Kutu hareket edene kadar sürtünme kuvveti nasıl değişir?",
    "options": [
-    "Uygulanan kuvvetle birlikte artar",
+    "Uygulanan kuvvetle artar",
     "Hep en büyük değerindedir",
     "Hep sıfırdır",
     "Giderek azalır"
@@ -851,9 +851,9 @@
    "outcome": "FİZ.11.1.8",
    "prompt": "Biçimi ve büyüklüğü aynı iki küreden biri tahta, öbürü demirdir. Yeterince yüksekten bırakılınca hangisinin limit hızı daha büyüktür?",
    "options": [
-    "Demirin, çünkü ağırlığı daha fazladır",
+    "Demirin, çünkü daha ağırdır",
     "Tahtanın, çünkü daha hafiftir",
-    "İkisininki eşittir",
+    "İkisininki birbirine eşittir",
     "Hiçbiri limit hıza ulaşamaz"
    ],
    "explanation": "Ağır kürede hava direncinin ağırlığa eşitlenmesi için daha büyük hız gerekir."
@@ -1283,7 +1283,7 @@
    "outcome": "FİZ.11.2.7",
    "prompt": "Maglev trenlerinin çok hızlı gitmesinin temel nedeni nedir?",
    "options": [
-    "Manyetik kuvvetle havada tutulup sürtünmenin azalması",
+    "Havada tutulup sürtünmenin azalması",
     "Tekerleklerinin çok büyük ve ağır yapılması",
     "Rayların yokuş aşağı döşenmesi",
     "Vagonların yerçekiminden etkilenmemesi"
@@ -1379,7 +1379,7 @@
    "outcome": "FİZ.11.2.9",
    "prompt": "Bir elektrik motorunda komütatörün görevi nedir?",
    "options": [
-    "Akımın yönünü değiştirip dönmeyi sürdürmek",
+    "Akımın yönünü değiştirmek",
     "Mıknatısı ısıtarak alanı güçlendirmek",
     "Motorun gövdesini toprağa bağlamak",
     "Pilin gerilimini yükseltmek"
@@ -1535,7 +1535,7 @@
    "outcome": "FİZ.11.2.12",
    "prompt": "Alternatif akımı doğru akımdan ayıran özellik nedir?",
    "options": [
-    "Yönünün düzenli olarak değişmesi",
+    "Yönünün düzenli değişmesi",
     "Yalnızca pillerde oluşması",
     "Isı üretmemesi",
     "Büyüklüğünün hep aynı olması"
@@ -1559,10 +1559,10 @@
    "outcome": "FİZ.11.2.13",
    "prompt": "Elektrik enerjisi uzak mesafelere neden yüksek gerilimle taşınır?",
    "options": [
-    "Akım küçülüp ısı kaybı azaldığı için",
-    "Kablolar daha ağır olduğu için",
-    "Akım büyüyüp ışık arttığı için",
-    "Frekans yükseldiği için"
+    "Akım küçülüp ısı kaybı azalsın diye",
+    "Kablolar daha ağır ve kalın olsun diye",
+    "Akım büyüyüp ışık artsın diye",
+    "Frekans daha çok yükselsin diye"
    ],
    "explanation": "Aynı güç yüksek gerilimde daha küçük akımla taşınır. Tellerdeki kayıp I²·R ile azalır."
   },
@@ -1667,8 +1667,8 @@
    "outcome": "FİZ.11.3.2",
    "prompt": "Ambulansların önünde yazının ters yazılmasının nedeni nedir?",
    "options": [
-    "Öndeki sürücünün aynadan düz okuması",
-    "Yayaların yazıyı uzaktan görmesi",
+    "Öndeki aracın aynasından düz okunması",
+    "Yayaların yazıyı çok uzaktan görebilmesi",
     "Yazının geceleri parlaması",
     "Yazının daha büyük görünmesi"
    ],
@@ -1919,7 +1919,7 @@
    "outcome": "FİZ.11.3.7",
    "prompt": "Fiber optik kablonun bakır kabloya üstünlüğü hangisidir?",
    "options": [
-    "Daha çok veriyi daha az kayıpla taşıması",
+    "Veriyi daha az kayıpla taşıması",
     "Elektrik akımını daha iyi iletmesi",
     "Hiçbir zaman kırılmaması",
     "Işığı boşluktakinden hızlı taşıması"
@@ -2018,7 +2018,7 @@
     "Birbirinden uzaklaştırır.",
     "Odakta toplar.",
     "Geri yansıtır.",
-    "Yönlerini değiştirmez."
+    "Yönlerini hiç değiştirmez."
    ],
    "explanation": "Kırılan ışınların uzantıları merceğin ışığın geldiği tarafındaki odakta kesişir."
   },
@@ -2040,7 +2040,7 @@
    "prompt": "Büyüteçle yazıyı büyük ve düz görmek için yazı nereye konmalıdır?",
    "options": [
     "Odak ile mercek arasına",
-    "Odağın 2 katı uzağa",
+    "Odağın iki katı uzaklığa",
     "Tam odak noktasına",
     "Sonsuza"
    ],

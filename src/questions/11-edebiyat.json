@@ -44,7 +44,7 @@
    "outcome": "TDE2.1",
    "prompt": "Bir öğrenci aynı tema içindeki bir mektup ile bir dilekçeyi karşılaştırıyor. Dilekçeyi özel mektuptan ayıran özellik hangisidir?",
    "options": [
-    "Resmî bir kuruma, bir istek veya şikâyeti bildirmek için yazılması",
+    "Resmî bir kuruma istek bildirmek için yazılması",
     "Samimi bir dille yakın arkadaşlara ve akrabalara yazılması",
     "Ölçülü ve uyaklı dizelerle, şiir biçiminde yazılması",
     "Yazarın bütün hayatını doğumundan itibaren anlatması"
@@ -68,7 +68,7 @@
    "outcome": "TDE2.2",
    "prompt": "Orhun Abideleri’nde Bilge Kağan şöyle seslenir: “Üstte gök çökmedikçe, altta yer delinmedikçe, Türk milleti, senin ilini ve töreni kim bozabilir?” Bu sözlerde vurgulanan düşünce hangisidir?",
    "options": [
-    "Birlik içinde olan milletin devletini kimse yıkamaz.",
+    "Birlik olan milletin devleti yıkılmaz.",
     "Gökyüzü ve yer her zaman değişir.",
     "Devletin kuralları sık sık değiştirilmelidir.",
     "Türk milleti başka ülkelere göç etmelidir."
@@ -80,7 +80,7 @@
    "outcome": "TDE2.3",
    "prompt": "Kâşgarlı Mahmud, 11. yüzyılda yazdığı Dîvânu Lugâti’t-Türk’te Türkçe kelimeleri Arapça açıklamış ve atasözü, şiir gibi örnekler vermiştir. Eserin yazılış amacı hangisidir?",
    "options": [
-    "Araplara Türkçeyi öğretmek ve Türkçenin zenginliğini göstermek",
+    "Araplara Türkçeyi öğretmek",
     "Türklere Arapça şiir ve mektup yazmayı öğretmek",
     "Osmanlı padişahlarının hayatını sırayla anlatmak",
     "Türk dünyasına ait masalları bir kitapta derlemek"
@@ -104,7 +104,7 @@
    "outcome": "TDE2.4",
    "prompt": "Türk dünyasından bir hikâyede misafire sofrada en güzel yerin verildiği ve atın ailenin bir üyesi gibi görüldüğü anlatılıyor. Bu ayrıntılar okura en çok neyi gösterir?",
    "options": [
-    "Türk dünyasında ortak olan misafirperverlik ve ata verilen değeri",
+    "Misafire ve ata verilen ortak değeri",
     "Hikâyenin tamamen hayal ürünü olduğunu",
     "Hikâyenin yalnızca bir şehirde geçtiğini",
     "Hikâye kişilerinin birbirini tanımadığını"
@@ -128,7 +128,7 @@
    "outcome": "TDE2.1",
    "prompt": "Bir öğrenci, ünlü bir bilim insanının hayatını başka bir yazarın kaleminden okuyor. Okuduğu metnin türünü otobiyografiden ayıran özellik hangisidir?",
    "options": [
-    "Bir kişinin hayatının başka biri tarafından anlatılması",
+    "Hayatı başka birinin anlatması",
     "Kişinin kendi hayatını kendisinin anlatması",
     "Olayların tamamen hayal ürünü olması",
     "Metnin ölçülü ve uyaklı dizelerle yazılması"
@@ -200,7 +200,7 @@
    "outcome": "TDE2.2",
    "prompt": "Bir küçürek hikâye: “Asansörde her sabah karşılaştığı komşusuna yıllarca yalnızca başıyla selam verdi. Taşınma kamyonu kapıya geldiğinde, onun adını hiç sormadığını fark etti.” Bu hikâyede eleştirilen durum hangisidir?",
    "options": [
-    "İnsanların yanı başındakilerle bile gerçek bir iletişim kuramaması",
+    "İnsanların yakınındakini tanımaması",
     "Asansörlerin sık sık bozulması",
     "Taşınma işlerinin çok uzun sürmesi",
     "Komşuların birbirine fazla müdahale etmesi"
@@ -215,7 +215,7 @@
     "Sahne yönergesi",
     "Monolog",
     "Perde",
-    "Dekor"
+    "Dekor düzeni"
    ],
    "explanation": "Sahne yönergeleri oyuncuların hareketlerini, ses tonlarını ve sahnedeki düzeni anlatan açıklamalardır. Monolog, bir karakterin tek başına yaptığı konuşmadır."
   },
@@ -272,7 +272,7 @@
    "outcome": "TDE2.3",
    "prompt": "Karagöz ile orta oyununun ortak özelliği hangisidir?",
    "options": [
-    "Yazılı bir metne bağlı kalmadan oynanması",
+    "Yazılı metne bağlı kalınmaması",
     "Perdede tasvirlerle oynatılması",
     "Tek kişiyle oynanması",
     "Batı tiyatrosundan alınması"
@@ -285,7 +285,7 @@
    "prompt": "Aşağıdakilerden hangisi özel mektubun bölümlerinden biri değildir?",
    "options": [
     "Kaynakça",
-    "Hitap",
+    "Hitap sözü",
     "Tarih",
     "İmza"
    ],
@@ -296,7 +296,7 @@
    "outcome": "TDE2.3",
    "prompt": "Dramda konuşma metinlerinin yanında yer alan, oyuncunun hareketini belirten açıklamalar ne işe yarar?",
    "options": [
-    "Oyunun nasıl canlandırılacağını gösterir.",
+    "Oyunun nasıl oynanacağını gösterir.",
     "Oyunun yazarını tanıtır.",
     "Seyircinin alkış zamanını belirler.",
     "Oyunun ölçüsünü ve uyağını düzenler."
@@ -404,7 +404,7 @@
    "outcome": "TDE2.3",
    "prompt": "Dîvânu Lugâti’t-Türk’ün yalnızca bir sözlük sayılmamasının nedeni nedir?",
    "options": [
-    "Atasözü, şiir ve kültür bilgileri de içermesi",
+    "Şiir ve kültür bilgisi de içermesi",
     "Bütünüyle manzum yazılması",
     "Yalnızca coğrafi haritalardan oluşması",
     "Bir romanın bölümlerini içermesi"
@@ -488,7 +488,7 @@
    "outcome": "TDE2.3",
    "prompt": "Olayları bilen, kahramanların aklından geçenleri de anlatan anlatıcıya ne ad verilir?",
    "options": [
-    "İlahi (hâkim) anlatıcı",
+    "İlahi anlatıcı",
     "Gözlemci anlatıcı",
     "Kahraman anlatıcı",
     "Tanık anlatıcı"
@@ -561,7 +561,7 @@
    "prompt": "Romandaki bir karakterle mülakat hazırlanırken sorulacak en uygun soru hangisidir?",
    "options": [
     "“O gece evden ayrılmaya sizi iten neydi?”",
-    "“Kitabınız kaç sayfadan oluşuyor?”",
+    "“Kitabınız toplam kaç sayfadan oluşuyor?”",
     "“Kitabın kapağını kim çizdi?”",
     "“Kitap hangi şehirde basıldı?”"
    ],
@@ -722,6 +722,498 @@
    ],
    "correct": 0,
    "explanation": "Molière’in Cimri adlı oyunu tanınmış bir örnektir. Güldürürken düşündürmek amaçlanır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“HACİVAT: Efendim, bendeniz müşkülpesent değilim. KARAGÖZ: Ne! Müşteri pestili mi?” Bu konuşmada gülmeceyi sağlayan nedir?",
+   "options": [
+    "Sözün yanlış anlaşılması",
+    "Kişilerin kavga etmesi",
+    "Perdenin birden kararması",
+    "Olayın tekrar edilmesi"
+   ],
+   "explanation": "Karagöz “müşkülpesent” sözünü bildiği seslere benzetiyor. Gülmece bu yanlış anlamadan doğar."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“Canım anneciğim, buranın ekmeği de güzel ama senin tandırın kokusu yok.” Mektubu yazan kişi aslında neyi söylemektedir?",
+   "options": [
+    "Evini özlediğini",
+    "Ekmek pişirmeyi öğrendiğini",
+    "Yemekleri hiç beğenmediğini",
+    "Eve dönmek istemediğini"
+   ],
+   "explanation": "Ekmek bir bahanedir. Tandır kokusu, annesini ve evini hatırlatır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“Bilgilerinize sunar, gereğini saygılarımla arz ederim.” cümlesi hangi metnin sonunda yer alır?",
+   "options": [
+    "Kaymakamlığa yazılan dilekçenin",
+    "Kardeşe yazılan mektubun",
+    "Günlüğe yazılan bir notun",
+    "Arkadaşa atılan bir mesajın"
+   ],
+   "explanation": "Bu ağırbaşlı kalıp, bir üst makama yazılan dilekçelerde kullanılır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“Hocam slm, ödevi yarın atsam olur mu, tşk :)” Bu e-postada düzeltilmesi gereken ilk şey nedir?",
+   "options": [
+    "Resmî olmayan dil",
+    "Çok uzun paragraflar",
+    "Yabancı kaynak adları",
+    "Fazla resmî hitap"
+   ],
+   "explanation": "Kısaltma ve emoji, öğretmene yazılan bir e-postaya uygun değildir. Hitap ve cümleler özenli olmalıdır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“Sana yazıp yırttığım mektuplar, gönderdiklerimden daha çok.” diyen biri için ne söylenebilir?",
+   "options": [
+    "Duygusunu açmakta zorlanıyor.",
+    "Kâğıtlarını boşa harcıyor.",
+    "Mektup yazmayı sevmiyor.",
+    "Adresi sürekli unutuyor."
+   ],
+   "explanation": "Yırtılan mektuplar, söylenemeyen duyguları gösterir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“Sokağımızdaki lamba üç haftadır yanmıyor; akşamları karanlıkta yürüyoruz. Onarılmasını istiyorum.” Bu dilekçede eksik olan hangisidir?",
+   "options": [
+    "Sokağın adı ve adresi",
+    "Yazılma nedeni",
+    "Yazanın isteği",
+    "Sorunun ne olduğu"
+   ],
+   "explanation": "Sorun ve istek var ama hangi sokak olduğu yazılmamış. Kurum, lambayı bulmak için adresi bilmelidir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "Karagöz oyununda Laz, Acem, Tuzsuz Deli Bekir gibi kişilerin perdeye gelmesi en çok neyi yansıtır?",
+   "options": [
+    "Osmanlı toplumunun çeşitliliğini",
+    "Oyunun yazılı metnini",
+    "Hayalînin aile bireylerini",
+    "Avrupa tiyatrosunun etkisini"
+   ],
+   "explanation": "Her tip kendi şivesi ve kıyafetiyle gelir. Perde, İstanbul’un renkli mahalle hayatını gösterir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“Efendim, kusurumuz olduysa affola!” sözü Karagöz oyununun hangi bölümünde söylenir?",
+   "options": [
+    "Bitiş",
+    "Mukaddime",
+    "Muhavere",
+    "Fasıl"
+   ],
+   "explanation": "Karagöz, oyunun sonunda bu sözle seyirciden özür diler. Bölüme bitiş denir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "prompt": "“BABA: (Gazeteden başını kaldırmadan) Aferin oğlum.” Ayraçtaki bilgi babanın hangi tutumunu gösterir?",
+   "options": [
+    "İlgisizliğini",
+    "Gururunu",
+    "Heyecanını",
+    "Öfkesini"
+   ],
+   "explanation": "Baba “aferin” diyor ama oğluna bakmıyor bile. Hareketi, sözünün içten olmadığını gösteriyor."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Belediye başkanlığına yazılan bir istek yazısı “rica ederim” yerine “arz ederim” sözüyle bitirilmelidir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Vatandaş, bir makama isteğini “arz eder”. “Rica ederim” ise üst makamın alt makama yazdığı yazılarda kullanılır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Sevgili dostum, mektubunu alınca dünyalar benim oldu.” cümlesi bir dilekçe için uygundur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu içten söyleyiş özel mektuba uygundur. Dilekçede resmî bir dil kullanılır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Bozkırda çadırın kapısı doğuya açılır; güneş önce konuğa, sonra bize doğar.” Bu cümle hangi değeri anlatır?",
+   "options": [
+    "Konukseverliği",
+    "Kahramanlığı",
+    "Tutumluluğu",
+    "Rekabeti"
+   ],
+   "explanation": "Güneşin önce konuğa doğması, konuğa verilen önceliği anlatır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Ninem, çeyiz sandığını her bayram açar, içindekilere dokunmadan geri kapatırdı.” Bu anı cümlesinden ninesi için ne çıkarılabilir?",
+   "options": [
+    "Geçmişine bağlı biridir.",
+    "Eşyalarını satmak ister.",
+    "Bayramları hiç sevmez.",
+    "Sandığın yerini unutur."
+   ],
+   "explanation": "Dokunmadan bakıp kapatması, sandıktakilerin onun için birer anı olduğunu gösterir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Az milleti çok kıldım, aç milleti tok kıldım.” Orhun Abideleri’ndeki sözlerden uyarlanan bu cümlede kağan neyi anlatır?",
+   "options": [
+    "Halkı için yaptıklarını",
+    "Komşusuyla barışını",
+    "Yazıyı bulduğunu",
+    "Göçün nedenini"
+   ],
+   "explanation": "Kağan, halkını çoğaltıp doyurduğunu söyleyerek millete hesap verir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Yıllar önce o meydanda ilk kez kopuz dinledim. Hâlâ o ses gelir kulağıma.” Bu parçanın anı türünden olduğunu gösteren nedir?",
+   "options": [
+    "Geçmişte yaşananın anlatılması",
+    "Kopuzun tanımının verilmesi",
+    "Olayların hayal ürünü olması",
+    "Okura öğüt verilmesi"
+   ],
+   "explanation": "Yazar başından geçen bir olayı yıllar sonra, kendi duygusuyla anlatıyor."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "Kırgız, Kazak ve Türk ninnilerinde benzer sözlerin geçmesi en çok neyi düşündürür?",
+   "options": [
+    "Ortak bir kültür kökenini",
+    "Aynı şairin yazdığını",
+    "Ninnilerin yeni olduğunu",
+    "Yazılı bir yasanın varlığını"
+   ],
+   "explanation": "Aynı dil ailesinden gelen topluluklar, sözlü kültürlerini de ortak bir kökten taşımıştır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Sözüm sana saz dostum, / Tellerin mi paslandı, / Dilin mi yok bu akşam?” Atışmada âşık bu sözlerle ne yapmaktadır?",
+   "options": [
+    "Rakibine takılıp onu kışkırtmaktadır.",
+    "Sazını tamir ettirmek istemektedir.",
+    "Dinleyicilere veda etmektedir.",
+    "Bir destanın sonunu anlatmaktadır."
+   ],
+   "explanation": "Atışmada âşıklar birbirine takılır. Karşı tarafın aynı ayakla cevap vermesi beklenir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Dil bir köprüdür; yıkılırsa iki yakanın çocukları birbirine yalnızca el sallar.” Bu cümlede köprünün yıkılması ne anlama gelir?",
+   "options": [
+    "Anlaşma bağının kopması",
+    "Nehrin suyunun taşması",
+    "Yolun onarıma alınması",
+    "Çocukların taşınması"
+   ],
+   "explanation": "Köprü, insanları birbirine bağlayan dildir. Ortak dil kaybolursa kuşaklar ve topluluklar anlaşamaz."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "prompt": "“Çevrim içi gezide halının her düğümünü yakından gördüm ama yününün kokusunu duyamadım.” Bu cümlede çevrim içi gezinin hangi yönleri verilmiştir?",
+   "options": [
+    "Bir üstünlüğü ve bir eksiği",
+    "Yalnızca üstünlükleri",
+    "Yalnızca hoşa gitmeyen eksikleri",
+    "Ücreti ve süresi"
+   ],
+   "explanation": "Ayrıntıyı yakından görmek üstünlük, dokunup koklayamamak eksikliktir."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Türk’ün dili tektir, lehçeleri çiçek çiçektir.” sözü, Türkçenin farklı kollarını bir zenginlik olarak görür.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Lehçeler çiçeklere benzetilmiş. Aynı kökten gelen farklı renkler gibi anlatılıyor."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Anı yazarı, bir olayı anlatırken olayın geçtiği dönem hakkında hiç bilgi vermez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Anılar kişisel olsa da dönemin yaşayışı, âdetleri ve olayları hakkında ipuçları taşır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“Kapı açıldı. Uzun boylu bir adam girdi, şapkasını masaya koydu, bir şey demeden oturdu.” Bu parçada hangi anlatıcı vardır?",
+   "options": [
+    "Gözlemci anlatıcı",
+    "Kahraman anlatıcı",
+    "İlahi (hâkim) anlatıcı",
+    "İkinci kişili anlatıcı"
+   ],
+   "explanation": "Anlatıcı yalnızca dışarıdan görüneni aktarıyor. Adamın düşüncelerini söylemiyor."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“O gün okula gitmedim. Annem anlamasın diye çantamı sırtıma takıp sokaklarda dolaştım.” Bu parçada hangi anlatıcı vardır?",
+   "options": [
+    "Kahraman anlatıcı",
+    "Gözlemci anlatıcı",
+    "İlahi (hâkim) anlatıcı",
+    "Sahne dışı anlatıcı"
+   ],
+   "explanation": "Olayı yaşayan kişi “ben” diliyle kendisi anlatıyor."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“Zeynep gülümsedi. İçinden ‘Keşke hiç gelmeseydim.’ diyordu ama bunu kimse bilmiyordu.” Bu anlatıcı neden ilahi anlatıcıdır?",
+   "options": [
+    "Kişinin içinden geçeni bildiği için",
+    "Olayı kendi başından geçirdiği için",
+    "Yalnızca görüneni aktardığı için",
+    "Okurla karşılıklı konuştuğu için"
+   ],
+   "explanation": "Kimsenin bilmediği bir düşünceyi anlatabilen anlatıcı, her şeyi bilen ilahi anlatıcıdır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“Hacı Bey her sabah dükkânını açar, kasayı sayar, kapatır, yine sayardı.” Bu cümle Hacı Bey’in hangi yönünü sezdirir?",
+   "options": [
+    "Paraya düşkünlüğünü",
+    "Sabahları geç kalktığını",
+    "Müşterilerini sevdiğini",
+    "Dükkânını kapatacağını"
+   ],
+   "explanation": "Kasayı tekrar tekrar sayması, aklının sürekli parada olduğunu gösterir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“1950’de Konya’da doğdu. İlkokulu köyünde okudu. İlk kitabını otuz yaşında yayımladı.” Bu metnin türü ve anlatımı nasıldır?",
+   "options": [
+    "Biyografi, nesnel anlatım",
+    "Otobiyografi, öznel anlatım",
+    "Mülakat, soru-cevap anlatımı",
+    "Roman, sanatlı anlatım"
+   ],
+   "explanation": "Bir kişinin hayatı üçüncü kişi ağzından ve kanıtlanabilir bilgilerle veriliyor."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“– İlk şiirinizi ne zaman yazdınız? – On yaşındaydım; defterimi annem saklamış.” Bu parça hangi türdendir?",
+   "options": [
+    "Mülakat",
+    "Tezkire",
+    "Biyografi",
+    "Tiyatro"
+   ],
+   "explanation": "Bir kişiye sorular sorulup cevapları aktarılıyor. Bu, mülakatın özelliğidir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“Yağmur camları dövüyor, soba tütüyor, duvardaki takvim iki yıl öncesini gösteriyordu.” Bu betimleme okurda en çok hangi izlenimi uyandırır?",
+   "options": [
+    "Terk edilmişlik ve hüzün",
+    "Bayram sevinci ve telaş",
+    "Zenginlik ve gösteriş",
+    "Yarış heyecanı ve hız"
+   ],
+   "explanation": "Eski takvim, tüten soba ve yağmur, zamanın durduğu, ilgisiz kalmış bir ev izlenimi verir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "prompt": "“Selim romanın başında kimseye güvenmez; sonunda evinin anahtarını komşusuna bırakır.” Bu değişim Selim için neyi gösterir?",
+   "options": [
+    "Gelişen bir karakter olduğunu",
+    "Tek yönlü bir tip olduğunu",
+    "Romanın anlatıcısı olduğunu",
+    "Olaylardan hiç etkilenmediğini"
+   ],
+   "explanation": "Selim yaşadıklarıyla değişiyor. Değişen, çok yönlü kişilere karakter denir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Ben bu şehre yirmi yıl önce, bir bavulla geldim.” diye başlayan bir hayat hikâyesi otobiyografi olabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kişi kendi hayatını “ben” diliyle anlatıyor. Bu, otobiyografinin özelliğidir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Radyo tiyatrosunda bir kapı gıcırtısı duyulması, dinleyiciye olay hakkında hiçbir bilgi vermez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ses efektleri dinleyicinin sahneyi hayal etmesini sağlar. Gıcırtı, birinin girip çıktığını düşündürür."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“KEREM: (Valizini saklamaya çalışır.) Bir yere gitmiyorum anne, odamı topluyordum.” Ayraçtaki açıklama seyirciye neyi sezdirir?",
+   "options": [
+    "Kerem’in doğruyu söylemediğini",
+    "Annenin evden taşınacağını",
+    "Kerem’in odasını çok sevdiğini",
+    "Annenin valizi hazırladığını"
+   ],
+   "explanation": "Kerem’in hareketi, söylediğiyle çelişiyor. Tiyatroda anlam, sözle hareketin birlikte okunmasından çıkar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“İki tabak koydu sofraya. Birini, her akşam yaptığı gibi, dolu kaldırdı.” Bu küçürek hikâyede sezdirilen nedir?",
+   "options": [
+    "Birinin yokluğunun kabullenilmediği",
+    "Yemeğin tadının beğenilmediği",
+    "Sofraya yeni konukların geldiği",
+    "Tabakların kırılıp yenilendiği"
+   ],
+   "explanation": "İkinci tabağın sahibi artık yoktur. Kişi yine de her akşam onun yerini hazırlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“Çocuk denizi çizdi. Öğretmen ‘Mavi değil bu.’ dedi. Çocuk ‘Babam gittiği gündü.’ dedi.” Bu hikâyede denizin rengi neyi yansıtır?",
+   "options": [
+    "Çocuğun üzüntüsünü",
+    "Boyaların bitmesini",
+    "Havanın güzelliğini",
+    "Resim dersinin zorluğunu"
+   ],
+   "explanation": "Çocuk denizi gördüğü gibi değil, hissettiği gibi boyamıştır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“CİMRİ: Bir mum mu? İki kişi aynı mumla göremez mi canım!” Bu replik en çok hangi tiyatro türüne uygundur?",
+   "options": [
+    "Komedya",
+    "Tragedya",
+    "Belgesel",
+    "Ağıt"
+   ],
+   "explanation": "Cimrilik abartılarak gülünç gösteriliyor. İnsanın kusurunu güldürerek anlatan tür komedyadır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "Bir oyunun başında sahnede boş bir sandalye durur ve kimse ona oturmaz. Seyirci bu sandalyeden en çok ne çıkarabilir?",
+   "options": [
+    "Beklenen ya da yitirilen biri vardır.",
+    "Oyuncular sahneye çıkmak istememiştir.",
+    "Dekor yanlışlıkla unutulmuştur.",
+    "Oyun açık havada geçmektedir."
+   ],
+   "explanation": "Tiyatroda eşya da anlam taşır. Kimsenin oturmadığı sandalye, olmayan birini düşündürür."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“DOKTOR: İyileşecek. (Hemşireye bakar, başını yavaşça iki yana sallar.)” Seyirci hangi gerçeği öğrenir?",
+   "options": [
+    "Hastanın durumunun kötü olduğunu",
+    "Doktorun işten ayrılacağını",
+    "Hemşirenin işe yeni başladığını",
+    "Hastanın taburcu olacağını"
+   ],
+   "explanation": "Söz umut veriyor ama baş hareketi tersini söylüyor. Seyirci gerçeği hareketten anlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“Kara kışta buzulda yürüyen bir ayı… Ekran karardı: ‘Bu buzul artık yok.’” Belgeselin bu sahnesi seyirciyi en çok neye yöneltir?",
+   "options": [
+    "İklim değişikliğini düşünmeye",
+    "Ayıları evde beslemeye",
+    "Kış sporlarına başlamaya",
+    "Komik bir olaya gülmeye"
+   ],
+   "explanation": "Buzulun yok olduğu bilgisi, iklim değişikliğinin sonucunu çarpıcı biçimde gösterir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "prompt": "“Kapıcı her sabah ona ‘Günaydın müdür bey.’ derdi. Emekli olduğu gün kapıcı yalnızca ‘Günaydın.’ dedi.” Bu hikâye neyi düşündürür?",
+   "options": [
+    "Saygının makama gösterilebildiğini",
+    "Kapıcının işini çok sevdiğini",
+    "Emekliliğin eğlenceli olduğunu",
+    "Sabahları erken kalkılması gerektiğini"
+   ],
+   "explanation": "“Müdür bey” sözü makamla birlikte kaybolur. Saygının kişiye mi makama mı olduğu sorgulanır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Bir oyunda ışığın yavaşça kararması, seyirciye zamanın geçtiğini ya da ortamın değiştiğini anlatabilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Işık, tiyatroda sözsüz bir anlatım aracıdır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Adını koymuşlardı. Beşik hâlâ boş.” gibi kısa bir metin, okura hiçbir duygu veremez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Az söz, büyük bir kaybı düşündürebilir. Küçürek hikâye boşlukları okura bırakır."
   }
  ]
 }

@@ -6,7 +6,7 @@
 = Toprak, su, bitki ve hayvanları | Yalnızca gelecek kuşakları | Yalnızca evcil hayvanları | Yalnızca insanın mülkiyetindeki doğayı
 > Leopold, insanı doğanın efendisi değil, o topluluğun bir üyesi olarak görür. Bu, çevre merkezci bir yaklaşımdır.
 ? Aşağıdaki sorulardan hangisi çevre etiğinin sorusudur?
-= Doğanın insandan bağımsız bir değeri var mıdır? | Bir ağaç günde kaç litre su tüketir? | Ozon tabakası yerden kaç km yüksektedir? | Hangi ülke en çok ağaç dikmiştir?
+= Doğanın kendi başına değeri var mıdır? | Bir ağaç günde kaç litre su tüketir? | Ozon tabakası yerden kaç km yüksektedir? | Hangi ülke en çok ağaç dikmiştir?
 > Çevre etiği değer ve sorumluluk sorularıyla ilgilenir. Öbür sorular ölçüm ve gözlemle cevaplanır.
 T İnsan merkezci etikte de doğanın korunması savunulabilir.
 > Bu yaklaşımda doğa, insanın sağlığı ve geleceği için gerekli olduğu gerekçesiyle korunur.
@@ -27,7 +27,7 @@ F Hayvanların acı çekebilmesini ölçüt alan Peter Singer, yalnızca insanla
 = Yabancılaşma | Tümevarım | Kuşkuculuk | Uzlaşma
 > Yabancılaşma, teknolojinin insanın varoluşuna etkisini tartışan ontolojik bir problemdir.
 ? “Sürücüsüz araç kaza anında kimi korumalı?” sorusu teknolojiyle ilgili hangi tür bir problemdir?
-= Ahlaki (aksiyolojik) problem | Matematiksel problem | Estetik problem | Dil bilgisi problemi
+= Ahlaki problem | Matematiksel problem | Estetik problem | Dil bilgisi problemi
 > Soru, insan yaşamının değeri ve sorumluluğun kimde olduğu ile ilgilidir.
 ? “Sanal ortamda kurduğumuz kimlik gerçekten biz miyiz?” sorusu en çok hangi felsefe alanıyla ilgilidir?
 = Varlık felsefesi | Siyaset felsefesi | Sanat felsefesi | Mantık
@@ -39,7 +39,7 @@ F Heidegger’e göre teknoloji, insanın dünyaya bakışını hiç etkilemeyen
 = Verilerdeki ön yargıları tekrarlayabilir. | İnsandan çok daha hızlı hesap yapabilir. | Adayların hepsine aynı soruyu sorabilir. | İşe alım yapay zekâdan önce de vardı.
 > Geçmiş kararlardaki ön yargılar veriye yansımışsa sistem de adaletsiz sonuç verebilir.
 ? “Bir şeyi yapabiliyor olmamız, yapmamız gerektiği anlamına gelmez.” sözü teknoloji konusunda neyi vurgular?
-= Teknik imkânın ahlaki sorgulamadan geçmesi gerektiğini | Teknolojinin tamamen yasaklanması gerektiğini | Her yeni buluşun yararlı olduğunu | Bilimin ahlakla ilgisinin olmadığını
+= Teknik imkânın ahlakça sorgulanmasını | Teknolojinin tamamen yasaklanması gerektiğini | Her yeni buluşun yararlı olduğunu | Bilimin ahlakla ilgisinin olmadığını
 > Gen düzenleme gibi konularda “Yapabilir miyiz?” sorusunun yanında “Yapmalı mıyız?” sorusu da sorulur.
 ? “Sosyal medya yalnızlığı azaltır.” savına karşı örnek (karşı argüman) hangisidir?
 = Bazı kullanıcılar kendini daha yalnız hissediyor. | Uzaktaki yakınlarla kolayca görüşülebiliyor. | Birçok kişinin birden fazla hesabı bulunuyor. | İnsanlar ortak ilgi grupları kurabiliyor.
@@ -51,10 +51,10 @@ T Felsefi bir görüş savunulurken karşı görüşleri de değerlendirmek dü�
 = Anselmus | Demokritos | Karl Marx | Protagoras
 > Anselmus’a göre inanç başlangıçtır, akıl da inanılanı anlamaya çalışır.
 ? İnancın akla dayandırılamayacağını, akla ihtiyaç duymadığını savunan görüş hangisidir?
-= Fideizm (imancılık) | Rasyonalizm | Empirizm | Pozitivizm
+= Fideizm | Rasyonalizm | Empirizm | Pozitivizm
 > Kierkegaard’ın “iman sıçraması” düşüncesi bu yaklaşımla ilişkilendirilir.
 ? İslam düşüncesinde akıl ile vahyin uyumunu “Faslu’l-Makâl” adlı eserinde savunan filozof kimdir?
-= İbn Rüşd | Gazali | Pyrrhon | Platon
+= İbn Rüşd | İmam Gazali | Pyrrhon | Platon
 > İbn Rüşd, hakikatin hakikate aykırı olmayacağını söyler.
 F Aquinolu Thomas, akıl ile inancın tamamen birbirine düşman olduğunu savunur.
 > Thomas’a göre akıl ve inanç birbirini tamamlar. Tanrı’nın varlığı akılla da gösterilebilir.
@@ -63,7 +63,7 @@ F Aquinolu Thomas, akıl ile inancın tamamen birbirine düşman olduğunu savun
 = Ontolojik kanıt | Kozmolojik kanıt | Teleolojik kanıt | Ahlak kanıtı
 > Argüman deneye değil, yalnızca Tanrı kavramının kendisine dayanır. Anselmus ile ünlüdür.
 ? William Paley’nin saat benzetmesi hangi düşünceyi destekler?
-= Düzenli bir yapının bir tasarımcısı olduğunu | Zamanın gerçek olmadığını | Evrenin bir amacı bulunmadığını | Duyuların bizi hep yanılttığını
+= Düzenin bir tasarımcısı olduğunu | Zamanın gerçek olmadığını | Evrenin bir amacı bulunmadığını | Duyuların bizi hep yanılttığını
 > Saatteki düzen bir saatçiyi düşündürür. Evrendeki düzenin de bir düzenleyeni olduğu sonucuna varılır (teleolojik kanıt).
 ? “Her şeyin bir nedeni vardır; nedenler sonsuza kadar geri gidemez.” öncüllerinden Tanrı’ya ulaşan kanıt hangisidir?
 = Kozmolojik kanıt | Ontolojik kanıt | Ahlak kanıtı | Dinî tecrübe kanıtı
@@ -78,7 +78,7 @@ T Bir inancı eleştirel biçimde sorgulamak, o inancı mutlaka reddetmek anlam�
 = İmge ve kurguya dayanması | Kavramları tanımlaması | Savını gerekçelendirmesi | Karşı görüşleri çürütmesi
 > Öbür özellikler felsefi metinlerde öne çıkar. Edebiyat okurun duygu ve hayal dünyasına da seslenir.
 ? İbn Tufeyl’in, ıssız adada tek başına büyüyen bir insanın aklıyla gerçeğe ulaşmasını anlattığı eseri hangisidir?
-= Hay bin Yakzan | Siyasetname | Mesnevi | Kutadgu Bilig
+= Hay bin Yakzan | Siyasetname | Mesnevi-i Manevi | Kutadgu Bilig
 > Felsefi romanın ilk örneklerinden sayılır. Robinson Crusoe’yu etkilediği düşünülür.
 F Edebî eserlerde felsefi sorulara yer verilemez.
 > Romanlar, şiirler ve oyunlar varoluş, özgürlük ve adalet gibi soruları sıkça işler.
@@ -87,7 +87,7 @@ F Edebî eserlerde felsefi sorulara yer verilemez.
 = İnsan ve varlık sevgisini | Bilginin imkânsızlığını | Güçlünün haklı oluşunu | Hazzın en yüksek iyi oluşunu
 > Bütün varlıklara aynı kaynaktan geldikleri için değer verilir.
 ? George Orwell’in 1984 adlı romanı en çok hangi felsefi sorunu düşündürür?
-= İktidarın bireyin özgürlüğünü sınırlaması | Güzelliğin göreceli olması | Evrenin ilk maddesinin ne olduğu | Sanatın taklit olup olmadığı
+= İktidarın özgürlüğü sınırlaması | Güzelliğin göreceli olması | Evrenin ilk maddesinin ne olduğu | Sanatın taklit olup olmadığı
 > Sürekli gözetlenen bir toplum anlatılır. Bu tür karanlık gelecek kurgularına distopya denir.
 ? Thomas More’un kusursuz bir toplum düzenini anlattığı eser hangisidir?
 = Ütopya | Dönüşüm | Suç ve Ceza | Yabancı
@@ -102,7 +102,7 @@ T Kafka’nın Dönüşüm adlı eseri, insanın çevresine yabancılaşması ü
 = Ölüm, yaşamı anlamsız kılar mı? | İnsan günde kaç saat uyumalıdır? | Kalp dakikada kaç kez atar? | Ortalama ömür kaç yıldır?
 > Öbür sorular ölçüm ve araştırmayla cevaplanır. Felsefi sorunun ise tek ve kesin bir cevabı yoktur.
 ? Stoacılara göre huzurlu bir yaşamın yolu nedir?
-= Elimizde olmayanı kabullenip aklımıza uygun yaşamak | Bütün isteklerimizi hemen gerçekleştirmek | Toplumdan tümüyle kopup yalnız yaşamak | Başkalarının beğenisini kazanmak
+= Elimizde olmayanı kabullenmek | Bütün isteklerimizi hemen gerçekleştirmek | Toplumdan tümüyle kopup yalnız yaşamak | Başkalarının beğenisini kazanmak
 > Epiktetos, bizi olayların değil, olaylar hakkındaki yargılarımızın üzdüğünü söyler.
 F Hayatın anlamı sorusuna bütün filozoflar aynı cevabı vermiştir.
 > Mutluluk, erdem, ödev, inanç ya da kişinin kendi seçimleri gibi farklı cevaplar verilmiştir.
@@ -111,7 +111,7 @@ F Hayatın anlamı sorusuna bütün filozoflar aynı cevabı vermiştir.
 = Sokrates | Epikuros | Nietzsche | Hobbes
 > Platon’un Sokrates’in Savunması’nda geçer. Kişinin kendini ve değerlerini sorgulamasını öğütler.
 ? Farabi’ye göre insanın en yüksek amacı nedir?
-= Mutluluğa (saadete) ulaşmak | Servet biriktirmek | Başkalarına üstün gelmek | Bedensel hazları çoğaltmak
+= Mutluluğa ulaşmak | Servet biriktirmek | Başkalarına üstün gelmek | Bedensel hazları çoğaltmak
 > Buna bilgi ve erdemle, iyi yönetilen bir toplumda (erdemli şehir) ulaşılır.
 ? “Hayatım bana ait bir projedir, onu ben kurarım.” diyen biri hangi görüşe en yakındır?
 = Varoluşçuluk | Kadercilik | Nihilizm | Hedonizm
@@ -126,7 +126,7 @@ T Bir kişi hayatının anlamını başkalarına yardım etmekte bulabilir ve bu
 = Dağıtıcı adalet | Denkleştirici adalet | Sosyal sözleşme | Doğa durumu
 > Aristoteles’in ayrımına göre denkleştirici adalet, alışveriş ve zararlarda eşitliği sağlar.
 ? Hukuk felsefesinin temel sorularından biri hangisidir?
-= Bir yasa ne zaman adil sayılır? | Bu davanın duruşması ne zaman? | Trafik cezası kaç liradır? | Avukat sayısı kaçtır?
+= Adil yasa nedir? | Bu davanın duruşması ne zaman? | Trafik cezası kaç liradır? | Avukat sayısı kaçtır?
 > Hukuk felsefesi hukukun kaynağını, amacını ve adaletle ilişkisini sorgular.
 F Bir ülkede yasal olan her şey zorunlu olarak ahlakidir.
 > Tarihte kölelik yasaldı ama ahlaki değildi. Hukuk ile ahlak örtüşebilir de çatışabilir de.
@@ -138,7 +138,93 @@ F Bir ülkede yasal olan her şey zorunlu olarak ahlakidir.
 = Bilgisizlik peçesi | Mağara alegorisi | Doğa durumu | Genel irade
 > Zengin mi yoksul mu olacağını bilmeyen kişi, herkes için adil kuralları seçer.
 ? “Suçu ispatlanana kadar herkes masumdur.” ilkesi en çok neyi korur?
-= Bireyin haksız yere cezalandırılmamasını | Davaların gizli tutulmasını | Suçun mutlaka cezasız kalmasını | Hâkimin istediği kararı vermesini
+= Haksız yere ceza almamayı | Davaların gizli tutulmasını | Suçun mutlaka cezasız kalmasını | Hâkimin istediği kararı vermesini
 > Masumiyet karinesi, adil yargılanma hakkının temel ögesidir.
 T Yapay zekânın verdiği zarardan kimin sorumlu olacağı güncel bir hukuk felsefesi sorunudur.
 > Sorumluluk için bilinç ve irade gerekip gerekmediği tartışılır.
+# FEL.11.1.1
+? “Bir nehrin de insan gibi hakları olabilir mi?” sorusu çevre etiğinde neyi tartışmaya açar?
+= Kimlerin hak sahibi sayılacağını | Nehirlerin kaç metre derin olduğunu | Suyun hangi derecede donduğunu | Balık tutmanın kolay yollarını
+> Bazı ülkelerde nehirlere yasal kişilik tanınmıştır. Soru, hakların yalnızca insana ait olup olmadığını düşündürür.
+? “Derin ekoloji”yi savunan birinin hangi sözü söylemesi beklenir?
+= Doğadaki her varlık kendi başına değerlidir. | Orman, kereste sağladığı ölçüde değerlidir. | Doğayı korumak yalnızca turizm içindir. | İnsan, öbür canlıların hepsinden daha değerlidir.
+> Derin ekoloji, doğaya insan için taşıdığı yararın ötesinde bir değer verir.
+# FEL.11.1.2
+T “Bugün doğmamış insanların da temiz havaya hakkı vardır.” savı, gelecek kuşaklara karşı sorumluluğumuz olduğunu ileri sürer.
+> Bu sav, bugünkü kararlarımızın yalnızca bizi değil, bizden sonra yaşayacakları da etkilediğini vurgular.
+? “Tek başıma çöp atmasam ne değişir ki?” diyen birine felsefi açıdan en uygun karşılık hangisidir?
+= Herkes böyle düşünürse sonuç ne olur? | Çöpü gece atarsan kimse görmez. | Başkaları da yapıyorsa bunda sorun yoktur. | Bunu yalnızca belediye düşünmelidir.
+> Kant’ın evrensellik ölçütüne benzeyen bu soru, tek bir davranışın herkes için kural olsa neye yol açacağını sordurur.
+? “Et üretimi çok su harcadığı için daha az et yemeliyiz.” savının gizli (söylenmemiş) öncülü hangisidir?
+= Suyu korumak bizim ödevimizdir. | Et her zaman pahalı bir besindir. | Hayvanlar suyu hiç sevmez. | Bitkiler susuz da yetişir.
+> Çok su harcanması tek başına bir ödev doğurmaz. Sonuca varmak için suyun korunması gerektiği de kabul edilmelidir.
+# FEL.11.2.1
+? “Bir sonraki videoyu ben mi seçiyorum, uygulama mı?” diye soran kişi hangi felsefi sorunu düşünmektedir?
+= Özgür seçimin sınırlarını | Evrenin nasıl başladığını | Güzelliğin ölçüsünü | Sayıların var olup olmadığını
+> Öneri sistemleri seçimlerimizi yönlendirebilir. Bu, “Kararlarımızda ne kadar özgürüz?” sorusunu doğurur.
+? Bir sohbet robotu “Üzüldüm.” yazıyor. “Bu robot gerçekten üzülebilir mi?” sorusu hangi konuyla ilgilidir?
+= Bilinç ve duygunun niteliğiyle | Klavyenin nasıl çalıştığıyla | Yazım kurallarının doğruluğuyla | Robotun satış fiyatıyla
+> Bir duyguyu ifade etmek ile onu gerçekten yaşamak aynı şey midir? Zihin felsefesi bunu tartışır.
+? Yaşlı bir kişiye bakan robot, onu “iyiliği için” kapıyı kilitleyerek dışarı çıkarmıyor. Burada hangi iki değer çatışır?
+= Güvenlik ile özgürlük | Güzellik ile yarar | Hız ile ucuzluk | Bilgi ile eğlenme isteği
+> Robot güvenliği seçiyor ama kişinin kendi kararını verme hakkını elinden alıyor.
+# FEL.11.2.2
+? “Telefonumu kapatınca kendimi eksik hissediyorum.” diyen biri için hangi felsefi yorum uygundur?
+= Araç, kişinin benliğine karışmış olabilir. | Telefonun bataryası bozulmuş olabilir. | Kişi, telefonu nasıl kullanacağını bilmiyordur. | Teknoloji hayatımızda hiç yer tutmaz.
+> Teknoloji yalnızca kullandığımız bir araç olmaktan çıkıp kendimizi algılayışımızı da değiştirebilir.
+? “Okulda her köşeye kamera konulsun; suç işlemeyen niye rahatsız olsun?” savına en güçlü felsefi itiraz hangisidir?
+= Sürekli izlenmek özgür davranışı kısıtlar. | Kameralar okulun bütçesini zorlayabilir. | Kameralar bazen bozulabilir. | Kayıtları izlemek çok zaman alabilir.
+> Mahremiyet yalnızca suçu saklamak değildir. İzlendiğini bilen insan, davranışını değiştirir.
+# FEL.11.3.1
+? “Mucizelere inanıyorum ama bunu kanıtlayamam.” diyen biri ile “Kanıtsız hiçbir şeye inanmam.” diyen biri hangi konuda ayrılır?
+= İnanç için kanıt gerekip gerekmediğinde | Kötülüğün dünyada nasıl ortaya çıktığında | Güzelliğin kişiye göre değişmesinde | Devletin nasıl kurulduğunda
+> Birinci kişi inancı kanıtın dışında tutar, ikinci kişi inancı akılla temellendirmek ister.
+? Farabi’ye göre filozof ile peygamber aynı hakikate ulaşır; biri akılla, öbürü vahiyle. Bu düşünce hangi soruya cevap verir?
+= Akıl ile vahiy bağdaşır mı? | İnsan neden rüya görür? | Dil nasıl ortaya çıkmıştır? | Hangi yasa daha adildir?
+> Farabi, iki yolun aynı gerçeğe çıktığını söyleyerek akıl ile vahyi uzlaştırır.
+# FEL.11.3.2
+? “Tanrı yoksa evrendeki düzen nereden geliyor?” diyen birine karşı çıkan kişi hangi gerekçeyi ileri sürebilir?
+= Düzen, doğa yasalarıyla da açıklanabilir. | Evrende düzen sayılacak hiçbir şey yoktur. | Düzen, onu isteyen insanın eseridir. | Soru sormak her zaman yanlıştır.
+> Düzen kanıtına yöneltilen bilinen bir itiraz, düzenin doğal süreçlerle açıklanabileceğidir. Tartışma felsefede sürer.
+T Bir düşünür hem inançlı olabilir hem de inancını akıl yürütmelerle temellendirmeye çalışabilir.
+> İbn Sina, Aquinolu Thomas ve Gazali gibi birçok düşünür inançla ilgili konularda akıl yürütmüştür.
+# FEL.11.4.1
+? “Bir roman okuyunca hiç yaşamadığım bir hayatı anladım.” sözü, edebiyatın felsefe açısından hangi katkısını anlatır?
+= Farklı bakış açılarını yaşatması | Yazım kurallarını öğretmesi | Kesin yasalar ortaya koyması | Geçmişi tarih kitabı gibi anlatması
+> Kurgu, okuru başkasının yerine koyar. Böylece ahlak ve insan üzerine düşünmek için örnekler sunar.
+? Mevlânâ’nın Mesnevi’sinde düşüncelerin hikâyelerle anlatılması hangi amaca hizmet eder?
+= Soyut düşünceyi somutlaştırmaya | Okuru düşünmekten uzaklaştırmaya | Tarihî olayları belgelemeye | Bilimsel deneyleri açıklamaya
+> Hikâyedeki kişiler ve olaylar, anlaşılması zor bir düşünceyi gözde canlandırır.
+# FEL.11.4.2
+? “Küçük Prens”te “Asıl önemli olan göze görünmez.” denir. Bu söz üzerine en uygun felsefi yorum hangisidir?
+= Değer, dış görünüşle ölçülmeyebilir. | Görme duyusu bütün gerçeği verir. | Güzel görünen her şey iyidir. | Küçük şeyler hayatta her zaman önemsizdir.
+> Söz, sevgi ve dostluk gibi değerlerin gözle değil, kalple kavrandığını düşündürür.
+? “Kader mi beni buraya getirdi, yoksa attığım adımlar mı?” diyen bir roman kahramanı hangi felsefi problemi yaşar?
+= Özgürlük ve belirlenmişlik | Madde ve düşünce ayrımı | Sanat ve doğa karşılaştırması | Bilgi ve deney ilişkisi
+> Kahraman, hayatının önceden belirlenmiş mi yoksa kendi seçimi mi olduğunu sorguluyor.
+# FEL.11.5.1
+? “Bütün hayallerime kavuştum ama içim boş.” diyen kişinin durumu hangi soruyu gündeme getirir?
+= Anlam ile başarı aynı şey midir? | Zengin olmanın en kısa yolu nedir? | Hayaller kaç yılda gerçekleşir? | İnsan günde kaç saat uyumalıdır?
+> Kişi istediklerini elde etmiş ama anlam bulamamıştır. Başarının hayata tek başına anlam verip vermediği sorgulanır.
+? “Sonsuza kadar yaşasaydık her şeyi yarına bırakırdık.” sözü, ölüm hakkında hangi düşünceyi dile getirir?
+= Sınırlı olmak hayata değer katar. | Ölüm üzerine düşünmek gereksizdir. | İnsan bir gün ölümsüz olacaktır. | Yarını planlamak yanlıştır.
+> Zamanın sınırlı olduğunu bilmek, bugünkü seçimlerimizi önemli kılar.
+# FEL.11.5.2
+? Bir filozof, bağlanan kişiye yalnızca mutluluk yaşatan bir “deneyim makinesi” hayal ediyor. Çoğu kişinin bağlanmak istememesi neyi gösterir?
+= Hazdan başka değerler de aradığımızı | Makinelerden hiç anlamadığımızı | Mutluluğun imkânsız olduğunu | Herkesin yalnız yaşamak istediğini
+> Robert Nozick’in bu düşünce deneyi, gerçekliği ve kendi başarımızı da önemsediğimizi düşündürür.
+T Hayatın hazır bir anlamı olmadığını düşünen biri, kendi anlamını kurabileceğini de savunabilir.
+> Varoluşçu düşünürler buna örnektir. Hazır bir anlamın olmaması, insana anlam kurma sorumluluğu verir.
+# FEL.11.6.1
+? “Parka araç giremez.” kuralı varken yaralıya yetişen ambulans parka giriyor. Bu olay hangi hukuk felsefesi sorusunu doğurur?
+= Kuralın sözü mü, amacı mı önemlidir? | Parklar hangi renkte boyanmalıdır? | Ambulanslar kaç kilometre hız yapar? | Yaralıyı en iyi hangi doktor iyileştirir?
+> Kural parktakileri korumak için konmuştur. Yorumda yasanın sözü ile amacı çatışabilir.
+? Hukuki pozitivizmi savunan biri hangi görüşü ileri sürer?
+= Yasa, yetkili organ koyduğu için geçerlidir. | Yasa, herkes sevdiği sürece geçerlidir. | Adil olmayan kural hiçbir zaman yasa değildir. | Yasalar doğada hazır bulunur.
+> Hukuki pozitivizmde yasanın geçerliliği, ahlaka uygunluğundan ayrı bir sorudur.
+# FEL.11.6.2
+? Aynı suçu işleyen iki kişiden zengin olan para cezasını kolayca ödüyor, yoksul olan borçlanıyor. Bu durum hangi soruyu doğurur?
+= Eşit ceza her zaman adil midir? | Suçu kim soruşturmalıdır? | Yasaları kimin yazması gerekir? | Ceza ne zaman ödenmelidir?
+> Aynı ceza iki kişiyi farklı etkiler. Bazı ülkeler bu yüzden para cezasını kişinin gelirine göre belirler.
+F “Göze göz” anlayışı, cezanın amacını suçluyu eğitip topluma kazandırmak olarak görür.
+> Bu anlayış cezayı suçun karşılığı (ödeşme) sayar. Topluma kazandırmayı ise ıslah edici ceza anlayışı savunur.

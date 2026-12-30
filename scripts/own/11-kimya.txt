@@ -18,7 +18,7 @@ F Suyun donması endotermik bir olaydır.
 = Yanınca temel ürün olarak su oluşturması | Doğada element hâlinde bol bulunması | Yanarken ısı vermemesi | Taşınmasının tehlikesiz olması
 > 2H₂ + O₂ → 2H₂O. Kullanım sırasında karbondioksit oluşmaz. Üretim yöntemi ise ayrıca değerlendirilmelidir.
 ? “Yağ, eşit kütledeki şekerden daha fazla ısı verir.” hipotezini sınayan deneyde hangisi sabit tutulmalıdır?
-= Yakılan besinlerin kütlesi | Besinin türü | Suyun sıcaklık artışı | Ölçülen ısı miktarı
+= Besinlerin kütlesi | Besinin türü | Suyun sıcaklık artışı | Ölçülen ısı miktarı
 > Besin türü bağımsız, ısı ise bağımlı değişkendir. Adil karşılaştırma için kütleler eşit olmalıdır.
 T Bir yakıtın birim kütlesinin yanmasıyla verdiği enerji, o yakıtın enerji kaynağı olma potansiyelini değerlendirmede kullanılabilir.
 > Bunun yanında maliyet, depolama ve çevreye etkisi gibi ölçütler de göz önünde bulundurulur.
@@ -51,10 +51,10 @@ T Bir tepkime ters çevrilirse entalpi değişiminin yalnızca işareti değişi
 = Uygun yön ve yeterli enerji | Düşük sıcaklık ve büyük kütle | Eşit kütle ve eşit hacim | Aynı renk ve aynı fiziksel hâl
 > Bu koşulları sağlayan çarpışmaya etkin çarpışma denir.
 ? Tepkime sırasında oluşan, enerjisi en yüksek ve kararsız geçiş yapısına ne ad verilir?
-= Aktifleşmiş kompleks | Katalizör | Çökelek | Ara ürün
+= Aktifleşmiş kompleks | Katalizör | Çökelek | Kararlı ara ürün molekülü
 > Girenler ürünlere dönüşürken bu yüksek enerjili geçiş durumundan geçer. Ara ürün ise tek başına var olabilen bir maddedir.
 ? Oda sıcaklığında hidrojen ve oksijen karışımı uzun süre değişmeden kalabilir, bir kıvılcımla patlayarak suya dönüşür. Kıvılcım ne sağlar?
-= Gerekli aktivasyon enerjisini | Eksik olan oksijeni | Tepkimenin ürününü | Taneciklerin kütlesini
+= Aktivasyon enerjisini | Eksik olan oksijeni | Tepkimenin ürününü | Taneciklerin kütlesini
 > Tepkime ekzotermik olsa bile başlaması için aktivasyon enerjisi gerekir.
 F Aktivasyon enerjisi büyük olan bir tepkime, aynı koşullarda küçük olandan daha hızlı gerçekleşir.
 > Aktivasyon enerjisi büyüdükçe bu engeli aşabilen tanecik sayısı azalır ve tepkime yavaşlar.
@@ -72,7 +72,7 @@ T Derişim-zaman grafiğinde ürünün derişimi zamanla artar, tepkenin derişi
 > Tepkenler harcanıp ürünlere dönüşür. Eğrinin dikliği tepkimenin hızını gösterir.
 # KİM.11.1.7
 ? Yiyeceklerin buzdolabında daha geç bozulmasının nedeni nedir?
-= Düşük sıcaklığın bozunma tepkimelerini yavaşlatması | Soğuğun aktivasyon enerjisini sıfırlaması | Buzdolabında oksijen bulunmaması | Soğuğun yiyeceğin kütlesini artırması
+= Soğuğun tepkimeleri yavaşlatması | Soğuğun aktivasyon enerjisini sıfırlaması | Buzdolabında oksijen bulunmaması | Soğuğun yiyeceğin kütlesini artırması
 > Sıcaklık azalınca aktivasyon enerjisini aşan tanecik sayısı azalır.
 ? Mg metalinin 1 M ve 3 M HCl çözeltilerindeki tepkimeleri karşılaştırılıyor. Hangisi beklenir?
 = 3 M HCl’de gaz çıkışı daha hızlıdır. | 1 M HCl’de gaz çıkışı daha hızlıdır. | İkisinde de gaz çıkışı olmaz. | Hız yalnızca kabın biçimine bağlıdır.
@@ -126,7 +126,7 @@ F Kimyasal dengede girenlerin ve ürünlerin derişimleri birbirine eşit olmak 
 = 0,2 | 5 | −5 | 25
 > Tepkime ters çevrilince denge sabiti 1/Kc olur: 1/5 = 0,2.
 ? Denge sabitinin çok büyük olması (örneğin Kc = 10¹⁰) neyi gösterir?
-= Dengede ürünlerin çok daha fazla olduğunu | Tepkimenin çok hızlı olduğunu | Girenlerin çok daha fazla olduğunu | Tepkimenin hiç gerçekleşmediğini
+= Dengede ürünlerin çok olduğunu | Tepkimenin çok hızlı olduğunu | Girenlerin çok daha fazla olduğunu | Tepkimenin hiç gerçekleşmediğini
 > Kc, dengedeki ürün ve giren derişimlerini karşılaştırır. Tepkimenin hızı hakkında bilgi vermez.
 T Saf katı ve saf sıvılar denge sabiti ifadesine yazılmaz.
 > Bu maddelerin derişimi sabit kabul edilir. İfadeye gazlar ve suda çözünenler yazılır.
@@ -147,7 +147,7 @@ F Qc < Kc ise sistem dengededir.
 = Girenler yönüne | Ürünler yönüne | Kaymaz | Önce ürünlere, sonra girenlere
 > Isı, ekzotermik tepkimede ürün gibi düşünülebilir. Le Châtelier ilkesine göre sistem fazla ısıyı harcayan yöne kayar.
 ? H₂(g) + I₂(g) ⇌ 2HI(g) dengesinde kabın hacmi küçültülürse denge için ne söylenir?
-= Kaymaz, çünkü gaz mol sayıları eşittir. | Ürünler yönüne kayar. | Girenler yönüne kayar. | Denge sabiti büyür.
+= Kaymaz, gaz mol sayıları eşittir. | Ürünler yönüne kayar. | Girenler yönüne kayar. | Denge kayarken denge sabiti büyür.
 > Girenlerde 2 mol, ürünlerde 2 mol gaz vardır. Basınç değişimi dengeyi bir yöne kaydırmaz.
 ? N₂ + 3H₂ ⇌ 2NH₃ dengesindeki sistemden NH₃ uzaklaştırılırsa ne olur?
 = Denge ürünler yönüne kayar. | Denge girenler yönüne kayar. | Denge sabiti küçülür. | Tepkime tamamen durur.
@@ -234,7 +234,7 @@ T Fenolftalein asidik ortamda renksiz, bazik ortamda pembedir.
 = NaOH | HCl | CH₃COOH | NaCl
 > Sodyum hidroksit (kostik) cildi yakar. Eldivenle ve talimata uygun kullanılmalıdır.
 ? Sağlıklı cildin pH’ı yaklaşık 5,5’tir. Günlük cilt temizliği için hangi ürün daha uygundur?
-= pH’ı cilde yakın ürün | pH’ı 12 olan ürün | pH’ı 1 olan ürün | Lavabo açıcı
+= pH’ı 5,5 olan ürün | pH’ı 12 olan ürün | pH’ı 1 olan ürün | Lavabo açıcı
 > Çok bazik ya da çok asidik ürünler cildin koruyucu tabakasını bozar.
 F Çamaşır suyu ile tuz ruhunu karıştırmak daha iyi ve güvenli bir temizlik sağlar.
 > Karışımdan zehirli klor gazı çıkar. Bu ürünler kesinlikle karıştırılmamalıdır.
@@ -264,7 +264,7 @@ T Asit yağmurları, mermer heykellerin zamanla aşınmasına yol açar.
 > Mermerdeki CaCO₃ asitle tepkimeye girip çözünür.
 # KİM.11.3.1
 ? “Yeşil hidrojen” ifadesindeki “yeşil” neyi anlatır?
-= Yenilenebilir kaynakla üretildiğini | Gazın renginin yeşil olduğunu | Kömürden elde edildiğini | Yalnızca bitkilerde bulunduğunu
+= Yenilenebilir kaynağı | Gazın renginin yeşil olduğunu | Kömürden elde edildiğini | Yalnızca bitkilerde bulunduğunu
 > Hidrojen renksiz bir gazdır. Adlandırma üretim yönteminin çevreye etkisine göredir.
 ? Hidrojen gazı yakıldığında temel ürün hangisidir?
 = Su | Karbondioksit | Metan | Kükürt dioksit
@@ -291,7 +291,7 @@ T Nanoteknolojik ürünlerin yararları kadar çevreye ve sağlığa olası risk
 = İkincil mikroplastik | Birincil mikroplastik | Biyoplastik | Nanotüp
 > Birincil mikroplastikler ise baştan küçük üretilir. Kozmetikteki mikro boncuklar buna örnektir.
 ? Aşağıdakilerden hangisi mikroplastik kirliliğini azaltır?
-= Pamuklu ve dayanıklı giysi tercih etmek | Tek kullanımlık bardak kullanmak | Plastik poşetleri denize bırakmak | Polyester giysiyi sık yıkamak
+= Pamuklu giysi tercih etmek | Tek kullanımlık bardak kullanmak | Plastik poşetleri denize bırakmak | Polyester giysiyi sık yıkamak
 > Sentetik giysiler her yıkamada lif bırakır.
 ? Nanoplastiklerin mikroplastiklerden daha kaygı verici bulunmasının nedeni nedir?
 = Hücrelere daha kolay geçebilmeleri | Daha kolay gözle görülebilmeleri | Suda tamamen çözünmeleri | Doğada bir günde yok olmaları

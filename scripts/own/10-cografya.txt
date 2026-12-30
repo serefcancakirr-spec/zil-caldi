@@ -6,7 +6,7 @@
 = Bölge | Hareket | Ölçek | Zaman
 > Bölge, belirli özellikler bakımından benzerlik gösteren ve çevresinden ayrılan alandır.
 ? Antalya’da yetişen domatesin İstanbul’daki pazarlara taşınması en çok hangi kavrama örnektir?
-= Mekânlar arası etkileşim | Doğal afet | Mutlak konum | Jeolojik zaman
+= Mekânlar arası etkileşim | Doğal afetlerin etkisi | Mutlak konum | Jeolojik zaman
 > İnsan, mal ve bilgi hareketi mekânları birbirine bağlar.
 F Bir yerin konumu yalnızca enlem ve boylam değerleriyle belirtilebilir.
 > Konum, çevredeki yerlere göre de anlatılabilir. “Boğaz’ın iki yakasında” ifadesi göreceli konuma örnektir.
@@ -27,10 +27,10 @@ T CBS’de bir nesnenin hem konumu hem de adı, nüfusu gibi bilgileri birlikte 
 = Koroplet yöntemi | İzohips yöntemi | Tarama yöntemi | Akış oku yöntemi
 > Koroplet, renklendirme yöntemidir. Ton koyulaştıkça değerin arttığı kabul edilir, böylece iller kolayca karşılaştırılır.
 ? CBS’de bir göl, büyük ölçekli bir haritada hangi vektör veri türüyle gösterilir?
-= Alan (poligon) | Nokta | Çizgi | Metin
+= Alan (poligon) | Nokta (tek konum) | Çizgi | Metin
 > Yüzölçümü olan göl, orman ve park gibi nesneler alanla; yollar çizgiyle gösterilir.
 ? Altlık harita nedir?
-= Üzerine yeni verilerin eklendiği temel harita | Yalnızca denizlerin gösterildiği harita | Ölçeği bulunmayan kroki | Yalnızca nüfusu gösteren harita
+= Verilerin eklendiği temel harita | Yalnızca denizlerin gösterildiği harita | Ölçeği bulunmayan kroki | Yalnızca nüfusu gösteren harita
 > Okul çevresini haritalarken yolların ve binaların yer aldığı altlık üzerine kendi verilerimizi ekleriz.
 F 1/25.000 ölçekli harita, 1/500.000 ölçekli haritadan daha az ayrıntı gösterir.
 > Paydası küçük olan haritanın ölçeği büyüktür. 1/25.000 ölçekli harita daha fazla ayrıntı gösterir.
@@ -39,10 +39,10 @@ F 1/25.000 ölçekli harita, 1/500.000 ölçekli haritadan daha az ayrıntı gö
 = Okyanus ortası sırtı | Okyanus çukuru (hendek) | Kıvrım dağları | Kıyı kordonu
 > Yükselen magma katılaşarak yeni okyanus tabanını ve sırtı oluşturur. Hendekler levhaların yaklaştığı yerde görülür.
 ? Yer içinde depremin başladığı noktaya ne ad verilir?
-= İç merkez (odak) | Dış merkez | Fay aynası | Krater
+= İç merkez (odak) | Dış merkez (episantr) | Fay aynası düzlemi | Krater
 > Odağın yeryüzündeki en yakın noktası dış merkezdir (episantr).
 ? Levhaların hareket etmesinde temel etken nedir?
-= Mantodaki konveksiyon akımları | Ay’ın çekim gücü | Rüzgârların yönü | Akarsuların akış hızı
+= Mantodaki konveksiyon akımları | Ay’ın çekim gücü | Rüzgârların esme yönü ve hızı | Akarsuların akış hızı
 > Isınan malzemenin yükselip soğuyanın alçalmasıyla oluşan akımlar levhaları hareket ettirir.
 T Kuzey Anadolu Fay Hattı, yanal hareketin görüldüğü doğrultu atımlı bir faydır.
 > Fayın iki yanındaki bloklar yatay yönde birbirine göre yer değiştirir.
@@ -63,22 +63,22 @@ F Granit, suda kolay çözündüğü için karstik şekillerin en çok görüld�
 = Barkan | Falez | Sirk | Dev kazanı
 > Falez dalga, sirk buzul, dev kazanı ise akarsu aşındırmasıyla oluşur.
 ? Kıyılarda dalgaların kara kenarını aşındırmasıyla oluşan dik yamaca ne ad verilir?
-= Falez (yalıyar) | Kumsal | Delta | Tombolo
+= Falez | Kumsal | Delta ovası | Tombolo
 > Dalgalar yamacın altını oyar, üst kısım çöker ve dik bir yamaç oluşur.
 ? Aşağıdakilerden hangisi buzul biriktirme şeklidir?
-= Moren (buzul taş) | Sirk | Hörgüç kaya | Tekne vadi
+= Moren | Sirk | Hörgüç kaya | Tekne vadi
 > Moren, buzulun taşıyıp bıraktığı malzemedir. Öbürleri buzul aşındırmasıyla oluşur.
 T Eğimin azaldığı yerde akarsuyun taşıma gücü de azalır ve birikim artar.
 > Bu yüzden dağ eteklerinde birikinti konileri ve birikinti yelpazeleri oluşur.
 # COĞ.10.3.4
 ? Uzaktaki bir vadiyi sınıftan incelemek isteyen öğrenciler için en uygun araç hangisidir?
-= Dijital yerküre | Barometre | Sismograf | Anemometre
+= Dijital yerküre | Cıvalı barometre | Sismograf | Anemometre
 > Üç boyutlu uydu görüntüleriyle yer şekilleri araziye gitmeden incelenebilir. Buna sanal saha çalışması denir.
 ? Arazide bir yamacın hangi yöne baktığını belirlemek için hangi araç kullanılır?
 = Pusula | Termometre | Higrometre | Plüviyometre
 > Pusula yön bulmayı sağlar. Higrometre nemi, plüviyometre yağışı ölçer.
 ? Saha çalışmasında veriler toplandıktan sonra sıradaki adım hangisidir?
-= Verileri sınıflandırıp yorumlamak | Araştırma sorusunu belirlemek | Gezi güzergâhını seçmek | Gerekli izinleri almak
+= Verileri yorumlamak | Araştırma sorusunu belirlemek | Gezi güzergâhını seçmek | Gerekli izinleri almak
 > Soru, güzergâh ve izin çalışmanın hazırlık aşamasındadır. Verilerden sonra analiz ve rapor gelir.
 F Sanal saha çalışması yapabilmek için incelenen araziye gitmek zorunludur.
 > Sanal saha çalışması, arazinin uydu görüntüsü ve panoramik fotoğraf gibi dijital kaynaklarla incelenmesidir.
@@ -102,7 +102,7 @@ T Dağlık alanlarda kara yolları çoğunlukla geçitlerden ve vadilerden geçi
 = Korunaklı körfezi ve verimli art bölgesi | Yüksek dağlarla iç kesimden ayrılması | Karasal iklimin etkisinde olması | Zengin taş kömürü yatakları
 > Dağların denize dik uzanması iç kesimle ulaşımı kolaylaştırır. Ege’nin ürünleri İzmir limanından gönderilir.
 ? İç Anadolu’da kırsal yerleşmelerin genellikle toplu olmasının temel nedeni nedir?
-= Su kaynaklarının belirli yerlerde bulunması | Yağışın her mevsim bol olması | Arazinin çok engebeli olması | Ormanların geniş yer kaplaması
+= Suyun belirli yerlerde bulunması | Yağışın her mevsim bol olması | Arazinin çok engebeli olması | Ormanların geniş yer kaplaması
 > Evler su kaynaklarının çevresinde toplanır. Suyun bol, arazinin engebeli olduğu yerlerde ise dağınık yerleşme görülür.
 F Yerleşmelerin gelişiminde yalnızca doğal faktörler etkilidir.
 > Ulaşım, sanayi, ticaret, turizm ve yönetim gibi beşerî faktörler de yerleşmeleri büyütür.
@@ -138,7 +138,7 @@ F Turizm, ikincil (sanayi) ekonomik faaliyetler arasında yer alır.
 = Tarımda verim düşüktür. | Tarımda makineleşme çok ileridir. | Tarımda çalışan sayısı yetersizdir. | Hizmet sektörü hiç yoktur.
 > Çok sayıda kişi görece az gelir üretmektedir. Bu durum ilkel yöntemlerin yaygın olduğunu düşündürür.
 ? Ülkelerin gelişmişliğini karşılaştırırken sektör dağılımının yanında hangi gösterge de kullanılır?
-= Kişi başına düşen millî gelir | Ülkenin bayrak rengi | Ülkenin komşu sayısı | Ülkenin en yüksek dağı
+= Kişi başına düşen gelir | Ülkenin bayrak rengi | Ülkenin komşu sayısı | Ülkenin en yüksek dağı
 > Okuryazarlık, beklenen yaşam süresi ve İnsani Gelişme Endeksi de kullanılan göstergelerdir.
 T Bir ülke geliştikçe tarımda çalışanların toplam çalışanlar içindeki payı genellikle azalır.
 > Makineleşme iş gücü ihtiyacını azaltır. Nüfus sanayi ve hizmet sektörlerine yönelir.
@@ -156,7 +156,7 @@ F Türkiye’de tarımın millî gelir içindeki payı 1950’li yıllardan bug�
 > Tarımsal üretim artsa da sanayi ve hizmetler daha hızlı büyümüş, tarımın payı azalmıştır.
 # COĞ.10.6.1
 ? Hollanda’nın deniz taşkınlarına karşı yaptığı uygulama hangisidir?
-= Setler ve hareketli deniz bariyerleri | Yangın kuleleri ve şeritleri | Çığ tünelleri | Kum fırtınası perdeleri
+= Setler ve deniz bariyerleri | Yangın kuleleri ve şeritleri | Çığ tünelleri | Kum fırtınası perdeleri
 > Ülke topraklarının önemli bir bölümü deniz seviyesinin altındadır. Delta Projesi bunun ünlü örneğidir.
 ? Afet yönetiminde “risk azaltma” hangi aşamada yapılır?
 = Afet olmadan önce | Afet sırasında | Kurtarma çalışmalarında | Enkaz kaldırılırken
@@ -174,7 +174,7 @@ T Türkiye’de afet ve acil durum çalışmalarını eşgüdümle yürüten kur
 = Yol yapımında yamacın eteğinin kazılması | Yamaca ağaç dikilmesi | Yamaçtaki suyun kanallarla boşaltılması | Yamaca istinat duvarı yapılması
 > Etek kazılınca yamacın desteği ortadan kalkar. Öbür uygulamalar riski azaltır.
 ? Afete dirençli bir şehirde aşağıdakilerden hangisi bulunmalıdır?
-= Ulaşımı kolay toplanma alanları | Dere yatağında konutlar | Tek çıkışlı dar sokaklar | Denetimsiz kaçak katlar
+= Geniş toplanma alanları | Dere yatağında konutlar | Tek çıkışlı dar sokaklar | Denetimsiz kaçak katlar
 > Toplanma alanları açık, güvenli ve herkesin yürüyerek ulaşabileceği yerlerde olmalıdır.
 F Dere yatağı uzun yıllardır kuruysa oraya ev yapmak güvenlidir.
 > Kuru dereler ani ve şiddetli yağışta kısa sürede taşabilir.
@@ -186,7 +186,7 @@ F Dere yatağı uzun yıllardır kuruysa oraya ev yapmak güvenlidir.
 = Hemen yüksek bir yere gitmek | Suyun çekilmesini izlemek | Teknesine binip kıyıda beklemek | Kumsalda uzanmak
 > Resmî uyarı beklemeden kıyıdan uzaklaşmak gerekir. Suyun aniden çekilmesi de tsunami belirtisidir.
 ? Orman yangını sırasında ormanda kalan bir kişi hangi yöne gitmelidir?
-= Rüzgârın geldiği yöne, yangının yanından | Rüzgârın estiği yöne, yokuş yukarı | Dumanın yoğun olduğu yöne | Sık çalılıkların içine
+= Yangının yanından, rüzgâra karşı | Rüzgârın estiği yöne, yokuş yukarı | Dumanın yoğun olduğu yöne | Sık çalılıkların içine
 > Yangın, rüzgârın estiği yönde ve yokuş yukarı daha hızlı ilerler.
 T Dik ve ağaçsız yamaçlarda yoğun kar yağışından sonra çığ riski artar.
 > Taze kar tabakası kolay kayar. Ağaçlar ise karı tutar. Risk uyarısı varsa bu yamaçlara girilmemelidir.

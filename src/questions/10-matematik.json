@@ -111,7 +111,7 @@
    "outcome": "MAT.10.2.2",
    "prompt": "Bir haber sitesinde “Araştırmaya göre çok kahve içen öğrencilerin notları daha yüksek. Demek ki kahve başarıyı artırıyor.” yazıyor. Bu yoruma yöneltilebilecek en uygun eleştiri hangisidir?",
    "options": [
-    "İki değişken arasında ilişki olması, birinin diğerine neden olduğunu göstermez.",
+    "İlişki, birinin diğerine neden olduğunu göstermez.",
     "Kahve ile not arasında hiçbir zaman ilişki bulunamaz.",
     "Araştırmada yüzde kullanılmadığı için sonuç kesinlikle yanlıştır.",
     "Haber sitesinde yayımlandığı için sonuç kesinlikle doğrudur."
@@ -543,7 +543,7 @@
    "outcome": "MAT.10.2.1",
    "prompt": "Aşağıdaki değişken çiftlerinden hangisinin ikisi de kategoriktir?",
    "options": [
-    "Ulaşım aracı ve en sevilen ders",
+    "Ulaşım aracı, sevilen ders",
     "Boy uzunluğu ve kütle",
     "Sınav puanı ve uyku süresi",
     "Yaş ve günlük adım sayısı"
@@ -579,9 +579,9 @@
    "outcome": "MAT.10.2.2",
    "prompt": "Bir haberde “A kursundan 90, B kursundan 30 kişi sınavı kazandı; A kursu daha başarılı.” deniyor. Bu yorumu değerlendirmek için önce hangi bilgi gerekir?",
    "options": [
-    "Her kursa giden toplam kişi sayısı",
+    "Her kursun toplam kişi sayısı",
     "Kursların açıldığı yıllar",
-    "Kazananların yaş ortalaması",
+    "Sınavı kazananların yaş ortalaması",
     "Kursların bulunduğu ilçeler"
    ],
    "explanation": "Başarıyı karşılaştırmak için kazananların oranı gerekir. Bunun için kurslara giden toplam kişi sayısı bilinmelidir."
@@ -1121,7 +1121,7 @@
    "options": [
     "x’in mutlak değerini",
     "x’in karesini",
-    "x’in tersini",
+    "x’in çarpmaya göre tersini",
     "x’in karekökünü"
    ],
    "explanation": "Negatif sayıların işareti değiştirilir, öbürleri aynen yazılır. Bu mutlak değerdir."

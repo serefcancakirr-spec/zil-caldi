@@ -116,7 +116,7 @@
    "outcome": "TDE2.4",
    "prompt": "Bir öğrenci bir gazeli ilk okuyuşta anlamakta zorlandığını fark ediyor. Okuma sürecini değerlendirdikten sonra atabileceği en yararlı adım hangisidir?",
    "options": [
-    "Bilmediği kelimelere sözlükten bakıp beyitleri yeniden okumak",
+    "Sözlüğe bakıp beyitleri yeniden okumak",
     "Anlamadığı beyitleri atlayıp okumayı hemen bitirmek",
     "Gazeli hiç okumadan yalnızca başlığını ezberlemek",
     "Metni hızla bir kez daha okuyup bırakmak"
@@ -152,7 +152,7 @@
    "outcome": "TDE2.2",
    "prompt": "Aşağıdaki fablı okuyunuz: “Bir saksağan, parlak bir boncuğu almak için yuvasını boş bıraktı. Uzun süre boncuğun peşinden uçtu. Döndüğünde yumurtalarının yağmurda ıslandığını gördü ve ‘Parlayan her şey değerli değilmiş.’ dedi.” Bu fablın vermek istediği ders hangisidir?",
    "options": [
-    "Gösterişli şeyler uğruna asıl önemli olanı ihmal etmemek gerekir.",
+    "Gösteriş uğruna önemli olan ihmal edilmemelidir.",
     "Saksağanlar parlak şeyleri her zaman yuvalarına götürür.",
     "Yağmurlu havalarda kuşlar yuvalarından çıkmamalıdır.",
     "Boncuklar yumurtalardan daha değerli eşyalardır."
@@ -284,7 +284,7 @@
    "outcome": "TDE2.3",
    "prompt": "Türkülerde her bentten sonra tekrarlanan bölüme ne ad verilir?",
    "options": [
-    "Kavuştak (nakarat)",
+    "Kavuştak",
     "Mahlas",
     "Matla",
     "Tekerleme"
@@ -418,7 +418,7 @@
    "options": [
     "Ahmet Hamdi Tanpınar",
     "Ömer Seyfettin",
-    "Ziya Gökalp",
+    "Mehmet Emin Yurdakul",
     "Namık Kemal"
    ],
    "explanation": "Tanpınar şiirlerinde zaman, rüya ve ahenge önem vermiştir."
@@ -428,7 +428,7 @@
    "outcome": "TDE2.3",
    "prompt": "Redif nedir?",
    "options": [
-    "Dize sonlarında aynı görevdeki eklerin ya da sözcüklerin tekrarı",
+    "Aynı görevdeki eklerin tekrarı",
     "Dizelerdeki hece sayısının eşit olması",
     "Şairin şiirde adını kullanması",
     "Bir varlığın başka bir varlığa benzetilmesi"
@@ -441,7 +441,7 @@
    "prompt": "Saf şiir anlayışında şairin öncelikli amacı nedir?",
    "options": [
     "Dilde güzellik ve ahenk oluşturmak",
-    "Topluma siyasi mesaj vermek",
+    "Topluma siyasi mesajlar vermek",
     "Tarihî bilgileri aktarmak",
     "Günlük olayları haberleştirmek"
    ],
@@ -620,9 +620,9 @@
    "outcome": "TDE2.3",
    "prompt": "Dede Korkut Hikâyeleri hangi iki tür arasında geçiş özelliği gösterir?",
    "options": [
-    "Destan ve halk hikâyesi",
+    "Destan, halk hikâyesi",
     "Masal ve fabl",
-    "Roman ve tiyatro",
+    "Roman ve modern tiyatro",
     "Gazel ve kaside"
    ],
    "explanation": "Olağanüstü olaylar destanı, aşk ve aile gibi konular ile nazım-nesir karışık anlatım halk hikâyesini hatırlatır."
@@ -695,7 +695,7 @@
     "Hikâyenin ana duygusu ve iletisi",
     "Hikâyedeki cümle sayısı",
     "Hikâyenin paragraf düzeni",
-    "Hikâyedeki bütün diyaloglar"
+    "Hikâyedeki konuşmaların tamamı"
    ],
    "explanation": "Biçim değişir: dize, ahenk ve imge kullanılır. Metnin özündeki duygu ve ileti ise korunur."
   },
@@ -734,6 +734,486 @@
    ],
    "correct": 0,
    "explanation": "Dönemin siyasi baskısı da etkili olmuş, sanatçılar daha çok bireysel konulara yönelmiştir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Yaylanın yolu taşlı, / Gelinin gözü yaşlı.” Bu dizelerdeki uyak hangi sözcüklerle sağlanmıştır?",
+   "options": [
+    "Taşlı – yaşlı",
+    "Yaylanın – gelinin",
+    "Yolu – gözü",
+    "Yolu – taşlı"
+   ],
+   "explanation": "Uyak dize sonlarında aranır. “Taşlı” ve “yaşlı” sözcükleri dize sonunda ses benzerliği kurar."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Kış geldi, kuşlar sustu; / Ocakta odun kustu / Kızıl kızıl dilini.” Bu dizelerde odunun dili ile anlatılan nedir?",
+   "options": [
+    "Yükselen alevler",
+    "Dağılan küller",
+    "Yağan karlar",
+    "Öten kuşlar"
+   ],
+   "explanation": "Ocakta yanan odundan çıkan kızıl alev, dışarı uzanan bir dile benzetilmiştir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Pınar başı buz tutar, / Yolcu burada tez yatar.” Bu iki dizenin hece sayısı nasıldır?",
+   "options": [
+    "İlki 7, ikincisi 8",
+    "İkisi de 7 hece",
+    "İkisi de 8 hece",
+    "İlki 8, ikincisi 7"
+   ],
+   "explanation": "İlk dize 7, ikinci dize 8 hecedir. Hece ölçüsünde sayılar eşit olmalıdır, bu yüzden ölçü bozulmuştur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Keloğlan sofraya oturdu; ne kadar yediyse sofra o kadar doldu.” Masaldan alınan bu cümlede hangi özellik öne çıkar?",
+   "options": [
+    "Olağanüstülük",
+    "Tarihe uygunluk",
+    "Bilimsel açıklama",
+    "Karşılıklı atışma"
+   ],
+   "explanation": "Yedikçe dolan sofra gerçek hayatta olmaz. Masallarda böyle olağanüstü ögeler bulunur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Annem uyku bilmezdi, / Beşiğin gıcırtısı onun türküsüydü.” Bu dizelerde anne nasıl biri olarak anlatılır?",
+   "options": [
+    "Bebeği için uykusuz kalan",
+    "Türkü söylemeyi seven",
+    "Eski eşyaları onaran",
+    "Gürültüden rahatsız olan"
+   ],
+   "explanation": "Anne geceleri beşik sallar. Bu yüzden duyduğu tek “türkü” beşiğin gıcırtısıdır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Alp Bora öldü mü? / Kır atı sahipsiz kaldı mı? / Obanın gözü yaş doldu.” Bu dizeler hangi türün özelliğini taşır?",
+   "options": [
+    "Sagu",
+    "Koçaklama",
+    "Ninni",
+    "Güzelleme"
+   ],
+   "explanation": "Bir yiğidin ardından duyulan acı anlatılıyor. İslamiyet öncesinde bu şiirlere sagu denir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Elif’in kaşları kara, / Bakışı gönlüme yara.” Sevilen kişinin güzelliğini anlatan bu dizeler hangi koşma türüne uygundur?",
+   "options": [
+    "Güzelleme",
+    "Koçaklama",
+    "Taşlama",
+    "Ağıt"
+   ],
+   "explanation": "Güzelleme, sevgiliyi ya da doğayı övgüyle anlatan koşma türüdür."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "prompt": "“Köyün muhtarı söz verir, / Yollar yapılmaz, toz verir.” Bir kişiyi ya da durumu yeren bu dizeler hangi koşma türüne uygundur?",
+   "options": [
+    "Taşlama",
+    "Güzelleme",
+    "Koçaklama",
+    "Ağıt"
+   ],
+   "explanation": "Taşlama, bir kişinin ya da toplumun aksayan yönünü eleştirir. Burada tutulmayan söz yerilmiştir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Dağlar dağlar, yol verin; sılaya varacağım.” sözünde dağlarla insan gibi konuşulmuştur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Şair dağlara seslenip onlardan yol istiyor. Türkülerde doğa böyle insan gibi görülebilir."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Az gitti, uz gitti; dere tepe düz gitti.” sözü masalın geçtiği yerin tam adresini verir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Bu bir masal tekerlemesidir. Yolun uzunluğunu anlatır, belli bir yer bildirmez."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Uykum ince bir iplikti, / Bir serçe sesiyle koptu.” Bu dizelerde anlatılan nedir?",
+   "options": [
+    "En küçük sesle uyandığı",
+    "Bütün gece dikiş diktiği",
+    "Bir serçeyi eve aldığı",
+    "Çok derin uyuduğu"
+   ],
+   "explanation": "Uyku, kolay kopan ince bir ipliğe benzetilmiş. Hafif uyuduğu için bir serçe sesi yetmiş."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Akşam, şehrin omzuna / gri bir şal bıraktı.” Bu dizelerde gri şal neyi karşılar?",
+   "options": [
+    "Çöken alaca karanlığı",
+    "Yeni alınmış bir giysiyi",
+    "Yağan ilk karı",
+    "Sabah güneşini"
+   ],
+   "explanation": "Akşamın kararması, şehrin üzerine örtülen gri bir şala benzetilmiştir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Sessiz sular süzülürken sazlıktan…” dizesinde ahenk en çok hangi yolla sağlanmıştır?",
+   "options": [
+    "“S” sesinin tekrarıyla",
+    "Dize sonu uyağıyla",
+    "Bir sözün zıddıyla",
+    "Soru cümlesiyle"
+   ],
+   "explanation": "Aynı ünsüzün tekrarına aliterasyon denir. Burada “s” sesi suyun akışını duyurur."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Seni beklerken saatler yaşlandı.” dizesinde asıl anlatılmak istenen nedir?",
+   "options": [
+    "Bekleyişin çok uzun geldiği",
+    "Saatin eskiyip bozulduğu",
+    "Şairin yaş gününü kutladığı",
+    "Sevgilinin erken geldiği"
+   ],
+   "explanation": "Yaşlanmak insana özgüdür. Saatlere yüklenerek zamanın geçmek bilmediği anlatılmıştır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Gözlerin bir okyanus, ben yüzme bilmeyen çocuk.” Şair bu dizede kendini nasıl anlatır?",
+   "options": [
+    "Sevgi karşısında çaresiz",
+    "Denizden çok hoşlanan",
+    "Yüzme dersine giden",
+    "Sevgisinden vazgeçmiş"
+   ],
+   "explanation": "Gözler derin bir okyanusa benzetilmiş. Yüzme bilmeyen çocuk, bu derinlikte kaybolan âşıktır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Ey sabah rüzgârı, sevgiliye selamımı götür.” anlamındaki bir beyitte rüzgâra hangi görev verilmiştir?",
+   "options": [
+    "Haberci olmak",
+    "Yolu kapatmak",
+    "Yağmur getirmek",
+    "Sevgiliyi üşütmek"
+   ],
+   "explanation": "Divan şiirinde sabah rüzgârı (saba), âşıkla sevgili arasında haber taşıyan bir varlık gibi anlatılır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Yağmur yağıyor, / yağmur camda, yağmur içimde.” Şair “yağmur” sözcüğünü neden tekrarlamış olabilir?",
+   "options": [
+    "Hüznü derinleştirmek için",
+    "Hava raporu vermek için",
+    "Uyak kurallarını anlatmak için",
+    "Camın kirini göstermek için"
+   ],
+   "explanation": "Yağmur önce dışarıda, sonra şairin içindedir. Tekrar, hem ahenk kurar hem hüznü büyütür."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "prompt": "“Bir mum gibi eridim de kimse ışığımı görmedi.” diyen kişi neden yakınmaktadır?",
+   "options": [
+    "Emeğinin fark edilmemesinden",
+    "Odanın çok sıcak olmasından",
+    "Mumların pahalı olmasından",
+    "Geceleri uyuyamamaktan"
+   ],
+   "explanation": "Mum, ışık verirken tükenir. Kişi, kendini harcadığı hâlde görülmediğini söylüyor."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Sonbahar, ağaçların cebini boşalttı.” dizesinde yaprakların dökülmesi anlatılmaktadır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ağaçların yaprakları, cepten boşalan eşyalar gibi düşünülmüştür."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Serbest ölçüyle yazılan bir şiirde ahenk bulunamaz.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Serbest şiirde ahenk ses, sözcük ve dize tekrarlarıyla da kurulabilir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Tilki, kaplumbağanın kabuğuyla alay etti. Az sonra dolu başladı; tilki saklanacak yer ararken kaplumbağa kabuğuna çekildi.” Bu fablın iletisi nedir?",
+   "options": [
+    "Küçümsenen özellik gün gelir işe yarar.",
+    "Yavaş olanlar her zaman geç kalır.",
+    "Kötü havada yolculuğa hiç çıkılmaz.",
+    "Kurnaz olan her zorluktan kurtulur."
+   ],
+   "explanation": "Alay edilen kabuk, dolu yağınca kaplumbağayı korumuştur."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Doğduğunda bir elinde kopuz tutuyordu; üç günde yürüdü, on günde ata bindi.” Bu cümleler destan kahramanının hangi yönünü gösterir?",
+   "options": [
+    "Olağanüstü oluşunu",
+    "Yoksul bir aileden geldiğini",
+    "Savaştan korktuğunu",
+    "Çok iyi eğitim aldığını"
+   ],
+   "explanation": "Üç günde yürümek ve on günde ata binmek gerçek dışıdır. Destan kahramanları böyle anlatılır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Karga, gördüğü her tüyü kuyruğuna taktı; rüzgâr çıkınca hepsi savruldu, geriye kendi tüyleri kaldı.” Bu fabl hangi davranışı eleştirir?",
+   "options": [
+    "Olmadığı gibi görünmeyi",
+    "Rüzgârda dışarı çıkmayı",
+    "Arkadaşına yardım etmeyi",
+    "Eşyalarını paylaşmayı"
+   ],
+   "explanation": "Karga başkalarının tüyleriyle süslenir. Bunlar ilk rüzgârda gider, geriye kendisi kalır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Âşık, sevdiği kıza kavuşmak için yedi dağ aştı; vardığında onun başkasına verildiğini öğrendi.” Bu olay halk hikâyelerinin hangi özelliğini yansıtır?",
+   "options": [
+    "Kavuşmayı engelleyen durumlar",
+    "Hayvanların konuşturulması",
+    "Bilimsel bilgi verilmesi",
+    "Kişilerin tanrı sayılması"
+   ],
+   "explanation": "Halk hikâyelerinde âşıkların önüne çoğu zaman engeller çıkar. Kahraman bu engellerle sınanır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Er meydanında sordular: ‘Korkmaz mısın?’ Dedi ki: ‘Yurdum ağlarken ben gülemem.’” Kahramanın öne çıkan yönü nedir?",
+   "options": [
+    "Yurt sevgisi",
+    "Alaycı oluşu",
+    "Para düşkünlüğü",
+    "Kararsızlığı"
+   ],
+   "explanation": "Kahraman kendi korkusunu değil, yurdunun acısını düşünüyor."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Eşek, sırtındaki tuz suda eriyince hafifledi. Ertesi gün sünger yüklüyken yine suya girdi, yükü ağırlaştı.” Eşeğin hatası nedir?",
+   "options": [
+    "Her durumda aynı yolu denemesi",
+    "Suyun soğuk olduğunu bilmemesi",
+    "Yük taşımayı reddetmesi",
+    "Yolu başkasına sorması"
+   ],
+   "explanation": "Tuz suda erir, sünger ise su çeker. İlk gün işe yarayan yol ikinci gün zarar vermiştir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "Leyla ile Mecnun gibi bir mesnevide olayların beyitlerle uzun uzun anlatılabilmesini en çok ne kolaylaştırır?",
+   "options": [
+    "Her beytin ayrı uyaklanması",
+    "Dizelerin ölçüsüz yazılması",
+    "Tek bir beyitten oluşması",
+    "Bütün beyitlerin aynı uyağı"
+   ],
+   "explanation": "Mesnevide uyak her beyitte değişir. Şair tek uyağa bağlı kalmadığı için binlerce beyit yazabilir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "prompt": "“Han oğluna üç ok verdi: ‘Birini kırarsın, üçünü birden kıramazsın.’” Bu destan parçasında verilen öğüt nedir?",
+   "options": [
+    "Birlik olmak güç verir.",
+    "Silah taşımak tehlikelidir.",
+    "Gençler büyüklerini dinlemez.",
+    "Ok atmak sabır ister."
+   ],
+   "explanation": "Tek ok kolay kırılır, bir arada tutulan oklar kırılmaz. Kardeşlerin birlik olması istenir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Fabllarda hayvanların kurnaz, tembel ya da kibirli gösterilmesi, insan davranışlarını düşündürmek içindir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Hayvanlar insan özelliklerini temsil eder. Okur, onların hatalarında kendini görür."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Bir destanda geçen her olay, tarihî belge gibi olduğu şekliyle doğru kabul edilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Destanlar gerçek olaylardan doğabilir ama halkın hayal gücüyle zenginleşir ve değişir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Dedemin saatini kurdum bu sabah; / tik takları hâlâ onun adımları.” Bu dizelerde öne çıkan duygu nedir?",
+   "options": [
+    "Özlem",
+    "Öfke",
+    "Kıskançlık",
+    "Korku"
+   ],
+   "explanation": "Saatin sesi dedenin yürüyüşünü hatırlatıyor. Kişi, artık yanında olmayan dedesini özlüyor."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Bu toprakta yatan her taş / bir nefer gibi nöbet tutar.” Bu dizelerde işlenen tema hangisidir?",
+   "options": [
+    "Vatan sevgisi",
+    "Yalnızlık korkusu",
+    "Şehir özlemi",
+    "Aşk acısı"
+   ],
+   "explanation": "Taşlar nöbet tutan askerlere benzetilmiş. Vatanın her parçasının korunduğu anlatılıyor."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Yavrum, ata binmeden önce atına su ver; söz vermeden önce iki kez düşün.” Bilge bir kişinin bu öğüdü neyi vurgular?",
+   "options": [
+    "Hazırlıklı ve ölçülü olmayı",
+    "Atları şehirden uzak tutmayı",
+    "Hiç kimseye söz vermemeyi",
+    "Her işi hızlıca bitirmeyi"
+   ],
+   "explanation": "İki öğütte de bir işe başlamadan önce düşünmek ve hazırlanmak istenir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Oba, gencin adını koymadı; ‘Önce bir yiğitlik göster.’ dediler.” Bu parçadaki gelenek neyi gösterir?",
+   "options": [
+    "Adın emekle kazanıldığını",
+    "Gençlerin sevilmediğini",
+    "Adların yasak olduğunu",
+    "Obanın kalabalık olduğunu"
+   ],
+   "explanation": "Dede Korkut Hikâyeleri’nde de genç, bir kahramanlık gösterdikten sonra ad alır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Mektep çıkışı babamın dükkânına uğrar, camdan bakar, içeri girmeye utanırdım.” Bu cümlede anlatan kişinin duygusu nedir?",
+   "options": [
+    "Çekingenlik",
+    "Kibir",
+    "Öfke",
+    "Umutsuzluk"
+   ],
+   "explanation": "Çocuk babasını görmek istiyor ama içeri giremiyor. “Utanırdım” sözü çekingenliği gösterir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Haykır ey millet, uyan; / susmak zincire boyun eğmektir!” Bu dizeler hangi anlayışla yazılmıştır?",
+   "options": [
+    "Toplumu harekete geçirme",
+    "Yalnızca ses güzelliği arama",
+    "Doğayı olduğu gibi betimleme",
+    "Çocukları uyutma"
+   ],
+   "explanation": "Şair doğrudan millete sesleniyor. Amacı, toplumu özgürlük için uyandırmaktır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "Bir yazar “Güneş, denize mor bir hüzün döküyordu; ufuk hasta bir gül gibiydi.” diye yazıyor. Bu anlatım için hangisi söylenebilir?",
+   "options": [
+    "Süslü ve sanatlı bir dil vardır.",
+    "Konuşma dili kullanılmıştır.",
+    "Olay hızla ilerlemektedir.",
+    "Bilimsel terimlere yer verilmiştir."
+   ],
+   "explanation": "Hüzün dökmek ve hasta gül gibi benzetmeler, süslü bir anlatım kurar. Servetifünun yazarları böyle bir dili severdi."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "prompt": "“Köy odasında sıra geceye geldi mi herkes susar, Hasan Emmi anlatırdı.” Bu cümle hangi geleneği gösterir?",
+   "options": [
+    "Sözlü anlatım geleneğini",
+    "Gazete okuma alışkanlığını",
+    "Tiyatro sahneleme işini",
+    "Mektupla haberleşmeyi"
+   ],
+   "explanation": "Hikâyeler köy odalarında anlatılarak kuşaktan kuşağa geçmiştir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "“Kitabın sayfaları arasında kuruttuğun gül hâlâ kokuyor.” cümlesinde geçmişe duyulan bir bağlılık sezilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Kurutulmuş gül bir anıyı taşır. Kokusunun sürmesi, anının yaşadığını düşündürür."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.2",
+   "type": "tf",
+   "prompt": "Bir hikâyede öğüt doğrudan söylenmiyorsa o hikâyenin iletisi yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İleti çoğu zaman kişilerin yaşadıklarından sezdirilir. Okur onu kendisi bulur."
   }
  ]
 }

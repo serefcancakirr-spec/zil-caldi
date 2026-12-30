@@ -6,13 +6,13 @@
 = Hayalî | Meddah | Pişekâr | Kavuklu
 > Meddah tek başına hikâye anlatır. Pişekâr ve Kavuklu ise orta oyununun kişileridir.
 ? Karagöz ile orta oyununun ortak özelliği hangisidir?
-= Yazılı bir metne bağlı kalmadan oynanması | Perdede tasvirlerle oynatılması | Tek kişiyle oynanması | Batı tiyatrosundan alınması
+= Yazılı metne bağlı kalınmaması | Perdede tasvirlerle oynatılması | Tek kişiyle oynanması | Batı tiyatrosundan alınması
 > İkisi de doğaçlamaya ve söz komiğine dayanan geleneksel Türk tiyatrosu ürünleridir.
 ? Aşağıdakilerden hangisi özel mektubun bölümlerinden biri değildir?
-= Kaynakça | Hitap | Tarih | İmza
+= Kaynakça | Hitap sözü | Tarih | İmza
 > Mektup tarih, hitap, giriş, gelişme, sonuç ve imzadan oluşur. Kaynakça bilimsel yazılarda bulunur.
 ? Dramda konuşma metinlerinin yanında yer alan, oyuncunun hareketini belirten açıklamalar ne işe yarar?
-= Oyunun nasıl canlandırılacağını gösterir. | Oyunun yazarını tanıtır. | Seyircinin alkış zamanını belirler. | Oyunun ölçüsünü ve uyağını düzenler.
+= Oyunun nasıl oynanacağını gösterir. | Oyunun yazarını tanıtır. | Seyircinin alkış zamanını belirler. | Oyunun ölçüsünü ve uyağını düzenler.
 > Bu açıklamalara sahne yönergesi (parantez içi bilgi) denir.
 # TDE4.3 @ Bir Diyeceğim Var!
 ? Öğretmene gönderilecek bir e-postada “konu” satırına yazılacak en uygun ifade hangisidir?
@@ -38,7 +38,7 @@ F Karagöz oyununda Karagöz okumuş, süslü konuşan kişiyi; Hacivat ise halk
 = Atışma | Gazel | Münazara | Taşlama
 > Atışma saz eşliğinde yapılır. Âşıkların söz ustalığını ve hazırcevaplığını gösterir.
 ? Dîvânu Lugâti’t-Türk’ün yalnızca bir sözlük sayılmamasının nedeni nedir?
-= Atasözü, şiir ve kültür bilgileri de içermesi | Bütünüyle manzum yazılması | Yalnızca coğrafi haritalardan oluşması | Bir romanın bölümlerini içermesi
+= Şiir ve kültür bilgisi de içermesi | Bütünüyle manzum yazılması | Yalnızca coğrafi haritalardan oluşması | Bir romanın bölümlerini içermesi
 > Eserdeki savlar (atasözleri), koşuklar ve harita, dönemin kültürünü tanıtan önemli kaynaklardır.
 ? “Toprak Ana” ve “Gün Olur Asra Bedel” gibi eserleriyle Türk dünyası edebiyatının önemli temsilcisi olan yazar kimdir?
 = Cengiz Aytmatov | Şehriyar | Bahtiyar Vahapzade | Abdullah Tukay
@@ -58,7 +58,7 @@ F Dîvânu Lugâti’t-Türk, Araplara Farsça öğretmek amacıyla yazılmışt
 > Eserin amacı Araplara Türkçe öğretmek ve Türkçenin zengin bir dil olduğunu göstermektir.
 # TDE2.3 @ Yaşamın İzinde
 ? Olayları bilen, kahramanların aklından geçenleri de anlatan anlatıcıya ne ad verilir?
-= İlahi (hâkim) anlatıcı | Gözlemci anlatıcı | Kahraman anlatıcı | Tanık anlatıcı
+= İlahi anlatıcı | Gözlemci anlatıcı | Kahraman anlatıcı | Tanık anlatıcı
 > Gözlemci anlatıcı yalnızca dışarıdan görüneni, kahraman anlatıcı yalnızca kendi yaşadığını anlatır.
 ? Anadolu sahasında yazılan ilk şair tezkiresi hangisidir?
 = Heşt Behişt | Mecalisü’n-Nefais | Kitab-ı Bahriye | Seyahatname
@@ -77,7 +77,7 @@ F Dîvânu Lugâti’t-Türk, Araplara Farsça öğretmek amacıyla yazılmışt
 = Birini merakla beklediği | Çok yorgun olduğu | Başka bir eve taşınacağı | Saatini yolda kaybettiği
 > Yazar duyguyu söylemez, davranışlarla sezdirir (gösterme tekniği).
 ? Romandaki bir karakterle mülakat hazırlanırken sorulacak en uygun soru hangisidir?
-= “O gece evden ayrılmaya sizi iten neydi?” | “Kitabınız kaç sayfadan oluşuyor?” | “Kitabın kapağını kim çizdi?” | “Kitap hangi şehirde basıldı?”
+= “O gece evden ayrılmaya sizi iten neydi?” | “Kitabınız toplam kaç sayfadan oluşuyor?” | “Kitabın kapağını kim çizdi?” | “Kitap hangi şehirde basıldı?”
 > Soru karakterin duygu ve kararlarını açığa çıkarmalıdır. Öbürleri kitabın basımıyla ilgilidir.
 T Biyografide bilgiler belgelere ve tanıklara dayanmalıdır.
 > Yazar kişiyi övmek ya da yermek yerine nesnel olmaya çalışmalıdır.
@@ -114,3 +114,122 @@ F Bir belgesel afişinde uzun paragraflarla bütün konu ayrıntılı anlatılma
 > Afişte kısa, çarpıcı söz ve görsel kullanılır. Amaç dikkat çekmek ve merak uyandırmaktır.
 T Komedya, toplumun ve insanların aksayan yönlerini güldürerek gösterir.
 > Molière’in Cimri adlı oyunu tanınmış bir örnektir. Güldürürken düşündürmek amaçlanır.
+# TDE2.2 @ Bir Diyeceğim Var!
+? “HACİVAT: Efendim, bendeniz müşkülpesent değilim. KARAGÖZ: Ne! Müşteri pestili mi?” Bu konuşmada gülmeceyi sağlayan nedir?
+= Sözün yanlış anlaşılması | Kişilerin kavga etmesi | Perdenin birden kararması | Olayın tekrar edilmesi
+> Karagöz “müşkülpesent” sözünü bildiği seslere benzetiyor. Gülmece bu yanlış anlamadan doğar.
+? “Canım anneciğim, buranın ekmeği de güzel ama senin tandırın kokusu yok.” Mektubu yazan kişi aslında neyi söylemektedir?
+= Evini özlediğini | Ekmek pişirmeyi öğrendiğini | Yemekleri hiç beğenmediğini | Eve dönmek istemediğini
+> Ekmek bir bahanedir. Tandır kokusu, annesini ve evini hatırlatır.
+? “Bilgilerinize sunar, gereğini saygılarımla arz ederim.” cümlesi hangi metnin sonunda yer alır?
+= Kaymakamlığa yazılan dilekçenin | Kardeşe yazılan mektubun | Günlüğe yazılan bir notun | Arkadaşa atılan bir mesajın
+> Bu ağırbaşlı kalıp, bir üst makama yazılan dilekçelerde kullanılır.
+? “Hocam slm, ödevi yarın atsam olur mu, tşk :)” Bu e-postada düzeltilmesi gereken ilk şey nedir?
+= Resmî olmayan dil | Çok uzun paragraflar | Yabancı kaynak adları | Fazla resmî hitap
+> Kısaltma ve emoji, öğretmene yazılan bir e-postaya uygun değildir. Hitap ve cümleler özenli olmalıdır.
+? “Sana yazıp yırttığım mektuplar, gönderdiklerimden daha çok.” diyen biri için ne söylenebilir?
+= Duygusunu açmakta zorlanıyor. | Kâğıtlarını boşa harcıyor. | Mektup yazmayı sevmiyor. | Adresi sürekli unutuyor.
+> Yırtılan mektuplar, söylenemeyen duyguları gösterir.
+? “Sokağımızdaki lamba üç haftadır yanmıyor; akşamları karanlıkta yürüyoruz. Onarılmasını istiyorum.” Bu dilekçede eksik olan hangisidir?
+= Sokağın adı ve adresi | Yazılma nedeni | Yazanın isteği | Sorunun ne olduğu
+> Sorun ve istek var ama hangi sokak olduğu yazılmamış. Kurum, lambayı bulmak için adresi bilmelidir.
+? Karagöz oyununda Laz, Acem, Tuzsuz Deli Bekir gibi kişilerin perdeye gelmesi en çok neyi yansıtır?
+= Osmanlı toplumunun çeşitliliğini | Oyunun yazılı metnini | Hayalînin aile bireylerini | Avrupa tiyatrosunun etkisini
+> Her tip kendi şivesi ve kıyafetiyle gelir. Perde, İstanbul’un renkli mahalle hayatını gösterir.
+? “Efendim, kusurumuz olduysa affola!” sözü Karagöz oyununun hangi bölümünde söylenir?
+= Bitiş | Mukaddime | Muhavere | Fasıl
+> Karagöz, oyunun sonunda bu sözle seyirciden özür diler. Bölüme bitiş denir.
+? “BABA: (Gazeteden başını kaldırmadan) Aferin oğlum.” Ayraçtaki bilgi babanın hangi tutumunu gösterir?
+= İlgisizliğini | Gururunu | Heyecanını | Öfkesini
+> Baba “aferin” diyor ama oğluna bakmıyor bile. Hareketi, sözünün içten olmadığını gösteriyor.
+T Belediye başkanlığına yazılan bir istek yazısı “rica ederim” yerine “arz ederim” sözüyle bitirilmelidir.
+> Vatandaş, bir makama isteğini “arz eder”. “Rica ederim” ise üst makamın alt makama yazdığı yazılarda kullanılır.
+F “Sevgili dostum, mektubunu alınca dünyalar benim oldu.” cümlesi bir dilekçe için uygundur.
+> Bu içten söyleyiş özel mektuba uygundur. Dilekçede resmî bir dil kullanılır.
+# TDE2.2 @ Kültür Yolculuğu
+? “Bozkırda çadırın kapısı doğuya açılır; güneş önce konuğa, sonra bize doğar.” Bu cümle hangi değeri anlatır?
+= Konukseverliği | Kahramanlığı | Tutumluluğu | Rekabeti
+> Güneşin önce konuğa doğması, konuğa verilen önceliği anlatır.
+? “Ninem, çeyiz sandığını her bayram açar, içindekilere dokunmadan geri kapatırdı.” Bu anı cümlesinden ninesi için ne çıkarılabilir?
+= Geçmişine bağlı biridir. | Eşyalarını satmak ister. | Bayramları hiç sevmez. | Sandığın yerini unutur.
+> Dokunmadan bakıp kapatması, sandıktakilerin onun için birer anı olduğunu gösterir.
+? “Az milleti çok kıldım, aç milleti tok kıldım.” Orhun Abideleri’ndeki sözlerden uyarlanan bu cümlede kağan neyi anlatır?
+= Halkı için yaptıklarını | Komşusuyla barışını | Yazıyı bulduğunu | Göçün nedenini
+> Kağan, halkını çoğaltıp doyurduğunu söyleyerek millete hesap verir.
+? “Yıllar önce o meydanda ilk kez kopuz dinledim. Hâlâ o ses gelir kulağıma.” Bu parçanın anı türünden olduğunu gösteren nedir?
+= Geçmişte yaşananın anlatılması | Kopuzun tanımının verilmesi | Olayların hayal ürünü olması | Okura öğüt verilmesi
+> Yazar başından geçen bir olayı yıllar sonra, kendi duygusuyla anlatıyor.
+? Kırgız, Kazak ve Türk ninnilerinde benzer sözlerin geçmesi en çok neyi düşündürür?
+= Ortak bir kültür kökenini | Aynı şairin yazdığını | Ninnilerin yeni olduğunu | Yazılı bir yasanın varlığını
+> Aynı dil ailesinden gelen topluluklar, sözlü kültürlerini de ortak bir kökten taşımıştır.
+? “Sözüm sana saz dostum, / Tellerin mi paslandı, / Dilin mi yok bu akşam?” Atışmada âşık bu sözlerle ne yapmaktadır?
+= Rakibine takılıp onu kışkırtmaktadır. | Sazını tamir ettirmek istemektedir. | Dinleyicilere veda etmektedir. | Bir destanın sonunu anlatmaktadır.
+> Atışmada âşıklar birbirine takılır. Karşı tarafın aynı ayakla cevap vermesi beklenir.
+? “Dil bir köprüdür; yıkılırsa iki yakanın çocukları birbirine yalnızca el sallar.” Bu cümlede köprünün yıkılması ne anlama gelir?
+= Anlaşma bağının kopması | Nehrin suyunun taşması | Yolun onarıma alınması | Çocukların taşınması
+> Köprü, insanları birbirine bağlayan dildir. Ortak dil kaybolursa kuşaklar ve topluluklar anlaşamaz.
+? “Çevrim içi gezide halının her düğümünü yakından gördüm ama yününün kokusunu duyamadım.” Bu cümlede çevrim içi gezinin hangi yönleri verilmiştir?
+= Bir üstünlüğü ve bir eksiği | Yalnızca üstünlükleri | Yalnızca hoşa gitmeyen eksikleri | Ücreti ve süresi
+> Ayrıntıyı yakından görmek üstünlük, dokunup koklayamamak eksikliktir.
+T “Türk’ün dili tektir, lehçeleri çiçek çiçektir.” sözü, Türkçenin farklı kollarını bir zenginlik olarak görür.
+> Lehçeler çiçeklere benzetilmiş. Aynı kökten gelen farklı renkler gibi anlatılıyor.
+F Anı yazarı, bir olayı anlatırken olayın geçtiği dönem hakkında hiç bilgi vermez.
+> Anılar kişisel olsa da dönemin yaşayışı, âdetleri ve olayları hakkında ipuçları taşır.
+# TDE2.2 @ Yaşamın İzinde
+? “Kapı açıldı. Uzun boylu bir adam girdi, şapkasını masaya koydu, bir şey demeden oturdu.” Bu parçada hangi anlatıcı vardır?
+= Gözlemci anlatıcı | Kahraman anlatıcı | İlahi (hâkim) anlatıcı | İkinci kişili anlatıcı
+> Anlatıcı yalnızca dışarıdan görüneni aktarıyor. Adamın düşüncelerini söylemiyor.
+? “O gün okula gitmedim. Annem anlamasın diye çantamı sırtıma takıp sokaklarda dolaştım.” Bu parçada hangi anlatıcı vardır?
+= Kahraman anlatıcı | Gözlemci anlatıcı | İlahi (hâkim) anlatıcı | Sahne dışı anlatıcı
+> Olayı yaşayan kişi “ben” diliyle kendisi anlatıyor.
+? “Zeynep gülümsedi. İçinden ‘Keşke hiç gelmeseydim.’ diyordu ama bunu kimse bilmiyordu.” Bu anlatıcı neden ilahi anlatıcıdır?
+= Kişinin içinden geçeni bildiği için | Olayı kendi başından geçirdiği için | Yalnızca görüneni aktardığı için | Okurla karşılıklı konuştuğu için
+> Kimsenin bilmediği bir düşünceyi anlatabilen anlatıcı, her şeyi bilen ilahi anlatıcıdır.
+? “Hacı Bey her sabah dükkânını açar, kasayı sayar, kapatır, yine sayardı.” Bu cümle Hacı Bey’in hangi yönünü sezdirir?
+= Paraya düşkünlüğünü | Sabahları geç kalktığını | Müşterilerini sevdiğini | Dükkânını kapatacağını
+> Kasayı tekrar tekrar sayması, aklının sürekli parada olduğunu gösterir.
+? “1950’de Konya’da doğdu. İlkokulu köyünde okudu. İlk kitabını otuz yaşında yayımladı.” Bu metnin türü ve anlatımı nasıldır?
+= Biyografi, nesnel anlatım | Otobiyografi, öznel anlatım | Mülakat, soru-cevap anlatımı | Roman, sanatlı anlatım
+> Bir kişinin hayatı üçüncü kişi ağzından ve kanıtlanabilir bilgilerle veriliyor.
+? “– İlk şiirinizi ne zaman yazdınız? – On yaşındaydım; defterimi annem saklamış.” Bu parça hangi türdendir?
+= Mülakat | Tezkire | Biyografi | Tiyatro
+> Bir kişiye sorular sorulup cevapları aktarılıyor. Bu, mülakatın özelliğidir.
+? “Yağmur camları dövüyor, soba tütüyor, duvardaki takvim iki yıl öncesini gösteriyordu.” Bu betimleme okurda en çok hangi izlenimi uyandırır?
+= Terk edilmişlik ve hüzün | Bayram sevinci ve telaş | Zenginlik ve gösteriş | Yarış heyecanı ve hız
+> Eski takvim, tüten soba ve yağmur, zamanın durduğu, ilgisiz kalmış bir ev izlenimi verir.
+? “Selim romanın başında kimseye güvenmez; sonunda evinin anahtarını komşusuna bırakır.” Bu değişim Selim için neyi gösterir?
+= Gelişen bir karakter olduğunu | Tek yönlü bir tip olduğunu | Romanın anlatıcısı olduğunu | Olaylardan hiç etkilenmediğini
+> Selim yaşadıklarıyla değişiyor. Değişen, çok yönlü kişilere karakter denir.
+T “Ben bu şehre yirmi yıl önce, bir bavulla geldim.” diye başlayan bir hayat hikâyesi otobiyografi olabilir.
+> Kişi kendi hayatını “ben” diliyle anlatıyor. Bu, otobiyografinin özelliğidir.
+F Radyo tiyatrosunda bir kapı gıcırtısı duyulması, dinleyiciye olay hakkında hiçbir bilgi vermez.
+> Ses efektleri dinleyicinin sahneyi hayal etmesini sağlar. Gıcırtı, birinin girip çıktığını düşündürür.
+# TDE2.2 @ Hayatın Aynası
+? “KEREM: (Valizini saklamaya çalışır.) Bir yere gitmiyorum anne, odamı topluyordum.” Ayraçtaki açıklama seyirciye neyi sezdirir?
+= Kerem’in doğruyu söylemediğini | Annenin evden taşınacağını | Kerem’in odasını çok sevdiğini | Annenin valizi hazırladığını
+> Kerem’in hareketi, söylediğiyle çelişiyor. Tiyatroda anlam, sözle hareketin birlikte okunmasından çıkar.
+? “İki tabak koydu sofraya. Birini, her akşam yaptığı gibi, dolu kaldırdı.” Bu küçürek hikâyede sezdirilen nedir?
+= Birinin yokluğunun kabullenilmediği | Yemeğin tadının beğenilmediği | Sofraya yeni konukların geldiği | Tabakların kırılıp yenilendiği
+> İkinci tabağın sahibi artık yoktur. Kişi yine de her akşam onun yerini hazırlar.
+? “Çocuk denizi çizdi. Öğretmen ‘Mavi değil bu.’ dedi. Çocuk ‘Babam gittiği gündü.’ dedi.” Bu hikâyede denizin rengi neyi yansıtır?
+= Çocuğun üzüntüsünü | Boyaların bitmesini | Havanın güzelliğini | Resim dersinin zorluğunu
+> Çocuk denizi gördüğü gibi değil, hissettiği gibi boyamıştır.
+? “CİMRİ: Bir mum mu? İki kişi aynı mumla göremez mi canım!” Bu replik en çok hangi tiyatro türüne uygundur?
+= Komedya | Tragedya | Belgesel | Ağıt
+> Cimrilik abartılarak gülünç gösteriliyor. İnsanın kusurunu güldürerek anlatan tür komedyadır.
+? Bir oyunun başında sahnede boş bir sandalye durur ve kimse ona oturmaz. Seyirci bu sandalyeden en çok ne çıkarabilir?
+= Beklenen ya da yitirilen biri vardır. | Oyuncular sahneye çıkmak istememiştir. | Dekor yanlışlıkla unutulmuştur. | Oyun açık havada geçmektedir.
+> Tiyatroda eşya da anlam taşır. Kimsenin oturmadığı sandalye, olmayan birini düşündürür.
+? “DOKTOR: İyileşecek. (Hemşireye bakar, başını yavaşça iki yana sallar.)” Seyirci hangi gerçeği öğrenir?
+= Hastanın durumunun kötü olduğunu | Doktorun işten ayrılacağını | Hemşirenin işe yeni başladığını | Hastanın taburcu olacağını
+> Söz umut veriyor ama baş hareketi tersini söylüyor. Seyirci gerçeği hareketten anlar.
+? “Kara kışta buzulda yürüyen bir ayı… Ekran karardı: ‘Bu buzul artık yok.’” Belgeselin bu sahnesi seyirciyi en çok neye yöneltir?
+= İklim değişikliğini düşünmeye | Ayıları evde beslemeye | Kış sporlarına başlamaya | Komik bir olaya gülmeye
+> Buzulun yok olduğu bilgisi, iklim değişikliğinin sonucunu çarpıcı biçimde gösterir.
+? “Kapıcı her sabah ona ‘Günaydın müdür bey.’ derdi. Emekli olduğu gün kapıcı yalnızca ‘Günaydın.’ dedi.” Bu hikâye neyi düşündürür?
+= Saygının makama gösterilebildiğini | Kapıcının işini çok sevdiğini | Emekliliğin eğlenceli olduğunu | Sabahları erken kalkılması gerektiğini
+> “Müdür bey” sözü makamla birlikte kaybolur. Saygının kişiye mi makama mı olduğu sorgulanır.
+T Bir oyunda ışığın yavaşça kararması, seyirciye zamanın geçtiğini ya da ortamın değiştiğini anlatabilir.
+> Işık, tiyatroda sözsüz bir anlatım aracıdır.
+F “Adını koymuşlardı. Beşik hâlâ boş.” gibi kısa bir metin, okura hiçbir duygu veremez.
+> Az söz, büyük bir kaybı düşündürebilir. Küçürek hikâye boşlukları okura bırakır.

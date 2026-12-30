@@ -613,7 +613,7 @@
    "theme": "1. Okul Hayatı ve Eğitim",
    "prompt": "Which one is an extracurricular activity?",
    "options": [
-    "Joining the robotics club after school",
+    "Joining the robotics club",
     "Taking a maths exam",
     "Listening to a history lesson",
     "Doing classwork"
@@ -712,7 +712,7 @@
    "theme": "2. Sınıf Hayatı ve Öğrenme",
    "prompt": "What do you do when you “summarise” a text?",
    "options": [
-    "You write its main points in a short way.",
+    "You write its main points.",
     "You copy every sentence.",
     "You translate it into Turkish.",
     "You read it aloud."
@@ -847,7 +847,7 @@
     "will have improved",
     "improves",
     "improved",
-    "is improving"
+    "has been improving"
    ],
    "explanation": "“By next year” gelecekte belirli bir zamana kadar tamamlanacak eylemi gösterir: will have + V3."
   },
@@ -1253,7 +1253,7 @@
    "options": [
     "Cutting down large areas of trees",
     "Planting new trees in a city",
-    "Protecting wild animals",
+    "Protecting wild animals in forests",
     "Cleaning rivers and lakes"
    ],
    "explanation": "“Deforestation” ormansızlaşmadır."
@@ -1284,7 +1284,7 @@
    "theme": "7. Doğa ve Küresel Sorunlar",
    "prompt": "What is a “water shortage”?",
    "options": [
-    "A situation with not enough water",
+    "Not having enough water",
     "A very big wave in the sea",
     "A machine that cleans water",
     "A long river"

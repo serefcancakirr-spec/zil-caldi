@@ -162,19 +162,19 @@ T Özdeş pillerin paralel bağlanması, her bir pilden çekilen akımı azaltı
 = Akım aşırı artınca devreyi kesmek | Gerilimi iki katına çıkarmak | Elektrik faturasını azaltmak | Doğru akımı değişken akıma çevirmek
 > Kısa devre ya da aşırı yüklenmede artan akım kabloları ısıtır ve yangın çıkarabilir.
 ? Çoklu bir prize aynı anda ısıtıcı, ütü ve fırın takılması neden tehlikelidir?
-= Kablodan geçen toplam akım çok artar. | Prizin gerilimi sıfıra düşer. | Cihazlar birbirini mıknatıslar. | Kablodaki direnç yok olur.
+= Kablodan geçen toplam akım çok artar. | Prizdeki gerilim aniden sıfıra düşer. | Cihazlar birbirini mıknatıslar. | Kablodaki direnç yok olur.
 > Cihazlar paralel bağlıdır ve akımları toplanır. Kablo aşırı ısınıp yangın çıkarabilir.
 F Yalıtımı bozulmuş bir kablo, fişe takılıyken bantlanabilir.
 > Önce fiş çekilmeli ya da sigorta kapatılmalıdır. Hasarlı kablo yenisiyle değiştirilmelidir.
 # FİZ.10.3.7
 ? Topraklı bir fişi topraksız prizden ayıran özellik nedir?
-= Üçüncü bir iletken bağlantısının olması | Daha renkli bir gövdesinin olması | Yalnızca pille çalışması | Gerilimi yarıya indirmesi
+= Üçüncü bir bağlantısının olması | Daha renkli bir gövdesinin olması | Yalnızca pille çalışması | Gerilimi yarıya indirmesi
 > Üçüncü iletken, cihazın metal gövdesini toprağa bağlar.
 ? Yıldırımın binaya zarar vermesini önleyen paratoner nasıl çalışır?
 = Yükleri iletken yolla toprağa aktarır. | Bulutları binadan uzaklaştırır. | Yıldırımı yalıtkan ucuyla geri iter. | Yıldırımı şehir elektriğine çevirir.
 > Sivri uçlu metal çubuk, kalın bir iletkenle toprağa bağlıdır. Yük binaya zarar vermeden toprağa geçer.
 ? Akaryakıt tankerlerinin arkasından yere değen zincir sarkıtılmasının amacı nedir?
-= Biriken elektrik yükünü toprağa aktarmak | Tankerin hızını düşürmek | Tankerin ağırlığını azaltmak | Yolun ıslak olup olmadığını ölçmek
+= Elektrik yükünü toprağa aktarmak | Tankerin hızını düşürmek | Tankerin ağırlığını azaltmak | Yolun ıslak olup olmadığını ölçmek
 > Sürtünmeyle biriken yükler kıvılcım çıkarıp yakıtı tutuşturabilir. Zincir topraklama sağlar.
 T Dünya çok büyük olduğu için topraklamayla kendisine gelen yükleri kolayca alabilir.
 > Aktarılan yük Dünya’nın yük dengesini fark edilir biçimde değiştirmez.

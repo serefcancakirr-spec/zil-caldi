@@ -80,7 +80,7 @@
    "outcome": "BİY.10.1.4",
    "prompt": "Okyanus tabanındaki sıcak su bacalarında güneş ışığı hiç yoktur; buna rağmen burada besin üreten bakteriler yaşar. Bu bakteriler besin üretmek için gereken enerjiyi nereden sağlar?",
    "options": [
-    "İnorganik maddelerin (ör. hidrojen sülfür) oksitlenmesinden",
+    "İnorganik maddelerin oksitlenmesinden",
     "Derin sudaki zayıf güneş ışığından",
     "Başka canlıları yiyerek elde ettikleri besinlerden",
     "Sıcak suyun hareket enerjisinden"
@@ -164,7 +164,7 @@
    "outcome": "BİY.10.1.8",
    "prompt": "Bir beslenme etiketinde 1 g yağın yaklaşık 9 kcal, 1 g karbonhidratın yaklaşık 4 kcal enerji verdiği yazıyor. Bu bilgiye göre hangisi söylenebilir?",
    "options": [
-    "Aynı kütlede yağ, karbonhidrattan iki katından fazla enerji verir.",
+    "Aynı kütlede yağ, karbonhidrattan çok enerji verir.",
     "Aynı kütlede karbonhidrat, yağdan daha fazla enerji verir.",
     "Yağ ve karbonhidrat aynı kütlede eşit enerji verir.",
     "Yağlar vücutta hiç enerji kaynağı olarak kullanılmaz."
@@ -236,7 +236,7 @@
    "outcome": "BİY.10.2.2",
    "prompt": "Bir orman yangınından sonra yanan alan önce otlarla, birkaç yıl sonra çalılarla, onlarca yıl sonra da yeniden ağaçlarla kaplanıyor. Bu süreç nedir?",
    "options": [
-    "Süksesyon (ekolojik ardışıklık)",
+    "Süksesyon (ardışıklık)",
     "Mutasyon (kalıtsal değişim)",
     "Fotosentez (besin üretimi)",
     "Göç (yer değiştirme)"
@@ -512,7 +512,7 @@
    "outcome": "BİY.10.1.4",
    "prompt": "Topraktaki nitrifikasyon bakterileri azot döngüsüne nasıl katkı sağlar?",
    "options": [
-    "Amonyağı nitrit ve nitrata dönüştürerek",
+    "Amonyağı nitrata dönüştürerek",
     "Nitratı havadaki azota çevirerek",
     "Proteinleri amonyağa parçalayarak",
     "Havadaki azotu proteine çevirerek"
@@ -560,7 +560,7 @@
    "outcome": "BİY.10.1.5",
    "prompt": "İnekler selülozu nasıl sindirebilir?",
    "options": [
-    "Midelerindeki mikroorganizmaların enzimleriyle",
+    "Midelerindeki mikroorganizmalarla",
     "Tükürüklerindeki pepsinle",
     "Karaciğerlerinde üretilen selülazla",
     "İnce bağırsaktaki safra tuzlarıyla"
@@ -635,7 +635,7 @@
     "Mitokondri matriksinde",
     "Sitoplazmada",
     "Kloroplastta",
-    "Ribozomda"
+    "Golgi cisimciğinin içinde"
    ],
    "explanation": "Glikoliz sitoplazmada, sitrik asit döngüsü mitokondri matriksinde, elektron taşıma sistemi iç zarda gerçekleşir."
   },
@@ -728,8 +728,8 @@
    "outcome": "BİY.10.1.9",
    "prompt": "Etil alkol fermantasyonunun son ürünleri hangileridir?",
    "options": [
-    "Etil alkol ve karbondioksit",
-    "Laktik asit ve oksijen",
+    "Alkol ve karbondioksit",
+    "Laktik asit ve karbondioksit",
     "Etil alkol ve oksijen",
     "Glikoz ve su"
    ],
@@ -741,7 +741,7 @@
    "prompt": "Sütün yoğurda dönüşmesini hangi canlılar sağlar?",
    "options": [
     "Laktik asit bakterileri",
-    "Bira mayaları",
+    "Bira mayaları ve virüsler",
     "Nitrit bakterileri",
     "Küf mantarları"
    ],
@@ -776,7 +776,7 @@
    "outcome": "BİY.10.1.10",
    "prompt": "Bazal metabolizma hızı neyi ifade eder?",
    "options": [
-    "Dinlenirken yaşamsal olaylara harcanan enerjiyi",
+    "Dinlenirken harcanan enerjiyi",
     "Spor yaparken harcanan en yüksek enerjiyi",
     "Bir öğünde alınan toplam enerjiyi",
     "Yalnızca sindirim için harcanan enerjiyi"
@@ -800,7 +800,7 @@
    "outcome": "BİY.10.1.10",
    "prompt": "Soğukta istemsizce titrememizin vücuda yararı nedir?",
    "options": [
-    "Kas çalışmasıyla ısı üretilmesi",
+    "Kasların ısı üretmesi",
     "Enerji harcamasının durması",
     "Terlemenin artması",
     "Kan şekerinin depolanması"
@@ -1028,9 +1028,9 @@
    "outcome": "BİY.10.2.5",
    "prompt": "Tür çeşitliliği yüksek bir ekosistemin üstünlüğü nedir?",
    "options": [
-    "Değişimlere karşı daha dayanıklı olması",
+    "Değişimlere daha dayanıklı olması",
     "Hiç enerji kaybetmemesi",
-    "Ayrıştırıcıya ihtiyaç duymaması",
+    "Ayrıştırıcıya hiç ihtiyaç duymaması",
     "Hiçbir türün azalmaması"
    ],
    "explanation": "Bir tür azaldığında görevini başka türler üstlenebilir. Böylece denge daha kolay korunur."
@@ -1232,7 +1232,7 @@
    "outcome": "BİY.10.2.9",
    "prompt": "Bitkisel atık yağların lavaboya dökülmemesinin en önemli nedeni nedir?",
    "options": [
-    "Suyu kirletip arıtmayı zorlaştırması",
+    "Suyu ve toprağı kirletmesi",
     "Suyun sıcaklığını düşürmesi",
     "Lavabonun rengini açması",
     "Suyu asitli hâle getirmesi"

@@ -48,7 +48,7 @@ F Sanayi Devrimi’nden sonra Avrupa’da şehirlerin nüfusu azalmıştır.
 > Fabrikaların açıldığı şehirlere köylerden büyük göç oldu ve şehirler hızla kalabalıklaştı.
 # TAR.11.2.1
 ? Fransız İhtilali’nin başlangıcı sayılan olay hangisidir?
-= Bastille Hapishanesi’nin basılması | Waterloo Savaşı | Viyana Kongresi’nin toplanması | Magna Carta’nın imzalanması
+= Bastille Hapishanesi baskını | Waterloo Savaşı | Viyana Kongresi’nin toplanması | Magna Carta’nın imzalanması
 > Halk 14 Temmuz 1789’da mutlak krallığın simgesi sayılan Bastille’i ele geçirdi.
 ? 1789’da Fransa’da ilan edilen, insanların özgür ve eşit doğduğunu bildiren belge hangisidir?
 = İnsan ve Yurttaş Hakları Bildirisi | Sened-i İttifak | Westphalia Antlaşması | Islahat Fermanı
@@ -90,7 +90,7 @@ F Hicaz Demiryolu tamamen yabancı şirketlerin parasıyla yapılmıştır.
 = Memleket Sandıkları | Düyun-ı Umumiye | Duhan Rejisi | Galata Bankerleri
 > Bu sandıklar 1888’de kurulan Ziraat Bankasının temelini oluşturdu.
 ? Osmanlı’da ham maddenin fabrikalara ucuz ulaşması için en uygun öneri hangisi olurdu?
-= Üretim yerlerini limanlara bağlayan yollar yapmak | Ham maddenin tamamını dışarıya satmak | Ulaşım vergilerini artırmak | Fabrikaları ham maddeden uzağa kurmak
+= Limana bağlanan yollar yapmak | Ham maddenin tamamını dışarıya satmak | Ulaşım vergilerini artırmak | Fabrikaları ham maddeden uzağa kurmak
 > Ulaşım altyapısı gelişince taşıma maliyeti düşer ve üretim kolaylaşır.
 T Osmanlı Devleti ilk dış borcunu Kırım Savaşı sırasında, 1854’te almıştır.
 > Borçlar ödenemeyince 1881’de Düyun-ı Umumiye kurulmuş ve gelirlerin bir bölümüne el konmuştur.
@@ -130,3 +130,71 @@ T Savaş yıllarında erkeklerin cepheye gitmesiyle kadınlar iş hayatında dah
 > 1566’da tamamlanan köprü 1993’te yıkılmış, 2004’te yeniden açılmıştır. UNESCO Dünya Mirası Listesi’ndedir.
 F Osmanlı’da vakıflar yalnızca cami yapmak için kurulurdu.
 > Hastane, okul, çeşme, köprü, aşevi ve hatta hayvanlar için de vakıflar kurulmuştur.
+# TAR.11.1.1
+? 1718 Pasarofça Antlaşması’yla Osmanlı Belgrad’ı bıraktı, 1739’da geri aldı. Bu iki olay 18. yüzyıl için neyi gösterir?
+= Kaybedileni geri alma çabasını | Osmanlı’nın hiç savaşmadığını | Avusturya’nın tamamen yıkıldığını | Balkanların bağımsızlaştığını
+> Bu yüzyılda Osmanlı, Karlofça ve Pasarofça’da kaybettiği yerleri geri almaya çalışmıştır.
+? 1774’te Rusya, Karadeniz’de ticaret gemisi bulundurma hakkı aldı. Bu hak Osmanlı için neden önemliydi?
+= Karadeniz’deki üstünlüğü sona erdiği için | Akdeniz’in tamamı Rusya’nın eline geçtiği için | Rusya artık vergi ödeyeceği için | Boğazlar sonsuza dek kapandığı için
+> Karadeniz uzun süre yalnızca Osmanlı’nın denetimindeydi. Bu antlaşma durumu değiştirdi.
+# TAR.11.1.2
+? Lale soğanının fiyatı hızla artınca devlet fiyatlara sınır koydu. Bu bilgi Lale Devri’nin hangi yönünü yansıtır?
+= Varlıklı kesimin gösteriş merakını | Halkın tamamının çiftçi olmasını | Lalenin ordu için gerekli olmasını | Çiçek ticaretinin yasaklanmasını
+> Lale, zenginliğin simgesi olmuştu. Tek bir soğan için çok yüksek paralar ödeniyordu.
+# TAR.11.1.3
+? 1755’te Portekiz’de papaz ve köylülere “Sarsıntı kaç dakika sürdü, kuyularda su değişti mi?” gibi sorular gönderildi. Bu çalışma neden önemlidir?
+= Depremi verilerle inceleme çabasıdır. | Depremi önceden haber vermiştir. | Lizbon’un yıkılmasını önlemiştir. | Yalnızca vergi toplamak için yapılmıştır.
+> Cevaplar toplanıp karşılaştırılabildi. Bu yüzden deprem biliminin ilk adımlarından sayılır.
+? İki depremi karşılaştıran bir öğrenci “Lizbon’da deprem denizi de vurdu.” yazıyor. İstanbul 1766 sütununa hangisini yazabilir?
+= Camiler, surlar ve çarşılar zarar gördü. | Deniz çekildi ama yapılar zarar görmedi. | Şehir terk edilip başkent taşındı. | Deprem yalnızca kırsalı etkiledi.
+> 1766 depreminde Fatih Camii başta olmak üzere pek çok yapı, surlar ve çarşılar hasar gördü. Onarım yıllarca sürdü.
+# TAR.11.1.4
+? Sanayi Devrimi sırasında Manchester’ın nüfusu kısa sürede birkaç katına çıkmıştır. Bunun başlıca nedeni nedir?
+= Köylerden fabrikalara çalışmaya gelinmesi | Şehirde tarım alanlarının artması | Fabrikaların şehir dışına taşınması | Limanlardaki işlerin tamamen bitmesi
+> Fabrikalar çok sayıda işçiye ihtiyaç duydu. İnsanlar iş bulmak için şehirlere göç etti.
+? 19. yüzyıl başında bir İngiliz fabrikasında 9 yaşındaki çocuklar günde 12 saat çalışıyordu. Bu durum zamanla neyi doğurmuştur?
+= Çalışma saatlerini sınırlayan yasaları | Fabrikaların hepsinin kapanmasını | Çocukların okuldan bütünüyle alınmasını | Buhar makinesinin terk edilmesini
+> İşçilerin ve reformcuların tepkisiyle çocuk emeğini ve çalışma süresini sınırlayan yasalar çıkarıldı.
+# TAR.11.2.1
+? İhtilalden önce Fransa’da soylular vergi vermez, köylü verirdi; ihtilalden sonra “yasa önünde eşitlik” ilan edildi. Bu değişim en çok neyi hedefliyordu?
+= Sınıf ayrıcalıklarını kaldırmayı | Soyluların gelirini artırmayı | Köylünün ödediği vergiyi yükseltmeyi | Kralın yetkisini genişletmeyi
+> Ayrıcalıklar doğuştan geliyordu. İhtilal, herkesin aynı yasalara bağlı olmasını istedi.
+? Fransız İhtilali’ndeki “Egemenlik millete aittir.” ilkesi, hangi yönetim anlayışına karşı çıkmıştır?
+= Mutlak monarşiye | Halk yönetimine | Cumhuriyete | Anayasal düzene
+> Mutlak monarşide yetkinin kaynağı kraldır. İhtilal bu kaynağı millete vermiştir.
+# TAR.11.2.2
+? Tanzimat Fermanı’nda padişah da kanunların üstünlüğünü kabul etti. Bu durum yönetim anlayışında neyi gösterir?
+= Padişahın yetkisinin sınırlanmasını | Padişahlığın tamamen kaldırılmasını | Meclisin hemen açılmasını | Yeniçeri Ocağı’nın kurulmasını
+> Padişah kendi isteğiyle yetkisini kanunla sınırladı. Bu, hukuk devletine doğru önemli bir adımdır.
+# TAR.11.2.3
+? 1855’te Kırım Savaşı sırasında cepheden gelen haber telgrafla başkentlere aynı gün ulaştı. Bu gelişme en çok neyi değiştirdi?
+= Haberin ve kararın hızını | Askerlerin üniformasını | Savaşın yapıldığı bölgeyi | Halkın konuştuğu dili
+> Günler süren haberleşme saatlere indi. Yönetim, cephedeki duruma çabucak karşılık verebildi.
+? Sanayi-i Nefise Mektebi ile Müze-i Hümayun’un aynı dönemde önem kazanması neyi yansıtır?
+= Sanat ve eserleri koruma bilincini | Güzel sanatların okullarda yasaklanmasını | Müzelerin orduya bağlanmasını | Eski eserlerin satılmasını
+> Biri sanatçı yetiştirdi, öbürü eski eserleri topladı. İkisinde de Osman Hamdi Bey’in emeği vardır.
+# TAR.11.2.4
+? “Osmanlı tüccarının birikimi az, bankacılık yeni.” diyen bir öğrenci, sanayileşme için hangi öneriyi vermelidir?
+= Yerli sermayeye uygun kredi sağlamak | Tüccarların tamamını devlet memuru yapmak | Bankaları bütünüyle kapatmak | Dış borcu sürekli artırmak
+> Fabrika kurmak büyük para ister. Uygun kredi, yerli girişimcinin yatırım yapmasını kolaylaştırırdı.
+? 19. yüzyılda Osmanlı pamuk satıp kumaş alıyordu. Bu alışverişte kaybı azaltacak en iyi değişiklik hangisi olurdu?
+= Pamuğu ülkede kumaşa dönüştürmek | Pamuk ekimini her yerde tamamen bırakmak | Kumaşı daha pahalıya almak | Pamuğu daha ucuza satmak
+> Ham madde ucuz, işlenmiş ürün pahalıdır. Kumaş ülkede dokunsaydı kazanç ve iş imkânı ülkede kalırdı.
+# TAR.11.3.1
+? Mondros Ateşkesi’nin 7. maddesi İtilaf Devletleri’ne “güvenlikleri için” istedikleri yeri işgal etme hakkı verdi. Bu madde neden tehlikeliydi?
+= Her işgale gerekçe olabildiği için | Orduyu daha da büyüttüğü için | Savaşı hemen yeniden başlattığı için | Yalnızca İstanbul’u ilgilendirdiği için
+> Hangi durumun tehlike sayılacağı açık değildi. İtilaf Devletleri bu maddeye dayanarak işgallere başladı.
+# TAR.11.3.2
+? Balkan Savaşları’nda göç eden birinin anısında “Camiler yatakhane olmuştu, her sabah birini kaybediyorduk.” yazıyor. Buradan ne çıkarılabilir?
+= Göçün salgınlarla birlikte yaşandığı | Göçmenlerin kısa sürede eve kavuştuğu | Camilerin tamamen yıktırıldığı | Göçün yazın eğlenceli geçtiği
+> Kalabalık ve sağlıksız ortamda hastalıklar hızla yayıldı. Bir anı, dönemin insan acısını da gösterir.
+? I. Dünya Savaşı’nda Erzurum ve Sarıkamış çevresinde tifüsten ölenler çok fazlaydı. Hastalığı bulaştıran bitlere karşı en etkili önlem neydi?
+= Giysileri ısıyla temizlemek | Asker sayısını artırmak | Hastaları aynı odada toplamak | Yiyecekleri dondurmak
+> Tifüsü bit yayar. Osmanlı hekimleri giysileri sıcak buharla temizleyen etüv ve fırınlar kullanmıştır.
+# TAR.11.3.3
+? “Taş köprü, çeşme ve kütüphane” fotoğraflarından bir sergi hazırlayan öğrenci bunlara hangi ortak başlığı vermelidir?
+= Herkesin yararlandığı eserler | Askerler için yapılan kaleler | Sarayın gizli odaları | Tüccarların özel evleri
+> Köprü, çeşme ve kütüphaneler çoğunlukla vakıflarca yapılmış, din ve dil ayrımı olmadan kullanılmıştır.
+? 1840’larda İrlanda’da kıtlık yaşanırken Sultan Abdülmecid para yardımı göndermiştir. Bu olay hangi değeri yansıtır?
+= Uzaktaki insanlarla dayanışmayı | Deniz ticaretinde rekabet etmeyi | Toprak kazanma isteğini | Askerî ittifak kurmayı
+> Osmanlı Devleti’nin İrlanda’ya hiçbir komşuluğu yoktu. Yardım, zor durumdaki insanlara destek için yapıldı.

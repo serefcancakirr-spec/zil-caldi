@@ -38,7 +38,8 @@ for (const f of readdirSync(DATA).filter((f) => f.endsWith('outcomes.json'))) wa
 
 // Options of the site's questions made equally long here (the right one stood out as the longest); the site itself stays unchanged.
 type Fix = { prompt: string; was: string[]; now: string[]; used?: boolean };
-const fixes: Fix[] = Object.values(JSON.parse(readFileSync(`${process.env.OWN_DIR}/../option-fixes-9.json`, 'utf8')) as Record<string, Fix[]>).flat();
+const fixes: Fix[] = ['9', '10-11'].flatMap((g) =>
+  Object.values(JSON.parse(readFileSync(`${process.env.OWN_DIR}/../option-fixes-${g}.json`, 'utf8')) as Record<string, Fix[]>).flat());
 const balanced = (prompt: string, options: string[]): string[] => {
   const fix = fixes.find((f) => f.prompt === prompt && f.was.join('|') === options.join('|'));
   if (fix) fix.used = true;

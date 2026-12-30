@@ -6,7 +6,7 @@
 = Refleksif düşünme | Mitolojik düşünme | Dogmatik düşünme | Gündelik düşünme
 > Refleksif düşünen kişi yalnızca “Ne biliyorum?” demez, “Bildiğimi nasıl biliyorum?” diye de sorar.
 ? “Yeni bir felsefi görüş, öncekileri geçersiz kılmaz; Platon bugün de okunur.” cümlesi felsefenin hangi özelliğini anlatır?
-= Birikimli (yığılan) olması | Deneye dayanması | Kesin sonuçlar vermesi | Pratik fayda sağlaması
+= Birikimli olması | Deneye dayanması | Kesin sonuçlar vermesi | Pratik fayda sağlaması
 > Felsefede görüşler üst üste eklenir. Eski filozofların soruları bugün de tartışılır.
 F Felsefede bir soru cevaplandıktan sonra bir daha tartışılmaz.
 > Felsefede cevaplar yeni sorular doğurur. Karl Jaspers’e göre felsefede sorular cevaplardan daha önemlidir.
@@ -18,7 +18,7 @@ F Felsefede bir soru cevaplandıktan sonra bir daha tartışılmaz.
 = Terim | Kavram | Yargı | Öncül
 > Kavram zihindedir, terim onu söze ya da yazıya döker.
 ? Wittgenstein “Dilimin sınırları dünyamın sınırlarıdır.” der. Bu sözde ne vurgulanır?
-= Dilin düşünme ve anlama ufkumuzu belirlediği | Dilin düşünceden bağımsız olduğu | Herkesin aynı dili konuşması gerektiği | Dünyanın yalnızca sözcüklerden oluştuğu
+= Dilin düşünme ufkumuzu belirlediği | Dilin düşünceden bağımsız olduğu | Herkesin aynı dili konuşması gerektiği | Dünyanın yalnızca sözcüklerden oluştuğu
 > Dile getirebildiklerimiz, üzerinde düşünüp paylaşabildiklerimizi de belirler.
 T Aynı kavram, farklı dillerde farklı terimlerle ifade edilebilir.
 > Türkçedeki “özgürlük” ile İngilizcedeki “freedom” aynı kavramın farklı dillerdeki ifadeleridir.
@@ -63,7 +63,7 @@ F Septikler (kuşkucular), insanın kesin ve doğru bilgiye kolayca ulaşabilece
 = Determinizm | İndeterminizm | Egoizm | Faydacılık
 > İndeterminizm insanın eylemlerinde özgür olduğunu savunur. Bu tartışma özgürlük-sorumluluk problemidir.
 ? Epikuros’a göre mutluluğun temelinde ne vardır?
-= Acıdan uzak, dingin bir haz | Sınırsız para ve zenginlik | Koşulsuz ödev | Başkalarına egemen olma
+= Acıdan uzak, dingin bir haz | Sınırsız zenginlik ve şöhret | Koşulsuz ödev | Başkalarına egemen olma
 > Epikuros aşırı zevkleri değil, bedenin acısızlığını ve ruhun dinginliğini öne çıkarır (hedonizm).
 ? Ahlak ile etik arasındaki fark nedir?
 = Etik, ahlakı sorgulayan felsefe dalıdır. | Ahlak bir bilim, etik bir sanattır. | Ahlak yazılı yasalar, etik ise cezalardır. | Ahlak bireysel, etik ise dinî kurallardır.
@@ -78,7 +78,7 @@ F Sartre’a göre insan seçimlerinden sorumlu tutulamaz.
 = Yaratma kuramı | Taklit kuramı | Oyun kuramı | Yansıtma kuramı
 > Bu görüşü savunanlardan Croce’ye göre sanat, sezginin ifadesidir.
 ? Sanat eserini doğadaki güzel bir manzaradan ayıran temel özellik nedir?
-= Bir insanın ürünü olması | Göze hoş görünmesi | Renkli olması | Zamanla değişmesi
+= Bir insanın ürünü olması | Göze hoş görünmesi | Renkli olması | Zamanla biçim değiştirmesi
 > Doğa güzelliği insan eliyle oluşmaz. Sanat eseri ise bir sanatçının ürünüdür.
 T Estetik, güzelin yanı sıra çirkin, yüce ve trajik gibi kavramları da inceler.
 > Sanat felsefesi sanatla sınırlıdır. Estetik ise bütün estetik değerleri ve doğa güzelliğini de kapsar.
@@ -102,7 +102,7 @@ F Rousseau’ya göre egemenlik yalnızca krala aittir.
 = Panteizm | Deizm | Ateizm | Agnostisizm
 > Spinoza’nın “Tanrı ya da Doğa” ifadesi bu görüşle ilişkilendirilir.
 ? Din felsefesini teolojiden ayıran temel özellik nedir?
-= Dini akılla ve eleştirel biçimde ele alması | Belirli bir dini savunmak zorunda olması | Yalnızca ibadetleri öğretmesi | Kutsal metinleri tartışmasız kabul etmesi
+= Dini eleştirel biçimde ele alması | Belirli bir dini savunmak zorunda olması | Yalnızca ibadetleri öğretmesi | Kutsal metinleri tartışmasız kabul etmesi
 > Teoloji belirli bir inancın içinden konuşur. Din felsefesi bütün dinlere aynı uzaklıktan bakmaya çalışır.
 T “Tanrı var mıdır?” ve “Ruh ölümsüz müdür?” soruları din felsefesinin konusudur.
 > Din felsefesi ayrıca vahyin imkânını ve evrenin yaratılışını da tartışır.
@@ -118,3 +118,74 @@ T “Tanrı var mıdır?” ve “Ruh ölümsüz müdür?” soruları din felse
 > Bilimsel bilgi gözlem ve deneyle sınanır, eleştiriye ve düzeltilmeye açıktır.
 F Bilim felsefesi laboratuvarda deney yaparak yeni doğa yasaları bulmaya çalışır.
 > Bilim felsefesi deney yapmaz. Bilimin ne olduğunu, yöntemini ve değerini sorgular.
+# FEL.10.1.1
+? “Adil bir sınav nasıl olur?” sorusunu tartışan öğrenciler bir sonuca varıyor, ertesi gün yeni gerekçelerle yeniden tartışıyor. Bu durum felsefenin hangi yönünü gösterir?
+= Sorgulamanın sürekli olduğunu | Cevapların hiçbir önemi olmadığını | Tartışmanın yasak olduğunu | Sonucun deneyle bulunduğunu
+> Felsefede cevaplar yeni sorular doğurur. Bir sonuca varmak, sorgulamayı bitirmez.
+? Sokrates pazar yerinde insanlara “Cesaret nedir?” diye sorar, cevaplardaki çelişkileri gösterirdi. Bununla neyi amaçlıyordu?
+= Kişinin kendi bilgisini sorgulamasını | İnsanların ona para ödemesini | Hazır tanımların kolayca ezberlenmesini | Tartışmayı güçlü olanın kazanmasını
+> Sokrates hazır cevap vermez. Sorularla kişinin bildiğini sandığı şeyi yeniden düşünmesini sağlar.
+# FEL.10.2.1
+? “Özgürlük” kelimesini biri “canının istediğini yapmak”, öbürü “kendi kurallarını koymak” anlamında kullanıyor. Tartışmaya başlamadan önce ne yapmalıdırlar?
+= Kavramı ortak biçimde tanımlamalı | Konuyu tartışmadan oylamaya sunmalı | Kelimeyi tartışmadan çıkarmalı | Sesini yükselten haklı saymalı
+> Aynı kelimeye farklı anlam verenler, farkında olmadan ayrı şeyleri tartışır.
+? Kar için birçok ayrı sözcüğü bulunan bir dilde konuşanların kar çeşitlerini kolayca ayırt etmesi neyi düşündürür?
+= Dilin algımızı etkileyebildiğini | Dilin düşünceyle hiç ilgisi olmadığını | Bütün dillerin aynı olduğunu | Karın her yerde aynı yağdığını
+> Bir şeyin adı varsa ona dikkat etmek kolaylaşır. Bu örnek, dil ile düşünmenin ilişkisini gösterir.
+# FEL.10.2.2
+? “Bu telefonu herkes alıyor, demek ki en iyi telefon bu.” Bu akıl yürütmedeki hata nedir?
+= Çoğunluğu kanıt saymak | Karşıdakinin kişiliğine saldırmak | Konuyu değiştirmek | Kanıtı gizlemek
+> Bir şeyin çok kişi tarafından seçilmesi, onun en iyi olduğunu tek başına kanıtlamaz.
+# FEL.10.3.1
+? Bir öğrenci “Sınıftaki sandalye, onu kimse görmese de var mıdır?” diye soruyor. Bu soru hangi problemi tartışır?
+= Varlığın bilinçten bağımsızlığını | Güzelliğin kişiden kişiye değişimini | Devletin gücünün kaynağını | Ahlaki eylemin amacını
+> Varlığın onu algılayan zihinden bağımsız olup olmadığı, varlık felsefesinin temel problemlerindendir.
+? “Bir geminin bütün tahtaları tek tek değiştirilirse o hâlâ aynı gemi midir?” sorusu hangi iki kavramı tartışmaya açar?
+= Değişim ve aynı kalma | Güzellik ve çirkinlik | Hak ve ödev | İnanç ve şüphe
+> Theseus’un gemisi diye bilinen bu örnek, değişen bir varlığın aynı kalıp kalmadığını sorgulatır.
+# FEL.10.4.1
+? “Termometre 20 derece gösteriyor, dışarı çıkıp bakıyorum, gerçekten 20 derece.” Bu kişi bilgisinin doğruluğunu hangi ölçüte göre denetler?
+= Gerçeğe uygunluğa | Çoğunluğun kabulüne | Sağladığı yarara | Söyleyenin ününe
+> Bir bilginin gerçekteki durumla örtüşmesi uygunluk ölçütüdür.
+? Bir filozof “İşe yarayan bilgi doğrudur.” diyor. Bu görüşe yöneltilebilecek en uygun eleştiri hangisidir?
+= Yanlış bir inanç da işe yarayabilir. | Yararlı bilgi hiç yoktur. | Doğru bilgi hiçbir zaman işe yaramaz. | Herkes aynı şeyi yararlı bulur.
+> Pragmatizme göre ölçüt yarardır. Ama bazen yanlış bir inanç da kişiye fayda sağlayabilir.
+# FEL.10.5.1
+? Biri yalan söyleyerek arkadaşını üzülmekten koruyor. Kant’ın ödev ahlakına göre bu davranış nasıl değerlendirilir?
+= Yalan yanlıştır, evrensel yasa olamaz. | Arkadaşı mutlu ettiği için ahlakidir. | Kimse öğrenmezse sorun yoktur. | Yalan, büyüklere söylenmezse uygundur.
+> Kant, “Herkes böyle davransa ne olur?” diye sordurur. Herkes yalan söylerse söze güven kalmaz.
+? “Kimse zarar görmediği hâlde sözünü tutmayan biri yanlış mı yapmıştır?” Bu soruda ahlakın hangi problemi tartışılır?
+= Eylemin değeri neye göre ölçülür? | Doğru bilginin kaynağı akıl mıdır? | Sanat eseri nasıl oluşur? | Bilgi duyulardan mı gelir?
+> Bir görüşe göre sonuç, başka bir görüşe göre ilke ve niyet önemlidir.
+# FEL.10.6.1
+? Yapay zekânın çizdiği bir resim yarışmada ödül alıyor. “Bu bir sanat eseri midir?” sorusu en çok neyi tartıştırır?
+= Sanat için insan niyeti gerekir mi? | Güzel bir manzara sanat eseri midir? | Yarışmalarda ödül vermek adil midir? | Sanat eserleri pahalı olmalı mıdır?
+> Sanat eserinin arkasında bir duygu, niyet ve yaratıcı bulunması gerekip gerekmediği sorgulanır.
+? Eski bir çeşme hem su verir hem insanların durup baktığı bir güzelliğe sahiptir. Bu örnek hangi iki kavramın birlikte bulunabileceğini gösterir?
+= Yarar ve güzellik | Yalan ve doğruluk | Madde ve ruh | Bilgi ve inanç
+> Bazı filozoflar güzelliği yarardan ayırır. Çeşme gibi eserler ise ikisini bir arada taşıyabilir.
+# FEL.10.7.1
+? “Herkes istediğini yaparsa en güçlü olan kazanır.” diyen biri, devletin varlığını hangi gerekçeyle savunmaktadır?
+= Zayıfı korumak için kural gerekir. | Güçlü olan her zaman haklıdır. | Devlet doğada kendiliğinden vardır. | Kurallar yalnızca süs içindir.
+> Toplum sözleşmesi düşünürlerine göre insanlar güvenlik ve haklar için ortak kurallarda anlaşır.
+? Bir ülkede yasaları yapan, uygulayan ve yargılayan aynı kişidir. Kuvvetler ayrılığını savunan biri burada hangi tehlikeyi görür?
+= Gücün denetimsiz kalması | Yasaların çok hızlı yapılması | Mahkemelerin kalabalık olması | Halkın fazla özgür olması
+> Güçler ayrı ellerdeyse birbirini denetler. Tek elde toplanırsa keyfî yönetim doğabilir.
+# FEL.10.8.1
+? “Dünyada bunca kötülük varken iyi ve güçlü bir Tanrı nasıl düşünülür?” sorusu din felsefesinde hangi adla bilinir?
+= Kötülük problemi | Bilgi problemi | Estetik yargı problemi | Toplum sözleşmesi
+> Filozoflar bu soruya özgür irade ve sınanma gibi farklı cevaplar vermiştir.
+? Tek ve kişisel bir Tanrı’nın evreni yarattığını ve onunla ilgilendiğini kabul eden görüş hangisidir?
+= Teizm | Deizm | Ateizm | Agnostisizm
+> Teizmde Tanrı evreni yaratmakla kalmaz, evrenle ilişkisini de sürdürür. Deizm ise bu müdahaleyi kabul etmez.
+F Din felsefesi, yalnızca tek bir dinin ibadet kurallarını öğretir.
+> Din felsefesi ibadet öğretmez. İnanç, Tanrı ve ölümsüzlük gibi konuları akılla sorgular.
+# FEL.10.9.1
+? Bir bilim insanı, deneyi beklediği sonucu vermeyince verileri gizliyor. Bu davranış bilimin hangi ilkesine aykırıdır?
+= Sonuçların denetime açık olması | Deneylerin çok pahalı olmaması | Herkesin aynı konuyu seçmesi | Çalışmanın kısa sürmesi
+> Bilimsel bilgi, başkalarınca sınanabildiği ölçüde güvenilirdir. Veri gizlemek bu denetimi engeller.
+? “Bugün şansın açık, sürprizlere hazır ol.” sözünün bilimsel sayılmamasının nedeni nedir?
+= Yanlışlanması mümkün değildir. | Çok az kişi okumuştur. | Geçmişteki olaylarla ilgili bir sözdür. | Matematiksel terim içerir.
+> Gün nasıl geçerse geçsin söz doğru gibi görünür. Popper’a göre yanlışlanamayan bir sav bilimsel değildir.
+T Kuhn’a göre bir paradigma, açıklayamadığı sorunlar çoğalınca yerini yeni bir paradigmaya bırakabilir.
+> Buna bilimsel devrim denir. Dünya merkezli evren görüşünden Güneş merkezli görüşe geçiş buna örnektir.

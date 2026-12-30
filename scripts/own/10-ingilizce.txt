@@ -12,7 +12,7 @@
 = nothing | something | anything | everything
 > Oda tamamen boş olduğu için “nothing” (hiçbir şey) kullanılır.
 ? Which one is an extracurricular activity?
-= Joining the robotics club after school | Taking a maths exam | Listening to a history lesson | Doing classwork
+= Joining the robotics club | Taking a maths exam | Listening to a history lesson | Doing classwork
 > “Extracurricular activity” ders dışı etkinliktir. Okuldan sonraki kulüpler buna örnektir.
 ? Choose the correct sentence.
 = The pupils always arrive on time. | The pupils arrive always on time. | Always the pupils arrives on time. | The pupils always arrives on time.
@@ -37,7 +37,7 @@ T We use the Simple Present Tense for daily routines: “The teacher explains th
 = themselves | himself | yourself | ourselves
 > Özne “the students” (they) olduğu için “themselves” kullanılır.
 ? What do you do when you “summarise” a text?
-= You write its main points in a short way. | You copy every sentence. | You translate it into Turkish. | You read it aloud.
+= You write its main points. | You copy every sentence. | You translate it into Turkish. | You read it aloud.
 > “Summarise” özetlemek demektir.
 ? What is the opposite of “log in”?
 = log out | switch on | upload | click
@@ -71,7 +71,7 @@ T “Self-assessment” means checking and judging your own work.
 = A painkiller | A bracelet | A fever | A scarf
 > “Painkiller” ağrı kesicidir.
 ? “By next year, she ____ her health by running every day.” Which one is correct?
-= will have improved | improves | improved | is improving
+= will have improved | improves | improved | has been improving
 > “By next year” gelecekte belirli bir zamana kadar tamamlanacak eylemi gösterir: will have + V3.
 ? Which of these is an accessory that you wear around your neck?
 = A necklace | A ring | A belt | An earring
@@ -174,7 +174,7 @@ T “I have been to Spain” means I visited Spain and came back.
 = Solar energy | Coal | Natural gas | Petrol
 > “Renewable” yenilenebilir demektir. Öbürleri fosil yakıttır.
 ? What does “deforestation” mean?
-= Cutting down large areas of trees | Planting new trees in a city | Protecting wild animals | Cleaning rivers and lakes
+= Cutting down large areas of trees | Planting new trees in a city | Protecting wild animals in forests | Cleaning rivers and lakes
 > “Deforestation” ormansızlaşmadır.
 ? “The river is polluted, ____ people can’t swim there.” Which word is best?
 = so | because | but | although
@@ -183,7 +183,7 @@ T “I have been to Spain” means I visited Spain and came back.
 = raise | rise | grow | lift
 > “Raise awareness” farkındalık oluşturmak demektir.
 ? What is a “water shortage”?
-= A situation with not enough water | A very big wave in the sea | A machine that cleans water | A long river
+= Not having enough water | A very big wave in the sea | A machine that cleans water | A long river
 > “Shortage” kıtlık, eksiklik demektir.
 ? “This is the project ____ won the environment prize.” Which word is correct?
 = that | who | where | whose

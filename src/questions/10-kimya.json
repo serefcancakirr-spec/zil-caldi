@@ -131,7 +131,7 @@
    "outcome": "KİM.10.1.8",
    "prompt": "Ucu kapatılmış hava dolu bir şırınganın pistonu itilince hava sıkışıyor; aynı şırınga suyla doldurulunca piston neredeyse hiç ilerlemiyor. Bu gözlem gazlarla ilgili neyi gösterir?",
    "options": [
-    "Gaz tanecikleri arasında çok fazla boşluk vardır.",
+    "Tanecikler arasında çok fazla boşluk vardır.",
     "Gaz taneciklerinin kütlesi sudan büyüktür.",
     "Gazların belirli bir hacmi ve şekli vardır.",
     "Gaz tanecikleri hiç hareket etmez."
@@ -191,7 +191,7 @@
    "outcome": "KİM.10.2.1",
    "prompt": "Sofra tuzu (NaCl) suya atılınca bir süre sonra gözden kayboluyor. Çözünme sürecini en iyi açıklayan model hangisidir?",
    "options": [
-    "Su molekülleri Na⁺ ve Cl⁻ iyonlarını sararak birbirinden ayırır.",
+    "Su molekülleri iyonları sarıp birbirinden ayırır.",
     "Tuz tanecikleri suda yok olur ve kütlesi sıfırlanır.",
     "Tuz, su ile yanarak yeni bir maddeye dönüşür.",
     "Su molekülleri tuzun içine girip donar."
@@ -203,7 +203,7 @@
    "outcome": "KİM.10.2.2",
    "prompt": "Giysiye bulaşan yağ lekesi suyla çıkmazken, aseton gibi apolar bir çözücüyle daha kolay çıkıyor. Bu durum hangi ilkeyle açıklanır?",
    "options": [
-    "Benzer benzeri çözer: apolar yağ apolar çözücüde çözünür.",
+    "Apolar yağ, apolar çözücüde çözünür.",
     "Yağ, polar olduğu için polar suda çözünür.",
     "Tüm maddeler her çözücüde aynı ölçüde çözünür.",
     "Aseton yağı yakarak yok eder."
@@ -287,7 +287,7 @@
    "outcome": "KİM.10.3.1",
    "prompt": "Bir kimya öğretmeni, deneyleri büyük beherler yerine çok küçük miktarlarla yapılan mikro ölçekli deneylerle yaptırmaya karar veriyor. Bu tercihin ekosistem açısından en önemli sonucu hangisidir?",
    "options": [
-    "Daha az kimyasal kullanılır ve daha az atık oluşur.",
+    "Daha az atık oluşur.",
     "Deneylerde daha fazla tehlikeli atık oluşur.",
     "Kimyasalların doğaya etkisi hiç önemsenmez.",
     "Deneylerin sonuçları her zaman yanlış çıkar."
@@ -299,7 +299,7 @@
    "outcome": "KİM.10.3.2",
    "prompt": "Fosil yakıtların yakılmasıyla atmosfere karışan bazı gazlar yağmur suyuyla tepkimeye girerek asit yağmurlarına neden olur. Bu gazlar başlıca hangileridir?",
    "options": [
-    "Kükürt dioksit ve azot oksitler",
+    "Kükürt ve azot oksitleri",
     "Oksijen ve azot gazları",
     "Argon ve helyum gazları",
     "Su buharı ve oksijen gazı"
@@ -347,10 +347,10 @@
    "outcome": "KİM.10.1.1",
    "prompt": "Su kaynarken kabarcıklar çıkmasına rağmen bu olay fiziksel bir değişimdir. Bunun nedeni nedir?",
    "options": [
-    "Taneciklerin hâlâ H₂O molekülü olması",
+    "Taneciklerin H₂O olarak kalması",
     "Suyun ısı almış olması",
     "Suyun hacminin artması",
-    "Suyun sıcaklığının sabit kalması"
+    "Sıcaklığın sabit kalması"
    ],
    "explanation": "Kaynamada H₂O molekülleri birbirinden uzaklaşır ama yapıları değişmez. Yeni bir madde oluşmaz."
   },
@@ -383,7 +383,7 @@
    "outcome": "KİM.10.1.2",
    "prompt": "Aktifleşme enerjisi nedir?",
    "options": [
-    "Tepkimenin başlaması için gereken en az enerji",
+    "Tepkimeyi başlatan en az enerji",
     "Tepkime bittiğinde ortama verilen enerji",
     "Ürünlerin toplam enerjisi",
     "Taneciklerin ortalama enerjisi"
@@ -398,7 +398,7 @@
     "Eski bağlar kopar, yeni bağlar oluşur.",
     "Yalnızca yeni bağlar oluşur.",
     "Yalnızca eski bağlar kopar.",
-    "Bağlarda değişiklik olmaz."
+    "Bağlarda hiçbir değişiklik olmaz."
    ],
    "explanation": "Girenlerdeki bağlar kopar, atomlar yeni bağlarla ürünleri oluşturur."
   },
@@ -419,7 +419,7 @@
    "outcome": "KİM.10.1.3",
    "prompt": "2KClO₃ → 2KCl + 3O₂ tepkimesinin türü nedir?",
    "options": [
-    "Ayrışma (analiz)",
+    "Ayrışma",
     "Sentez",
     "Nötrleşme",
     "Çökelme"
@@ -683,7 +683,7 @@
    "outcome": "KİM.10.1.8",
    "prompt": "Odanın bir köşesinde açılan kolonyanın kokusu bir süre sonra her yerden duyulur. Bu gözlem gazların hangi özelliğini gösterir?",
    "options": [
-    "Taneciklerinin sürekli ve rastgele hareket etmesi",
+    "Taneciklerinin hareket etmesi",
     "Belirli bir hacimlerinin olması",
     "Taneciklerinin düzenli dizilmesi",
     "Sıkıştırılamamaları"
@@ -827,7 +827,7 @@
    "outcome": "KİM.10.1.11",
    "prompt": "Efüzyon hangi olaya verilen addır?",
    "options": [
-    "Gazın çok küçük bir delikten boşluğa geçmesi",
+    "Gazın küçük delikten boşluğa geçmesi",
     "Gazın soğuyarak sıvıya dönüşmesi",
     "Gazın bir sıvıda çözünmesi",
     "Gazın başka bir gaz içinde yayılması"
@@ -875,7 +875,7 @@
    "outcome": "KİM.10.2.1",
    "prompt": "Sofra tuzu suda çözünürken Na⁺ ve Cl⁻ iyonları ile su molekülleri arasında hangi etkileşim oluşur?",
    "options": [
-    "İyon-dipol etkileşimi",
+    "İyon-dipol",
     "İyonik bağ",
     "Metalik bağ",
     "London kuvveti"
@@ -1235,7 +1235,7 @@
    "outcome": "KİM.10.3.1",
    "prompt": "Aşağıdakilerden hangisi mikro ölçekli deneylerin bir özelliği değildir?",
    "options": [
-    "Daha fazla atık oluşturması",
+    "Çok atık oluşturması",
     "Az madde kullanılması",
     "Kaza riskinin azalması",
     "Maliyetin düşmesi"
@@ -1259,7 +1259,7 @@
    "outcome": "KİM.10.3.1",
    "prompt": "Ağır metal içeren deney atıkları için en doğru davranış hangisidir?",
    "options": [
-    "Etiketli atık kabında toplamak",
+    "Etiketli atık kabına koymak",
     "Lavaboya bol suyla dökmek",
     "Okul bahçesine gömmek",
     "Çöp kutusuna boşaltmak"

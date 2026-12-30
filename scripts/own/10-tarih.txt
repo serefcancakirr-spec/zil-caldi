@@ -27,7 +27,7 @@ F İslamiyet öncesi Türk devletlerinde hükümdara yönetme yetkisini kurultay
 = Hayvancılık | Denizcilik | Madencilik | Sulu tarım
 > Hayvanlara otlak bulmak için yaylak ve kışlak arasında göç edilirdi.
 ? Alâeddin Keykubad’ın Alanya’yı alıp burada tersane kurdurmasının amacı nedir?
-= Akdeniz ticaretini ve donanmayı geliştirmek | Moğol ordusuna asker yetiştirmek | İpek Yolu’nu ticarete kapatmak | Göçebeleri kıyıdan uzaklaştırmak
+= Akdeniz ticaretini geliştirmek | Moğol ordusuna asker yetiştirmek | İpek Yolu’nu ticarete kapatmak | Göçebeleri kıyıdan uzaklaştırmak
 > Liman ve tersaneler, Anadolu Selçuklularının Akdeniz ticaretinde etkili olmasını sağladı.
 ? Selçuklu şehirlerindeki darüşşifalar hangi amaçla kullanılırdı?
 = Hastaları tedavi etmek | Tüccarları konaklatmak | Vergi toplamak | Asker barındırmak
@@ -42,7 +42,7 @@ T Türk-İslam şehirlerinde birçok caminin, medresenin ve imaretin giderleri v
 = Yusuf Has Hacib | Kâşgarlı Mahmud | Edip Ahmet Yükneki | Nizamülmülk
 > Eser 11. yüzyılda Karahanlılar döneminde yazılmıştır. Siyasetname türünün Türkçe ilk örneklerindendir.
 ? Konya’da yaşayan ve Mesnevi adlı eseriyle hoşgörü anlayışını yayan düşünür kimdir?
-= Mevlânâ Celâleddin-i Rûmî | Hacı Bektaş-ı Veli | Yunus Emre | Ahi Evran
+= Mevlânâ | Hacı Bektaş-ı Veli | Yunus Emre | Ahi Evran
 > Mevlânâ, 13. yüzyılda Konya’da yaşamış ve eserlerini çoğunlukla Farsça yazmıştır.
 F Dîvânu Lugâti’t-Türk adlı eseri Nizamülmülk yazmıştır.
 > Eserin yazarı Kâşgarlı Mahmud’dur. Nizamülmülk’ün eseri Siyasetname’dir.
@@ -75,7 +75,7 @@ F Fetret Devri’ni sona erdirip Osmanlı birliğini yeniden kuran padişah II. 
 = İznik | Edirne | İstanbul | Konya
 > İznik Medresesi, devletin ihtiyaç duyduğu kadı ve müderrisleri yetiştirmeye katkı sağladı.
 ? Osmanlı’da örfi hukukun kaynağı nedir?
-= Gelenekler ve padişahın koyduğu kurallar | Yalnızca Avrupa’dan alınan yasalar | Ticaret antlaşmaları | Halk oylaması sonuçları
+= Gelenekler ve padişah buyrukları | Yalnızca Avrupa’dan alınan yasalar | Ticaret antlaşmaları | Halk oylaması sonuçları
 > Osmanlı hukuku, dinî esaslara dayanan şer’î hukuk ile örfi hukukun birlikte uygulanmasına dayanır.
 ? Orhan Bey döneminde kurulan ilk düzenli Osmanlı birlikleri hangileridir?
 = Yaya ve müsellem | Yeniçeri ve cebeci | Nizam-ı Cedid | Humbaracı ve lağımcı
@@ -114,7 +114,7 @@ T Ahi teşkilatı, esnafın dayanışmasını ve ahlaki eğitimini sağlayarak O
 = Mohaç | Zigetvar | Varna | Haçova
 > Kanuni Sultan Süleyman’ın zaferinden sonra Macaristan Osmanlı etkisine girdi.
 ? Fatih’in 1461’de Trabzon’u alması hangi sonucu doğurmuştur?
-= Karadeniz ticaretinde Osmanlı üstünlüğünün artması | Akdeniz’in tamamen Osmanlı gölü olması | Safevi Devleti’nin yıkılması | Hint Deniz Seferleri’nin başlaması
+= Karadeniz’de Osmanlı üstünlüğü | Akdeniz’in tamamen Osmanlı gölü olması | Safevi Devleti’nin yıkılması | Hint Deniz Seferleri’nin başlaması
 > Trabzon Rum İmparatorluğu sona erdi. 1475’te Kırım’ın bağlanmasıyla Karadeniz’deki üstünlük pekişti.
 T 1639 Kasr-ı Şirin Antlaşması, bugünkü Türkiye-İran sınırının temelini oluşturmuştur.
 > Antlaşma IV. Murad döneminde Safevilerle imzalanmıştır. Sınır zamanla küçük değişikliklerle korunmuştur.
@@ -126,7 +126,7 @@ T 1639 Kasr-ı Şirin Antlaşması, bugünkü Türkiye-İran sınırının temel
 = Devletin bölünmesini önlemek | Hazine gelirini artırmak | Yeniçeri sayısını azaltmak | Sancağa çıkmayı yaygınlaştırmak
 > Taht kavgalarının devleti Fetret Devri’ndeki gibi sarsması istenmemiştir.
 ? 17. yüzyılda tımar sisteminin bozulup iltizamın yaygınlaşmasının nedenlerinden biri nedir?
-= Devletin nakit para ihtiyacının artması | Vergi verenlerin tamamen kalmaması | Tarımın bütünüyle terk edilmesi | Kapıkulu askerinin kaldırılması
+= Nakit para ihtiyacının artması | Vergi verenlerin tamamen kalmaması | Tarımın bütünüyle terk edilmesi | Kapıkulu askerinin kaldırılması
 > İltizamda vergi toplama hakkı peşin parayla mültezimlere verilirdi. Uzun savaşlar nakit ihtiyacını artırdı.
 F Divan-ı Hümayun’a Fatih Sultan Mehmed’den sonra genellikle padişahlar başkanlık etmiştir.
 > Fatih döneminden itibaren Divan’a çoğunlukla sadrazam başkanlık etmiştir. Padişah toplantıyı kafes arkasından izleyebilirdi.
@@ -138,7 +138,7 @@ F Divan-ı Hümayun’a Fatih Sultan Mehmed’den sonra genellikle padişahlar b
 = Akdeniz ticaret yollarının önem kaybetmesi | İpek Yolu gelirlerinin katlanarak artması | Osmanlı’nın Amerika’da sömürge kurması | Avrupa’dan gelen gümüşün tamamen kesilmesi
 > Ticaret okyanuslara kaydı. Avrupa’ya akan bol gümüş, Osmanlı’da da fiyatların yükselmesine yol açtı.
 ? Avrupa, Afrika ve Amerika arasındaki “üçgen ticaret”te Afrika’dan Amerika’ya ne götürülmüştür?
-= Köleleştirilmiş insanlar | İşlenmiş pamuklu kumaş | Şeker, kahve ve tütün | Ateşli silahlar
+= Köleleştirilmiş insanlar | İşlenmiş pamuklu kumaşlar | Şeker, kahve ve tütün | Ateşli silahlar
 > Milyonlarca Afrikalı zorla Amerika’daki plantasyonlara götürülüp çalıştırıldı.
 T Osmanlı donanması, Hint Deniz Seferleri ile Portekizlilerin Hint Okyanusu’ndaki etkisini kırmaya çalışmıştır.
 > Seferlere Hadım Süleyman Paşa, Piri Reis, Murat Reis ve Seydi Ali Reis komuta etmiştir.
@@ -166,3 +166,111 @@ F Celali İsyanları, adını isyanları bastıran sadrazam Celal Paşa’dan al
 > Eser, dönemin şehirleri, yaşayışı ve dili hakkında önemli bir kaynaktır.
 F Süleymaniye Camii, Mimar Sinan’ın “çıraklık eserim” dediği yapıdır.
 > Sinan’ın çıraklık eseri Şehzade Camii, kalfalık eseri Süleymaniye, ustalık eseri Selimiye’dir.
+# TAR.10.1.1
+? Dandanakan, Malazgirt ve Miryokefalon zaferlerini sıralayan bir öğrenci bunlara hangi ortak başlığı verebilir?
+= Yeni bir yurda yerleşmenin adımları | Moğollara karşı kazanılan büyük zaferler | Osmanlı’nın Rumeli’ye geçişi | Haçlı Seferleri’nin başlangıcı
+> Dandanakan ile Büyük Selçuklu Devleti kuruldu, Malazgirt Anadolu’nun kapısını açtı, Miryokefalon ise yurdun kalıcı olduğunu gösterdi.
+# TAR.10.1.2
+? Selçuklularda hükümdar, ikta sahiplerinin yerini zaman zaman değiştirirdi. Bununla en çok ne önlenmek istenmiştir?
+= Bir bölgede fazla güçlenmeleri | Tarım ürünlerinin çeşitlenmesi | Savaşlara asker göndermeleri | Halkın vergi ödemesi
+> Aynı yerde uzun süre kalan görevli, bölgede kendi gücünü kurabilirdi. Yer değiştirme merkezin otoritesini korurdu.
+? Orhun Yazıtları’nda kağan halkını doyurmakla övünür, Selçuklu sultanı da adaletle yönetmekle görevli sayılırdı. Bu iki bilgi neyi gösterir?
+= Hükümdarın halka karşı sorumluluğunu | Hükümdarın halktan tamamen uzak yaşadığını | Halkın hükümdarı oyla seçtiğini | Ordunun kaldırılmış olduğunu
+> Dönem ve din değişse de hükümdarın halkını koruyup gözetmesi beklenmiştir. Bu bir süreklilik örneğidir.
+# TAR.10.1.3
+? Konya–Kayseri yolunda bir günlük yürüyüş aralıklarıyla han ve kervansaraylar yapılmıştır. Bu aralığın seçilme nedeni nedir?
+= Kervanın her gece güvenle konaklaması | Askerlerin yolu ezberlemesi | Şehirlerin birbirinden ayrılması | Köylerin yolun çevresine taşınması
+> Bir kervan günde yaklaşık 30–40 kilometre giderdi. Bu aralık, her akşam güvenli bir yer bulmasını sağladı.
+? Bir Selçuklu şehrinde önce cami, yanına çarşı, hamam ve medrese yapılmış, evler bunların çevresinde çoğalmıştır. Buradan ne çıkarılabilir?
+= Şehrin ortak yapılar çevresinde büyüdüğü | Şehirde ticaretin yasak olduğu | Evlerin camiden ve çarşıdan önce yapıldığı | Halkın göçebe yaşadığı
+> İbadet, eğitim ve alışveriş yapıları insanları çevresine çekmiş, mahalleler böyle oluşmuştur.
+# TAR.10.1.4
+? Kayseri’deki Gevher Nesibe Şifahanesi’nin yanına bir tıp medresesi yapılmıştır. Bu yan yana kuruluş neyi sağlamıştır?
+= Eğitimin uygulamayla birleşmesini | Hastaların şehirden uzaklaşmasını | Medresenin askerî okula dönüşmesini | Ticaretin medresede yapılmasını
+> Öğrenciler derste öğrendiklerini hemen yanındaki hastanede görüp uygulayabiliyordu.
+? Hacı Bektaş-ı Veli ve Yunus Emre gibi kişilerin tekkelerinde yolculara yemek verilmesi, Anadolu’nun İslamlaşmasını nasıl etkilemiştir?
+= Gönül kazanarak kolaylaştırmıştır. | Halkı köylerden kovarak hızlandırmıştır. | Ticareti durdurarak yavaşlatmıştır. | Medreseleri kapatarak engellemiştir.
+> Dervişlerin hoşgörülü ve paylaşımcı tutumu, farklı inançlardan insanları yakınlaştırmıştır.
+# TAR.10.2.1
+? Tarihçi Gibbons, Osmanlıların Bizans’tan çok etkilendiğini; Fuad Köprülü ise kuruluşu Türk-İslam geçmişine bağlar. Bu farkın bir nedeni nedir?
+= Kaynakları farklı yorumlamaları | Aynı kitabı birlikte yazmaları | Farklı devletleri incelemeleri | Kuruluşa kendi gözleriyle tanık olmaları
+> Tarihçiler kaynakları kendi soruları ve bakış açılarıyla yorumlar. Bu yüzden aynı konuda farklı görüşler oluşur.
+? Osmanlı Beyliği’nin Bizans sınırında bulunması, kuruluşu açıklayan görüşlerde neden önemli sayılır?
+= Fetih ve göçmen çekme imkânı verdiği için | Bütün ticaret yollarından uzak olduğu için | Moğol merkezine çok yakın olduğu için | Tarıma hiç elverişli olmadığı için
+> Zayıflayan Bizans’a komşu olmak yeni topraklar kazandırdı. Bu da Türkmenleri ve gazileri beyliğe çekti.
+F Osmanlı’nın kuruluşuyla ilgili ilk Osmanlı tarihleri, olayların yaşandığı günlerde yazılmıştır.
+> Elimizdeki ilk Osmanlı tarihleri, kuruluştan yüz yıldan uzun süre sonra yazılmıştır. Bu yüzden dikkatle değerlendirilir.
+# TAR.10.2.2
+? Osmanlılar Edirne’yi alıp daha sonra başkent yapmıştır. Bu seçim devletin hangi hedefini gösterir?
+= Balkanlarda ilerlemeyi | Anadolu’dan çekilmeyi | Karadeniz ticaretini durdurmayı | Mısır’a yerleşmeyi
+> Edirne, Balkanlara açılan yol üzerindedir. Buradan yapılan seferlere asker ve malzeme daha kolay ulaşırdı.
+? İstanbul kuşatmasında Osmanlı gemilerinin bir bölümü karadan Haliç’e indirildi. Bunun nedeni neydi?
+= Haliç’in zincirle kapatılması | Boğaz’da yeterli rüzgâr olmaması | Gemilerin satılacak olması | Askerlerin denizi sevmemesi
+> Bizans, Haliç’in ağzına zincir germişti. Karadan indirilen gemiler, surları bu yönden de tehdit etti.
+# TAR.10.2.3
+? Tımarlı sipahi vergiyi toplar, atlı asker besler ve köyde düzeni sağlardı. Bu sistem devlete en çok hangi yararı sağladı?
+= Hazineden maaş vermeden ordu kurmayı | Köylüyü topraktan uzaklaştırmayı | Köylüden alınan vergileri kaldırmayı | Savaşsız biçimde donanma yapmayı
+> Asker, toprağın gelirinden beslenirdi. Böylece hem üretim sürer hem ordu hazır olurdu.
+? Yeniçeriler beylere değil, doğrudan padişaha bağlı sürekli bir orduydu. Bu durum devletleşme sürecine nasıl katkı sağladı?
+= Merkezî otoriteyi güçlendirdi. | Beylerin bağımsızlığını artırdı. | Toprak gelirlerini yok etti. | Halk meclisini oluşturdu.
+> Padişah, beylerin askerine bağlı kalmadan kullanabileceği bir güç elde etti.
+# TAR.10.2.4
+? Fethedilen bir Balkan kasabasına cami, imaret ve hamam yapılmış, yanına bir çarşı kurulmuştur. Bunun kalıcılığa katkısı nedir?
+= Kasabaya yeni nüfus çekmesi | Halkın kasabadan ayrılmasını sağlaması | Kasabanın surlarını yıktırması | Tarım yapılmasını yasaklaması
+> Hizmet veren yapılar yeni aileleri çeker, yerli halkın da yararına olurdu. Vakıflar bu yerleri yaşatırdı.
+? Osmanlı, Rumeli’ye gönderilecek aileleri seçerken Anadolu’da kavgalı olan ailelere öncelik verirdi. Bu seçimin bir amacı nedir?
+= Ayrıldıkları yerde huzuru sağlamak | Onları ceza olarak askere göndermek | Rumeli’deki tarımı durdurmak | Anadolu’yu tamamen boşaltmak
+> Devlet böylece Anadolu’daki anlaşmazlığı azaltır hem de yeni topraklara yerleşecek nüfus bulurdu.
+# TAR.10.2.5
+? Bursa’da Ulu Cami, Yeşil Medrese ve Emir Sultan gibi şahsiyetlerin bir arada bulunması şehri nasıl bir merkez yapmıştır?
+= İlim ve irfan merkezi | Denizcilik merkezi | Maden işletme merkezi | Sınır karakolu merkezi
+> Camiler, medreseler ve gönül insanları halkın da öğrencinin de Bursa’da buluşmasını sağladı.
+? Osmanlı’da bir âlim öğrenimi için Mısır’a ya da Semerkant’a gidip dönünce medresede ders verirdi. Bu durum neyi sağlamıştır?
+= Farklı şehirlerden bilgi taşınmasını | Osmanlı medreselerinin kapanmasını | Yabancı dillerin tümüyle yasaklanmasını | Eğitimin yalnızca saraya kapanmasını
+> Âlimler, gittikleri şehirlerdeki kitapları ve yöntemleri de getirirdi. Osmanlı ilim geleneği böyle zenginleşti.
+F Osmanlı şehirlerinde tekke ve medreseler, halkın değil yalnızca askerlerin yararlandığı yerlerdi.
+> Medreselerde öğrenciler okur, tekkeler ise halktan her kesime açık olurdu.
+# TAR.10.3.1
+? İstanbul, Trabzon, Kırım ve Mısır’ın Osmanlı yönetimine girmesi ticaret açısından ortak olarak ne sağlamıştır?
+= Önemli ticaret yollarının denetimini | Avrupa ile her türlü ticaretin bitmesini | Atlas Okyanusu’nun tamamının alınmasını | Paranın kullanımdan kaldırılmasını
+> Bu yerler İpek ve Baharat yollarının önemli duraklarıydı. Devletin gelirleri ve gücü arttı.
+? Kanuni, 1529’da Viyana’yı kuşattı ama alamadı. Kışın yaklaşması ve ağır topların getirilememesi bu sonuçta etkili oldu. Buradan ne çıkarılabilir?
+= Uzaklık ve iklim fetihleri sınırlar. | Ordu hiçbir zaman sefere çıkmamıştır. | Kuşatmalar yalnızca yazın bitmiştir. | Viyana Osmanlı’nın başkenti olmuştur.
+> İstanbul’dan yola çıkan ordu Viyana’ya aylar sonra ulaşıyordu. Savaşın sonucunu yalnızca asker sayısı belirlemez.
+# TAR.10.3.2
+? III. Mehmed’den sonra şehzadeler sancağa gönderilmeyip sarayda tutuldu. Bunun olumsuz sonucu ne olmuştur?
+= Yönetim deneyimi kazanamamaları | Bütün sancakların kapatılması | Taht kavgalarının hızla artması | Sarayın başka şehre taşınması
+> Sancakta yöneticiliği öğrenen şehzadeler, sarayda kapalı yaşayınca tahta deneyimsiz çıktı.
+? 16. yüzyıl sonundan itibaren yeniçeri sayısı hızla artarken tımarlı sipahiler azaldı. Bu değişim en çok neyi zorlaştırdı?
+= Hazinenin maaşları ödemesini | Ateşli silahların kullanılmasını | İstanbul’da asker bulunmasını | Padişahın tahta çıkmasını
+> Yeniçeriler hazineden maaş alırdı. Sayıları artınca devletin nakit para ihtiyacı büyüdü.
+? Bir 17. yüzyıl risalesinde yazar, görevlerin rüşvetle verildiğinden yakınıyor ve “Eski kanuna dönülsün.” diyor. Bu kaynaktan ne çıkarılabilir?
+= Yönetimde bozulma görüldüğü | Eski kanunların yakıldığı | Devletin o yıllarda yeni kurulduğu | Yazarın padişah olduğu
+> Koçi Bey gibi yazarlar, gördükleri sorunları padişaha bildirmiştir. Çözümü eski düzene dönmekte aramışlardır.
+# TAR.10.3.3
+? Portekizliler Hindistan’da ticaret yapmakla kalmayıp kıyılara kaleler kurdu. Bunun amacı neydi?
+= Ticaret yolunu silahla denetlemek | Yerli halkın yönetimini güçlendirmek | Denizcilikten tamamen vazgeçmek | Osmanlı’ya vergi toplamak
+> Kaleler, baharat ticaretini zorla denetlemeyi sağlıyordu. Sömürgecilikte ticaret ve askerî güç birlikte ilerledi.
+? Amerika’daki yerli nüfusun 16. yüzyılda hızla azalmasında, savaşların yanında en etkili olan neydi?
+= Avrupa’dan gelen hastalıklar | Yerlilerin Asya’ya göçü | Tarımın çok gelişmesi | Kıtanın sular altında kalması
+> Yerliler çiçek ve kızamık gibi hastalıklarla ilk kez karşılaştı. Bağışıklıkları olmadığı için milyonlarca kişi öldü.
+? Amerika’dan gelen gümüşün bollaşması, Osmanlı akçesini nasıl etkilemiştir?
+= Akçe değer kaybetmiş, fiyatlar artmıştır. | Akçe değer kazanmış, fiyatlar düşmüştür. | Akçenin değeri hiç değişmemiştir. | Akçenin yerine yalnızca altın kullanılmıştır.
+> Gümüş çoğalınca gümüş paranın alım gücü düştü. Sabit maaş ve vergi alanlar bundan zarar gördü.
+# TAR.10.3.4
+? Celali isyanları sırasında köylüler topraklarını bırakıp kaçtı (Büyük Kaçgun). Bunun devlet gelirlerine etkisi ne olmuştur?
+= Ekilen toprak ve vergi azalmıştır. | Tarımdan alınan vergi artmıştır. | Vergi gelirleri hiç değişmemiştir. | Köylüden vergi alınması bitmiştir.
+> Toprak ekilmeyince üretim düştü. Üründen alınan vergi de azaldı.
+? İsyanları sertlikle bastıran Kuyucu Murad Paşa düzeni sağladı ama isyanlar yıllar sonra yeniden çıktı. Bunun açıklaması ne olabilir?
+= Asıl nedenler ortadan kaldırılmamıştır. | İsyancıların hiçbiri cezalandırılmamıştır. | Vergiler çok fazla azaltılmıştır. | Köylü toprağına hemen dönmüştür.
+> Ağır vergiler, işsiz kalan askerler ve bozulan düzen sürüyordu. Yalnızca güç kullanmak sorunu çözmedi.
+? İstanbul’daki yeniçeri isyanları ile Anadolu’daki Celali isyanlarının ortak nedeni hangisidir?
+= Ekonomik sıkıntı ve bozulan düzen | Milliyetçilik düşüncesinin yayılması | Meşrutiyetin ilan edilmek istenmesi | Donanmanın çok güçlenmesi
+> Biri maaşların değer kaybından, öbürü ağır vergi ve düzensizlikten beslendi. İkisinin temelinde ekonomi vardır.
+# TAR.10.3.5
+? Süleymaniye Külliyesi’nde cami, medreseler, hastane, imaret ve hamam bir aradadır. Bu yapı topluluğu ile ilgili bir poster için en uygun başlık hangisidir?
+= Şehrin içinde bir hizmet merkezi | Yalnızca padişahın yaşadığı saray | Savaş için kurulan büyük kale | Tüccarların kapalı çarşısı
+> Külliyeler ibadet, eğitim, sağlık ve yemek hizmetlerini bir arada verirdi.
+? Baki, Fuzuli ve Matrakçı Nasuh’u tanıtan bir dergi sayısında Matrakçı Nasuh’a hangi alan ayrılmalıdır?
+= Minyatür, matematik ve tarih | Divan şiiri ve aşk mesnevisi | Cami ve köprü mimarlığı | Denizcilik ve gemi yapımı
+> Matrakçı Nasuh, seferlerde geçilen şehirleri minyatürlerle resmetti. Matematik ve tarih kitapları da yazdı.

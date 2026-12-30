@@ -3,7 +3,7 @@
 = Kader | Kaza | Tevekkül | Cüz’i irade
 > Kaza, takdir edilenin zamanı gelince gerçekleşmesidir.
 ? İnsanın elinden geleni yaptıktan sonra sonucu Allah’a bırakmasına ne denir?
-= Tevekkül | Kaza | Ecel | Rızık
+= Tevekkül | Kaza | Ecel | Rızık arama
 > Hz. Peygamber, devesini bağlamadan bırakan kişiye önce devesini bağlayıp sonra tevekkül etmesini söylemiştir.
 ? Her canlı için belirlenmiş yaşam süresinin sona ermesi hangi kavramla ifade edilir?
 = Ecel | Rızık | Kaza | Hidayet
@@ -39,7 +39,7 @@ F “Amenerrasulü” adıyla bilinen ayetler, Bakara suresinin ilk iki ayetidir
 = Din sosyolojisi | Din psikolojisi | Dinler tarihi | Din felsefesi
 > Din psikolojisi bireyin dinî duygu ve davranışlarını, dinler tarihi dinlerin doğuşunu ve gelişimini inceler.
 ? İslam âlimlerinin tanımına göre din, akıl sahiplerini neye yönelten ilahî bir kanundur?
-= Kendi istekleriyle iyiye | Zorla itaat etmeye | Yalnızca dünya malına | Toplumdan uzaklaşmaya
+= Kendi isteğiyle iyiye | Zorla itaat etmeye | Yalnızca dünya malına | Toplumdan uzaklaşmaya
 > Tanımda insanın aklı ve özgür iradesi vurgulanır.
 ? Dinin temel iddialarını akla dayanarak, eleştirel ve tutarlı biçimde inceleyen disiplin hangisidir?
 = Din felsefesi | Din psikolojisi | Dinler tarihi | Din sosyolojisi
@@ -48,7 +48,7 @@ T Dinin farklı bilim dallarına göre farklı tanımlarının yapılmasının n
 > Psikolog bireyin yaşantısını, sosyolog toplumsal işlevini, ilahiyatçı kutsal kaynağını öne çıkarır.
 # DKAB.11.2.2
 ? Bilim ile dinin alanlarını karşılaştıran aşağıdaki ifadelerden hangisi uygundur?
-= Bilim olayların nasıl işlediğini, din ise hayatın anlam ve amacını da ele alır. | Bilim yalnızca duayla, din yalnızca deneyle ilgilenir. | Bilim ahlak kuralları koyar, din yalnızca ölçüm yapar. | İkisi de yalnızca geçmiş olayları inceler.
+= Bilim nasıl, din ise niçin sorusuna da yanıt arar. | Bilim yalnızca duayla, din yalnızca deneyle ilgilenir. | Bilim ahlak kuralları koyar, din yalnızca ölçüm yapar. | İkisi de yalnızca geçmiş olayları inceler.
 > Soruları ve yöntemleri farklıdır; aynı konuya farklı açılardan bakabilirler.
 ? “İlk emri ‘Oku!’ olan bir din, bilgiye ve araştırmaya değer verir.” cümlesi hangi surenin ilk ayetlerine dayanır?
 = Alak suresi | İhlas suresi | Fil suresi | Kevser suresi
@@ -90,7 +90,7 @@ F Âl-i İmrân suresinin 190-191. ayetlerinde yalnızca Allah’ı anmaktan sö
 = Suffe | Beytülhikme | Darüşşifa | Nizamiye
 > Suffe, İslam eğitim kurumlarının ilk örneklerinden sayılır.
 ? İslam medeniyetinin oluşumunda çeviri çalışmalarının rolü nedir?
-= Başka toplumların bilgisinden yararlanmayı sağlaması | Yeni bilgi üretilmesini engellemesi | Yalnızca şiirlerin aktarılması | Arapçanın kullanımını sona erdirmesi
+= Başka toplumlardan yararlanmayı sağlaması | Yeni bilgi üretilmesini engellemesi | Yalnızca şiirlerin aktarılması | Arapçanın kullanımını tamamen sona erdirmesi
 > Yunan, Hint ve İran eserleri çevrildi. Müslüman bilginler bunları eleştirip geliştirdiler.
 T Medeniyetler birbirinden etkilenerek gelişir.
 > İslam medeniyeti öncekilerden yararlanmış, bilim ve felsefedeki birikimiyle Avrupa’yı da etkilemiştir.
@@ -108,10 +108,10 @@ F Buhara ve Semerkant, İslam medeniyetinin Endülüs’teki ilim merkezleridir.
 > Bu şehirler Orta Asya’da, Maveraünnehir bölgesindedir. Endülüs’ün ilim merkezlerine Kurtuba örnektir.
 # DKAB.11.3.3
 ? İslam medeniyetinde bilimsel üretimin yeniden güçlenmesine hangisi en çok katkı sağlar?
-= Eleştirel düşünmeyi ve araştırmayı desteklemek | Geçmişle yalnızca övünmek | Başka toplumların bilgisini reddetmek | Eğitimi yalnızca belirli kişilere vermek
+= Araştırmayı desteklemek | Geçmişle yalnızca övünmek | Başka toplumların bilgisini reddetmek | Eğitimi yalnızca belirli kişilere vermek
 > Geçmişteki başarıların temelinde de araştırma, çeviri ve özgün üretim vardı.
 ? Müslüman toplumların günümüzde yardımlaşmasını güçlendiren uygulamaya hangisi örnektir?
-= Uluslararası insani yardım kuruluşlarının ortak çalışması | Her ülkenin yalnızca kendi çıkarını düşünmesi | Bilgi paylaşımının yasaklanması | Mezhep farklarının çatışmaya dönüştürülmesi
+= Yardım kuruluşlarının ortak çalışması | Her ülkenin yalnızca kendi çıkarını düşünmesi | Bilgi paylaşımının yasaklanması | Mezhep farklarının çatışmaya dönüştürülmesi
 > Ortak çalışmalar dayanışmayı artırır ve toplumlar arasında güven oluşturur.
 ? Tarihî bir caminin aslına uygun restore edilip eğitim amacıyla da kullanılması neye örnektir?
 = Medeniyet mirasını yaşatarak geleceğe taşımaya | Geçmişi bütünüyle unutmaya | Eserin tarihî değerini yok etmeye | Mirasa yalnızca maddi kazanç olarak bakmaya
@@ -120,10 +120,10 @@ T Bir medeniyetin canlı kalması, temel değerlerini korurken çağın ihtiyaç
 > Değerler korunmazsa kimlik, yenilik olmazsa etki kaybolur.
 # DKAB.11.3.4
 ? Rûm suresinin 9. ayetinde önceki toplumların hangi özellikleri anlatılır?
-= Daha güçlü oldukları ve yeryüzünü imar ettikleri | Hiç yerleşik hayata geçmedikleri | Kendilerine peygamber gelmediği | Yalnızca ticaretle uğraştıkları
+= Yeryüzünü imar ettikleri | Hiç yerleşik hayata geçmedikleri | Kendilerine peygamber gelmediği | Yalnızca ticaretle uğraştıkları
 > Güçlü olmalarına rağmen peygamberlerini yalanlayıp kendilerine zulmettikleri için yok olmuşlardır.
 ? Rûm suresinin 9. ayetindeki “Allah onlara zulmediyor değildi, onlar kendilerine zulmediyorlardı.” ifadesinden hangi sonuç çıkar?
-= Toplumlar kendi davranışlarının sonucunu yaşar. | Toplumların çöküşü tamamen rastlantıdır. | İnsanlar yaptıklarından sorumlu değildir. | Güçlü toplumlar hiçbir zaman yıkılmaz.
+= Toplumlar yaptığının sonucunu yaşar. | Toplumların çöküşü tamamen rastlantıdır. | İnsanlar yaptıklarından sorumlu değildir. | Güçlü toplumlar hiçbir zaman yıkılmaz.
 > Ayet, çöküşün nedeninin toplumların haksızlıkları ve hakikati reddetmeleri olduğunu bildirir.
 ? Rûm suresinin 9. ayetinin öğüdüne uygun davranış hangisidir?
 = Tarihî kalıntıları gezip geçmişten ders çıkarmak | Tarihî yerleri görmekten kaçınmak | Geçmiş toplumları hiç araştırmamak | Yalnızca eski yapıların fotoğrafını paylaşmak
@@ -156,7 +156,7 @@ T Bakara suresinin 155. ayetinde insanların korku, açlık ve kayıplarla sına
 > Ayet, zorluklar karşısında umudu ve dayanıklılığı öğütler.
 # DKAB.11.4.3
 ? Din istismarına karşı en etkili korunma yolu hangisidir?
-= Dini doğru kaynaklardan öğrenmek | Anlatılan her şeye inanmak | Soru sormaktan kaçınmak | Dinî konuları hiç konuşmamak
+= Dini doğru kaynaktan öğrenmek | Anlatılan her şeye inanmak | Soru sormaktan kaçınmak | Dinî konuları hiç kimseyle konuşmamak
 > Bilgi sahibi ve sorgulayan kişi, duygularının kötüye kullanılmasını daha kolay fark eder.
 ? Aşağıdakilerden hangisi istismarcı dinî gruplarda sık görülen bir özelliktir?
 = Lidere sorgusuz itaat istenmesi | Mali kaynakların açıkça paylaşılması | Aileyle ilişkilerin desteklenmesi | Farklı görüşlerin rahatça konuşulması
@@ -168,7 +168,7 @@ F Maddi çıkar için dinî duyguları kullanmak İslam ahlakına uygundur.
 > İslam, dini kazanç aracı yapmayı ve insanları aldatmayı yasaklar.
 # DKAB.11.4.4
 ? Hadid suresinin 3. ayetinde Allah’ın “el-Evvel” oluşu ne anlama gelir?
-= Varlığının başlangıcının olmaması | Varlığının sonunun olmaması | Her şeyi işitmesi | Çok bağışlaması
+= Başlangıcının olmaması | Varlığının sonunun olmaması | Her şeyi işitmesi | Çok bağışlaması
 > Aynı ayetteki “el-Âhir” ise varlığının sonu olmadığını anlatır.
 ? “Hadid” kelimesinin anlamı nedir?
 = Demir | Toprak | Yıldız | Ateş
@@ -183,7 +183,7 @@ F Hadid suresinin ilk ayetlerine göre Allah yalnızca insanların açıkça yap
 = Teslis | Tevhit | Vaftiz | Evharistiya
 > İslam’da ise Allah’ın bir ve tek olduğuna (tevhit) inanılır.
 ? Musa’nın Tevrat’ı aldığı yer olarak kabul edilen dağ hangisidir?
-= Sina (Tur) | Uhud | Hira | Ağrı
+= Sina | Uhud | Hira | Ağrı
 > On Emir’in burada verildiğine inanılır.
 ? 1517’de Martin Luther’in öncülük ettiği hareketten doğan Hristiyan mezhebi hangisidir?
 = Protestanlık | Ortodoksluk | Katoliklik | Süryanilik

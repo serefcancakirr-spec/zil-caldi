@@ -49,7 +49,7 @@
    "outcome": "TAR.11.1.2",
    "prompt": "Lale Devri’nde (1718-1730) Paris’e geçici elçi gönderildi ve Avrupa’dan etkilenen köşk, saray ve bahçeler yapıldı. Bu gelişmeler hangi değişimi gösterir?",
    "options": [
-    "Avrupa ile ilişkilerin kültür ve yaşam tarzına da yansımaya başladığını",
+    "Avrupa etkisinin yaşam tarzına yansıdığını",
     "Osmanlı’nın Avrupa ile bütün ilişkilerini kestiğini",
     "Osmanlı’da ilk anayasanın ilan edildiğini",
     "Yeniçeri Ocağı’nın kaldırılarak yeni bir ordu kurulduğunu"
@@ -85,7 +85,7 @@
    "outcome": "TAR.11.1.3",
    "prompt": "Bir öğrenci 1755 Lizbon ve 1766 İstanbul depremlerini karşılaştıran bir tablo hazırlıyor. Tablonun “iki depremin ortak sonucu” sütununa hangisini yazması doğrudur?",
    "options": [
-    "Şehirlerde büyük yıkım oldu ve yeniden yapılanma çalışmaları başladı.",
+    "Büyük yıkımın ardından şehirler yeniden kuruldu.",
     "İki deprem de yalnızca kırsal alanları etkiledi.",
     "İki depremden sonra şehirler tamamen terk edildi.",
     "İki deprem de hiçbir can kaybına ve hasara yol açmadı."
@@ -97,7 +97,7 @@
    "outcome": "TAR.11.1.3",
    "prompt": "1755 Lizbon depremi Avrupa’da Voltaire gibi düşünürlerin de yazılarına konu oldu. Bu deprem Avrupa’da en çok hangi tartışmayı alevlendirmiştir?",
    "options": [
-    "Doğal afetlerin nedenleri üzerine bilim ve felsefe tartışmalarını",
+    "Afetlerin nedenleri üzerine felsefe tartışmasını",
     "Buhar makinesinin fabrikalarda kullanılması tartışmasını",
     "Amerika kıtasının keşfedilmesi tartışmasını",
     "Matbaanın Avrupa’da yasaklanması tartışmasını"
@@ -109,7 +109,7 @@
    "outcome": "TAR.11.1.4",
    "prompt": "Sanayi Devrimi 18. yüzyılın ikinci yarısında İngiltere’de başladı. Bunun nedenlerinden biri hangisidir?",
    "options": [
-    "Zengin kömür ve demir yatakları ile sömürgelerden gelen sermaye",
+    "Zengin kömür yatakları ve sermaye birikimi",
     "Tarımın tamamen bırakılmış ve köylerin boşalmış olması",
     "Nüfusun çok az ve kırsal alanlara dağınık olması",
     "Deniz ticaretine ve sömürgelere tamamen kapalı olması"
@@ -133,7 +133,7 @@
    "outcome": "TAR.11.2.1",
    "prompt": "Fransız İhtilali’nin (1789) yaydığı milliyetçilik fikri, farklı milletlerden oluşan Osmanlı Devleti’ni nasıl etkilemiştir?",
    "options": [
-    "Farklı milletlerin bağımsızlık isyanlarını hızlandırdı.",
+    "Bağımsızlık isyanlarını hızlandırdı.",
     "Osmanlı’nın nüfusunu tek bir millete dönüştürdü.",
     "Osmanlı’nın Avrupa’daki topraklarını genişletti.",
     "Osmanlı’yı hiçbir şekilde etkilemedi."
@@ -193,7 +193,7 @@
    "outcome": "TAR.11.2.3",
    "prompt": "19. yüzyılda Osmanlı Devleti telgraf hatları kurdu ve demiryolları yaptırdı. Bu teknolojik yatırımların temel amacı hangisidir?",
    "options": [
-    "Haberleşmeyi ve ulaşımı hızlandırıp merkezî yönetimi güçlendirmek",
+    "Haberleşmeyi hızlandırıp yönetimi güçlendirmek",
     "Taşradaki halkın başkentle bağını tamamen koparmak",
     "Avrupa ile ticareti tamamen sona erdirmek",
     "Askerlerin cephelere ulaşmasını yavaşlatmak"
@@ -217,7 +217,7 @@
    "outcome": "TAR.11.2.4",
    "prompt": "1838 Balta Limanı Ticaret Antlaşması ile yabancı tüccarlara düşük gümrük vergisi uygulandı ve yerli üretici zor duruma düştü. Bu soruna yönelik en uygun öneri hangisi olurdu?",
    "options": [
-    "Yerli üretimi korumak için gümrük vergilerini artırmak ve fabrikaları desteklemek",
+    "Gümrük vergilerini artırıp yerli üretimi desteklemek",
     "Yabancı malların gümrük vergisini tamamen kaldırarak ithalatı artırmak",
     "Yerli üreticilerden yabancı tüccarlardan daha yüksek vergi almak",
     "Bütün fabrikaları kapatıp Avrupa’ya yalnızca hammadde satmak"
@@ -253,7 +253,7 @@
    "outcome": "TAR.11.3.1",
    "prompt": "Balkan Savaşları (1912-1913) ile ilgili bir sunum hazırlayan öğrenci, savaşların sonuçlarına hangisini yazmalıdır?",
    "options": [
-    "Osmanlı, Balkanlardaki topraklarının çoğunu kaybetti; Edirne geri alındı.",
+    "Osmanlı, Balkanlardaki topraklarının çoğunu kaybetti.",
     "Osmanlı, Balkanlardaki topraklarını Tuna’ya kadar genişletti.",
     "Osmanlı, Kırım’ı yeniden topraklarına kattı.",
     "Balkan devletleri Osmanlı’ya yeniden bağlandı."
@@ -265,7 +265,7 @@
    "outcome": "TAR.11.3.1",
    "prompt": "I. Dünya Savaşı’nda Çanakkale Cephesi’nde kazanılan zafer, savaşın gidişatını da etkiledi. Bu zaferin sonuçlarından biri hangisidir?",
    "options": [
-    "İtilaf Devletlerinin Boğazlardan Rusya’ya yardım ulaştırması engellendi.",
+    "Rusya’ya Boğazlardan yardım ulaştırılamadı.",
     "Osmanlı Devleti savaşı kazanan taraf olarak bitirdi.",
     "Rusya savaşın sonuna kadar daha da güçlenerek savaştı.",
     "Osmanlı, savaşın sonunda Mondros Ateşkesi’ni imzalamadı."
@@ -277,7 +277,7 @@
    "outcome": "TAR.11.3.2",
    "prompt": "Balkan Savaşları sırasında yüz binlerce kişi Balkanlardan Anadolu’ya göç etti. Bu göçün Osmanlı Devleti’nde ortaya çıkardığı sorunlardan biri hangisidir?",
    "options": [
-    "Göçmenlerin barınma, beslenme ve sağlık ihtiyaçlarının karşılanması",
+    "Göçmenlerin barınma ve beslenme ihtiyacı",
     "Anadolu’daki şehirlerin nüfusunun birden yarıya inmesi",
     "Göçmenlerin tamamının kısa sürede Avrupa’ya geri dönmesi",
     "Şehirlerde boş kalan konut ve dükkân sayısının artması"
@@ -289,7 +289,7 @@
    "outcome": "TAR.11.3.2",
    "prompt": "I. Dünya Savaşı yıllarında cephelerde ve şehirlerde tifüs ve kolera gibi salgınlar yayıldı. Bu salgınların yayılmasını kolaylaştıran etken hangisidir?",
    "options": [
-    "Kalabalık ortamlar, temiz su eksikliği ve beslenme yetersizliği",
+    "Kalabalık ortamlar ve temiz su eksikliği",
     "Şehirlerdeki nüfusun çok azalmış ve dağılmış olması",
     "Hastane ve doktor sayısının ihtiyaçtan fazla olması",
     "Askerlerin cephelerde hiç bir araya gelmemesi"
@@ -313,7 +313,7 @@
    "outcome": "TAR.11.3.3",
    "prompt": "Bir öğrenci “Osmanlı’nın insanlığa katkıları” konulu bir afiş hazırlıyor. Afişe hangi örneği eklemesi en uygundur?",
    "options": [
-    "Vakıflarla kurulup herkese açık hizmet veren imaret, darüşşifa ve çeşmeler",
+    "Herkese açık imaret, darüşşifa ve çeşmeler",
     "Yalnızca saray halkının kullanabildiği özel bahçeler",
     "Sadece askerî amaçla yapılan gözetleme kuleleri",
     "Yabancıların girmesinin yasak olduğu çarşılar"
@@ -517,7 +517,7 @@
    "outcome": "TAR.11.2.1",
    "prompt": "Fransız İhtilali’nin başlangıcı sayılan olay hangisidir?",
    "options": [
-    "Bastille Hapishanesi’nin basılması",
+    "Bastille Hapishanesi baskını",
     "Waterloo Savaşı",
     "Viyana Kongresi’nin toplanması",
     "Magna Carta’nın imzalanması"
@@ -685,7 +685,7 @@
    "outcome": "TAR.11.2.4",
    "prompt": "Osmanlı’da ham maddenin fabrikalara ucuz ulaşması için en uygun öneri hangisi olurdu?",
    "options": [
-    "Üretim yerlerini limanlara bağlayan yollar yapmak",
+    "Limana bağlanan yollar yapmak",
     "Ham maddenin tamamını dışarıya satmak",
     "Ulaşım vergilerini artırmak",
     "Fabrikaları ham maddeden uzağa kurmak"
@@ -847,6 +847,234 @@
    ],
    "correct": 1,
    "explanation": "Hastane, okul, çeşme, köprü, aşevi ve hatta hayvanlar için de vakıflar kurulmuştur."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "1718 Pasarofça Antlaşması’yla Osmanlı Belgrad’ı bıraktı, 1739’da geri aldı. Bu iki olay 18. yüzyıl için neyi gösterir?",
+   "options": [
+    "Kaybedileni geri alma çabasını",
+    "Osmanlı’nın hiç savaşmadığını",
+    "Avusturya’nın tamamen yıkıldığını",
+    "Balkanların bağımsızlaştığını"
+   ],
+   "explanation": "Bu yüzyılda Osmanlı, Karlofça ve Pasarofça’da kaybettiği yerleri geri almaya çalışmıştır."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.1",
+   "prompt": "1774’te Rusya, Karadeniz’de ticaret gemisi bulundurma hakkı aldı. Bu hak Osmanlı için neden önemliydi?",
+   "options": [
+    "Karadeniz’deki üstünlüğü sona erdiği için",
+    "Akdeniz’in tamamı Rusya’nın eline geçtiği için",
+    "Rusya artık vergi ödeyeceği için",
+    "Boğazlar sonsuza dek kapandığı için"
+   ],
+   "explanation": "Karadeniz uzun süre yalnızca Osmanlı’nın denetimindeydi. Bu antlaşma durumu değiştirdi."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.2",
+   "prompt": "Lale soğanının fiyatı hızla artınca devlet fiyatlara sınır koydu. Bu bilgi Lale Devri’nin hangi yönünü yansıtır?",
+   "options": [
+    "Varlıklı kesimin gösteriş merakını",
+    "Halkın tamamının çiftçi olmasını",
+    "Lalenin ordu için gerekli olmasını",
+    "Çiçek ticaretinin yasaklanmasını"
+   ],
+   "explanation": "Lale, zenginliğin simgesi olmuştu. Tek bir soğan için çok yüksek paralar ödeniyordu."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "1755’te Portekiz’de papaz ve köylülere “Sarsıntı kaç dakika sürdü, kuyularda su değişti mi?” gibi sorular gönderildi. Bu çalışma neden önemlidir?",
+   "options": [
+    "Depremi verilerle inceleme çabasıdır.",
+    "Depremi önceden haber vermiştir.",
+    "Lizbon’un yıkılmasını önlemiştir.",
+    "Yalnızca vergi toplamak için yapılmıştır."
+   ],
+   "explanation": "Cevaplar toplanıp karşılaştırılabildi. Bu yüzden deprem biliminin ilk adımlarından sayılır."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.3",
+   "prompt": "İki depremi karşılaştıran bir öğrenci “Lizbon’da deprem denizi de vurdu.” yazıyor. İstanbul 1766 sütununa hangisini yazabilir?",
+   "options": [
+    "Camiler, surlar ve çarşılar zarar gördü.",
+    "Deniz çekildi ama yapılar zarar görmedi.",
+    "Şehir terk edilip başkent taşındı.",
+    "Deprem yalnızca kırsalı etkiledi."
+   ],
+   "explanation": "1766 depreminde Fatih Camii başta olmak üzere pek çok yapı, surlar ve çarşılar hasar gördü. Onarım yıllarca sürdü."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "Sanayi Devrimi sırasında Manchester’ın nüfusu kısa sürede birkaç katına çıkmıştır. Bunun başlıca nedeni nedir?",
+   "options": [
+    "Köylerden fabrikalara çalışmaya gelinmesi",
+    "Şehirde tarım alanlarının artması",
+    "Fabrikaların şehir dışına taşınması",
+    "Limanlardaki işlerin tamamen bitmesi"
+   ],
+   "explanation": "Fabrikalar çok sayıda işçiye ihtiyaç duydu. İnsanlar iş bulmak için şehirlere göç etti."
+  },
+  {
+   "theme": "Değişen Dünyada Osmanlı (1683-1789)",
+   "outcome": "TAR.11.1.4",
+   "prompt": "19. yüzyıl başında bir İngiliz fabrikasında 9 yaşındaki çocuklar günde 12 saat çalışıyordu. Bu durum zamanla neyi doğurmuştur?",
+   "options": [
+    "Çalışma saatlerini sınırlayan yasaları",
+    "Fabrikaların hepsinin kapanmasını",
+    "Çocukların okuldan bütünüyle alınmasını",
+    "Buhar makinesinin terk edilmesini"
+   ],
+   "explanation": "İşçilerin ve reformcuların tepkisiyle çocuk emeğini ve çalışma süresini sınırlayan yasalar çıkarıldı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "İhtilalden önce Fransa’da soylular vergi vermez, köylü verirdi; ihtilalden sonra “yasa önünde eşitlik” ilan edildi. Bu değişim en çok neyi hedefliyordu?",
+   "options": [
+    "Sınıf ayrıcalıklarını kaldırmayı",
+    "Soyluların gelirini artırmayı",
+    "Köylünün ödediği vergiyi yükseltmeyi",
+    "Kralın yetkisini genişletmeyi"
+   ],
+   "explanation": "Ayrıcalıklar doğuştan geliyordu. İhtilal, herkesin aynı yasalara bağlı olmasını istedi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.1",
+   "prompt": "Fransız İhtilali’ndeki “Egemenlik millete aittir.” ilkesi, hangi yönetim anlayışına karşı çıkmıştır?",
+   "options": [
+    "Mutlak monarşiye",
+    "Halk yönetimine",
+    "Cumhuriyete",
+    "Anayasal düzene"
+   ],
+   "explanation": "Mutlak monarşide yetkinin kaynağı kraldır. İhtilal bu kaynağı millete vermiştir."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.2",
+   "prompt": "Tanzimat Fermanı’nda padişah da kanunların üstünlüğünü kabul etti. Bu durum yönetim anlayışında neyi gösterir?",
+   "options": [
+    "Padişahın yetkisinin sınırlanmasını",
+    "Padişahlığın tamamen kaldırılmasını",
+    "Meclisin hemen açılmasını",
+    "Yeniçeri Ocağı’nın kurulmasını"
+   ],
+   "explanation": "Padişah kendi isteğiyle yetkisini kanunla sınırladı. Bu, hukuk devletine doğru önemli bir adımdır."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.3",
+   "prompt": "1855’te Kırım Savaşı sırasında cepheden gelen haber telgrafla başkentlere aynı gün ulaştı. Bu gelişme en çok neyi değiştirdi?",
+   "options": [
+    "Haberin ve kararın hızını",
+    "Askerlerin üniformasını",
+    "Savaşın yapıldığı bölgeyi",
+    "Halkın konuştuğu dili"
+   ],
+   "explanation": "Günler süren haberleşme saatlere indi. Yönetim, cephedeki duruma çabucak karşılık verebildi."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.3",
+   "prompt": "Sanayi-i Nefise Mektebi ile Müze-i Hümayun’un aynı dönemde önem kazanması neyi yansıtır?",
+   "options": [
+    "Sanat ve eserleri koruma bilincini",
+    "Güzel sanatların okullarda yasaklanmasını",
+    "Müzelerin orduya bağlanmasını",
+    "Eski eserlerin satılmasını"
+   ],
+   "explanation": "Biri sanatçı yetiştirdi, öbürü eski eserleri topladı. İkisinde de Osman Hamdi Bey’in emeği vardır."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.4",
+   "prompt": "“Osmanlı tüccarının birikimi az, bankacılık yeni.” diyen bir öğrenci, sanayileşme için hangi öneriyi vermelidir?",
+   "options": [
+    "Yerli sermayeye uygun kredi sağlamak",
+    "Tüccarların tamamını devlet memuru yapmak",
+    "Bankaları bütünüyle kapatmak",
+    "Dış borcu sürekli artırmak"
+   ],
+   "explanation": "Fabrika kurmak büyük para ister. Uygun kredi, yerli girişimcinin yatırım yapmasını kolaylaştırırdı."
+  },
+  {
+   "theme": "Dönüşüm Sürecinde Osmanlı (1789-1908)",
+   "outcome": "TAR.11.2.4",
+   "prompt": "19. yüzyılda Osmanlı pamuk satıp kumaş alıyordu. Bu alışverişte kaybı azaltacak en iyi değişiklik hangisi olurdu?",
+   "options": [
+    "Pamuğu ülkede kumaşa dönüştürmek",
+    "Pamuk ekimini her yerde tamamen bırakmak",
+    "Kumaşı daha pahalıya almak",
+    "Pamuğu daha ucuza satmak"
+   ],
+   "explanation": "Ham madde ucuz, işlenmiş ürün pahalıdır. Kumaş ülkede dokunsaydı kazanç ve iş imkânı ülkede kalırdı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.1",
+   "prompt": "Mondros Ateşkesi’nin 7. maddesi İtilaf Devletleri’ne “güvenlikleri için” istedikleri yeri işgal etme hakkı verdi. Bu madde neden tehlikeliydi?",
+   "options": [
+    "Her işgale gerekçe olabildiği için",
+    "Orduyu daha da büyüttüğü için",
+    "Savaşı hemen yeniden başlattığı için",
+    "Yalnızca İstanbul’u ilgilendirdiği için"
+   ],
+   "explanation": "Hangi durumun tehlike sayılacağı açık değildi. İtilaf Devletleri bu maddeye dayanarak işgallere başladı."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.2",
+   "prompt": "Balkan Savaşları’nda göç eden birinin anısında “Camiler yatakhane olmuştu, her sabah birini kaybediyorduk.” yazıyor. Buradan ne çıkarılabilir?",
+   "options": [
+    "Göçün salgınlarla birlikte yaşandığı",
+    "Göçmenlerin kısa sürede eve kavuştuğu",
+    "Camilerin tamamen yıktırıldığı",
+    "Göçün yazın eğlenceli geçtiği"
+   ],
+   "explanation": "Kalabalık ve sağlıksız ortamda hastalıklar hızla yayıldı. Bir anı, dönemin insan acısını da gösterir."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.2",
+   "prompt": "I. Dünya Savaşı’nda Erzurum ve Sarıkamış çevresinde tifüsten ölenler çok fazlaydı. Hastalığı bulaştıran bitlere karşı en etkili önlem neydi?",
+   "options": [
+    "Giysileri ısıyla temizlemek",
+    "Asker sayısını artırmak",
+    "Hastaları aynı odada toplamak",
+    "Yiyecekleri dondurmak"
+   ],
+   "explanation": "Tifüsü bit yayar. Osmanlı hekimleri giysileri sıcak buharla temizleyen etüv ve fırınlar kullanmıştır."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.3",
+   "prompt": "“Taş köprü, çeşme ve kütüphane” fotoğraflarından bir sergi hazırlayan öğrenci bunlara hangi ortak başlığı vermelidir?",
+   "options": [
+    "Herkesin yararlandığı eserler",
+    "Askerler için yapılan kaleler",
+    "Sarayın gizli odaları",
+    "Tüccarların özel evleri"
+   ],
+   "explanation": "Köprü, çeşme ve kütüphaneler çoğunlukla vakıflarca yapılmış, din ve dil ayrımı olmadan kullanılmıştır."
+  },
+  {
+   "theme": "Savaşlar Sarmalında Osmanlı (1908-1918)",
+   "outcome": "TAR.11.3.3",
+   "prompt": "1840’larda İrlanda’da kıtlık yaşanırken Sultan Abdülmecid para yardımı göndermiştir. Bu olay hangi değeri yansıtır?",
+   "options": [
+    "Uzaktaki insanlarla dayanışmayı",
+    "Deniz ticaretinde rekabet etmeyi",
+    "Toprak kazanma isteğini",
+    "Askerî ittifak kurmayı"
+   ],
+   "explanation": "Osmanlı Devleti’nin İrlanda’ya hiçbir komşuluğu yoktu. Yardım, zor durumdaki insanlara destek için yapıldı."
   }
  ]
 }

@@ -68,8 +68,11 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 
 - Grade 9 (30 Dec 2026, plan 1A 2A, 10 samples approved): 416 own questions fill the site's up to at least 6 per outcome (Edebiyat 25 per theme; FİZ.9.3.6 had
   none before; İngilizce already has 20 per theme). `scripts/option-fixes-9.json`: options of the site's grade 9 questions made equally long at import (the
-  site is unchanged; the import stops if a fix no longer fits). Next steps approved in principle: 10–11 Edebiyat, Felsefe, Tarih, then grade 8 (Din, İnkılap, Fen, Paragraf),
-  each with samples first and the same option balancing.
+  site is unchanged; the import stops if a fix no longer fits).
+- Grades 10–11 (30 Dec 2026, 10 samples approved): 179 more own questions, so Felsefe and Tarih have at least 8 per outcome and Edebiyat 25 per theme (mostly
+  short original texts to interpret). Options of 265 older questions made equally long: the site's in `scripts/option-fixes-10-11.json`, our own directly in
+  `scripts/own`. `model.test.ts`: in grades 9–11 the right answer is the longest in at most 30% of each subject.
+  Next step approved in principle, samples first: grade 8 (Din, İnkılap, Fen, Paragraf) with the same option balancing.
 
 ## Fun questions between lesson questions (30 Dec 2026; plan 1A 2A 3A and 12 samples approved)
 - Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first

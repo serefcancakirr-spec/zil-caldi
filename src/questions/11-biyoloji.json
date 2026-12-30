@@ -35,7 +35,7 @@
    "outcome": "BİY.11.1.1",
    "prompt": "Küstüm otunun yaprağına dokunulunca yapraklar kısa sürede kapanıyor; bir kedi ise bir ses duyunca kulaklarını sesin geldiği yöne çeviriyor. Bu iki örnekten hangi sonuç çıkarılabilir?",
    "options": [
-    "Bitkiler ve hayvanlar uyaranlara farklı mekanizmalarla tepki verir.",
+    "Bitki ve hayvanların tepki yolları farklıdır.",
     "Yalnızca hayvanlar uyaranlara tepki verebilir.",
     "Bitkilerdeki tepkiler de sinir sistemiyle sağlanır.",
     "Tepki verebilmek için her canlının kas dokusu olmalıdır."
@@ -83,7 +83,7 @@
    "outcome": "BİY.11.1.4",
    "prompt": "Fasulye tohumlarını yatay konumda çimlendiren bir öğrenci, kökün aşağı, gövdenin yukarı yöneldiğini görüyor. Bu yönelimin yer çekiminden kaynaklandığını göstermek için deneye hangi grup eklenmelidir?",
    "options": [
-    "Yavaşça döndürülen bir düzenekte çimlendirilen ve yer çekimi etkisinin her yönde eşitlendiği bir grup",
+    "Yavaşça döndürülerek çimlendirilen bir grup",
     "Daha fazla su verilen ve aynı konumda çimlendirilen bir grup",
     "Farklı renkte saksılarda, aynı konumda çimlendirilen bir grup",
     "Aynı düzeneğin iki gün sonra tekrar fotoğraflandığı bir grup"
@@ -107,7 +107,7 @@
    "outcome": "BİY.11.1.6",
    "prompt": "Denizanasında vücuda yayılmış ağ şeklinde bir sinir sistemi, insanda ise beyin ve omurilikten oluşan merkezî bir sinir sistemi bulunur. Bu farkın sonucu hangisidir?",
    "options": [
-    "İnsanda uyarılar merkezde işlenir, daha karmaşık tepkiler verilebilir.",
+    "İnsanda daha karmaşık tepkiler verilebilir.",
     "Denizanası insandan daha karmaşık davranışlar gösterebilir.",
     "Ağ şeklindeki sinir sisteminde uyarı hiçbir şekilde iletilmez.",
     "İki canlı da uyaranlara aynı karmaşıklıkta tepki verir."
@@ -167,7 +167,7 @@
    "outcome": "BİY.11.1.10",
    "prompt": "Kayan iplikler modeline göre bir iskelet kası kasılırken sarkomerde hangisi gerçekleşir?",
    "options": [
-    "Aktin iplikleri miyozin üzerinde kayar; sarkomer kısalır, ipliklerin boyu değişmez.",
+    "Aktin, miyozin üzerinde kayar; sarkomer kısalır.",
     "Aktin ve miyozin iplikleri kısalarak sarkomerin boyunu kısaltır.",
     "Aktin iplikleri birbirinden uzaklaşır ve sarkomer uzar.",
     "Miyozin iplikleri parçalanarak yok olur, sarkomer kısalır."
@@ -203,7 +203,7 @@
    "outcome": "BİY.11.1.12",
    "prompt": "Polen alerjisi olan bir kişi baharda hapşırma, burun akıntısı ve göz kaşıntısı yaşıyor. Bu belirtilerin nedeni hangisidir?",
    "options": [
-    "Bağışıklık sisteminin zararsız bir maddeye aşırı tepki vermesi",
+    "Zararsız bir maddeye aşırı bağışıklık tepkisi",
     "Polenlerin vücutta çoğalan mikroorganizmalar olması",
     "Bağışıklık sisteminin hiç çalışmaması",
     "Polenlerin kana karışarak vücudu zehirlemesi"
@@ -215,7 +215,7 @@
    "outcome": "BİY.11.2.1",
    "prompt": "Sıcak havada terlememiz ve soğukta titrememiz aynı ortak amaca hizmet eder. Bu amaç hangisidir?",
    "options": [
-    "Vücut sıcaklığını belirli bir aralıkta tutmak",
+    "Vücut sıcaklığını dengelemek",
     "Kas kütlesini artırmak",
     "Kan şekerini yükseltmek",
     "Sindirimi hızlandırmak"
@@ -287,7 +287,7 @@
    "outcome": "BİY.11.2.6",
    "prompt": "Sıcak bir yaz gününde koşan bir öğrencinin yüzü kızarıyor, çünkü deri yüzeyine yakın damarlar genişliyor. Bu durum homeostaziye nasıl katkı sağlar?",
    "options": [
-    "Deriye daha çok kan gelir, ısı vücuttan daha kolay atılır.",
+    "Deriye çok kan gelir, ısı kolay atılır.",
     "Kan dolaşımı yavaşlar ve vücut ısısı korunur.",
     "Kandaki oksijen miktarı azalarak vücut serinler.",
     "Kan basıncı sıfıra iner ve kalp dinlenir."
@@ -311,7 +311,7 @@
    "outcome": "BİY.11.2.8",
    "prompt": "Böbreklerde kanla birlikte glikoz da süzülür; ancak sağlıklı bir kişinin idrarında glikoz bulunmaz. Bu durum neyi gösterir?",
    "options": [
-    "Süzülen glikoz böbrek kanalcıklarında geri emilerek kana döner.",
+    "Süzülen glikoz kana geri emilir.",
     "Glikoz böbreklerde hiçbir zaman süzülmez.",
     "Glikoz idrar kesesinde parçalanarak yok olur.",
     "Glikoz böbrekler yerine akciğerlerden atılır."
@@ -323,7 +323,7 @@
    "outcome": "BİY.11.2.9",
    "prompt": "Uzun süre su içemeyen bir kişide vücut suyu azalıyor. Bu durumda sistemlerin birlikte çalışmasını en doğru anlatan hangisidir?",
    "options": [
-    "Hipotalamus su azlığını algılar, hipofizden ADH salınır, böbrekler daha az su atar.",
+    "ADH salınır, böbrekler daha az su atar.",
     "Böbrekler daha çok su atar, böylece kan sulanır ve dengelenir.",
     "Yalnızca sindirim sistemi çalışır, diğer sistemler etkilenmez.",
     "Kalp atışı durur, böylece vücuttaki su korunmuş olur."
@@ -335,7 +335,7 @@
    "outcome": "BİY.11.2.10",
    "prompt": "Tip 1 diyabette pankreas yeterli insülin üretemez. Bu bilgiye dayanarak kurulabilecek en uygun hipotez hangisidir?",
    "options": [
-    "İnsülin olmazsa hücreler kandaki glikozu alamaz, kan şekeri yüksek kalır.",
+    "İnsülin olmazsa kan şekeri yüksek kalır.",
     "İnsülin olmadığında kan şekeri sürekli olarak düşük kalır.",
     "Diyabet yalnızca kas sistemini etkiler, kan şekeri değişmez.",
     "İnsülin eksikliği vücut sıcaklığını düşürerek hastalık yapar."
@@ -350,7 +350,7 @@
     "Kandaki glikozun azalması",
     "Yüksek bir ses",
     "Işığın artması",
-    "Bir yiyeceğin kokusu"
+    "Bir yiyeceğin güzel kokusu"
    ],
    "explanation": "İç uyaranlar vücudun içindeki değişimlerdir. Glikoz azalınca açlık hissi oluşur."
   },
@@ -371,7 +371,7 @@
    "outcome": "BİY.11.1.1",
    "prompt": "Canlıların uyaranlara tepki vermesinin en temel yararı nedir?",
    "options": [
-    "Değişen koşullarda yaşamını sürdürebilmesi",
+    "Yaşamını sürdürebilmesi",
     "Enerji harcamadan yaşaması",
     "Çevresini hiç değiştirmemesi",
     "Bütün uyaranlardan kaçabilmesi"
@@ -503,7 +503,7 @@
    "outcome": "BİY.11.1.4",
    "prompt": "Bu deneyde kontrol grubu nasıl olmalıdır?",
    "options": [
-    "Aynı tür fide, her yönden ışık alacak biçimde",
+    "Aynı tür fide, her yönden ışıkta",
     "Farklı tür fide, karanlıkta",
     "Aynı tür fide, hiç sulanmadan",
     "Aynı tür fide, daha büyük saksıda"
@@ -637,7 +637,7 @@
    "options": [
     "Omurilik soğanı",
     "Beyincik",
-    "Uç beyin",
+    "Uç beyin kabuğu",
     "Talamus"
    ],
    "explanation": "Omurilik soğanının zedelenmesi solunumun durmasına yol açabilir."
@@ -1141,7 +1141,7 @@
    "options": [
     "Hedef hücrenin reseptörleri",
     "Hormonun rengi",
-    "Kanın akış yönü",
+    "Kanın damardaki akış yönü",
     "Sinir uçlarının uzunluğu"
    ],
    "explanation": "Hormon kanla her yere gider ama yalnızca uygun reseptörü olan hücreyi etkiler."
@@ -1283,7 +1283,7 @@
    "outcome": "BİY.11.2.8",
    "prompt": "İdrarda sürekli protein bulunması en çok neyi düşündürür?",
    "options": [
-    "Süzme yapısında bir hasar olabileceğini",
+    "Süzme yapısının hasarını",
     "Böbreklerin çok iyi çalıştığını",
     "Kişinin çok su içtiğini",
     "Kan şekerinin normal olduğunu"
@@ -1331,10 +1331,10 @@
    "outcome": "BİY.11.2.9",
    "prompt": "Çok tuzlu yiyen birinde susama hissinin yararı nedir?",
    "options": [
-    "Kanın yoğunluğunu normale döndürmek",
+    "Kanı normal yoğunluğa döndürmek",
     "Kan şekerini yükseltmek",
     "Vücut sıcaklığını artırmak",
-    "Kemik yapımını hızlandırmak"
+    "Kemiklerin yapımını hızlandırmak"
    ],
    "explanation": "Hipotalamus derişimi algılar, su içilir ve böbrekler fazla tuzu atar."
   },
@@ -1369,7 +1369,7 @@
    "options": [
     "İnsülin direnci",
     "Bağışıklık",
-    "Alerji",
+    "Alerjik tepki",
     "Kansızlık"
    ],
    "explanation": "Dengeli beslenme ve düzenli hareket riski azaltır."

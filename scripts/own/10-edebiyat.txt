@@ -6,7 +6,7 @@
 = Tapşırma | Redif | Kavuştak | Ayak
 > Tapşırma sayesinde şiirin kime ait olduğu anlaşılır.
 ? Türkülerde her bentten sonra tekrarlanan bölüme ne ad verilir?
-= Kavuştak (nakarat) | Mahlas | Matla | Tekerleme
+= Kavuştak | Mahlas | Matla | Tekerleme
 > Türkü, asıl sözlerin bulunduğu bentlerden ve tekrarlanan kavuştaktan oluşur.
 ? Yiğitlik ve kahramanlık konularını coşkulu bir dille işleyen koşma türü hangisidir?
 = Koçaklama | Güzelleme | Taşlama | Ağıt
@@ -38,14 +38,14 @@ T İslamiyet öncesinde ölen kişinin ardından duyulan acıyı anlatan şiirle
 = Aruz | Hece | Serbest | Durak
 > Aruz, hecelerin uzunluk ve kısalığına dayanır. Hece ölçüsü ise halk şiirinde yaygındır.
 ? Cumhuriyet Dönemi’nde saf şiir anlayışına uygun şiirler yazan sanatçı hangisidir?
-= Ahmet Hamdi Tanpınar | Ömer Seyfettin | Ziya Gökalp | Namık Kemal
+= Ahmet Hamdi Tanpınar | Ömer Seyfettin | Mehmet Emin Yurdakul | Namık Kemal
 > Tanpınar şiirlerinde zaman, rüya ve ahenge önem vermiştir.
 ? Redif nedir?
-= Dize sonlarında aynı görevdeki eklerin ya da sözcüklerin tekrarı | Dizelerdeki hece sayısının eşit olması | Şairin şiirde adını kullanması | Bir varlığın başka bir varlığa benzetilmesi
+= Aynı görevdeki eklerin tekrarı | Dizelerdeki hece sayısının eşit olması | Şairin şiirde adını kullanması | Bir varlığın başka bir varlığa benzetilmesi
 > Rediften önceki ses benzerliği ise uyaktır.
 # TDE2.2 @ Kelimelerin Ritmi
 ? Saf şiir anlayışında şairin öncelikli amacı nedir?
-= Dilde güzellik ve ahenk oluşturmak | Topluma siyasi mesaj vermek | Tarihî bilgileri aktarmak | Günlük olayları haberleştirmek
+= Dilde güzellik ve ahenk oluşturmak | Topluma siyasi mesajlar vermek | Tarihî bilgileri aktarmak | Günlük olayları haberleştirmek
 > Bu anlayışta şiir bir düşünceyi öğretmek için değil, estetik bir etki oluşturmak için yazılır.
 ? Bir sanatçıyla söyleşi yapacak öğrencinin en doğru hazırlığı hangisidir?
 = Sanatçıyı araştırıp açık uçlu sorular hazırlamak | Yalnızca “evet” ya da “hayır” ile yanıtlanan sorular yazmak | Sorulacakları önceden düşünmemek | Verilecek cevapları kendisi yazmak
@@ -87,7 +87,7 @@ F Fabllarda yalnızca insan kahramanlar bulunur.
 > Fabllarda çoğunlukla hayvanlar, bitkiler ya da cansız varlıklar konuşturulur (kişileştirme ve intak).
 # TDE2.3 @ Nesillerin Mirası
 ? Dede Korkut Hikâyeleri hangi iki tür arasında geçiş özelliği gösterir?
-= Destan ve halk hikâyesi | Masal ve fabl | Roman ve tiyatro | Gazel ve kaside
+= Destan, halk hikâyesi | Masal ve fabl | Roman ve modern tiyatro | Gazel ve kaside
 > Olağanüstü olaylar destanı, aşk ve aile gibi konular ile nazım-nesir karışık anlatım halk hikâyesini hatırlatır.
 ? “Boğaç Han” hikâyesinde Dirse Han’ın oğlu bu adı nasıl kazanır?
 = Bir boğayı yenerek | Bir kaleyi tek başına alarak | Uzun bir yolculuktan dönerek | Babasının tahtına geçerek
@@ -106,7 +106,7 @@ F Fabllarda yalnızca insan kahramanlar bulunur.
 = Yalan ve iftiranın yol açtığı pişmanlık | Yeni bir şehre taşınmanın sevinci | Savaşta kazanılan zaferin gururu | Uzun bir hastalıktan kurtulmanın mutluluğu
 > Anlatıcı kırdığı kaşağının suçunu kardeşi Hasan’a atar. Gerçeği söyleyemeden kardeşini kaybeder.
 ? Dinlenen bir hikâye şiire dönüştürülürken aşağıdakilerden hangisi korunmalıdır?
-= Hikâyenin ana duygusu ve iletisi | Hikâyedeki cümle sayısı | Hikâyenin paragraf düzeni | Hikâyedeki bütün diyaloglar
+= Hikâyenin ana duygusu ve iletisi | Hikâyedeki cümle sayısı | Hikâyenin paragraf düzeni | Hikâyedeki konuşmaların tamamı
 > Biçim değişir: dize, ahenk ve imge kullanılır. Metnin özündeki duygu ve ileti ise korunur.
 T Dede Korkut Hikâyeleri sözlü gelenekte doğmuş, sonradan yazıya geçirilmiştir.
 > Bilinen iki önemli yazması Dresden ve Vatikan’dadır.
@@ -114,3 +114,119 @@ F Millî Edebiyat Dönemi yazarları eserlerinde ağır ve süslü bir Osmanlı 
 > “Yeni Lisan” anlayışıyla sade İstanbul Türkçesini savunmuşlardır.
 T Servetifünun sanatçıları “sanat için sanat” anlayışına yakındır.
 > Dönemin siyasi baskısı da etkili olmuş, sanatçılar daha çok bireysel konulara yönelmiştir.
+# TDE2.2 @ Sözün Ezgisi
+? “Yaylanın yolu taşlı, / Gelinin gözü yaşlı.” Bu dizelerdeki uyak hangi sözcüklerle sağlanmıştır?
+= Taşlı – yaşlı | Yaylanın – gelinin | Yolu – gözü | Yolu – taşlı
+> Uyak dize sonlarında aranır. “Taşlı” ve “yaşlı” sözcükleri dize sonunda ses benzerliği kurar.
+? “Kış geldi, kuşlar sustu; / Ocakta odun kustu / Kızıl kızıl dilini.” Bu dizelerde odunun dili ile anlatılan nedir?
+= Yükselen alevler | Dağılan küller | Yağan karlar | Öten kuşlar
+> Ocakta yanan odundan çıkan kızıl alev, dışarı uzanan bir dile benzetilmiştir.
+? “Pınar başı buz tutar, / Yolcu burada tez yatar.” Bu iki dizenin hece sayısı nasıldır?
+= İlki 7, ikincisi 8 | İkisi de 7 hece | İkisi de 8 hece | İlki 8, ikincisi 7
+> İlk dize 7, ikinci dize 8 hecedir. Hece ölçüsünde sayılar eşit olmalıdır, bu yüzden ölçü bozulmuştur.
+? “Keloğlan sofraya oturdu; ne kadar yediyse sofra o kadar doldu.” Masaldan alınan bu cümlede hangi özellik öne çıkar?
+= Olağanüstülük | Tarihe uygunluk | Bilimsel açıklama | Karşılıklı atışma
+> Yedikçe dolan sofra gerçek hayatta olmaz. Masallarda böyle olağanüstü ögeler bulunur.
+? “Annem uyku bilmezdi, / Beşiğin gıcırtısı onun türküsüydü.” Bu dizelerde anne nasıl biri olarak anlatılır?
+= Bebeği için uykusuz kalan | Türkü söylemeyi seven | Eski eşyaları onaran | Gürültüden rahatsız olan
+> Anne geceleri beşik sallar. Bu yüzden duyduğu tek “türkü” beşiğin gıcırtısıdır.
+? “Alp Bora öldü mü? / Kır atı sahipsiz kaldı mı? / Obanın gözü yaş doldu.” Bu dizeler hangi türün özelliğini taşır?
+= Sagu | Koçaklama | Ninni | Güzelleme
+> Bir yiğidin ardından duyulan acı anlatılıyor. İslamiyet öncesinde bu şiirlere sagu denir.
+? “Elif’in kaşları kara, / Bakışı gönlüme yara.” Sevilen kişinin güzelliğini anlatan bu dizeler hangi koşma türüne uygundur?
+= Güzelleme | Koçaklama | Taşlama | Ağıt
+> Güzelleme, sevgiliyi ya da doğayı övgüyle anlatan koşma türüdür.
+? “Köyün muhtarı söz verir, / Yollar yapılmaz, toz verir.” Bir kişiyi ya da durumu yeren bu dizeler hangi koşma türüne uygundur?
+= Taşlama | Güzelleme | Koçaklama | Ağıt
+> Taşlama, bir kişinin ya da toplumun aksayan yönünü eleştirir. Burada tutulmayan söz yerilmiştir.
+T “Dağlar dağlar, yol verin; sılaya varacağım.” sözünde dağlarla insan gibi konuşulmuştur.
+> Şair dağlara seslenip onlardan yol istiyor. Türkülerde doğa böyle insan gibi görülebilir.
+F “Az gitti, uz gitti; dere tepe düz gitti.” sözü masalın geçtiği yerin tam adresini verir.
+> Bu bir masal tekerlemesidir. Yolun uzunluğunu anlatır, belli bir yer bildirmez.
+# TDE2.2 @ Kelimelerin Ritmi
+? “Uykum ince bir iplikti, / Bir serçe sesiyle koptu.” Bu dizelerde anlatılan nedir?
+= En küçük sesle uyandığı | Bütün gece dikiş diktiği | Bir serçeyi eve aldığı | Çok derin uyuduğu
+> Uyku, kolay kopan ince bir ipliğe benzetilmiş. Hafif uyuduğu için bir serçe sesi yetmiş.
+? “Akşam, şehrin omzuna / gri bir şal bıraktı.” Bu dizelerde gri şal neyi karşılar?
+= Çöken alaca karanlığı | Yeni alınmış bir giysiyi | Yağan ilk karı | Sabah güneşini
+> Akşamın kararması, şehrin üzerine örtülen gri bir şala benzetilmiştir.
+? “Sessiz sular süzülürken sazlıktan…” dizesinde ahenk en çok hangi yolla sağlanmıştır?
+= “S” sesinin tekrarıyla | Dize sonu uyağıyla | Bir sözün zıddıyla | Soru cümlesiyle
+> Aynı ünsüzün tekrarına aliterasyon denir. Burada “s” sesi suyun akışını duyurur.
+? “Seni beklerken saatler yaşlandı.” dizesinde asıl anlatılmak istenen nedir?
+= Bekleyişin çok uzun geldiği | Saatin eskiyip bozulduğu | Şairin yaş gününü kutladığı | Sevgilinin erken geldiği
+> Yaşlanmak insana özgüdür. Saatlere yüklenerek zamanın geçmek bilmediği anlatılmıştır.
+? “Gözlerin bir okyanus, ben yüzme bilmeyen çocuk.” Şair bu dizede kendini nasıl anlatır?
+= Sevgi karşısında çaresiz | Denizden çok hoşlanan | Yüzme dersine giden | Sevgisinden vazgeçmiş
+> Gözler derin bir okyanusa benzetilmiş. Yüzme bilmeyen çocuk, bu derinlikte kaybolan âşıktır.
+? “Ey sabah rüzgârı, sevgiliye selamımı götür.” anlamındaki bir beyitte rüzgâra hangi görev verilmiştir?
+= Haberci olmak | Yolu kapatmak | Yağmur getirmek | Sevgiliyi üşütmek
+> Divan şiirinde sabah rüzgârı (saba), âşıkla sevgili arasında haber taşıyan bir varlık gibi anlatılır.
+? “Yağmur yağıyor, / yağmur camda, yağmur içimde.” Şair “yağmur” sözcüğünü neden tekrarlamış olabilir?
+= Hüznü derinleştirmek için | Hava raporu vermek için | Uyak kurallarını anlatmak için | Camın kirini göstermek için
+> Yağmur önce dışarıda, sonra şairin içindedir. Tekrar, hem ahenk kurar hem hüznü büyütür.
+? “Bir mum gibi eridim de kimse ışığımı görmedi.” diyen kişi neden yakınmaktadır?
+= Emeğinin fark edilmemesinden | Odanın çok sıcak olmasından | Mumların pahalı olmasından | Geceleri uyuyamamaktan
+> Mum, ışık verirken tükenir. Kişi, kendini harcadığı hâlde görülmediğini söylüyor.
+T “Sonbahar, ağaçların cebini boşalttı.” dizesinde yaprakların dökülmesi anlatılmaktadır.
+> Ağaçların yaprakları, cepten boşalan eşyalar gibi düşünülmüştür.
+F Serbest ölçüyle yazılan bir şiirde ahenk bulunamaz.
+> Serbest şiirde ahenk ses, sözcük ve dize tekrarlarıyla da kurulabilir.
+# TDE2.2 @ Dünden Bugüne
+? “Tilki, kaplumbağanın kabuğuyla alay etti. Az sonra dolu başladı; tilki saklanacak yer ararken kaplumbağa kabuğuna çekildi.” Bu fablın iletisi nedir?
+= Küçümsenen özellik gün gelir işe yarar. | Yavaş olanlar her zaman geç kalır. | Kötü havada yolculuğa hiç çıkılmaz. | Kurnaz olan her zorluktan kurtulur.
+> Alay edilen kabuk, dolu yağınca kaplumbağayı korumuştur.
+? “Doğduğunda bir elinde kopuz tutuyordu; üç günde yürüdü, on günde ata bindi.” Bu cümleler destan kahramanının hangi yönünü gösterir?
+= Olağanüstü oluşunu | Yoksul bir aileden geldiğini | Savaştan korktuğunu | Çok iyi eğitim aldığını
+> Üç günde yürümek ve on günde ata binmek gerçek dışıdır. Destan kahramanları böyle anlatılır.
+? “Karga, gördüğü her tüyü kuyruğuna taktı; rüzgâr çıkınca hepsi savruldu, geriye kendi tüyleri kaldı.” Bu fabl hangi davranışı eleştirir?
+= Olmadığı gibi görünmeyi | Rüzgârda dışarı çıkmayı | Arkadaşına yardım etmeyi | Eşyalarını paylaşmayı
+> Karga başkalarının tüyleriyle süslenir. Bunlar ilk rüzgârda gider, geriye kendisi kalır.
+? “Âşık, sevdiği kıza kavuşmak için yedi dağ aştı; vardığında onun başkasına verildiğini öğrendi.” Bu olay halk hikâyelerinin hangi özelliğini yansıtır?
+= Kavuşmayı engelleyen durumlar | Hayvanların konuşturulması | Bilimsel bilgi verilmesi | Kişilerin tanrı sayılması
+> Halk hikâyelerinde âşıkların önüne çoğu zaman engeller çıkar. Kahraman bu engellerle sınanır.
+? “Er meydanında sordular: ‘Korkmaz mısın?’ Dedi ki: ‘Yurdum ağlarken ben gülemem.’” Kahramanın öne çıkan yönü nedir?
+= Yurt sevgisi | Alaycı oluşu | Para düşkünlüğü | Kararsızlığı
+> Kahraman kendi korkusunu değil, yurdunun acısını düşünüyor.
+? “Eşek, sırtındaki tuz suda eriyince hafifledi. Ertesi gün sünger yüklüyken yine suya girdi, yükü ağırlaştı.” Eşeğin hatası nedir?
+= Her durumda aynı yolu denemesi | Suyun soğuk olduğunu bilmemesi | Yük taşımayı reddetmesi | Yolu başkasına sorması
+> Tuz suda erir, sünger ise su çeker. İlk gün işe yarayan yol ikinci gün zarar vermiştir.
+? Leyla ile Mecnun gibi bir mesnevide olayların beyitlerle uzun uzun anlatılabilmesini en çok ne kolaylaştırır?
+= Her beytin ayrı uyaklanması | Dizelerin ölçüsüz yazılması | Tek bir beyitten oluşması | Bütün beyitlerin aynı uyağı
+> Mesnevide uyak her beyitte değişir. Şair tek uyağa bağlı kalmadığı için binlerce beyit yazabilir.
+? “Han oğluna üç ok verdi: ‘Birini kırarsın, üçünü birden kıramazsın.’” Bu destan parçasında verilen öğüt nedir?
+= Birlik olmak güç verir. | Silah taşımak tehlikelidir. | Gençler büyüklerini dinlemez. | Ok atmak sabır ister.
+> Tek ok kolay kırılır, bir arada tutulan oklar kırılmaz. Kardeşlerin birlik olması istenir.
+T Fabllarda hayvanların kurnaz, tembel ya da kibirli gösterilmesi, insan davranışlarını düşündürmek içindir.
+> Hayvanlar insan özelliklerini temsil eder. Okur, onların hatalarında kendini görür.
+F Bir destanda geçen her olay, tarihî belge gibi olduğu şekliyle doğru kabul edilir.
+> Destanlar gerçek olaylardan doğabilir ama halkın hayal gücüyle zenginleşir ve değişir.
+# TDE2.2 @ Nesillerin Mirası
+? “Dedemin saatini kurdum bu sabah; / tik takları hâlâ onun adımları.” Bu dizelerde öne çıkan duygu nedir?
+= Özlem | Öfke | Kıskançlık | Korku
+> Saatin sesi dedenin yürüyüşünü hatırlatıyor. Kişi, artık yanında olmayan dedesini özlüyor.
+? “Bu toprakta yatan her taş / bir nefer gibi nöbet tutar.” Bu dizelerde işlenen tema hangisidir?
+= Vatan sevgisi | Yalnızlık korkusu | Şehir özlemi | Aşk acısı
+> Taşlar nöbet tutan askerlere benzetilmiş. Vatanın her parçasının korunduğu anlatılıyor.
+? “Yavrum, ata binmeden önce atına su ver; söz vermeden önce iki kez düşün.” Bilge bir kişinin bu öğüdü neyi vurgular?
+= Hazırlıklı ve ölçülü olmayı | Atları şehirden uzak tutmayı | Hiç kimseye söz vermemeyi | Her işi hızlıca bitirmeyi
+> İki öğütte de bir işe başlamadan önce düşünmek ve hazırlanmak istenir.
+? “Oba, gencin adını koymadı; ‘Önce bir yiğitlik göster.’ dediler.” Bu parçadaki gelenek neyi gösterir?
+= Adın emekle kazanıldığını | Gençlerin sevilmediğini | Adların yasak olduğunu | Obanın kalabalık olduğunu
+> Dede Korkut Hikâyeleri’nde de genç, bir kahramanlık gösterdikten sonra ad alır.
+? “Mektep çıkışı babamın dükkânına uğrar, camdan bakar, içeri girmeye utanırdım.” Bu cümlede anlatan kişinin duygusu nedir?
+= Çekingenlik | Kibir | Öfke | Umutsuzluk
+> Çocuk babasını görmek istiyor ama içeri giremiyor. “Utanırdım” sözü çekingenliği gösterir.
+? “Haykır ey millet, uyan; / susmak zincire boyun eğmektir!” Bu dizeler hangi anlayışla yazılmıştır?
+= Toplumu harekete geçirme | Yalnızca ses güzelliği arama | Doğayı olduğu gibi betimleme | Çocukları uyutma
+> Şair doğrudan millete sesleniyor. Amacı, toplumu özgürlük için uyandırmaktır.
+? Bir yazar “Güneş, denize mor bir hüzün döküyordu; ufuk hasta bir gül gibiydi.” diye yazıyor. Bu anlatım için hangisi söylenebilir?
+= Süslü ve sanatlı bir dil vardır. | Konuşma dili kullanılmıştır. | Olay hızla ilerlemektedir. | Bilimsel terimlere yer verilmiştir.
+> Hüzün dökmek ve hasta gül gibi benzetmeler, süslü bir anlatım kurar. Servetifünun yazarları böyle bir dili severdi.
+? “Köy odasında sıra geceye geldi mi herkes susar, Hasan Emmi anlatırdı.” Bu cümle hangi geleneği gösterir?
+= Sözlü anlatım geleneğini | Gazete okuma alışkanlığını | Tiyatro sahneleme işini | Mektupla haberleşmeyi
+> Hikâyeler köy odalarında anlatılarak kuşaktan kuşağa geçmiştir.
+T “Kitabın sayfaları arasında kuruttuğun gül hâlâ kokuyor.” cümlesinde geçmişe duyulan bir bağlılık sezilir.
+> Kurutulmuş gül bir anıyı taşır. Kokusunun sürmesi, anının yaşadığını düşündürür.
+F Bir hikâyede öğüt doğrudan söylenmiyorsa o hikâyenin iletisi yoktur.
+> İleti çoğu zaman kişilerin yaşadıklarından sezdirilir. Okur onu kendisi bulur.

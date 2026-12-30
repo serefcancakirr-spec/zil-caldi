@@ -112,7 +112,7 @@
    "outcome": "TAR.10.1.4",
    "prompt": "Yunus Emre şiirlerini halkın konuştuğu sade Türkçeyle yazmış, bu şiirler Anadolu’nun dört bir yanında okunup ezberlenmiştir. Bu durum hangi sürece katkı sağlamıştır?",
    "options": [
-    "Türkçenin yaygınlaşmasına ve Anadolu’nun Türkleşmesine",
+    "Türkçenin Anadolu’da yaygınlaşmasına",
     "Arapçanın Anadolu’da tek dil hâline gelmesine",
     "Halkın şiirden tamamen uzaklaşmasına",
     "Medreselerin kapatılmasına"
@@ -125,7 +125,7 @@
    "prompt": "Büyük Selçuklu veziri Nizamülmülk, Bağdat başta olmak üzere birçok şehirde devlet desteğiyle eğitim veren kurumlar açtırmıştır. Bu kurumlara ne ad verilir?",
    "options": [
     "Nizamiye Medreseleri",
-    "Enderun Mektebi",
+    "Enderun Mektepleri",
     "Darülfünun Okulu",
     "Lonca Teşkilatı"
    ],
@@ -196,7 +196,7 @@
    "outcome": "TAR.10.2.4",
    "prompt": "Osmanlı Devleti, fethettiği Balkan topraklarına Anadolu’dan Türkmen aileleri göç ettirip yerleştirmiştir. Bu politikanın adı ve amacı nedir?",
    "options": [
-    "İskân; fethedilen yerleri Türkleştirip kalıcı kılmak",
+    "İskân; fethedilen yerleri kalıcı kılmak",
     "İstimalet; yerli halkı topraklarından çıkarmak",
     "Müsadere; halkın mallarına el koymak",
     "Kapitülasyon; yabancılara ayrıcalık vermek"
@@ -424,7 +424,7 @@
    "outcome": "TAR.10.1.3",
    "prompt": "Alâeddin Keykubad’ın Alanya’yı alıp burada tersane kurdurmasının amacı nedir?",
    "options": [
-    "Akdeniz ticaretini ve donanmayı geliştirmek",
+    "Akdeniz ticaretini geliştirmek",
     "Moğol ordusuna asker yetiştirmek",
     "İpek Yolu’nu ticarete kapatmak",
     "Göçebeleri kıyıdan uzaklaştırmak"
@@ -484,7 +484,7 @@
    "outcome": "TAR.10.1.4",
    "prompt": "Konya’da yaşayan ve Mesnevi adlı eseriyle hoşgörü anlayışını yayan düşünür kimdir?",
    "options": [
-    "Mevlânâ Celâleddin-i Rûmî",
+    "Mevlânâ",
     "Hacı Bektaş-ı Veli",
     "Yunus Emre",
     "Ahi Evran"
@@ -616,7 +616,7 @@
    "outcome": "TAR.10.2.3",
    "prompt": "Osmanlı’da örfi hukukun kaynağı nedir?",
    "options": [
-    "Gelenekler ve padişahın koyduğu kurallar",
+    "Gelenekler ve padişah buyrukları",
     "Yalnızca Avrupa’dan alınan yasalar",
     "Ticaret antlaşmaları",
     "Halk oylaması sonuçları"
@@ -772,7 +772,7 @@
    "outcome": "TAR.10.3.1",
    "prompt": "Fatih’in 1461’de Trabzon’u alması hangi sonucu doğurmuştur?",
    "options": [
-    "Karadeniz ticaretinde Osmanlı üstünlüğünün artması",
+    "Karadeniz’de Osmanlı üstünlüğü",
     "Akdeniz’in tamamen Osmanlı gölü olması",
     "Safevi Devleti’nin yıkılması",
     "Hint Deniz Seferleri’nin başlaması"
@@ -820,7 +820,7 @@
    "outcome": "TAR.10.3.2",
    "prompt": "17. yüzyılda tımar sisteminin bozulup iltizamın yaygınlaşmasının nedenlerinden biri nedir?",
    "options": [
-    "Devletin nakit para ihtiyacının artması",
+    "Nakit para ihtiyacının artması",
     "Vergi verenlerin tamamen kalmaması",
     "Tarımın bütünüyle terk edilmesi",
     "Kapıkulu askerinin kaldırılması"
@@ -869,7 +869,7 @@
    "prompt": "Avrupa, Afrika ve Amerika arasındaki “üçgen ticaret”te Afrika’dan Amerika’ya ne götürülmüştür?",
    "options": [
     "Köleleştirilmiş insanlar",
-    "İşlenmiş pamuklu kumaş",
+    "İşlenmiş pamuklu kumaşlar",
     "Şeker, kahve ve tütün",
     "Ateşli silahlar"
    ],
@@ -982,6 +982,390 @@
    ],
    "correct": 1,
    "explanation": "Sinan’ın çıraklık eseri Şehzade Camii, kalfalık eseri Süleymaniye, ustalık eseri Selimiye’dir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.1",
+   "prompt": "Dandanakan, Malazgirt ve Miryokefalon zaferlerini sıralayan bir öğrenci bunlara hangi ortak başlığı verebilir?",
+   "options": [
+    "Yeni bir yurda yerleşmenin adımları",
+    "Moğollara karşı kazanılan büyük zaferler",
+    "Osmanlı’nın Rumeli’ye geçişi",
+    "Haçlı Seferleri’nin başlangıcı"
+   ],
+   "explanation": "Dandanakan ile Büyük Selçuklu Devleti kuruldu, Malazgirt Anadolu’nun kapısını açtı, Miryokefalon ise yurdun kalıcı olduğunu gösterdi."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Selçuklularda hükümdar, ikta sahiplerinin yerini zaman zaman değiştirirdi. Bununla en çok ne önlenmek istenmiştir?",
+   "options": [
+    "Bir bölgede fazla güçlenmeleri",
+    "Tarım ürünlerinin çeşitlenmesi",
+    "Savaşlara asker göndermeleri",
+    "Halkın vergi ödemesi"
+   ],
+   "explanation": "Aynı yerde uzun süre kalan görevli, bölgede kendi gücünü kurabilirdi. Yer değiştirme merkezin otoritesini korurdu."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.2",
+   "prompt": "Orhun Yazıtları’nda kağan halkını doyurmakla övünür, Selçuklu sultanı da adaletle yönetmekle görevli sayılırdı. Bu iki bilgi neyi gösterir?",
+   "options": [
+    "Hükümdarın halka karşı sorumluluğunu",
+    "Hükümdarın halktan tamamen uzak yaşadığını",
+    "Halkın hükümdarı oyla seçtiğini",
+    "Ordunun kaldırılmış olduğunu"
+   ],
+   "explanation": "Dönem ve din değişse de hükümdarın halkını koruyup gözetmesi beklenmiştir. Bu bir süreklilik örneğidir."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Konya–Kayseri yolunda bir günlük yürüyüş aralıklarıyla han ve kervansaraylar yapılmıştır. Bu aralığın seçilme nedeni nedir?",
+   "options": [
+    "Kervanın her gece güvenle konaklaması",
+    "Askerlerin yolu ezberlemesi",
+    "Şehirlerin birbirinden ayrılması",
+    "Köylerin yolun çevresine taşınması"
+   ],
+   "explanation": "Bir kervan günde yaklaşık 30–40 kilometre giderdi. Bu aralık, her akşam güvenli bir yer bulmasını sağladı."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.3",
+   "prompt": "Bir Selçuklu şehrinde önce cami, yanına çarşı, hamam ve medrese yapılmış, evler bunların çevresinde çoğalmıştır. Buradan ne çıkarılabilir?",
+   "options": [
+    "Şehrin ortak yapılar çevresinde büyüdüğü",
+    "Şehirde ticaretin yasak olduğu",
+    "Evlerin camiden ve çarşıdan önce yapıldığı",
+    "Halkın göçebe yaşadığı"
+   ],
+   "explanation": "İbadet, eğitim ve alışveriş yapıları insanları çevresine çekmiş, mahalleler böyle oluşmuştur."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Kayseri’deki Gevher Nesibe Şifahanesi’nin yanına bir tıp medresesi yapılmıştır. Bu yan yana kuruluş neyi sağlamıştır?",
+   "options": [
+    "Eğitimin uygulamayla birleşmesini",
+    "Hastaların şehirden uzaklaşmasını",
+    "Medresenin askerî okula dönüşmesini",
+    "Ticaretin medresede yapılmasını"
+   ],
+   "explanation": "Öğrenciler derste öğrendiklerini hemen yanındaki hastanede görüp uygulayabiliyordu."
+  },
+  {
+   "theme": "Türkistan’dan Türkiye’ye (1040-1299)",
+   "outcome": "TAR.10.1.4",
+   "prompt": "Hacı Bektaş-ı Veli ve Yunus Emre gibi kişilerin tekkelerinde yolculara yemek verilmesi, Anadolu’nun İslamlaşmasını nasıl etkilemiştir?",
+   "options": [
+    "Gönül kazanarak kolaylaştırmıştır.",
+    "Halkı köylerden kovarak hızlandırmıştır.",
+    "Ticareti durdurarak yavaşlatmıştır.",
+    "Medreseleri kapatarak engellemiştir."
+   ],
+   "explanation": "Dervişlerin hoşgörülü ve paylaşımcı tutumu, farklı inançlardan insanları yakınlaştırmıştır."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "prompt": "Tarihçi Gibbons, Osmanlıların Bizans’tan çok etkilendiğini; Fuad Köprülü ise kuruluşu Türk-İslam geçmişine bağlar. Bu farkın bir nedeni nedir?",
+   "options": [
+    "Kaynakları farklı yorumlamaları",
+    "Aynı kitabı birlikte yazmaları",
+    "Farklı devletleri incelemeleri",
+    "Kuruluşa kendi gözleriyle tanık olmaları"
+   ],
+   "explanation": "Tarihçiler kaynakları kendi soruları ve bakış açılarıyla yorumlar. Bu yüzden aynı konuda farklı görüşler oluşur."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "prompt": "Osmanlı Beyliği’nin Bizans sınırında bulunması, kuruluşu açıklayan görüşlerde neden önemli sayılır?",
+   "options": [
+    "Fetih ve göçmen çekme imkânı verdiği için",
+    "Bütün ticaret yollarından uzak olduğu için",
+    "Moğol merkezine çok yakın olduğu için",
+    "Tarıma hiç elverişli olmadığı için"
+   ],
+   "explanation": "Zayıflayan Bizans’a komşu olmak yeni topraklar kazandırdı. Bu da Türkmenleri ve gazileri beyliğe çekti."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.1",
+   "type": "tf",
+   "prompt": "Osmanlı’nın kuruluşuyla ilgili ilk Osmanlı tarihleri, olayların yaşandığı günlerde yazılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Elimizdeki ilk Osmanlı tarihleri, kuruluştan yüz yıldan uzun süre sonra yazılmıştır. Bu yüzden dikkatle değerlendirilir."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "Osmanlılar Edirne’yi alıp daha sonra başkent yapmıştır. Bu seçim devletin hangi hedefini gösterir?",
+   "options": [
+    "Balkanlarda ilerlemeyi",
+    "Anadolu’dan çekilmeyi",
+    "Karadeniz ticaretini durdurmayı",
+    "Mısır’a yerleşmeyi"
+   ],
+   "explanation": "Edirne, Balkanlara açılan yol üzerindedir. Buradan yapılan seferlere asker ve malzeme daha kolay ulaşırdı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.2",
+   "prompt": "İstanbul kuşatmasında Osmanlı gemilerinin bir bölümü karadan Haliç’e indirildi. Bunun nedeni neydi?",
+   "options": [
+    "Haliç’in zincirle kapatılması",
+    "Boğaz’da yeterli rüzgâr olmaması",
+    "Gemilerin satılacak olması",
+    "Askerlerin denizi sevmemesi"
+   ],
+   "explanation": "Bizans, Haliç’in ağzına zincir germişti. Karadan indirilen gemiler, surları bu yönden de tehdit etti."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "Tımarlı sipahi vergiyi toplar, atlı asker besler ve köyde düzeni sağlardı. Bu sistem devlete en çok hangi yararı sağladı?",
+   "options": [
+    "Hazineden maaş vermeden ordu kurmayı",
+    "Köylüyü topraktan uzaklaştırmayı",
+    "Köylüden alınan vergileri kaldırmayı",
+    "Savaşsız biçimde donanma yapmayı"
+   ],
+   "explanation": "Asker, toprağın gelirinden beslenirdi. Böylece hem üretim sürer hem ordu hazır olurdu."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.3",
+   "prompt": "Yeniçeriler beylere değil, doğrudan padişaha bağlı sürekli bir orduydu. Bu durum devletleşme sürecine nasıl katkı sağladı?",
+   "options": [
+    "Merkezî otoriteyi güçlendirdi.",
+    "Beylerin bağımsızlığını artırdı.",
+    "Toprak gelirlerini yok etti.",
+    "Halk meclisini oluşturdu."
+   ],
+   "explanation": "Padişah, beylerin askerine bağlı kalmadan kullanabileceği bir güç elde etti."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Fethedilen bir Balkan kasabasına cami, imaret ve hamam yapılmış, yanına bir çarşı kurulmuştur. Bunun kalıcılığa katkısı nedir?",
+   "options": [
+    "Kasabaya yeni nüfus çekmesi",
+    "Halkın kasabadan ayrılmasını sağlaması",
+    "Kasabanın surlarını yıktırması",
+    "Tarım yapılmasını yasaklaması"
+   ],
+   "explanation": "Hizmet veren yapılar yeni aileleri çeker, yerli halkın da yararına olurdu. Vakıflar bu yerleri yaşatırdı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.4",
+   "prompt": "Osmanlı, Rumeli’ye gönderilecek aileleri seçerken Anadolu’da kavgalı olan ailelere öncelik verirdi. Bu seçimin bir amacı nedir?",
+   "options": [
+    "Ayrıldıkları yerde huzuru sağlamak",
+    "Onları ceza olarak askere göndermek",
+    "Rumeli’deki tarımı durdurmak",
+    "Anadolu’yu tamamen boşaltmak"
+   ],
+   "explanation": "Devlet böylece Anadolu’daki anlaşmazlığı azaltır hem de yeni topraklara yerleşecek nüfus bulurdu."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "prompt": "Bursa’da Ulu Cami, Yeşil Medrese ve Emir Sultan gibi şahsiyetlerin bir arada bulunması şehri nasıl bir merkez yapmıştır?",
+   "options": [
+    "İlim ve irfan merkezi",
+    "Denizcilik merkezi",
+    "Maden işletme merkezi",
+    "Sınır karakolu merkezi"
+   ],
+   "explanation": "Camiler, medreseler ve gönül insanları halkın da öğrencinin de Bursa’da buluşmasını sağladı."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "prompt": "Osmanlı’da bir âlim öğrenimi için Mısır’a ya da Semerkant’a gidip dönünce medresede ders verirdi. Bu durum neyi sağlamıştır?",
+   "options": [
+    "Farklı şehirlerden bilgi taşınmasını",
+    "Osmanlı medreselerinin kapanmasını",
+    "Yabancı dillerin tümüyle yasaklanmasını",
+    "Eğitimin yalnızca saraya kapanmasını"
+   ],
+   "explanation": "Âlimler, gittikleri şehirlerdeki kitapları ve yöntemleri de getirirdi. Osmanlı ilim geleneği böyle zenginleşti."
+  },
+  {
+   "theme": "Beylikten Devlete Osmanlı (1299-1453)",
+   "outcome": "TAR.10.2.5",
+   "type": "tf",
+   "prompt": "Osmanlı şehirlerinde tekke ve medreseler, halkın değil yalnızca askerlerin yararlandığı yerlerdi.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Medreselerde öğrenciler okur, tekkeler ise halktan her kesime açık olurdu."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "İstanbul, Trabzon, Kırım ve Mısır’ın Osmanlı yönetimine girmesi ticaret açısından ortak olarak ne sağlamıştır?",
+   "options": [
+    "Önemli ticaret yollarının denetimini",
+    "Avrupa ile her türlü ticaretin bitmesini",
+    "Atlas Okyanusu’nun tamamının alınmasını",
+    "Paranın kullanımdan kaldırılmasını"
+   ],
+   "explanation": "Bu yerler İpek ve Baharat yollarının önemli duraklarıydı. Devletin gelirleri ve gücü arttı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.1",
+   "prompt": "Kanuni, 1529’da Viyana’yı kuşattı ama alamadı. Kışın yaklaşması ve ağır topların getirilememesi bu sonuçta etkili oldu. Buradan ne çıkarılabilir?",
+   "options": [
+    "Uzaklık ve iklim fetihleri sınırlar.",
+    "Ordu hiçbir zaman sefere çıkmamıştır.",
+    "Kuşatmalar yalnızca yazın bitmiştir.",
+    "Viyana Osmanlı’nın başkenti olmuştur."
+   ],
+   "explanation": "İstanbul’dan yola çıkan ordu Viyana’ya aylar sonra ulaşıyordu. Savaşın sonucunu yalnızca asker sayısı belirlemez."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "III. Mehmed’den sonra şehzadeler sancağa gönderilmeyip sarayda tutuldu. Bunun olumsuz sonucu ne olmuştur?",
+   "options": [
+    "Yönetim deneyimi kazanamamaları",
+    "Bütün sancakların kapatılması",
+    "Taht kavgalarının hızla artması",
+    "Sarayın başka şehre taşınması"
+   ],
+   "explanation": "Sancakta yöneticiliği öğrenen şehzadeler, sarayda kapalı yaşayınca tahta deneyimsiz çıktı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "16. yüzyıl sonundan itibaren yeniçeri sayısı hızla artarken tımarlı sipahiler azaldı. Bu değişim en çok neyi zorlaştırdı?",
+   "options": [
+    "Hazinenin maaşları ödemesini",
+    "Ateşli silahların kullanılmasını",
+    "İstanbul’da asker bulunmasını",
+    "Padişahın tahta çıkmasını"
+   ],
+   "explanation": "Yeniçeriler hazineden maaş alırdı. Sayıları artınca devletin nakit para ihtiyacı büyüdü."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.2",
+   "prompt": "Bir 17. yüzyıl risalesinde yazar, görevlerin rüşvetle verildiğinden yakınıyor ve “Eski kanuna dönülsün.” diyor. Bu kaynaktan ne çıkarılabilir?",
+   "options": [
+    "Yönetimde bozulma görüldüğü",
+    "Eski kanunların yakıldığı",
+    "Devletin o yıllarda yeni kurulduğu",
+    "Yazarın padişah olduğu"
+   ],
+   "explanation": "Koçi Bey gibi yazarlar, gördükleri sorunları padişaha bildirmiştir. Çözümü eski düzene dönmekte aramışlardır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Portekizliler Hindistan’da ticaret yapmakla kalmayıp kıyılara kaleler kurdu. Bunun amacı neydi?",
+   "options": [
+    "Ticaret yolunu silahla denetlemek",
+    "Yerli halkın yönetimini güçlendirmek",
+    "Denizcilikten tamamen vazgeçmek",
+    "Osmanlı’ya vergi toplamak"
+   ],
+   "explanation": "Kaleler, baharat ticaretini zorla denetlemeyi sağlıyordu. Sömürgecilikte ticaret ve askerî güç birlikte ilerledi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Amerika’daki yerli nüfusun 16. yüzyılda hızla azalmasında, savaşların yanında en etkili olan neydi?",
+   "options": [
+    "Avrupa’dan gelen hastalıklar",
+    "Yerlilerin Asya’ya göçü",
+    "Tarımın çok gelişmesi",
+    "Kıtanın sular altında kalması"
+   ],
+   "explanation": "Yerliler çiçek ve kızamık gibi hastalıklarla ilk kez karşılaştı. Bağışıklıkları olmadığı için milyonlarca kişi öldü."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.3",
+   "prompt": "Amerika’dan gelen gümüşün bollaşması, Osmanlı akçesini nasıl etkilemiştir?",
+   "options": [
+    "Akçe değer kaybetmiş, fiyatlar artmıştır.",
+    "Akçe değer kazanmış, fiyatlar düşmüştür.",
+    "Akçenin değeri hiç değişmemiştir.",
+    "Akçenin yerine yalnızca altın kullanılmıştır."
+   ],
+   "explanation": "Gümüş çoğalınca gümüş paranın alım gücü düştü. Sabit maaş ve vergi alanlar bundan zarar gördü."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "Celali isyanları sırasında köylüler topraklarını bırakıp kaçtı (Büyük Kaçgun). Bunun devlet gelirlerine etkisi ne olmuştur?",
+   "options": [
+    "Ekilen toprak ve vergi azalmıştır.",
+    "Tarımdan alınan vergi artmıştır.",
+    "Vergi gelirleri hiç değişmemiştir.",
+    "Köylüden vergi alınması bitmiştir."
+   ],
+   "explanation": "Toprak ekilmeyince üretim düştü. Üründen alınan vergi de azaldı."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "İsyanları sertlikle bastıran Kuyucu Murad Paşa düzeni sağladı ama isyanlar yıllar sonra yeniden çıktı. Bunun açıklaması ne olabilir?",
+   "options": [
+    "Asıl nedenler ortadan kaldırılmamıştır.",
+    "İsyancıların hiçbiri cezalandırılmamıştır.",
+    "Vergiler çok fazla azaltılmıştır.",
+    "Köylü toprağına hemen dönmüştür."
+   ],
+   "explanation": "Ağır vergiler, işsiz kalan askerler ve bozulan düzen sürüyordu. Yalnızca güç kullanmak sorunu çözmedi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.4",
+   "prompt": "İstanbul’daki yeniçeri isyanları ile Anadolu’daki Celali isyanlarının ortak nedeni hangisidir?",
+   "options": [
+    "Ekonomik sıkıntı ve bozulan düzen",
+    "Milliyetçilik düşüncesinin yayılması",
+    "Meşrutiyetin ilan edilmek istenmesi",
+    "Donanmanın çok güçlenmesi"
+   ],
+   "explanation": "Biri maaşların değer kaybından, öbürü ağır vergi ve düzensizlikten beslendi. İkisinin temelinde ekonomi vardır."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "Süleymaniye Külliyesi’nde cami, medreseler, hastane, imaret ve hamam bir aradadır. Bu yapı topluluğu ile ilgili bir poster için en uygun başlık hangisidir?",
+   "options": [
+    "Şehrin içinde bir hizmet merkezi",
+    "Yalnızca padişahın yaşadığı saray",
+    "Savaş için kurulan büyük kale",
+    "Tüccarların kapalı çarşısı"
+   ],
+   "explanation": "Külliyeler ibadet, eğitim, sağlık ve yemek hizmetlerini bir arada verirdi."
+  },
+  {
+   "theme": "Cihan Devleti Osmanlı (1453-1683)",
+   "outcome": "TAR.10.3.5",
+   "prompt": "Baki, Fuzuli ve Matrakçı Nasuh’u tanıtan bir dergi sayısında Matrakçı Nasuh’a hangi alan ayrılmalıdır?",
+   "options": [
+    "Minyatür, matematik ve tarih",
+    "Divan şiiri ve aşk mesnevisi",
+    "Cami ve köprü mimarlığı",
+    "Denizcilik ve gemi yapımı"
+   ],
+   "explanation": "Matrakçı Nasuh, seferlerde geçilen şehirleri minyatürlerle resmetti. Matematik ve tarih kitapları da yazdı."
   }
  ]
 }

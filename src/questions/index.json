@@ -225,13 +225,13 @@
   "id": "10-edebiyat",
   "grade": "10",
   "subject": "Türk Dili ve Edebiyatı",
-  "count": 60
+  "count": 100
  },
  {
   "id": "10-tarih",
   "grade": "10",
   "subject": "Tarih",
-  "count": 80
+  "count": 112
  },
  {
   "id": "10-cografya",
@@ -243,7 +243,7 @@
   "id": "10-felsefe",
   "grade": "10",
   "subject": "Felsefe",
-  "count": 59
+  "count": 80
  },
  {
   "id": "10-din",
@@ -285,13 +285,13 @@
   "id": "11-edebiyat",
   "grade": "11",
   "subject": "Türk Dili ve Edebiyatı",
-  "count": 59
+  "count": 100
  },
  {
   "id": "11-tarih",
   "grade": "11",
   "subject": "Tarih",
-  "count": 69
+  "count": 88
  },
  {
   "id": "11-cografya",
@@ -303,7 +303,7 @@
   "id": "11-felsefe",
   "grade": "11",
   "subject": "Felsefe",
-  "count": 70
+  "count": 96
  },
  {
   "id": "11-din",

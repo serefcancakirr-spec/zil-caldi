@@ -12,13 +12,13 @@ F Korelasyon katsayısı −0,9 olan iki değişken arasındaki ilişki, 0,3 ola
 > İlişkinin gücüne işarete bakmadan, mutlak değerle karar verilir. 0,9 değeri 0,3’ten daha güçlü bir ilişki gösterir.
 # MAT.11.1.2
 ? “Çok kitap okuyanların kelime bilgisi yüksek çıktı.” sonucuna bakıp “Bunun nedeni kesinlikle okumaktır.” diyen birine yapılacak en doğru itiraz hangisidir?
-= İlişki bulunması tek başına nedenselliği kanıtlamaz. | Kelime bilgisi hiçbir yolla ölçülemez. | İki değişken arasında ilişki bulunamaz. | Veriler mutlaka yanlış toplanmıştır.
+= İlişki tek başına nedenselliği kanıtlamaz. | Kelime bilgisi hiçbir yolla ölçülemez. | İki değişken arasında ilişki bulunamaz. | Verilerin tamamı mutlaka yanlış toplanmıştır.
 > Kelime bilgisi yüksek olanlar okumayı daha çok seviyor da olabilir. Neden-sonuç için kontrollü araştırma gerekir.
 ? 10-20 °C arasındaki verilerden elde edilen bir doğru ile 45 °C’deki satış tahmin ediliyor. Bu yorumun sakıncası nedir?
-= Verilerin dışındaki bir aralık için tahmin yapılması | Sıcaklığın nicel bir değişken olması | Tahminde doğru denkleminin kullanılması | Satışların sayıyla ifade edilmesi
+= Veri aralığının dışında tahmin yapılması | Sıcaklığın nicel bir değişken olması | Tahminde doğru denkleminin kullanılması | Satışların sayıyla ifade edilmesi
 > İlişkinin gözlenen aralığın dışında da aynı biçimde sürdüğü bilinemez.
 ? Bir serpme diyagramında öbür noktalardan çok uzakta kalan tek bir noktaya ne ad verilir?
-= Aykırı (uç) değer | Medyan | Tepe değer | Eğim
+= Aykırı değer | Medyan | Tepe değer | Eğim
 > Aykırı değer, uygun doğruyu ve korelasyonu belirgin biçimde değiştirebilir. Bu yüzden ayrıca incelenmelidir.
 T Bir grafiğin dikey ekseninin sıfırdan başlamaması, küçük farkların olduğundan büyük görünmesine yol açabilir.
 > Haberlerdeki grafikler yorumlanırken önce eksenlerin başlangıcına ve ölçeğine bakılmalıdır.
@@ -51,7 +51,7 @@ F Her eşkenar dörtgen bir karedir.
 = Bir iç açısının 180°’den büyük olması | Bütün kenarlarının farklı uzunlukta olması | Kenar sayısının tek olması | İki kenarının paralel olması
 > İçbükey çokgende en az bir köşe içeri doğrudur ve o köşedeki iç açı 180°’den büyüktür.
 ? Aşağıdaki şekillerden hangisi içbükey bir çokgendir?
-= Beş köşeli yıldızın dış çizgisi | Düzgün sekizgen | Eşkenar üçgen | İkizkenar yamuk
+= Yıldızın dış çizgisi | Düzgün sekizgen | Eşkenar üçgen | İkizkenar yamuk
 > Yıldızın içeri giren köşelerinde iç açılar 180°’den büyüktür. Öbür şekiller dışbükeydir.
 ? Bir çokgenin bazı köşegenleri çokgenin dışında kalıyorsa bu çokgen için ne söylenebilir?
 = İçbükeydir. | Düzgün çokgendir. | Dışbükeydir. | Üçgendir.

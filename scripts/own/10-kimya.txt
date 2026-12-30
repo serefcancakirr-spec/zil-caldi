@@ -6,7 +6,7 @@
 = Çökelek oluşumu | Gaz çıkışı | Işık yayılması | Buharlaşma
 > Çözeltilerin tepkimesiyle oluşan, suda çözünmeyen katıya çökelek denir.
 ? Su kaynarken kabarcıklar çıkmasına rağmen bu olay fiziksel bir değişimdir. Bunun nedeni nedir?
-= Taneciklerin hâlâ H₂O molekülü olması | Suyun ısı almış olması | Suyun hacminin artması | Suyun sıcaklığının sabit kalması
+= Taneciklerin H₂O olarak kalması | Suyun ısı almış olması | Suyun hacminin artması | Sıcaklığın sabit kalması
 > Kaynamada H₂O molekülleri birbirinden uzaklaşır ama yapıları değişmez. Yeni bir madde oluşmaz.
 F Bir karışımda renk değişimi görülmesi, tek başına kimyasal tepkime olduğunu kesin olarak gösterir.
 > Mürekkebin suda dağılması da renk değişimidir ama fiziksel bir olaydır. Başka kanıtlar da aranmalıdır.
@@ -15,16 +15,16 @@ F Bir karışımda renk değişimi görülmesi, tek başına kimyasal tepkime ol
 = Atom türü ve sayısı | Molekül sayısı | Maddelerin kimliği | Atomların bağlanma düzeni
 > Tepkimede atomlar yeniden düzenlenir; türleri ve sayıları değişmez. Bu yüzden kütle de korunur.
 ? Aktifleşme enerjisi nedir?
-= Tepkimenin başlaması için gereken en az enerji | Tepkime bittiğinde ortama verilen enerji | Ürünlerin toplam enerjisi | Taneciklerin ortalama enerjisi
+= Tepkimeyi başlatan en az enerji | Tepkime bittiğinde ortama verilen enerji | Ürünlerin toplam enerjisi | Taneciklerin ortalama enerjisi
 > Çarpışan taneciklerin ürüne dönüşebilmesi için en az aktifleşme enerjisi kadar enerjiye sahip olması gerekir.
 ? Kimyasal bir tepkime sırasında maddelerin bağlarında ne olur?
-= Eski bağlar kopar, yeni bağlar oluşur. | Yalnızca yeni bağlar oluşur. | Yalnızca eski bağlar kopar. | Bağlarda değişiklik olmaz.
+= Eski bağlar kopar, yeni bağlar oluşur. | Yalnızca yeni bağlar oluşur. | Yalnızca eski bağlar kopar. | Bağlarda hiçbir değişiklik olmaz.
 > Girenlerdeki bağlar kopar, atomlar yeni bağlarla ürünleri oluşturur.
 F Çarpışma teorisine göre birbiriyle çarpışan bütün tanecikler tepkime verir.
 > Çarpışmanın uygun yönde olması ve yeterli enerji taşıması gerekir. Çarpışmaların çoğu tepkimeyle sonuçlanmaz.
 # KİM.10.1.3
 ? 2KClO₃ → 2KCl + 3O₂ tepkimesinin türü nedir?
-= Ayrışma (analiz) | Sentez | Nötrleşme | Çökelme
+= Ayrışma | Sentez | Nötrleşme | Çökelme
 > Tek bir bileşik, daha basit maddelere ayrılmıştır.
 ? AgNO₃ ve NaCl çözeltileri karıştırılınca suda çözünmeyen beyaz AgCl katısı oluşuyor. Bu tepkimenin türü nedir?
 = Çökelme | Yanma | Sentez | Nötrleşme
@@ -90,7 +90,7 @@ T Sınırlayıcı bileşen, tepkimede önce tükenen maddedir.
 = Taneciklerin kabın iç yüzeyine çarpması | Taneciklerin birbirini kuvvetle çekmesi | Taneciklerin kabın dibine çökmesi | Taneciklerin büyüyüp kabı doldurması
 > Hareketli tanecikler kabın yüzeyine sürekli çarpar. Birim yüzeye etki eden bu kuvvet basınçtır.
 ? Odanın bir köşesinde açılan kolonyanın kokusu bir süre sonra her yerden duyulur. Bu gözlem gazların hangi özelliğini gösterir?
-= Taneciklerinin sürekli ve rastgele hareket etmesi | Belirli bir hacimlerinin olması | Taneciklerinin düzenli dizilmesi | Sıkıştırılamamaları
+= Taneciklerinin hareket etmesi | Belirli bir hacimlerinin olması | Taneciklerinin düzenli dizilmesi | Sıkıştırılamamaları
 > Gaz tanecikleri her yöne rastgele hareket ettiği için bulundukları ortama yayılır.
 F Kinetik moleküler teoriye göre ideal gaz tanecikleri arasında güçlü çekim kuvvetleri vardır.
 > İdeal gazda tanecikler arasındaki çekim kuvveti yok sayılır.
@@ -126,7 +126,7 @@ F Gerçek gazlar yüksek basınç ve düşük sıcaklıkta ideal gaza en çok ya
 = 2 | 4 | 8 | 16
 > Graham yasası: hızların oranı √(16/4) = √4 = 2.
 ? Efüzyon hangi olaya verilen addır?
-= Gazın çok küçük bir delikten boşluğa geçmesi | Gazın soğuyarak sıvıya dönüşmesi | Gazın bir sıvıda çözünmesi | Gazın başka bir gaz içinde yayılması
+= Gazın küçük delikten boşluğa geçmesi | Gazın soğuyarak sıvıya dönüşmesi | Gazın bir sıvıda çözünmesi | Gazın başka bir gaz içinde yayılması
 > Bir gazın başka bir gaz içinde yayılması ise difüzyondur.
 T Bir gazın sıcaklığı artırılırsa yayılma hızı da artar.
 > Sıcaklık arttıkça taneciklerin ortalama hızı artar.
@@ -138,7 +138,7 @@ T Bir gazın sıcaklığı artırılırsa yayılma hızı da artar.
 = Hidrojen bağı | İyonik bağ | Metalik bağ | Apolar kovalent bağ
 > Etil alkoldeki O–H grubu su molekülleriyle hidrojen bağı kurar.
 ? Sofra tuzu suda çözünürken Na⁺ ve Cl⁻ iyonları ile su molekülleri arasında hangi etkileşim oluşur?
-= İyon-dipol etkileşimi | İyonik bağ | Metalik bağ | London kuvveti
+= İyon-dipol | İyonik bağ | Metalik bağ | London kuvveti
 > Polar su moleküllerinin zıt yüklü uçları iyonları çevreler. Buna hidratasyon denir.
 F Çay şekeri suda çözününce iyonlarına ayrışır.
 > Şeker moleküler olarak çözünür; moleküller bütün hâlde suya dağılır. Bu yüzden şekerli su elektriği iyi iletmez.
@@ -228,13 +228,13 @@ T Deniz suyu, saf suya göre daha düşük sıcaklıkta donar.
 > Çözünmüş tuzlar donma noktasını düşürür. Deniz suyu yaklaşık −2 °C’ta donmaya başlar.
 # KİM.10.3.1
 ? Aşağıdakilerden hangisi mikro ölçekli deneylerin bir özelliği değildir?
-= Daha fazla atık oluşturması | Az madde kullanılması | Kaza riskinin azalması | Maliyetin düşmesi
+= Çok atık oluşturması | Az madde kullanılması | Kaza riskinin azalması | Maliyetin düşmesi
 > Az madde kullanıldığı için atık, maliyet ve kaza riski azalır.
 ? Bir deneyin 100 mL yerine 1 mL çözeltiyle yapılması kimyasal kullanımını kaçta birine indirir?
 = Yüzde birine | Onda birine | Yarısına | Binde birine
 > 1/100 = %1. Bütün okullar düşünüldüğünde atıktaki azalma çok büyük olur.
 ? Ağır metal içeren deney atıkları için en doğru davranış hangisidir?
-= Etiketli atık kabında toplamak | Lavaboya bol suyla dökmek | Okul bahçesine gömmek | Çöp kutusuna boşaltmak
+= Etiketli atık kabına koymak | Lavaboya bol suyla dökmek | Okul bahçesine gömmek | Çöp kutusuna boşaltmak
 > Ağır metaller suya ve toprağa karışıp canlılarda birikir. Atıklar lisanslı kuruluşlara verilmelidir.
 T Atığı baştan önlemek, oluşan atığı arıtmaktan daha iyi bir yaklaşımdır.
 > Bu, yeşil kimyanın temel ilkelerinden biridir. Mikro ölçekli deneyler bu ilkeye uygundur.

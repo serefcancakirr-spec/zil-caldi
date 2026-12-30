@@ -53,7 +53,7 @@
    "outcome": "MAT.11.1.2",
    "prompt": "Bir haberde “Dondurma satışlarının arttığı aylarda denizde boğulma olayları da artıyor; boğulmaları önlemek için dondurma satışı yasaklanmalı.” deniyor. Bu yoruma yöneltilebilecek en uygun eleştiri hangisidir?",
    "options": [
-    "İki değişken de sıcak havayla artıyor olabilir; ilişki nedensellik göstermez.",
+    "İkisini de sıcak hava artırıyor olabilir.",
     "Dondurma ile boğulma arasında hiçbir ilişki bulunamaz.",
     "Veriler aylık toplandığı için hiçbir yorum yapılamaz.",
     "Haberde sayılar verildiği için sonuç kesinlikle doğrudur."
@@ -437,10 +437,10 @@
    "outcome": "MAT.11.1.2",
    "prompt": "“Çok kitap okuyanların kelime bilgisi yüksek çıktı.” sonucuna bakıp “Bunun nedeni kesinlikle okumaktır.” diyen birine yapılacak en doğru itiraz hangisidir?",
    "options": [
-    "İlişki bulunması tek başına nedenselliği kanıtlamaz.",
+    "İlişki tek başına nedenselliği kanıtlamaz.",
     "Kelime bilgisi hiçbir yolla ölçülemez.",
     "İki değişken arasında ilişki bulunamaz.",
-    "Veriler mutlaka yanlış toplanmıştır."
+    "Verilerin tamamı mutlaka yanlış toplanmıştır."
    ],
    "explanation": "Kelime bilgisi yüksek olanlar okumayı daha çok seviyor da olabilir. Neden-sonuç için kontrollü araştırma gerekir."
   },
@@ -449,7 +449,7 @@
    "outcome": "MAT.11.1.2",
    "prompt": "10-20 °C arasındaki verilerden elde edilen bir doğru ile 45 °C’deki satış tahmin ediliyor. Bu yorumun sakıncası nedir?",
    "options": [
-    "Verilerin dışındaki bir aralık için tahmin yapılması",
+    "Veri aralığının dışında tahmin yapılması",
     "Sıcaklığın nicel bir değişken olması",
     "Tahminde doğru denkleminin kullanılması",
     "Satışların sayıyla ifade edilmesi"
@@ -461,7 +461,7 @@
    "outcome": "MAT.11.1.2",
    "prompt": "Bir serpme diyagramında öbür noktalardan çok uzakta kalan tek bir noktaya ne ad verilir?",
    "options": [
-    "Aykırı (uç) değer",
+    "Aykırı değer",
     "Medyan",
     "Tepe değer",
     "Eğim"
@@ -593,7 +593,7 @@
    "outcome": "MAT.11.2.3",
    "prompt": "Aşağıdaki şekillerden hangisi içbükey bir çokgendir?",
    "options": [
-    "Beş köşeli yıldızın dış çizgisi",
+    "Yıldızın dış çizgisi",
     "Düzgün sekizgen",
     "Eşkenar üçgen",
     "İkizkenar yamuk"

@@ -703,7 +703,7 @@
    "theme": "2. Hobbies and Skills (Hobiler ve Beceriler)",
    "prompt": "“She is keen on calligraphy.” What does “keen on” mean?",
    "options": [
-    "Very interested in",
+    "Interested in",
     "Afraid of",
     "Bored with",
     "Bad at"
@@ -813,8 +813,8 @@
    "theme": "3. Hard Times (Zor Zamanlar)",
    "prompt": "“People used to wash their clothes in the river.” What does this sentence tell us?",
    "options": [
-    "They did it in the past but not now.",
-    "They are doing it now.",
+    "They did it only in the past.",
+    "They are doing it at the moment.",
     "They will do it soon.",
     "They have never done it."
    ],
@@ -827,7 +827,7 @@
     "Living without electricity",
     "Winning a prize",
     "Going on holiday",
-    "Celebrating a birthday"
+    "Celebrating a birthday party"
    ],
    "explanation": "Elektriksiz yaşam birçok günlük işi zorlaştırıyordu."
   },
@@ -857,7 +857,7 @@
    "theme": "3. Hard Times (Zor Zamanlar)",
    "prompt": "“The family lost everything in the flood.” What is a “flood”?",
    "options": [
-    "A large amount of water covering dry land",
+    "Water covering dry land",
     "A strong shaking of the ground",
     "A long time without rain",
     "A very big fire"
@@ -1033,7 +1033,7 @@
    "theme": "5. Back to the Past (Geçmişe Dönüş)",
    "prompt": "“I wish I had seen that concert.” What does the speaker mean?",
    "options": [
-    "The speaker didn’t see the concert and is sorry.",
+    "The speaker didn’t see the concert.",
     "The speaker saw the concert and liked it.",
     "The speaker will see the concert soon.",
     "The speaker is at the concert now."
@@ -1154,7 +1154,7 @@
    "theme": "6. Open Your Heart (Kalbini Aç)",
    "prompt": "“I could have studied more for the exam.” What does the speaker mean?",
    "options": [
-    "I had the chance, but I didn’t do it.",
+    "I had the chance, but I didn’t.",
     "I studied as much as possible.",
     "I am going to study tomorrow.",
     "I wasn’t allowed to study."
@@ -1286,7 +1286,7 @@
    "theme": "7. Facts About Turkey (Türkiye Hakkında)",
    "prompt": "What does “a must-see attraction” mean?",
    "options": [
-    "A place that you should definitely visit",
+    "A place that you should visit",
     "A place that is closed to visitors",
     "A place that nobody knows",
     "A place that you must not enter"
@@ -1388,7 +1388,7 @@
     "athletes with disabilities",
     "children under ten",
     "retired coaches",
-    "only football players"
+    "only professional football players"
    ],
    "explanation": "Paralimpik Oyunları’nda engelli sporcular yarışır."
   },
@@ -1398,7 +1398,7 @@
    "options": [
     "How did you start this sport?",
     "How much is this ticket?",
-    "Can you open the window?",
+    "Can you open the window, please?",
     "Where is the bus stop?"
    ],
    "explanation": "Röportajda kişinin deneyimiyle ilgili açık uçlu sorular sorulur."
@@ -1594,7 +1594,7 @@
    "theme": "10. Values and Norms (Değerler ve Kurallar)",
    "prompt": "What is “discrimination”?",
    "options": [
-    "Treating people unfairly for being different",
+    "Treating some people unfairly",
     "Sharing your food with your neighbours",
     "Listening to older people carefully",
     "Helping someone cross the street"
@@ -1605,7 +1605,7 @@
    "theme": "10. Values and Norms (Değerler ve Kurallar)",
    "prompt": "Which sentence expresses an opinion?",
    "options": [
-    "I believe honesty is the most important value.",
+    "I believe honesty is very important.",
     "The meeting starts at ten o’clock.",
     "There are thirty students in the class.",
     "The shop is next to the bank."

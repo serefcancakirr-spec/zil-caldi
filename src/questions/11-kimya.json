@@ -123,7 +123,7 @@
    "outcome": "KİM.11.1.6",
    "prompt": "Kapalı bir kapta gerçekleşen bir tepkimede tepkenlerin derişimi zamanla ölçülüyor. Tepkime ilerledikçe tepkime hızının nasıl değişmesi beklenir?",
    "options": [
-    "Tepken derişimi azaldığı için hız azalır.",
+    "Tepken azaldığı için hız azalır.",
     "Ürünler arttığı için hız artar.",
     "Tepkime boyunca hız hiç değişmez.",
     "Hız önce sıfır olur, sonra artar."
@@ -183,7 +183,7 @@
    "outcome": "KİM.11.2.2",
    "prompt": "Ağzı kapalı, sabit sıcaklıktaki bir şişede su ve su buharı uzun süredir bulunuyor; sıvı miktarı artık değişmiyor. Bu durum için hangisi doğrudur?",
    "options": [
-    "Buharlaşma ve yoğuşma eşit hızla sürer; miktarlar değişmez.",
+    "Buharlaşma ve yoğuşma eşit hızla sürmektedir.",
     "Buharlaşma ve yoğuşma tamamen durmuştur.",
     "Yalnızca buharlaşma sürmekte, yoğuşma durmuştur.",
     "Sıvı miktarı yavaş ama sürekli olarak azalmaktadır."
@@ -327,7 +327,7 @@
    "outcome": "KİM.11.2.12",
    "prompt": "Mermer bir mutfak tezgâhındaki leke temizlenecek. Mermerin ana bileşeni olan CaCO₃ asitlerle tepkimeye girerek aşınır. Hangi ürün en uygundur?",
    "options": [
-    "Nötr ya da hafif bazik bir temizleyici",
+    "Nötr bir temizleyici",
     "Sirke (asetik asit içerir)",
     "Tuz ruhu (HCl içerir)",
     "Limon suyu (sitrik asit içerir)"
@@ -375,7 +375,7 @@
    "outcome": "KİM.11.3.1",
    "prompt": "Bir öğrenci grubu meyve-sebze atıklarını oksijensiz ortamda bakterilerle bekleterek (fermantasyon) hidrojen gazı elde etmeyi planlıyor. Aşağıdakilerden hangisi deneyle test edilebilir bir hipotezdir?",
    "options": [
-    "Ortam sıcaklığı 35 °C’ye çıkarılırsa bir günde oluşan hidrojen miktarı artar.",
+    "Sıcaklık 35 °C olursa oluşan hidrojen miktarı artar.",
     "Hidrojen gelecekte bütün yakıtların yerini alacak en iyi yakıttır.",
     "Meyve ve sebze atıkları bekletildiğinde kötü koku yayar.",
     "Fermantasyon doğal bir süreç olduğu için her zaman verimlidir."
@@ -387,7 +387,7 @@
    "outcome": "KİM.11.3.1",
    "prompt": "Evsel atıklardan fermantasyonla elde edilen hidrojen sürdürülebilir bir enerji seçeneği olarak görülür. Bunun en önemli nedeni hangisidir?",
    "options": [
-    "Fosil yakıt yerine yenilenebilir bir kaynaktan, atıktan üretilmesi",
+    "Yenilenebilir bir kaynaktan üretilmesi",
     "Hidrojen gazının yeşil renkli olması",
     "Hidrojen yandığında karbondioksit oluşturması",
     "Hidrojenin yalnızca bitkilerin içinde bulunması"
@@ -399,7 +399,7 @@
    "outcome": "KİM.11.3.2",
    "prompt": "Bir çorap reklamında “Nano gümüş parçacıkları sayesinde %100 kokusuz ve tamamen zararsız!” yazıyor. Eleştirel düşünen bir tüketicinin soracağı en uygun soru hangisidir?",
    "options": [
-    "Bu iddiayı destekleyen bağımsız testler var mı, nano gümüş yıkamada suya karışıyor mu?",
+    "Bu iddiayı destekleyen bağımsız testler var mı?",
     "Reklamda tanınmış bir kişi oynuyor mu?",
     "Ürünün adında “nano” kelimesi geçtiğine göre daha iyi değil mi?",
     "Çorabın kaç farklı renk seçeneği var?"
@@ -495,7 +495,7 @@
    "outcome": "KİM.11.1.2",
    "prompt": "“Yağ, eşit kütledeki şekerden daha fazla ısı verir.” hipotezini sınayan deneyde hangisi sabit tutulmalıdır?",
    "options": [
-    "Yakılan besinlerin kütlesi",
+    "Besinlerin kütlesi",
     "Besinin türü",
     "Suyun sıcaklık artışı",
     "Ölçülen ısı miktarı"
@@ -630,7 +630,7 @@
     "Aktifleşmiş kompleks",
     "Katalizör",
     "Çökelek",
-    "Ara ürün"
+    "Kararlı ara ürün molekülü"
    ],
    "explanation": "Girenler ürünlere dönüşürken bu yüksek enerjili geçiş durumundan geçer. Ara ürün ise tek başına var olabilen bir maddedir."
   },
@@ -639,7 +639,7 @@
    "outcome": "KİM.11.1.5",
    "prompt": "Oda sıcaklığında hidrojen ve oksijen karışımı uzun süre değişmeden kalabilir, bir kıvılcımla patlayarak suya dönüşür. Kıvılcım ne sağlar?",
    "options": [
-    "Gerekli aktivasyon enerjisini",
+    "Aktivasyon enerjisini",
     "Eksik olan oksijeni",
     "Tepkimenin ürününü",
     "Taneciklerin kütlesini"
@@ -711,7 +711,7 @@
    "outcome": "KİM.11.1.7",
    "prompt": "Yiyeceklerin buzdolabında daha geç bozulmasının nedeni nedir?",
    "options": [
-    "Düşük sıcaklığın bozunma tepkimelerini yavaşlatması",
+    "Soğuğun tepkimeleri yavaşlatması",
     "Soğuğun aktivasyon enerjisini sıfırlaması",
     "Buzdolabında oksijen bulunmaması",
     "Soğuğun yiyeceğin kütlesini artırması"
@@ -927,7 +927,7 @@
    "outcome": "KİM.11.2.3",
    "prompt": "Denge sabitinin çok büyük olması (örneğin Kc = 10¹⁰) neyi gösterir?",
    "options": [
-    "Dengede ürünlerin çok daha fazla olduğunu",
+    "Dengede ürünlerin çok olduğunu",
     "Tepkimenin çok hızlı olduğunu",
     "Girenlerin çok daha fazla olduğunu",
     "Tepkimenin hiç gerçekleşmediğini"
@@ -1011,10 +1011,10 @@
    "outcome": "KİM.11.2.5",
    "prompt": "H₂(g) + I₂(g) ⇌ 2HI(g) dengesinde kabın hacmi küçültülürse denge için ne söylenir?",
    "options": [
-    "Kaymaz, çünkü gaz mol sayıları eşittir.",
+    "Kaymaz, gaz mol sayıları eşittir.",
     "Ürünler yönüne kayar.",
     "Girenler yönüne kayar.",
-    "Denge sabiti büyür."
+    "Denge kayarken denge sabiti büyür."
    ],
    "explanation": "Girenlerde 2 mol, ürünlerde 2 mol gaz vardır. Basınç değişimi dengeyi bir yöne kaydırmaz."
   },
@@ -1359,7 +1359,7 @@
    "outcome": "KİM.11.2.12",
    "prompt": "Sağlıklı cildin pH’ı yaklaşık 5,5’tir. Günlük cilt temizliği için hangi ürün daha uygundur?",
    "options": [
-    "pH’ı cilde yakın ürün",
+    "pH’ı 5,5 olan ürün",
     "pH’ı 12 olan ürün",
     "pH’ı 1 olan ürün",
     "Lavabo açıcı"
@@ -1479,7 +1479,7 @@
    "outcome": "KİM.11.3.1",
    "prompt": "“Yeşil hidrojen” ifadesindeki “yeşil” neyi anlatır?",
    "options": [
-    "Yenilenebilir kaynakla üretildiğini",
+    "Yenilenebilir kaynağı",
     "Gazın renginin yeşil olduğunu",
     "Kömürden elde edildiğini",
     "Yalnızca bitkilerde bulunduğunu"
@@ -1587,7 +1587,7 @@
    "outcome": "KİM.11.3.3",
    "prompt": "Aşağıdakilerden hangisi mikroplastik kirliliğini azaltır?",
    "options": [
-    "Pamuklu ve dayanıklı giysi tercih etmek",
+    "Pamuklu giysi tercih etmek",
     "Tek kullanımlık bardak kullanmak",
     "Plastik poşetleri denize bırakmak",
     "Polyester giysiyi sık yıkamak"

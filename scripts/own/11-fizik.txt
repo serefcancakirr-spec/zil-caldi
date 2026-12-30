@@ -12,7 +12,7 @@ F Hava direnci yokken ağır cisimler hafif cisimlerden daha büyük ivmeyle dü
 > Serbest düşmede ivme kütleye bağlı değildir. Aynı yerde bütün cisimler aynı çekim ivmesiyle düşer.
 # FİZ.11.1.2
 ? Havası boşaltılmış bir tüpte tüy ile metal bilye aynı anda bırakılınca birlikte düşüyor. Bu deney neyi kanıtlar?
-= Düşme ivmesinin kütleye bağlı olmadığını | Tüyün kütlesinin olmadığını | Boşlukta yer çekiminin olmadığını | Ağır cismin daha hızlı düştüğünü
+= Düşme ivmesi kütleye bağlı değildir | Tüyün kütlesi sıfıra eşittir | Boşlukta yer çekimi hiç yoktur | Ağır cisim her zaman daha hızlı düşer
 > Hava direnci ortadan kalkınca iki cisim de aynı ivmeyle düşer.
 ? Serbest düşen bir cismin hız-zaman grafiğinde eğim 9,8 ölçülüyor. Bu değer neyi gösterir?
 = Çekim ivmesini | Düşme yüksekliğini | Cismin kütlesini | Cismin son hızını
@@ -51,7 +51,7 @@ F Etki ve tepki kuvvetleri aynı cisme uygulandığı için birbirini yok eder.
 = 4 m/s², sağa | 8 m/s², sağa | 4 m/s², sola | 6 m/s², sağa
 > Net kuvvet 18 − 6 = 12 N sağa doğrudur. a = 12 / 3 = 4 m/s².
 ? Eğik düzlemde duran bir kutunun serbest cisim diyagramında yüzeyin uyguladığı normal kuvvet hangi yöndedir?
-= Yüzeye dik ve yüzeyden dışarı | Düşey yukarı | Eğik düzlem boyunca aşağı | Yatay
+= Yüzeye dik, dışarı doğru | Düşey yukarı | Eğik düzlem boyunca aşağı | Yatay
 > Normal kuvvet her zaman temas yüzeyine diktir. Ağırlık ise düşey aşağı yöndedir.
 ? 60 kg kütleli bir kişi, 2 m/s² ivmeyle yukarı doğru hızlanan asansördeki tartıya basıyor. Tartının uyguladığı kuvvet kaç N’dır? (g = 10 m/s²)
 = 720 | 600 | 480 | 120
@@ -66,7 +66,7 @@ T Sabit hızla ilerleyen bir cisme etki eden net kuvvet sıfırdır.
 = Statik sürtünme kuvveti | Kinetik sürtünme kuvveti | Hava direnci | Merkezcil kuvvet
 > Ayak yere bastığı anda zemine göre kaymaz, bu yüzden etkili olan statik sürtünmedir.
 ? Duran bir kutuya uygulanan yatay kuvvet yavaş yavaş artırılıyor. Kutu hareket edene kadar sürtünme kuvveti nasıl değişir?
-= Uygulanan kuvvetle birlikte artar | Hep en büyük değerindedir | Hep sıfırdır | Giderek azalır
+= Uygulanan kuvvetle artar | Hep en büyük değerindedir | Hep sıfırdır | Giderek azalır
 > Statik sürtünme, en büyük değerine ulaşana kadar uygulanan kuvvete eşit olur.
 T Aynı yüzeyler arasında kinetik sürtünme katsayısı, genellikle statik sürtünme katsayısından küçüktür.
 > Bu yüzden cismi harekete başlatmak, hareketini sürdürmekten daha zordur.
@@ -87,7 +87,7 @@ F Sürtünme katsayısının birimi newtondur.
 = 0 | 9,8 | 4,9 | 19,6
 > Hava direnci ağırlığa eşitlenmiştir. Net kuvvet sıfır olduğundan damla sabit hızla düşer.
 ? Biçimi ve büyüklüğü aynı iki küreden biri tahta, öbürü demirdir. Yeterince yüksekten bırakılınca hangisinin limit hızı daha büyüktür?
-= Demirin, çünkü ağırlığı daha fazladır | Tahtanın, çünkü daha hafiftir | İkisininki eşittir | Hiçbiri limit hıza ulaşamaz
+= Demirin, çünkü daha ağırdır | Tahtanın, çünkü daha hafiftir | İkisininki birbirine eşittir | Hiçbiri limit hıza ulaşamaz
 > Ağır kürede hava direncinin ağırlığa eşitlenmesi için daha büyük hız gerekir.
 ? Havada düşen bir cismin hızı artarken cisme etki eden hava direnci nasıl değişir?
 = Artar | Azalır | Değişmez | Önce artar, sonra sıfırlanır
@@ -195,7 +195,7 @@ T Üzerinden akım geçen bir makara, çubuk mıknatıs gibi iki kutuplu davran�
 = Kapı zili | Pusula iğnesi | Buzdolabı süs mıknatısı | Kurşun kalem
 > Zilde akım geçince elektromıknatıs tokmağı çeker. Pusula iğnesi ise kalıcı mıknatıstır.
 ? Maglev trenlerinin çok hızlı gitmesinin temel nedeni nedir?
-= Manyetik kuvvetle havada tutulup sürtünmenin azalması | Tekerleklerinin çok büyük ve ağır yapılması | Rayların yokuş aşağı döşenmesi | Vagonların yerçekiminden etkilenmemesi
+= Havada tutulup sürtünmenin azalması | Tekerleklerinin çok büyük ve ağır yapılması | Rayların yokuş aşağı döşenmesi | Vagonların yerçekiminden etkilenmemesi
 > Güçlü elektromıknatıslar treni raydan kaldırır. Böylece ray sürtünmesi ortadan kalkar.
 ? Hastanelerde güçlü manyetik alan kullanılarak vücut içi görüntülenen cihaz hangisidir?
 = MR | Röntgen | Ultrason | EKG
@@ -219,7 +219,7 @@ T Akım geçen tele etki eden manyetik kuvvet hem tele hem de manyetik alana dik
 = Elektrik → hareket | Hareket → elektrik | Isı → elektrik | Işık → hareket
 > Hareketi elektriğe çeviren aygıt ise jeneratördür (dinamo).
 ? Bir elektrik motorunda komütatörün görevi nedir?
-= Akımın yönünü değiştirip dönmeyi sürdürmek | Mıknatısı ısıtarak alanı güçlendirmek | Motorun gövdesini toprağa bağlamak | Pilin gerilimini yükseltmek
+= Akımın yönünü değiştirmek | Mıknatısı ısıtarak alanı güçlendirmek | Motorun gövdesini toprağa bağlamak | Pilin gerilimini yükseltmek
 > Her yarım dönüşte akımın yönü değişir. Yoksa bobin ileri geri sallanıp dururdu.
 ? Aşağıdaki aletlerden hangisinde elektrik motoru bulunur?
 = Vantilatör | Ampul | Ütü | Tost makinesi
@@ -258,13 +258,13 @@ F Bobinin sarım sayısı artırılırsa oluşan indüksiyon gerilimi azalır.
 = Yüksekten akan sudan | Yakılan kömürden | Sıcak yer altı buharından | Güneş ışığından
 > Suyun potansiyel enerjisi türbini döndürür, jeneratör de bunu elektriğe çevirir.
 ? Alternatif akımı doğru akımdan ayıran özellik nedir?
-= Yönünün düzenli olarak değişmesi | Yalnızca pillerde oluşması | Isı üretmemesi | Büyüklüğünün hep aynı olması
+= Yönünün düzenli değişmesi | Yalnızca pillerde oluşması | Isı üretmemesi | Büyüklüğünün hep aynı olması
 > Pil ve akü doğru akım verir. Telefon şarj aleti alternatif akımı doğru akıma çevirir.
 T Bisiklet dinamosu elektromanyetik indüksiyon ilkesiyle çalışır.
 > Dönen mıknatıs bobindeki akıyı değiştirir. Böylece farı yakan bir akım oluşur.
 # FİZ.11.2.13
 ? Elektrik enerjisi uzak mesafelere neden yüksek gerilimle taşınır?
-= Akım küçülüp ısı kaybı azaldığı için | Kablolar daha ağır olduğu için | Akım büyüyüp ışık arttığı için | Frekans yükseldiği için
+= Akım küçülüp ısı kaybı azalsın diye | Kablolar daha ağır ve kalın olsun diye | Akım büyüyüp ışık artsın diye | Frekans daha çok yükselsin diye
 > Aynı güç yüksek gerilimde daha küçük akımla taşınır. Tellerdeki kayıp I²·R ile azalır.
 ? Primer sargısı 100, sekonder sargısı 500 sarımlı transformatöre 20 V alternatif gerilim uygulanıyor. Çıkış gerilimi kaç volttur?
 = 100 | 4 | 520 | 20
@@ -291,7 +291,7 @@ F Bir lambanın toplam ışık akısı, lambadan uzaklaştıkça azalır.
 = Sanal ve cisimle aynı boyda | Gerçek ve cisimle aynı boyda | Sanal ve cisimden küçük | Gerçek ve cisimden büyük
 > Görüntü aynanın arkasında, cisimle eşit uzaklıkta oluşur.
 ? Ambulansların önünde yazının ters yazılmasının nedeni nedir?
-= Öndeki sürücünün aynadan düz okuması | Yayaların yazıyı uzaktan görmesi | Yazının geceleri parlaması | Yazının daha büyük görünmesi
+= Öndeki aracın aynasından düz okunması | Yayaların yazıyı çok uzaktan görebilmesi | Yazının geceleri parlaması | Yazının daha büyük görünmesi
 > Düzlem aynada sağ ve sol yer değiştirmiş görünür. Ters yazı aynada düz okunur.
 ? Boyu 1,80 m olan bir kişinin kendini baştan ayağa görmesi için düşey düzlem ayna en az kaç metre olmalıdır?
 = 0,90 | 1,80 | 0,45 | 1,20
@@ -354,7 +354,7 @@ T Yarısı suda duran bir kalem, ışığın kırılması nedeniyle kırık gör
 = Endoskopi | Tansiyon ölçümü | Ateş ölçümü | Kan sayımı
 > Esnek fiberler ışığı vücudun içine taşır ve görüntüyü dışarı iletir.
 ? Fiber optik kablonun bakır kabloya üstünlüğü hangisidir?
-= Daha çok veriyi daha az kayıpla taşıması | Elektrik akımını daha iyi iletmesi | Hiçbir zaman kırılmaması | Işığı boşluktakinden hızlı taşıması
+= Veriyi daha az kayıpla taşıması | Elektrik akımını daha iyi iletmesi | Hiçbir zaman kırılmaması | Işığı boşluktakinden hızlı taşıması
 > Ayrıca elektromanyetik girişimden etkilenmez.
 F Fiber optik kabloda veri, elektronların hareketiyle taşınır.
 > Veri ışık sinyalleriyle taşınır. Elektronlarla taşıma bakır kabloda olur.
@@ -378,13 +378,13 @@ T Kırmızı ışık, aynı prizmadan geçen yeşil ışıktan daha az sapar.
 = +2 | +0,5 | −2 | +5
 > D = 1/f = 1/0,5 = +2 diyoptri. Iraksak merceklerde değer negatiftir.
 ? Kalın kenarlı mercek, asal eksene paralel gelen ışınları nasıl kırar?
-= Birbirinden uzaklaştırır. | Odakta toplar. | Geri yansıtır. | Yönlerini değiştirmez.
+= Birbirinden uzaklaştırır. | Odakta toplar. | Geri yansıtır. | Yönlerini hiç değiştirmez.
 > Kırılan ışınların uzantıları merceğin ışığın geldiği tarafındaki odakta kesişir.
 F Bir merceğin odak uzaklığı, içinde bulunduğu ortama bağlı değildir.
 > Odak uzaklığı mercek ile ortamın kırılma indislerine bağlıdır. Cam mercek suda daha zayıf kırar.
 # FİZ.11.3.10
 ? Büyüteçle yazıyı büyük ve düz görmek için yazı nereye konmalıdır?
-= Odak ile mercek arasına | Odağın 2 katı uzağa | Tam odak noktasına | Sonsuza
+= Odak ile mercek arasına | Odağın iki katı uzaklığa | Tam odak noktasına | Sonsuza
 > Bu durumda görüntü düz, büyük ve sanaldır.
 ? Kalın kenarlı merceğin gerçek cisim için görüntüsü nasıldır?
 = Düz, küçük, sanal | Ters, küçük, gerçek | Düz, büyük, sanal | Ters, büyük, gerçek

@@ -80,7 +80,7 @@
    "outcome": "DKAB.11.1.3",
    "prompt": "Bakara suresinin 286. ayetinde “Allah hiç kimseye gücünün yetmediği bir şeyi yüklemez. Herkesin kazandığı iyilik kendi yararına, işlediği kötülük de kendi zararınadır.” buyrulur. Bu ayetten çıkarılabilecek sonuç aşağıdakilerden hangisidir?",
    "options": [
-    "İnsanın sorumluluğu gücüyle sınırlıdır ve herkes kendi yaptığının sonucunu görür.",
+    "Herkes, gücü ölçüsünde yaptığından sorumludur.",
     "İnsan, başkalarının yaptığı kötülüklerden de sorumlu tutulur.",
     "İnsana çoğu zaman gücünün yetmeyeceği görevler yüklenir.",
     "Yapılan iyilik ve kötülüklerin insan için hiçbir sonucu yoktur."
@@ -128,7 +128,7 @@
    "outcome": "DKAB.11.2.4",
    "prompt": "Al-i İmran suresinin 190-191. ayetlerinde göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelişinde akıl sahipleri için ayetler (işaretler) olduğu; bu kişilerin ayaktayken, otururken ve yanları üzerine yatarken Allah’ı andıkları ve göklerin ve yerin yaratılışı üzerine düşündükleri bildirilir. Bu ayetlerin vurguladığı tutum aşağıdakilerden hangisidir?",
    "options": [
-    "Evreni gözlemleyip üzerinde düşünmek ve Allah’ı anmak",
+    "Evreni düşünmek ve Allah’ı anmak",
     "Evreni incelemekten ve düşünmekten uzak durmak",
     "Yalnızca belli zamanlarda ve yerlerde düşünmek",
     "Aklı kullanmadan, alışkanlıklarla yaşamak"
@@ -140,7 +140,7 @@
    "outcome": "DKAB.11.3.1",
    "prompt": "Bir medeniyetin oluşmasında inanç ve değerler, dil, bilim ve sanat, ekonomik hayat ve coğrafya gibi unsurlar etkilidir. İslam medeniyetinin oluşmasında en belirleyici unsur olarak aşağıdakilerden hangisi gösterilebilir?",
    "options": [
-    "Kur’an ve sünnetin ortaya koyduğu inanç ve değerler",
+    "Kur’an ve sünnetin değerleri",
     "Yalnızca ticaret yollarının bulunduğu yer",
     "Yalnızca bölgenin iklim koşulları",
     "Yalnızca orduların askerî gücü"
@@ -176,7 +176,7 @@
    "outcome": "DKAB.11.3.3",
    "prompt": "Bir öğrenci “İslam medeniyetinin geleceği” konulu bir sunum hazırlıyor. Aşağıdaki önerilerden hangisi geçmişteki medeniyet birikimini bugüne taşımak için en uygun yaklaşımdır?",
    "options": [
-    "Bilime, eğitime ve ahlaka önem verip geçmişin birikiminden yararlanmak",
+    "Bilime önem verip geçmişin birikiminden yararlanmak",
     "Geçmişin başarılarıyla övünüp yeni bir çalışma yapmamak",
     "Bütün yenilikleri hiç düşünmeden ve incelemeden reddetmek",
     "Geçmişin birikimini tamamen unutup her şeye sıfırdan başlamak"
@@ -212,7 +212,7 @@
    "outcome": "DKAB.11.4.2",
    "prompt": "“Allah her şeye gücü yeten ve sonsuz merhamet sahibi ise dünyada neden kötülükler var?” sorusuna İslam düşüncesinde verilen cevaplardan biri aşağıdakilerden hangisidir?",
    "options": [
-    "Dünya bir imtihan yeridir; insan kötülükleri özgür iradesiyle seçer.",
+    "Dünya bir imtihan yeridir, insan özgürce seçer.",
     "Kötülük diye bir şey yoktur, yaşananların hepsi hayaldir.",
     "Allah dünyada olan kötülüklerden haberdar değildir.",
     "İnsanın hiçbir davranışında seçme özgürlüğü yoktur."
@@ -287,7 +287,7 @@
     "Tevekkül",
     "Kaza",
     "Ecel",
-    "Rızık"
+    "Rızık arama"
    ],
    "explanation": "Hz. Peygamber, devesini bağlamadan bırakan kişiye önce devesini bağlayıp sonra tevekkül etmesini söylemiştir."
   },
@@ -428,7 +428,7 @@
    "outcome": "DKAB.11.2.1",
    "prompt": "İslam âlimlerinin tanımına göre din, akıl sahiplerini neye yönelten ilahî bir kanundur?",
    "options": [
-    "Kendi istekleriyle iyiye",
+    "Kendi isteğiyle iyiye",
     "Zorla itaat etmeye",
     "Yalnızca dünya malına",
     "Toplumdan uzaklaşmaya"
@@ -464,7 +464,7 @@
    "outcome": "DKAB.11.2.2",
    "prompt": "Bilim ile dinin alanlarını karşılaştıran aşağıdaki ifadelerden hangisi uygundur?",
    "options": [
-    "Bilim olayların nasıl işlediğini, din ise hayatın anlam ve amacını da ele alır.",
+    "Bilim nasıl, din ise niçin sorusuna da yanıt arar.",
     "Bilim yalnızca duayla, din yalnızca deneyle ilgilenir.",
     "Bilim ahlak kuralları koyar, din yalnızca ölçüm yapar.",
     "İkisi de yalnızca geçmiş olayları inceler."
@@ -632,10 +632,10 @@
    "outcome": "DKAB.11.3.1",
    "prompt": "İslam medeniyetinin oluşumunda çeviri çalışmalarının rolü nedir?",
    "options": [
-    "Başka toplumların bilgisinden yararlanmayı sağlaması",
+    "Başka toplumlardan yararlanmayı sağlaması",
     "Yeni bilgi üretilmesini engellemesi",
     "Yalnızca şiirlerin aktarılması",
-    "Arapçanın kullanımını sona erdirmesi"
+    "Arapçanın kullanımını tamamen sona erdirmesi"
    ],
    "explanation": "Yunan, Hint ve İran eserleri çevrildi. Müslüman bilginler bunları eleştirip geliştirdiler."
   },
@@ -704,7 +704,7 @@
    "outcome": "DKAB.11.3.3",
    "prompt": "İslam medeniyetinde bilimsel üretimin yeniden güçlenmesine hangisi en çok katkı sağlar?",
    "options": [
-    "Eleştirel düşünmeyi ve araştırmayı desteklemek",
+    "Araştırmayı desteklemek",
     "Geçmişle yalnızca övünmek",
     "Başka toplumların bilgisini reddetmek",
     "Eğitimi yalnızca belirli kişilere vermek"
@@ -716,7 +716,7 @@
    "outcome": "DKAB.11.3.3",
    "prompt": "Müslüman toplumların günümüzde yardımlaşmasını güçlendiren uygulamaya hangisi örnektir?",
    "options": [
-    "Uluslararası insani yardım kuruluşlarının ortak çalışması",
+    "Yardım kuruluşlarının ortak çalışması",
     "Her ülkenin yalnızca kendi çıkarını düşünmesi",
     "Bilgi paylaşımının yasaklanması",
     "Mezhep farklarının çatışmaya dönüştürülmesi"
@@ -752,7 +752,7 @@
    "outcome": "DKAB.11.3.4",
    "prompt": "Rûm suresinin 9. ayetinde önceki toplumların hangi özellikleri anlatılır?",
    "options": [
-    "Daha güçlü oldukları ve yeryüzünü imar ettikleri",
+    "Yeryüzünü imar ettikleri",
     "Hiç yerleşik hayata geçmedikleri",
     "Kendilerine peygamber gelmediği",
     "Yalnızca ticaretle uğraştıkları"
@@ -764,7 +764,7 @@
    "outcome": "DKAB.11.3.4",
    "prompt": "Rûm suresinin 9. ayetindeki “Allah onlara zulmediyor değildi, onlar kendilerine zulmediyorlardı.” ifadesinden hangi sonuç çıkar?",
    "options": [
-    "Toplumlar kendi davranışlarının sonucunu yaşar.",
+    "Toplumlar yaptığının sonucunu yaşar.",
     "Toplumların çöküşü tamamen rastlantıdır.",
     "İnsanlar yaptıklarından sorumlu değildir.",
     "Güçlü toplumlar hiçbir zaman yıkılmaz."
@@ -896,10 +896,10 @@
    "outcome": "DKAB.11.4.3",
    "prompt": "Din istismarına karşı en etkili korunma yolu hangisidir?",
    "options": [
-    "Dini doğru kaynaklardan öğrenmek",
+    "Dini doğru kaynaktan öğrenmek",
     "Anlatılan her şeye inanmak",
     "Soru sormaktan kaçınmak",
-    "Dinî konuları hiç konuşmamak"
+    "Dinî konuları hiç kimseyle konuşmamak"
    ],
    "explanation": "Bilgi sahibi ve sorgulayan kişi, duygularının kötüye kullanılmasını daha kolay fark eder."
   },
@@ -944,7 +944,7 @@
    "outcome": "DKAB.11.4.4",
    "prompt": "Hadid suresinin 3. ayetinde Allah’ın “el-Evvel” oluşu ne anlama gelir?",
    "options": [
-    "Varlığının başlangıcının olmaması",
+    "Başlangıcının olmaması",
     "Varlığının sonunun olmaması",
     "Her şeyi işitmesi",
     "Çok bağışlaması"
@@ -1004,7 +1004,7 @@
    "outcome": "DKAB.11.5.1",
    "prompt": "Musa’nın Tevrat’ı aldığı yer olarak kabul edilen dağ hangisidir?",
    "options": [
-    "Sina (Tur)",
+    "Sina",
     "Uhud",
     "Hira",
     "Ağrı"
