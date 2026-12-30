@@ -103,32 +103,32 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .address { overflow-wrap: anywhere; user-select: all; }
 
 /* The board: every size follows the screen, 16px on 1280 × 720. */
-.board { font-size: min(1.25vw, 2.222vh); width: 100vw; height: 100vh; overflow: hidden; display: flex; flex-direction: column; gap: 1.4em; padding: 1.75em 2.75em 2.25em; }
-.board .brand { font-size: 1em; } .board .brand-name { font-size: 2.25em; } .board .brand-right { font-size: 1.6em; }
-.board .card { border-width: .8em; border-radius: .6em; padding: 1.4em 2em; }
+.board { font-size: min(1.25vw, 2.222vh); width: 100vw; height: 100vh; overflow: hidden; display: flex; flex-direction: column; gap: 1em; padding: 1.2em 2em 1.4em; }
+.board .brand { font-size: 1em; } .board .brand-name { font-size: 2.25em; } .board .brand-right { font-size: 1.9em; }
+.board .card { border-width: .8em; border-radius: .6em; padding: 1em 1.6em; }
 .board h1 { font-size: 3.2em; line-height: 1.12; }
-.b-code { display: flex; align-items: center; justify-content: space-between; gap: 2em; }
-.b-code h1 { font-size: 1.9em; } .b-code img { width: 14em; height: 14em; flex: none; }
-.b-address { font-size: 1.8em; font-weight: 800; }
-.b-digits { font-size: 7.5em; line-height: 1.05; font-weight: 800; color: var(--yellow); }
+.b-code { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 2em; }
+.b-code h1 { font-size: 2.2em; } .b-code img { width: 14em; height: 14em; flex: none; }
+.b-address { font-size: 2.2em; font-weight: 800; }
+.b-digits { overflow: clip; font-size: 7.5em; line-height: 1.05; font-weight: 800; color: var(--yellow); }
 .b-names { flex: 1; overflow: hidden; display: flex; flex-wrap: wrap; align-content: flex-start; gap: .75em; }
-.b-names span { padding: .2em .8em; border-radius: .4em; border: 2px solid var(--line); font-size: 1.5em; }
-.b-names.many { gap: .5em; } .b-names.many span { font-size: 1.15em; }
-.b-ready { font-size: 1.8em; font-weight: 800; }
-.b-question { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2.5em; }
+.b-names span { padding: .2em .8em; border-radius: .4em; border: 2px solid var(--line); font-size: 1.8em; }
+.b-names.many { gap: .5em; } .b-names.many span { font-size: 1.45em; }
+.b-ready { font-size: 2em; font-weight: 800; }
+.b-question { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2em; }
 .b-question h1 { white-space: pre-line; }
-.b-label { font-size: 1.25em; margin-top: 1em; color: #cfe0d8; }
+.b-label { font-size: 1.5em; margin-top: 1em; color: #cfe0d8; }
 .b-tiles .tile { padding-inline: .2em; } .b-tiles .tile:last-child { border-bottom: 0; }
-.b-foot { display: flex; align-items: center; gap: 1.25em; } .b-foot .time-bar { flex: 1; height: 1.1em; border-radius: 1em; } .b-foot > span { font-size: 1.5em; font-weight: 800; }
+.b-foot { display: flex; align-items: center; gap: 1.25em; } .b-foot .time-bar { flex: 1; height: 1.1em; border-radius: 1em; } .b-foot > span { font-size: 1.9em; font-weight: 800; }
 .b-bars { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-around; }
 .b-bars > div { display: flex; align-items: center; gap: 1.25em; }
 .b-option { width: 40%; font-size: 1.5em; line-height: 1.15; } .b-bar { flex: 1; } .b-bar i { display: block; height: 2.6em; border-radius: .6em; background: rgb(255 255 255 / .4); }
-.b-count { width: 5em; text-align: right; font-size: 1.6em; font-weight: 800; }
+.b-count { width: 5em; text-align: right; font-size: 2em; font-weight: 800; }
 .b-bars .right { color: var(--yellow); } .b-bars .right .b-option { font-weight: 800; } .b-bars .right i { background: var(--yellow); }
-.b-explain { font-size: 1.5em; }
+.b-explain { font-size: 1.75em; }
 .b-top { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: .5em; }
 .b-top ol { padding: 0; list-style: none; }
-.b-top li { display: flex; align-items: center; gap: .6em; min-height: 2em; padding: 0 .4em; border-bottom: 2px solid var(--line); font-size: 2.2em; font-weight: 800; }
+.b-top li { display: flex; align-items: center; gap: .6em; min-height: 1.85em; padding: 0 .4em; border-bottom: 2px solid var(--line); font-size: 2.7em; font-weight: 800; }
 .b-top li:last-child { border-bottom: 0; }
 .b-top li span:first-child { width: 1.4em; } .b-top li span:nth-child(2) { flex: 1; overflow-wrap: anywhere; }
 .b-top .first { color: var(--yellow); }

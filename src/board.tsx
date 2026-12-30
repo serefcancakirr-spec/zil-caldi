@@ -77,10 +77,10 @@ function Shown({ code, back }: { code: string; back: () => void }) {
         <Brand right={number} />
         <div className="card slate b-question">
           <div>
-            <h1 style={{ fontSize: sizeOf(q.prompt.length + 20 * (q.prompt.split('\n').length - 1), [[60, '3em'], [110, '2.5em'], [180, '2.1em'], [260, '1.8em'], [9999, '1.55em']]) }}>{q.prompt}</h1>
+            <h1 style={{ fontSize: sizeOf(q.prompt.length + 30 * (q.prompt.split('\n').length - 1), [[60, '3.8em'], [110, '3.1em'], [180, '2.6em'], [260, '2.1em'], [9999, '1.8em']]) }}>{q.prompt}</h1>
             <p className="b-label">{q.label}</p>
           </div>
-          <div className="b-tiles" style={{ fontSize: sizeOf(longest, [[24, '2.2em'], [45, '1.8em'], [9999, '1.5em']]) }}>
+          <div className="b-tiles" style={{ fontSize: sizeOf(longest, [[24, '2.8em'], [40, '2.3em'], [60, '1.95em'], [70, '1.85em'], [9999, '1.7em']]) }}>
             {q.options.map((option, i) => (
               <div key={option} className="tile">
                 <span className="letter">{signOf(q.type, i)}</span>
@@ -110,7 +110,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
         <div className="card slate b-bars">
           {q.options.map((option, i) => (
             <div key={option} className={i === state.correct ? 'right' : ''}>
-              <span className="b-option" style={{ fontSize: sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2em'], [45, '1.7em'], [9999, '1.5em']]) }}>{`${signOf(q.type, i)} ${option}`}</span>
+              <span className="b-option" style={{ fontSize: sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']]) }}>{`${signOf(q.type, i)} ${option}`}</span>
               <span className="b-bar">
                 <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
               </span>
@@ -118,7 +118,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
             </div>
           ))}
         </div>
-        <p className="b-explain" style={{ fontSize: sizeOf(state.explanation?.length ?? 0, [[160, '1.7em'], [280, '1.4em'], [9999, '1.15em']]) }}>
+        <p className="b-explain" style={{ fontSize: sizeOf(state.explanation?.length ?? 0, [[160, '2em'], [280, '1.65em'], [9999, '1.35em']]) }}>
           {state.explanation}
         </p>
       </>
