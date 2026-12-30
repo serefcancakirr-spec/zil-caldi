@@ -8,7 +8,8 @@ import { admin, connect, peek } from './virtual.ts';
 test('a game with 30 students', { timeout: 180000 }, async () => {
   const teacher = await open('ogretmen', 800, 1200);
   await teacher.getByRole('button', { name: 'Google ile gir' }).click();
-  const uid = await teacher.locator('.uid').innerText();
+  const { uid, stop } = await connect('teacher');
+  await stop();
   await admin(`teachers/${uid}`, true);
   // The QR code that students use without a game.
   await teacher.getByText('Öğrencilere çalışma karekodu ver').click();

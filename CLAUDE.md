@@ -22,7 +22,7 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   teacher's tablet: phases lobby → question → closed → reveal → ranking → … → end; after a refresh it resumes. The right answer is
   under `games/<code>/host`, readable only by the teacher, and reaches `state` only after the time is over.
 - `src/game-data.ts` shape of `games/<code>`; `database.rules.json` is the real protection (tested in `tests/rules.test.ts`).
-  Teachers = `teachers/<uid>: true`, added by hand in the Firebase console.
+  Teachers = `teachers/<uid>: true`. `owner` = one uid, written by hand in the console (only the owner reads `requests`, `teachers`, `profiles`).
 - `src/firebase-config.ts` holds the public address of the Firebase project (free Spark plan, europe-west1; not a secret). `VITE_EMULATOR=1`
   builds use the emulators. After changing `database.rules.json` the teacher must paste it into the console (Realtime Database → Rules).
 - `.github/workflows/deploy.yml` publishes every push to `main`: https://serefcancakirr-spec.github.io/zil-caldi/
@@ -42,8 +42,15 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Every page has a "Geri" arrow; the device's back key does the same (a guarded history step). During practice, a live game (student) and a
   running game (teacher) both ask first ("Evet, çık" / "Hayır, devam et"). A student who leaves a game can come back with the same code.
 
+## Other teachers (stage 2, `src/teachers.tsx`, guide `src/help.tsx` at `#/nasil`)
+- A new Google account asks (`requests/<uid>`: name, subject, its real e-mail; the teacher chose to see the e-mail). The owner taps Onayla
+  (`teachers/<uid>` + `profiles/<uid>` {name, subject}; the request with the e-mail is deleted) or Reddet, and can take a teacher out later.
+- Every teacher can invite (QR to `#/ogretmen`); there a teacher who is not the owner finds their own code for the console.
+- On the new teacher's device only: `zil-caldi:asked:v1`, so "Onaylandın!" is shown once.
+- Emulator tests sign in as another teacher with localStorage `test-teacher` (only in `VITE_EMULATOR` builds).
+
 ## Plan approved by the teacher (each stage still needs samples and approval)
-- 1 practising alone: built. 2 other teachers: sign in with Google, ask to join, the owner approves in the app, short guide.
+- 1 practising alone: built. 2 other teachers: built (the console needs the new rules and `owner` once).
   3 classes: class code, nickname + personal code (no account), results stored, game mistakes go to "Yanlışlarım", each teacher sees only
   own classes, deleted at the end of the school year; the school must agree first (minors' data, KVKK). 4 repeat tasks and follow-up.
 
@@ -67,4 +74,4 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   of a file so the review codes (e.g. KİM10-5) never change.
 - Practising alone and QR codes: built and tested; tested and approved by the teacher.
 - Wishes of the teacher for later (plan and samples first): more questions, and grades 5-7 (middle school).
-- Next: 2C trial in class, stage 2 of the plan (sample screens shown first); later an own-question editor, more question types, team mode and teacher reports. Each needs approval.
+- Next: 2C trial in class; proposed order for questions: grade 7, then 6 and 5, then more for 8-11; stage 3 of the plan; later an own-question editor, more question types, team mode and teacher reports. Each needs approval.

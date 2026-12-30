@@ -1,6 +1,6 @@
 // Small pieces of the look, without Firebase: the solo practice page uses only these.
 import type { ReactNode } from 'react';
-import { Back } from './back.tsx';
+import { Back, goHome } from './back.tsx';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -35,8 +35,9 @@ export const TimeBar = ({ left, of }: { left: number; of: number }) => (
   </div>
 );
 
-export const Message = ({ title, tone, children }: { title: string; tone?: 'red' | 'yellow'; children?: ReactNode }) => (
+export const Message = ({ title, tone, back, children }: { title: string; back?: boolean; tone?: 'red' | 'yellow'; children?: ReactNode }) => (
   <main className="page narrow center">
+    {back && <Back float onClick={goHome} />}
     <Bell size="7rem" tone={tone} />
     <h1>{title}</h1>
     {children}

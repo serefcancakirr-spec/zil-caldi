@@ -14,4 +14,4 @@ pnpm exec vite preview --outDir dist-test --host 127.0.0.1 --port 4190 --strictP
 SERVE=$!
 trap 'kill $SERVE 2>/dev/null || true' EXIT
 echo "== rules, a whole game, solo practice and the board sizes, in the emulators (side by side)"
-timeout 150 pnpm exec firebase emulators:exec --project demo-zil --only auth,database "node --test --test-force-exit --test-timeout=90000 --test-reporter=spec tests/rules.test.ts tests/game.test.ts tests/board.test.ts tests/solo.test.ts"
+timeout 150 pnpm exec firebase emulators:exec --project demo-zil --only auth,database "node --test --test-force-exit --test-timeout=90000 --test-reporter=spec tests/rules.test.ts tests/game.test.ts tests/board.test.ts tests/solo.test.ts tests/teachers.test.ts"

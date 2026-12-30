@@ -19,7 +19,8 @@ export const ensureUser = async (): Promise<User> => {
 
 export const signInTeacher = async (): Promise<void> => {
   if (EMULATOR) {
-    await signInWithCredential(auth, GoogleAuthProvider.credential('{"sub":"teacher","email":"teacher@example.com","email_verified":true}'));
+    const sub = localStorage.getItem('test-teacher') ?? 'teacher';
+    await signInWithCredential(auth, GoogleAuthProvider.credential(JSON.stringify({ sub, email: `${sub}@example.com`, email_verified: true })));
     return;
   }
   const provider = new GoogleAuthProvider();

@@ -26,19 +26,18 @@ export function JoinQr({ code }: { code: string }) {
   );
 }
 
-export function SoloQr() {
-  const address = `${siteAddress()}#/calis`;
+/** The QR code of one page of the app, to download or to copy as an address. */
+export function AddressQr({ page, alt, file }: { page: string; alt: string; file: string }) {
+  const address = `${siteAddress()}#/${page}`;
   const qr = useQr(address);
   const [note, setNote] = useState('');
   return (
-    <details className="card">
-      <summary>Öğrencilere çalışma karekodu ver</summary>
-      <p>Öğrenciler bu karekodla sen oyun açmadan, tek başına çalışır.</p>
-      {qr && <img className="qr" src={qr} alt="Tek başına çalışma karekodu" />}
-      <p className="address center">{address}</p>
+    <>
+      {qr && <img className="qr" src={qr} alt={alt} />}
+      <p className="address">{address}</p>
       <div className="two">
         {qr && (
-          <a className="btn light small-btn" href={qr} download="zil-caldi-karekod.png">
+          <a className="btn light small-btn" href={qr} download={file}>
             Karekodu indir
           </a>
         )}
@@ -49,6 +48,14 @@ export function SoloQr() {
       <p className="small" role="status">
         {note}
       </p>
-    </details>
+    </>
   );
 }
+
+export const SoloQr = () => (
+  <details className="card">
+    <summary>Öğrencilere çalışma karekodu ver</summary>
+    <p>Öğrenciler bu karekodla sen oyun açmadan, tek başına çalışır.</p>
+    <AddressQr page="calis" alt="Tek başına çalışma karekodu" file="zil-caldi-karekod.png" />
+  </details>
+);

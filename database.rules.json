@@ -3,9 +3,44 @@
     ".read": false,
     ".write": false,
 
-    // Who may open games: { "<uid>": true }. Written only by hand in the Firebase console.
+    // The owner of the app: one uid, written only by hand in the Firebase console. The owner says who may open games.
+    "owner": { ".read": "auth != null && data.val() === auth.uid" },
+
+    // Who may open games: { "<uid>": true }. Changed only by the owner.
     "teachers": {
-      "$uid": { ".read": "auth != null && auth.uid === $uid" }
+      ".read": "auth != null && root.child('owner').val() === auth.uid",
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && root.child('owner').val() === auth.uid",
+        ".validate": "newData.val() === true"
+      }
+    },
+
+    // Name and subject of the teachers on the list, only for the owner.
+    "profiles": {
+      ".read": "auth != null && root.child('owner').val() === auth.uid",
+      "$uid": {
+        ".write": "auth != null && root.child('owner').val() === auth.uid",
+        ".validate": "newData.hasChildren(['name', 'subject'])",
+        "name": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 40" },
+        "subject": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 40" },
+        "$other": { ".validate": false }
+      }
+    },
+
+    // "I want to join": a Google account asks for itself, with its real address; the owner only reads and deletes.
+    "requests": {
+      ".read": "auth != null && root.child('owner').val() === auth.uid",
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && ((auth.uid === $uid && (!newData.exists() || (auth.token.email_verified === true && root.child('teachers').child($uid).val() !== true))) || (root.child('owner').val() === auth.uid && !newData.exists()))",
+        ".validate": "newData.hasChildren(['name', 'subject', 'email', 'at'])",
+        "name": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 40" },
+        "subject": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 40" },
+        "email": { ".validate": "newData.val() === auth.token.email" },
+        "at": { ".validate": "newData.val() === now" },
+        "$other": { ".validate": false }
+      }
     },
 
     // The code of the teacher's open game, so that a refreshed tablet finds it again.

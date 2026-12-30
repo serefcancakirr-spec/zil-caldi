@@ -78,3 +78,31 @@ test('someone taken out cannot come back; closing deletes everything', async () 
   assert.equal((await get(g(a, 'state'))).exists(), false);
   await no(set(g(a, `players/${a.uid}`), { name: 'Ada', at: serverTimestamp() }), 'joins a deleted game');
 });
+
+test('teachers: ask for yourself only, and only the owner decides', async () => {
+  const owner = await connect('owner');
+  const fresh = await connect('teacher-new');
+  await admin('owner', owner.uid);
+  await admin(`teachers/${fresh.uid}`, null);
+  const mine = { name: 'Yeni Öğretmen', subject: 'Fizik', email: 'teacher-new@example.com', at: serverTimestamp() };
+  const ask = (who: typeof a, uid: string, value: unknown) => set(ref(who.db, `requests/${uid}`), value);
+  await no(ask(a, a.uid, { ...mine, email: null }), 'a student without an account asks');
+  await no(ask(a, a.uid, mine), 'a student uses a teacher’s address');
+  await no(ask(fresh, fresh.uid, { ...mine, email: 'mudur@example.com' }), 'someone else’s address');
+  await no(ask(fresh, fresh.uid, { ...mine, admin: true }), 'extra field');
+  await no(ask(fresh, owner.uid, mine), 'asks for another account');
+  await no(ask(teacher, teacher.uid, { ...mine, email: 'teacher-a@example.com' }), 'already on the list');
+  await ask(fresh, fresh.uid, mine);
+  for (const path of ['requests', 'teachers', 'profiles', 'owner', `requests/${fresh.uid}`]) await no(get(ref(teacher.db, path)), `another teacher reads ${path}`);
+  await no(set(ref(teacher.db, `teachers/${fresh.uid}`), true), 'another teacher says yes');
+  await no(set(ref(fresh.db, `teachers/${fresh.uid}`), true), 'says yes to themselves');
+  await no(set(ref(fresh.db, 'owner'), fresh.uid), 'takes the app over');
+  await no(set(ref(owner.db, 'owner'), fresh.uid), 'even the owner changes this only in the console');
+  await no(set(ref(owner.db, `requests/${fresh.uid}/name`), 'Başka'), 'the owner rewrites a request');
+  assert.equal((await get(ref(owner.db, `requests/${fresh.uid}/email`))).val(), 'teacher-new@example.com');
+  await update(ref(owner.db), { [`teachers/${fresh.uid}`]: true, [`profiles/${fresh.uid}`]: { name: 'Yeni Öğretmen', subject: 'Fizik' }, [`requests/${fresh.uid}`]: null });
+  assert.equal((await get(ref(fresh.db, `teachers/${fresh.uid}`))).val(), true);
+  await update(ref(owner.db), { [`teachers/${fresh.uid}`]: null, [`profiles/${fresh.uid}`]: null });
+  await no(set(ref(fresh.db, 'games/333444'), game(fresh.uid)), 'opens a game after being taken out');
+  await Promise.all([owner.stop(), fresh.stop()]);
+});

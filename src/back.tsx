@@ -33,7 +33,7 @@ export function useBack(active: boolean, onBack: () => boolean) {
 /** To the first page, without leaving the guarded step behind. */
 export const goHome = () => location.replace('#/');
 
-export function Ask({ title, children, stay, leave }: { title: string; children: ReactNode; stay: () => void; leave: () => void }) {
+export function Ask({ title, children, no = 'Hayır, devam et', yes = 'Evet, çık', stay, leave }: { title: string; children: ReactNode; no?: string; yes?: string; stay: () => void; leave: () => void }) {
   const box = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     if (!box.current?.open) box.current?.showModal();
@@ -43,10 +43,10 @@ export function Ask({ title, children, stay, leave }: { title: string; children:
       <h2 id="ask-title">{title}</h2>
       <p>{children}</p>
       <button className="btn" onClick={stay}>
-        Hayır, devam et
+        {no}
       </button>
       <button className="btn light" onClick={leave}>
-        Evet, çık
+        {yes}
       </button>
     </dialog>
   );

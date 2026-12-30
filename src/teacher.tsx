@@ -7,7 +7,8 @@ import { pickQuestions, showCode, targetOf, type Pool } from './game-model.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed } from './question-pools.ts';
 import { SoloQr, JoinQr } from './qr.tsx';
-import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft } from './shared.tsx';
+import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue } from './shared.tsx';
+import { AskToJoin, hasAsked, Invite, noteAsked, TeacherList, type Request } from './teachers.tsx';
 
 export function Teacher() {
   const [user, setUser] = useState<User | null | undefined>(undefined);
@@ -16,14 +17,14 @@ export function Teacher() {
   if (user === undefined) return <Message title="Bağlanıyor…" />;
   if (user === null)
     return (
-      <Message title="Öğretmen girişi">
+      <Message title="Öğretmen girişi" back>
         <p className="lead">Oyun açmak için Google hesabınla gir. Öğrenciler hesap açmaz.</p>
         {error && <p className="error">{error}</p>}
         <button className="btn" onClick={() => signInTeacher().then(() => setError(''), () => setError('Giriş yapılamadı. Yeniden dene.'))}>
           Google ile gir
         </button>
-        <a className="quiet" href="#/">
-          Öğrenci ekranı
+        <a className="btn light" href="#/nasil">
+          Nasıl kullanılır?
         </a>
       </Message>
     );
@@ -32,6 +33,7 @@ export function Teacher() {
 
 function Allowed({ user }: { user: User }) {
   const [allowed, setAllowed] = useState<unknown>(undefined);
+  const [greet, setGreet] = useState(false);
   const [refused, setRefused] = useState(false);
   const [round, setRound] = useState(0);
   // A refused read ends the listener for good (for example right after signing in): take a fresh sign-in ticket and ask again.
@@ -42,6 +44,7 @@ function Allowed({ user }: { user: User }) {
       (snap) => {
         setRefused(false);
         setAllowed(snap.val());
+        setGreet(snap.val() === true && hasAsked());
       },
       () => {
         setRefused(true);
@@ -55,19 +58,26 @@ function Allowed({ user }: { user: User }) {
   }, [user, round]);
   if (refused) return <Message title="Öğretmen listesi okunamadı">Yeniden deniyorum… Uzun sürerse sayfayı yenile.</Message>;
   if (allowed === undefined) return <Message title="Bağlanıyor…" />;
-  if (allowed !== true)
+  if (allowed !== true) return <AskToJoin user={user} />;
+  if (greet)
     return (
-      <Message title="Hesabın henüz öğretmen listesinde değil">
-        <p className="lead">Listeye eklenecek kod:</p>
-        <p className="card uid">{user.uid}</p>
-        <p className="small">Kodu listeye ekleyince bu sayfa kendiliğinden açılır.</p>
-        <button className="btn" onClick={() => location.reload()}>
-          Yeniden kontrol et
-        </button>
-        <button className="btn light" onClick={() => void signOut(auth)}>
-          Çıkış yap
-        </button>
-      </Message>
+      <div className="fill good done">
+        <Message title="Onaylandın!" tone="yellow">
+          <p className="lead">Artık kendi oyununu açabilirsin. İlk kez kullanıyorsan önce kısa rehbere bak.</p>
+          <a className="btn huge" href="#/nasil" onClick={() => noteAsked(false)}>
+            Nasıl kullanılır?
+          </a>
+          <button
+            className="btn light wide"
+            onClick={() => {
+              noteAsked(false);
+              setGreet(false);
+            }}
+          >
+            Hemen oyun kur
+          </button>
+        </Message>
+      </div>
     );
   return <Desk uid={user.uid} />;
 }
@@ -78,6 +88,14 @@ function Desk({ uid }: { uid: string }) {
   const [view, setView] = useState<HostView | null | undefined>(undefined);
   const [preset, setPreset] = useState<Preset | null>(null);
   const [error, setError] = useState('');
+  const [page, setPage] = useState<'game' | 'teachers' | 'invite'>('game');
+  const owner = useValue<string>('owner') === uid;
+  const waiting = Object.keys(useValue<Record<string, Request>>(owner ? 'requests' : null) ?? {}).length;
+  const back = () => setPage(page === 'invite' && owner ? 'teachers' : 'game');
+  useBack(page !== 'game' && !view, () => {
+    back();
+    return page === 'invite' && owner;
+  });
   const game = useRef<HostGame | null>(null);
   useEffect(() => {
     let gone = false;
@@ -107,8 +125,13 @@ function Desk({ uid }: { uid: string }) {
         }}
       />
     );
+  if (page === 'teachers') return <TeacherList uid={uid} back={back} invite={() => setPage('invite')} />;
+  if (page === 'invite') return <Invite uid={uid} owner={owner} back={back} />;
   return (
     <Setup
+      owner={owner}
+      waiting={waiting}
+      people={() => setPage(owner ? 'teachers' : 'invite')}
       key={preset?.poolId ?? ''}
       preset={preset}
       error={error}
@@ -128,7 +151,7 @@ function Desk({ uid }: { uid: string }) {
 
 type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number) => Promise<void>;
 
-function Setup({ preset, error, start }: { preset: Preset | null; error: string; start: Start }) {
+function Setup({ owner, waiting, people, preset, error, start }: { owner: boolean; waiting: number; people: () => void; preset: Preset | null; error: string; start: Start }) {
   const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
   const [poolId, setPoolId] = useState(preset?.poolId ?? '');
   const [pool, setPool] = useState<Pool | null>(null);
@@ -172,6 +195,14 @@ function Setup({ preset, error, start }: { preset: Preset | null; error: string;
   return (
     <main className="page">
       <Brand back={goHome} right="Öğretmen" />
+      {waiting > 0 && (
+        <section className="card fill calm line">
+          <strong>{waiting} öğretmen katılmak istiyor</strong>
+          <button className="btn light small-btn" aria-label="Katılma isteklerini aç" onClick={people}>
+            Aç
+          </button>
+        </section>
+      )}
       <h1>Yeni oyun</h1>
       <Picks label="Sınıf" values={GRADES} value={grade} show={(g) => `${g}. sınıf`} choose={(g) => { setGrade(g); choosePool(''); }} />
       {grade && <Picks label="Ders" values={POOLS.filter((p) => p.grade === grade).map((p) => p.id)} value={poolId} show={(id) => POOLS.find((p) => p.id === id)!.subject} choose={choosePool} />}
@@ -237,6 +268,12 @@ function Setup({ preset, error, start }: { preset: Preset | null; error: string;
         </>
       )}
       <SoloQr />
+      <button className="card to-page" onClick={people}>
+        {owner ? 'Öğretmenler ve davet' : 'Öğretmen davet et'}
+      </button>
+      <a className="card to-page" href="#/nasil">
+        Nasıl kullanılır?
+      </a>
       <Offline />
       <button className="quiet" onClick={() => void signOut(auth)}>
         Çıkış yap

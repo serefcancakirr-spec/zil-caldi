@@ -10,6 +10,7 @@ import './style.css';
 const Student = lazy(() => import('./student.tsx').then((m) => ({ default: m.Student })));
 const Board = lazy(() => import('./board.tsx').then((m) => ({ default: m.Board })));
 const Solo = lazy(() => import('./solo.tsx').then((m) => ({ default: m.Solo })));
+const Help = lazy(() => import('./help.tsx').then((m) => ({ default: m.Help })));
 const Teacher = lazy(() => import('./teacher.tsx').then((m) => ({ default: m.Teacher })));
 
 function App() {
@@ -30,7 +31,7 @@ function App() {
   const code = rest.replace(/\D/g, '').slice(0, 6);
   return (
     <Suspense fallback={<main className="page narrow center">Yükleniyor…</main>}>
-      {page === 'calis' ? <Solo /> : page === 'ogretmen' ? <Teacher /> : page === 'tahta' ? <Board key={code} code={code} /> : <Student code={page === 'oyna' ? code : ''} />}
+      {page === 'nasil' ? <Help /> : page === 'calis' ? <Solo /> : page === 'ogretmen' ? <Teacher /> : page === 'tahta' ? <Board key={code} code={code} /> : <Student code={page === 'oyna' ? code : ''} />}
     </Suspense>
   );
 }
