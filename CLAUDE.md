@@ -19,6 +19,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- "Soruları toplu yapıştır" (31 Dec 2026; samples and 1A 2A approved): text from Word, PDF or WhatsApp is cut into questions by fixed rules, no AI (`src/paste-model.ts`: `findQuestions`,
+  `stillTo`, `dropped`), looked at in `src/paste-questions.tsx` and saved like other own questions (at most 40, only the ready ones, only on "Kaydet"). Five options: the last wrong one
+  goes. No answer, not four options, underlined text, a picture in the prompt, or already there = pink, not saved until the teacher acts. `src/own-form.tsx` = the form shared with
+  "Yeni soru yaz". Tests: `paste-model` (also reads every ready question back from plain text) and `paste`.
 - Own questions "Sorularım" (31 Dec 2026; samples and 1A 2A 3A approved): a teacher writes own questions (four options or true/false, text only) per grade and subject; setup
   "Sorular nereden gelsin?" = Hazır sorular / Benim sorularım / Karışık (own ones first, the rest ready), own topics can be ticked off. Saved in the account: `own/<uid>/<pool>/<id>`
   (only that teacher reads and writes; NEW DATABASE RULES, the teacher must paste them once). `src/own-model.ts` (pure: limits, `checkDraft`, `pickLesson`), `src/own-questions.tsx`

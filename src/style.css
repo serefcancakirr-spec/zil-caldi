@@ -150,6 +150,13 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 
 @media (max-width: 420px) { .brand .back + .brand-name { font-size: 22px; } .brand-right { font-size: 15px; line-height: 1.2; text-align: right; } }
 
+/* Pasting many questions */
+.found { display: flex; flex-direction: column; gap: 10px; } .found.todo { border-color: var(--coral); } .found .prompt { padding: 0; font-size: 20px; }
+.found-head { display: flex; justify-content: space-between; gap: 12px; font-weight: 800; } .found-head > :last-child { color: var(--mint); text-align: right; } .todo .found-head > :last-child { color: var(--coral); }
+.found-option { display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 19px; line-height: 1.2; cursor: pointer; overflow-wrap: anywhere; } .found-option input { flex: none; width: 28px; height: 28px; margin: 0; accent-color: var(--yellow); } .found-option.on { color: var(--yellow); font-weight: 800; } .found-option.gone > span { text-decoration: line-through; opacity: .75; }
+.found.out > :not(.found-head):not(.two) { display: none; }
+.how li { margin: 0 0 6px 20px; } .how ul { margin: 0; padding: 0; }
+
 /* Team race */
 .team-tag, .team-name { display: inline-flex; align-items: center; gap: .35em; } .team-tag { padding: 4px 14px; border: 2px solid; border-radius: 10px; font-weight: 800; }
 .team-setup .small { margin-top: 10px; }
