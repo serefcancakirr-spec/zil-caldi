@@ -1216,6 +1216,150 @@
    ],
    "correct": 1,
    "explanation": "“Hiçbir” bitişik yazılır: “Hiçbir kitabı yarım bırakmam.”"
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.1",
+   "prompt": "Arda, “Okul bahçesine çardak yapılmalı” konulu yazısı için şunları not etti: gölge, masa sayısı, dedesinin traktörü, öğle arası, yağmurlu günler. Taslağa geçmeden önce ne yapması en uygundur?",
+   "options": [
+    "Konuyla ilgisiz notu ayırıp kalanları sıralamak",
+    "Notları yazdığı sırayla cümleye çevirmek",
+    "Her not için ayrı bir yazı başlığı bulmak",
+    "Notları bırakıp önce son cümleyi yazmak"
+   ],
+   "explanation": "Traktör, çardakla ilgili değildir. Planlama, konu dışını ayırıp düşünceleri sıraya koymaktır."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.1",
+   "prompt": "Selin, aynı konuyu bir okul dergisi için, bir de ilkokul öğrencileri için yazacak. Yazmaya başlamadan önce iki metinde neyi ayrı ayrı düşünmelidir?",
+   "options": [
+    "Okura uygun sözcük ve örnekleri",
+    "Kâğıdın rengini ve kalınlığını",
+    "Yazım kurallarının geçerli olup olmadığını",
+    "Konunun başka biriyle aynı olup olmadığını"
+   ],
+   "explanation": "Hedef kitle değişince sözcükler, örnekler ve ayrıntı düzeyi de değişir. Yazım kuralları her metinde geçerlidir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.1",
+   "type": "tf",
+   "prompt": "Yazı planı yapıldıktan sonra, yazarken plana yeni bir düşünce eklenemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Plan yol gösterir ama değişmez değildir. Yazarken ya da düzeltirken yeni düşünceler eklenebilir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.2",
+   "prompt": "“Kütüphanede sessiz olmak, başkalarına saygıdır.” düşüncesini örnekle geliştiren cümle hangisidir?",
+   "options": [
+    "Yanındaki kişi fısıldaşınca aynı satırı üç kez okursun.",
+    "Kütüphanelerde binlerce kitap raflara dizilmiştir.",
+    "Saygı, çok eski çağlardan beri bilinen bir değerdir.",
+    "Kütüphane hafta içi sabah dokuzda kapılarını açar."
+   ],
+   "explanation": "Satırı yeniden okumak zorunda kalan kişi, gürültünün başkasını nasıl etkilediğini gösteren somut bir örnektir."
+  },
+  {
+   "theme": "Anlam Arayışı",
+   "outcome": "TDE4.2",
+   "type": "tf",
+   "prompt": "Bir paragrafta bütün cümlelerin aynı ana düşünceye hizmet etmesi, metnin tutarlı olmasını sağlar.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Ana düşünceyle ilgisi olmayan cümle, paragrafın bütünlüğünü bozar."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE2.2",
+   "prompt": "“Mert şemsiyesini kapının yanına bıraktı, ayakkabılarındaki çamuru sildi ve hemen sobaya koştu.” Bu cümleden Mert ile ilgili hangisi çıkarılabilir?",
+   "options": [
+    "Yağışlı ve soğuk bir havadan geldiği",
+    "Uzun bir yolculuğa çıkmak üzere olduğu",
+    "Evde kimsenin olmamasına üzüldüğü",
+    "Şemsiyesini yeni satın almış olduğu"
+   ],
+   "explanation": "Şemsiye ve çamur yağışı, sobaya koşması ise soğuğu sezdirir. Diğerleri için metinde ipucu yoktur."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE4.2",
+   "prompt": "“Bisiklet yolu yapılan mahallelerde trafik azalıyor.” düşüncesini en iyi destekleyen cümle hangisidir?",
+   "options": [
+    "Yol yapılan üç mahallede araç sayısı beşte bir azaldı.",
+    "Bisiklet, çok eski zamanlardan beri kullanılan bir araçtır.",
+    "Bisiklete binmek bana her zaman büyük bir keyif veriyor.",
+    "Bazı bisikletlerde yirmiden fazla vites seçeneği bulunur."
+   ],
+   "explanation": "Düşünceyi ölçülebilir bir sonuç destekler. Diğerleri bisikletten söz eder ama trafiği açıklamaz."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE4.2",
+   "prompt": "Bir öğrenci, hikâyesinde “Ali çok heyecanlıydı.” demek yerine heyecanı göstermek istiyor. Hangi cümle buna uygundur?",
+   "options": [
+    "Ali’nin elleri titriyor, gözü kapıdan ayrılmıyordu.",
+    "Ali gerçekten çok ama çok heyecanlı bir çocuktu.",
+    "Heyecan, herkesin zaman zaman yaşadığı bir duygudur.",
+    "Ali o gün mavi gömleğini giymiş, saçını taramıştı."
+   ],
+   "explanation": "Titreyen eller ve kapıya bakış, duyguyu adını söylemeden gösterir."
+  },
+  {
+   "theme": "Anlamın Yapı Taşları",
+   "outcome": "TDE4.2",
+   "type": "tf",
+   "prompt": "Bilgilendirici bir metinde yazarın verdiği sayıların kaynağını belirtmesi gereksizdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kaynak göstermek bilginin denetlenmesini sağlar ve metni güvenilir yapar."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.4",
+   "prompt": "Bir okur, bilmediği üç sözcüğün anlamını cümlenin gelişinden tahmin etti. Tahminlerinin doğru olup olmadığını anlamak için ne yapmalıdır?",
+   "options": [
+    "Sözlüğe bakıp cümleyi yeniden okumalı",
+    "Sözcüklerin geçtiği cümleleri atlamalı",
+    "Metni daha hızlı okuyup bitirmeli",
+    "Sözcüklerin harf sayısını karşılaştırmalı"
+   ],
+   "explanation": "Sözlükteki anlam cümleye yerleştirilince tahminin doğru olup olmadığı görülür."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.4",
+   "prompt": "Aynı şiiri okuyan iki öğrenci “deniz” sözcüğünü farklı yorumladı: biri özgürlük, diğeri yalnızlık dedi. Yorumların geçerliliğini en iyi ne gösterir?",
+   "options": [
+    "Dizelerdeki ipuçlarıyla desteklenmesi",
+    "Yorumu ilk söyleyen kişinin haklı olması",
+    "Uzun olan yorumun kısa olana üstünlüğü",
+    "Yorumun arkadaşlarca daha çok beğenilmesi"
+   ],
+   "explanation": "Bir şiir birden fazla yoruma açık olabilir. Önemli olan yorumun metne dayanmasıdır."
+  },
+  {
+   "theme": "Dilin Zenginliği",
+   "outcome": "TDE2.4",
+   "type": "tf",
+   "prompt": "Okuduğumuz bir metni kendi cümlelerimizle özetlemek, onu ne kadar anladığımızı görmemize yardım eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Özetlerken takıldığımız yer, metnin yeniden okunması gereken bölümünü gösterir."
   }
  ]
 }

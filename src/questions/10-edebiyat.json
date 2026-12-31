@@ -1214,6 +1214,294 @@
    ],
    "correct": 1,
    "explanation": "İleti çoğu zaman kişilerin yaşadıklarından sezdirilir. Okur onu kendisi bulur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci, ağıtı okumadan önce onun hangi olay üzerine söylendiğini araştırıyor. Bu hazırlık en çok ne sağlar?",
+   "options": [
+    "Dizelerdeki acının kaynağını anlamayı",
+    "Ağıtın hece sayısını ezberlemeyi",
+    "Metni okumadan özetini yazmayı",
+    "Uyaklı sözcükleri değiştirmeyi"
+   ],
+   "explanation": "Ağıtlar çoğunlukla gerçek bir acının ardından söylenir. Olayı bilmek duyguyu anlamayı kolaylaştırır."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.1",
+   "prompt": "Bir türkünün sözlerini okuyan öğrenci, ezgisinin anlama katkısını da görmek istiyor. En uygun yöntem hangisidir?",
+   "options": [
+    "Sözleri takip ederek türküyü dinlemek",
+    "Türkünün yalnızca başlığını okumak",
+    "Sözlerdeki harfleri tek tek saymak",
+    "Dizeleri sondan başa doğru okumak"
+   ],
+   "explanation": "Türkü söz ve ezgiyle birlikte var olur. Dinleyerek okumak ikisinin ilişkisini duyurur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE2.1",
+   "type": "tf",
+   "prompt": "Koşma okurken durakları dikkate alarak sesli okumak, şiirin ahengini fark etmeyi zorlaştırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Hece ölçüsünün durakları ritmi oluşturur. Duraklara uyarak okumak ahengi duyurur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE4.3",
+   "prompt": "Masal yazan bir öğrencinin cümlelerinden hangisinde yazım yanlışı vardır?",
+   "options": [
+    "Kız, birdenbire arkasına döndüki kimse yok.",
+    "Keloğlan o gece hiçbir şey yemeden uyudu.",
+    "Dev, mağaranın kapısını yavaşça araladı.",
+    "Yaşlı kadın ona küçük bir ayna verdi."
+   ],
+   "explanation": "Bağlaç olan “ki” ayrı yazılır: arkasına döndü ki…"
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE4.3",
+   "prompt": "“Ey yüce dağlar ( ) sesimi sılaya ulaştırın.” cümlesinde ayraç içine hangi işaret gelmelidir?",
+   "options": [
+    "Virgül",
+    "Nokta",
+    "İki nokta",
+    "Soru işareti"
+   ],
+   "explanation": "Cümle içindeki seslenme sözlerinden sonra virgül konur."
+  },
+  {
+   "theme": "Sözün Ezgisi",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Türküyü kimin söylediğini bilen var mı?” cümlesinde soru eki doğru yazılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Soru eki “mı / mi / mu / mü” kendinden önceki sözcükten ayrı yazılır."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.4",
+   "type": "tf",
+   "prompt": "Bir gazelin günümüz Türkçesini okuduktan sonra aslına dönmek, ilk okuyuşta kaçırılan anlamları fark ettirebilir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Anlamı öğrenen okur, asıl beyitlerdeki söz oyunlarını ve ahengi daha kolay görür."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.4",
+   "prompt": "Bir öğrenci, saf şiir anlayışıyla yazılmış bir şiiri “Bana hiçbir bilgi vermedi.” diyerek başarısız buluyor. Bu değerlendirmenin eksiği nedir?",
+   "options": [
+    "Şiiri kendi amacına göre değerlendirmemesi",
+    "Şiirin yazıldığı kâğıdı dikkate almaması",
+    "Şiiri gereğinden fazla kez okumuş olması",
+    "Şairin başka mesleğinin olmasını bilmemesi"
+   ],
+   "explanation": "Saf şiirin amacı bilgi vermek değil, ses ve imgeyle güzellik oluşturmaktır. Metin, amacına göre değerlendirilir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE2.4",
+   "prompt": "Divan şiirindeki “gül” ve “bülbül”ün ne anlattığını öğrenen bir okur, aynı beyti yeniden okuyunca ne kazanır?",
+   "options": [
+    "Sevgili ile âşık ilişkisini fark eder",
+    "Beytin düzyazı olduğunu görür",
+    "Şairin doğum tarihini hesaplar",
+    "Kuşların beslenmesini öğrenir"
+   ],
+   "explanation": "Divan şiirinde gül sevgiliyi, bülbül âşığı temsil eder. Bu bilgi beytin asıl anlamını açar."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE4.3",
+   "prompt": "Şiir dinletisi için duyuru hazırlayan bir öğrencinin cümlelerinden hangisinde yazım yanlışı yoktur?",
+   "options": [
+    "Dinleti 12 Mart Cuma günü saat 14.00’te başlayacak.",
+    "Dinleti 12 mart Cuma günü saat 14.00’te başlayacak.",
+    "Dinleti 12 Mart Cuma günü saat 14.00te başlayacak.",
+    "Dinleti 12 Mart cuma günü saat 14.00’de başlayacak."
+   ],
+   "explanation": "Belirli bir tarih bildiren ay ve gün adları büyük harfle başlar. Rakama gelen ek kesmeyle ayrılır ve okunuşa uyar: on dörtte."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE4.3",
+   "prompt": "Şiir incelemesi yazan bir öğrencinin cümlelerinden hangisinde “ki”nin yazımı yanlıştır?",
+   "options": [
+    "Şair öyle içten yazmışki hemen etkilendim.",
+    "Defterdeki şiirleri tek tek okudum.",
+    "Benimki seninkinden daha kısa oldu.",
+    "Anladım ki şiir acele okunmaz."
+   ],
+   "explanation": "Bağlaç olan “ki” ayrı yazılır: yazmış ki. “Defterdeki” ve “benimki” sözcüklerinde ise ektir, bitişir."
+  },
+  {
+   "theme": "Kelimelerin Ritmi",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Şair, bir çok şiirinde aynı sözcüğü yinelemiştir.” cümlesinde yazım yanlışı yoktur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "“Birçok” bitişik yazılır. “Birkaç” ve “hiçbir” de böyledir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci, destan okurken gerçek tarihle olağanüstü olayları birbirinden ayırmak istiyor. En uygun yöntem hangisidir?",
+   "options": [
+    "İki sütun açıp olayları ayrı ayrı not almak",
+    "Olağanüstü bölümleri okumadan geçmek",
+    "Bütün olayları gerçek kabul ederek okumak",
+    "Destanın yalnızca son bölümünü okumak"
+   ],
+   "explanation": "Not tablosu, iki tür bilgiyi yan yana gösterir. Olağanüstü bölümler de destanın anlamının parçasıdır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.1",
+   "prompt": "Bir fabla başlamadan önce başlığın “Kibirli Horoz” olduğunu gören okur, en mantıklı olarak hangi tahminde bulunur?",
+   "options": [
+    "Kibrin kötü bir sonuç doğuracağı",
+    "Metnin horoz yetiştirmeyi öğreteceği",
+    "Hikâyede hiç kahraman olmayacağı",
+    "Olayların gerçek bir çiftlikte geçtiği"
+   ],
+   "explanation": "Fabllar insan kusurlarını hayvanlarla anlatıp ders verir. Başlıktaki “kibirli” sözcüğü bu yönde ipucu verir."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE2.1",
+   "type": "tf",
+   "prompt": "Uzun bir mesneviyi okurken bölüm başlıklarından yararlanmak olay akışını izlemeyi zorlaştırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Başlıklar olayın hangi aşamada olduğunu gösterir, bu yüzden izlemeyi kolaylaştırır."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE4.3",
+   "prompt": "Fabl yazan bir öğrencinin cümlelerinden hangisinde yazım yanlışı vardır?",
+   "options": [
+    "Tilkide bu söze çok şaşırdı.",
+    "Karga da en az tilki kadar kurnazdı.",
+    "Ormanda derin bir sessizlik vardı.",
+    "Yuvada üç yavru onu bekliyordu."
+   ],
+   "explanation": "“Dahi” anlamındaki “de” ayrı yazılır: Tilki de bu söze çok şaşırdı."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE4.3",
+   "prompt": "“Tilki ( ) karga ve kaplumbağa dere kenarında buluştu.” cümlesinde ayraç içine hangi işaret gelmelidir?",
+   "options": [
+    "Virgül",
+    "İki nokta",
+    "Üç nokta",
+    "Noktalı virgül"
+   ],
+   "explanation": "Art arda sıralanan eş görevli sözcüklerin arasına virgül konur. Son ikisini “ve” bağlar."
+  },
+  {
+   "theme": "Dünden Bugüne",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Aslan, ormandaki bütün hayvanları çağırdı.” cümlesinde “ormandaki” sözcüğünün bitişik yazılması doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Buradaki “-ki” sıfat yapan ektir ve sözcüğe bitişik yazılır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.4",
+   "prompt": "Dede Korkut Hikâyeleri’ndeki “Oğuz beyleri toplandı, danıştı.” gibi bölümler, okura o toplum hakkında hangi değerlendirmeyi yaptırır?",
+   "options": [
+    "Kararların birlikte alınmasına önem verildiği",
+    "Beylerin birbirini hiç tanımadığı bir düzen olduğu",
+    "Toplantıların yalnızca eğlenmek için yapıldığı",
+    "Tek bir kişinin her konuda karar verdiği"
+   ],
+   "explanation": "Toplanıp danışmak, ortak karar alma geleneğini gösterir. Edebî metin dönemin değerleri hakkında ipucu verir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.4",
+   "prompt": "Bir öğrenci, yüz yıl önce yazılmış bir hikâyedeki davranışı bugünün gözüyle garip buluyor. Sağlıklı bir değerlendirme için önce ne yapmalıdır?",
+   "options": [
+    "Metnin yazıldığı dönemin şartlarını araştırmalı",
+    "Hikâyenin geri kalanını okumaktan vazgeçmeli",
+    "Davranışı metinden çıkarıp yeniden yazmalı",
+    "Yazarın öteki kitaplarının sayısına bakmalı"
+   ],
+   "explanation": "Davranışlar yaşandığı dönemin değerleriyle anlam kazanır. Bağlamı bilmek haksız yargıyı önler."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE2.4",
+   "type": "tf",
+   "prompt": "Aynı hikâyeyi yıllar sonra yeniden okuyan bir kişi, ilk okuyuşundan farklı hiçbir şey fark edemez.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Yaş, bilgi ve deneyim değiştikçe okurun metinde gördükleri de değişebilir."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE4.3",
+   "prompt": "Dönem tanıtımı yazan bir öğrencinin cümlelerinden hangisinde kesme işareti yanlış kullanılmıştır?",
+   "options": [
+    "Hikâye’nin sonunda herkes barışır.",
+    "Namık Kemal’in şiirleri coşkuludur.",
+    "Eser, 1908’de okurla buluştu.",
+    "Dede Korkut’un öğütleri unutulmaz."
+   ],
+   "explanation": "Cins adlara gelen ekler kesmeyle ayrılmaz: hikâyenin. Özel adlara ve rakamlara gelen ekler ayrılır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE4.3",
+   "prompt": "Kitap tanıtımı yazan bir öğrencinin cümlelerinden hangisinde yazım yanlışı yoktur?",
+   "options": [
+    "Yazar, herhangi bir abartıya başvurmuyor.",
+    "Yazar, her hangi bir abartıya başvurmuyor.",
+    "Yazar, herhangibir abartıya başvurmuyor.",
+    "Yazar, herhangi bir abartıya baş vurmuyor."
+   ],
+   "explanation": "“Herhangi” bitişik, ardından gelen “bir” ayrı yazılır. “Başvurmak” da bitişik yazılır."
+  },
+  {
+   "theme": "Nesillerin Mirası",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Kaşağı” adlı hikâyenin adını cümle içinde tırnak içinde yazmak doğru bir kullanımdır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Cümle içinde geçen eser adları tırnak içinde gösterilebilir."
   }
  ]
 }

@@ -3,13 +3,12 @@ import { push, ref, remove, serverTimestamp, set } from 'firebase/database';
 import { useEffect, useRef, useState } from 'react';
 import { Ask } from './back.tsx';
 import { db } from './firebase.ts';
-import { targetOf, type PlayQuestion, type SeedQuestion } from './game-model.ts';
+import { FUN_POOL, targetOf, type PlayQuestion, type SeedQuestion } from './game-model.ts';
 import { poolTitle } from './own-form.tsx';
 import { loadFun, loadPool } from './question-pools.ts';
 import { reportText, KINDS, NOTE_MAX, type Kind, type Report } from './report-model.ts';
 import { Brand, Offline, Picks, Prompt, useValue } from './shared.tsx';
 
-const FUN_POOL = 'eglence';
 const place = (r: Report) => [r.pool === FUN_POOL ? 'Eğlence sorusu' : poolTitle(r.pool), ...targetOf(r).split('|')].filter(Boolean).join(' · ');
 /** Reported since the page was opened: the button then says so. */
 const sent = new Set<string>();

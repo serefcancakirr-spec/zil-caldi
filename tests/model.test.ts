@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { parseOwn } from '../scripts/own-questions.ts';
-import { byTarget, nextTeam, teamStandings, ownTargets, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
+import { byTarget, nextTeam, teamStandings, ownTargets, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, MIXED, pickFun, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
 
 const dir = new URL('../src/questions/', import.meta.url);
 const pools = readdirSync(dir).filter((f) => f !== 'index.json').map((f) => ({ id: f.replace('.json', ''), pool: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Pool }));
@@ -129,7 +129,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
     total += own.length;
     if (FILLED.includes(id)) {
       if (id.startsWith('8-')) for (const t of id === '8-turkce' ? ['Paragraf'] : pool.themes) assert.equal(pool.questions.filter((q) => q.theme === t).length, 30, `${id} ${t}`);
-      else if (id.endsWith('-edebiyat')) for (const t of pool.themes) assert.ok(pool.questions.filter((q) => q.theme === t).length >= 25, t);
+      else if (id.endsWith('-edebiyat')) for (const t of pool.themes) assert.ok(pool.questions.filter((q) => q.theme === t).length >= 25, t), assert.ok(pool.questions.filter((q) => q.theme === t).every((q) => pool.questions.filter((x) => targetOf(x) === targetOf(q)).length >= 4), `${id} ${t}: fewer than 4 for an outcome`);
       else for (const code of Object.keys(pool.outcomes)) assert.ok(pool.questions.filter((q) => q.outcome === code).length >= (id.startsWith('9-') ? 6 : 8), code);
     } else if (!PER_THEME[id]) {
       const codes = Object.keys(pool.outcomes);
@@ -160,7 +160,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
       }
     }
   }
-  assert.equal(total, 3938);
+  assert.equal(total, 4004);
   // The right answer must not give itself away by being the longest one (grades 8-11).
   for (const { id, pool } of pools.filter((p) => ['8', '9', '10', '11'].includes(p.pool.grade))) {
     const mc = pool.questions.filter((q) => q.type !== 'tf');
@@ -218,4 +218,22 @@ test('fun questions in a game: after every fifth lesson question, by level, new 
   const rounds = [undefined, undefined, undefined, undefined, undefined, graded];
   assert.deepEqual(hardest(played, rounds), []);
   assert.deepEqual(byTarget(played, rounds), []);
+});
+
+test('a whole game of fun questions: chosen topics, easy to hard when mixed, with points', () => {
+  const fun = JSON.parse(readFileSync(new URL('../src/fun.json', import.meta.url), 'utf8')) as FunQuestion[];
+  const levelOf = (prompt: string) => fun.find((q) => q.prompt === prompt)!.level;
+  const topics = [...new Set(fun.map((q) => q.theme))];
+  for (const [count, shares] of [[5, [2, 2, 1]], [10, [4, 3, 3]], [15, [5, 5, 5]], [20, [7, 7, 6]]] as const)
+    for (const some of [topics, topics.slice(0, 1)]) {
+      const game = pickFun(fun, some, MIXED, count);
+      assert.deepEqual(game.map((q) => levelOf(q.prompt)), LEVELS.flatMap((l, i) => Array(shares[i]).fill(l)));
+      assert.ok(game.every((q) => some.includes(q.theme) && !q.fun && !('level' in q)));
+      assert.equal(new Set(game.map((q) => q.prompt)).size, count);
+    }
+  assert.equal(new Set(pickFun(fun, topics, 'Zor', 6).map((q) => q.theme)).size, 6);
+  assert.equal(pickFun(fun, topics.slice(0, 1), 'Zor', 20).length, 10);
+  const old = new Set(fun.filter((_, i) => i % 2 === 0).map((q) => q.prompt));
+  assert.ok(pickFun(fun, topics, MIXED, 20, old).every((q) => !old.has(q.prompt)));
+  assert.deepEqual(pickFun(fun, [], MIXED, 5), []);
 });

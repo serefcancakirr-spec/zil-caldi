@@ -191,6 +191,9 @@ export const LEVELS = ['Kolay', 'Orta', 'Zor'] as const;
 export type Level = (typeof LEVELS)[number];
 export type FunQuestion = SeedQuestion & { level: string };
 export const FUN_EVERY = 5;
+/** The "subject" of a whole game of fun questions. */
+export const FUN_POOL = 'eglence';
+export const MIXED = 'Karışık';
 /** The usual level of the fun questions: grades 5–6 easy, 7–8 medium, 9–11 hard. */
 export const levelFor = (grade: string): Level => (Number(grade) <= 6 ? 'Kolay' : Number(grade) <= 8 ? 'Orta' : 'Zor');
 /** Adds one fun question of this level after every fifth lesson question, each time from another topic. */
@@ -199,6 +202,16 @@ export const withFun = (lesson: SeedQuestion[], fun: readonly FunQuestion[], lev
   const pool: Pool = { grade: '', subject: '', themes: [], outcomes: {}, questions: mine };
   const breaks = pickQuestions(pool, [...new Set(mine.map(targetOf))], Math.floor(lesson.length / FUN_EVERY), played, random);
   return lesson.flatMap((q, i) => ((i + 1) % FUN_EVERY === 0 ? [q, breaks[(i + 1) / FUN_EVERY - 1]] : [q]));
+};
+/** A whole game of fun questions, with points (not marked as `fun`). Mixed = from easy to hard, a third of each level. */
+export const pickFun = (all: readonly FunQuestion[], topics: readonly string[], level: Level | typeof MIXED, count: number, played: ReadonlySet<string> = new Set(), random: () => number = Math.random): SeedQuestion[] => {
+  const levels = level === MIXED ? LEVELS : [level];
+  const of = (l: Level) => all.filter((q) => q.level === l && topics.includes(q.theme)).map(({ level: _, fun: _fun, ...q }): SeedQuestion => q);
+  return levels.flatMap((l, i) => {
+    const size = Math.floor(((i + 1) * count + levels.length - 1) / levels.length) - Math.floor((i * count + levels.length - 1) / levels.length);
+    const questions = of(l);
+    return pickQuestions({ grade: '', subject: '', themes: [], outcomes: {}, questions }, [...new Set(questions.map(targetOf))], size, played, random);
+  });
 };
 /** "Soru 6 / 10": the breaks are not counted. */
 export const placeOf = (questions: ReadonlyArray<{ fun?: boolean }>, index: number) => ({ no: questions.slice(0, index + 1).filter((q) => !q.fun).length, total: questions.filter((q) => !q.fun).length, fun: Boolean(questions[index]?.fun) });

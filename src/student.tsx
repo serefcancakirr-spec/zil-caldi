@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
 import { numberText, type GameState, type OwnTarget, type Result } from './game-data.ts';
-import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
+import { FUN_POOL, cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
 import { InstallApp } from './install.tsx';
 import { keepGame, lastGame, practiceLink } from './last-game.ts';
 import { showAverage, TeamIcon, TEAMS, TeamTag } from './teams.tsx';
@@ -245,7 +245,7 @@ function Targets({ result }: { result: Result | null | undefined }) {
               Sınıf: {t.classAnswered} cevaptan {t.classRight} doğru
             </span>
           </p>
-          {!t.own && (
+          {!t.own && result.poolId !== FUN_POOL && (
             <a className={`btn small-btn ${t.right < t.of ? '' : 'light'}`} href={practiceLink(result.poolId!, t.target)} aria-label={`${t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}: ${t.name}`}>
               {t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}
             </a>

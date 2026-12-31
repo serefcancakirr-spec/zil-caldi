@@ -233,3 +233,93 @@ T Bir oyunda ışığın yavaşça kararması, seyirciye zamanın geçtiğini ya
 > Işık, tiyatroda sözsüz bir anlatım aracıdır.
 F “Adını koymuşlardı. Beşik hâlâ boş.” gibi kısa bir metin, okura hiçbir duygu veremez.
 > Az söz, büyük bir kaybı düşündürebilir. Küçürek hikâye boşlukları okura bırakır.
+# TDE2.1 @ Bir Diyeceğim Var!
+? Bir öğrenci, Karagöz metnini tek başına okurken yanlış anlamalara dayanan gülmeceyi kaçırıyor. Hangi yöntem ona en çok yardım eder?
+= İki kişinin sözlerini farklı sesle okumak | Yalnızca Hacivat’ın sözlerini okumak | Metindeki bütün soruları atlamak | Metni sondan başlayarak okumak
+> Gülmece, Karagöz’ün Hacivat’ın sözünü başka anlamasından doğar. İki sesi ayırmak bu karşıtlığı duyurur.
+? Uzun bir dilekçeyi incelerken okurun önce bulması gereken bilgi hangisidir?
+= Kimin, kimden, ne istediği | Dilekçenin kaç satır olduğu | Yazıda kaç virgül kullanıldığı | Kâğıdın hangi renkte olduğu
+> Dilekçe bir isteği yetkili kişiye bildirmek için yazılır. Bu üç bilgi metnin özünü verir.
+T Bir mektubu okurken yazan kişi ile alıcının yakınlığını bilmek, metindeki dilin nedenini anlamaya yardım eder.
+> Yakın kişilere içten, resmî makamlara kurallı bir dille yazılır.
+# TDE2.1 @ Kültür Yolculuğu
+? Orhun Abideleri’nden bir bölüm okuyacak öğrenci, metni daha iyi anlamak için önce neyi araştırmalıdır?
+= Metnin yazıldığı dönemin olaylarını | Taşın bugün kaç kilogram geldiğini | Bölgeye giden otobüslerin saatlerini | Metnin kaç dile çevrilmiş olduğunu
+> Metinde geçen kişiler ve öğütler, Göktürk Devleti’nin yaşadıklarıyla anlam kazanır.
+? Bir öğrenci, aynı bayramı anlatan bir anı ile bir ansiklopedi maddesini okuyacak. İkisini karşılaştırırken en çok neye dikkat etmelidir?
+= Kişisel duyguların hangisinde yer aldığına | Metinlerin hangisinde fotoğraf bulunduğuna | Yazıların hangi harfle başlamış olduğuna | Sayfa kenarlarındaki boşluğun genişliğine
+> Anı özneldir, ansiklopedi maddesi ise nesnel bilgi verir. Fark, anlatımdaki duyguda görülür.
+F Âşık atışması okurken önce ayak olan uyağı belirlemek, şiiri anlamayı ve izlemeyi zorlaştırır.
+> Ayak, iki âşığın da uyduğu ortak uyaktır. Onu bilmek karşılıklı söyleyişi izlemeyi kolaylaştırır.
+# TDE2.4 @ Kültür Yolculuğu
+? Bir okur, çevrim içi müzede gördüğü yazıtın çevirisini iki ayrı sitede farklı buluyor. En doğru değerlendirme için ne yapmalıdır?
+= Uzmanların hazırladığı bir yayına bakmalı | Tasarımı daha güzel olan siteyi seçmeli | İki çeviriyi rastgele birleştirmeli | Daha kısa olan çeviriyi doğru saymalı
+> Çeviri uzmanlık ister. Kaynağı ve hazırlayanı belli bir yayın en güvenilir karşılaştırmayı sağlar.
+? Bir öğrenci, Türk dünyasından okuduğu masalın kendi köyünde anlatılana çok benzediğini fark ediyor. Bu gözlemden çıkarılacak en uygun değerlendirme hangisidir?
+= Ortak kültürün anlatılarda yaşadığı | Masallardan birinin yanlış yazıldığı | Masalların hepsinin aynı kişiye ait olduğu | İki yerin birbirine komşu olması gerektiği
+> Benzer anlatılar ortak kökeni ve kültürel etkileşimi düşündürür. Masalların belli bir yazarı yoktur.
+F Bir anıda anlatılanlar, yazarın kişisel bakışını yansıtmadığı için olduğu gibi kesin bilgi sayılır.
+> Anı yazarın belleğine ve bakışına dayanır. Kesin bilgi için başka kaynaklarla karşılaştırılır.
+# TDE4.3 @ Kültür Yolculuğu
+? “Sergide üç eser dikkatimi çekti ( ) taş yazıt, gümüş kemer ve el yazması.” cümlesinde ayraç içine hangi işaret gelmelidir?
+= İki nokta | Noktalı virgül | Üç nokta | Ünlem işareti
+> Kendisinden sonra örnek ya da liste verilecek sözün sonuna iki nokta konur.
+? Gezi yazısı yazan bir öğrencinin cümlelerinden hangisinde büyük harf yanlış kullanılmıştır?
+= Müzede eski bir Kilim gördük. | Sabah Kazakistan’a ulaştık. | Orada Kırgız yemekleri yedik. | Akşam Türkçe bir oyun izledik.
+> “Kilim” cins addır, cümle içinde küçük harfle yazılır. Ülke, millet ve dil adları büyük harfle başlar.
+T “8. yüzyılda dikilen yazıtlar bugün hâlâ ayakta.” cümlesinde “hâlâ” sözcüğünün düzeltme işaretiyle yazılması doğrudur.
+> “Hâlâ” şimdi bile demektir. “Hala” ise babanın kız kardeşidir.
+# TDE2.1 @ Yaşamın İzinde
+? Kişi sayısı çok olan bir romanı okuyan öğrenci, olayları karıştırıyor. En uygun yöntem hangisidir?
+= Kişilerin ilişkisini gösteren bir şema çizmek | Kişi adları geçince o bölümü atlamak | Romanı bırakıp yalnızca kapağını incelemek | Her bölümden yalnızca ilk cümleyi okumak
+> İlişki şeması, kimin kim olduğunu ve olaylardaki yerini hatırlatır.
+? Bir mülakatı okurken en çok hangi soru okura yol gösterir?
+= Konuşulan kişi hangi konuda görüş bildiriyor? | Mülakat kaç dakika sürmüş olabilir? | Soruların kaçı aynı harfle başlıyor? | Mülakatı yapan kişi o gün ne giymiş?
+> Mülakatın amacı, bir kişinin belli bir konudaki görüşlerini ve deneyimini öğrenmektir.
+T Biyografi okurken olayları bir zaman çizgisine yerleştirmek, kişinin hayatındaki değişimi görmeyi kolaylaştırır.
+> Zaman çizgisi, olayların sırasını ve aralarındaki ilişkiyi bir bakışta gösterir.
+# TDE2.4 @ Yaşamın İzinde
+? Okuduğun iki biyografi, aynı yazarın doğum yılını farklı veriyor. Doğru bilgiye ulaşmak için en uygun adım hangisidir?
+= Belge gösteren başka kaynaklara bakmak | Daha uzun olan biyografiye güvenmek | İki yılın tam ortasını doğru kabul etmek | İlk okunan biyografiyi doğru saymak
+> Biyografi belgeye dayanır. Uzunluk ya da okuma sırası, bilginin doğruluğunu göstermez.
+? Bir öğrenci, roman hakkında “Güzeldi, beğendim.” yazıyor. Değerlendirmesini güçlendirmek için ne eklemelidir?
+= Beğenisini metinden örneklerle açıklamalı | Romanın fiyatını ve ağırlığını belirtmeli | Aynı cümleyi birkaç kez yinelemeli | Kitabı okuyan kişilerin adlarını yazmalı
+> Değerlendirme gerekçe ister. Metinden örnek vermek görüşü inandırıcı yapar.
+F Bir roman kahramanının söylediği her söz, yazarın kendi görüşünü yansıtır.
+> Kahraman kurmaca bir kişidir. Yazar, kendisi gibi düşünmeyen kişiler de oluşturabilir.
+# TDE4.3 @ Yaşamın İzinde
+? Biyografi yazan bir öğrencinin cümlelerinden hangisinde yazım yanlışı vardır?
+= Yazar, ilk kitabını 20 inci yaşında yayımladı. | Yazar, 1954’te Ankara’ya taşındı. | Yazar, bu romanı üç yılda bitirdi. | Yazar, eserini kızına armağan etti.
+> Sıra sayısı rakamla yazılınca ek kesmeyle ayrılır ya da nokta konur: 20’nci, 20.
+? “Çocukken en çok hangi kitabı severdiniz ( )” diye başlayan mülakat sorusunun sonuna hangi işaret gelmelidir?
+= Soru işareti | Üç nokta | Noktalı virgül | İki nokta
+> “Hangi” sözcüğü cümleye soru anlamı katar. Soru cümlesinin sonuna soru işareti konur.
+F “Yazar, bu gün de çok okunuyor.” cümlesinde “bugün” sözcüğü doğru yazılmıştır.
+> İçinde bulunduğumuz zamanı anlatan “bugün” bitişik yazılır.
+# TDE2.1 @ Hayatın Aynası
+? Bir grup öğrenci tiyatro metnini rol paylaşarak sesli okuyor. Bu yöntem en çok neyi fark etmelerini kolaylaştırır?
+= Kişilerin duygu ve konuşma farklarını | Yazarın doğduğu yeri ve yılı | Metnin kaç sayfadan oluştuğunu | Oyunun ilk kez nerede basıldığını
+> Tiyatro, konuşmalar üzerine kurulur. Seslendirme, kişilerin tonunu ve duygusunu duyurur.
+? Küçürek hikâye okuyan bir öğrenci metni on saniyede bitirip “Hiçbir şey olmadı.” diyor. Ona verilecek en uygun öneri hangisidir?
+= Yeniden okuyup söylenmeyeni düşünmesi | Hikâyenin daha uzununu araması | Metindeki noktalama işaretlerini sayması | Yalnızca hikâyenin başlığını ezberlemesi
+> Küçürek hikâyede asıl olay çoğunlukla sezdirilir. Yavaş ve yinelenen okuma boşlukları doldurmayı sağlar.
+T Bir belgeseli izlemeden önce konuyla ilgili soru hazırlamak, izlerken önemli bilgileri seçmeye yardım eder.
+> Sorular dikkati yönlendirir ve not almayı kolaylaştırır.
+# TDE2.4 @ Hayatın Aynası
+? Bir öğrenci aynı oyunu önce metinden okuyor, sonra sahnede izliyor. İki deneyimi karşılaştırırken en uygun değerlendirme sorusu hangisidir?
+= Oyuncunun yorumu anlamı nasıl değiştirdi? | Salondaki koltukların rengi neydi? | Metin kaç gram kâğıda basılmıştı? | Oyunun bilet kuyruğu ne kadar uzundu?
+> Sahnede oyunculuk, ışık ve ses metne yeni bir yorum katar. Karşılaştırma bu katkıyı ortaya çıkarır.
+? Bir belgesel, tek bir uzmanın görüşüne dayanarak kesin bir sonuç veriyor. İzleyicinin en uygun değerlendirmesi hangisidir?
+= Başka uzman ve kaynaklara da bakılmalıdır. | Belgesel olduğu için kesinlikle doğrudur. | Tek kişi konuştuğu için kesinlikle yanlıştır. | Görüntüler güzelse sonuç da doğrudur.
+> Tek kaynak sonucu ne kesin doğru ne kesin yanlış yapar. Farklı kaynaklar güvenilirliği sınamayı sağlar.
+F Bir tiyatro oyununu değerlendirirken yalnızca konusuna bakmak yeterlidir; oyunculuk ve sahne düzeni önemsizdir.
+> Tiyatro sahne sanatıdır. Oyunculuk, dekor, ışık ve ses değerlendirmenin parçasıdır.
+# TDE4.3 @ Hayatın Aynası
+? Tiyatro metni yazan bir öğrenci, oyuncunun yapacağı hareketi göstermek istiyor. Hangi yazım uygundur?
+= AYŞE: (Pencereye koşar.) Geldiler! | AYŞE: Pencereye koşar geldiler! | AYŞE: “Pencereye koşar.” Geldiler! | AYŞE: Pencereye; koşar, Geldiler!
+> Tiyatro metinlerinde hareket ve durum açıklamaları ayraç içinde verilir.
+? Oyun afişi hazırlayan bir öğrencinin cümlelerinden hangisinde yazım yanlışı vardır?
+= Oyunumuza herkez davetlidir. | Oyunumuz cumartesi günü başlıyor. | Salonda yiyecek tüketilmez. | Biletler gişeden alınabilir.
+> Doğru yazım “herkes” biçimindedir.
+T “Perde açıldı, ışıklar söndü ve oyun başladı.” cümlesinde “ve” bağlacından önce virgül konmaması doğrudur.
+> “Ve” bağlacından önce de sonra da virgül kullanılmaz.

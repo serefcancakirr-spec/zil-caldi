@@ -3,10 +3,11 @@ import { onValue, ref } from 'firebase/database';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Ask, goHome, useBack } from './back.tsx';
 import { auth, db, signInTeacher } from './firebase.ts';
-import { LEVELS, levelFor, NO_TOPIC, OWN, showCode, targetOf, withFun, type Level, type Pool, type SeedQuestion } from './game-model.ts';
+import { FUN_POOL, LEVELS, levelFor, NO_TOPIC, OWN, showCode, targetOf, withFun, type Level, type Pool, type SeedQuestion } from './game-model.ts';
 import { numberText } from './game-data.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
+import { FunSetup, TeamPicks } from './fun-setup.tsx';
 import { ReportButton, ReportList } from './reports.tsx';
 import { ResultPaper } from './result-paper.tsx';
 import { SoloQr, JoinQr } from './qr.tsx';
@@ -128,8 +129,8 @@ function Desk({ uid }: { uid: string }) {
         uid={uid}
         view={view}
         game={game.current}
-        again={async (targets) => {
-          setPreset({ poolId: view.poolId, targets });
+        again={async (targets: string[] | null) => {
+          setPreset(targets && { poolId: view.poolId, targets });
           await game.current?.finish();
         }}
       />
@@ -152,8 +153,8 @@ function Desk({ uid }: { uid: string }) {
         setError('');
         try {
           const questions = fun ? withFun(lesson, await loadFun(), fun, readPlayed(FUN)) : lesson;
-          game.current = await HostGame.create(uid, poolId, { title: `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, teams, setView);
-          addPlayed(lesson.map((q) => q.prompt));
+          game.current = await HostGame.create(uid, poolId, { title: poolId === FUN_POOL ? 'Eğlence' : `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, teams, setView);
+          addPlayed(lesson.map((q) => q.prompt), poolId === FUN_POOL ? FUN : undefined);
           addPlayed(questions.filter((q) => q.fun).map((q) => q.prompt), FUN);
         } catch {
           setError('Oyun açılamadı. İnterneti kontrol edip yeniden dene.');
@@ -165,11 +166,16 @@ function Desk({ uid }: { uid: string }) {
 
 type Start = (poolId: string, pool: Pool, lesson: SeedQuestion[], seconds: number, fun: Level | null, teams: number) => Promise<void>;
 
+/** A whole game of fun questions belongs to no grade or subject. */
+const FUN_GAME: Pool = { grade: '', subject: '', themes: [], outcomes: {}, questions: [] };
+
 const isOwn = (target: string) => target.endsWith(`|${OWN}`);
 
 function Setup({ uid, owner, waiting, reported, reports, people, preset, error, start }: { uid: string; owner: boolean; waiting: number; reported: number; reports: () => void; people: () => void; preset: Preset | null; error: string; start: Start }) {
-  const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
-  const [poolId, setPoolId] = useState(preset?.poolId ?? '');
+  const [kind, setKind] = useState<'lesson' | 'fun'>(preset?.poolId === FUN_POOL ? 'fun' : 'lesson');
+  const lesson = preset?.poolId === FUN_POOL ? null : preset;
+  const [grade, setGrade] = useState(lesson?.poolId.split('-')[0] ?? '');
+  const [poolId, setPoolId] = useState(lesson?.poolId ?? '');
   const [pool, setPool] = useState<Pool | null>(null);
   const [chosen, setChosen] = useState<Set<string>>(new Set(preset?.targets.filter((t) => !isOwn(t))));
   const [source, setSource] = useState<Source>(() => (!preset?.targets.some(isOwn) ? 'ready' : preset.targets.every(isOwn) ? 'own' : 'mix'));
@@ -249,6 +255,8 @@ function Setup({ uid, owner, waiting, reported, reports, people, preset, error, 
         </section>
       )}
       <h1>Yeni oyun</h1>
+      <Picks label="Ne oynatacaksın?" values={['lesson', 'fun'] as const} value={kind} show={(k) => ({ lesson: 'Ders', fun: 'Eğlence' })[k]} choose={setKind} />
+      {kind === 'fun' ? <FunSetup error={error} start={(questions, seconds, teams) => start(FUN_POOL, FUN_GAME, questions, seconds, null, teams)} /> : (<>
       <Picks label="Sınıf" values={GRADES} value={grade} show={(g) => `${g}. sınıf`} choose={(g) => { setGrade(g); choosePool(''); }} />
       {grade && <Picks label="Ders" values={POOLS.filter((p) => p.grade === grade).map((p) => p.id)} value={poolId} show={(id) => POOLS.find((p) => p.id === id)!.subject} choose={choosePool} />}
       {failed && <p className="error">Sorular yüklenemedi. İnterneti kontrol edip dersi yeniden seç.</p>}
@@ -323,10 +331,7 @@ function Setup({ uid, owner, waiting, reported, reports, people, preset, error, 
         <>
           <Picks label="Soru sayısı" values={[5, 10, 15, 20]} value={count} show={String} choose={setCount} />
           <Picks label="Soru başına süre" values={[20, 30, 45, 60, 90]} value={seconds} show={(s) => `${s} sn`} choose={setSeconds} />
-          <section className="card team-setup">
-            <Picks label="Takım yarışı" values={[0, 2, 3, 4]} value={teams} show={(n) => (n ? `${n} takım` : 'Kapalı')} choose={setTeams} />
-            <p className="small">Uygulama katılanları takımlara eşit dağıtır. Takım puanı, üyelerin puan ortalamasıdır.</p>
-          </section>
+          <TeamPicks teams={teams} choose={setTeams} />
           <section className="card fun">
             <label className="check">
               <input type="checkbox" checked={fun} onChange={() => setFun(!fun)} />
@@ -352,6 +357,7 @@ function Setup({ uid, owner, waiting, reported, reports, people, preset, error, 
           </div>
         </>
       )}
+      </>)}
       <SoloQr />
       <button className="card to-page" onClick={people}>
         {owner ? 'Öğretmenler ve davet' : 'Öğretmen davet et'}
@@ -368,7 +374,7 @@ function Setup({ uid, owner, waiting, reported, reports, people, preset, error, 
   );
 }
 
-function Running({ uid, view, game, again }: { uid: string; view: HostView; game: HostGame; again: (targets: string[]) => Promise<void> }) {
+function Running({ uid, view, game, again }: { uid: string; view: HostView; game: HostGame; again: (targets: string[] | null) => Promise<void> }) {
   useAwake();
   const { state, code, names, answered, hard, targets, outcomes } = view;
   const [busy, setBusy] = useState(false);
@@ -391,6 +397,7 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
     }
   };
   const asked = game.question(state.index);
+  const funGame = view.poolId === FUN_POOL;
   const weak = targets.filter((t) => t.right / t.answered < 0.6);
 
   return (
@@ -453,6 +460,8 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
               ))}
             </section>
           )}
+          {funGame && <FunEnd view={view} uid={uid} game={game} again={again} />}
+          {!funGame && (<>
           <section className="block" data-testid="targets">
             <h2>{targets.some((t) => t.outcome) ? 'Öğrenme çıktılarına göre sınıf' : 'Konulara göre sınıf'}</h2>
             {targets.map((t) => (
@@ -488,6 +497,7 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
               Zorlanılanlardan yeni oyun hazırla
             </button>
           )}
+          </>)}
         </>
       )}
       {label && (
@@ -507,7 +517,7 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
           </div>
         </section>
       )}
-      {asking || state.phase === 'end' ? (
+      {funGame && state.phase === 'end' ? null : asking || state.phase === 'end' ? (
         <div className="card">
           {state.phase !== 'end' && <p>Oyun herkes için kapanır ve puanlar silinir.</p>}
           <div className="two">
@@ -527,6 +537,51 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
         </button>
       )}
     </main>
+  );
+}
+
+/** The end of a whole game of fun questions: no repeating, no paper. */
+function FunEnd({ uid, view, game, again }: { uid: string; view: HostView; game: HostGame; again: (targets: string[] | null) => Promise<void> }) {
+  const [busy, setBusy] = useState(false);
+  const go = (targets: string[] | null) => {
+    setBusy(true);
+    void again(targets).finally(() => setBusy(false));
+  };
+  const top = view.hard[0];
+  return (
+    <>
+      <section className="card block" data-testid="targets">
+        <h2>Konulara göre sınıf</h2>
+        {[...view.targets].reverse().map((t) => (
+          <div className="line" key={t.target}>
+            <strong>{t.theme}</strong>
+            <span>
+              {t.answered} cevaptan {t.right} doğru
+            </span>
+          </div>
+        ))}
+        {view.targets.length === 0 && <p>Bu oyunda cevap gelmedi.</p>}
+      </section>
+      {top && (
+        <section className="block">
+          <h2>Sınıfı en çok şaşırtan soru</h2>
+          <div className="card">
+            <p>{top.prompt}</p>
+            <p>
+              Doğrusu: <strong>{top.answer}</strong> · {top.answered} cevaptan {top.right} doğru
+            </p>
+            <ReportButton uid={uid} poolId={view.poolId} question={game.question(top.index)!} />
+          </div>
+        </section>
+      )}
+      <button className="btn huge" disabled={busy} onClick={() => go([])}>
+        Bir eğlence oyunu daha
+      </button>
+      <button className="btn light" disabled={busy} onClick={() => go(null)}>
+        Derse dön
+      </button>
+      <p className="small">İki düğme de bu oyunu kapatır, sonuçlar silinir.</p>
+    </>
   );
 }
 

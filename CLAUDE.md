@@ -19,6 +19,9 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- "Eğlence" games (31 Dec 2026; samples and 1A 2A approved): "Ne oynatacaksın?" Ders / Eğlence at the top of the setup (`src/fun-setup.tsx`). A whole game of fun questions: topics, level or
+  "Karışık" (easy to hard, `pickFun`), count, time, teams. Questions lose their `fun` mark, so they give points; `poolId` = `FUN_POOL` ('eglence'). At the end: topics, the most surprising
+  question, no PDF and no repeating (`FunEnd`); no practice links for students. Live games only. Breaks inside a lesson stay without points. Test: `fun`.
 - "Sonucu PDF yap" (31 Dec 2026; samples and 1A 2A approved): `src/result-paper.tsx`, on the teacher's end screen. An A4 sheet (`.paper`, print styles at the end of `style.css`) for the
   print page of the browser: totals, outcomes or topics (below 60% "Tekrar edilmeli"), the three most missed questions. Never nicknames or the ranking; nothing is stored. Test: `game`.
 - "Hata bildir" (31 Dec 2026; samples and 1A 2A approved): only teachers report, about ready and fun questions (not own ones), on the tablet after the answer and at the end of a game
@@ -110,6 +113,7 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 8 (30 Dec 2026, 10 samples approved): 215 own questions (`scripts/own/8-*.txt`, LGS style: a short situation, experiment or text), so Din, İnkılap and
   Fen have 30 per unit and Türkçe Paragraf 30 (the other Türkçe topics 20). 301 of the site's questions got balanced options (`scripts/option-fixes-8.json`; `model.test.ts`
   checks grades 8–11). The import also rewrites "İlk cümlede …" in explanations, because the options are mixed (`placeless`). Total 6,165 questions, own 3,938.
+- Edebiyat 9–11 (31 Dec 2026, 8 samples approved): 66 more own questions (12, 24, 30), so every outcome of a theme has at least 4 (`model.test.ts` checks it). Total 6,231, own 4,004.
 
 ## Fun questions between lesson questions (30 Dec 2026; plan 1A 2A 3A and 12 samples approved)
 - Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first

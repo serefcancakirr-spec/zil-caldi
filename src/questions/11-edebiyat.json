@@ -1214,6 +1214,366 @@
    ],
    "correct": 1,
    "explanation": "Az söz, büyük bir kaybı düşündürebilir. Küçürek hikâye boşlukları okura bırakır."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci, Karagöz metnini tek başına okurken yanlış anlamalara dayanan gülmeceyi kaçırıyor. Hangi yöntem ona en çok yardım eder?",
+   "options": [
+    "İki kişinin sözlerini farklı sesle okumak",
+    "Yalnızca Hacivat’ın sözlerini okumak",
+    "Metindeki bütün soruları atlamak",
+    "Metni sondan başlayarak okumak"
+   ],
+   "explanation": "Gülmece, Karagöz’ün Hacivat’ın sözünü başka anlamasından doğar. İki sesi ayırmak bu karşıtlığı duyurur."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.1",
+   "prompt": "Uzun bir dilekçeyi incelerken okurun önce bulması gereken bilgi hangisidir?",
+   "options": [
+    "Kimin, kimden, ne istediği",
+    "Dilekçenin kaç satır olduğu",
+    "Yazıda kaç virgül kullanıldığı",
+    "Kâğıdın hangi renkte olduğu"
+   ],
+   "explanation": "Dilekçe bir isteği yetkili kişiye bildirmek için yazılır. Bu üç bilgi metnin özünü verir."
+  },
+  {
+   "theme": "Bir Diyeceğim Var!",
+   "outcome": "TDE2.1",
+   "type": "tf",
+   "prompt": "Bir mektubu okurken yazan kişi ile alıcının yakınlığını bilmek, metindeki dilin nedenini anlamaya yardım eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Yakın kişilere içten, resmî makamlara kurallı bir dille yazılır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.1",
+   "prompt": "Orhun Abideleri’nden bir bölüm okuyacak öğrenci, metni daha iyi anlamak için önce neyi araştırmalıdır?",
+   "options": [
+    "Metnin yazıldığı dönemin olaylarını",
+    "Taşın bugün kaç kilogram geldiğini",
+    "Bölgeye giden otobüslerin saatlerini",
+    "Metnin kaç dile çevrilmiş olduğunu"
+   ],
+   "explanation": "Metinde geçen kişiler ve öğütler, Göktürk Devleti’nin yaşadıklarıyla anlam kazanır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.1",
+   "prompt": "Bir öğrenci, aynı bayramı anlatan bir anı ile bir ansiklopedi maddesini okuyacak. İkisini karşılaştırırken en çok neye dikkat etmelidir?",
+   "options": [
+    "Kişisel duyguların hangisinde yer aldığına",
+    "Metinlerin hangisinde fotoğraf bulunduğuna",
+    "Yazıların hangi harfle başlamış olduğuna",
+    "Sayfa kenarlarındaki boşluğun genişliğine"
+   ],
+   "explanation": "Anı özneldir, ansiklopedi maddesi ise nesnel bilgi verir. Fark, anlatımdaki duyguda görülür."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.1",
+   "type": "tf",
+   "prompt": "Âşık atışması okurken önce ayak olan uyağı belirlemek, şiiri anlamayı ve izlemeyi zorlaştırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Ayak, iki âşığın da uyduğu ortak uyaktır. Onu bilmek karşılıklı söyleyişi izlemeyi kolaylaştırır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.4",
+   "prompt": "Bir okur, çevrim içi müzede gördüğü yazıtın çevirisini iki ayrı sitede farklı buluyor. En doğru değerlendirme için ne yapmalıdır?",
+   "options": [
+    "Uzmanların hazırladığı bir yayına bakmalı",
+    "Tasarımı daha güzel olan siteyi seçmeli",
+    "İki çeviriyi rastgele birleştirmeli",
+    "Daha kısa olan çeviriyi doğru saymalı"
+   ],
+   "explanation": "Çeviri uzmanlık ister. Kaynağı ve hazırlayanı belli bir yayın en güvenilir karşılaştırmayı sağlar."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.4",
+   "prompt": "Bir öğrenci, Türk dünyasından okuduğu masalın kendi köyünde anlatılana çok benzediğini fark ediyor. Bu gözlemden çıkarılacak en uygun değerlendirme hangisidir?",
+   "options": [
+    "Ortak kültürün anlatılarda yaşadığı",
+    "Masallardan birinin yanlış yazıldığı",
+    "Masalların hepsinin aynı kişiye ait olduğu",
+    "İki yerin birbirine komşu olması gerektiği"
+   ],
+   "explanation": "Benzer anlatılar ortak kökeni ve kültürel etkileşimi düşündürür. Masalların belli bir yazarı yoktur."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE2.4",
+   "type": "tf",
+   "prompt": "Bir anıda anlatılanlar, yazarın kişisel bakışını yansıtmadığı için olduğu gibi kesin bilgi sayılır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Anı yazarın belleğine ve bakışına dayanır. Kesin bilgi için başka kaynaklarla karşılaştırılır."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE4.3",
+   "prompt": "“Sergide üç eser dikkatimi çekti ( ) taş yazıt, gümüş kemer ve el yazması.” cümlesinde ayraç içine hangi işaret gelmelidir?",
+   "options": [
+    "İki nokta",
+    "Noktalı virgül",
+    "Üç nokta",
+    "Ünlem işareti"
+   ],
+   "explanation": "Kendisinden sonra örnek ya da liste verilecek sözün sonuna iki nokta konur."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE4.3",
+   "prompt": "Gezi yazısı yazan bir öğrencinin cümlelerinden hangisinde büyük harf yanlış kullanılmıştır?",
+   "options": [
+    "Müzede eski bir Kilim gördük.",
+    "Sabah Kazakistan’a ulaştık.",
+    "Orada Kırgız yemekleri yedik.",
+    "Akşam Türkçe bir oyun izledik."
+   ],
+   "explanation": "“Kilim” cins addır, cümle içinde küçük harfle yazılır. Ülke, millet ve dil adları büyük harfle başlar."
+  },
+  {
+   "theme": "Kültür Yolculuğu",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“8. yüzyılda dikilen yazıtlar bugün hâlâ ayakta.” cümlesinde “hâlâ” sözcüğünün düzeltme işaretiyle yazılması doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Hâlâ” şimdi bile demektir. “Hala” ise babanın kız kardeşidir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.1",
+   "prompt": "Kişi sayısı çok olan bir romanı okuyan öğrenci, olayları karıştırıyor. En uygun yöntem hangisidir?",
+   "options": [
+    "Kişilerin ilişkisini gösteren bir şema çizmek",
+    "Kişi adları geçince o bölümü atlamak",
+    "Romanı bırakıp yalnızca kapağını incelemek",
+    "Her bölümden yalnızca ilk cümleyi okumak"
+   ],
+   "explanation": "İlişki şeması, kimin kim olduğunu ve olaylardaki yerini hatırlatır."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.1",
+   "prompt": "Bir mülakatı okurken en çok hangi soru okura yol gösterir?",
+   "options": [
+    "Konuşulan kişi hangi konuda görüş bildiriyor?",
+    "Mülakat kaç dakika sürmüş olabilir?",
+    "Soruların kaçı aynı harfle başlıyor?",
+    "Mülakatı yapan kişi o gün ne giymiş?"
+   ],
+   "explanation": "Mülakatın amacı, bir kişinin belli bir konudaki görüşlerini ve deneyimini öğrenmektir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.1",
+   "type": "tf",
+   "prompt": "Biyografi okurken olayları bir zaman çizgisine yerleştirmek, kişinin hayatındaki değişimi görmeyi kolaylaştırır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Zaman çizgisi, olayların sırasını ve aralarındaki ilişkiyi bir bakışta gösterir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.4",
+   "prompt": "Okuduğun iki biyografi, aynı yazarın doğum yılını farklı veriyor. Doğru bilgiye ulaşmak için en uygun adım hangisidir?",
+   "options": [
+    "Belge gösteren başka kaynaklara bakmak",
+    "Daha uzun olan biyografiye güvenmek",
+    "İki yılın tam ortasını doğru kabul etmek",
+    "İlk okunan biyografiyi doğru saymak"
+   ],
+   "explanation": "Biyografi belgeye dayanır. Uzunluk ya da okuma sırası, bilginin doğruluğunu göstermez."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.4",
+   "prompt": "Bir öğrenci, roman hakkında “Güzeldi, beğendim.” yazıyor. Değerlendirmesini güçlendirmek için ne eklemelidir?",
+   "options": [
+    "Beğenisini metinden örneklerle açıklamalı",
+    "Romanın fiyatını ve ağırlığını belirtmeli",
+    "Aynı cümleyi birkaç kez yinelemeli",
+    "Kitabı okuyan kişilerin adlarını yazmalı"
+   ],
+   "explanation": "Değerlendirme gerekçe ister. Metinden örnek vermek görüşü inandırıcı yapar."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE2.4",
+   "type": "tf",
+   "prompt": "Bir roman kahramanının söylediği her söz, yazarın kendi görüşünü yansıtır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Kahraman kurmaca bir kişidir. Yazar, kendisi gibi düşünmeyen kişiler de oluşturabilir."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE4.3",
+   "prompt": "Biyografi yazan bir öğrencinin cümlelerinden hangisinde yazım yanlışı vardır?",
+   "options": [
+    "Yazar, ilk kitabını 20 inci yaşında yayımladı.",
+    "Yazar, 1954’te Ankara’ya taşındı.",
+    "Yazar, bu romanı üç yılda bitirdi.",
+    "Yazar, eserini kızına armağan etti."
+   ],
+   "explanation": "Sıra sayısı rakamla yazılınca ek kesmeyle ayrılır ya da nokta konur: 20’nci, 20."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE4.3",
+   "prompt": "“Çocukken en çok hangi kitabı severdiniz ( )” diye başlayan mülakat sorusunun sonuna hangi işaret gelmelidir?",
+   "options": [
+    "Soru işareti",
+    "Üç nokta",
+    "Noktalı virgül",
+    "İki nokta"
+   ],
+   "explanation": "“Hangi” sözcüğü cümleye soru anlamı katar. Soru cümlesinin sonuna soru işareti konur."
+  },
+  {
+   "theme": "Yaşamın İzinde",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Yazar, bu gün de çok okunuyor.” cümlesinde “bugün” sözcüğü doğru yazılmıştır.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "İçinde bulunduğumuz zamanı anlatan “bugün” bitişik yazılır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.1",
+   "prompt": "Bir grup öğrenci tiyatro metnini rol paylaşarak sesli okuyor. Bu yöntem en çok neyi fark etmelerini kolaylaştırır?",
+   "options": [
+    "Kişilerin duygu ve konuşma farklarını",
+    "Yazarın doğduğu yeri ve yılı",
+    "Metnin kaç sayfadan oluştuğunu",
+    "Oyunun ilk kez nerede basıldığını"
+   ],
+   "explanation": "Tiyatro, konuşmalar üzerine kurulur. Seslendirme, kişilerin tonunu ve duygusunu duyurur."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.1",
+   "prompt": "Küçürek hikâye okuyan bir öğrenci metni on saniyede bitirip “Hiçbir şey olmadı.” diyor. Ona verilecek en uygun öneri hangisidir?",
+   "options": [
+    "Yeniden okuyup söylenmeyeni düşünmesi",
+    "Hikâyenin daha uzununu araması",
+    "Metindeki noktalama işaretlerini sayması",
+    "Yalnızca hikâyenin başlığını ezberlemesi"
+   ],
+   "explanation": "Küçürek hikâyede asıl olay çoğunlukla sezdirilir. Yavaş ve yinelenen okuma boşlukları doldurmayı sağlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.1",
+   "type": "tf",
+   "prompt": "Bir belgeseli izlemeden önce konuyla ilgili soru hazırlamak, izlerken önemli bilgileri seçmeye yardım eder.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "Sorular dikkati yönlendirir ve not almayı kolaylaştırır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.4",
+   "prompt": "Bir öğrenci aynı oyunu önce metinden okuyor, sonra sahnede izliyor. İki deneyimi karşılaştırırken en uygun değerlendirme sorusu hangisidir?",
+   "options": [
+    "Oyuncunun yorumu anlamı nasıl değiştirdi?",
+    "Salondaki koltukların rengi neydi?",
+    "Metin kaç gram kâğıda basılmıştı?",
+    "Oyunun bilet kuyruğu ne kadar uzundu?"
+   ],
+   "explanation": "Sahnede oyunculuk, ışık ve ses metne yeni bir yorum katar. Karşılaştırma bu katkıyı ortaya çıkarır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.4",
+   "prompt": "Bir belgesel, tek bir uzmanın görüşüne dayanarak kesin bir sonuç veriyor. İzleyicinin en uygun değerlendirmesi hangisidir?",
+   "options": [
+    "Başka uzman ve kaynaklara da bakılmalıdır.",
+    "Belgesel olduğu için kesinlikle doğrudur.",
+    "Tek kişi konuştuğu için kesinlikle yanlıştır.",
+    "Görüntüler güzelse sonuç da doğrudur."
+   ],
+   "explanation": "Tek kaynak sonucu ne kesin doğru ne kesin yanlış yapar. Farklı kaynaklar güvenilirliği sınamayı sağlar."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE2.4",
+   "type": "tf",
+   "prompt": "Bir tiyatro oyununu değerlendirirken yalnızca konusuna bakmak yeterlidir; oyunculuk ve sahne düzeni önemsizdir.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 1,
+   "explanation": "Tiyatro sahne sanatıdır. Oyunculuk, dekor, ışık ve ses değerlendirmenin parçasıdır."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE4.3",
+   "prompt": "Tiyatro metni yazan bir öğrenci, oyuncunun yapacağı hareketi göstermek istiyor. Hangi yazım uygundur?",
+   "options": [
+    "AYŞE: (Pencereye koşar.) Geldiler!",
+    "AYŞE: Pencereye koşar geldiler!",
+    "AYŞE: “Pencereye koşar.” Geldiler!",
+    "AYŞE: Pencereye; koşar, Geldiler!"
+   ],
+   "explanation": "Tiyatro metinlerinde hareket ve durum açıklamaları ayraç içinde verilir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE4.3",
+   "prompt": "Oyun afişi hazırlayan bir öğrencinin cümlelerinden hangisinde yazım yanlışı vardır?",
+   "options": [
+    "Oyunumuza herkez davetlidir.",
+    "Oyunumuz cumartesi günü başlıyor.",
+    "Salonda yiyecek tüketilmez.",
+    "Biletler gişeden alınabilir."
+   ],
+   "explanation": "Doğru yazım “herkes” biçimindedir."
+  },
+  {
+   "theme": "Hayatın Aynası",
+   "outcome": "TDE4.3",
+   "type": "tf",
+   "prompt": "“Perde açıldı, ışıklar söndü ve oyun başladı.” cümlesinde “ve” bağlacından önce virgül konmaması doğrudur.",
+   "options": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "correct": 0,
+   "explanation": "“Ve” bağlacından önce de sonra da virgül kullanılmaz."
   }
  ]
 }
