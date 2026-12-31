@@ -8,58 +8,75 @@
 ? Şirinlerin peşindeki büyücü kimdir?
 = Gargamel | Merlin | Cafer | Hokus
 > Gargamel’in kedisinin adı Azman’dır.
-? “Tom ve Jerry” çizgi filminde Jerry hangi hayvandır?
-= Fare | Kedi | Köpek | Ördek
-> Tom kedi, Jerry ise ondan hep kaçmayı başaran faredir.
 ? Sünger Bob’un evi neye benzer?
 = Ananas | Karpuz | Mantar | Yumurta
 > Komşusu Patrick ise bir taşın altında yaşar.
-? Temel Reis ne yiyince güçlenir?
-= Ispanak | Havuç | Pırasa | Elma
-> Bir konserve ıspanak yer ve pazıları şişer.
 ? Gölge oyununda Karagöz’ün arkadaşı kimdir?
 = Hacivat | Keloğlan | Kavuklu | Pişekâr
 > Kavuklu ile Pişekâr orta oyununun kişileridir.
-? Scooby-Doo hangi hayvandır?
-= Köpek | Kedi | Aslan | Tavşan
-> Arkadaşı Shaggy ile gizemleri çözer ve atıştırmalıklara bayılır.
 T “Buz Devri” filmlerinde palamudunun peşinden koşan hayvanın adı Scrat’tır.
 > Sid tembel hayvan, Manny mamut, Diego ise kılıç dişli kaplandır.
 F “Rafadan Tayfa” Japonya’da yapılmış bir çizgi dizidir.
 > “Rafadan Tayfa” bir Türk yapımıdır ve TRT Çocuk’ta yayımlanır.
+? “Rafadan Tayfa”nın beşinci sinema filminde ekip, peribacalarıyla ünlü hangi yere gider?
+= Kapadokya | Göbeklitepe | Truva | Efes
+> Kapadokya’nın peribacaları Nevşehir çevresindedir.
+? 2025’te “Dünyalar Karıştı” filmiyle sinemaya gelen Kral Şakir hangi hayvandır?
+= Aslan | Kaplan | Ayı | Kurt
+> Şakir’in babası Remzi de aslandır, annesi Kadriye ise kedidir.
+? 2026’da sinemaya gelen “Kehribar ile Boncuk: Kayıp Robot”un kahramanları hangi hayvandır?
+= Keçi | Kedi | Tavşan | Ördek
+> İki sevimli keçi, tanıtım günü kaybolan Robot Ruzi’yi arar.
+? “Aslan Hürkuş” çizgi filmlerindeki Hürjet nedir?
+= Uçak | Tren | Gemi | Otomobil
+> Hürjet, Türkiye’de geliştirilen gerçek bir jet eğitim uçağının da adıdır.
+? Sinema filmleri de çekilen Kaptan Pengu hangi hayvandır?
+= Penguen | Papağan | Fok | Martı
+> Kaptan Pengu’ya maceralarında arkadaşları eşlik eder.
+T “Kral Şakir” çizgi dizisindeki Necati bir fildir.
+> Necati, Şakir’in mor renkli fil dostudur.
 # @ Orta
-? “Hababam Sınıfı” filmlerinde Mahmut Hoca’yı kim oynamıştır?
-= Münir Özkul | Kemal Sunal | Tarık Akan | Şener Şen
-> Kemal Sunal, İnek Şaban’ı oynamıştır.
 ? “Hababam Sınıfı”nda okulun sevilen görevlisi Hafize Ana’yı kim oynamıştır?
 = Adile Naşit | Ayşen Gruda | Türkan Şoray | Fatma Girik
 > Hafize Ana elindeki zili çalarak da hatırlanır.
 ? “Hababam Sınıfı” romanının yazarı kimdir?
 = Rıfat Ilgaz | Aziz Nesin | Kemal Tahir | Orhan Kemal
 > Rıfat Ilgaz aynı zamanda öğretmenlik yapmıştır.
-? Kovboy Red Kit’in atının adı nedir?
-= Düldül | Karabaş | Bozkurt | Yıldırım
-> Red Kit, “gölgesinden hızlı silah çeken kovboy” diye tanıtılır.
-? “Neşeli Günler” filminde aile hangi yiyeceğin yapılışı yüzünden tartışır?
-= Turşu | Reçel | Baklava | Dondurma
-> Soru şudur: Turşu limonla mı, sirkeyle mi yapılır?
 ? Asteriks’in köyüne olağanüstü güç veren şey nedir?
 = Büyülü iksir | Altın kılıç | Demir kalkan | Uçan halı
 > İksiri köyün bilgesi Büyüfiks hazırlar.
 ? Pokémon dünyasında Pikachu hangi türdendir?
 = Elektrik | Su | Ateş | Buz
 > Pikachu yanaklarında elektrik biriktirir.
-? Bugs Bunny en çok hangi yiyecekle görülür?
-= Havuç | Peynir | Muz | Balık
-> Havucunu kemirirken konuşmasıyla ünlü bir tavşandır.
 T Karagöz bir gölge oyunudur.
 > Deriden yapılmış figürler, ışıklı bir perdenin arkasında oynatılır.
-F “Selvi Boylum Al Yazmalım” bir çizgi filmdir.
-> Türkan Şoray ve Kadir İnanır’ın oynadığı bir Türk filmidir.
+? 2025’te yayına giren “Gupi” çizgi dizisini yazan ve Gupi’yi seslendiren kimdir?
+= Gupse Özay | Demet Evgar | Hazal Kaya | Ezgi Mola
+> Gupi, ailesiyle yeni bir apartmana taşınan meraklı bir kızdır.
+? “Gupi ve Gülmeyen Kral” (2026) filminde çocuklar başka bir dünyaya nereden geçer?
+= Bir gardıroptan | Bir kuyudan | Bir aynadan | Bir mağaradan
+> Çocuklar o dünyada hiç gülmeyen kralı güldürmeye çalışır.
+? 2026’da vizyona giren “Rafadan Tayfa: Gordion” hangi kralın efsanesinden yararlanır?
+= Midas | Arthur | Süleyman | Priamos
+> Efsaneye göre Kral Midas’ın dokunduğu her şey altına dönüşürdü.
+? “Rafadan Tayfa: Gordion” (2026) filmine adını veren antik kent hangi ilimizdedir?
+= Ankara | Çanakkale | Şanlıurfa | Muğla
+> Friglerin başkenti Gordion, Ankara’nın Polatlı ilçesindedir.
+F “Rafadan Tayfa” çizgi dizisi günümüzün Ankara’sında geçer.
+> Dizi, 1980’li yılların bir İstanbul mahallesinde geçer.
+? 2025 yapımı “Yan Yana” filminde Haluk Bilginer’le birlikte başrolü kim paylaşır?
+= Feyyaz Yiğit | Cem Yılmaz | Kıvanç Tatlıtuğ | Şahan Gökbakar
+> Film, birbirinden çok farklı iki insanın dostluğunu anlatır.
+? “Kral Şakir” çizgi dizisindeki Necati en çok neye düşkündür?
+= Yemeğe | Uykuya | Temizliğe | Kitaplara
+> Necati’nin iştahı, dizideki şakaların önemli bir parçasıdır.
+? 2026 yapımı “2 Aile Arasında” filminin senaryosunu kim yazmıştır?
+= Gülse Birsel | Gupse Özay | Yılmaz Erdoğan | Ata Demirer
+> Birsel, filmde Mihriban rolünü de oynar.
+? “Rafadan Tayfa”daki Hale kimin kardeşidir?
+= Hayri’nin | Akın’ın | Kamil’in | Mert’in
+> Hale, Hayri’nin küçük kız kardeşidir.
 # @ Zor
-? “Selvi Boylum Al Yazmalım” filmi hangi yazarın eserinden uyarlanmıştır?
-= Cengiz Aytmatov | Yaşar Kemal | Sait Faik | Reşat Nuri
-> Kırgız yazar Cengiz Aytmatov’un aynı adlı eserinden uyarlanmıştır.
 ? 2014’te Cannes’da Altın Palmiye kazanan “Kış Uykusu”nun yönetmeni kimdir?
 = Nuri Bilge Ceylan | Zeki Demirkubuz | Semih Kaplanoğlu | Ferzan Özpetek
 > Yönetmen, “Bir Zamanlar Anadolu’da” filmiyle de tanınır.
@@ -69,9 +86,6 @@ F “Selvi Boylum Al Yazmalım” bir çizgi filmdir.
 ? Altın Portakal Film Festivali hangi ilde yapılır?
 = Antalya | Mersin | Bursa | İzmir
 > Adana’da ise Altın Koza Film Festivali düzenlenir.
-? “Vizontele” filminde kasabaya ilk kez ne gelir?
-= Televizyon | Uçak | Bisiklet | Tren
-> Film, 1970’li yıllarda bir kasabaya televizyonun gelişini anlatır.
 ? Türk sinemasında “Sultan” lakabıyla anılan oyuncu kimdir?
 = Türkan Şoray | Filiz Akın | Hülya Koçyiğit | Belgin Doruk
 > Dört Yapraklı Yonca diye anılan dört ünlü oyuncudan biridir.
@@ -85,3 +99,18 @@ T Karagöz, UNESCO’nun somut olmayan kültürel miras listesindedir.
 > Karagöz 2009’da listeye alınmıştır.
 F “Şirinler”i Japon bir çizer yaratmıştır.
 > Şirinler’i Belçikalı çizer Peyo yaratmıştır.
+? Türkiye’de 2026’nın gişe rekortmeni hangi filmdir?
+= 2 Aile Arasında | Gupi ve Gülmeyen Kral | Örümcek-Adam: Yepyeni Bir Gün | Oyuncak Hikâyesi 5
+> Film, üç milyon izleyiciye ulaştı.
+? 2025 yapımı “Yan Yana” hangi ülkenin filminden uyarlanmıştır?
+= Fransa | İtalya | Güney Kore | Meksika
+> Uyarlandığı film, 2011 yapımı “Can Dostum”dur.
+? Yönetmen İlker Çatak, 2026’da Altın Ayı ödülünü hangi şehrin film festivalinde kazandı?
+= Berlin | Venedik | Cannes | Locarno
+> Ayı, Berlin şehrinin simgesidir. Ödülün adı da buradan gelir.
+? 2026 Altın Portakal Film Festivali’nde “En İyi Film” seçilen hangisidir?
+= Taş ve Tüy | Yan Yana | Kış Uykusu | 2 Aile Arasında
+> “Taş ve Tüy” festivalden altı ödülle döndü.
+? 2025’te yeni filmi vizyona giren “Kral Şakir”in yaratıcısı kimdir?
+= Varol Yaşaroğlu | Selçuk Erdem | Yiğit Özgür | Hasan Kaçan
+> Yaşaroğlu, çizgi film yapımcısı ve karikatüristtir.

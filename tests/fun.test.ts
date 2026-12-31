@@ -15,14 +15,14 @@ test('a fun game', { timeout: 90000 }, async () => {
   await button('Google ile gir').click();
   await button('Eğlence').click();
   assert.equal(await button('9. sınıf').count(), 0);
-  await t.getByText('Seçtiğin yerde 180 soru var.').waitFor();
+  await t.getByText('Seçtiğin yerde 240 soru var.').waitFor();
   for (const topic of ['Film ve Dizi', 'Türk Sineması ve Çizgi Film', 'Müzik', 'Spor', 'Oyunlar', 'İlginç Bilgiler']) await button(topic).click();
   await t.getByText('Önce en az bir konu seç.').waitFor();
   assert.ok(await button('Oyunu aç').isDisabled());
   await button('Müzik').click();
   await button('Spor').click();
   await button('5').click();
-  await t.getByText('Seçtiğin yerde 60 soru var.').waitFor();
+  await t.getByText('Seçtiğin yerde 80 soru var.').waitFor();
   await shot(t, 'e1-eglence-kur');
   await button('Oyunu aç').click();
   const code = (await t.locator('.code-big').innerText()).replace(/\D/g, '');
@@ -50,7 +50,7 @@ test('a fun game', { timeout: 90000 }, async () => {
   assert.equal(await t.getByText(/PDF|Zorlanılan|kapat ve sil/).count(), 0);
   await shot(t, 'e4-eglence-bitti');
   await button('Bir eğlence oyunu daha').click();
-  await t.getByText('Seçtiğin yerde 60 soru var.').waitFor(); // the same choices
+  await t.getByText('Seçtiğin yerde 80 soru var.').waitFor(); // the same choices
   assert.equal(await peek(`games/${code}`), null);
   await button('Oyunu aç').click();
   await t.locator('.code-big').waitFor();

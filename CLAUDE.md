@@ -119,8 +119,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first
   (`zil-caldi:fun:v1` on the teacher's tablet). Level by grade (5–6 Kolay, 7–8 Orta, 9–11 Zor, `levelFor`), can be changed.
 - No points, no ranking screen after it, not counted in "Soru n / N", not in the class results. Live games only, not in `#/calis`.
-- 180 questions (6 topics × 3 levels × 10; 8 multiple choice + 2 Doğru/Yanlış): `scripts/fun/*.txt` → `node scripts/make-fun.ts` → `src/fun.json`.
-  Suitable for students, no pictures or recordings (copyright), no facts that change every year.
+- 240 questions (6 topics × 40: Kolay 13, Orta 14, Zor 13; each with both Doğru and Yanlış sentences): `scripts/fun/*.txt` → `node scripts/make-fun.ts` → `src/fun.json`.
+  Suitable for students, no pictures or recordings (copyright), no violent series, politics or private lives of celebrities.
+- 31 Dec 2026 (teacher: "Sorular güncel olsun", 12 samples approved): 60 dated questions removed, 120 about 2025–2026 added (the last ones of each level),
+  every fact checked in the news. A fact that can change carries its year in the question, so it stays true. Renew the current half at the start of a term.
 
 ## Where we are
 - 1 sample screens: approved. 2A live game with 30 virtual students in the emulators: built and tested.

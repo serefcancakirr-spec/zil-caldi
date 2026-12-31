@@ -5,12 +5,6 @@
 ? Satranç tahtasında kaç kare vardır?
 = 64 | 36 | 49 | 100
 > 8 sıra ve 8 sütun vardır: 8 · 8 = 64.
-? Tavlada kaç zar atılır?
-= 2 | 1 | 3 | 4
-> İki zar aynı gelirse oyuncu dört hamle oynar.
-? Tetris’te ne yapılır?
-= Düşen bloklar dizilir. | Balık tutulur. | Araba yarıştırılır. | Yemek pişirilir.
-> Boşluksuz dolan satır silinir ve puan kazandırır.
 ? Nintendo oyunlarının kahramanı Süper Mario’nun mesleği nedir?
 = Tesisatçı | Doktor | Pilot | Postacı
 > Kardeşinin adı Luigi’dir.
@@ -20,13 +14,27 @@
 ? Mangala kaç kişiyle oynanır?
 = 2 | 3 | 4 | 5
 > Mangala, taşların kuyulara dağıtıldığı geleneksel bir oyundur.
-? Seksek oyununda çizgilerin üzerinden nasıl geçilir?
-= Tek ayakla sekerek | Yerde yuvarlanarak | Gözler kapalı koşarak | Eller üzerinde yürüyerek
-> Çizgiye basan oyuncu sırasını kaybeder.
 T Taş-kâğıt-makas oyununda kâğıt, taşı yener.
 > Kâğıt taşı sarar, makas kâğıdı keser, taş da makası kırar.
 F Satrançta oyuna siyah taşlar başlar.
 > İlk hamleyi her zaman beyaz yapar.
+? 2025’te Roblox’ta rekor kıran “Grow a Garden” oyununda ne yapılır?
+= Bitki yetiştirilir | Araba yarıştırılır | Uçak kullanılır | Yemek pişirilir
+> Oyunun adı “Bir bahçe yetiştir” demektir.
+? 2025’te çıkan “Mario Kart World”de ilk kez yarışçı olarak seçilebilen hayvan hangisidir?
+= İnek | Koyun | Eşek | Ördek
+> İnek, eski oyunlarda yalnızca pistteki bir engeldi.
+? 2025’te satışa çıkan “Switch 2” oyun konsolunu hangi şirket üretir?
+= Nintendo | Sony | Microsoft | Samsung
+> Nintendo, Mario oyunlarının da sahibidir.
+? 2026’da 30. yaşını kutlayan Pokémon’un ünlü kahramanı Pikachu ne renktir?
+= Sarı | Mavi | Yeşil | Mor
+> Pikachu’nun yanakları kırmızı, kulak uçları siyahtır.
+? 2026’da dünya sıralamasında ilk 20’ye giren Yağız Kaan Erdoğmuş hangi oyunu oynar?
+= Satranç | Tavla | Dama | Go
+> Yağız Kaan bu başarıya 14 yaşında ulaştı.
+T Minecraft oyununun, 2025’te sinemaya gelen bir filmi vardır.
+> Filmde kahramanlar, küplerden oluşan bir dünyaya geçer.
 # @ Orta
 ? Satrançta yalnız çapraz giden taş hangisidir?
 = Fil | At | Kale | Şah
@@ -34,32 +42,41 @@ F Satrançta oyuna siyah taşlar başlar.
 ? Satrançta en güçlü taş hangisidir?
 = Vezir | Kale | At | Piyon
 > Vezir hem düz hem çapraz istediği kadar gidebilir.
-? Pac-Man labirentte kimlerden kaçar?
-= Hayaletlerden | Yılanlardan | Robotlardan | Köpeklerden
-> Büyük noktayı yiyince kısa süre hayaletleri kovalayabilir.
 ? Sudoku’da bir rakam aynı satırda en çok kaç kez bulunur?
 = 1 | 2 | 3 | 9
 > Rakamlar satırda, sütunda ve küçük karede tekrar edemez.
 ? Türk mangalasında toplam kaç taş kullanılır?
 = 48 | 24 | 36 | 60
 > 12 küçük kuyunun her birine 4 taş konur: 12 · 4 = 48.
-? Jenga oyununda ne yapılır?
-= Kuleden blok çekilir. | Karttan hikâye anlatılır. | Zarla piyon ilerletilir. | Resimden kelime bulunur.
-> Kuleyi yıkan oyuncu kaybeder.
-? Monopoly oyununda en çok ne alınıp satılır?
-= Arsa | Kitap | Hayvan | Yemek
-> Arsasına gelinen oyuncu kira alır.
 ? Klasik Rubik küpünün yüzlerinde toplam kaç renk vardır?
 = 6 | 4 | 8 | 9
 > Küpün 6 yüzü vardır ve her yüzün rengi farklıdır.
 T Satrançta şah mat olunca oyun biter.
 > Şah tehdit altındadır ve kurtulacak hamlesi yoktur.
-F Oyun kahramanı Sonic bir tilkidir.
-> Sonic mavi bir kirpidir. Tilki olan, arkadaşı Tails’tir.
+? 2025 yapımı Minecraft filminde Steve’i hangi oyuncu canlandırdı?
+= Jack Black | Jason Momoa | Tom Holland | Jim Carrey
+> Jason Momoa da filmdedir ama başka bir karakteri oynar.
+? 2025’te Minecraft’a eklenen “Happy Ghast” ne işe yarar?
+= Üstüne binip uçulur | Maden kazar | Balık tutar | Ekin toplar
+> “Happy”, mutlu demektir. Kuru bir ghast büyütülerek elde edilir.
+? 2025’te Minecraft’a eklenen bakır golem ne yapar?
+= Eşyaları sandıklara dizer | Ev inşa eder | Yağmur yağdırır | Ağaç keser
+> Golem, bakır sandıktaki eşyaları alıp öteki sandıklara yerleştirir.
+F 2026’da çıkan “Pokémon Pokopia” oyununda Pikachu olarak oynanır.
+> Bu oyunda oyuncu, başka biçimlere girebilen Ditto olur.
+? 2025’te çıkan “Donkey Kong Bananza”nın kahramanı Donkey Kong hangi hayvandır?
+= Goril | Ayı | Timsah | Gergedan
+> Donkey Kong en çok muz sever.
+? 2026 Satranç Olimpiyatı’na ev sahipliği yapan ve açık kategoride şampiyon olan ülke hangisidir?
+= Özbekistan | Hindistan | Norveç | Çin
+> Yarışlar Semerkant’ta yapıldı.
+? 2026’da Rubik küpü bir yarışmada ilk kez hangi sürenin altında çözüldü?
+= 3 saniye | 15 saniye | 30 saniye | 1 dakika
+> Polonyalı Teodor Zajder küpü 2,76 saniyede çözdü.
+? Pokémon, 2026’da kaçıncı yılını kutladı?
+= 30 | 10 | 20 | 50
+> İlk Pokémon oyunları 1996’da Japonya’da çıktı.
 # @ Zor
-? Tetris 1984’te hangi ülkede geliştirilmiştir?
-= Sovyetler Birliği | Amerika Birleşik Devletleri | Güney Kore | Japonya
-> Oyunu Moskova’da yazılımcı Aleksey Pajitnov geliştirmiştir.
 ? “Pokémon” sözcüğü hangi iki sözcüğün kısaltmasıdır?
 = Cep canavarı | Güçlü canavar | Küçük dost | Sarı fare
 > İngilizcesi “pocket monster”dır.
@@ -75,13 +92,25 @@ F Oyun kahramanı Sonic bir tilkidir.
 ? Rubik küpünün mucidi Ernő Rubik hangi ülkedendir?
 = Macaristan | İtalya | Rusya | İsveç
 > Küpü 1974’te öğrencilerine üç boyutu anlatmak için tasarlamıştır.
-? Mario ilk kez hangi oyunda görünmüştür?
-= Donkey Kong | Pac-Man | Tetris | Space Invaders
-> 1981’de çıkan bu oyunda adı henüz “Jumpman” idi.
-? 1997’de dünya satranç şampiyonu Kasparov’u yenen bilgisayar hangisidir?
-= Deep Blue | AlphaGo | Watson | Stockfish
-> Deep Blue’yu IBM geliştirmiştir.
 T Satrançta karşı kenara ulaşan piyon, başka bir taşa dönüşür.
 > Oyuncular çoğunlukla veziri seçer.
 F Minecraft’ta elmas, taş kazmayla çıkarılabilir.
 > En az demir kazma gerekir. Taş kazmayla kırılırsa elmas düşmez.
+? Aralık 2026’da dünya satranç şampiyonu olan kimdir?
+= Cavohir Sindarov | Magnus Carlsen | Fabiano Caruana | Hikaru Nakamura
+> Özbek satranççı, Hint şampiyon Gukeş’i yendi.
+? “Pokémon Pokopia”da (2026) yönetilen Ditto’nun en bilinen özelliği nedir?
+= Başka varlıklara dönüşmek | Ateş püskürtmek | Zamanı durdurmak | Görünmez olmak
+> Ditto, pembe ve jöle gibi bir Pokémon’dur.
+? Yağız Kaan Erdoğmuş, 2026’da satrançta hangi puanı geçen en genç oyuncu oldu?
+= 2700 | 1500 | 2000 | 3000
+> Satrançta güç, Elo puanıyla ölçülür. 2700’ü dünyada çok az oyuncu geçebilir.
+? Rubik küpünü Ekim 2026’da 2,51 saniyede çözerek rekor kıran Xuanyi Geng hangi ülkedendir?
+= Çin | Japonya | Güney Kore | Polonya
+> Rubik küpünü hızlı çözme yarışlarına “speedcubing” denir.
+? 2026 Dünya Hızlı Satranç Şampiyonası hangi şehirde yapıldı?
+= İstanbul | Moskova | Londra | Pekin
+> Hızlı satrançta her oyuncunun düşünme süresi kısadır.
+? Magnus Carlsen’in 2026’da şampiyon olduğu “Freestyle” satrancın farkı nedir?
+= Arka sıradaki taşların yeri değişir | Tahta altı köşelidir | Piyon kullanılmaz | Üç kişiyle oynanır
+> Taşların dizilişi kurayla belirlenir. Böylece ezberlenmiş açılışlar işe yaramaz.

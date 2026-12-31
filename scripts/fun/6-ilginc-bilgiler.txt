@@ -2,44 +2,46 @@
 ? Karada en hızlı koşan hayvan hangisidir?
 = Çita | Aslan | At | Tavşan
 > Çita kısa mesafede saatte 100 kilometreye yaklaşabilir.
-? Dünyanın en büyük hayvanı hangisidir?
-= Mavi balina | Afrika fili | Zürafa | Su aygırı
-> Mavi balina 30 metreye kadar uzayabilir.
 ? Örümceğin kaç bacağı vardır?
 = 8 | 6 | 10 | 4
 > Böceklerin 6 bacağı vardır. Bu yüzden örümcek böcek sayılmaz.
-? Hangi kuş uçamaz?
-= Penguen | Serçe | Martı | Leylek
-> Penguenler kanatlarını yüzmek için kullanır.
 ? Deve hörgücünde ne depolar?
 = Yağ | Su | Süt | Hava
 > Depoladığı yağı besin bulamadığında enerji için kullanır.
-? Gökkuşağında geleneksel olarak kaç renk sayılır?
-= 7 | 5 | 6 | 10
-> Kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mor.
 ? Vücudumuzun en büyük organı hangisidir?
 = Deri | Kalp | Mide | Beyin
 > Deri bütün vücudumuzu kaplar ve korur.
-? Güneş sistemindeki en büyük gezegen hangisidir?
-= Jüpiter | Dünya | Mars | Venüs
-> Jüpiter’in içine binden fazla Dünya sığar.
 T Yarasalar kuş değil, memeli hayvandır.
 > Yavrularını sütle beslerler. Uçabilen tek memelilerdir.
 F Penguenler Kuzey Kutbu’nda kutup ayılarıyla birlikte yaşar.
 > Penguenler güney yarım kürede, kutup ayıları ise kuzeyde yaşar.
+? Artemis II görevi, 2026’da dört astronotu nereye götürdü?
+= Ay’ın çevresine | Mars’ın yüzeyine | Venüs’ün yörüngesine | Güneş’in yakınına
+> Astronotlar Ay’ın arkasından dolaştı ve Dünya’dan en uzağa giden insanlar oldu.
+? Kasım 2025’te açılan Büyük Mısır Müzesi hangi ünlü yapıların yanındadır?
+= Piramitlerin | Eyfel Kulesi’nin | Çin Seddi’nin | Kolezyum’un
+> Müze, Gize piramitlerinin hemen yakınındadır.
+? Aralık 2026’da UNESCO’nun kültürel miras listesine giren tatlımız hangisidir?
+= Baklava | Lokum | Sütlaç | Aşure
+> Aynı yıl yoğurt da listeye eklendi.
+? Bulgaristan, 1 Ocak 2026’da hangi para birimini kullanmaya başladı?
+= Euro | Dolar | Sterlin | Lira
+> Bulgaristan’ın eski para birimi “leva” idi.
+? 2026’da dünyanın en kalabalık ülkesi hangisidir?
+= Hindistan | Çin | Endonezya | Rusya
+> Hindistan’ın nüfusu 1,4 milyarı geçer. Çin ikinci sıradadır.
+? 2025’te keşfedilen ve Güneş sistemi dışından gelen “3I/ATLAS” nedir?
+= Bir kuyruklu yıldız | Bir gezegen | Bir uydu | Bir kara delik
+> Cismi, Şili’deki bir teleskop fark etti.
+T 12 Ağustos 2026’daki Güneş tutulmasında Ay, Güneş ile Dünya’nın arasına girmiştir.
+> Güneş tutulmasında Ay, Güneş’in ışığını keser ve gölgesi Dünya’ya düşer.
 # @ Orta
 ? En büyük yumurtayı hangi kuş yapar?
 = Deve kuşu | Kartal | Kuğu | Hindi
 > Bir deve kuşu yumurtası yaklaşık 1,5 kilogram gelir.
-? Yüz ölçümü en küçük kıta hangisidir?
-= Avustralya | Avrupa | Antarktika | Afrika
-> En büyük kıta ise Asya’dır.
 ? Yetişkin bir insanda yaklaşık kaç kemik vardır?
 = 206 | 106 | 306 | 406
 > Bebeklerde daha çok kemik vardır, büyürken bazıları kaynaşır.
-? Deniz seviyesine göre dünyanın en yüksek dağı hangisidir?
-= Everest | Ağrı | Kilimanjaro | Erciyes
-> Everest yaklaşık 8.849 metredir.
 ? Zürafanın boynunda kaç omur vardır?
 = 7 | 14 | 21 | 30
 > İnsanın boynunda da 7 omur vardır, zürafanınkiler yalnız çok daha uzundur.
@@ -49,13 +51,31 @@ F Penguenler Kuzey Kutbu’nda kutup ayılarıyla birlikte yaşar.
 ? Flamingoların pembe rengi nereden gelir?
 = Yedikleri besinlerden | İçtikleri tuzlu sudan | Güneşin yakmasından | Yumurtanın renginden
 > Yedikleri karides ve yosunlardaki boya maddesi tüylerine geçer.
-? Geniş ve parlak halkalarıyla tanınan gezegen hangisidir?
-= Satürn | Mars | Venüs | Merkür
-> Halkalar buz ve kaya parçalarından oluşur.
 T Bal, uygun koşullarda çok uzun yıllar bozulmadan kalabilir.
 > Balda su az, şeker çoktur. Mikroplar bu ortamda çoğalamaz.
 F Bitki bilimine göre domates bir meyve değildir.
 > Domates çiçekten oluşur ve tohum taşır. Bu yüzden bilimsel olarak meyvedir.
+? 2026’da Birleşmiş Milletler iklim zirvesi COP31 hangi ilimizde yapıldı?
+= Antalya | İzmir | Ankara | Trabzon
+> Ülkeler bu zirvede iklim değişikliğine karşı atılacak adımları konuşur.
+? 2025’te doğal ortamında ilk kez canlı olarak filme alınan deniz hayvanı hangisidir?
+= Kolosal kalamar | Kambur balina | Deniz atı | Çekiç başlı köpek balığı
+> Görüntülenen yavru yaklaşık 30 santimetreydi. Yetişkinleri metrelerce olur.
+? 2026’da dünyanın en yüksek kilisesi olan Sagrada Família hangi şehirdedir?
+= Barselona | Roma | Paris | Lizbon
+> Yapımına 1882’de başlanan kilise 172,5 metreye ulaştı.
+? 2026’da uzaya fırlatılan “Roman” nedir?
+= Bir uzay teleskobu | Bir Ay aracı | Bir uzay istasyonu | Bir hava durumu uydusu
+> Teleskop, adını NASA’nın ilk baş astronomu Nancy Grace Roman’dan alır.
+? 2025’te açılan, dünyanın en yüksek köprüsü hangi ülkededir?
+= Çin | Japonya | ABD | Fransa
+> Huajiang Köprüsü, nehrin 625 metre üzerinden geçer.
+? 12 Ağustos 2026’daki tam Güneş tutulması hangi ülkeden izlenebildi?
+= İspanya | Hindistan | Avustralya | Brezilya
+> Tam tutulma Grönland ve İzlanda’dan da görüldü.
+? 2025’te açılan Büyük Mısır Müzesi’nde mezar hazinesinin tamamı ilk kez bir arada sergilenen firavun kimdir?
+= Tutankamon | II. Ramses | Keops | Kleopatra
+> Tutankamon’un mezarı 1922’de bulunmuştu.
 # @ Zor
 ? Ahtapotun kaç kalbi vardır?
 = 3 | 1 | 2 | 8
@@ -66,15 +86,6 @@ F Bitki bilimine göre domates bir meyve değildir.
 ? Hangi gezegenin kendi çevresinde dönmesi, Güneş’i dolanmasından uzun sürer?
 = Venüs | Mars | Jüpiter | Neptün
 > Venüs yaklaşık 243 günde döner, 225 günde Güneş’i dolanır.
-? Yüz ölçümü en küçük ülke hangisidir?
-= Vatikan | Monako | Malta | Lüksemburg
-> Vatikan, Roma şehrinin içindedir ve yarım kilometrekareden küçüktür.
-? Dünyanın en derin yeri olan Mariana Çukuru hangi okyanustadır?
-= Büyük Okyanus | Atlas Okyanusu | Hint Okyanusu | Kuzey Buz Denizi
-> Derinliği yaklaşık 11 kilometredir, Everest bile içine sığar.
-? Vücudumuzun en küçük kemiği nerededir?
-= Kulakta | Burunda | Parmakta | Ayakta
-> Üzengi kemiği yalnız yaklaşık 3 milimetredir.
 ? Geri geri uçabilmesiyle tanınan kuş hangisidir?
 = Sinek kuşu | Kırlangıç | Güvercin | Baykuş
 > Sinek kuşu saniyede onlarca kez kanat çırpar ve havada asılı kalabilir.
@@ -85,3 +96,21 @@ T Bitki bilimine göre muz, üzümsü meyveler grubundadır.
 > Çilek ise adının tersine bu grupta sayılmaz.
 F Yıldırım aynı yere ikinci kez düşmez.
 > Yüksek yapılara bir yılda birçok kez yıldırım düşebilir.
+? Artemis II’nin 2026’da geçtiği “Dünya’dan en uzağa giden insanlar” rekoru hangi göreve aitti?
+= Apollo 13 | Apollo 11 | Gemini 4 | Vostok 1
+> Artemis II, Dünya’dan yaklaşık 407 bin kilometre uzaklaştı.
+? “3I/ATLAS”, Güneş sistemi dışından geldiği bilinen kaçıncı cisimdir?
+= Üçüncü | Birinci | Onuncu | Yirminci
+> Ondan önce Oumuamua (2017) ve Borisov (2019) bulunmuştu.
+? 2025’te Çin’de açılan dünyanın en yüksek köprüsü, nehrin kaç metre üzerindedir?
+= 625 | 125 | 225 | 1250
+> Köprü sayesinde iki saatlik yol yaklaşık iki dakikaya indi.
+? 2026 Nobel Edebiyat Ödülü’nü kazanan Anne Carson hangi ülkedendir?
+= Kanada | Norveç | İrlanda | Avustralya
+> Carson; şiir, deneme ve çevirileriyle tanınır.
+? 2026’da dünyanın en yüksek kilisesi olan Sagrada Família’nın mimarı kimdir?
+= Antoni Gaudí | Mimar Sinan | Michelangelo | Le Corbusier
+> Gaudí 1926’da öldü. Kilise, ölümünün yüzüncü yılında bu yüksekliğe ulaştı.
+? 2026 Nobel Fizik Ödülü, nötrinoları gözleyen IceCube ile ilgilidir. IceCube nerededir?
+= Güney Kutbu’nda | Sahra Çölü’nde | Ay’da | Everest Dağı’nda
+> Algılayıcılar, buzun derinliklerine yerleştirilmiştir. “Ice cube”, buz küpü demektir.

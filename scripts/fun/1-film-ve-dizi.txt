@@ -25,8 +25,17 @@
 > Shrek bataklıkta yaşayan yeşil bir devdir.
 T Süpermen’i güçsüz bırakan taşın adı kriptonittir.
 > Kriptonit, Süpermen’in doğduğu Kripton gezegeninden gelir.
-F “Evde Tek Başına” filminin baş kahramanı bir yetişkindir.
-> Kahraman, 8 yaşındaki Kevin’dir. Evi hırsızlara karşı korur.
+? “Zootropolis 2”de Judy ile Nick’in peşine düştüğü Gary hangi hayvandır?
+= Yılan | Timsah | Kurbağa | Kirpi
+> Gary, şehirde uzun süredir görülmeyen sürüngenlerden bir yılandır.
+? “KPop Demon Hunters” (2025) filminde Derpy adıyla tanınan mavi hayvan hangisidir?
+= Kaplan | Ayı | Tilki | Tavşan
+> Mavi kaplanın yanında altı gözlü bir saksağan da vardır.
+? 2025 yapımı “Superman” filminde kahramana yardım eden Krypto hangi hayvandır?
+= Köpek | Kartal | At | Kedi
+> Krypto da Süpermen gibi süper güçlere sahiptir ve uçabilir.
+F 2025’te gerçek oyuncularla yeniden çekilen “Lilo ve Stiç”te Stiç bir ejderhadır.
+> Stiç, Dünya’ya kaçan mavi bir uzaylıdır. Lilo onu köpek sanıp sahiplenir.
 # @ Orta
 ? Harry Potter büyücülüğü hangi okulda öğrenir?
 = Hogwarts | Narnia | Wakanda | Gondor
@@ -34,9 +43,6 @@ F “Evde Tek Başına” filminin baş kahramanı bir yetişkindir.
 ? “Yüzüklerin Efendisi” filmlerinde yüzüğü taşıma görevi kime verilir?
 = Frodo | Gandalf | Legolas | Aragorn
 > Frodo bir hobbittir. Yolculukta ona dostu Sam eşlik eder.
-? “Charlie’nin Çikolata Fabrikası” filminde fabrikanın sahibi kimdir?
-= Willy Wonka | Charlie Bucket | Augustus Gloop | Joe Dede
-> Willy Wonka, altın bileti bulan çocukları fabrikasında gezdirir.
 ? “Ters Yüz” filminde mavi renkli duygu hangisidir?
 = Üzüntü | Neşe | Öfke | Tiksinti
 > Neşe sarı, Öfke kırmızı, Tiksinti ise yeşildir.
@@ -49,35 +55,32 @@ F “Evde Tek Başına” filminin baş kahramanı bir yetişkindir.
 ? Kara Panter hangi hayalî ülkenin kralıdır?
 = Wakanda | Arendelle | Narnia | Orta Dünya
 > Arendelle ise “Karlar Ülkesi” filmindeki krallıktır.
-? “Jurassic Park” filminde dinozor DNA’sı nereden elde edilir?
-= Kehribardaki sivrisinekten | Buzulun içindeki yumurtadan | Müzedeki dev iskeletten | Denizdeki eski bir balıktan
-> Filmde sivrisineğin, dinozorların kanını emdiği anlatılır. Gerçekte DNA o kadar uzun süre bozulmadan kalamaz.
 T “Yıldız Savaşları” filmlerinde Darth Vader, Luke’un babasıdır.
 > Sinema tarihinin en ünlü sürprizlerinden biridir.
-F “VOL·İ” filminin kahramanı bir uzaylıdır.
-> VOL·İ, Dünya’daki çöpleri toplayan küçük bir robottur.
+? 2026 Oscar Ödülleri’nde “En İyi Animasyon Filmi” seçilen yapım hangisidir?
+= KPop Demon Hunters | Zootropolis 2 | Elio | Arco
+> Film ayrıca “Golden” şarkısıyla “En İyi Özgün Şarkı” ödülünü de aldı.
+? “Oyuncak Hikâyesi 5”te (2026) oyuncakların karşısına çıkan Lilypad nedir?
+= Bir tablet | Bir oyun konsolu | Bir robot süpürge | Bir uçan araba
+> Film, oyuncaklarla teknolojinin çocuğun ilgisi için yarışını anlatır.
+? 2026 yapımı “Örümcek-Adam: Yepyeni Bir Gün” filminde Örümcek Adam’ı kim oynar?
+= Tom Holland | Tobey Maguire | Andrew Garfield | Robert Downey Jr.
+> Maguire ve Garfield da daha önceki filmlerde aynı kahramanı oynamıştı.
+? 2026’da çıkan Süper Mario filminde Mario ile Luigi, kaçırılan hangi prensesi kurtarmaya çalışır?
+= Rosalina | Elsa | Zelda | Fiona
+> Rosalina’yı, Bowser’ın oğlu Bowser Jr. kaçırır. Kahramanlar bu kez uzaya gider.
+? 2026’da gerçek oyuncularla çekilen “Moana” filminde Maui’yi kim oynar?
+= Dwayne Johnson | Jason Momoa | Vin Diesel | Will Smith
+> Johnson, çizgi filmin özgün dilinde de Maui’yi seslendirmişti.
+? 2025’te gerçek oyuncularla yeniden çekilen “Ejderhanı Nasıl Eğitirsin”de Hıçkıdık’ın ejderhasının adı nedir?
+= Dişsiz | Mushu | Smaug | Spyro
+> Dişsiz, çok hızlı uçan siyah bir ejderhadır.
+F “KPop Demon Hunters” filminin kahramanı olan HUNTR/X grubu beş kişidir.
+> Grup üç kişidir: Rumi, Mira ve Zoey.
 # @ Zor
-? 1997 yapımı “Titanik” filminin yönetmeni kimdir?
-= James Cameron | Steven Spielberg | Christopher Nolan | Peter Jackson
-> James Cameron, “Avatar” filmini de yönetmiştir.
-? “E.T.” ve “Jurassic Park” filmlerinin yönetmeni kimdir?
-= Steven Spielberg | George Lucas | Tim Burton | Ridley Scott
-> George Lucas ise “Yıldız Savaşları”nı yaratmıştır.
-? “Narnia Günlükleri”nin yazarı kimdir?
-= C. S. Lewis | J. R. R. Tolkien | Roald Dahl | Jules Verne
-> Tolkien “Yüzüklerin Efendisi”ni, Roald Dahl “Charlie’nin Çikolata Fabrikası”nı yazmıştır.
-? Disney’in ilk uzun metrajlı çizgi filmi hangisidir?
-= Pamuk Prenses ve Yedi Cüceler | Uyuyan Güzel ve Üç İyi Peri | Külkedisi ve Cam Ayakkabı | Pinokyo ve Konuşan Çekirge
-> Film ilk kez 1937’de gösterilmiştir.
 ? “Ruhların Kaçışı” adlı Japon animasyonunun yönetmeni kimdir?
 = Hayao Miyazaki | Akira Kurosawa | Osamu Tezuka | Isao Takahata
 > Film, 2003’te en iyi animasyon dalında Oscar kazanmıştır.
-? Lumière Kardeşler 1895’teki ünlü film gösterimini hangi şehirde yapmıştır?
-= Paris | Londra | Berlin | Roma
-> Bu gösterim, sinemanın başlangıcı sayılır.
-? Melon şapkası ve bastonuyla tanınan “Şarlo”yu kim oynamıştır?
-= Charlie Chaplin | Buster Keaton | Harold Lloyd | Stan Laurel
-> Chaplin, sessiz sinemanın en ünlü oyuncularındandır.
 ? Sinemada “dublaj” ne demektir?
 = Konuşmaları yeniden seslendirmek | Sahneleri siyah beyaza çevirmek | Filmin afişini hazırlamak | Tehlikeli sahnelerde oynamak
 > Tehlikeli sahnelerde oyuncunun yerine geçen kişiye ise dublör denir.
@@ -85,3 +88,29 @@ T “Yüzüklerin Efendisi” filmleri Yeni Zelanda’da çekilmiştir.
 > Yönetmen Peter Jackson da Yeni Zelandalıdır.
 F Harry Potter kitaplarının yazarı J. K. Rowling, Amerikalıdır.
 > Rowling, Birleşik Krallık’tandır.
+? 2026 Oscar Ödülleri’nde “En İyi Film” seçilen “One Battle After Another”ın yönetmeni kimdir?
+= Paul Thomas Anderson | Christopher Nolan | Steven Spielberg | James Cameron
+> Anderson, aynı gece “En İyi Yönetmen” ödülünü de aldı.
+? 2026 Oscar Ödülleri’nde “En İyi Erkek Oyuncu” seçilen kimdir?
+= Michael B. Jordan | Timothée Chalamet | Leonardo DiCaprio | Brad Pitt
+> Jordan bu ödülü “Sinners” filmindeki rolüyle kazandı.
+? Christopher Nolan’ın 2026 yapımı “The Odyssey” filmi hangi ozanın destanından uyarlanmıştır?
+= Homeros | Firdevsî | Shakespeare | Dante
+> “Odysseia” destanı, Odysseus’un Truva Savaşı’ndan sonra evine dönüşünü anlatır.
+T 2026 yapımı “The Odyssey”, tümüyle IMAX film kameralarıyla çekilen ilk büyük sinema filmidir.
+> IMAX kameraları çok büyük film kullanır. Görüntü bu yüzden çok ayrıntılı olur.
+? 2026 Cannes Film Festivali’nde Altın Palmiye’yi kazanan Cristian Mungiu hangi ülkedendir?
+= Romanya | İtalya | Danimarka | Japonya
+> Mungiu “Fjord” ile ödülü kazandı. Bu, onun ikinci Altın Palmiye’siydi.
+? 2026’da “En İyi Ses” Oscar’ını kazanan “F1” filmi hangi sporu anlatır?
+= Otomobil yarışı | Buz hokeyi | Bisiklet | Boks
+> F1, dünyanın en ünlü otomobil yarışı olan Formula 1’in kısaltmasıdır.
+? 2026’da kostüm dalında Oscar alan “Frankenstein”, hangi yazarın romanından uyarlanmıştır?
+= Mary Shelley | Jules Verne | Bram Stoker | Agatha Christie
+> Mary Shelley’nin romanı ilk kez 1818’de yayımlandı.
+? Görsel efekt dalında 2026 Oscar’ını kazanan “Avatar: Ateş ve Kül” nerede geçer?
+= Pandora | Arrakis | Tatooine | Wakanda
+> Pandora, mavi tenli Na’vi halkının yaşadığı hayalî bir uydudur.
+? “Sinners” filmi 2026 Oscar’larında kaç dalda aday olarak rekor kırdı?
+= 16 | 8 | 11 | 14
+> Önceki rekor 14 adaylıktı ve bunu üç film paylaşıyordu.

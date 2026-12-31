@@ -2,12 +2,6 @@
 ? Hangisi telli bir çalgıdır?
 = Keman | Flüt | Davul | Trompet
 > Flüt ve trompet üflemeli, davul vurmalı çalgıdır.
-? Piyanonun tuşları genellikle hangi renklerdedir?
-= Siyah ve beyaz | Kırmızı ve mavi | Sarı ve yeşil | Mor ve turuncu
-> Beyaz tuşlar ana sesleri, siyah tuşlar ara sesleri verir.
-? Davul nasıl çalınır?
-= Vurarak | Üfleyerek | Yay sürterek | Teline dokunarak
-> Bu yüzden vurmalı çalgılar arasında yer alır.
 ? “Do” notasından sonra hangi nota gelir?
 = Re | Fa | Sol | La
 > Notalar sırasıyla do, re, mi, fa, sol, la ve sidir.
@@ -25,8 +19,23 @@
 > Karadeniz kemençesi yayla çalınır.
 T Klasik gitarın altı teli vardır.
 > Kemanda ise dört tel bulunur.
-F Müzikte on farklı ana nota adı vardır.
-> Yedi nota adı vardır: do, re, mi, fa, sol, la, si.
+? 2026 Dünya Kupası’nın şarkısı “Dai Dai”yi Burna Boy ile birlikte kim söyledi?
+= Shakira | Adele | Rihanna | Billie Eilish
+> Shakira, 2010 Dünya Kupası’nın şarkısı “Waka Waka”yı da söylemişti.
+? 2025’te çıkan “The Life of a Showgirl” hangi şarkıcının albümüdür?
+= Taylor Swift | Dua Lipa | Ariana Grande | Lady Gaga
+> Bu, Taylor Swift’in on ikinci stüdyo albümüdür.
+? 2026’da “ARIRANG” albümüyle geri dönen BTS hangi ülkenin grubudur?
+= Güney Kore | Japonya | Çin | Tayland
+> BTS, dünyada en çok tanınan K-pop gruplarından biridir.
+? “KPop Demon Hunters” filminin 2026’da Oscar alan şarkısı hangisidir?
+= Golden | Dynamite | Let It Go | Waka Waka
+> Şarkıyı filmde HUNTR/X grubu söyler.
+? 2025’te MTV ödüllerinde “Yılın Şarkısı” seçilen “APT.”yi Rosé ile kim söyler?
+= Bruno Mars | Ed Sheeran | Justin Bieber | Harry Styles
+> Rosé, BLACKPINK grubunun da üyesidir.
+F 2026’da yeni albümle dönen BTS dört kişilik bir gruptur.
+> BTS’in yedi üyesi vardır.
 # @ Orta
 ? İstiklal Marşı’nın bugün söylenen bestesi kime aittir?
 = Osman Zeki Üngör | Cemal Reşit Rey | Muammer Sun | Itrî
@@ -37,9 +46,6 @@ F Müzikte on farklı ana nota adı vardır.
 ? Ünlü besteci Beethoven, zamanla hangi duyusunu kaybetmiştir?
 = İşitme | Görme | Koklama | Dokunma
 > Buna karşın 9. Senfoni gibi eserler bestelemiştir.
-? “Gesi Bağları” türküsü hangi ilimizle ilgilidir?
-= Kayseri | Rize | Edirne | Hatay
-> Gesi, Kayseri’de bir yerleşimdir.
 ? Âşık Veysel hangi çalgıyla tanınır?
 = Bağlama | Ney | Kanun | Klarnet
 > Âşık Veysel, Sivas’ın Şarkışla ilçesindendir.
@@ -52,10 +58,25 @@ F Müzikte on farklı ana nota adı vardır.
 ? Ney hangi bitkiden yapılır?
 = Kamış | Çam | Gül | Asma
 > Ney üflemeli bir çalgıdır, tasavvuf müziğinde çok kullanılır.
-T “Arkadaşım Eşek” şarkısını Barış Manço söylemiştir.
-> Barış Manço, çocuklara yaptığı televizyon programıyla da tanınır.
 F Zeybek, Karadeniz yöresinin halk oyunudur.
 > Zeybek Ege yöresinindir. Karadeniz’in halk oyunu horondur.
+? 2026 Eurovision Şarkı Yarışması’nı hangi ülke kazandı?
+= Bulgaristan | Romanya | Avusturya | İsveç
+> Bulgaristan, “Bangaranga” şarkısıyla ilk kez birinci oldu.
+? 2026 Super Bowl maçının devre arasında sahneye çıkan ana sanatçı kimdi?
+= Bad Bunny | Drake | Ed Sheeran | The Weeknd
+> Super Bowl, Amerikan futbolunun final maçıdır.
+? BTS’in 2026’da çıkan “ARIRANG” albümü adını nereden alır?
+= Bir halk şarkısından | Bir şehirden | Bir gezegenden | Bir çiçekten
+> “Arirang”, Kore’nin en bilinen halk şarkısıdır.
+T Hem 2010 hem 2026 Dünya Kupası’nın şarkısını Shakira söylemiştir.
+> 2010’un şarkısı “Waka Waka”, 2026’nın şarkısı “Dai Dai”dir.
+? 2026 Grammy Ödülleri’nde “Yılın Albümü”nü kazanan Bad Bunny en çok hangi dilde şarkı söyler?
+= İspanyolca | İngilizce | Portekizce | Fransızca
+> Bu ödülü ilk kez ağırlıklı olarak İspanyolca bir albüm kazandı.
+? 2026’nın ilk ayında İstanbul’da konserler veren “Kuantum 51” albümünün sahibi kimdir?
+= Tarkan | Kenan Doğulu | Mabel Matiz | Murat Boz
+> Tarkan’ı dünyaya tanıtan şarkılardan biri “Şımarık”tır.
 # @ Zor
 ? “Dört Mevsim” adlı eserin bestecisi kimdir?
 = Vivaldi | Mozart | Bach | Chopin
@@ -63,21 +84,6 @@ F Zeybek, Karadeniz yöresinin halk oyunudur.
 ? “Rondo alla Turca” (Türk Marşı) adlı piyano eseri kime aittir?
 = Mozart | Vivaldi | Verdi | Schubert
 > Mozart bu eserde mehter müziğinden esinlenmiştir.
-? Türkiye’ye 2003’te Eurovision birinciliğini kim kazandırmıştır?
-= Sertab Erener | Ajda Pekkan | Şebnem Paker | Sezen Aksu
-> Şarkının adı “Everyway That I Can”dir.
-? “Popun Kralı” diye anılan şarkıcı kimdir?
-= Michael Jackson | Elvis Presley | Freddie Mercury | Elton John
-> “Ay yürüyüşü” dansıyla da tanınır. Elvis Presley’e ise “rock’n roll’un kralı” denir.
-? “Onuncu Yıl Marşı”nın bestecisi kimdir?
-= Cemal Reşit Rey | Ulvi Cemal Erkin | Osman Zeki Üngör | Hasan Ferit Alnar
-> Marş, 1933’te Cumhuriyet’in onuncu yılı için bestelenmiştir.
-? The Beatles grubu hangi şehirde kurulmuştur?
-= Liverpool | New York | Dublin | Sidney
-> Liverpool, İngiltere’de bir liman şehridir.
-? Ahmed Adnan Saygun’un ünlü oratoryosu hangi şairimizin adını taşır?
-= Yunus Emre | Karacaoğlan | Fuzuli | Nedim
-> Yunus Emre Oratoryosu ilk kez 1946’da Ankara’da seslendirilmiştir.
 ? “Kuğu Gölü” balesinin müziğini kim bestelemiştir?
 = Çaykovski | Wagner | Handel | Haydn
 > Çaykovski, “Fındıkkıran” balesinin de bestecisidir.
@@ -85,3 +91,27 @@ T Senfoni orkestrasında en kalabalık grup yaylı çalgılardır.
 > Keman, viyola, çello ve kontrbas bu gruptadır.
 F Müzikte “fortissimo”, çok hafif sesle çalmak demektir.
 > Fortissimo çok kuvvetli demektir. Çok hafif çalmaya pianissimo denir.
+? 2026’da Oscar alan “Golden”, bu ödülü kazanan ilk şarkı olarak hangi müzik türünü temsil eder?
+= K-pop | Caz | Opera | Reggae
+> K-pop, Güney Kore pop müziğine verilen addır.
+? 2026 Eurovision Şarkı Yarışması hangi şehirde yapıldı?
+= Viyana | Londra | Lizbon | Roma
+> Bir önceki yıl Avusturya kazandığı için yarışma Viyana’da yapıldı.
+? Bulgaristan’a 2026’da ilk Eurovision birinciliğini getiren şarkıcı kimdir?
+= DARA | JJ | Loreen | Nemo
+> Diğer üç şarkıcı da Eurovision’u daha önceki yıllarda kazanmıştı.
+? 2027 Eurovision Şarkı Yarışması için Bulgaristan’ın hangi şehri seçildi?
+= Burgaz | Sofya | Filibe | Varna
+> Burgaz, Karadeniz kıyısında bir liman kentidir. Finalde Sofya’yı geçti.
+? 2026 Super Bowl’da sahneye çıkan Bad Bunny nerelidir?
+= Porto Riko | İspanya | Brezilya | Arjantin
+> Porto Riko, Karayip Denizi’nde bir adadır.
+? 2026 Grammy Ödülleri’nde “En İyi Yeni Sanatçı” seçilen kimdir?
+= Olivia Dean | Adele | Dua Lipa | Billie Eilish
+> Olivia Dean, İngiliz bir şarkıcıdır.
+? 2025 Eurovision birincisi JJ, “Wasted Love” ile hangi ülke adına yarıştı?
+= Avusturya | İsviçre | Danimarka | İtalya
+> JJ, bu şarkıda operayla elektronik müziği birleştirdi.
+? Spotify’a göre 2026’da Türkiye’de en çok dinlenen kadın solo sanatçı kimdir?
+= Sezen Aksu | Ajda Pekkan | Hadise | Sıla
+> Sezen Aksu, “Minik Serçe” lakabıyla da anılır.

@@ -117,14 +117,53 @@
   "fun": true
  },
  {
+  "prompt": "“Zootropolis 2”de Judy ile Nick’in peşine düştüğü Gary hangi hayvandır?",
+  "options": [
+   "Yılan",
+   "Timsah",
+   "Kurbağa",
+   "Kirpi"
+  ],
+  "explanation": "Gary, şehirde uzun süredir görülmeyen sürüngenlerden bir yılandır.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“KPop Demon Hunters” (2025) filminde Derpy adıyla tanınan mavi hayvan hangisidir?",
+  "options": [
+   "Kaplan",
+   "Ayı",
+   "Tilki",
+   "Tavşan"
+  ],
+  "explanation": "Mavi kaplanın yanında altı gözlü bir saksağan da vardır.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025 yapımı “Superman” filminde kahramana yardım eden Krypto hangi hayvandır?",
+  "options": [
+   "Köpek",
+   "Kartal",
+   "At",
+   "Kedi"
+  ],
+  "explanation": "Krypto da Süpermen gibi süper güçlere sahiptir ve uçabilir.",
+  "theme": "Film ve Dizi",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
   "type": "tf",
-  "prompt": "“Evde Tek Başına” filminin baş kahramanı bir yetişkindir.",
+  "prompt": "2025’te gerçek oyuncularla yeniden çekilen “Lilo ve Stiç”te Stiç bir ejderhadır.",
   "options": [
    "Doğru",
    "Yanlış"
   ],
   "correct": 1,
-  "explanation": "Kahraman, 8 yaşındaki Kevin’dir. Evi hırsızlara karşı korur.",
+  "explanation": "Stiç, Dünya’ya kaçan mavi bir uzaylıdır. Lilo onu köpek sanıp sahiplenir.",
   "theme": "Film ve Dizi",
   "level": "Kolay",
   "fun": true
@@ -151,19 +190,6 @@
    "Aragorn"
   ],
   "explanation": "Frodo bir hobbittir. Yolculukta ona dostu Sam eşlik eder.",
-  "theme": "Film ve Dizi",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "“Charlie’nin Çikolata Fabrikası” filminde fabrikanın sahibi kimdir?",
-  "options": [
-   "Willy Wonka",
-   "Charlie Bucket",
-   "Augustus Gloop",
-   "Joe Dede"
-  ],
-  "explanation": "Willy Wonka, altın bileti bulan çocukları fabrikasında gezdirir.",
   "theme": "Film ve Dizi",
   "level": "Orta",
   "fun": true
@@ -221,19 +247,6 @@
   "fun": true
  },
  {
-  "prompt": "“Jurassic Park” filminde dinozor DNA’sı nereden elde edilir?",
-  "options": [
-   "Kehribardaki sivrisinekten",
-   "Buzulun içindeki yumurtadan",
-   "Müzedeki dev iskeletten",
-   "Denizdeki eski bir balıktan"
-  ],
-  "explanation": "Filmde sivrisineğin, dinozorların kanını emdiği anlatılır. Gerçekte DNA o kadar uzun süre bozulmadan kalamaz.",
-  "theme": "Film ve Dizi",
-  "level": "Orta",
-  "fun": true
- },
- {
   "type": "tf",
   "prompt": "“Yıldız Savaşları” filmlerinde Darth Vader, Luke’un babasıdır.",
   "options": [
@@ -247,68 +260,94 @@
   "fun": true
  },
  {
-  "type": "tf",
-  "prompt": "“VOL·İ” filminin kahramanı bir uzaylıdır.",
+  "prompt": "2026 Oscar Ödülleri’nde “En İyi Animasyon Filmi” seçilen yapım hangisidir?",
   "options": [
-   "Doğru",
-   "Yanlış"
+   "KPop Demon Hunters",
+   "Zootropolis 2",
+   "Elio",
+   "Arco"
   ],
-  "correct": 1,
-  "explanation": "VOL·İ, Dünya’daki çöpleri toplayan küçük bir robottur.",
+  "explanation": "Film ayrıca “Golden” şarkısıyla “En İyi Özgün Şarkı” ödülünü de aldı.",
   "theme": "Film ve Dizi",
   "level": "Orta",
   "fun": true
  },
  {
-  "prompt": "1997 yapımı “Titanik” filminin yönetmeni kimdir?",
+  "prompt": "“Oyuncak Hikâyesi 5”te (2026) oyuncakların karşısına çıkan Lilypad nedir?",
   "options": [
-   "James Cameron",
-   "Steven Spielberg",
-   "Christopher Nolan",
-   "Peter Jackson"
+   "Bir tablet",
+   "Bir oyun konsolu",
+   "Bir robot süpürge",
+   "Bir uçan araba"
   ],
-  "explanation": "James Cameron, “Avatar” filmini de yönetmiştir.",
+  "explanation": "Film, oyuncaklarla teknolojinin çocuğun ilgisi için yarışını anlatır.",
   "theme": "Film ve Dizi",
-  "level": "Zor",
+  "level": "Orta",
   "fun": true
  },
  {
-  "prompt": "“E.T.” ve “Jurassic Park” filmlerinin yönetmeni kimdir?",
+  "prompt": "2026 yapımı “Örümcek-Adam: Yepyeni Bir Gün” filminde Örümcek Adam’ı kim oynar?",
   "options": [
-   "Steven Spielberg",
-   "George Lucas",
-   "Tim Burton",
-   "Ridley Scott"
+   "Tom Holland",
+   "Tobey Maguire",
+   "Andrew Garfield",
+   "Robert Downey Jr."
   ],
-  "explanation": "George Lucas ise “Yıldız Savaşları”nı yaratmıştır.",
+  "explanation": "Maguire ve Garfield da daha önceki filmlerde aynı kahramanı oynamıştı.",
   "theme": "Film ve Dizi",
-  "level": "Zor",
+  "level": "Orta",
   "fun": true
  },
  {
-  "prompt": "“Narnia Günlükleri”nin yazarı kimdir?",
+  "prompt": "2026’da çıkan Süper Mario filminde Mario ile Luigi, kaçırılan hangi prensesi kurtarmaya çalışır?",
   "options": [
-   "C. S. Lewis",
-   "J. R. R. Tolkien",
-   "Roald Dahl",
-   "Jules Verne"
+   "Rosalina",
+   "Elsa",
+   "Zelda",
+   "Fiona"
   ],
-  "explanation": "Tolkien “Yüzüklerin Efendisi”ni, Roald Dahl “Charlie’nin Çikolata Fabrikası”nı yazmıştır.",
+  "explanation": "Rosalina’yı, Bowser’ın oğlu Bowser Jr. kaçırır. Kahramanlar bu kez uzaya gider.",
   "theme": "Film ve Dizi",
-  "level": "Zor",
+  "level": "Orta",
   "fun": true
  },
  {
-  "prompt": "Disney’in ilk uzun metrajlı çizgi filmi hangisidir?",
+  "prompt": "2026’da gerçek oyuncularla çekilen “Moana” filminde Maui’yi kim oynar?",
   "options": [
-   "Pamuk Prenses ve Yedi Cüceler",
-   "Uyuyan Güzel ve Üç İyi Peri",
-   "Külkedisi ve Cam Ayakkabı",
-   "Pinokyo ve Konuşan Çekirge"
+   "Dwayne Johnson",
+   "Jason Momoa",
+   "Vin Diesel",
+   "Will Smith"
   ],
-  "explanation": "Film ilk kez 1937’de gösterilmiştir.",
+  "explanation": "Johnson, çizgi filmin özgün dilinde de Maui’yi seslendirmişti.",
   "theme": "Film ve Dizi",
-  "level": "Zor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te gerçek oyuncularla yeniden çekilen “Ejderhanı Nasıl Eğitirsin”de Hıçkıdık’ın ejderhasının adı nedir?",
+  "options": [
+   "Dişsiz",
+   "Mushu",
+   "Smaug",
+   "Spyro"
+  ],
+  "explanation": "Dişsiz, çok hızlı uçan siyah bir ejderhadır.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“KPop Demon Hunters” filminin kahramanı olan HUNTR/X grubu beş kişidir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Grup üç kişidir: Rumi, Mira ve Zoey.",
+  "theme": "Film ve Dizi",
+  "level": "Orta",
   "fun": true
  },
  {
@@ -320,32 +359,6 @@
    "Isao Takahata"
   ],
   "explanation": "Film, 2003’te en iyi animasyon dalında Oscar kazanmıştır.",
-  "theme": "Film ve Dizi",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Lumière Kardeşler 1895’teki ünlü film gösterimini hangi şehirde yapmıştır?",
-  "options": [
-   "Paris",
-   "Londra",
-   "Berlin",
-   "Roma"
-  ],
-  "explanation": "Bu gösterim, sinemanın başlangıcı sayılır.",
-  "theme": "Film ve Dizi",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Melon şapkası ve bastonuyla tanınan “Şarlo”yu kim oynamıştır?",
-  "options": [
-   "Charlie Chaplin",
-   "Buster Keaton",
-   "Harold Lloyd",
-   "Stan Laurel"
-  ],
-  "explanation": "Chaplin, sessiz sinemanın en ünlü oyuncularındandır.",
   "theme": "Film ve Dizi",
   "level": "Zor",
   "fun": true
@@ -390,6 +403,123 @@
   "fun": true
  },
  {
+  "prompt": "2026 Oscar Ödülleri’nde “En İyi Film” seçilen “One Battle After Another”ın yönetmeni kimdir?",
+  "options": [
+   "Paul Thomas Anderson",
+   "Christopher Nolan",
+   "Steven Spielberg",
+   "James Cameron"
+  ],
+  "explanation": "Anderson, aynı gece “En İyi Yönetmen” ödülünü de aldı.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Oscar Ödülleri’nde “En İyi Erkek Oyuncu” seçilen kimdir?",
+  "options": [
+   "Michael B. Jordan",
+   "Timothée Chalamet",
+   "Leonardo DiCaprio",
+   "Brad Pitt"
+  ],
+  "explanation": "Jordan bu ödülü “Sinners” filmindeki rolüyle kazandı.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Christopher Nolan’ın 2026 yapımı “The Odyssey” filmi hangi ozanın destanından uyarlanmıştır?",
+  "options": [
+   "Homeros",
+   "Firdevsî",
+   "Shakespeare",
+   "Dante"
+  ],
+  "explanation": "“Odysseia” destanı, Odysseus’un Truva Savaşı’ndan sonra evine dönüşünü anlatır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "2026 yapımı “The Odyssey”, tümüyle IMAX film kameralarıyla çekilen ilk büyük sinema filmidir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "IMAX kameraları çok büyük film kullanır. Görüntü bu yüzden çok ayrıntılı olur.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Cannes Film Festivali’nde Altın Palmiye’yi kazanan Cristian Mungiu hangi ülkedendir?",
+  "options": [
+   "Romanya",
+   "İtalya",
+   "Danimarka",
+   "Japonya"
+  ],
+  "explanation": "Mungiu “Fjord” ile ödülü kazandı. Bu, onun ikinci Altın Palmiye’siydi.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da “En İyi Ses” Oscar’ını kazanan “F1” filmi hangi sporu anlatır?",
+  "options": [
+   "Otomobil yarışı",
+   "Buz hokeyi",
+   "Bisiklet",
+   "Boks"
+  ],
+  "explanation": "F1, dünyanın en ünlü otomobil yarışı olan Formula 1’in kısaltmasıdır.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da kostüm dalında Oscar alan “Frankenstein”, hangi yazarın romanından uyarlanmıştır?",
+  "options": [
+   "Mary Shelley",
+   "Jules Verne",
+   "Bram Stoker",
+   "Agatha Christie"
+  ],
+  "explanation": "Mary Shelley’nin romanı ilk kez 1818’de yayımlandı.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Görsel efekt dalında 2026 Oscar’ını kazanan “Avatar: Ateş ve Kül” nerede geçer?",
+  "options": [
+   "Pandora",
+   "Arrakis",
+   "Tatooine",
+   "Wakanda"
+  ],
+  "explanation": "Pandora, mavi tenli Na’vi halkının yaşadığı hayalî bir uydudur.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Sinners” filmi 2026 Oscar’larında kaç dalda aday olarak rekor kırdı?",
+  "options": [
+   "16",
+   "8",
+   "11",
+   "14"
+  ],
+  "explanation": "Önceki rekor 14 adaylıktı ve bunu üç film paylaşıyordu.",
+  "theme": "Film ve Dizi",
+  "level": "Zor",
+  "fun": true
+ },
+ {
   "prompt": "Keloğlan’ın dış görünüşündeki en bilinen özellik nedir?",
   "options": [
    "Saçının olmaması",
@@ -429,19 +559,6 @@
   "fun": true
  },
  {
-  "prompt": "“Tom ve Jerry” çizgi filminde Jerry hangi hayvandır?",
-  "options": [
-   "Fare",
-   "Kedi",
-   "Köpek",
-   "Ördek"
-  ],
-  "explanation": "Tom kedi, Jerry ise ondan hep kaçmayı başaran faredir.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Kolay",
-  "fun": true
- },
- {
   "prompt": "Sünger Bob’un evi neye benzer?",
   "options": [
    "Ananas",
@@ -455,19 +572,6 @@
   "fun": true
  },
  {
-  "prompt": "Temel Reis ne yiyince güçlenir?",
-  "options": [
-   "Ispanak",
-   "Havuç",
-   "Pırasa",
-   "Elma"
-  ],
-  "explanation": "Bir konserve ıspanak yer ve pazıları şişer.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Kolay",
-  "fun": true
- },
- {
   "prompt": "Gölge oyununda Karagöz’ün arkadaşı kimdir?",
   "options": [
    "Hacivat",
@@ -476,19 +580,6 @@
    "Pişekâr"
   ],
   "explanation": "Kavuklu ile Pişekâr orta oyununun kişileridir.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Scooby-Doo hangi hayvandır?",
-  "options": [
-   "Köpek",
-   "Kedi",
-   "Aslan",
-   "Tavşan"
-  ],
-  "explanation": "Arkadaşı Shaggy ile gizemleri çözer ve atıştırmalıklara bayılır.",
   "theme": "Türk Sineması ve Çizgi Film",
   "level": "Kolay",
   "fun": true
@@ -520,16 +611,81 @@
   "fun": true
  },
  {
-  "prompt": "“Hababam Sınıfı” filmlerinde Mahmut Hoca’yı kim oynamıştır?",
+  "prompt": "“Rafadan Tayfa”nın beşinci sinema filminde ekip, peribacalarıyla ünlü hangi yere gider?",
   "options": [
-   "Münir Özkul",
-   "Kemal Sunal",
-   "Tarık Akan",
-   "Şener Şen"
+   "Kapadokya",
+   "Göbeklitepe",
+   "Truva",
+   "Efes"
   ],
-  "explanation": "Kemal Sunal, İnek Şaban’ı oynamıştır.",
+  "explanation": "Kapadokya’nın peribacaları Nevşehir çevresindedir.",
   "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Orta",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te “Dünyalar Karıştı” filmiyle sinemaya gelen Kral Şakir hangi hayvandır?",
+  "options": [
+   "Aslan",
+   "Kaplan",
+   "Ayı",
+   "Kurt"
+  ],
+  "explanation": "Şakir’in babası Remzi de aslandır, annesi Kadriye ise kedidir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da sinemaya gelen “Kehribar ile Boncuk: Kayıp Robot”un kahramanları hangi hayvandır?",
+  "options": [
+   "Keçi",
+   "Kedi",
+   "Tavşan",
+   "Ördek"
+  ],
+  "explanation": "İki sevimli keçi, tanıtım günü kaybolan Robot Ruzi’yi arar.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“Aslan Hürkuş” çizgi filmlerindeki Hürjet nedir?",
+  "options": [
+   "Uçak",
+   "Tren",
+   "Gemi",
+   "Otomobil"
+  ],
+  "explanation": "Hürjet, Türkiye’de geliştirilen gerçek bir jet eğitim uçağının da adıdır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Sinema filmleri de çekilen Kaptan Pengu hangi hayvandır?",
+  "options": [
+   "Penguen",
+   "Papağan",
+   "Fok",
+   "Martı"
+  ],
+  "explanation": "Kaptan Pengu’ya maceralarında arkadaşları eşlik eder.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Kral Şakir” çizgi dizisindeki Necati bir fildir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Necati, Şakir’in mor renkli fil dostudur.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Kolay",
   "fun": true
  },
  {
@@ -554,32 +710,6 @@
    "Orhan Kemal"
   ],
   "explanation": "Rıfat Ilgaz aynı zamanda öğretmenlik yapmıştır.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "Kovboy Red Kit’in atının adı nedir?",
-  "options": [
-   "Düldül",
-   "Karabaş",
-   "Bozkurt",
-   "Yıldırım"
-  ],
-  "explanation": "Red Kit, “gölgesinden hızlı silah çeken kovboy” diye tanıtılır.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "“Neşeli Günler” filminde aile hangi yiyeceğin yapılışı yüzünden tartışır?",
-  "options": [
-   "Turşu",
-   "Reçel",
-   "Baklava",
-   "Dondurma"
-  ],
-  "explanation": "Soru şudur: Turşu limonla mı, sirkeyle mi yapılır?",
   "theme": "Türk Sineması ve Çizgi Film",
   "level": "Orta",
   "fun": true
@@ -611,19 +741,6 @@
   "fun": true
  },
  {
-  "prompt": "Bugs Bunny en çok hangi yiyecekle görülür?",
-  "options": [
-   "Havuç",
-   "Peynir",
-   "Muz",
-   "Balık"
-  ],
-  "explanation": "Havucunu kemirirken konuşmasıyla ünlü bir tavşandır.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Orta",
-  "fun": true
- },
- {
   "type": "tf",
   "prompt": "Karagöz bir gölge oyunudur.",
   "options": [
@@ -637,29 +754,120 @@
   "fun": true
  },
  {
-  "type": "tf",
-  "prompt": "“Selvi Boylum Al Yazmalım” bir çizgi filmdir.",
+  "prompt": "2025’te yayına giren “Gupi” çizgi dizisini yazan ve Gupi’yi seslendiren kimdir?",
   "options": [
-   "Doğru",
-   "Yanlış"
+   "Gupse Özay",
+   "Demet Evgar",
+   "Hazal Kaya",
+   "Ezgi Mola"
   ],
-  "correct": 1,
-  "explanation": "Türkan Şoray ve Kadir İnanır’ın oynadığı bir Türk filmidir.",
+  "explanation": "Gupi, ailesiyle yeni bir apartmana taşınan meraklı bir kızdır.",
   "theme": "Türk Sineması ve Çizgi Film",
   "level": "Orta",
   "fun": true
  },
  {
-  "prompt": "“Selvi Boylum Al Yazmalım” filmi hangi yazarın eserinden uyarlanmıştır?",
+  "prompt": "“Gupi ve Gülmeyen Kral” (2026) filminde çocuklar başka bir dünyaya nereden geçer?",
   "options": [
-   "Cengiz Aytmatov",
-   "Yaşar Kemal",
-   "Sait Faik",
-   "Reşat Nuri"
+   "Bir gardıroptan",
+   "Bir kuyudan",
+   "Bir aynadan",
+   "Bir mağaradan"
   ],
-  "explanation": "Kırgız yazar Cengiz Aytmatov’un aynı adlı eserinden uyarlanmıştır.",
+  "explanation": "Çocuklar o dünyada hiç gülmeyen kralı güldürmeye çalışır.",
   "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Zor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da vizyona giren “Rafadan Tayfa: Gordion” hangi kralın efsanesinden yararlanır?",
+  "options": [
+   "Midas",
+   "Arthur",
+   "Süleyman",
+   "Priamos"
+  ],
+  "explanation": "Efsaneye göre Kral Midas’ın dokunduğu her şey altına dönüşürdü.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Rafadan Tayfa: Gordion” (2026) filmine adını veren antik kent hangi ilimizdedir?",
+  "options": [
+   "Ankara",
+   "Çanakkale",
+   "Şanlıurfa",
+   "Muğla"
+  ],
+  "explanation": "Friglerin başkenti Gordion, Ankara’nın Polatlı ilçesindedir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "“Rafadan Tayfa” çizgi dizisi günümüzün Ankara’sında geçer.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Dizi, 1980’li yılların bir İstanbul mahallesinde geçer.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025 yapımı “Yan Yana” filminde Haluk Bilginer’le birlikte başrolü kim paylaşır?",
+  "options": [
+   "Feyyaz Yiğit",
+   "Cem Yılmaz",
+   "Kıvanç Tatlıtuğ",
+   "Şahan Gökbakar"
+  ],
+  "explanation": "Film, birbirinden çok farklı iki insanın dostluğunu anlatır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Kral Şakir” çizgi dizisindeki Necati en çok neye düşkündür?",
+  "options": [
+   "Yemeğe",
+   "Uykuya",
+   "Temizliğe",
+   "Kitaplara"
+  ],
+  "explanation": "Necati’nin iştahı, dizideki şakaların önemli bir parçasıdır.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 yapımı “2 Aile Arasında” filminin senaryosunu kim yazmıştır?",
+  "options": [
+   "Gülse Birsel",
+   "Gupse Özay",
+   "Yılmaz Erdoğan",
+   "Ata Demirer"
+  ],
+  "explanation": "Birsel, filmde Mihriban rolünü de oynar.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "“Rafadan Tayfa”daki Hale kimin kardeşidir?",
+  "options": [
+   "Hayri’nin",
+   "Akın’ın",
+   "Kamil’in",
+   "Mert’in"
+  ],
+  "explanation": "Hale, Hayri’nin küçük kız kardeşidir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Orta",
   "fun": true
  },
  {
@@ -697,19 +905,6 @@
    "İzmir"
   ],
   "explanation": "Adana’da ise Altın Koza Film Festivali düzenlenir.",
-  "theme": "Türk Sineması ve Çizgi Film",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "“Vizontele” filminde kasabaya ilk kez ne gelir?",
-  "options": [
-   "Televizyon",
-   "Uçak",
-   "Bisiklet",
-   "Tren"
-  ],
-  "explanation": "Film, 1970’li yıllarda bir kasabaya televizyonun gelişini anlatır.",
   "theme": "Türk Sineması ve Çizgi Film",
   "level": "Zor",
   "fun": true
@@ -780,6 +975,71 @@
   "fun": true
  },
  {
+  "prompt": "Türkiye’de 2026’nın gişe rekortmeni hangi filmdir?",
+  "options": [
+   "2 Aile Arasında",
+   "Gupi ve Gülmeyen Kral",
+   "Örümcek-Adam: Yepyeni Bir Gün",
+   "Oyuncak Hikâyesi 5"
+  ],
+  "explanation": "Film, üç milyon izleyiciye ulaştı.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2025 yapımı “Yan Yana” hangi ülkenin filminden uyarlanmıştır?",
+  "options": [
+   "Fransa",
+   "İtalya",
+   "Güney Kore",
+   "Meksika"
+  ],
+  "explanation": "Uyarlandığı film, 2011 yapımı “Can Dostum”dur.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Yönetmen İlker Çatak, 2026’da Altın Ayı ödülünü hangi şehrin film festivalinde kazandı?",
+  "options": [
+   "Berlin",
+   "Venedik",
+   "Cannes",
+   "Locarno"
+  ],
+  "explanation": "Ayı, Berlin şehrinin simgesidir. Ödülün adı da buradan gelir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Altın Portakal Film Festivali’nde “En İyi Film” seçilen hangisidir?",
+  "options": [
+   "Taş ve Tüy",
+   "Yan Yana",
+   "Kış Uykusu",
+   "2 Aile Arasında"
+  ],
+  "explanation": "“Taş ve Tüy” festivalden altı ödülle döndü.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te yeni filmi vizyona giren “Kral Şakir”in yaratıcısı kimdir?",
+  "options": [
+   "Varol Yaşaroğlu",
+   "Selçuk Erdem",
+   "Yiğit Özgür",
+   "Hasan Kaçan"
+  ],
+  "explanation": "Yaşaroğlu, çizgi film yapımcısı ve karikatüristtir.",
+  "theme": "Türk Sineması ve Çizgi Film",
+  "level": "Zor",
+  "fun": true
+ },
+ {
   "prompt": "Hangisi telli bir çalgıdır?",
   "options": [
    "Keman",
@@ -788,32 +1048,6 @@
    "Trompet"
   ],
   "explanation": "Flüt ve trompet üflemeli, davul vurmalı çalgıdır.",
-  "theme": "Müzik",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Piyanonun tuşları genellikle hangi renklerdedir?",
-  "options": [
-   "Siyah ve beyaz",
-   "Kırmızı ve mavi",
-   "Sarı ve yeşil",
-   "Mor ve turuncu"
-  ],
-  "explanation": "Beyaz tuşlar ana sesleri, siyah tuşlar ara sesleri verir.",
-  "theme": "Müzik",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Davul nasıl çalınır?",
-  "options": [
-   "Vurarak",
-   "Üfleyerek",
-   "Yay sürterek",
-   "Teline dokunarak"
-  ],
-  "explanation": "Bu yüzden vurmalı çalgılar arasında yer alır.",
   "theme": "Müzik",
   "level": "Kolay",
   "fun": true
@@ -897,14 +1131,79 @@
   "fun": true
  },
  {
+  "prompt": "2026 Dünya Kupası’nın şarkısı “Dai Dai”yi Burna Boy ile birlikte kim söyledi?",
+  "options": [
+   "Shakira",
+   "Adele",
+   "Rihanna",
+   "Billie Eilish"
+  ],
+  "explanation": "Shakira, 2010 Dünya Kupası’nın şarkısı “Waka Waka”yı da söylemişti.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te çıkan “The Life of a Showgirl” hangi şarkıcının albümüdür?",
+  "options": [
+   "Taylor Swift",
+   "Dua Lipa",
+   "Ariana Grande",
+   "Lady Gaga"
+  ],
+  "explanation": "Bu, Taylor Swift’in on ikinci stüdyo albümüdür.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da “ARIRANG” albümüyle geri dönen BTS hangi ülkenin grubudur?",
+  "options": [
+   "Güney Kore",
+   "Japonya",
+   "Çin",
+   "Tayland"
+  ],
+  "explanation": "BTS, dünyada en çok tanınan K-pop gruplarından biridir.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "“KPop Demon Hunters” filminin 2026’da Oscar alan şarkısı hangisidir?",
+  "options": [
+   "Golden",
+   "Dynamite",
+   "Let It Go",
+   "Waka Waka"
+  ],
+  "explanation": "Şarkıyı filmde HUNTR/X grubu söyler.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te MTV ödüllerinde “Yılın Şarkısı” seçilen “APT.”yi Rosé ile kim söyler?",
+  "options": [
+   "Bruno Mars",
+   "Ed Sheeran",
+   "Justin Bieber",
+   "Harry Styles"
+  ],
+  "explanation": "Rosé, BLACKPINK grubunun da üyesidir.",
+  "theme": "Müzik",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
   "type": "tf",
-  "prompt": "Müzikte on farklı ana nota adı vardır.",
+  "prompt": "2026’da yeni albümle dönen BTS dört kişilik bir gruptur.",
   "options": [
    "Doğru",
    "Yanlış"
   ],
   "correct": 1,
-  "explanation": "Yedi nota adı vardır: do, re, mi, fa, sol, la, si.",
+  "explanation": "BTS’in yedi üyesi vardır.",
   "theme": "Müzik",
   "level": "Kolay",
   "fun": true
@@ -944,19 +1243,6 @@
    "Dokunma"
   ],
   "explanation": "Buna karşın 9. Senfoni gibi eserler bestelemiştir.",
-  "theme": "Müzik",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "“Gesi Bağları” türküsü hangi ilimizle ilgilidir?",
-  "options": [
-   "Kayseri",
-   "Rize",
-   "Edirne",
-   "Hatay"
-  ],
-  "explanation": "Gesi, Kayseri’de bir yerleşimdir.",
   "theme": "Müzik",
   "level": "Orta",
   "fun": true
@@ -1015,19 +1301,6 @@
  },
  {
   "type": "tf",
-  "prompt": "“Arkadaşım Eşek” şarkısını Barış Manço söylemiştir.",
-  "options": [
-   "Doğru",
-   "Yanlış"
-  ],
-  "correct": 0,
-  "explanation": "Barış Manço, çocuklara yaptığı televizyon programıyla da tanınır.",
-  "theme": "Müzik",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "type": "tf",
   "prompt": "Zeybek, Karadeniz yöresinin halk oyunudur.",
   "options": [
    "Doğru",
@@ -1035,6 +1308,84 @@
   ],
   "correct": 1,
   "explanation": "Zeybek Ege yöresinindir. Karadeniz’in halk oyunu horondur.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Eurovision Şarkı Yarışması’nı hangi ülke kazandı?",
+  "options": [
+   "Bulgaristan",
+   "Romanya",
+   "Avusturya",
+   "İsveç"
+  ],
+  "explanation": "Bulgaristan, “Bangaranga” şarkısıyla ilk kez birinci oldu.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Super Bowl maçının devre arasında sahneye çıkan ana sanatçı kimdi?",
+  "options": [
+   "Bad Bunny",
+   "Drake",
+   "Ed Sheeran",
+   "The Weeknd"
+  ],
+  "explanation": "Super Bowl, Amerikan futbolunun final maçıdır.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "BTS’in 2026’da çıkan “ARIRANG” albümü adını nereden alır?",
+  "options": [
+   "Bir halk şarkısından",
+   "Bir şehirden",
+   "Bir gezegenden",
+   "Bir çiçekten"
+  ],
+  "explanation": "“Arirang”, Kore’nin en bilinen halk şarkısıdır.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Hem 2010 hem 2026 Dünya Kupası’nın şarkısını Shakira söylemiştir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "2010’un şarkısı “Waka Waka”, 2026’nın şarkısı “Dai Dai”dir.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Grammy Ödülleri’nde “Yılın Albümü”nü kazanan Bad Bunny en çok hangi dilde şarkı söyler?",
+  "options": [
+   "İspanyolca",
+   "İngilizce",
+   "Portekizce",
+   "Fransızca"
+  ],
+  "explanation": "Bu ödülü ilk kez ağırlıklı olarak İspanyolca bir albüm kazandı.",
+  "theme": "Müzik",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026’nın ilk ayında İstanbul’da konserler veren “Kuantum 51” albümünün sahibi kimdir?",
+  "options": [
+   "Tarkan",
+   "Kenan Doğulu",
+   "Mabel Matiz",
+   "Murat Boz"
+  ],
+  "explanation": "Tarkan’ı dünyaya tanıtan şarkılardan biri “Şımarık”tır.",
   "theme": "Müzik",
   "level": "Orta",
   "fun": true
@@ -1061,71 +1412,6 @@
    "Schubert"
   ],
   "explanation": "Mozart bu eserde mehter müziğinden esinlenmiştir.",
-  "theme": "Müzik",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Türkiye’ye 2003’te Eurovision birinciliğini kim kazandırmıştır?",
-  "options": [
-   "Sertab Erener",
-   "Ajda Pekkan",
-   "Şebnem Paker",
-   "Sezen Aksu"
-  ],
-  "explanation": "Şarkının adı “Everyway That I Can”dir.",
-  "theme": "Müzik",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "“Popun Kralı” diye anılan şarkıcı kimdir?",
-  "options": [
-   "Michael Jackson",
-   "Elvis Presley",
-   "Freddie Mercury",
-   "Elton John"
-  ],
-  "explanation": "“Ay yürüyüşü” dansıyla da tanınır. Elvis Presley’e ise “rock’n roll’un kralı” denir.",
-  "theme": "Müzik",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "“Onuncu Yıl Marşı”nın bestecisi kimdir?",
-  "options": [
-   "Cemal Reşit Rey",
-   "Ulvi Cemal Erkin",
-   "Osman Zeki Üngör",
-   "Hasan Ferit Alnar"
-  ],
-  "explanation": "Marş, 1933’te Cumhuriyet’in onuncu yılı için bestelenmiştir.",
-  "theme": "Müzik",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "The Beatles grubu hangi şehirde kurulmuştur?",
-  "options": [
-   "Liverpool",
-   "New York",
-   "Dublin",
-   "Sidney"
-  ],
-  "explanation": "Liverpool, İngiltere’de bir liman şehridir.",
-  "theme": "Müzik",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Ahmed Adnan Saygun’un ünlü oratoryosu hangi şairimizin adını taşır?",
-  "options": [
-   "Yunus Emre",
-   "Karacaoğlan",
-   "Fuzuli",
-   "Nedim"
-  ],
-  "explanation": "Yunus Emre Oratoryosu ilk kez 1946’da Ankara’da seslendirilmiştir.",
   "theme": "Müzik",
   "level": "Zor",
   "fun": true
@@ -1170,6 +1456,110 @@
   "fun": true
  },
  {
+  "prompt": "2026’da Oscar alan “Golden”, bu ödülü kazanan ilk şarkı olarak hangi müzik türünü temsil eder?",
+  "options": [
+   "K-pop",
+   "Caz",
+   "Opera",
+   "Reggae"
+  ],
+  "explanation": "K-pop, Güney Kore pop müziğine verilen addır.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Eurovision Şarkı Yarışması hangi şehirde yapıldı?",
+  "options": [
+   "Viyana",
+   "Londra",
+   "Lizbon",
+   "Roma"
+  ],
+  "explanation": "Bir önceki yıl Avusturya kazandığı için yarışma Viyana’da yapıldı.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Bulgaristan’a 2026’da ilk Eurovision birinciliğini getiren şarkıcı kimdir?",
+  "options": [
+   "DARA",
+   "JJ",
+   "Loreen",
+   "Nemo"
+  ],
+  "explanation": "Diğer üç şarkıcı da Eurovision’u daha önceki yıllarda kazanmıştı.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2027 Eurovision Şarkı Yarışması için Bulgaristan’ın hangi şehri seçildi?",
+  "options": [
+   "Burgaz",
+   "Sofya",
+   "Filibe",
+   "Varna"
+  ],
+  "explanation": "Burgaz, Karadeniz kıyısında bir liman kentidir. Finalde Sofya’yı geçti.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Super Bowl’da sahneye çıkan Bad Bunny nerelidir?",
+  "options": [
+   "Porto Riko",
+   "İspanya",
+   "Brezilya",
+   "Arjantin"
+  ],
+  "explanation": "Porto Riko, Karayip Denizi’nde bir adadır.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Grammy Ödülleri’nde “En İyi Yeni Sanatçı” seçilen kimdir?",
+  "options": [
+   "Olivia Dean",
+   "Adele",
+   "Dua Lipa",
+   "Billie Eilish"
+  ],
+  "explanation": "Olivia Dean, İngiliz bir şarkıcıdır.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2025 Eurovision birincisi JJ, “Wasted Love” ile hangi ülke adına yarıştı?",
+  "options": [
+   "Avusturya",
+   "İsviçre",
+   "Danimarka",
+   "İtalya"
+  ],
+  "explanation": "JJ, bu şarkıda operayla elektronik müziği birleştirdi.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Spotify’a göre 2026’da Türkiye’de en çok dinlenen kadın solo sanatçı kimdir?",
+  "options": [
+   "Sezen Aksu",
+   "Ajda Pekkan",
+   "Hadise",
+   "Sıla"
+  ],
+  "explanation": "Sezen Aksu, “Minik Serçe” lakabıyla da anılır.",
+  "theme": "Müzik",
+  "level": "Zor",
+  "fun": true
+ },
+ {
   "prompt": "Futbolda bir takım maça sahada kaç oyuncuyla başlar?",
   "options": [
    "11",
@@ -1191,19 +1581,6 @@
    "11"
   ],
   "explanation": "Yedekler kenarda bekler, oyun durunca değişiklik yapılır.",
-  "theme": "Spor",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Voleybolda top neyin üzerinden karşıya atılır?",
-  "options": [
-   "Filenin",
-   "Kalenin",
-   "Potanın",
-   "Duvarın"
-  ],
-  "explanation": "Bir takım topa en çok üç kez vurup karşıya geçirmelidir.",
   "theme": "Spor",
   "level": "Kolay",
   "fun": true
@@ -1235,19 +1612,6 @@
   "fun": true
  },
  {
-  "prompt": "Hangisi suda yapılan bir spordur?",
-  "options": [
-   "Kürek",
-   "Güreş",
-   "Okçuluk",
-   "Eskrim"
-  ],
-  "explanation": "Kürekte takımlar tekneleriyle yarışır.",
-  "theme": "Spor",
-  "level": "Kolay",
-  "fun": true
- },
- {
   "prompt": "Teniste topa ne ile vurulur?",
   "options": [
    "Raket",
@@ -1256,19 +1620,6 @@
    "Ayak"
   ],
   "explanation": "Badminton ve masa tenisi de raketle oynanır.",
-  "theme": "Spor",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Yarışlarda birinciye hangi madalya verilir?",
-  "options": [
-   "Altın",
-   "Gümüş",
-   "Bronz",
-   "Bakır"
-  ],
-  "explanation": "İkinciye gümüş, üçüncüye bronz madalya verilir.",
   "theme": "Spor",
   "level": "Kolay",
   "fun": true
@@ -1295,6 +1646,84 @@
   ],
   "correct": 1,
   "explanation": "45’er dakikalık iki devre oynanır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026 FIFA Dünya Kupası’nı hangi ülke kazandı?",
+  "options": [
+   "İspanya",
+   "Arjantin",
+   "Fransa",
+   "Brezilya"
+  ],
+  "explanation": "İspanya, finalde Arjantin’i uzatmada 1-0 yendi.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Dünya Kupası’nın Kanada maskotu Maple hangi hayvandır?",
+  "options": [
+   "Geyik",
+   "Kutup ayısı",
+   "Kunduz",
+   "Kurt"
+  ],
+  "explanation": "“Maple”, akçaağaç demektir. Akçaağaç yaprağı Kanada bayrağında da vardır.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da, Dünya Kupası’nda gol atan en genç Türk futbolcu kim oldu?",
+  "options": [
+   "Arda Güler",
+   "Kenan Yıldız",
+   "Orkun Kökçü",
+   "Hakan Çalhanoğlu"
+  ],
+  "explanation": "Arda Güler bu golü ABD maçında attı.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Avrupa Şampiyonası’nın en değerli oyuncusu seçilen Melissa Vargas hangi sporu yapar?",
+  "options": [
+   "Voleybol",
+   "Basketbol",
+   "Hentbol",
+   "Tenis"
+  ],
+  "explanation": "Vargas, Filenin Sultanları’nda oynar.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Houston Rockets forması giyen Alperen Şengün hangi sporu yapar?",
+  "options": [
+   "Basketbol",
+   "Futbol",
+   "Voleybol",
+   "Beyzbol"
+  ],
+  "explanation": "Alperen, EuroBasket 2025’te millî takımla gümüş madalya aldı.",
+  "theme": "Spor",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Türkiye Erkek Millî Futbol Takımı, 2026 Dünya Kupası’nda oynamıştır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Millî takım, 24 yıl aradan sonra yeniden Dünya Kupası’na katıldı.",
   "theme": "Spor",
   "level": "Kolay",
   "fun": true
@@ -1378,19 +1807,6 @@
   "fun": true
  },
  {
-  "prompt": "Türkiye, 2002 FIFA Dünya Kupası’nı kaçıncı bitirmiştir?",
-  "options": [
-   "Üçüncü",
-   "Birinci",
-   "İkinci",
-   "Beşinci"
-  ],
-  "explanation": "Turnuva Güney Kore ve Japonya’da düzenlenmiştir.",
-  "theme": "Spor",
-  "level": "Orta",
-  "fun": true
- },
- {
   "prompt": "Araba yarışlarında siyah beyaz damalı bayrak neyi gösterir?",
   "options": [
    "Yarışın bittiğini",
@@ -1430,16 +1846,68 @@
   "fun": true
  },
  {
-  "prompt": "Naim Süleymanoğlu hangi sporda üç kez olimpiyat şampiyonu olmuştur?",
+  "prompt": "Filenin Sultanları, 2026 Avrupa Şampiyonası finalinde hangi ülkeyi yenerek şampiyon oldu?",
   "options": [
-   "Halter",
-   "Güreş",
-   "Boks",
-   "Judo"
+   "İtalya",
+   "Sırbistan",
+   "Almanya",
+   "Polonya"
   ],
-  "explanation": "1988, 1992 ve 1996’da altın madalya kazanmıştır. Lakabı “Cep Herkülü”dür.",
+  "explanation": "Final 3-2 bitti. Bu, üst üste ikinci Avrupa şampiyonluğuydu.",
   "theme": "Spor",
-  "level": "Zor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "12 Dev Adam, EuroBasket 2025’i ikinci sırada bitirmiştir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Türkiye, finalde Almanya’ya 88-83 yenilerek gümüş madalya aldı.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Kış Olimpiyatları hangi ülkede yapıldı?",
+  "options": [
+   "İtalya",
+   "Norveç",
+   "Kanada",
+   "Japonya"
+  ],
+  "explanation": "Oyunlar Milano ve Cortina d’Ampezzo kentlerinde düzenlendi.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Dünya Kupası’na ABD ve Kanada ile birlikte hangi ülke ev sahipliği yaptı?",
+  "options": [
+   "Meksika",
+   "Brezilya",
+   "Kolombiya",
+   "Arjantin"
+  ],
+  "explanation": "Dünya Kupası ilk kez üç ülkede birden oynandı.",
+  "theme": "Spor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025-2026 sezonunda futbolda Süper Lig şampiyonu hangi takım oldu?",
+  "options": [
+   "Galatasaray",
+   "Fenerbahçe",
+   "Beşiktaş",
+   "Trabzonspor"
+  ],
+  "explanation": "Galatasaray, üst üste dördüncü kez şampiyon oldu.",
+  "theme": "Spor",
+  "level": "Orta",
   "fun": true
  },
  {
@@ -1456,58 +1924,6 @@
   "fun": true
  },
  {
-  "prompt": "İlk modern olimpiyat oyunları 1896’da hangi şehirde yapılmıştır?",
-  "options": [
-   "Atina",
-   "Paris",
-   "Londra",
-   "Roma"
-  ],
-  "explanation": "Antik olimpiyatlar da Yunanistan’da, Olympia’da yapılırdı.",
-  "theme": "Spor",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "2009’da 100 metreyi 9,58 saniyede koşan atlet kimdir?",
-  "options": [
-   "Usain Bolt",
-   "Carl Lewis",
-   "Tyson Gay",
-   "Michael Johnson"
-  ],
-  "explanation": "Jamaikalı atlet bu dereceyi Berlin’de yapmıştır.",
-  "theme": "Spor",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Mete Gazoz, Tokyo 2020’de hangi sporda altın madalya kazanmıştır?",
-  "options": [
-   "Okçuluk",
-   "Yüzme",
-   "Atıcılık",
-   "Bisiklet"
-  ],
-  "explanation": "Bu, Türkiye’nin okçulukta kazandığı ilk olimpiyat altınıdır.",
-  "theme": "Spor",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "2000 yılında UEFA Kupası’nı kazanan Türk takımı hangisidir?",
-  "options": [
-   "Galatasaray",
-   "Fenerbahçe",
-   "Beşiktaş",
-   "Trabzonspor"
-  ],
-  "explanation": "Finalde Arsenal’i penaltılarla yenmiştir.",
-  "theme": "Spor",
-  "level": "Zor",
-  "fun": true
- },
- {
   "prompt": "Dekatlonda sporcular kaç farklı dalda yarışır?",
   "options": [
    "10",
@@ -1516,19 +1932,6 @@
    "12"
   ],
   "explanation": "“Deka” on demektir. Yarış iki gün sürer.",
-  "theme": "Spor",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "1976 Olimpiyatları’nda jimnastikte ilk kez tam puan alan sporcu kimdir?",
-  "options": [
-   "Nadia Comaneci",
-   "Simone Biles",
-   "Olga Korbut",
-   "Larisa Latynina"
-  ],
-  "explanation": "Tabela 10,00 gösteremediği için ekranda 1,00 yazmıştır.",
   "theme": "Spor",
   "level": "Zor",
   "fun": true
@@ -1560,6 +1963,123 @@
   "fun": true
  },
  {
+  "prompt": "2026 Dünya Kupası’nın gol kralı kim oldu?",
+  "options": [
+   "Kylian Mbappé",
+   "Lionel Messi",
+   "Harry Kane",
+   "Erling Haaland"
+  ],
+  "explanation": "Fransız futbolcu turnuvada 10 gol attı.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 FIFA Dünya Kupası’nda kaç takım yarıştı?",
+  "options": [
+   "48",
+   "24",
+   "32",
+   "64"
+  ],
+  "explanation": "Bir önceki turnuvada 32 takım vardı.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Emre Sakçı, 2026’da hangi yüzme stilinde dünya şampiyonu oldu?",
+  "options": [
+   "Kurbağalama",
+   "Kelebek",
+   "Sırtüstü",
+   "Serbest"
+  ],
+  "explanation": "Sakçı, kısa kulvarda 50 metrede kazandı. Bu, yüzmede Türkiye’nin ilk dünya şampiyonluğudur.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Toprak Razgatlıoğlu, 2026’da MotoGP sınıfında yarışan ilk Türk sporcu olmuştur.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Toprak, daha önce Superbike’ta üç kez dünya şampiyonu oldu.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Formula 1’de 2026 dünya şampiyonu kim oldu?",
+  "options": [
+   "Kimi Antonelli",
+   "Max Verstappen",
+   "Lando Norris",
+   "Lewis Hamilton"
+  ],
+  "explanation": "İtalyan pilot, Formula 1 tarihinin en genç şampiyonu oldu.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da Londra’da maratonu iki saatin altında koşan Sabastian Sawe hangi ülkedendir?",
+  "options": [
+   "Kenya",
+   "Etiyopya",
+   "Uganda",
+   "Fas"
+  ],
+  "explanation": "Sawe’nin süresi 1 saat 59 dakika 30 saniyedir.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Armand Duplantis, 2026’da 6,31 metreyle hangi dalda dünya rekoru kırdı?",
+  "options": [
+   "Sırıkla atlama",
+   "Yüksek atlama",
+   "Uzun atlama",
+   "Üç adım atlama"
+  ],
+  "explanation": "İsveçli atlet, bu rekoru 15. kez kırdı.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Kış Olimpiyatları’nda ilk kez yer alan spor hangisidir?",
+  "options": [
+   "Dağ kayağı",
+   "Buz hokeyi",
+   "Körling",
+   "Kızak"
+  ],
+  "explanation": "Dağ kayağında sporcular önce yokuş yukarı çıkar, sonra kayarak iner.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Kış Olimpiyatları’nda altı altın madalya kazanan Johannes Klæbo hangi sporu yapar?",
+  "options": [
+   "Kayaklı koşu",
+   "Kayakla atlama",
+   "Buz pateni",
+   "Snowboard"
+  ],
+  "explanation": "Norveçli Klæbo, katıldığı altı yarışın altısını da kazandı.",
+  "theme": "Spor",
+  "level": "Zor",
+  "fun": true
+ },
+ {
   "prompt": "Saklambaçta gözünü yumup sayan kişiye ne denir?",
   "options": [
    "Ebe",
@@ -1581,32 +2101,6 @@
    "100"
   ],
   "explanation": "8 sıra ve 8 sütun vardır: 8 · 8 = 64.",
-  "theme": "Oyunlar",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Tavlada kaç zar atılır?",
-  "options": [
-   "2",
-   "1",
-   "3",
-   "4"
-  ],
-  "explanation": "İki zar aynı gelirse oyuncu dört hamle oynar.",
-  "theme": "Oyunlar",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Tetris’te ne yapılır?",
-  "options": [
-   "Düşen bloklar dizilir.",
-   "Balık tutulur.",
-   "Araba yarıştırılır.",
-   "Yemek pişirilir."
-  ],
-  "explanation": "Boşluksuz dolan satır silinir ve puan kazandırır.",
   "theme": "Oyunlar",
   "level": "Kolay",
   "fun": true
@@ -1651,19 +2145,6 @@
   "fun": true
  },
  {
-  "prompt": "Seksek oyununda çizgilerin üzerinden nasıl geçilir?",
-  "options": [
-   "Tek ayakla sekerek",
-   "Yerde yuvarlanarak",
-   "Gözler kapalı koşarak",
-   "Eller üzerinde yürüyerek"
-  ],
-  "explanation": "Çizgiye basan oyuncu sırasını kaybeder.",
-  "theme": "Oyunlar",
-  "level": "Kolay",
-  "fun": true
- },
- {
   "type": "tf",
   "prompt": "Taş-kâğıt-makas oyununda kâğıt, taşı yener.",
   "options": [
@@ -1685,6 +2166,84 @@
   ],
   "correct": 1,
   "explanation": "İlk hamleyi her zaman beyaz yapar.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te Roblox’ta rekor kıran “Grow a Garden” oyununda ne yapılır?",
+  "options": [
+   "Bitki yetiştirilir",
+   "Araba yarıştırılır",
+   "Uçak kullanılır",
+   "Yemek pişirilir"
+  ],
+  "explanation": "Oyunun adı “Bir bahçe yetiştir” demektir.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te çıkan “Mario Kart World”de ilk kez yarışçı olarak seçilebilen hayvan hangisidir?",
+  "options": [
+   "İnek",
+   "Koyun",
+   "Eşek",
+   "Ördek"
+  ],
+  "explanation": "İnek, eski oyunlarda yalnızca pistteki bir engeldi.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te satışa çıkan “Switch 2” oyun konsolunu hangi şirket üretir?",
+  "options": [
+   "Nintendo",
+   "Sony",
+   "Microsoft",
+   "Samsung"
+  ],
+  "explanation": "Nintendo, Mario oyunlarının da sahibidir.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da 30. yaşını kutlayan Pokémon’un ünlü kahramanı Pikachu ne renktir?",
+  "options": [
+   "Sarı",
+   "Mavi",
+   "Yeşil",
+   "Mor"
+  ],
+  "explanation": "Pikachu’nun yanakları kırmızı, kulak uçları siyahtır.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da dünya sıralamasında ilk 20’ye giren Yağız Kaan Erdoğmuş hangi oyunu oynar?",
+  "options": [
+   "Satranç",
+   "Tavla",
+   "Dama",
+   "Go"
+  ],
+  "explanation": "Yağız Kaan bu başarıya 14 yaşında ulaştı.",
+  "theme": "Oyunlar",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "Minecraft oyununun, 2025’te sinemaya gelen bir filmi vardır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Filmde kahramanlar, küplerden oluşan bir dünyaya geçer.",
   "theme": "Oyunlar",
   "level": "Kolay",
   "fun": true
@@ -1716,19 +2275,6 @@
   "fun": true
  },
  {
-  "prompt": "Pac-Man labirentte kimlerden kaçar?",
-  "options": [
-   "Hayaletlerden",
-   "Yılanlardan",
-   "Robotlardan",
-   "Köpeklerden"
-  ],
-  "explanation": "Büyük noktayı yiyince kısa süre hayaletleri kovalayabilir.",
-  "theme": "Oyunlar",
-  "level": "Orta",
-  "fun": true
- },
- {
   "prompt": "Sudoku’da bir rakam aynı satırda en çok kaç kez bulunur?",
   "options": [
    "1",
@@ -1750,32 +2296,6 @@
    "60"
   ],
   "explanation": "12 küçük kuyunun her birine 4 taş konur: 12 · 4 = 48.",
-  "theme": "Oyunlar",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "Jenga oyununda ne yapılır?",
-  "options": [
-   "Kuleden blok çekilir.",
-   "Karttan hikâye anlatılır.",
-   "Zarla piyon ilerletilir.",
-   "Resimden kelime bulunur."
-  ],
-  "explanation": "Kuleyi yıkan oyuncu kaybeder.",
-  "theme": "Oyunlar",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "Monopoly oyununda en çok ne alınıp satılır?",
-  "options": [
-   "Arsa",
-   "Kitap",
-   "Hayvan",
-   "Yemek"
-  ],
-  "explanation": "Arsasına gelinen oyuncu kira alır.",
   "theme": "Oyunlar",
   "level": "Orta",
   "fun": true
@@ -1807,29 +2327,107 @@
   "fun": true
  },
  {
-  "type": "tf",
-  "prompt": "Oyun kahramanı Sonic bir tilkidir.",
+  "prompt": "2025 yapımı Minecraft filminde Steve’i hangi oyuncu canlandırdı?",
   "options": [
-   "Doğru",
-   "Yanlış"
+   "Jack Black",
+   "Jason Momoa",
+   "Tom Holland",
+   "Jim Carrey"
   ],
-  "correct": 1,
-  "explanation": "Sonic mavi bir kirpidir. Tilki olan, arkadaşı Tails’tir.",
+  "explanation": "Jason Momoa da filmdedir ama başka bir karakteri oynar.",
   "theme": "Oyunlar",
   "level": "Orta",
   "fun": true
  },
  {
-  "prompt": "Tetris 1984’te hangi ülkede geliştirilmiştir?",
+  "prompt": "2025’te Minecraft’a eklenen “Happy Ghast” ne işe yarar?",
   "options": [
-   "Sovyetler Birliği",
-   "Amerika Birleşik Devletleri",
-   "Güney Kore",
-   "Japonya"
+   "Üstüne binip uçulur",
+   "Maden kazar",
+   "Balık tutar",
+   "Ekin toplar"
   ],
-  "explanation": "Oyunu Moskova’da yazılımcı Aleksey Pajitnov geliştirmiştir.",
+  "explanation": "“Happy”, mutlu demektir. Kuru bir ghast büyütülerek elde edilir.",
   "theme": "Oyunlar",
-  "level": "Zor",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te Minecraft’a eklenen bakır golem ne yapar?",
+  "options": [
+   "Eşyaları sandıklara dizer",
+   "Ev inşa eder",
+   "Yağmur yağdırır",
+   "Ağaç keser"
+  ],
+  "explanation": "Golem, bakır sandıktaki eşyaları alıp öteki sandıklara yerleştirir.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "2026’da çıkan “Pokémon Pokopia” oyununda Pikachu olarak oynanır.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 1,
+  "explanation": "Bu oyunda oyuncu, başka biçimlere girebilen Ditto olur.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te çıkan “Donkey Kong Bananza”nın kahramanı Donkey Kong hangi hayvandır?",
+  "options": [
+   "Goril",
+   "Ayı",
+   "Timsah",
+   "Gergedan"
+  ],
+  "explanation": "Donkey Kong en çok muz sever.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Satranç Olimpiyatı’na ev sahipliği yapan ve açık kategoride şampiyon olan ülke hangisidir?",
+  "options": [
+   "Özbekistan",
+   "Hindistan",
+   "Norveç",
+   "Çin"
+  ],
+  "explanation": "Yarışlar Semerkant’ta yapıldı.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da Rubik küpü bir yarışmada ilk kez hangi sürenin altında çözüldü?",
+  "options": [
+   "3 saniye",
+   "15 saniye",
+   "30 saniye",
+   "1 dakika"
+  ],
+  "explanation": "Polonyalı Teodor Zajder küpü 2,76 saniyede çözdü.",
+  "theme": "Oyunlar",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "Pokémon, 2026’da kaçıncı yılını kutladı?",
+  "options": [
+   "30",
+   "10",
+   "20",
+   "50"
+  ],
+  "explanation": "İlk Pokémon oyunları 1996’da Japonya’da çıktı.",
+  "theme": "Oyunlar",
+  "level": "Orta",
   "fun": true
  },
  {
@@ -1898,32 +2496,6 @@
   "fun": true
  },
  {
-  "prompt": "Mario ilk kez hangi oyunda görünmüştür?",
-  "options": [
-   "Donkey Kong",
-   "Pac-Man",
-   "Tetris",
-   "Space Invaders"
-  ],
-  "explanation": "1981’de çıkan bu oyunda adı henüz “Jumpman” idi.",
-  "theme": "Oyunlar",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "1997’de dünya satranç şampiyonu Kasparov’u yenen bilgisayar hangisidir?",
-  "options": [
-   "Deep Blue",
-   "AlphaGo",
-   "Watson",
-   "Stockfish"
-  ],
-  "explanation": "Deep Blue’yu IBM geliştirmiştir.",
-  "theme": "Oyunlar",
-  "level": "Zor",
-  "fun": true
- },
- {
   "type": "tf",
   "prompt": "Satrançta karşı kenara ulaşan piyon, başka bir taşa dönüşür.",
   "options": [
@@ -1950,6 +2522,84 @@
   "fun": true
  },
  {
+  "prompt": "Aralık 2026’da dünya satranç şampiyonu olan kimdir?",
+  "options": [
+   "Cavohir Sindarov",
+   "Magnus Carlsen",
+   "Fabiano Caruana",
+   "Hikaru Nakamura"
+  ],
+  "explanation": "Özbek satranççı, Hint şampiyon Gukeş’i yendi.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“Pokémon Pokopia”da (2026) yönetilen Ditto’nun en bilinen özelliği nedir?",
+  "options": [
+   "Başka varlıklara dönüşmek",
+   "Ateş püskürtmek",
+   "Zamanı durdurmak",
+   "Görünmez olmak"
+  ],
+  "explanation": "Ditto, pembe ve jöle gibi bir Pokémon’dur.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Yağız Kaan Erdoğmuş, 2026’da satrançta hangi puanı geçen en genç oyuncu oldu?",
+  "options": [
+   "2700",
+   "1500",
+   "2000",
+   "3000"
+  ],
+  "explanation": "Satrançta güç, Elo puanıyla ölçülür. 2700’ü dünyada çok az oyuncu geçebilir.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Rubik küpünü Ekim 2026’da 2,51 saniyede çözerek rekor kıran Xuanyi Geng hangi ülkedendir?",
+  "options": [
+   "Çin",
+   "Japonya",
+   "Güney Kore",
+   "Polonya"
+  ],
+  "explanation": "Rubik küpünü hızlı çözme yarışlarına “speedcubing” denir.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Dünya Hızlı Satranç Şampiyonası hangi şehirde yapıldı?",
+  "options": [
+   "İstanbul",
+   "Moskova",
+   "Londra",
+   "Pekin"
+  ],
+  "explanation": "Hızlı satrançta her oyuncunun düşünme süresi kısadır.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Magnus Carlsen’in 2026’da şampiyon olduğu “Freestyle” satrancın farkı nedir?",
+  "options": [
+   "Arka sıradaki taşların yeri değişir",
+   "Tahta altı köşelidir",
+   "Piyon kullanılmaz",
+   "Üç kişiyle oynanır"
+  ],
+  "explanation": "Taşların dizilişi kurayla belirlenir. Böylece ezberlenmiş açılışlar işe yaramaz.",
+  "theme": "Oyunlar",
+  "level": "Zor",
+  "fun": true
+ },
+ {
   "prompt": "Karada en hızlı koşan hayvan hangisidir?",
   "options": [
    "Çita",
@@ -1958,19 +2608,6 @@
    "Tavşan"
   ],
   "explanation": "Çita kısa mesafede saatte 100 kilometreye yaklaşabilir.",
-  "theme": "İlginç Bilgiler",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Dünyanın en büyük hayvanı hangisidir?",
-  "options": [
-   "Mavi balina",
-   "Afrika fili",
-   "Zürafa",
-   "Su aygırı"
-  ],
-  "explanation": "Mavi balina 30 metreye kadar uzayabilir.",
   "theme": "İlginç Bilgiler",
   "level": "Kolay",
   "fun": true
@@ -1989,19 +2626,6 @@
   "fun": true
  },
  {
-  "prompt": "Hangi kuş uçamaz?",
-  "options": [
-   "Penguen",
-   "Serçe",
-   "Martı",
-   "Leylek"
-  ],
-  "explanation": "Penguenler kanatlarını yüzmek için kullanır.",
-  "theme": "İlginç Bilgiler",
-  "level": "Kolay",
-  "fun": true
- },
- {
   "prompt": "Deve hörgücünde ne depolar?",
   "options": [
    "Yağ",
@@ -2015,19 +2639,6 @@
   "fun": true
  },
  {
-  "prompt": "Gökkuşağında geleneksel olarak kaç renk sayılır?",
-  "options": [
-   "7",
-   "5",
-   "6",
-   "10"
-  ],
-  "explanation": "Kırmızı, turuncu, sarı, yeşil, mavi, lacivert ve mor.",
-  "theme": "İlginç Bilgiler",
-  "level": "Kolay",
-  "fun": true
- },
- {
   "prompt": "Vücudumuzun en büyük organı hangisidir?",
   "options": [
    "Deri",
@@ -2036,19 +2647,6 @@
    "Beyin"
   ],
   "explanation": "Deri bütün vücudumuzu kaplar ve korur.",
-  "theme": "İlginç Bilgiler",
-  "level": "Kolay",
-  "fun": true
- },
- {
-  "prompt": "Güneş sistemindeki en büyük gezegen hangisidir?",
-  "options": [
-   "Jüpiter",
-   "Dünya",
-   "Mars",
-   "Venüs"
-  ],
-  "explanation": "Jüpiter’in içine binden fazla Dünya sığar.",
   "theme": "İlginç Bilgiler",
   "level": "Kolay",
   "fun": true
@@ -2080,6 +2678,97 @@
   "fun": true
  },
  {
+  "prompt": "Artemis II görevi, 2026’da dört astronotu nereye götürdü?",
+  "options": [
+   "Ay’ın çevresine",
+   "Mars’ın yüzeyine",
+   "Venüs’ün yörüngesine",
+   "Güneş’in yakınına"
+  ],
+  "explanation": "Astronotlar Ay’ın arkasından dolaştı ve Dünya’dan en uzağa giden insanlar oldu.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Kasım 2025’te açılan Büyük Mısır Müzesi hangi ünlü yapıların yanındadır?",
+  "options": [
+   "Piramitlerin",
+   "Eyfel Kulesi’nin",
+   "Çin Seddi’nin",
+   "Kolezyum’un"
+  ],
+  "explanation": "Müze, Gize piramitlerinin hemen yakınındadır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Aralık 2026’da UNESCO’nun kültürel miras listesine giren tatlımız hangisidir?",
+  "options": [
+   "Baklava",
+   "Lokum",
+   "Sütlaç",
+   "Aşure"
+  ],
+  "explanation": "Aynı yıl yoğurt da listeye eklendi.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "Bulgaristan, 1 Ocak 2026’da hangi para birimini kullanmaya başladı?",
+  "options": [
+   "Euro",
+   "Dolar",
+   "Sterlin",
+   "Lira"
+  ],
+  "explanation": "Bulgaristan’ın eski para birimi “leva” idi.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da dünyanın en kalabalık ülkesi hangisidir?",
+  "options": [
+   "Hindistan",
+   "Çin",
+   "Endonezya",
+   "Rusya"
+  ],
+  "explanation": "Hindistan’ın nüfusu 1,4 milyarı geçer. Çin ikinci sıradadır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te keşfedilen ve Güneş sistemi dışından gelen “3I/ATLAS” nedir?",
+  "options": [
+   "Bir kuyruklu yıldız",
+   "Bir gezegen",
+   "Bir uydu",
+   "Bir kara delik"
+  ],
+  "explanation": "Cismi, Şili’deki bir teleskop fark etti.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
+  "type": "tf",
+  "prompt": "12 Ağustos 2026’daki Güneş tutulmasında Ay, Güneş ile Dünya’nın arasına girmiştir.",
+  "options": [
+   "Doğru",
+   "Yanlış"
+  ],
+  "correct": 0,
+  "explanation": "Güneş tutulmasında Ay, Güneş’in ışığını keser ve gölgesi Dünya’ya düşer.",
+  "theme": "İlginç Bilgiler",
+  "level": "Kolay",
+  "fun": true
+ },
+ {
   "prompt": "En büyük yumurtayı hangi kuş yapar?",
   "options": [
    "Deve kuşu",
@@ -2093,19 +2782,6 @@
   "fun": true
  },
  {
-  "prompt": "Yüz ölçümü en küçük kıta hangisidir?",
-  "options": [
-   "Avustralya",
-   "Avrupa",
-   "Antarktika",
-   "Afrika"
-  ],
-  "explanation": "En büyük kıta ise Asya’dır.",
-  "theme": "İlginç Bilgiler",
-  "level": "Orta",
-  "fun": true
- },
- {
   "prompt": "Yetişkin bir insanda yaklaşık kaç kemik vardır?",
   "options": [
    "206",
@@ -2114,19 +2790,6 @@
    "406"
   ],
   "explanation": "Bebeklerde daha çok kemik vardır, büyürken bazıları kaynaşır.",
-  "theme": "İlginç Bilgiler",
-  "level": "Orta",
-  "fun": true
- },
- {
-  "prompt": "Deniz seviyesine göre dünyanın en yüksek dağı hangisidir?",
-  "options": [
-   "Everest",
-   "Ağrı",
-   "Kilimanjaro",
-   "Erciyes"
-  ],
-  "explanation": "Everest yaklaşık 8.849 metredir.",
   "theme": "İlginç Bilgiler",
   "level": "Orta",
   "fun": true
@@ -2171,19 +2834,6 @@
   "fun": true
  },
  {
-  "prompt": "Geniş ve parlak halkalarıyla tanınan gezegen hangisidir?",
-  "options": [
-   "Satürn",
-   "Mars",
-   "Venüs",
-   "Merkür"
-  ],
-  "explanation": "Halkalar buz ve kaya parçalarından oluşur.",
-  "theme": "İlginç Bilgiler",
-  "level": "Orta",
-  "fun": true
- },
- {
   "type": "tf",
   "prompt": "Bal, uygun koşullarda çok uzun yıllar bozulmadan kalabilir.",
   "options": [
@@ -2205,6 +2855,97 @@
   ],
   "correct": 1,
   "explanation": "Domates çiçekten oluşur ve tohum taşır. Bu yüzden bilimsel olarak meyvedir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da Birleşmiş Milletler iklim zirvesi COP31 hangi ilimizde yapıldı?",
+  "options": [
+   "Antalya",
+   "İzmir",
+   "Ankara",
+   "Trabzon"
+  ],
+  "explanation": "Ülkeler bu zirvede iklim değişikliğine karşı atılacak adımları konuşur.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te doğal ortamında ilk kez canlı olarak filme alınan deniz hayvanı hangisidir?",
+  "options": [
+   "Kolosal kalamar",
+   "Kambur balina",
+   "Deniz atı",
+   "Çekiç başlı köpek balığı"
+  ],
+  "explanation": "Görüntülenen yavru yaklaşık 30 santimetreydi. Yetişkinleri metrelerce olur.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da dünyanın en yüksek kilisesi olan Sagrada Família hangi şehirdedir?",
+  "options": [
+   "Barselona",
+   "Roma",
+   "Paris",
+   "Lizbon"
+  ],
+  "explanation": "Yapımına 1882’de başlanan kilise 172,5 metreye ulaştı.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da uzaya fırlatılan “Roman” nedir?",
+  "options": [
+   "Bir uzay teleskobu",
+   "Bir Ay aracı",
+   "Bir uzay istasyonu",
+   "Bir hava durumu uydusu"
+  ],
+  "explanation": "Teleskop, adını NASA’nın ilk baş astronomu Nancy Grace Roman’dan alır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te açılan, dünyanın en yüksek köprüsü hangi ülkededir?",
+  "options": [
+   "Çin",
+   "Japonya",
+   "ABD",
+   "Fransa"
+  ],
+  "explanation": "Huajiang Köprüsü, nehrin 625 metre üzerinden geçer.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "12 Ağustos 2026’daki tam Güneş tutulması hangi ülkeden izlenebildi?",
+  "options": [
+   "İspanya",
+   "Hindistan",
+   "Avustralya",
+   "Brezilya"
+  ],
+  "explanation": "Tam tutulma Grönland ve İzlanda’dan da görüldü.",
+  "theme": "İlginç Bilgiler",
+  "level": "Orta",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te açılan Büyük Mısır Müzesi’nde mezar hazinesinin tamamı ilk kez bir arada sergilenen firavun kimdir?",
+  "options": [
+   "Tutankamon",
+   "II. Ramses",
+   "Keops",
+   "Kleopatra"
+  ],
+  "explanation": "Tutankamon’un mezarı 1922’de bulunmuştu.",
   "theme": "İlginç Bilgiler",
   "level": "Orta",
   "fun": true
@@ -2244,45 +2985,6 @@
    "Neptün"
   ],
   "explanation": "Venüs yaklaşık 243 günde döner, 225 günde Güneş’i dolanır.",
-  "theme": "İlginç Bilgiler",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Yüz ölçümü en küçük ülke hangisidir?",
-  "options": [
-   "Vatikan",
-   "Monako",
-   "Malta",
-   "Lüksemburg"
-  ],
-  "explanation": "Vatikan, Roma şehrinin içindedir ve yarım kilometrekareden küçüktür.",
-  "theme": "İlginç Bilgiler",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Dünyanın en derin yeri olan Mariana Çukuru hangi okyanustadır?",
-  "options": [
-   "Büyük Okyanus",
-   "Atlas Okyanusu",
-   "Hint Okyanusu",
-   "Kuzey Buz Denizi"
-  ],
-  "explanation": "Derinliği yaklaşık 11 kilometredir, Everest bile içine sığar.",
-  "theme": "İlginç Bilgiler",
-  "level": "Zor",
-  "fun": true
- },
- {
-  "prompt": "Vücudumuzun en küçük kemiği nerededir?",
-  "options": [
-   "Kulakta",
-   "Burunda",
-   "Parmakta",
-   "Ayakta"
-  ],
-  "explanation": "Üzengi kemiği yalnız yaklaşık 3 milimetredir.",
   "theme": "İlginç Bilgiler",
   "level": "Zor",
   "fun": true
@@ -2335,6 +3037,84 @@
   ],
   "correct": 1,
   "explanation": "Yüksek yapılara bir yılda birçok kez yıldırım düşebilir.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "Artemis II’nin 2026’da geçtiği “Dünya’dan en uzağa giden insanlar” rekoru hangi göreve aitti?",
+  "options": [
+   "Apollo 13",
+   "Apollo 11",
+   "Gemini 4",
+   "Vostok 1"
+  ],
+  "explanation": "Artemis II, Dünya’dan yaklaşık 407 bin kilometre uzaklaştı.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "“3I/ATLAS”, Güneş sistemi dışından geldiği bilinen kaçıncı cisimdir?",
+  "options": [
+   "Üçüncü",
+   "Birinci",
+   "Onuncu",
+   "Yirminci"
+  ],
+  "explanation": "Ondan önce Oumuamua (2017) ve Borisov (2019) bulunmuştu.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2025’te Çin’de açılan dünyanın en yüksek köprüsü, nehrin kaç metre üzerindedir?",
+  "options": [
+   "625",
+   "125",
+   "225",
+   "1250"
+  ],
+  "explanation": "Köprü sayesinde iki saatlik yol yaklaşık iki dakikaya indi.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Nobel Edebiyat Ödülü’nü kazanan Anne Carson hangi ülkedendir?",
+  "options": [
+   "Kanada",
+   "Norveç",
+   "İrlanda",
+   "Avustralya"
+  ],
+  "explanation": "Carson; şiir, deneme ve çevirileriyle tanınır.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026’da dünyanın en yüksek kilisesi olan Sagrada Família’nın mimarı kimdir?",
+  "options": [
+   "Antoni Gaudí",
+   "Mimar Sinan",
+   "Michelangelo",
+   "Le Corbusier"
+  ],
+  "explanation": "Gaudí 1926’da öldü. Kilise, ölümünün yüzüncü yılında bu yüksekliğe ulaştı.",
+  "theme": "İlginç Bilgiler",
+  "level": "Zor",
+  "fun": true
+ },
+ {
+  "prompt": "2026 Nobel Fizik Ödülü, nötrinoları gözleyen IceCube ile ilgilidir. IceCube nerededir?",
+  "options": [
+   "Güney Kutbu’nda",
+   "Sahra Çölü’nde",
+   "Ay’da",
+   "Everest Dağı’nda"
+  ],
+  "explanation": "Algılayıcılar, buzun derinliklerine yerleştirilmiştir. “Ice cube”, buz küpü demektir.",
   "theme": "İlginç Bilgiler",
   "level": "Zor",
   "fun": true

@@ -177,15 +177,17 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
   }
 });
 
-test('fun questions: 6 topics × 3 levels × 10, safe format, up to date', () => {
+test('fun questions: 6 topics × 40 (13 easy, 14 medium, 13 hard), half of them current, safe format, up to date', () => {
   const fun = JSON.parse(readFileSync(new URL('../src/fun.json', import.meta.url), 'utf8')) as FunQuestion[];
-  assert.equal(fun.length, 180);
-  assert.equal(new Set(fun.map((q) => q.prompt)).size, 180);
+  assert.equal(fun.length, 240);
+  assert.equal(new Set(fun.map((q) => q.prompt)).size, 240);
   const topics = [...new Set(fun.map((q) => q.theme))];
   assert.equal(topics.length, 6);
   for (const t of topics) for (const level of LEVELS) {
     const mine = fun.filter((q) => q.theme === t && q.level === level);
-    assert.deepEqual([mine.length, mine.filter((q) => q.type === 'tf').length], [10, 2], `${t} ${level}`);
+    assert.equal(mine.length, level === 'Orta' ? 14 : 13, `${t} ${level}`);
+    const tf = mine.filter((q) => q.type === 'tf');
+    assert.ok(tf.length <= 4 && new Set(tf.map((q) => q.correct)).size === 2, `${t} ${level}: a true and a false sentence`);
   }
   const files = readdirSync(new URL('../scripts/fun/', import.meta.url)).sort();
   assert.deepEqual(files.flatMap((f) => parseOwn(readFileSync(new URL(`../scripts/fun/${f}`, import.meta.url), 'utf8'), () => undefined).map((q) => [q.theme, q.prompt, q.options, q.explanation])), fun.map((q) => [q.level, q.prompt, q.options, q.explanation]), 'run node scripts/make-fun.ts');
@@ -232,7 +234,7 @@ test('a whole game of fun questions: chosen topics, easy to hard when mixed, wit
       assert.equal(new Set(game.map((q) => q.prompt)).size, count);
     }
   assert.equal(new Set(pickFun(fun, topics, 'Zor', 6).map((q) => q.theme)).size, 6);
-  assert.equal(pickFun(fun, topics.slice(0, 1), 'Zor', 20).length, 10);
+  assert.equal(pickFun(fun, topics.slice(0, 1), 'Zor', 20).length, 13);
   const old = new Set(fun.filter((_, i) => i % 2 === 0).map((q) => q.prompt));
   assert.ok(pickFun(fun, topics, MIXED, 20, old).every((q) => !old.has(q.prompt)));
   assert.deepEqual(pickFun(fun, [], MIXED, 5), []);
