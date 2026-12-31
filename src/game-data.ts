@@ -13,7 +13,7 @@ export type GameState = {
   fun?: boolean;
   nextFun?: boolean;
   title: string;
-  question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string };
+  question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string; own?: boolean };
   startedAt?: number;
   durationMs?: number;
   /** Only from 'reveal' on. */
@@ -27,7 +27,7 @@ export type GameState = {
   top?: TopRow[];
 };
 /** One learning outcome (or theme) at the end of a game: the student's own answers and, without names, the class. */
-export type OwnTarget = { target: string; name: string; text: string; right: number; of: number; classRight: number; classAnswered: number };
+export type OwnTarget = { own?: boolean; target: string; name: string; text: string; right: number; of: number; classRight: number; classAnswered: number };
 export type Result = { name: string; total?: number; rank?: number; of?: number; team?: number; teamRank?: number; teamsOf?: number; teamPoints?: number; poolId?: string; targets?: OwnTarget[]; last?: { index: number; answered: boolean; right: boolean; points: number } };
 export type Live = { players: number; answered: number };
 export const numberText = (s: GameState): string => (s.fun ? 'Eğlence molası · puan yok' : `Soru ${s.no ?? s.index + 1} / ${s.total ?? s.count}`);

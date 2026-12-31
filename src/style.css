@@ -138,6 +138,18 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .b-top li:last-child { border-bottom: 0; }
 .b-top li span:first-child { width: 1.4em; } .b-top li span:nth-child(2) { flex: 1; overflow-wrap: anywhere; }
 .b-top .first { color: var(--yellow); }
+/* The teacher's own questions */
+.form textarea { width: 100%; padding: 12px 16px; border: 3px solid #a9c0b5; border-radius: 8px; background: var(--deep); color: inherit; font: inherit; font-size: 21px; line-height: 1.3; resize: vertical; } .form textarea::placeholder { color: #a9c0b5; }
+.own-form { gap: 10px; } .own-form > label, .own-form legend { padding: 0; font-size: 22px; line-height: 1.2; font-weight: 800; } .own-form > label:not(:first-child) { margin-top: 12px; }
+.own-form input:not([type='radio']) { font-size: 21px; } .own-form fieldset { display: flex; flex-direction: column; gap: 10px; margin: 12px 0 0; padding: 0; border: 0; } .own-form legend { margin-bottom: 8px; }
+.own-option { display: flex; align-items: center; gap: 10px; } .own-option.on input:not([type='radio']) { border-color: var(--yellow); }
+.own-mark { flex: none; display: flex; align-items: center; gap: 12px; min-height: 58px; cursor: pointer; font-weight: 800; } .own-mark.wide { flex: 1; font-size: 21px; } .own-form input[type='radio'] { flex: none; width: 30px; height: 30px; margin: 0; accent-color: var(--yellow); }
+.own-buttons .btn { flex: 1 1 200px; } .own-source > .btn { align-self: flex-start; }
+.own-question { display: flex; flex-direction: column; gap: 8px; } .own-question .prompt { padding: 0; font-size: 20px; } .prompt, .b-question h1, .own-question p, .b-explain { overflow-wrap: anywhere; } .own-right { color: var(--yellow); }
+.mini { width: 100%; overflow: hidden; border-radius: 8px; border: 2px solid var(--line); } .mini .board { transform-origin: 0 0; }
+
+@media (max-width: 420px) { .brand .back + .brand-name { font-size: 22px; } .brand-right { font-size: 15px; line-height: 1.2; text-align: right; } }
+
 /* Team race */
 .team-tag, .team-name { display: inline-flex; align-items: center; gap: .35em; } .team-tag { padding: 4px 14px; border: 2px solid; border-radius: 10px; font-weight: 800; }
 .team-setup .small { margin-top: 10px; }

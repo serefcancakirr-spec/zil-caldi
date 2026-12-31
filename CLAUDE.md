@@ -19,6 +19,11 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- Own questions "Sorularım" (31 Dec 2026; samples and 1A 2A 3A approved): a teacher writes own questions (four options or true/false, text only) per grade and subject; setup
+  "Sorular nereden gelsin?" = Hazır sorular / Benim sorularım / Karışık (own ones first, the rest ready), own topics can be ticked off. Saved in the account: `own/<uid>/<pool>/<id>`
+  (only that teacher reads and writes; NEW DATABASE RULES, the teacher must paste them once). `src/own-model.ts` (pure: limits, `checkDraft`, `pickLesson`), `src/own-questions.tsx`
+  (list, form, "Tahtada gör"), `src/board-question.tsx` (the question as on the board; own questions are measured, `fitted`). In results an own topic has the code `*` (`OWN`), so it
+  never mixes with a ready theme, and it has no "çalış" link. LIMITS must match `database.rules.json`. Tests: `own-model`, `own`, `rules`, `board` (fullest own questions).
 - Team race (31 Dec 2026; samples and 1A 2A 3A approved): "Takım yarışı" on the teacher's setup (off / 2 / 3 / 4). Teams Tebeşir, Silgi, Cetvel, Pergel (`src/teams.tsx`: name,
   colour, drawing). `nextTeam` puts everyone who joins in the smallest team; team points = average of the members, one decimal (`teamStandings`). During the game the board
   shows only the teams, at the end also the best three students. Who is in which team: `host/teams`, `lobby/teams` (same order as the names), `results/<uid>/team…`. No new database

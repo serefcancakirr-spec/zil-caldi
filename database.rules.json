@@ -43,6 +43,28 @@
       }
     },
 
+    // A teacher's own questions: own/<uid>/<subject, e.g. 9-ingilizce>/<id>. Nobody else reads them.
+    "own": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$pool": {
+          ".validate": "$pool.matches(/^[0-9]{1,2}-[a-z-]{2,30}$/)",
+          "$id": {
+            ".write": "auth != null && auth.uid === $uid && root.child('teachers').child(auth.uid).val() === true",
+            ".validate": "newData.hasChildren(['type', 'prompt', 'at']) && ((newData.child('type').val() === 'mc' && newData.child('options').hasChildren(['0', '1', '2', '3']) && !newData.child('correct').exists()) || (newData.child('type').val() === 'tf' && newData.child('correct').exists() && !newData.child('options').exists()))",
+            "type": { ".validate": "newData.isString()" },
+            "prompt": { ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 400" },
+            "options": { "$i": { ".validate": "$i.matches(/^[0-3]$/) && newData.isString() && newData.val().length >= 1 && newData.val().length <= 80" } },
+            "correct": { ".validate": "newData.val() === 0 || newData.val() === 1" },
+            "explanation": { ".validate": "newData.isString() && newData.val().length <= 250" },
+            "topic": { ".validate": "newData.isString() && newData.val().length <= 50" },
+            "at": { ".validate": "newData.isNumber() && newData.val() <= now" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    },
+
     // The code of the teacher's open game, so that a refreshed tablet finds it again.
     "hosts": {
       "$uid": {

@@ -3,11 +3,13 @@ import { onValue, ref } from 'firebase/database';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Ask, goHome, useBack } from './back.tsx';
 import { auth, db, signInTeacher } from './firebase.ts';
-import { LEVELS, levelFor, pickQuestions, showCode, targetOf, withFun, type Level, type Pool } from './game-model.ts';
+import { LEVELS, levelFor, NO_TOPIC, OWN, showCode, targetOf, withFun, type Level, type Pool, type SeedQuestion } from './game-model.ts';
 import { numberText } from './game-data.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
 import { SoloQr, JoinQr } from './qr.tsx';
+import { ownList, pickLesson, seedOf, type OwnAll, type Source } from './own-model.ts';
+import { OwnQuestions } from './own-questions.tsx';
 import { InstallApp } from './install.tsx';
 import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
 import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue, Prompt } from './shared.tsx';
@@ -138,10 +140,10 @@ function Desk({ uid }: { uid: string }) {
       key={preset?.poolId ?? ''}
       preset={preset}
       error={error}
-      start={async (poolId, pool, targets, count, seconds, fun, teams) => {
+      uid={uid}
+      start={async (poolId, pool, lesson, seconds, fun, teams) => {
         setError('');
         try {
-          const lesson = pickQuestions(pool, targets, count, readPlayed());
           const questions = fun ? withFun(lesson, await loadFun(), fun, readPlayed(FUN)) : lesson;
           game.current = await HostGame.create(uid, poolId, { title: `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, teams, setView);
           addPlayed(lesson.map((q) => q.prompt));
@@ -154,13 +156,20 @@ function Desk({ uid }: { uid: string }) {
   );
 }
 
-type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number, fun: Level | null, teams: number) => Promise<void>;
+type Start = (poolId: string, pool: Pool, lesson: SeedQuestion[], seconds: number, fun: Level | null, teams: number) => Promise<void>;
 
-function Setup({ owner, waiting, people, preset, error, start }: { owner: boolean; waiting: number; people: () => void; preset: Preset | null; error: string; start: Start }) {
+const isOwn = (target: string) => target.endsWith(`|${OWN}`);
+
+function Setup({ uid, owner, waiting, people, preset, error, start }: { uid: string; owner: boolean; waiting: number; people: () => void; preset: Preset | null; error: string; start: Start }) {
   const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
   const [poolId, setPoolId] = useState(preset?.poolId ?? '');
   const [pool, setPool] = useState<Pool | null>(null);
-  const [chosen, setChosen] = useState<Set<string>>(new Set(preset?.targets));
+  const [chosen, setChosen] = useState<Set<string>>(new Set(preset?.targets.filter((t) => !isOwn(t))));
+  const [source, setSource] = useState<Source>(() => (!preset?.targets.some(isOwn) ? 'ready' : preset.targets.every(isOwn) ? 'own' : 'mix'));
+  /** The own topics of the last game that were difficult; empty = all own questions. */
+  const [ownTopics, setOwnTopics] = useState<string[]>(preset?.targets.filter(isOwn) ?? []);
+  const [writing, setWriting] = useState(false);
+  const ownAll = useValue<OwnAll>(`own/${uid}`);
   const [count, setCount] = useState(10);
   const [seconds, setSeconds] = useState(30);
   const [teams, setTeams] = useState(0);
@@ -189,7 +198,17 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
       return { theme, targets, size: mine.length };
     });
   }, [pool]);
-  const available = pool ? pool.questions.filter((q) => chosen.has(targetOf(q))).length : 0;
+  const mine = ownList(ownAll, poolId).map(seedOf);
+  const ownThemes = [...new Set(mine.map(targetOf))];
+  const picked = ownTopics.length > 0 ? mine.filter((q) => ownTopics.includes(targetOf(q))) : mine;
+  const ready = pool ? pool.questions.filter((q) => chosen.has(targetOf(q))).length : 0;
+  const available = (source === 'ready' ? 0 : picked.length) + (source === 'own' ? 0 : ready);
+  const told =
+    source === 'own' ? (mine.length === 0 ? 'Bu derste henüz sorun yok. Önce soru yaz.' : available < count ? `${available} sorun var, oyun ${available} soruluk olur.` : `${available} sorun var, oyuna ${count} tanesi gelir.`)
+    : available === 0 ? 'Önce en az bir tema seç.'
+    : available < count ? `Seçtiğin yerde ${available} soru var, oyun ${available} soruluk olur.${source === 'mix' && ready === 0 ? ' Hazır soru için tema seç.' : ''}`
+    : source === 'mix' ? `Oyuna ${Math.min(picked.length, count)} soru senden, ${Math.max(0, count - picked.length)} soru hazırlardan gelir.`
+    : `Seçtiğin yerde ${available} soru var. Her çıktıdan sırayla soru gelir.`;
   const toggle = (targets: string[], on: boolean) =>
     setChosen((old) => {
       const next = new Set(old);
@@ -199,7 +218,9 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
   const choosePool = (id: string) => {
     setPoolId(id);
     setChosen(new Set());
+    setOwnTopics([]);
   };
+  if (writing) return <OwnQuestions uid={uid} all={ownAll} start={poolId} back={() => setWriting(false)} />;
 
   return (
     <main className="page">
@@ -217,6 +238,34 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
       {grade && <Picks label="Ders" values={POOLS.filter((p) => p.grade === grade).map((p) => p.id)} value={poolId} show={(id) => POOLS.find((p) => p.id === id)!.subject} choose={choosePool} />}
       {failed && <p className="error">Sorular yüklenemedi. İnterneti kontrol edip dersi yeniden seç.</p>}
       {pool && (
+        <section className="card block own-source">
+          <Picks label="Sorular nereden gelsin?" values={['ready', 'own', 'mix'] as const} value={source} show={(s) => ({ ready: 'Hazır sorular', own: 'Benim sorularım', mix: 'Karışık' })[s]} choose={setSource} />
+          <p className="small">
+            {mine.length === 0 ? 'Bu derste henüz sorun yok.' : `Bu derste ${mine.length} sorun var.`}
+            {source === 'mix' && ' Oyuna önce senin soruların girer, kalanı hazır sorulardan tamamlanır.'}
+          </p>
+          {source !== 'ready' && ownThemes.length > 1 && (
+            <div className="block" data-testid="own-topics">
+              <p className="strong">Konularım</p>
+              {ownThemes.map((target) => {
+                const on = ownTopics.length === 0 || ownTopics.includes(target);
+                const next = (ownTopics.length === 0 ? ownThemes : ownTopics.filter((t) => ownThemes.includes(t))).filter((t) => t !== target);
+                return (
+                  <label className="check" key={target}>
+                    <input type="checkbox" checked={on} disabled={on && next.length === 0} onChange={() => setOwnTopics(on ? next : [...next, target])} />
+                    <span>{target === `${NO_TOPIC}|${OWN}` ? 'Konu yazmadıklarım' : target.split('|')[0]}</span>
+                    <span className="small">{mine.filter((q) => targetOf(q) === target).length} soru</span>
+                  </label>
+                );
+              })}
+            </div>
+          )}
+          <button className="btn light small-btn" onClick={() => { setWriting(true); scrollTo(0, 0); }}>
+            {mine.length === 0 ? 'Kendi sorunu yaz' : 'Sorularımı aç'}
+          </button>
+        </section>
+      )}
+      {pool && source !== 'own' && (
         <section className="block">
           <div className="block-head">
             <h2>{Object.keys(pool.outcomes).length > 0 ? 'Yazılıda çıkacak tema ve öğrenme çıktıları' : 'Yazılıda çıkacak konular'}</h2>
@@ -273,13 +322,13 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
           </section>
           <div className="bottom">
             {error && <p className="error">{error}</p>}
-            <p className="small">{chosen.size === 0 ? 'Önce en az bir tema seç.' : available < count ? `Seçtiğin yerde ${available} soru var, oyun ${available} soruluk olur.` : `Seçtiğin yerde ${available} soru var. Her çıktıdan sırayla soru gelir.`}</p>
+            <p className="small">{told}</p>
             <button
               className="btn"
               disabled={busy || available === 0}
               onClick={async () => {
                 setBusy(true);
-                await start(poolId, pool, [...chosen], count, seconds, fun ? (level ?? levelFor(grade)) : null, teams);
+                await start(poolId, pool, pickLesson(source, pool, [...chosen], picked, count, readPlayed()), seconds, fun ? (level ?? levelFor(grade)) : null, teams);
                 setBusy(false);
               }}
             >

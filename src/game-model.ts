@@ -14,12 +14,14 @@ export type SeedQuestion = {
   outcome?: string;
   /** A break between lesson questions: no points, not in the class results. */
   fun?: boolean;
+  /** Written by the teacher who opened the game. */
+  own?: boolean;
 };
 /** One grade and subject: src/questions/<grade>-<subject>.json */
 export type Pool = { grade: string; subject: string; themes: string[]; outcomes: Record<string, string>; questions: SeedQuestion[] };
 export type QuestionSet = { title: string; questions: SeedQuestion[]; outcomes: Record<string, string> };
 /** A question as it is played: options in their final order. */
-export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string; fun?: boolean };
+export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string; fun?: boolean; own?: boolean };
 export type Answer = { choice: number; at: number };
 /** One graded answer: chosen option, points and, for a right answer, the milliseconds it took. */
 export type Graded = { c: number; p: number; t?: number };
@@ -44,7 +46,7 @@ export const mix = <T>(items: T[], random: () => number = Math.random): T[] => {
 
 /** A question of an English subject says True / False. Only the words shown change: saved mistakes are found by the text in the question files. */
 export const prepare = (seed: SeedQuestion, poolId = '', random: () => number = Math.random): PlayQuestion => {
-  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}), ...(seed.fun ? { fun: true } : {}) };
+  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}), ...(seed.fun ? { fun: true } : {}), ...(seed.own ? { own: true } : {}) };
   if (seed.type === 'tf') return { type: 'tf', ...common, options: poolId.endsWith('-ingilizce') && !seed.fun ? ['True', 'False'] : ['Doğru', 'Yanlış'], correct: seed.correct ?? 0 };
   const order = mix(seed.options.map((_, i) => i), random);
   return { type: 'mc', ...common, options: order.map((i) => seed.options[i]), correct: order.indexOf(0) };
@@ -128,8 +130,14 @@ export const newCode = (random: () => number = Math.random): string => String(10
 /** 3845 → "3 845" */
 export const showPoints = (n: number): string => String(n).replace(/\B(?=(\d{3})+$)/g, ' ');
 
+/** Stands for the outcome code of a teacher's own question, so that its topic never mixes with a ready theme of the same name. */
+export const OWN = '*';
+/** The theme of an own question without a topic. */
+export const NO_TOPIC = 'Öğretmenin soruları';
 /** What a question practises: theme and learning outcome (the theme alone when there is no code). */
-export const targetOf = (q: { theme: string; outcome?: string }): string => `${q.theme}|${q.outcome ?? ''}`;
+export const targetOf = (q: { theme: string; outcome?: string; own?: boolean }): string => `${q.theme}|${q.own ? OWN : (q.outcome ?? '')}`;
+/** The small line under a question. */
+export const labelOf = (q: { theme: string; outcome?: string; own?: boolean }, title: string): string => (q.own ? `${q.theme === NO_TOPIC ? title : q.theme} · Öğretmenin sorusu` : q.outcome ? `${q.theme} · ${q.outcome}` : q.theme);
 
 /**
  * Questions for one game: one from each chosen target in turn, so that every chosen outcome is practised before any

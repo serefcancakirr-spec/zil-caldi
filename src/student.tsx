@@ -162,7 +162,7 @@ function InGame({ code, uid }: { code: string; uid: string }) {
           <section className="card slate verdict">
           <h1>{last.right ? 'Doğru ✓' : last.answered ? 'Bu sefer olmadı' : 'Süre yetmedi'}</h1>
           <p className="gain">{last.right ? (state.fun ? 'Bu soru eğlence içindi, puan yok.' : `+${showPoints(last.points)} puan`) : `Doğrusu: ${right}`}</p>
-          <p className="lead">{state.explanation}</p>
+          {state.explanation && <p className="lead">{state.explanation}</p>}
           </section>
           <Score result={result} />
           {result?.team !== undefined && <TeamTag team={result.team} />}
@@ -245,9 +245,11 @@ function Targets({ result }: { result: Result | null | undefined }) {
               Sınıf: {t.classAnswered} cevaptan {t.classRight} doğru
             </span>
           </p>
-          <a className={`btn small-btn ${t.right < t.of ? '' : 'light'}`} href={practiceLink(result.poolId!, t.target)} aria-label={`${t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}: ${t.name}`}>
-            {t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}
-          </a>
+          {!t.own && (
+            <a className={`btn small-btn ${t.right < t.of ? '' : 'light'}`} href={practiceLink(result.poolId!, t.target)} aria-label={`${t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}: ${t.name}`}>
+              {t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}
+            </a>
+          )}
         </div>
       ))}
       {!all && targets.length > FIRST && (

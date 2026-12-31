@@ -9,7 +9,7 @@ test('every question fits on the board, also the longest ones', { timeout: 18000
   const dir = new globalThis.URL('../src/questions/', import.meta.url);
   const host = await connect('fits');
   crowd.push(host);
-  type Q = { type?: string; prompt: string; options: string[]; explanation: string };
+  type Q = { own?: boolean; type?: string; prompt: string; options: string[]; explanation: string };
   const all = readdirSync(dir).filter((f) => f !== 'index.json').flatMap((f) => (JSON.parse(readFileSync(new globalThis.URL(f, dir), 'utf8')).questions as Q[]).map((q) => ({ f, q })));
   const size = (q: Q) => q.prompt.length + 40 * (q.prompt.split('\n').length - 1) + 4 * Math.max(...q.options.map((o) => o.length));
   const pick = [...all.sort((a, b) => size(b.q) - size(a.q)).slice(0, 60), ...[...all].sort((a, b) => b.q.explanation.length - a.q.explanation.length).slice(0, 15), ...all.filter(({ q }) => q.type === 'tf')];
@@ -30,13 +30,19 @@ test('every question fits on the board, also the longest ones', { timeout: 18000
     for (const { f, q } of mine) {
       for (const phase of ['question', 'reveal']) {
         const label = `${++index}`;
-        await admin(`games/${code}/state`, { phase, index, count: 999, title: 't', question: { type: q.type ?? 'mc', prompt: q.prompt, options: q.options, label }, startedAt: Date.now(), durationMs: 60000, correct: 0, counts: [30, 1, 2, 3].slice(0, q.options.length), explanation: q.explanation });
+        await admin(`games/${code}/state`, { phase, index, count: 999, title: 't', question: { type: q.type ?? 'mc', prompt: q.prompt, options: q.options, label, ...(q.own ? { own: true } : {}) }, startedAt: Date.now(), durationMs: 60000, correct: 0, counts: [30, 1, 2, 3].slice(0, q.options.length), explanation: q.explanation });
         await board.getByText(`Soru ${index + 1} / 999`).waitFor();
         await fits(board, `${f} ${phase} ${q.prompt.slice(0, 50)}`).catch((e: Error) => bad.push(e.message));
         if (!seen && phase === 'question' && q.prompt.startsWith('Zeytin ağacı yüzlerce')) { seen = true; await board.screenshot({ path: new globalThis.URL('out/6c-tahta-uzun-soru.png', import.meta.url).pathname }); }
       }
     }
   };
+  // The fullest questions a teacher can write (see LIMITS in src/own-model.ts).
+  const words = (n: number) => 'Öğrenciler güzel sözcüklerle uzun bir cümle yazdı, '.repeat(20).slice(0, n - 1) + 'n';
+  const own = (prompt: string, option: number, explanation = 250, type = 'mc') => ({ f: 'own', q: { own: true, type, prompt, options: type === 'tf' ? ['Doğru', 'Yanlış'] : [1, 2, 3, 4].map((n) => `${n} ${words(option - 2)}`), explanation: words(explanation) } });
+  const lines = (n: number, length: number) => Array.from({ length: n }, () => words(length)).join('\n');
+  for (const option of [5, 24, 40, 60, 80]) for (const prompt of [words(20), words(110), words(150), words(151), words(400), lines(3, 49), lines(4, 30), lines(8, 5), lines(8, 49)]) pick.push(own(prompt, option));
+  pick.push(own(words(400), 0, 250, 'tf'), own('W'.repeat(400), 80), own(words(100), 80, 0));
   await Promise.all([0, 1, 2].map((n) => run(`55555${n}`, pick.filter((_, i) => i % 3 === n))));
   console.log(`${pick.length} questions on the board`);
   assert.deepEqual(bad, []);

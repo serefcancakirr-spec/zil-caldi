@@ -79,6 +79,24 @@ test('someone taken out cannot come back; closing deletes everything', async () 
   await no(set(g(a, `players/${a.uid}`), { name: 'Ada', at: serverTimestamp() }), 'joins a deleted game');
 });
 
+test('own questions: only the teacher who wrote them, only complete ones', async () => {
+  const fine = { type: 'mc', prompt: 'Soru?', options: ['a', 'b', 'c', 'd'], at: serverTimestamp() };
+  const own = (who: typeof a, uid: string, id = 'q1') => ref(who.db, `own/${uid}/9-ingilizce/${id}`);
+  await no(set(own(a, a.uid), fine), 'a student writes questions');
+  await no(set(own(other, teacher.uid), fine), 'writes for another teacher');
+  for (const [why, bad] of Object.entries({ 'three options': { ...fine, options: ['a', 'b', 'c'] }, 'five options': { ...fine, options: ['a', 'b', 'c', 'd', 'e'] }, 'an empty option': { ...fine, options: ['a', '', 'c', 'd'] }, 'a long option': { ...fine, options: ['a', 'b', 'c', 'x'.repeat(81)] }, 'a long prompt': { ...fine, prompt: 'x'.repeat(401) }, 'another type': { ...fine, type: 'x' }, 'an extra field': { ...fine, name: 'x' }, 'no answer': { type: 'tf', prompt: 'Soru', at: serverTimestamp() }, 'a wrong answer number': { type: 'tf', prompt: 'Soru', correct: 2, at: serverTimestamp() } }))
+    await no(set(own(teacher, teacher.uid), bad), why);
+  await no(set(ref(teacher.db, `own/${teacher.uid}/başka`), { q1: fine }), 'another place');
+  await set(own(teacher, teacher.uid), { ...fine, explanation: 'x', topic: 'y' });
+  await set(own(teacher, teacher.uid, 'q2'), { type: 'tf', prompt: 'Soru', correct: 1, at: serverTimestamp() });
+  await no(get(own(other, teacher.uid)), 'another teacher reads');
+  await no(get(own(a, teacher.uid)), 'a student reads');
+  await no(get(ref(teacher.db, 'own')), 'reads everyone’s');
+  assert.equal(Object.keys((await get(ref(teacher.db, `own/${teacher.uid}/9-ingilizce`))).val()).length, 2);
+  await remove(own(teacher, teacher.uid));
+  await remove(own(teacher, teacher.uid, 'q2'));
+});
+
 test('teachers: ask for yourself only, and only the owner decides', async () => {
   const owner = await connect('owner');
   const fresh = await connect('teacher-new');

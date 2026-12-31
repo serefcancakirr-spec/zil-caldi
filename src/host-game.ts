@@ -3,7 +3,7 @@
 import { get, onValue, ref, remove, serverTimestamp, set, update, type Unsubscribe } from 'firebase/database';
 import { db, serverNow } from './firebase.ts';
 import type { GameState, OwnTarget, Result } from './game-data.ts';
-import { byTarget, cleanName, CLOSE_AFTER_MS, gradeAnswers, hardest, newCode, nextTeam, placeOf, ownTargets, prepare, standings, teamStandings, uniqueName, type Answer, type Graded, type Hard, type PlayQuestion, type QuestionSet, type TargetRow } from './game-model.ts';
+import { byTarget, cleanName, CLOSE_AFTER_MS, gradeAnswers, hardest, labelOf, newCode, nextTeam, OWN, ownTargets, placeOf, prepare, standings, teamStandings, uniqueName, type Answer, type Graded, type Hard, type PlayQuestion, type QuestionSet, type TargetRow } from './game-model.ts';
 
 export type HostView = { code: string; state: GameState; names: Record<string, string>; teamOf: Record<string, number>; answered: number; hard: Hard[]; targets: TargetRow[]; outcomes: Record<string, string>; poolId: string; correctText: string };
 
@@ -204,8 +204,9 @@ export class HostGame {
     }
     if (state.phase !== 'lobby' && state.phase !== 'ranking' && !onward) return;
     const index = state.index + 1;
-    const { type, prompt, options, theme, outcome } = this.questions[index];
-    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, ...(this.teamCount ? { teams: this.teamCount } : {}), question: { type, prompt, options, label: outcome ? `${theme} · ${outcome}` : theme }, startedAt: serverTimestamp() };
+    const question = this.questions[index];
+    const { type, prompt, options } = question;
+    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, ...(this.teamCount ? { teams: this.teamCount } : {}), question: { type, prompt, options, label: labelOf(question, state.title), ...(question.own ? { own: true } : {}) }, startedAt: serverTimestamp() };
     await update(this.at(''), { state: nextState, 'live/answered': 0 });
   }
 
@@ -216,6 +217,7 @@ export class HostGame {
       const targets: OwnTarget[] = ownTargets(this.questions, this.rounds, uid).map((mine) => {
         const [theme, code] = mine.target.split('|');
         const row = all.get(mine.target);
+        if (code === OWN) return { ...mine, own: true, name: theme, text: '', classRight: row?.right ?? 0, classAnswered: row?.answered ?? 0 };
         return { ...mine, name: code || theme, text: code ? this.outcomes[code] || theme : '', classRight: row?.right ?? 0, classAnswered: row?.answered ?? 0 };
       });
       changes[`results/${uid}/poolId`] = this.poolId;

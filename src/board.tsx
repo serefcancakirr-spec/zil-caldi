@@ -1,31 +1,14 @@
 import QRCode from 'qrcode';
 import { useEffect, useRef, useState } from 'react';
+import { BoardQuestion, fitted, sizeOf } from './board-question.tsx';
 import { numberText, type GameState, type Live } from './game-data.ts';
 import { cleanCode, showCode, showPoints } from './game-model.ts';
 import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
 import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
-import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Bell, Brand, Message, Offline, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
-
-/** The largest writing that fits on the slate: `--fit` goes down from 1.2 until nothing is cut off. */
-const fitted = (slate: HTMLElement | null) => {
-  if (!slate) return;
-  const measure = () => {
-    for (let fit = 120; fit >= 60; fit -= 4) {
-      slate.style.setProperty('--fit', `${fit / 100}`);
-      if (slate.scrollHeight <= slate.clientHeight) return;
-    }
-  };
-  measure();
-  void document.fonts.ready.then(measure);
-  window.addEventListener('resize', measure);
-  return () => window.removeEventListener('resize', measure);
-};
-
-/** Long texts get a smaller size so that everything stays on the screen. */
-const sizeOf = (length: number, steps: [number, string][]): string => steps.find(([max]) => length <= max)?.[1] ?? steps[steps.length - 1][1];
 
 export function Board({ code: given }: { code: string }) {
   const { uid } = useUid();
@@ -88,27 +71,10 @@ function Shown({ code, back }: { code: string; back: () => void }) {
   let body;
   if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} teams={teams ?? []} />;
   else if ((state.phase === 'question' || state.phase === 'closed') && q) {
-    const longest = Math.max(...q.options.map((o) => o.length));
-    // A long text goes over the whole width with the options under it; a list of short lines stays on the left.
-    const breaks = q.prompt.split('\n').length - 1;
-    const wide = q.prompt.length > 150 && breaks < 3;
     body = (
       <>
         <Brand right={number} />
-        <div key={`${wide} ${q.prompt}`} ref={wide ? fitted : undefined} className={`card slate b-question ${wide ? 'wide-one' : ''}`}>
-          <div>
-            <Prompt of={q} style={{ fontSize: wide ? 'calc(2.3em * var(--fit))' : sizeOf(q.prompt.length + 30 * breaks, [[60, '3.6em'], [110, '3em'], [180, '2.5em'], [260, '2.1em'], [9999, '1.75em']]) }} />
-            <p className="b-label">{q.label}</p>
-          </div>
-          <div className="b-tiles" style={{ fontSize: wide ? 'calc(2.05em * var(--fit))' : sizeOf(longest, [[24, '2.6em'], [40, '2.2em'], [60, '1.85em'], [9999, '1.65em']]) }}>
-            {q.options.map((option, i) => (
-              <div key={option} className="tile">
-                <span className="letter">{signOf(q, i)}</span>
-                <span>{option}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+        <BoardQuestion question={q} />
         <div className="b-foot">
           <TimeBar left={state.phase === 'closed' ? 0 : left} of={state.durationMs ?? 0} />
           {state.phase === 'closed' ? (
@@ -127,10 +93,10 @@ function Shown({ code, back }: { code: string; back: () => void }) {
       <>
         <Brand right={number} />
         <h1 style={{ fontSize: sizeOf(q.options[state.correct ?? 0].length, [[24, '3.2em'], [45, '2.3em'], [9999, '1.8em']]) }}>Doğru cevap: {q.options[state.correct ?? 0]}</h1>
-        <div className="card slate b-bars">
+        <div className="card slate b-bars" ref={q.own ? fitted : undefined} data-most={100}>
           {q.options.map((option, i) => (
             <div key={option} className={i === state.correct ? 'right' : ''}>
-              <span className="b-option" style={{ fontSize: sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']]) }}>{`${signOf(q, i)} ${option}`}</span>
+              <span className="b-option" style={{ fontSize: `calc(${sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']])} * var(--fit, 1))` }}>{`${signOf(q, i)} ${option}`}</span>
               <span className="b-bar">
                 <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
               </span>
@@ -225,7 +191,7 @@ function Lobby({ code, state, names, teams }: { code: string; state: GameState; 
         {qr && <img src={qr} alt="Oyuna katılma karekodu" />}
       </div>
       {state.teams ? (
-        <div key={names.join()} ref={fitted} className="b-lobby-teams" style={{ gridTemplateColumns: `repeat(${state.teams}, 1fr)` }}>
+        <div key={`${names.join()} ${teams.join()}`} ref={fitted} className="b-lobby-teams" style={{ gridTemplateColumns: `repeat(${state.teams}, 1fr)` }}>
           {TEAMS.slice(0, state.teams).map((team, i) => {
             const mine = names.filter((_, n) => teams[n] === i);
             return (

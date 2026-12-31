@@ -91,10 +91,12 @@ test('a game with three teams', { timeout: 90000 }, async () => {
   // Forty long nicknames still fit on the board, with two and with four teams.
   const long = Array.from({ length: 40 }, (_, i) => `Uzun takma ad ${i + 10}`);
   for (const teams of [2, 4]) {
-    await admin('games/666666', { meta: { hostUid: uid }, state: { phase: 'lobby', index: -1, count: 10, title: '11. sınıf Din Kültürü ve Ahlak Bilgisi', teams }, lobby: { names: long, teams: long.map((_, i) => i % teams) } });
+    await admin('games/666666', { meta: { hostUid: uid }, state: { phase: 'lobby', index: -1, count: 10, title: '11. sınıf Din Kültürü ve Ahlak Bilgisi', teams }, lobby: { names: long } });
     await board.goto(board.url().replace(/tahta\/\d+|tahta.*/, 'tahta/666666'));
     await board.getByRole('button', { name: 'Tahtayı aç' }).click();
     await board.getByText('40 kişi hazır').waitFor();
+    await admin('games/666666/lobby/teams', long.map((_, i) => i % teams)); // the names can come a moment before the teams
+    await board.getByText(`${40 / teams} kişi`, { exact: true }).first().waitFor();
     await board.waitForTimeout(200);
     await shot(board, `t9-tahta-kalabalik-${teams}`);
     await board.goto(board.url().replace('666666', ''));
