@@ -38,7 +38,7 @@ test('every question fits on the board, also the longest ones', { timeout: 18000
         if (q.photo) assert.ok((await board.locator('img.b-pic').boundingBox()).height > 200, `${phase}: the photo is too small`);
         if (q.pic) await board.locator('.b-pic').evaluate((i: HTMLImageElement) => i.decode());
         await fits(board, `${f} ${phase} ${q.prompt.slice(0, 50)}`).catch((e: Error) => bad.push(e.message));
-        if (q.pic && ['9-cog-harita-iklim', '10-mat-rasyonel', '10-kim-boru', '10-biy-solunum', '11-mat-yamuk', '11-kim-isi', '11-cog-etki', '11-cog-harita-baraj'].includes(q.pic.name)) await board.screenshot({ path: new globalThis.URL(`out/r-${q.pic.name}-${phase}.png`, import.meta.url).pathname });
+        if (q.pic && ['9-cog-harita-iklim', '10-mat-rasyonel', '10-kim-boru', '10-biy-solunum', '11-kim-isi', '8-mat-ozdeslik-1', '8-fen-egik', '8-ink-cizelge-2', '8-ink-harita-ankara', '11-cog-etki', '11-cog-harita-baraj'].includes(q.pic.name)) await board.screenshot({ path: new globalThis.URL(`out/r-${q.pic.name}-${phase}.png`, import.meta.url).pathname });
         if (!seen && phase === 'question' && q.prompt.startsWith('Zeytin ağacı yüzlerce')) { seen = true; await board.screenshot({ path: new globalThis.URL('out/6c-tahta-uzun-soru.png', import.meta.url).pathname }); }
       }
     }

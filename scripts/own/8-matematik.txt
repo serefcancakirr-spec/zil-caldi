@@ -1,0 +1,112 @@
+# @ Çarpanlar ve Katlar
+? 84 sayısının çarpan ağacı verilmiştir. A + B kaçtır?
+= 49 | 42 | 45 | 28
+! 8-mat-agac | 84’ün altında 2 ve A, A’nın altında 2 ve 21, 21’in altında 3 ve B var.
+> A = 84 : 2 = 42, B = 21 : 3 = 7 olur. Toplamları 42 + 7 = 49’dur.
+# @ Üslü İfadeler
+? Her adımda nokta sayısı iki katına çıkıyor. 6. adımdaki nokta sayısı hangisidir?
+= 2⁵ | 2⁶ | 6² | 2 · 6
+! 8-mat-uslu | 1. adımda 1, 2. adımda 2, 3. adımda 4, 4. adımda 8 nokta var.
+> 1. adımda 2⁰ = 1 nokta vardır ve üs her adımda 1 artar. 6. adımda 2⁵ = 32 nokta olur.
+# @ Kareköklü İfadeler
+? Alanı verilen karenin bir kenarı kaç cm’dir?
+= 5√2 | 2√5 | 25 | 10√5
+! 8-mat-kare | Alanı 50 cm² olan bir kare. Kenar uzunluğu soru işaretiyle gösterilmiş.
+> Kenar √50’dir. 50 = 25 · 2 olduğundan √50 = 5√2 cm bulunur.
+? Sayı doğrusundaki K noktası aşağıdakilerden hangisi olabilir?
+= √20 | √10 | √15 | √30
+! 8-mat-sayi-dogrusu | 2’den 6’ya kadar sayı doğrusu. K noktası 4 ile 5’in ortalarında.
+> 4 = √16 ve 5 = √25’tir. Verilen sayılardan yalnızca √20 bu ikisinin arasındadır.
+# @ Veri Analizi
+? Çizgi grafiğine göre sıcaklık hangi iki gün arasında en çok artmıştır?
+= Salı – Çarşamba | Pazartesi – Salı | Çarşamba – Perşembe | Perşembe – Cuma
+! 8-mat-cizgi | Beş günün sıcaklığı: pazartesi 12, salı 14, çarşamba 20, perşembe 18, cuma 22 °C.
+> Artışlar sırayla 2, 6 ve 4 derecedir; çarşambadan perşembeye ise sıcaklık düşmüştür. En büyük artış 20 − 14 = 6 derecedir.
+? Daire grafiği 180 öğrencinin sevdiği sporu gösteriyor. Futbolu kaç öğrenci seviyor?
+= 60 | 45 | 75 | 120
+! 8-mat-daire | Daire grafiğinde futbol 120°, yüzme 90°, basketbol 150°.
+> 120°, dairenin 120/360 = 1/3’üdür. 180 öğrencinin 1/3’ü 60 eder.
+# @ Basit Olayların Olma Olasılığı
+? 8 eş bölmeli çark bir kez çevriliyor. Okun S harfinde durma olasılığı kaçtır?
+= 3/8 | 1/4 | 5/8 | 1/3
+! 8-mat-cark | 8 eş bölmeli çark. 3 bölmede S, 3 bölmede M, 2 bölmede K harfi var.
+> 8 eş bölmenin 3’ünde S yazar. İstenen durumların sayısı, bütün durumların sayısına bölünür: 3/8.
+# @ Cebirsel İfadeler ve Özdeşlikler
+? Şekildeki büyük karenin alanı hangi özdeşliği gösterir?
+= (a + b)² = a² + 2ab + b² | (a + b)² = a² + b² | (a − b)² = a² − 2ab + b² | a² − b² = (a − b)(a + b)
+! 8-mat-ozdeslik-1 | Kenarı a + b olan kare dört parçaya ayrılmış. Parçalardan ikisi a² ve b², öteki iki dikdörtgen soru işaretli.
+> Soru işaretli iki dikdörtgenin her birinin alanı ab’dir. Dört parça toplanınca a² + 2ab + b² çıkar.
+? Bir kenarı x olan kareden, bir kenarı y olan kare kesiliyor. Kalan alan hangisine eşittir?
+= (x − y)(x + y) | (x − y)² | (x + y)² | x² + y²
+! 8-mat-ozdeslik-2 | Kenarı x olan karenin köşesinden, kenarı y olan küçük bir kare çıkarılmış.
+> Kalan alan x² − y²’dir. İki kare farkı (x − y)(x + y) biçiminde çarpanlarına ayrılır.
+# @ Doğrusal Denklemler
+? Grafiği verilen doğrunun eğimi kaçtır?
+= 2 | 1/2 | 1 | 5
+! 8-mat-egim | (0, 1) ve (2, 5) noktalarından geçen, sağa doğru yükselen bir doğru.
+> Eğim, dikey değişimin yatay değişime oranıdır: (5 − 1) / (2 − 0) = 4 / 2 = 2.
+? Depodaki su miktarının (y) zamana (x) bağlı denklemi hangisidir?
+= y = 80 − 10x | y = 80 + 10x | y = 8 − 80x | y = 10x − 80
+! 8-mat-depo | Depoda başlangıçta 80 litre su var. Miktar 4. dakikada 40 litreye, 8. dakikada 0’a düşüyor.
+> Başta 80 litre su vardır ve her dakika 80 : 8 = 10 litre azalır.
+? Şekildeki rampanın eğimi yüzde kaçtır?
+= %20 | %5 | %15 | %50
+! 8-mat-rampa | Yatay uzunluğu 5 m, yüksekliği 1 m olan rampa.
+> Eğim, dikey uzunluğun yatay uzunluğa oranıdır: 1/5 = 20/100, yani %20.
+? Grafikteki d doğrusunun denklemi hangisidir?
+= x = 3 | y = 3 | y = 3x | x + y = 3
+! 8-mat-dikey | y eksenine paralel bir d doğrusu. x eksenini 3’te kesiyor.
+> d doğrusunun üzerindeki bütün noktaların x değeri 3’tür. Bu yüzden denklem x = 3 olur.
+# @ Eşitsizlikler
+? Sayı doğrusunda gösterilen eşitsizlik hangisidir?
+= x > −1 | x < −1 | x ≥ −1 | x ≤ −1
+! 8-mat-esitsizlik | −1’de içi boş bir daire var. Kalın ok −1’den sağa doğru gidiyor.
+> İçi boş daire −1’in çözüme girmediğini, sağa giden ok ise −1’den büyük sayıları gösterir.
+? Terazide 12 kg’lık kefe daha ağır geliyor. x için hangisi doğrudur?
+= x < 4 | x > 4 | x = 4 | x > 12
+! 8-mat-terazi | Sol kefede üç tane x kg’lık kutu, sağ kefede 12 kg’lık ağırlık var. Sağ kefe aşağıda.
+> 3x < 12 olduğundan iki taraf 3’e bölünür ve x < 4 bulunur.
+# @ Üçgenler
+? ABC üçgeninin en uzun kenarı hangisidir?
+= [BC] | [AB] | [AC] | Üçü de eşittir
+! 8-mat-ucgen-aci | A açısı 70°, B açısı 50° olan ABC üçgeni.
+> C açısı 180 − (70 + 50) = 60°’dir. En uzun kenar en büyük açının, yani A’nın karşısındadır.
+? 13 m uzunluğundaki merdiven duvara dayalıdır. Merdivenin tepesi yerden kaç metre yüksektedir?
+= 12 | 8 | 10 | 11
+! 8-mat-merdiven | Duvara dayalı 13 m’lik merdiven. Merdivenin alt ucu duvardan 5 m uzakta.
+> Pisagor bağıntısı: 13² − 5² = 169 − 25 = 144. Yükseklik √144 = 12 m olur.
+? Şekildeki üçgende x kaç cm olamaz?
+= 13 | 12 | 8 | 4
+! 8-mat-ucgen-kenar | Kenarları 5 cm, 8 cm ve x olan bir üçgen.
+> x, öteki iki kenarın farkından büyük, toplamından küçük olmalıdır: 3 < x < 13.
+? H, N ve V noktaları [BC] üzerindedir ve |BV| = |VC|’dir. [AV] bu üçgenin nesidir?
+= Kenarortayı | Açıortayı | Yüksekliği | Orta dikmesi
+! 8-mat-kenarortay | ABC üçgeninde A köşesinden [BC] kenarına üç doğru parçası çizilmiş: AH dik iniyor, AN ve AV ise eğik.
+> Bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçası kenarortaydır.
+# @ Eşlik ve Benzerlik
+? Şekildeki üçgenler benzerdir. x kaçtır?
+= 8 | 7 | 6 | 10
+! 8-mat-benzer | İki dik üçgen. Küçüğün dik kenarları 3 ve 4. Büyüğün 3’e karşılık gelen kenarı 6, 4’e karşılık gelen kenarı x.
+> Benzerlik oranı 6/3 = 2’dir. Bu yüzden x = 4 · 2 = 8 olur.
+? Aynı anda ölçülen gölgelere göre ağacın boyu kaç metredir?
+= 8 | 6 | 11 | 18
+! 8-mat-golge | 2 m’lik direğin gölgesi 3 m, ağacın gölgesi 12 m.
+> Direk ve ağaç, gölgeleriyle benzer üçgenler oluşturur: 2/3 = boy/12, buradan boy 8 m bulunur.
+# @ Dönüşüm Geometrisi
+? K şeklinin y eksenine göre yansıması hangisidir?
+= M | L | N | Hiçbiri
+! 8-mat-yansima | Dört bölgeye yerleştirilmiş eş şekiller: K sağ üstte, L sağ altta, M sol üstte, N sol altta.
+> y eksenine göre yansımada noktalar yatayda eksenin öteki tarafına geçer, yükseklikleri değişmez.
+? K üçgeni hangi ötelemeyle L üçgeninin üzerine gelir?
+= 5 birim sağa, 3 birim aşağı | 3 birim sağa, 5 birim aşağı | 5 birim sola, 3 birim yukarı | 4 birim sağa, 2 birim aşağı
+! 8-mat-oteleme | Kareli düzlemde K üçgeni sol üstte, ona eş L üçgeni sağ altta.
+> K’nin (−4, 1) köşesi L’de (1, −2) noktasına gelir. x 5 artmış, y 3 azalmıştır.
+# @ Geometrik Cisimler
+? Açınımı verilen silindirin taban yarıçapı kaç cm’dir? (π = 3)
+= 2 | 4 | 6 | 12
+! 8-mat-silindir | Silindir açınımı: iki daire ve kenarları 12 cm ile 5 cm olan bir dikdörtgen. Daireler 12 cm’lik kenarlara değiyor.
+> Dikdörtgenin 12 cm’lik kenarı tabanın çevresidir: 2 · 3 · r = 12, r = 2 cm.
+? Açınımı verilen cisim hangisidir?
+= Üçgen prizma | Üçgen piramit | Kare piramit | Silindir
+! 8-mat-acinim | Yan yana üç dikdörtgen. Ortadakinin üst ve alt kenarına birer üçgen bitişik.
+> İki eş üçgen tabanları, üç dikdörtgen yan yüzleri oluşturur.

@@ -125,6 +125,8 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 10 (31 Dec 2026; samples approved): 60 more (Matematik 15, Fizik 15, Kimya 10, Biyoloji 10, Coğrafya 10), drawn in `scripts/pictures/10.ts`, at the end of
   `scripts/own/10-*.txt`. Total 6,351 questions, own 4,124, 120 drawings. They come on top of the 3 + 1 questions per outcome.
 - Grade 11 (the same samples and plan): 60 more, the same numbers per subject, drawn in `scripts/pictures/11.ts`. Total 6,411 questions, own 4,184, 180 drawings.
+- Grade 8 (samples and plan approved): 60 more (Matematik 25, Fen Bilimleri 25, İnkılap Tarihi 10), drawn in `scripts/pictures/8.ts`; Matematik has its own file now
+  (`scripts/own/8-matematik.txt`, drawings only). Total 6,471 questions, own 4,244, 240 drawings.
 - Next (plan first): other grades.
 
 ## A photo in the teacher's own question (31 Dec 2026; "Parça 2", 5 sample screens approved)

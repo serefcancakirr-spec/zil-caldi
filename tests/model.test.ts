@@ -122,13 +122,13 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
     new Set(`${x.prompt} ${x.type === 'tf' ? '' : x.options.join(' ')}`.toLocaleLowerCase('tr').match(/[\p{L}\p{N}]+/gu) ?? []);
   let total = 0;
   // Grade 9: fills up the site's questions to 6 or more per outcome; grades 10-11 Felsefe and Tarih 8 or more (Edebiyat 25 per theme); grade 8 Din, İnkılap, Fen and Paragraf 30 per unit.
-  const FILLED = ['matematik', 'fizik', 'kimya', 'biyoloji', 'edebiyat', 'tarih', 'cografya', 'din'].map((x) => `9-${x}`).concat(['10', '11'].flatMap((g) => ['edebiyat', 'felsefe', 'tarih'].map((x) => `${g}-${x}`)), '8-din', '8-inkilap', '8-fen', '8-turkce');
+  const FILLED = ['matematik', 'fizik', 'kimya', 'biyoloji', 'edebiyat', 'tarih', 'cografya', 'din'].map((x) => `9-${x}`).concat(['10', '11'].flatMap((g) => ['edebiyat', 'felsefe', 'tarih'].map((x) => `${g}-${x}`)), '8-din', '8-inkilap', '8-fen', '8-turkce', '8-matematik');
   for (const id of [...PER_OUTCOME, ...Object.keys(PER_THEME), ...FILLED]) {
     const pool = pools.find((p) => p.id === id)!.pool;
     const own = parseOwn(readFileSync(new URL(`../scripts/own/${id}.txt`, import.meta.url), 'utf8'), (code) => pool.questions.find((q) => q.outcome === code)?.theme);
     total += own.length;
     if (FILLED.includes(id)) {
-      if (id.startsWith('8-')) for (const t of id === '8-turkce' ? ['Paragraf'] : pool.themes) assert.equal(pool.questions.filter((q) => q.theme === t).length, 30, `${id} ${t}`);
+      if (id.startsWith('8-')) for (const t of id === '8-turkce' ? ['Paragraf'] : id === '8-matematik' ? [] : pool.themes) assert.equal(pool.questions.filter((q) => q.theme === t && !q.pic).length, 30, `${id} ${t}`);
       else if (id.endsWith('-edebiyat')) for (const t of pool.themes) assert.ok(pool.questions.filter((q) => q.theme === t).length >= 25, t), assert.ok(pool.questions.filter((q) => q.theme === t).every((q) => pool.questions.filter((x) => targetOf(x) === targetOf(q)).length >= 4), `${id} ${t}: fewer than 4 for an outcome`);
       else for (const code of Object.keys(pool.outcomes)) assert.ok(pool.questions.filter((q) => q.outcome === code).length >= (id.startsWith('9-') ? 6 : 8), code);
     } else if (!PER_THEME[id]) {
@@ -160,7 +160,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
       }
     }
   }
-  assert.equal(total, 4184);
+  assert.equal(total, 4244);
   // The right answer must not give itself away by being the longest one (grades 8-11).
   for (const { id, pool } of pools.filter((p) => ['8', '9', '10', '11'].includes(p.pool.grade))) {
     const mc = pool.questions.filter((q) => q.type !== 'tf');
@@ -177,12 +177,13 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
   }
 });
 
-test('questions with a drawing: 60 in each of the grades 9 to 11, each with its own drawing and a description, no drawing left over', () => {
+test('questions with a drawing: 60 in each of the grades 8 to 11, each with its own drawing and a description, no drawing left over', () => {
   const drawn = pools.flatMap(({ id, pool }) => pool.questions.filter((q) => q.pic).map((q) => ({ id, q, pool })));
   const count = (id: string) => drawn.filter((x) => x.id === id).length;
   assert.deepEqual([count('9-matematik'), count('9-fizik'), count('9-cografya'), count('9-biyoloji')], [20, 15, 15, 10]);
   for (const g of [10, 11]) assert.deepEqual(['matematik', 'fizik', 'kimya', 'biyoloji', 'cografya'].map((s) => count(`${g}-${s}`)), [15, 15, 10, 10, 10]);
-  assert.equal(drawn.length, 180);
+  assert.deepEqual(['matematik', 'fen', 'inkilap'].map((s) => count(`8-${s}`)), [25, 25, 10]);
+  assert.equal(drawn.length, 240);
   const files = readdirSync(new URL('../src/pictures/', import.meta.url)).map((f) => f.replace('.svg', '')).sort();
   assert.deepEqual(drawn.map(({ q }) => q.pic!.name).sort(), files);
   for (const { q, pool } of drawn) {

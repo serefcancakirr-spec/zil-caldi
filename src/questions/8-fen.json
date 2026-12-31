@@ -2321,6 +2321,381 @@
    ],
    "correct": 1,
    "explanation": "Nötr cisimde pozitif ve negatif yükler vardır, sayıları birbirine eşittir."
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Dünya K konumundayken Türkiye’de hangi mevsim başlar?",
+   "options": [
+    "Yaz",
+    "İlkbahar",
+    "Sonbahar",
+    "Kış"
+   ],
+   "explanation": "K’de Dünya’nın kuzey ucu Güneş’e doğru eğiktir. Kuzey Yarım Küre dik ışık alır ve 21 Haziran’da yaz başlar.",
+   "pic": {
+    "name": "8-fen-mevsim",
+    "alt": "Güneş’in çevresinde, ekseni sağa eğik duran Dünya’nın dört konumu: K solda, L önde, M sağda, N arkada."
+   }
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Aynı fenerler yüzeyi şekildeki gibi aydınlatıyor. Birim yüzeye nerede daha çok ışık enerjisi düşer?",
+   "options": [
+    "K’de, ışık dik geldiği için",
+    "L’de, ışık eğik geldiği için",
+    "L’de, geniş yer aydınlandığı için",
+    "İkisinde de eşit miktarda"
+   ],
+   "explanation": "Aynı enerji dar bir alana toplanınca birim yüzeye düşen miktar artar. Yazın havanın sıcak olmasının nedeni de budur.",
+   "pic": {
+    "name": "8-fen-isik",
+    "alt": "K’de fener ışığı dik geliyor ve dar bir yeri aydınlatıyor. L’de ışık eğik geliyor ve geniş bir yere yayılıyor."
+   }
+  },
+  {
+   "theme": "Mevsimler ve İklim",
+   "prompt": "Şekle göre rüzgâr hangi yöne eser?",
+   "options": [
+    "K’den L’ye",
+    "L’den K’ye",
+    "Yukarıdan aşağıya",
+    "Rüzgâr oluşmaz"
+   ],
+   "explanation": "Rüzgâr, yüksek basınçtan alçak basınca doğru olan yatay hava hareketidir.",
+   "pic": {
+    "name": "8-fen-ruzgar",
+    "alt": "K’de yüksek basınç alanı (YB), L’de alçak basınç alanı (AB)."
+   }
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "DNA’nın 2. zincirinde yukarıdan aşağıya hangi sıra bulunur?",
+   "options": [
+    "T – S – G – A",
+    "A – G – S – T",
+    "S – T – A – G",
+    "T – G – S – A"
+   ],
+   "explanation": "DNA’da adenin timinle, guanin sitozinle eşleşir.",
+   "pic": {
+    "name": "8-fen-dna",
+    "alt": "DNA modeli. 1. zincirde yukarıdan aşağıya A, G, S, T var. 2. zincir boş."
+   }
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Şekildeki nükleotidde “?” ile gösterilen yapı hangisidir?",
+   "options": [
+    "Şeker",
+    "Protein",
+    "Kromozom",
+    "Gen"
+   ],
+   "explanation": "Nükleotid; fosfat, şeker (deoksiriboz) ve organik bazdan oluşur. Adenin organik bazdır.",
+   "pic": {
+    "name": "8-fen-nukleotid",
+    "alt": "Birbirine bağlı üç parça: fosfat, beşgen biçimli “?” ve adenin."
+   }
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Çaprazlama tablosundaki “?” yerine gelen bitkinin çiçeği ne renktir?",
+   "options": [
+    "Beyaz",
+    "Mor",
+    "Açık mor",
+    "Sarı"
+   ],
+   "explanation": "Kutuya aa gelir. Çekinik özellik, iki çekinik gen bir araya gelince ortaya çıkar.",
+   "pic": {
+    "name": "8-fen-caprazlama",
+    "alt": "Aa ile Aa çaprazlanıyor. A mor (baskın), a beyaz (çekinik). Tablonun dördüncü kutusu boş."
+   }
+  },
+  {
+   "theme": "DNA ve Genetik Kod",
+   "prompt": "Genleri aynı olan çuha çiçeği farklı sıcaklıkta farklı renk açıyor. Bu olayın adı nedir?",
+   "options": [
+    "Modifikasyon",
+    "Mutasyon",
+    "Adaptasyon",
+    "Doğal seçilim"
+   ],
+   "explanation": "Çevre etkisiyle genlerin yapısı değil, işleyişi değişmiştir. Bu tür değişmeler yavrulara geçmez.",
+   "pic": {
+    "name": "8-fen-cuha",
+    "alt": "Aynı genleri taşıyan iki çuha çiçeği: 15–25 °C’de kırmızı, 25–35 °C’de beyaz çiçek açmış."
+   }
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Kapta aynı sıvı vardır. Sıvı basıncı hangi noktada en büyüktür?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "explanation": "Sıvı basıncı derinlikle artar, kabın genişliğine bağlı değildir. Yüzeyden en derindeki noktada basınç en büyüktür.",
+   "pic": {
+    "name": "8-fen-kaplar",
+    "alt": "Kolları birbirine bağlı bir kap. N yüzeye en yakın, sonra K, sonra M geliyor; L ise en altta."
+   }
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Aynı tuğla yere üç ayrı biçimde konuyor. Yere yaptığı basınç hangisinde en büyüktür?",
+   "options": [
+    "M’de",
+    "K’de",
+    "L’de",
+    "Üçünde de eşittir"
+   ],
+   "explanation": "Ağırlık aynıdır. Yere değen yüzey küçüldükçe basınç büyür.",
+   "pic": {
+    "name": "8-fen-tugla",
+    "alt": "Aynı tuğla: K’de geniş yüzü, L’de orta yüzü, M’de en dar yüzü yere değiyor."
+   }
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Toricelli deneyinde cıvayı boruda 76 cm yükseklikte tutan nedir?",
+   "options": [
+    "Açık hava basıncı",
+    "Borudaki boşluk",
+    "Borunun kalınlığı",
+    "Cıvanın sıcaklığı"
+   ],
+   "explanation": "Kaptaki cıvaya etki eden açık hava basıncı, borudaki cıva sütununun basıncını dengeler.",
+   "pic": {
+    "name": "8-fen-toricelli",
+    "alt": "Cıva dolu kaba ters daldırılmış boru. Borudaki cıva 76 cm yükseklikte, üstünde boşluk var."
+   }
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Su dolu kaptaki delikler aynı anda açılıyor. Su hangi delikten en hızlı fışkırır?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Üçünden de aynı hızla"
+   ],
+   "explanation": "Derinlik arttıkça sıvı basıncı artar. Basıncın büyük olduğu yerden su daha hızlı çıkar.",
+   "pic": {
+    "name": "8-fen-delik",
+    "alt": "Su dolu kabın yan yüzünde alt alta üç delik: K üstte, L ortada, M altta."
+   }
+  },
+  {
+   "theme": "Basınç",
+   "prompt": "Su cenderesinin küçük pistonuna 20 N uygulanıyor. Büyük pistonda kaç N’luk kuvvet oluşur?",
+   "options": [
+    "100",
+    "20",
+    "50",
+    "4"
+   ],
+   "explanation": "Sıvı, basıncı her yere aynen iletir. Alan 5 katı olduğu için kuvvet de 5 katına çıkar: 20 · 5 = 100 N.",
+   "pic": {
+    "name": "8-fen-cendere",
+    "alt": "Birleşik iki piston. Küçük pistonun alanı 10 cm², büyük pistonunki 50 cm². Küçük pistona 20 N etki ediyor."
+   }
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Periyodik tabloda yeri verilen elementlerden hangi ikisi aynı gruptadır?",
+   "options": [
+    "K ve L",
+    "K ve M",
+    "L ve M",
+    "M ve N"
+   ],
+   "explanation": "Periyodik tabloda düşey sütunlara grup denir. Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",
+   "pic": {
+    "name": "8-fen-periyodik",
+    "alt": "Periyodik tablo bölümü. K ve L 1A’da alt alta, M 7A’da, N 8A’da. L ile M aynı satırda."
+   }
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Katı hâldeki saf bir madde ısıtılıyor. Grafiğin II. bölümünde ne olur?",
+   "options": [
+    "Madde erir, sıcaklığı değişmez",
+    "Madde kaynar, sıcaklığı artar",
+    "Madde donar, sıcaklığı azalır",
+    "Madde ısı almaz, sıcaklığı değişmez"
+   ],
+   "explanation": "Saf madde hâl değiştirirken aldığı ısı tanecikler arasındaki bağları zayıflatır. Bu sırada sıcaklık sabit kalır.",
+   "pic": {
+    "name": "8-fen-isinma",
+    "alt": "Sıcaklık-zaman grafiği. I’de sıcaklık 20’den 80 °C’ye çıkıyor, II’de 80 °C’de kalıyor, III’te yeniden artıyor."
+   }
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "pH ölçeğine göre sabun için hangisi söylenebilir?",
+   "options": [
+    "Baziktir",
+    "Asidiktir",
+    "Nötrdür",
+    "Limondan daha asidiktir"
+   ],
+   "explanation": "pH değeri 7’den büyük olan maddeler baziktir. 7’den küçük olanlar asidik, 7 olanlar nötrdür.",
+   "pic": {
+    "name": "8-fen-ph",
+    "alt": "pH ölçeği: limon 2 civarında, saf su 7’de, sabun 10–11 arasında."
+   }
+  },
+  {
+   "theme": "Madde ve Endüstri",
+   "prompt": "Kapalı kapta kimyasal tepkime oluyor. Tepkimeden sonra terazi kaç gram gösterir?",
+   "options": [
+    "250",
+    "200",
+    "300",
+    "125"
+   ],
+   "explanation": "Kimyasal tepkimelerde toplam kütle korunur. Kap kapalı olduğu için dışarı madde de çıkmaz.",
+   "pic": {
+    "name": "8-fen-kutle",
+    "alt": "Tepkimeden önce kapalı kap terazide 250 g geliyor. Tepkimeden sonraki değer soru işaretli."
+   }
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Hareketli makarayla 100 N’luk yükü dengeleyen F kuvveti kaç N’dur? (Makaranın ağırlığı ve sürtünme önemsiz)",
+   "options": [
+    "50",
+    "25",
+    "100",
+    "200"
+   ],
+   "explanation": "Yükü ipin iki kolu birlikte taşır. Her kola 100 : 2 = 50 N düşer.",
+   "pic": {
+    "name": "8-fen-makara",
+    "alt": "İpin bir ucu tavana bağlı, öteki ucu F kuvvetiyle yukarı çekiliyor. Yük hareketli makaraya asılı."
+   }
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Kaldıraç dengededir. F kuvveti kaç N’dur? (Çubuğun ağırlığı önemsiz)",
+   "options": [
+    "20",
+    "30",
+    "60",
+    "180"
+   ],
+   "explanation": "Yük · yük kolu = kuvvet · kuvvet kolu: 60 · 1 = F · 3, buradan F = 20 N.",
+   "pic": {
+    "name": "8-fen-kaldirac",
+    "alt": "Destek, 60 N’luk yüke 1 m, F kuvvetine 3 m uzaklıkta."
+   }
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "Aynı yük aynı h yüksekliğine çıkarılıyor. Hangi eğik düzlemde en az kuvvet gerekir? (Sürtünme yok)",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Üçünde de eşittir"
+   ],
+   "explanation": "Yükseklik aynıyken eğik düzlem uzadıkça gereken kuvvet azalır. Buna karşılık alınan yol artar.",
+   "pic": {
+    "name": "8-fen-egik",
+    "alt": "Yüksekliği aynı üç eğik düzlem: K en kısa ve dik, L orta, M en uzun ve yatık."
+   }
+  },
+  {
+   "theme": "Basit Makineler",
+   "prompt": "K dişlisi saat yönünde dönüyor. M dişlisi hangi yönde döner?",
+   "options": [
+    "Saat yönünde",
+    "Saat yönünün tersine",
+    "Önce sağa, sonra sola",
+    "Hiç dönmez"
+   ],
+   "explanation": "Birbirine geçmiş komşu dişliler ters yönde döner. L ters yönde döner, M ise yeniden K ile aynı yönde döner.",
+   "pic": {
+    "name": "8-fen-disli",
+    "alt": "Yan yana birbirine geçmiş üç eş dişli: K, L ve M. K’nin dönme yönü okla gösterilmiş."
+   }
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Besin zincirinde aktarılan enerji hangi canlıda en azdır?",
+   "options": [
+    "Kartal",
+    "Buğday",
+    "Fare",
+    "Yılan"
+   ],
+   "explanation": "Her basamakta enerjinin yaklaşık onda biri aktarılır. Bu yüzden zincirin sonundaki canlıya en az enerji ulaşır.",
+   "pic": {
+    "name": "8-fen-besin",
+    "alt": "Besin zinciri: buğday, fare, yılan, kartal. Oklar buğdaydan kartala doğru gidiyor."
+   }
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Şemadaki K ve L olayları sırasıyla hangisidir?",
+   "options": [
+    "Fotosentez ve solunum",
+    "Solunum ve fotosentez",
+    "Fotosentez ve terleme",
+    "Solunum ve buharlaşma"
+   ],
+   "explanation": "Fotosentezde ışık yardımıyla besin ve oksijen üretilir. Solunumda besin parçalanır, enerji açığa çıkar.",
+   "pic": {
+    "name": "8-fen-dongu",
+    "alt": "K ışıkla gerçekleşiyor, besin ve O₂ üretiyor. L besin ve O₂ kullanıyor, CO₂ ve su üretiyor."
+   }
+  },
+  {
+   "theme": "Enerji Dönüşümleri ve Çevre Bilimi",
+   "prompt": "Su döngüsünde K ile gösterilen olay hangisidir?",
+   "options": [
+    "Buharlaşma",
+    "Yoğuşma",
+    "Yağış",
+    "Yüzey akışı"
+   ],
+   "explanation": "Güneş’in ısıttığı deniz suyu gaz hâline geçerek havaya karışır.",
+   "pic": {
+    "name": "8-fen-su",
+    "alt": "K oku denizden havaya çıkıyor. L buluttan inen damlalar, M bulutların taşınması, N dağdan denize akan su."
+   }
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "İplerle asılı K ve L küreleri şekildeki gibi dengede duruyor. L’nin yükü için hangisi doğrudur?",
+   "options": [
+    "Pozitif yüklüdür",
+    "Negatif yüklüdür",
+    "Nötrdür",
+    "Yükü bilinemez"
+   ],
+   "explanation": "Küreler birbirini itmektedir. Yalnızca aynı cins yüklü cisimler birbirini iter.",
+   "pic": {
+    "name": "8-fen-yuk",
+    "alt": "Aynı noktadan iplerle asılı iki küre birbirinden uzaklaşmış. K’nin yükü artı, L’ninki soru işaretli."
+   }
+  },
+  {
+   "theme": "Elektrik Yükleri ve Elektrik Enerjisi",
+   "prompt": "Negatif yüklü çubuk nötr elektroskobun topuzuna dokunduruluyor. Yaprakların yükü ne olur?",
+   "options": [
+    "İkisi de negatif olur",
+    "İkisi de pozitif olur",
+    "Biri pozitif, biri negatif olur",
+    "İkisi de nötr kalır"
+   ],
+   "explanation": "Dokunma ile elektriklenmede elektroskop çubukla aynı cins yüklenir. Aynı yüklü yapraklar birbirini iterek açılır.",
+   "pic": {
+    "name": "8-fen-elektroskop",
+    "alt": "Negatif yüklü çubuk elektroskobun topuzuna değiyor. İki yaprak birbirinden ayrılmış."
+   }
   }
  ]
 }

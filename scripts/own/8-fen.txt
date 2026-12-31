@@ -210,3 +210,110 @@ T Sigorta, devreden geçen akım tehlikeli biçimde artınca devreyi keserek yan
 > Aşırı akım telleri ısıtır. Sigorta akımı keser ve hem evi hem cihazları korur.
 F Nötr bir cismin içinde hiç elektrik yükü yoktur.
 > Nötr cisimde pozitif ve negatif yükler vardır, sayıları birbirine eşittir.
+# @ Mevsimler ve İklim
+? Dünya K konumundayken Türkiye’de hangi mevsim başlar?
+= Yaz | İlkbahar | Sonbahar | Kış
+! 8-fen-mevsim | Güneş’in çevresinde, ekseni sağa eğik duran Dünya’nın dört konumu: K solda, L önde, M sağda, N arkada.
+> K’de Dünya’nın kuzey ucu Güneş’e doğru eğiktir. Kuzey Yarım Küre dik ışık alır ve 21 Haziran’da yaz başlar.
+? Aynı fenerler yüzeyi şekildeki gibi aydınlatıyor. Birim yüzeye nerede daha çok ışık enerjisi düşer?
+= K’de, ışık dik geldiği için | L’de, ışık eğik geldiği için | L’de, geniş yer aydınlandığı için | İkisinde de eşit miktarda
+! 8-fen-isik | K’de fener ışığı dik geliyor ve dar bir yeri aydınlatıyor. L’de ışık eğik geliyor ve geniş bir yere yayılıyor.
+> Aynı enerji dar bir alana toplanınca birim yüzeye düşen miktar artar. Yazın havanın sıcak olmasının nedeni de budur.
+? Şekle göre rüzgâr hangi yöne eser?
+= K’den L’ye | L’den K’ye | Yukarıdan aşağıya | Rüzgâr oluşmaz
+! 8-fen-ruzgar | K’de yüksek basınç alanı (YB), L’de alçak basınç alanı (AB).
+> Rüzgâr, yüksek basınçtan alçak basınca doğru olan yatay hava hareketidir.
+# @ DNA ve Genetik Kod
+? DNA’nın 2. zincirinde yukarıdan aşağıya hangi sıra bulunur?
+= T – S – G – A | A – G – S – T | S – T – A – G | T – G – S – A
+! 8-fen-dna | DNA modeli. 1. zincirde yukarıdan aşağıya A, G, S, T var. 2. zincir boş.
+> DNA’da adenin timinle, guanin sitozinle eşleşir.
+? Şekildeki nükleotidde “?” ile gösterilen yapı hangisidir?
+= Şeker | Protein | Kromozom | Gen
+! 8-fen-nukleotid | Birbirine bağlı üç parça: fosfat, beşgen biçimli “?” ve adenin.
+> Nükleotid; fosfat, şeker (deoksiriboz) ve organik bazdan oluşur. Adenin organik bazdır.
+? Çaprazlama tablosundaki “?” yerine gelen bitkinin çiçeği ne renktir?
+= Beyaz | Mor | Açık mor | Sarı
+! 8-fen-caprazlama | Aa ile Aa çaprazlanıyor. A mor (baskın), a beyaz (çekinik). Tablonun dördüncü kutusu boş.
+> Kutuya aa gelir. Çekinik özellik, iki çekinik gen bir araya gelince ortaya çıkar.
+? Genleri aynı olan çuha çiçeği farklı sıcaklıkta farklı renk açıyor. Bu olayın adı nedir?
+= Modifikasyon | Mutasyon | Adaptasyon | Doğal seçilim
+! 8-fen-cuha | Aynı genleri taşıyan iki çuha çiçeği: 15–25 °C’de kırmızı, 25–35 °C’de beyaz çiçek açmış.
+> Çevre etkisiyle genlerin yapısı değil, işleyişi değişmiştir. Bu tür değişmeler yavrulara geçmez.
+# @ Basınç
+? Kapta aynı sıvı vardır. Sıvı basıncı hangi noktada en büyüktür?
+= L | K | M | N
+! 8-fen-kaplar | Kolları birbirine bağlı bir kap. N yüzeye en yakın, sonra K, sonra M geliyor; L ise en altta.
+> Sıvı basıncı derinlikle artar, kabın genişliğine bağlı değildir. Yüzeyden en derindeki noktada basınç en büyüktür.
+? Aynı tuğla yere üç ayrı biçimde konuyor. Yere yaptığı basınç hangisinde en büyüktür?
+= M’de | K’de | L’de | Üçünde de eşittir
+! 8-fen-tugla | Aynı tuğla: K’de geniş yüzü, L’de orta yüzü, M’de en dar yüzü yere değiyor.
+> Ağırlık aynıdır. Yere değen yüzey küçüldükçe basınç büyür.
+? Toricelli deneyinde cıvayı boruda 76 cm yükseklikte tutan nedir?
+= Açık hava basıncı | Borudaki boşluk | Borunun kalınlığı | Cıvanın sıcaklığı
+! 8-fen-toricelli | Cıva dolu kaba ters daldırılmış boru. Borudaki cıva 76 cm yükseklikte, üstünde boşluk var.
+> Kaptaki cıvaya etki eden açık hava basıncı, borudaki cıva sütununun basıncını dengeler.
+? Su dolu kaptaki delikler aynı anda açılıyor. Su hangi delikten en hızlı fışkırır?
+= M | K | L | Üçünden de aynı hızla
+! 8-fen-delik | Su dolu kabın yan yüzünde alt alta üç delik: K üstte, L ortada, M altta.
+> Derinlik arttıkça sıvı basıncı artar. Basıncın büyük olduğu yerden su daha hızlı çıkar.
+? Su cenderesinin küçük pistonuna 20 N uygulanıyor. Büyük pistonda kaç N’luk kuvvet oluşur?
+= 100 | 20 | 50 | 4
+! 8-fen-cendere | Birleşik iki piston. Küçük pistonun alanı 10 cm², büyük pistonunki 50 cm². Küçük pistona 20 N etki ediyor.
+> Sıvı, basıncı her yere aynen iletir. Alan 5 katı olduğu için kuvvet de 5 katına çıkar: 20 · 5 = 100 N.
+# @ Madde ve Endüstri
+? Periyodik tabloda yeri verilen elementlerden hangi ikisi aynı gruptadır?
+= K ve L | K ve M | L ve M | M ve N
+! 8-fen-periyodik | Periyodik tablo bölümü. K ve L 1A’da alt alta, M 7A’da, N 8A’da. L ile M aynı satırda.
+> Periyodik tabloda düşey sütunlara grup denir. Aynı gruptaki elementlerin kimyasal özellikleri benzerdir.
+? Katı hâldeki saf bir madde ısıtılıyor. Grafiğin II. bölümünde ne olur?
+= Madde erir, sıcaklığı değişmez | Madde kaynar, sıcaklığı artar | Madde donar, sıcaklığı azalır | Madde ısı almaz, sıcaklığı değişmez
+! 8-fen-isinma | Sıcaklık-zaman grafiği. I’de sıcaklık 20’den 80 °C’ye çıkıyor, II’de 80 °C’de kalıyor, III’te yeniden artıyor.
+> Saf madde hâl değiştirirken aldığı ısı tanecikler arasındaki bağları zayıflatır. Bu sırada sıcaklık sabit kalır.
+? pH ölçeğine göre sabun için hangisi söylenebilir?
+= Baziktir | Asidiktir | Nötrdür | Limondan daha asidiktir
+! 8-fen-ph | pH ölçeği: limon 2 civarında, saf su 7’de, sabun 10–11 arasında.
+> pH değeri 7’den büyük olan maddeler baziktir. 7’den küçük olanlar asidik, 7 olanlar nötrdür.
+? Kapalı kapta kimyasal tepkime oluyor. Tepkimeden sonra terazi kaç gram gösterir?
+= 250 | 200 | 300 | 125
+! 8-fen-kutle | Tepkimeden önce kapalı kap terazide 250 g geliyor. Tepkimeden sonraki değer soru işaretli.
+> Kimyasal tepkimelerde toplam kütle korunur. Kap kapalı olduğu için dışarı madde de çıkmaz.
+# @ Basit Makineler
+? Hareketli makarayla 100 N’luk yükü dengeleyen F kuvveti kaç N’dur? (Makaranın ağırlığı ve sürtünme önemsiz)
+= 50 | 25 | 100 | 200
+! 8-fen-makara | İpin bir ucu tavana bağlı, öteki ucu F kuvvetiyle yukarı çekiliyor. Yük hareketli makaraya asılı.
+> Yükü ipin iki kolu birlikte taşır. Her kola 100 : 2 = 50 N düşer.
+? Kaldıraç dengededir. F kuvveti kaç N’dur? (Çubuğun ağırlığı önemsiz)
+= 20 | 30 | 60 | 180
+! 8-fen-kaldirac | Destek, 60 N’luk yüke 1 m, F kuvvetine 3 m uzaklıkta.
+> Yük · yük kolu = kuvvet · kuvvet kolu: 60 · 1 = F · 3, buradan F = 20 N.
+? Aynı yük aynı h yüksekliğine çıkarılıyor. Hangi eğik düzlemde en az kuvvet gerekir? (Sürtünme yok)
+= M | K | L | Üçünde de eşittir
+! 8-fen-egik | Yüksekliği aynı üç eğik düzlem: K en kısa ve dik, L orta, M en uzun ve yatık.
+> Yükseklik aynıyken eğik düzlem uzadıkça gereken kuvvet azalır. Buna karşılık alınan yol artar.
+? K dişlisi saat yönünde dönüyor. M dişlisi hangi yönde döner?
+= Saat yönünde | Saat yönünün tersine | Önce sağa, sonra sola | Hiç dönmez
+! 8-fen-disli | Yan yana birbirine geçmiş üç eş dişli: K, L ve M. K’nin dönme yönü okla gösterilmiş.
+> Birbirine geçmiş komşu dişliler ters yönde döner. L ters yönde döner, M ise yeniden K ile aynı yönde döner.
+# @ Enerji Dönüşümleri ve Çevre Bilimi
+? Besin zincirinde aktarılan enerji hangi canlıda en azdır?
+= Kartal | Buğday | Fare | Yılan
+! 8-fen-besin | Besin zinciri: buğday, fare, yılan, kartal. Oklar buğdaydan kartala doğru gidiyor.
+> Her basamakta enerjinin yaklaşık onda biri aktarılır. Bu yüzden zincirin sonundaki canlıya en az enerji ulaşır.
+? Şemadaki K ve L olayları sırasıyla hangisidir?
+= Fotosentez ve solunum | Solunum ve fotosentez | Fotosentez ve terleme | Solunum ve buharlaşma
+! 8-fen-dongu | K ışıkla gerçekleşiyor, besin ve O₂ üretiyor. L besin ve O₂ kullanıyor, CO₂ ve su üretiyor.
+> Fotosentezde ışık yardımıyla besin ve oksijen üretilir. Solunumda besin parçalanır, enerji açığa çıkar.
+? Su döngüsünde K ile gösterilen olay hangisidir?
+= Buharlaşma | Yoğuşma | Yağış | Yüzey akışı
+! 8-fen-su | K oku denizden havaya çıkıyor. L buluttan inen damlalar, M bulutların taşınması, N dağdan denize akan su.
+> Güneş’in ısıttığı deniz suyu gaz hâline geçerek havaya karışır.
+# @ Elektrik Yükleri ve Elektrik Enerjisi
+? İplerle asılı K ve L küreleri şekildeki gibi dengede duruyor. L’nin yükü için hangisi doğrudur?
+= Pozitif yüklüdür | Negatif yüklüdür | Nötrdür | Yükü bilinemez
+! 8-fen-yuk | Aynı noktadan iplerle asılı iki küre birbirinden uzaklaşmış. K’nin yükü artı, L’ninki soru işaretli.
+> Küreler birbirini itmektedir. Yalnızca aynı cins yüklü cisimler birbirini iter.
+? Negatif yüklü çubuk nötr elektroskobun topuzuna dokunduruluyor. Yaprakların yükü ne olur?
+= İkisi de negatif olur | İkisi de pozitif olur | Biri pozitif, biri negatif olur | İkisi de nötr kalır
+! 8-fen-elektroskop | Negatif yüklü çubuk elektroskobun topuzuna değiyor. İki yaprak birbirinden ayrılmış.
+> Dokunma ile elektriklenmede elektroskop çubukla aynı cins yüklenir. Aynı yüklü yapraklar birbirini iterek açılır.
