@@ -262,3 +262,75 @@ F Bir depremin şiddeti her yerde aynıdır.
 > S dalgaları enine dalgalardır ve sıvılarda yayılamaz.
 T Depremlerde en çok yıkıma yol açan dalgalar genellikle yüzey dalgalarıdır.
 > Yüzey dalgaları daha yavaştır ama genlikleri büyüktür ve yüzeydeki yapıları daha çok sarsar.
+# FİZ.10.1.1
+? Konum-zaman grafiği verilen koşucu hangi zaman aralığında durmuştur?
+= 4 s ile 8 s arasında | 0 s ile 4 s arasında | 8 s ile 10 s arasında | 0 s ile 10 s arasında
+! 10-fiz-konum | Konum 0-4 saniyede 20 metreye çıkıyor, 8. saniyeye kadar 20’de kalıyor, 10. saniyede 0 oluyor.
+> Durmakta olan cismin konumu değişmez. Grafik yalnızca 4 s ile 8 s arasında yataydır.
+# FİZ.10.1.2
+? Hız-zaman grafiği verilen aracın ivmesi kaç m/s²’dir?
+= 2 | 2,5 | 4 | 16
+! 10-fiz-ivme | Hız, 8 saniyede 4 m/s’den 20 m/s’ye düzgün artıyor.
+> İvme, hız değişiminin zamana oranıdır: (20 − 4) / 8 = 2 m/s².
+# FİZ.10.1.3
+? Hız-zaman grafiği verilen araç 8 saniyede kaç metre yol alır?
+= 60 | 40 | 80 | 20
+! 10-fiz-hiz | Hız ilk 4 saniyede 0’dan 10 m/s’ye çıkıyor, 8. saniyeye kadar 10 m/s kalıyor.
+> Alınan yol grafiğin altındaki alandır: ilk 4 s’de 4 · 10 / 2 = 20 m, sonraki 4 s’de 4 · 10 = 40 m, toplam 60 m.
+# FİZ.10.2.1
+? Kuvvet-yer değiştirme grafiğine göre 6 m boyunca yapılan iş kaç J’dür?
+= 50 | 40 | 60 | 30
+! 10-fiz-is | Kuvvet ilk 4 metrede 10 N, sonra düzgün azalarak 6. metrede 0 oluyor.
+> İş grafiğin altındaki alandır: 4 · 10 = 40 J ve 2 · 10 / 2 = 10 J, toplam 50 J.
+# FİZ.10.2.4
+? Sürtünmesiz rayda K’den bırakılan bilyenin kinetik enerjisi hangi noktada en büyüktür?
+= L noktasında | K noktasında | M noktasında | Üçünde de eşittir
+! 10-fiz-ray | K rayın en yüksek yerinde, L çukurun dibinde, M orta yükseklikte bir tepede.
+> Mekanik enerji korunur. Potansiyel enerji en alçak nokta olan L’de en küçük, kinetik enerji en büyüktür.
+? Durgun hâlde K’den bırakılan cisim sürtünmesiz yolda M’ye geliyor. M’deki kinetik enerjisi kaç J’dür?
+= 30 | 50 | 80 | 130
+! 10-fiz-sutun | K noktasında potansiyel enerji 80 J, kinetik 0 J. M noktasında potansiyel 50 J, kinetik soru işareti.
+> Sürtünme olmadığı için toplam enerji 80 J kalır. 80 − 50 = 30 J kinetik enerjidir.
+# FİZ.10.3.3
+? Grafiğe göre K iletkeninin direnci kaç Ω’dur?
+= 6 | 3 | 24 | 10
+! 10-fiz-ohm | Potansiyel fark-akım grafiği. K doğrusu 2 A’da 12 V’tan, L doğrusu 4 A’da 12 V’tan geçiyor.
+> Ohm Yasası’na göre R = V / I. K doğrusunda 2 A için 12 V okunur: 12 / 2 = 6 Ω.
+# FİZ.10.3.4
+? Şekildeki devrenin eşdeğer direnci kaç Ω’dur?
+= 6 | 13 | 9 | 2
+! 10-fiz-direnc | 4 Ω’luk direnç, birbirine paralel bağlı 6 Ω ve 3 Ω’luk dirençlerle seri bağlı.
+> Paralel 6 Ω ile 3 Ω’un eşdeğeri 6 · 3 / (6 + 3) = 2 Ω’dur. Seri bağlı 4 Ω eklenince 6 Ω bulunur.
+? Devredeki bütün lambalar yanıyor. Anahtar açılırsa hangi lamba söner?
+= Yalnız M | Yalnız L | L ve M | K, L ve M
+! 10-fiz-lamba | K lambası ana kolda. L ile M paralel kollarda, anahtar M’nin kolunda.
+> Anahtar yalnızca M’nin kolundadır. Akım K ve L üzerinden dolaşmayı sürdürür, bu iki lamba yanmaya devam eder.
+# FİZ.10.3.5
+? İç dirençleri önemsiz iki pil şekildeki gibi bağlanmıştır. Lambanın uçları arasındaki potansiyel fark kaç V’tur?
+= 3 | 1,5 | 0,75 | 0
+! 10-fiz-pil | Aynı yönde art arda bağlanmış iki tane 1,5 V’luk pil bir lambayı besliyor.
+> Aynı yönde seri bağlı pillerin gerilimleri toplanır: 1,5 + 1,5 = 3 V.
+# FİZ.10.4.2
+? Bir karenin kenarı 5 cm’dir. Şekildeki dalganın dalga boyu kaç cm’dir?
+= 20 | 10 | 40 | 5
+! 10-fiz-dalga-1 | Kareli düzlemde bir dalga. Art arda iki tepe arası 4 kare, tepenin denge çizgisine uzaklığı 2 kare.
+> Dalga boyu art arda iki tepe arasındaki uzaklıktır. Bu uzaklık 4 karedir: 4 · 5 = 20 cm.
+? Şekildeki dalgada genliği gösteren ok hangisidir?
+= I | II | III | IV
+! 10-fiz-dalga-2 | I: denge çizgisinden tepeye. II: tepeden çukura düşey. III: iki tepe arası. IV: çukurdan yanındaki tepeye yatay uzaklık.
+> Genlik, tepe ya da çukurun denge konumuna olan uzaklığıdır. Tepeden çukura düşey uzaklık genliğin iki katıdır.
+# FİZ.10.4.3
+? Yayın halkaları, dalganın ilerleme yönüne paralel titreşiyor. Bu dalganın türü hangisidir?
+= Boyuna dalga | Enine dalga | Işık dalgası | Radyo dalgası
+! 10-fiz-boyuna | Bazı bölgelerinde halkaları sıkışmış, bazı bölgelerinde seyrelmiş bir yay.
+> Titreşim doğrultusu ilerleme doğrultusuna paralelse dalga boyunadır. Sıkışma ve seyrelmeler bunu gösterir.
+# FİZ.10.4.5
+? Su dalgası düz bir engele çarpıp yansıyor. Şekildeki yansıma açısı kaç derecedir?
+= 40 | 50 | 90 | 100
+! 10-fiz-engel | Gelen dalganın yönü engelle 50° açı yapıyor. Engele dik kesikli çizgi (normal) çizilmiş, yansıyan dalganın normalle açısı soruluyor.
+> Açılar engele dik olan normalle ölçülür. Gelme açısı 90° − 50° = 40°’dir, yansıma açısı da buna eşittir.
+# FİZ.10.4.6
+? Depremin başladığı K noktasının tam üstünde, yeryüzündeki L noktasına ne ad verilir?
+= Merkez üssü | Odak noktası | Fay düzlemi | Artçı bölgesi
+! 10-fiz-deprem | Yerin altında, fay üzerinde K noktası. K’nin tam üstünde, yeryüzünde L noktası.
+> Depremin başladığı yer altındaki nokta odaktır. Odağın yeryüzündeki dik izdüşümü merkez üssüdür.

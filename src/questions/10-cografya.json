@@ -1170,6 +1170,166 @@
    ],
    "correct": 0,
    "explanation": "Cirit ve kökbörü gibi atlı oyunlar bugün de oynanır. Destanlarda kahramanın atının adı bile önemlidir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Şekildeki levha sınırında aşağıdakilerden hangisi oluşur?",
+   "options": [
+    "Okyanus ortası sırtı",
+    "Derin okyanus çukuru",
+    "Yüksek kıvrım dağları",
+    "Yanal atımlı fay hattı"
+   ],
+   "explanation": "Levhalar uzaklaşınca aradan yükselen magma katılaşır. Böylece yeni okyanus tabanı ve okyanus ortası sırtı oluşur.",
+   "pic": {
+    "name": "10-cog-levha-1",
+    "alt": "Okyanus tabanında iki levha birbirinden uzaklaşıyor, aradan magma yükseliyor."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Okyanus levhası kıta levhasının altına dalıyor. K ile gösterilen yerde hangi şekil oluşur?",
+   "options": [
+    "Okyanus çukuru",
+    "Okyanus ortası sırtı",
+    "Kıyı deltası",
+    "Mercan adası"
+   ],
+   "explanation": "Dalma-batma sınırında okyanus tabanı aşağı doğru bükülür ve derin okyanus çukurları oluşur.",
+   "pic": {
+    "name": "10-cog-levha-2",
+    "alt": "Soldan gelen okyanus levhası sağdaki kıta levhasının altına giriyor. K iki levhanın buluştuğu deniz tabanında."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Yerkürenin sıvı hâlde bulunan katmanı hangisidir?",
+   "options": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "explanation": "Dıştan içe sıralama yer kabuğu, manto, dış çekirdek ve iç çekirdektir. Dış çekirdek sıvı, iç çekirdek katıdır.",
+   "pic": {
+    "name": "10-cog-katman",
+    "alt": "Yerkürenin kesiti. Dıştan içe doğru katmanlar I, II, III ve IV ile gösterilmiş."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.1",
+   "prompt": "Haritada Türkiye’nin başlıca fay hatları gösterilmiştir. Hangisi Doğu Anadolu Fay Hattı’dır?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "K ve M"
+   ],
+   "explanation": "Doğu Anadolu Fay Hattı Hatay’dan Bingöl’e uzanır. Marmara’dan doğuya giden hat Kuzey Anadolu Fay Hattı’dır.",
+   "pic": {
+    "name": "10-cog-harita-fay",
+    "alt": "K: Marmara’dan doğuya uzanan hat. L: Hatay’dan kuzeydoğuya uzanan hat. M: Ege’deki kısa hatlar."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.2",
+   "prompt": "Kireç taşı mağarasının tavanından aşağı sarkan K şekline ne ad verilir?",
+   "options": [
+    "Sarkıt",
+    "Dikit",
+    "Sütun",
+    "Obruk"
+   ],
+   "explanation": "Damlayan sudaki kireç tavanda birikerek sarkıtı oluşturur. Tabandan yükselen şekle dikit denir.",
+   "pic": {
+    "name": "10-cog-magara",
+    "alt": "Mağara kesiti. K tavandan aşağı uzanan sivri şekil, L tabandan yukarı yükselen şekil."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Menderes çizen akarsuda biriktirme hangi kıyıda olur?",
+   "options": [
+    "L’de, çünkü su orada yavaşlar",
+    "K’de, çünkü su orada yavaşlar",
+    "L’de, çünkü su orada hızlanır",
+    "K’de, çünkü su orada derindir"
+   ],
+   "explanation": "Büklümün iç kıyısında akış yavaştır, akarsu taşıdıklarını orada bırakır. Dış kıyıda ise su hızlıdır ve kıyıyı aşındırır.",
+   "pic": {
+    "name": "10-cog-menderes",
+    "alt": "Büklüm yapan bir akarsu. K büklümün dış kıyısında, L iç kıyısında."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Haritada numaralanan ovalardan hangisi delta ovası değildir?",
+   "options": [
+    "IV",
+    "I",
+    "II",
+    "III"
+   ],
+   "explanation": "Delta ovaları akarsuların denize döküldüğü yerlerde birikimle oluşur. Konya Ovası iç kesimdedir, tektonik kökenlidir.",
+   "pic": {
+    "name": "10-cog-harita-delta",
+    "alt": "I: Kızılırmak’ın Karadeniz’e döküldüğü yer. II: Çukurova. III: Gediz ağzı. IV: Konya çevresi."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.10.3.3",
+   "prompt": "Şekildeki U biçimli tekne vadiyi hangi dış kuvvet oluşturur?",
+   "options": [
+    "Buzullar",
+    "Akarsular",
+    "Rüzgârlar",
+    "Dalgalar"
+   ],
+   "explanation": "Buzul hareket ederken vadinin hem tabanını hem yamaçlarını aşındırır. Akarsular ise genellikle V biçimli vadiler açar.",
+   "pic": {
+    "name": "10-cog-vadi",
+    "alt": "Tabanı geniş ve düz, yamaçları dik, U biçimli bir vadi kesiti."
+   }
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.10.4.1",
+   "prompt": "Türkiye’de L’deki kırsal yerleşme dokusu en yaygın olarak nerede görülür?",
+   "options": [
+    "Doğu Karadeniz",
+    "İç Anadolu",
+    "Güneydoğu Anadolu",
+    "Ergene Havzası"
+   ],
+   "explanation": "L’de dağınık doku vardır. Doğu Karadeniz’de su bol, arazi engebeli ve tarım alanları parçalı olduğundan evler birbirinden uzaktır.",
+   "pic": {
+    "name": "10-cog-doku",
+    "alt": "K’de evler bir arada toplanmış, L’de evler birbirinden uzak ve dağınık."
+   }
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.10.6.2",
+   "prompt": "Aynı depremde bu özdeş binalardan hangisi daha çok sarsılır?",
+   "options": [
+    "L, çünkü gevşek zemin sarsıntıyı büyütür",
+    "K, çünkü sağlam kaya sarsıntıyı büyütür",
+    "K, çünkü kaya zemin sarsıntıyı iletmez",
+    "Eşit sarsılır, çünkü binalar özdeştir"
+   ],
+   "explanation": "Alüvyon gibi gevşek ve suya doygun zeminler deprem dalgalarını büyütür. Sağlam kaya zeminde sarsıntı daha az hissedilir.",
+   "pic": {
+    "name": "10-cog-zemin",
+    "alt": "K binası sağlam kaya üzerinde, L binası alüvyon zemin üzerinde."
+   }
   }
  ]
 }

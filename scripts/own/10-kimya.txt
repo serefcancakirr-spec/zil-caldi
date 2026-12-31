@@ -250,3 +250,52 @@ T Atığı baştan önlemek, oluşan atığı arıtmaktan daha iyi bir yaklaşı
 > CO₂ suda çözününce karbonik asit oluşturur. Bu durum mercanlara ve kabuklu canlılara zarar verir.
 F Doğal sera etkisi olmasaydı Dünya’nın ortalama sıcaklığı bugünkünden yüksek olurdu.
 > Tam tersine Dünya çok daha soğuk olurdu. Sorun, sera etkisinin insan etkinlikleriyle güçlenmesidir.
+# KİM.10.1.3
+? Tanecik modeli verilen tepkimenin türü hangisidir?
+= Analiz | Sentez | Nötralleşme | Yer değiştirme
+! 10-kim-tur | Tepkimeden önce iki AB molekülü var. Tepkimeden sonra bir A₂ ve bir B₂ molekülü oluşuyor.
+> Bir bileşik daha basit maddelere ayrışmıştır: 2AB → A₂ + B₂. Bu tür tepkimelere analiz (ayrışma) denir.
+# KİM.10.1.6
+? Tanecik modeli verilen tepkimenin denklemi hangisidir?
+= A₂ + 3B₂ → 2AB₃ | A₂ + B₂ → 2AB₃ | A₂ + 3B₂ → AB₃ | 2A + 6B → 2AB₃
+! 10-kim-model | Tepkimeden önce bir A₂ ve üç B₂ molekülü, tepkimeden sonra iki AB₃ molekülü var.
+> Solda bir A₂ ve üç B₂, sağda iki AB₃ molekülü vardır. İki yanda da 2 A ve 6 B atomu bulunur, denklem denktir.
+# KİM.10.1.7
+? X ile Y tepkimeye girip Z oluşturuyor. Grafiğe göre sınırlayıcı bileşen hangisidir?
+= Y, çünkü tamamen tükenir | X, çünkü bir kısmı artar | Z, çünkü sonradan oluşur | X, çünkü daha az azalır
+! 10-kim-mol | X 4 molden 2 mole iniyor, Y 6 molden 0’a iniyor, Z 0’dan 4 mole çıkıyor.
+> Sınırlayıcı bileşen tükenerek tepkimeyi durdurur. Y’nin mol sayısı sıfıra inerken X’ten 2 mol kalır.
+# KİM.10.1.9
+? Sıcaklığı ve miktarı sabit bir gazın grafiği verilmiştir. Hacim 4 L iken basınç kaç atm’dir?
+= 3 | 4 | 8 | 12
+! 10-kim-boyle | Basınç-hacim eğrisi. Hacim 2 L iken basınç 6 atm. 4 L’deki basınç soru işaretiyle gösterilmiş.
+> Sabit sıcaklıkta P · V sabittir: 2 · 6 = 12. Hacim 4 L olunca basınç 12 / 4 = 3 atm olur.
+? Serbest pistonlu kaptaki gaz sabit basınçta ısıtılıyor. Son hacim kaç L’dir?
+= 4 | 2 | 1 | 6
+! 10-kim-piston | 300 K’de 2 L hacim kaplayan gaz 600 K’ye ısıtılıyor, piston yükseliyor.
+> Sabit basınçta hacim mutlak sıcaklıkla doğru orantılıdır. Sıcaklık 2 katına çıkınca hacim de 2 · 2 = 4 L olur.
+# KİM.10.1.11
+? Borunun iki ucundan NH₃ (17 g/mol) ve HCl (36,5 g/mol) gazları aynı anda bırakılıyor. Beyaz halka nerede oluşur?
+= M’de, NH₃ daha hızlı yayılır | L’de, ikisi eşit hızda yayılır | K’de, HCl daha hızlı yayılır | K’de, NH₃ daha yavaş yayılır
+! 10-kim-boru | Sol ucunda NH₃, sağ ucunda HCl bulunan boru. L tam ortada, K onun solunda, M onun sağında.
+> Mol kütlesi küçük olan gaz daha hızlı yayılır. NH₃ aynı sürede daha çok yol alır, gazlar ortada değil, HCl’ye daha yakın yerde karşılaşır.
+# KİM.10.2.1
+? Şekilde Na⁺ iyonunu saran su molekülleri görülüyor. X atomu hangisidir?
+= Oksijen | Hidrojen | Sodyum | Klor
+! 10-kim-iyon | Ortada Na⁺ iyonu. Çevresindeki her molekülde bir büyük X atomu iyona, iki küçük Y atomu dışarı bakıyor.
+> Su molekülünde bir oksijen, iki hidrojen vardır. Kısmi negatif yüklü oksijen, pozitif yüklü iyona yönelir.
+# KİM.10.2.4
+? 100 g su ile 80 °C’de hazırlanan doygun X çözeltisi 40 °C’ye soğutuluyor. Kaç gram X çöker?
+= 60 | 50 | 30 | 120
+! 10-kim-cozunurluk | X’in çözünürlüğü 40 °C’de 60 g, 80 °C’de 120 g (100 g suda).
+> 80 °C’de 120 g X çözünmüştür. 40 °C’de 100 g su en çok 60 g çözebilir: 120 − 60 = 60 g çöker.
+# KİM.10.2.6
+? Grafikte X’in çözünürlük eğrisi verilmiştir. Doymamış çözeltiyi hangi nokta gösterir?
+= M | K | L | K ve L
+! 10-kim-doygun | 40 °C’de üç nokta: K eğrinin üstünde, L eğrinin üzerinde, M eğrinin altında.
+> Eğrinin altındaki noktada, o sıcaklıkta çözünebilecek miktardan daha az madde vardır. Çözelti hâlâ madde çözebilir.
+# KİM.10.2.8
+? 1 atm basınçta saf su ve tuzlu su ısıtılıyor. Hangisi tuzlu suyun grafiğidir?
+= L, çünkü 100 °C’den sonra kaynar | K, çünkü tam 100 °C’de kaynar | K, çünkü sıcaklığı sabit kalır | L, çünkü kaynarken sıcaklığı düşer
+! 10-kim-kaynama | K 100 °C’ye çıkıp sabit kalıyor. L 100 °C’yi biraz geçince kaynıyor ve sıcaklığı yavaşça artıyor.
+> Çözünen tuz suyun kaynama noktasını yükseltir. Su buharlaştıkça derişim artar, bu yüzden sıcaklık kaynama sırasında da yükselir.

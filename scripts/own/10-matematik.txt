@@ -250,3 +250,75 @@ F P(A | B) ile P(B | A) her zaman birbirine eşittir.
 > “Ödül” geçen 125 e-posta vardır, 100’ü istenmeyendir: 100/125 = 4/5.
 T Nadir görülen bir hastalıkta testi pozitif çıkan bir kişinin hasta olma olasılığı, testin doğruluk oranından çok daha düşük olabilir.
 > Hasta olmayanlar çok kalabalık olduğu için onlardaki az sayıda yanlış pozitif sonuç bile gerçek hastaların sayısını geçebilir.
+# MAT.10.1.1
+? Şekildeki dik üçgende α açısının sinüsü kaçtır?
+= 5/13 | 12/13 | 5/12 | 12/5
+! 10-mat-trig-1 | Dik kenarları 5 ve 12, hipotenüsü 13 olan dik üçgen. α açısının karşısındaki kenar 5.
+> Sinüs, karşı dik kenarın hipotenüse oranıdır. α’nın karşısında 5, hipotenüs 13’tür.
+? Yatayla 30° açı yapan 8 m uzunluğundaki rampanın yüksekliği kaç metredir?
+= 4 | 4√3 | 8√3 | 6
+! 10-mat-trig-2 | Eğik kenarı 8 m olan dik üçgen biçiminde rampa. Tabandaki açı 30°, yükseklik soru işaretiyle gösterilmiş.
+> Yükseklik 30°’nin karşısındadır: 8 · sin 30° = 8 · 1/2 = 4 m.
+# MAT.10.1.2
+? G noktası ABC üçgeninin ağırlık merkezidir. |AG| = 8 cm ise |GD| kaç cm’dir?
+= 4 | 8 | 6 | 16
+! 10-mat-kenarortay | ABC üçgeninde AD kenarortayı çizilmiş. G noktası AD’nin üzerinde, AG uzunluğu 8.
+> Ağırlık merkezi kenarortayı köşeden başlayarak 2’ye 1 oranında böler. AG = 8 ise GD = 4 cm olur.
+? ABC üçgeninde [AN] açıortaydır. Şekildeki x kaçtır?
+= 6 | 5 | 7 | 9
+! 10-mat-aciortay | ABC üçgeninde AB 6, AC 9, BN 4 ve NC x uzunluğunda. AN, A açısını iki eş parçaya bölüyor.
+> Açıortay, karşı kenarı yan kenarlarla aynı oranda böler: 6/9 = 4/x, buradan x = 6.
+# MAT.10.1.3
+? d doğrusu BC kenarına paraleldir. KBC üçgeninin alanı 24 cm² ise LBC üçgeninin alanı kaç cm²’dir?
+= 24 | 12 | 36 | 48
+! 10-mat-alan | Tabanları BC olan iki üçgen. K ve L köşeleri, tabana paralel aynı d doğrusu üzerinde.
+> İki üçgenin tabanı ortaktır. K ve L aynı paralel doğru üzerinde olduğu için yükseklikleri de eşittir, alanları değişmez.
+# MAT.10.1.4
+? Şekildeki üçgende x kenarının uzunluğu kaç birimdir?
+= 7 | 6 | 9 | 13
+! 10-mat-kosinus | İki kenarı 5 ve 8 birim, bu kenarların arasındaki açısı 60° olan üçgen. Üçüncü kenar x.
+> Kosinüs teoremi: x² = 5² + 8² − 2 · 5 · 8 · cos 60° = 89 − 40 = 49, x = 7.
+# MAT.10.2.1
+? Tabloya göre 10. sınıf öğrencilerinin yüzde kaçı bir kulüptedir?
+= 75 | 45 | 60 | 25
+! 10-mat-tablo | 9. sınıfta 30 öğrenci kulüpte, 20 öğrenci değil. 10. sınıfta 45 öğrenci kulüpte, 15 öğrenci değil.
+> 10. sınıfta 45 + 15 = 60 öğrenci vardır. 45/60 = 0,75, yani yüzde 75.
+# MAT.10.4.1
+? Şekildeki çember, x’e bağlı bir fonksiyonun grafiği midir?
+= Hayır, bir x’e iki y karşılık gelir | Evet, her x’e tek bir y karşılık gelir | Evet, çünkü grafik hiç kopmamıştır | Hayır, çünkü orijinden geçmemiştir
+! 10-mat-cember | Merkezi orijinde olan çember. Kesikli bir düşey doğru çemberi iki noktada kesiyor.
+> Fonksiyonda her x değerinin tek bir görüntüsü olmalıdır. Kesikli düşey doğru çemberi iki noktada kestiği için bu şart bozulur.
+# MAT.10.4.2
+? Grafikte karesel f fonksiyonu verilmiştir. f’nin kuralı hangisidir?
+= f(x) = (x − 2)² − 1 | f(x) = (x + 2)² − 1 | f(x) = (x − 1)² − 2 | f(x) = (x − 2)² + 1
+! 10-mat-parabol-1 | Kolları yukarı bakan parabol. Tepe noktası (2, −1), x eksenini 1 ve 3’te kesiyor.
+> Tepe noktası (2, −1) olduğundan kural (x − 2)² − 1 biçimindedir. x = 1 ve x = 3 için değer 0 çıkar.
+? Grafiği verilen karesel f fonksiyonunun en büyük değeri kaçtır?
+= 4 | 1 | 3 | −1
+! 10-mat-parabol-2 | Kolları aşağı bakan parabol. Tepe noktası (1, 4), x eksenini −1 ve 3’te kesiyor.
+> Kollar aşağı baktığı için en büyük değer tepe noktasının y değeridir. Tepe (1, 4) olduğundan bu değer 4’tür.
+# MAT.10.4.3
+? Grafiği verilen g fonksiyonunun kuralı hangisidir?
+= g(x) = √(x − 1) | g(x) = √(x + 1) | g(x) = √x − 1 | g(x) = √x + 1
+! 10-mat-karekok | Karekök grafiği (1, 0) noktasından başlıyor, (2, 1) ve (5, 2) noktalarından geçiyor.
+> Grafik √x grafiğinin 1 birim sağa ötelenmişidir. Denetleyelim: x = 5 için √4 = 2.
+# MAT.10.4.4
+? Kesikli doğrulara yaklaşan bu grafiğin kuralı hangisidir?
+= y = 1/(x − 2) + 1 | y = 1/(x + 2) + 1 | y = 1/(x − 1) + 2 | y = 1/(x + 1) − 2
+! 10-mat-rasyonel | İki kollu rasyonel fonksiyon grafiği. Kesikli doğrular x = 2 ve y = 1.
+> 1/x grafiği 2 birim sağa ve 1 birim yukarı ötelenmiştir. Bu yüzden grafik x = 2 ve y = 1 doğrularına yaklaşır ama onlara değmez.
+# MAT.10.4.5
+? Grafikteki f doğrusal fonksiyonunun tersi g’dir. g(3) kaçtır?
+= 1 | 3 | 7 | −1
+! 10-mat-ters | (−1, −1) ve (1, 3) noktalarından geçen f doğrusu.
+> Grafikte f(1) = 3’tür. Ters fonksiyon girdi ile çıktının yerini değiştirir, bu yüzden g(3) = 1 olur.
+# MAT.10.6.1
+? A ve B noktaları arasındaki uzaklık kaç birimdir?
+= 5 | 7 | 4 | 25
+! 10-mat-uzaklik | Koordinat düzleminde A(−1, 1) ve B(3, 4) noktaları bir doğru parçasıyla birleştirilmiş.
+> Yatay fark 4, düşey fark 3 birimdir. Uzaklık √(4² + 3²) = √25 = 5 birim olur.
+# MAT.10.7.1
+? Futbol oynadığı bilinen bir öğrenci seçiliyor. Bu öğrencinin basketbol da oynama olasılığı kaçtır?
+= 1/3 | 2/9 | 2/5 | 1/2
+! 10-mat-venn | Yalnız futbol oynayan 8, ikisini de oynayan 4, yalnız basketbol oynayan 6 öğrenciyi gösteren iki küme.
+> Futbol oynayan 8 + 4 = 12 öğrenci vardır. Bunların 4’ü basketbol da oynar: 4/12 = 1/3.

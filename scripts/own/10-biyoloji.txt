@@ -226,3 +226,51 @@ F Bir tür hayvanat bahçesinde korunuyorsa doğadaki yaşam alanını korumaya 
 > Yağ su yüzeyini kaplayıp oksijen geçişini de engeller. Toplanan atık yağdan biyodizel üretilebilir.
 F Geri dönüşüm, atık oluşumunu baştan önlemekten daha önceliklidir.
 > Önce atığı önlemek ve azaltmak gerekir. Geri dönüşüm de enerji ve su harcar.
+# BİY.10.1.2
+? Fotosentezin ışığa bağımlı tepkimeleri kloroplastın hangi bölümünde gerçekleşir?
+= 1 numaralı bölümde | 2 numaralı bölümde | 3 numaralı bölümde | Kloroplastın dışında
+! 10-biy-kloroplast | 1: üst üste dizili yassı keseler. 2: keselerin arasındaki sıvı. 3: dıştaki zar.
+> Işığı soğuran klorofil, üst üste dizili tilakoitlerin (granum) zarındadır. Işıktan bağımsız tepkimeler ise stromada olur.
+# BİY.10.1.3
+? Işık şiddeti K değerinden sonra artırılsa da fotosentez hızı değişmiyor. Bunun nedeni hangisidir?
+= Başka bir etken hızı sınırlar | Bitkinin klorofili tamamen biter | Bitki artık oksijen üretemez | Işık bitkiye artık ulaşamaz
+! 10-biy-isik | Fotosentez hızı ışık şiddetiyle artıyor, K değerinden sonra sabit kalıyor.
+> Işık yeterli olunca hızı karbondioksit miktarı ya da sıcaklık gibi en az uygun olan etken belirler.
+? Su bitkisinin çıkardığı kabarcıklar üç ışıkta sayılıyor. Yeşil ışıkta sonucun böyle olmasının nedeni nedir?
+= Klorofil yeşil ışığı az soğurur | Klorofil en çok yeşili soğurur | Yeşil ışıkta solunum durur | Yeşil ışık suyu çok ısıtır
+! 10-biy-renk | Dakikadaki kabarcık sayısı kırmızı ışıkta 35, yeşil ışıkta 6, mavi ışıkta 40.
+> Klorofil yeşil ışığın çoğunu yansıtır. Soğurulan ışık az olunca fotosentez yavaşlar ve daha az oksijen kabarcığı çıkar.
+# BİY.10.1.6
+? Sindirilmiş besinlerin büyük bölümü hangi numaralı organda emilir?
+= 3 | 1 | 2 | 4
+! 10-biy-sindirim | 1: mide. 2: karaciğer. 3: kıvrımlı ince boru. 4: onu çevreleyen kalın boru.
+> Emilimin büyük bölümü ince bağırsakta olur. Kalın bağırsakta daha çok su ve mineraller emilir.
+? Şekildeki parmaksı çıkıntıların besinlerin kana geçmesine katkısı nedir?
+= Emilim yüzeyini artırmak | Besini öğüterek ufaltmak | Safra salgısını depolamak | Bağırsağı hızla boşaltmak
+! 10-biy-villus | İnce bağırsak duvarında, içinde damarlar bulunan parmak biçimli çıkıntılar.
+> Bu çıkıntılara villus denir. Yüzey genişledikçe aynı sürede daha çok besin emilir.
+# BİY.10.1.7
+? Oksijenli solunum şemasında “?” ile gösterilen basamak hangisidir?
+= Glikoliz | Fotoliz | Kemosentez | Laktik asit oluşumu
+! 10-biy-solunum | Sitoplazmada glikoz, soru işareti ve pirüvat. Mitokondride Krebs döngüsü ve ETS.
+> Glikozun sitoplazmada pirüvata kadar parçalanmasına glikoliz denir. Oksijenli ve oksijensiz solunumda ortaktır.
+# BİY.10.1.9
+? Maya ve şekerli su bulunan şişeye takılan balon bir süre sonra şişiyor. Balonu şişiren gaz hangisidir?
+= Karbondioksit | Oksijen | Hidrojen | Su buharı
+! 10-biy-maya | İçinde maya ve şekerli su bulunan cam şişe, ağzında şişmiş bir balon.
+> Maya, şekeri etil alkol fermantasyonuyla parçalar. Bu sırada etil alkol ve karbondioksit oluşur.
+# BİY.10.2.2
+? Popülasyonun büyüme eğrisi K çizgisinde sabitleniyor. K neyi gösterir?
+= Taşıma kapasitesini | Göç eden birey sayısını | Doğum oranının artışını | Ölen birey sayısını
+! 10-biy-populasyon | S biçimli büyüme eğrisi. Birey sayısı K ile gösterilen kesikli çizgiye yaklaşıp sabit kalıyor.
+> Çevrenin besin, su ve alanla destekleyebildiği en fazla birey sayısına taşıma kapasitesi denir.
+# BİY.10.2.3
+? Her basamakta enerjinin yaklaşık %10’u bir üste aktarılıyor. İkincil tüketicilere kaç kcal ulaşır?
+= 100 | 1000 | 10 | 5000
+! 10-biy-piramit | Enerji piramidi: altta üretici 10 000 kcal, sonra 1. tüketici, 2. tüketici (soru işareti) ve 3. tüketici.
+> Birincil tüketicilere 10 000’in %10’u, yani 1000 kcal geçer. İkincil tüketicilere bunun %10’u olan 100 kcal ulaşır.
+# BİY.10.2.4
+? Karbon döngüsünde K okuyla gösterilen olay hangisidir?
+= Fotosentez | Solunum | Yanma | Çürüme
+! 10-biy-karbon | K oku havadaki CO₂’den bitkiye, L oku hayvandan havaya, M oku fabrikadan havaya gidiyor.
+> K oku karbonun havadan bitkiye geçişini gösterir. Bitkiler karbondioksiti fotosentezde organik besine dönüştürür.

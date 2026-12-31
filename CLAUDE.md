@@ -122,7 +122,9 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   (generated, do not edit). Outline of Türkiye: Natural Earth, public domain. A name with `-harita-` is a wide picture. Look at each new drawing next to its answer.
 - `src/picture.tsx` shows it: board question and answer screen, tablet, phone, solo practice, most-missed list, PDF, reports. The files load when needed; an installed app keeps all.
 - A question with a drawing needs a text no other question has (the app finds questions by their text). `tests/pictures.test.ts`, `model.test.ts`, `board.test.ts` check them.
-- Next (plan first): other grades.
+- Grade 10 (31 Dec 2026; samples approved): 60 more (Matematik 15, Fizik 15, Kimya 10, Biyoloji 10, Coğrafya 10), drawn in `scripts/pictures/10.ts`, at the end of
+  `scripts/own/10-*.txt`. Total 6,351 questions, own 4,124, 120 drawings. They come on top of the 3 + 1 questions per outcome.
+- Next: grade 11, the same numbers (samples and plan approved; only after the teacher has tried grade 10).
 
 ## A photo in the teacher's own question (31 Dec 2026; "Parça 2", 5 sample screens approved)
 - `src/crop-photo.tsx`: camera or gallery → crop (corners, frame, keys), turn → small JPEG as text (at most 130,000 characters, long side 1000 px, a little

@@ -42,7 +42,7 @@ test('a live game with drawings', { timeout: 90000 }, async () => {
   await phone.getByRole('button', { name: 'Katıl' }).click();
   await board.getByText('Papatya').waitFor();
   await button('Zili çal, başlat').click();
-  const keys = (await peek(`games/${code}/host/questions`)) as { correct: number; pic?: { name: string; alt: string } }[];
+  const keys = (await peek(`games/${code}/host/questions`)) as { correct: number; options: string[]; pic?: { name: string; alt: string } }[];
   assert.ok(keys.filter((q) => q.pic).length >= 2, 'drawings come first');
   let shots = 0;
   for (let i = 0; i < 5; i++) {
@@ -53,7 +53,7 @@ test('a live game with drawings', { timeout: 90000 }, async () => {
       await Promise.all([seen(phone, '.pic', q), seen(t, '.pic', q), seen(board, '.b-img .b-pic', q)]);
       await Promise.all([shot(phone, `r${++shots}-telefon`), shot(t, `r${shots}-tablet`), shot(board, `r${shots}-tahta`)]);
     }
-    await phone.locator('.tile').nth((q.correct + 1) % 4).click();
+    await phone.locator('.tile').nth((q.correct + 1) % q.options.length).click();
     await button(i < 4 ? 'Sıralamayı göster' : 'Kazananları göster').waitFor();
     if (q.pic) {
       await seen(board, '.b-shown .b-pic', q);

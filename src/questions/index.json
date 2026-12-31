@@ -201,25 +201,25 @@
   "id": "10-matematik",
   "grade": "10",
   "subject": "Matematik",
-  "count": 109
+  "count": 124
  },
  {
   "id": "10-fizik",
   "grade": "10",
   "subject": "Fizik",
-  "count": 113
+  "count": 128
  },
  {
   "id": "10-kimya",
   "grade": "10",
   "subject": "Kimya",
-  "count": 108
+  "count": 118
  },
  {
   "id": "10-biyoloji",
   "grade": "10",
   "subject": "Biyoloji",
-  "count": 102
+  "count": 112
  },
  {
   "id": "10-edebiyat",
@@ -237,7 +237,7 @@
   "id": "10-cografya",
   "grade": "10",
   "subject": "Coğrafya",
-  "count": 95
+  "count": 105
  },
  {
   "id": "10-felsefe",

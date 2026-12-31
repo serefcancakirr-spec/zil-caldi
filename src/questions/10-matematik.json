@@ -1341,6 +1341,246 @@
    ],
    "correct": 0,
    "explanation": "Hasta olmayanlar çok kalabalık olduğu için onlardaki az sayıda yanlış pozitif sonuç bile gerçek hastaların sayısını geçebilir."
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.1",
+   "prompt": "Şekildeki dik üçgende α açısının sinüsü kaçtır?",
+   "options": [
+    "5/13",
+    "12/13",
+    "5/12",
+    "12/5"
+   ],
+   "explanation": "Sinüs, karşı dik kenarın hipotenüse oranıdır. α’nın karşısında 5, hipotenüs 13’tür.",
+   "pic": {
+    "name": "10-mat-trig-1",
+    "alt": "Dik kenarları 5 ve 12, hipotenüsü 13 olan dik üçgen. α açısının karşısındaki kenar 5."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.1",
+   "prompt": "Yatayla 30° açı yapan 8 m uzunluğundaki rampanın yüksekliği kaç metredir?",
+   "options": [
+    "4",
+    "4√3",
+    "8√3",
+    "6"
+   ],
+   "explanation": "Yükseklik 30°’nin karşısındadır: 8 · sin 30° = 8 · 1/2 = 4 m.",
+   "pic": {
+    "name": "10-mat-trig-2",
+    "alt": "Eğik kenarı 8 m olan dik üçgen biçiminde rampa. Tabandaki açı 30°, yükseklik soru işaretiyle gösterilmiş."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.2",
+   "prompt": "G noktası ABC üçgeninin ağırlık merkezidir. |AG| = 8 cm ise |GD| kaç cm’dir?",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "16"
+   ],
+   "explanation": "Ağırlık merkezi kenarortayı köşeden başlayarak 2’ye 1 oranında böler. AG = 8 ise GD = 4 cm olur.",
+   "pic": {
+    "name": "10-mat-kenarortay",
+    "alt": "ABC üçgeninde AD kenarortayı çizilmiş. G noktası AD’nin üzerinde, AG uzunluğu 8."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.2",
+   "prompt": "ABC üçgeninde [AN] açıortaydır. Şekildeki x kaçtır?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "9"
+   ],
+   "explanation": "Açıortay, karşı kenarı yan kenarlarla aynı oranda böler: 6/9 = 4/x, buradan x = 6.",
+   "pic": {
+    "name": "10-mat-aciortay",
+    "alt": "ABC üçgeninde AB 6, AC 9, BN 4 ve NC x uzunluğunda. AN, A açısını iki eş parçaya bölüyor."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.3",
+   "prompt": "d doğrusu BC kenarına paraleldir. KBC üçgeninin alanı 24 cm² ise LBC üçgeninin alanı kaç cm²’dir?",
+   "options": [
+    "24",
+    "12",
+    "36",
+    "48"
+   ],
+   "explanation": "İki üçgenin tabanı ortaktır. K ve L aynı paralel doğru üzerinde olduğu için yükseklikleri de eşittir, alanları değişmez.",
+   "pic": {
+    "name": "10-mat-alan",
+    "alt": "Tabanları BC olan iki üçgen. K ve L köşeleri, tabana paralel aynı d doğrusu üzerinde."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.10.1.4",
+   "prompt": "Şekildeki üçgende x kenarının uzunluğu kaç birimdir?",
+   "options": [
+    "7",
+    "6",
+    "9",
+    "13"
+   ],
+   "explanation": "Kosinüs teoremi: x² = 5² + 8² − 2 · 5 · 8 · cos 60° = 89 − 40 = 49, x = 7.",
+   "pic": {
+    "name": "10-mat-kosinus",
+    "alt": "İki kenarı 5 ve 8 birim, bu kenarların arasındaki açısı 60° olan üçgen. Üçüncü kenar x."
+   }
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.10.2.1",
+   "prompt": "Tabloya göre 10. sınıf öğrencilerinin yüzde kaçı bir kulüptedir?",
+   "options": [
+    "75",
+    "45",
+    "60",
+    "25"
+   ],
+   "explanation": "10. sınıfta 45 + 15 = 60 öğrenci vardır. 45/60 = 0,75, yani yüzde 75.",
+   "pic": {
+    "name": "10-mat-tablo",
+    "alt": "9. sınıfta 30 öğrenci kulüpte, 20 öğrenci değil. 10. sınıfta 45 öğrenci kulüpte, 15 öğrenci değil."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.1",
+   "prompt": "Şekildeki çember, x’e bağlı bir fonksiyonun grafiği midir?",
+   "options": [
+    "Hayır, bir x’e iki y karşılık gelir",
+    "Evet, her x’e tek bir y karşılık gelir",
+    "Evet, çünkü grafik hiç kopmamıştır",
+    "Hayır, çünkü orijinden geçmemiştir"
+   ],
+   "explanation": "Fonksiyonda her x değerinin tek bir görüntüsü olmalıdır. Kesikli düşey doğru çemberi iki noktada kestiği için bu şart bozulur.",
+   "pic": {
+    "name": "10-mat-cember",
+    "alt": "Merkezi orijinde olan çember. Kesikli bir düşey doğru çemberi iki noktada kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.2",
+   "prompt": "Grafikte karesel f fonksiyonu verilmiştir. f’nin kuralı hangisidir?",
+   "options": [
+    "f(x) = (x − 2)² − 1",
+    "f(x) = (x + 2)² − 1",
+    "f(x) = (x − 1)² − 2",
+    "f(x) = (x − 2)² + 1"
+   ],
+   "explanation": "Tepe noktası (2, −1) olduğundan kural (x − 2)² − 1 biçimindedir. x = 1 ve x = 3 için değer 0 çıkar.",
+   "pic": {
+    "name": "10-mat-parabol-1",
+    "alt": "Kolları yukarı bakan parabol. Tepe noktası (2, −1), x eksenini 1 ve 3’te kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.2",
+   "prompt": "Grafiği verilen karesel f fonksiyonunun en büyük değeri kaçtır?",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "−1"
+   ],
+   "explanation": "Kollar aşağı baktığı için en büyük değer tepe noktasının y değeridir. Tepe (1, 4) olduğundan bu değer 4’tür.",
+   "pic": {
+    "name": "10-mat-parabol-2",
+    "alt": "Kolları aşağı bakan parabol. Tepe noktası (1, 4), x eksenini −1 ve 3’te kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.3",
+   "prompt": "Grafiği verilen g fonksiyonunun kuralı hangisidir?",
+   "options": [
+    "g(x) = √(x − 1)",
+    "g(x) = √(x + 1)",
+    "g(x) = √x − 1",
+    "g(x) = √x + 1"
+   ],
+   "explanation": "Grafik √x grafiğinin 1 birim sağa ötelenmişidir. Denetleyelim: x = 5 için √4 = 2.",
+   "pic": {
+    "name": "10-mat-karekok",
+    "alt": "Karekök grafiği (1, 0) noktasından başlıyor, (2, 1) ve (5, 2) noktalarından geçiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.4",
+   "prompt": "Kesikli doğrulara yaklaşan bu grafiğin kuralı hangisidir?",
+   "options": [
+    "y = 1/(x − 2) + 1",
+    "y = 1/(x + 2) + 1",
+    "y = 1/(x − 1) + 2",
+    "y = 1/(x + 1) − 2"
+   ],
+   "explanation": "1/x grafiği 2 birim sağa ve 1 birim yukarı ötelenmiştir. Bu yüzden grafik x = 2 ve y = 1 doğrularına yaklaşır ama onlara değmez.",
+   "pic": {
+    "name": "10-mat-rasyonel",
+    "alt": "İki kollu rasyonel fonksiyon grafiği. Kesikli doğrular x = 2 ve y = 1."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.10.4.5",
+   "prompt": "Grafikteki f doğrusal fonksiyonunun tersi g’dir. g(3) kaçtır?",
+   "options": [
+    "1",
+    "3",
+    "7",
+    "−1"
+   ],
+   "explanation": "Grafikte f(1) = 3’tür. Ters fonksiyon girdi ile çıktının yerini değiştirir, bu yüzden g(3) = 1 olur.",
+   "pic": {
+    "name": "10-mat-ters",
+    "alt": "(−1, −1) ve (1, 3) noktalarından geçen f doğrusu."
+   }
+  },
+  {
+   "theme": "Analitik İnceleme",
+   "outcome": "MAT.10.6.1",
+   "prompt": "A ve B noktaları arasındaki uzaklık kaç birimdir?",
+   "options": [
+    "5",
+    "7",
+    "4",
+    "25"
+   ],
+   "explanation": "Yatay fark 4, düşey fark 3 birimdir. Uzaklık √(4² + 3²) = √25 = 5 birim olur.",
+   "pic": {
+    "name": "10-mat-uzaklik",
+    "alt": "Koordinat düzleminde A(−1, 1) ve B(3, 4) noktaları bir doğru parçasıyla birleştirilmiş."
+   }
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.10.7.1",
+   "prompt": "Futbol oynadığı bilinen bir öğrenci seçiliyor. Bu öğrencinin basketbol da oynama olasılığı kaçtır?",
+   "options": [
+    "1/3",
+    "2/9",
+    "2/5",
+    "1/2"
+   ],
+   "explanation": "Futbol oynayan 8 + 4 = 12 öğrenci vardır. Bunların 4’ü basketbol da oynar: 4/12 = 1/3.",
+   "pic": {
+    "name": "10-mat-venn",
+    "alt": "Yalnız futbol oynayan 8, ikisini de oynayan 4, yalnız basketbol oynayan 6 öğrenciyi gösteren iki küme."
+   }
   }
  ]
 }

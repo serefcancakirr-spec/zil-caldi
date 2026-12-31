@@ -1325,6 +1325,166 @@
    ],
    "correct": 1,
    "explanation": "Tam tersine Dünya çok daha soğuk olurdu. Sorun, sera etkisinin insan etkinlikleriyle güçlenmesidir."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.3",
+   "prompt": "Tanecik modeli verilen tepkimenin türü hangisidir?",
+   "options": [
+    "Analiz",
+    "Sentez",
+    "Nötralleşme",
+    "Yer değiştirme"
+   ],
+   "explanation": "Bir bileşik daha basit maddelere ayrışmıştır: 2AB → A₂ + B₂. Bu tür tepkimelere analiz (ayrışma) denir.",
+   "pic": {
+    "name": "10-kim-tur",
+    "alt": "Tepkimeden önce iki AB molekülü var. Tepkimeden sonra bir A₂ ve bir B₂ molekülü oluşuyor."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.6",
+   "prompt": "Tanecik modeli verilen tepkimenin denklemi hangisidir?",
+   "options": [
+    "A₂ + 3B₂ → 2AB₃",
+    "A₂ + B₂ → 2AB₃",
+    "A₂ + 3B₂ → AB₃",
+    "2A + 6B → 2AB₃"
+   ],
+   "explanation": "Solda bir A₂ ve üç B₂, sağda iki AB₃ molekülü vardır. İki yanda da 2 A ve 6 B atomu bulunur, denklem denktir.",
+   "pic": {
+    "name": "10-kim-model",
+    "alt": "Tepkimeden önce bir A₂ ve üç B₂ molekülü, tepkimeden sonra iki AB₃ molekülü var."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.7",
+   "prompt": "X ile Y tepkimeye girip Z oluşturuyor. Grafiğe göre sınırlayıcı bileşen hangisidir?",
+   "options": [
+    "Y, çünkü tamamen tükenir",
+    "X, çünkü bir kısmı artar",
+    "Z, çünkü sonradan oluşur",
+    "X, çünkü daha az azalır"
+   ],
+   "explanation": "Sınırlayıcı bileşen tükenerek tepkimeyi durdurur. Y’nin mol sayısı sıfıra inerken X’ten 2 mol kalır.",
+   "pic": {
+    "name": "10-kim-mol",
+    "alt": "X 4 molden 2 mole iniyor, Y 6 molden 0’a iniyor, Z 0’dan 4 mole çıkıyor."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "Sıcaklığı ve miktarı sabit bir gazın grafiği verilmiştir. Hacim 4 L iken basınç kaç atm’dir?",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "12"
+   ],
+   "explanation": "Sabit sıcaklıkta P · V sabittir: 2 · 6 = 12. Hacim 4 L olunca basınç 12 / 4 = 3 atm olur.",
+   "pic": {
+    "name": "10-kim-boyle",
+    "alt": "Basınç-hacim eğrisi. Hacim 2 L iken basınç 6 atm. 4 L’deki basınç soru işaretiyle gösterilmiş."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.9",
+   "prompt": "Serbest pistonlu kaptaki gaz sabit basınçta ısıtılıyor. Son hacim kaç L’dir?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "6"
+   ],
+   "explanation": "Sabit basınçta hacim mutlak sıcaklıkla doğru orantılıdır. Sıcaklık 2 katına çıkınca hacim de 2 · 2 = 4 L olur.",
+   "pic": {
+    "name": "10-kim-piston",
+    "alt": "300 K’de 2 L hacim kaplayan gaz 600 K’ye ısıtılıyor, piston yükseliyor."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.10.1.11",
+   "prompt": "Borunun iki ucundan NH₃ (17 g/mol) ve HCl (36,5 g/mol) gazları aynı anda bırakılıyor. Beyaz halka nerede oluşur?",
+   "options": [
+    "M’de, NH₃ daha hızlı yayılır",
+    "L’de, ikisi eşit hızda yayılır",
+    "K’de, HCl daha hızlı yayılır",
+    "K’de, NH₃ daha yavaş yayılır"
+   ],
+   "explanation": "Mol kütlesi küçük olan gaz daha hızlı yayılır. NH₃ aynı sürede daha çok yol alır, gazlar ortada değil, HCl’ye daha yakın yerde karşılaşır.",
+   "pic": {
+    "name": "10-kim-boru",
+    "alt": "Sol ucunda NH₃, sağ ucunda HCl bulunan boru. L tam ortada, K onun solunda, M onun sağında."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.1",
+   "prompt": "Şekilde Na⁺ iyonunu saran su molekülleri görülüyor. X atomu hangisidir?",
+   "options": [
+    "Oksijen",
+    "Hidrojen",
+    "Sodyum",
+    "Klor"
+   ],
+   "explanation": "Su molekülünde bir oksijen, iki hidrojen vardır. Kısmi negatif yüklü oksijen, pozitif yüklü iyona yönelir.",
+   "pic": {
+    "name": "10-kim-iyon",
+    "alt": "Ortada Na⁺ iyonu. Çevresindeki her molekülde bir büyük X atomu iyona, iki küçük Y atomu dışarı bakıyor."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.4",
+   "prompt": "100 g su ile 80 °C’de hazırlanan doygun X çözeltisi 40 °C’ye soğutuluyor. Kaç gram X çöker?",
+   "options": [
+    "60",
+    "50",
+    "30",
+    "120"
+   ],
+   "explanation": "80 °C’de 120 g X çözünmüştür. 40 °C’de 100 g su en çok 60 g çözebilir: 120 − 60 = 60 g çöker.",
+   "pic": {
+    "name": "10-kim-cozunurluk",
+    "alt": "X’in çözünürlüğü 40 °C’de 60 g, 80 °C’de 120 g (100 g suda)."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.6",
+   "prompt": "Grafikte X’in çözünürlük eğrisi verilmiştir. Doymamış çözeltiyi hangi nokta gösterir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "K ve L"
+   ],
+   "explanation": "Eğrinin altındaki noktada, o sıcaklıkta çözünebilecek miktardan daha az madde vardır. Çözelti hâlâ madde çözebilir.",
+   "pic": {
+    "name": "10-kim-doygun",
+    "alt": "40 °C’de üç nokta: K eğrinin üstünde, L eğrinin üzerinde, M eğrinin altında."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.10.2.8",
+   "prompt": "1 atm basınçta saf su ve tuzlu su ısıtılıyor. Hangisi tuzlu suyun grafiğidir?",
+   "options": [
+    "L, çünkü 100 °C’den sonra kaynar",
+    "K, çünkü tam 100 °C’de kaynar",
+    "K, çünkü sıcaklığı sabit kalır",
+    "L, çünkü kaynarken sıcaklığı düşer"
+   ],
+   "explanation": "Çözünen tuz suyun kaynama noktasını yükseltir. Su buharlaştıkça derişim artar, bu yüzden sıcaklık kaynama sırasında da yükselir.",
+   "pic": {
+    "name": "10-kim-kaynama",
+    "alt": "K 100 °C’ye çıkıp sabit kalıyor. L 100 °C’yi biraz geçince kaynıyor ve sıcaklığı yavaşça artıyor."
+   }
   }
  ]
 }

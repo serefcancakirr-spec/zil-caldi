@@ -214,3 +214,48 @@ F Afet bilinci yalnızca arama kurtarma ekiplerinin sahip olması gereken bir ö
 > Kolay kurulup taşınan bu çadırlar, hayvancılık yapan toplulukların yaşamına uygundur.
 T At, Türk dünyasının oyunlarında ve destanlarında ortak bir kültür ögesidir.
 > Cirit ve kökbörü gibi atlı oyunlar bugün de oynanır. Destanlarda kahramanın atının adı bile önemlidir.
+# COĞ.10.3.1
+? Şekildeki levha sınırında aşağıdakilerden hangisi oluşur?
+= Okyanus ortası sırtı | Derin okyanus çukuru | Yüksek kıvrım dağları | Yanal atımlı fay hattı
+! 10-cog-levha-1 | Okyanus tabanında iki levha birbirinden uzaklaşıyor, aradan magma yükseliyor.
+> Levhalar uzaklaşınca aradan yükselen magma katılaşır. Böylece yeni okyanus tabanı ve okyanus ortası sırtı oluşur.
+? Okyanus levhası kıta levhasının altına dalıyor. K ile gösterilen yerde hangi şekil oluşur?
+= Okyanus çukuru | Okyanus ortası sırtı | Kıyı deltası | Mercan adası
+! 10-cog-levha-2 | Soldan gelen okyanus levhası sağdaki kıta levhasının altına giriyor. K iki levhanın buluştuğu deniz tabanında.
+> Dalma-batma sınırında okyanus tabanı aşağı doğru bükülür ve derin okyanus çukurları oluşur.
+? Yerkürenin sıvı hâlde bulunan katmanı hangisidir?
+= III | I | II | IV
+! 10-cog-katman | Yerkürenin kesiti. Dıştan içe doğru katmanlar I, II, III ve IV ile gösterilmiş.
+> Dıştan içe sıralama yer kabuğu, manto, dış çekirdek ve iç çekirdektir. Dış çekirdek sıvı, iç çekirdek katıdır.
+? Haritada Türkiye’nin başlıca fay hatları gösterilmiştir. Hangisi Doğu Anadolu Fay Hattı’dır?
+= L | K | M | K ve M
+! 10-cog-harita-fay | K: Marmara’dan doğuya uzanan hat. L: Hatay’dan kuzeydoğuya uzanan hat. M: Ege’deki kısa hatlar.
+> Doğu Anadolu Fay Hattı Hatay’dan Bingöl’e uzanır. Marmara’dan doğuya giden hat Kuzey Anadolu Fay Hattı’dır.
+# COĞ.10.3.2
+? Kireç taşı mağarasının tavanından aşağı sarkan K şekline ne ad verilir?
+= Sarkıt | Dikit | Sütun | Obruk
+! 10-cog-magara | Mağara kesiti. K tavandan aşağı uzanan sivri şekil, L tabandan yukarı yükselen şekil.
+> Damlayan sudaki kireç tavanda birikerek sarkıtı oluşturur. Tabandan yükselen şekle dikit denir.
+# COĞ.10.3.3
+? Menderes çizen akarsuda biriktirme hangi kıyıda olur?
+= L’de, çünkü su orada yavaşlar | K’de, çünkü su orada yavaşlar | L’de, çünkü su orada hızlanır | K’de, çünkü su orada derindir
+! 10-cog-menderes | Büklüm yapan bir akarsu. K büklümün dış kıyısında, L iç kıyısında.
+> Büklümün iç kıyısında akış yavaştır, akarsu taşıdıklarını orada bırakır. Dış kıyıda ise su hızlıdır ve kıyıyı aşındırır.
+? Haritada numaralanan ovalardan hangisi delta ovası değildir?
+= IV | I | II | III
+! 10-cog-harita-delta | I: Kızılırmak’ın Karadeniz’e döküldüğü yer. II: Çukurova. III: Gediz ağzı. IV: Konya çevresi.
+> Delta ovaları akarsuların denize döküldüğü yerlerde birikimle oluşur. Konya Ovası iç kesimdedir, tektonik kökenlidir.
+? Şekildeki U biçimli tekne vadiyi hangi dış kuvvet oluşturur?
+= Buzullar | Akarsular | Rüzgârlar | Dalgalar
+! 10-cog-vadi | Tabanı geniş ve düz, yamaçları dik, U biçimli bir vadi kesiti.
+> Buzul hareket ederken vadinin hem tabanını hem yamaçlarını aşındırır. Akarsular ise genellikle V biçimli vadiler açar.
+# COĞ.10.4.1
+? Türkiye’de L’deki kırsal yerleşme dokusu en yaygın olarak nerede görülür?
+= Doğu Karadeniz | İç Anadolu | Güneydoğu Anadolu | Ergene Havzası
+! 10-cog-doku | K’de evler bir arada toplanmış, L’de evler birbirinden uzak ve dağınık.
+> L’de dağınık doku vardır. Doğu Karadeniz’de su bol, arazi engebeli ve tarım alanları parçalı olduğundan evler birbirinden uzaktır.
+# COĞ.10.6.2
+? Aynı depremde bu özdeş binalardan hangisi daha çok sarsılır?
+= L, çünkü gevşek zemin sarsıntıyı büyütür | K, çünkü sağlam kaya sarsıntıyı büyütür | K, çünkü kaya zemin sarsıntıyı iletmez | Eşit sarsılır, çünkü binalar özdeştir
+! 10-cog-zemin | K binası sağlam kaya üzerinde, L binası alüvyon zemin üzerinde.
+> Alüvyon gibi gevşek ve suya doygun zeminler deprem dalgalarını büyütür. Sağlam kaya zeminde sarsıntı daha az hissedilir.

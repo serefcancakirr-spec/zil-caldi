@@ -135,7 +135,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
       const codes = Object.keys(pool.outcomes);
       assert.deepEqual([...new Set(own.map((q) => q.outcome))], codes, id);
       for (const code of codes) {
-        const mine = own.filter((q) => q.outcome === code);
+        const mine = own.filter((q) => q.outcome === code && !q.pic); // the drawings come on top
         assert.deepEqual([mine.length, mine.filter((q) => q.type === 'tf').length], [4, 1], code);
       }
     } else {
@@ -160,7 +160,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
       }
     }
   }
-  assert.equal(total, 4064);
+  assert.equal(total, 4124);
   // The right answer must not give itself away by being the longest one (grades 8-11).
   for (const { id, pool } of pools.filter((p) => ['8', '9', '10', '11'].includes(p.pool.grade))) {
     const mc = pool.questions.filter((q) => q.type !== 'tf');
@@ -177,10 +177,12 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
   }
 });
 
-test('questions with a drawing: 60 in grade 9, each with its own drawing and a description, no drawing left over', () => {
+test('questions with a drawing: 60 in grades 9 and 10, each with its own drawing and a description, no drawing left over', () => {
   const drawn = pools.flatMap(({ id, pool }) => pool.questions.filter((q) => q.pic).map((q) => ({ id, q, pool })));
   const count = (id: string) => drawn.filter((x) => x.id === id).length;
-  assert.deepEqual([count('9-matematik'), count('9-fizik'), count('9-cografya'), count('9-biyoloji'), drawn.length], [20, 15, 15, 10, 60]);
+  assert.deepEqual([count('9-matematik'), count('9-fizik'), count('9-cografya'), count('9-biyoloji')], [20, 15, 15, 10]);
+  assert.deepEqual(['matematik', 'fizik', 'kimya', 'biyoloji', 'cografya'].map((s) => count(`10-${s}`)), [15, 15, 10, 10, 10]);
+  assert.equal(drawn.length, 120);
   const files = readdirSync(new URL('../src/pictures/', import.meta.url)).map((f) => f.replace('.svg', '')).sort();
   assert.deepEqual(drawn.map(({ q }) => q.pic!.name).sort(), files);
   for (const { q, pool } of drawn) {

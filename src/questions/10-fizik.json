@@ -1387,6 +1387,246 @@
    ],
    "correct": 0,
    "explanation": "Yüzey dalgaları daha yavaştır ama genlikleri büyüktür ve yüzeydeki yapıları daha çok sarsar."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.1",
+   "prompt": "Konum-zaman grafiği verilen koşucu hangi zaman aralığında durmuştur?",
+   "options": [
+    "4 s ile 8 s arasında",
+    "0 s ile 4 s arasında",
+    "8 s ile 10 s arasında",
+    "0 s ile 10 s arasında"
+   ],
+   "explanation": "Durmakta olan cismin konumu değişmez. Grafik yalnızca 4 s ile 8 s arasında yataydır.",
+   "pic": {
+    "name": "10-fiz-konum",
+    "alt": "Konum 0-4 saniyede 20 metreye çıkıyor, 8. saniyeye kadar 20’de kalıyor, 10. saniyede 0 oluyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.2",
+   "prompt": "Hız-zaman grafiği verilen aracın ivmesi kaç m/s²’dir?",
+   "options": [
+    "2",
+    "2,5",
+    "4",
+    "16"
+   ],
+   "explanation": "İvme, hız değişiminin zamana oranıdır: (20 − 4) / 8 = 2 m/s².",
+   "pic": {
+    "name": "10-fiz-ivme",
+    "alt": "Hız, 8 saniyede 4 m/s’den 20 m/s’ye düzgün artıyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.10.1.3",
+   "prompt": "Hız-zaman grafiği verilen araç 8 saniyede kaç metre yol alır?",
+   "options": [
+    "60",
+    "40",
+    "80",
+    "20"
+   ],
+   "explanation": "Alınan yol grafiğin altındaki alandır: ilk 4 s’de 4 · 10 / 2 = 20 m, sonraki 4 s’de 4 · 10 = 40 m, toplam 60 m.",
+   "pic": {
+    "name": "10-fiz-hiz",
+    "alt": "Hız ilk 4 saniyede 0’dan 10 m/s’ye çıkıyor, 8. saniyeye kadar 10 m/s kalıyor."
+   }
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.1",
+   "prompt": "Kuvvet-yer değiştirme grafiğine göre 6 m boyunca yapılan iş kaç J’dür?",
+   "options": [
+    "50",
+    "40",
+    "60",
+    "30"
+   ],
+   "explanation": "İş grafiğin altındaki alandır: 4 · 10 = 40 J ve 2 · 10 / 2 = 10 J, toplam 50 J.",
+   "pic": {
+    "name": "10-fiz-is",
+    "alt": "Kuvvet ilk 4 metrede 10 N, sonra düzgün azalarak 6. metrede 0 oluyor."
+   }
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "prompt": "Sürtünmesiz rayda K’den bırakılan bilyenin kinetik enerjisi hangi noktada en büyüktür?",
+   "options": [
+    "L noktasında",
+    "K noktasında",
+    "M noktasında",
+    "Üçünde de eşittir"
+   ],
+   "explanation": "Mekanik enerji korunur. Potansiyel enerji en alçak nokta olan L’de en küçük, kinetik enerji en büyüktür.",
+   "pic": {
+    "name": "10-fiz-ray",
+    "alt": "K rayın en yüksek yerinde, L çukurun dibinde, M orta yükseklikte bir tepede."
+   }
+  },
+  {
+   "theme": "Enerji",
+   "outcome": "FİZ.10.2.4",
+   "prompt": "Durgun hâlde K’den bırakılan cisim sürtünmesiz yolda M’ye geliyor. M’deki kinetik enerjisi kaç J’dür?",
+   "options": [
+    "30",
+    "50",
+    "80",
+    "130"
+   ],
+   "explanation": "Sürtünme olmadığı için toplam enerji 80 J kalır. 80 − 50 = 30 J kinetik enerjidir.",
+   "pic": {
+    "name": "10-fiz-sutun",
+    "alt": "K noktasında potansiyel enerji 80 J, kinetik 0 J. M noktasında potansiyel 50 J, kinetik soru işareti."
+   }
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.3",
+   "prompt": "Grafiğe göre K iletkeninin direnci kaç Ω’dur?",
+   "options": [
+    "6",
+    "3",
+    "24",
+    "10"
+   ],
+   "explanation": "Ohm Yasası’na göre R = V / I. K doğrusunda 2 A için 12 V okunur: 12 / 2 = 6 Ω.",
+   "pic": {
+    "name": "10-fiz-ohm",
+    "alt": "Potansiyel fark-akım grafiği. K doğrusu 2 A’da 12 V’tan, L doğrusu 4 A’da 12 V’tan geçiyor."
+   }
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.4",
+   "prompt": "Şekildeki devrenin eşdeğer direnci kaç Ω’dur?",
+   "options": [
+    "6",
+    "13",
+    "9",
+    "2"
+   ],
+   "explanation": "Paralel 6 Ω ile 3 Ω’un eşdeğeri 6 · 3 / (6 + 3) = 2 Ω’dur. Seri bağlı 4 Ω eklenince 6 Ω bulunur.",
+   "pic": {
+    "name": "10-fiz-direnc",
+    "alt": "4 Ω’luk direnç, birbirine paralel bağlı 6 Ω ve 3 Ω’luk dirençlerle seri bağlı."
+   }
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.4",
+   "prompt": "Devredeki bütün lambalar yanıyor. Anahtar açılırsa hangi lamba söner?",
+   "options": [
+    "Yalnız M",
+    "Yalnız L",
+    "L ve M",
+    "K, L ve M"
+   ],
+   "explanation": "Anahtar yalnızca M’nin kolundadır. Akım K ve L üzerinden dolaşmayı sürdürür, bu iki lamba yanmaya devam eder.",
+   "pic": {
+    "name": "10-fiz-lamba",
+    "alt": "K lambası ana kolda. L ile M paralel kollarda, anahtar M’nin kolunda."
+   }
+  },
+  {
+   "theme": "Elektrik",
+   "outcome": "FİZ.10.3.5",
+   "prompt": "İç dirençleri önemsiz iki pil şekildeki gibi bağlanmıştır. Lambanın uçları arasındaki potansiyel fark kaç V’tur?",
+   "options": [
+    "3",
+    "1,5",
+    "0,75",
+    "0"
+   ],
+   "explanation": "Aynı yönde seri bağlı pillerin gerilimleri toplanır: 1,5 + 1,5 = 3 V.",
+   "pic": {
+    "name": "10-fiz-pil",
+    "alt": "Aynı yönde art arda bağlanmış iki tane 1,5 V’luk pil bir lambayı besliyor."
+   }
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.2",
+   "prompt": "Bir karenin kenarı 5 cm’dir. Şekildeki dalganın dalga boyu kaç cm’dir?",
+   "options": [
+    "20",
+    "10",
+    "40",
+    "5"
+   ],
+   "explanation": "Dalga boyu art arda iki tepe arasındaki uzaklıktır. Bu uzaklık 4 karedir: 4 · 5 = 20 cm.",
+   "pic": {
+    "name": "10-fiz-dalga-1",
+    "alt": "Kareli düzlemde bir dalga. Art arda iki tepe arası 4 kare, tepenin denge çizgisine uzaklığı 2 kare."
+   }
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.2",
+   "prompt": "Şekildeki dalgada genliği gösteren ok hangisidir?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Genlik, tepe ya da çukurun denge konumuna olan uzaklığıdır. Tepeden çukura düşey uzaklık genliğin iki katıdır.",
+   "pic": {
+    "name": "10-fiz-dalga-2",
+    "alt": "I: denge çizgisinden tepeye. II: tepeden çukura düşey. III: iki tepe arası. IV: çukurdan yanındaki tepeye yatay uzaklık."
+   }
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.3",
+   "prompt": "Yayın halkaları, dalganın ilerleme yönüne paralel titreşiyor. Bu dalganın türü hangisidir?",
+   "options": [
+    "Boyuna dalga",
+    "Enine dalga",
+    "Işık dalgası",
+    "Radyo dalgası"
+   ],
+   "explanation": "Titreşim doğrultusu ilerleme doğrultusuna paralelse dalga boyunadır. Sıkışma ve seyrelmeler bunu gösterir.",
+   "pic": {
+    "name": "10-fiz-boyuna",
+    "alt": "Bazı bölgelerinde halkaları sıkışmış, bazı bölgelerinde seyrelmiş bir yay."
+   }
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.5",
+   "prompt": "Su dalgası düz bir engele çarpıp yansıyor. Şekildeki yansıma açısı kaç derecedir?",
+   "options": [
+    "40",
+    "50",
+    "90",
+    "100"
+   ],
+   "explanation": "Açılar engele dik olan normalle ölçülür. Gelme açısı 90° − 50° = 40°’dir, yansıma açısı da buna eşittir.",
+   "pic": {
+    "name": "10-fiz-engel",
+    "alt": "Gelen dalganın yönü engelle 50° açı yapıyor. Engele dik kesikli çizgi (normal) çizilmiş, yansıyan dalganın normalle açısı soruluyor."
+   }
+  },
+  {
+   "theme": "Dalgalar",
+   "outcome": "FİZ.10.4.6",
+   "prompt": "Depremin başladığı K noktasının tam üstünde, yeryüzündeki L noktasına ne ad verilir?",
+   "options": [
+    "Merkez üssü",
+    "Odak noktası",
+    "Fay düzlemi",
+    "Artçı bölgesi"
+   ],
+   "explanation": "Depremin başladığı yer altındaki nokta odaktır. Odağın yeryüzündeki dik izdüşümü merkez üssüdür.",
+   "pic": {
+    "name": "10-fiz-deprem",
+    "alt": "Yerin altında, fay üzerinde K noktası. K’nin tam üstünde, yeryüzünde L noktası."
+   }
   }
  ]
 }

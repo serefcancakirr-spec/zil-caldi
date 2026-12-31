@@ -82,7 +82,7 @@ const p = pictures;
 }
 
 // ---------- Fizik
-const grid = (w: number, h: number, u: number) => Array.from({ length: Math.floor(w / u) + 1 }, (_, i) => line(i * u, 0, i * u, h, { stroke: GRID, 'stroke-width': 2 })).join('') + Array.from({ length: Math.floor(h / u) + 1 }, (_, i) => line(0, i * u, w, i * u, { stroke: GRID, 'stroke-width': 2 })).join('');
+export const grid = (w: number, h: number, u: number) => Array.from({ length: Math.floor(w / u) + 1 }, (_, i) => line(i * u, 0, i * u, h, { stroke: GRID, 'stroke-width': 2 })).join('') + Array.from({ length: Math.floor(h / u) + 1 }, (_, i) => line(0, i * u, w, i * u, { stroke: GRID, 'stroke-width': 2 })).join('');
 p['9-fiz-vektor-1'] = svg(400, 200, grid(400, 200, 40), arrow(200, 80, 320, 80, { ...Y5, head: 20 }), arrow(200, 120, 0, 120, { ...M5, head: 20 }), text(260, 56, 'K', TY), text(100, 146, 'L', TM));
 p['9-fiz-vektor-2'] = svg(320, 280, grid(320, 280, 40), arrow(80, 240, 200, 240, { ...Y5, head: 20 }), arrow(200, 240, 200, 80, { ...M5, head: 20 }), text(140, 260, 'K', TY), text(224, 160, 'L', TM));
 p['9-fiz-bilesen'] = svg(320, 240, grid(320, 240, 40), arrow(80, 200, 240, 80, { ...Y5, head: 20 }), dot(80, 200, { fill: CHALK }), text(140, 124, 'F', TY));
@@ -93,7 +93,7 @@ p['9-fiz-yol'] = svg(400, 270, arrow(40, 220, 300, 220, Y5), arrow(300, 216, 300
   p['9-fiz-sarkac'] = svg(400, 262, line(130, 20, 270, 20, { 'stroke-width': 7 }), [k, m].map((q) => line(200, 20, q[0], q[1], { 'stroke-dasharray': '7 9' }) + bob(q, { fill: FILL, stroke: YELLOW, 'stroke-width': 3 })).join(''), line(200, 20, 200, 210), bob([200, 210]), text(k[0] - 38, k[1], 'K'), text(m[0] + 38, m[1], 'M'), text(200, 246, 'L'), path(`M130 222A190 190 0 0 0 166 234`, { stroke: MINT }), path(`M270 222A190 190 0 0 1 234 234`, { stroke: MINT }));
 }
 p['9-fiz-tugla'] = svg(420, 220, line(6, 180, 414, 180, { 'stroke-width': 5 }), [[20, 150, 50, 'K', '3S'], [205, 100, 75, 'L', '2S'], [342, 50, 150, 'M', 'S']].map(([x, w, h, n, s]) => box(+x, 178 - +h, +w, +h) + text(+x + +w / 2, 178 - +h / 2, n, TY) + text(+x + +w / 2, 202, s)).join(''));
-const water = (d: string) => path(d, { fill: '#3f7f8c', stroke: 'none' });
+export const water = (d: string) => path(d, { fill: '#3f7f8c', stroke: 'none' });
 p['9-fiz-derinlik'] = svg(400, 300, water('M60 60H340V280H60Z'), path('M60 24V280H340V24'), line(60, 60, 340, 60, { stroke: MINT }), [[120, 115, 'K'], [200, 175, 'L'], [280, 240, 'M']].map(([x, y, n]) => dot(+x, +y) + text(+x + 22, +y, n)).join(''), text(200, 40, 'Su'));
 p['9-fiz-kaplar'] = svg(420, 240, water('M20 60H120V200H20Z'), path('M20 30V200H120V30'), water('M146 60H274L244 200H176Z'), path('M139.6 30L176 200H244L280.4 30'), water('M324.6 60H375.4L400 200H300Z'), path('M329.9 30L300 200H400L370.1 30'), line(6, 60, 414, 60, { stroke: MINT, 'stroke-dasharray': '6 8' }), ['K', 'L', 'M'].map((n, i) => text([70, 210, 350][i], 222, n)).join(''));
 p['9-fiz-barometre'] = svg(340, 320, path('M40 210V290H300V210'), el('path', { d: 'M40 240H300V290H40Z', fill: '#b9c6cc' }), box(152, 20, 36, 240, { fill: SLATE }), el('path', { d: 'M154 80H186V262H154Z', fill: '#b9c6cc' }), text(254, 48, 'Boşluk'), line(192, 48, 206, 48), text(76, 266, 'Cıva', { fill: '#16332a' }), arrow(120, 160, 120, 82, { stroke: YELLOW }), arrow(120, 160, 120, 238, { stroke: YELLOW }), text(100, 160, 'h', TY));
@@ -114,8 +114,8 @@ p['9-fiz-cubuk'] = svg(420, 290, box(10, 14, 70, 262, { fill: '#8c4a3a' }), text
 // ---------- Coğrafya
 const land = el('path', { d: readFileSync(new URL('./turkey.txt', import.meta.url), 'utf8').trim(), fill: FILL, stroke: CHALK, 'stroke-width': 2 });
 const lon = (l: number) => (l - 25.4) * 30.5, lat = (a: number) => (42.5 - a) * 39.5;
-const map = (...parts: string[]) => svg(620, 280, land, ...parts);
-const place = (s: string, a: number, b: number) => badge(lon(a), lat(b), s);
+export const map = (...parts: string[]) => svg(620, 280, land, ...parts);
+export const place = (s: string, a: number, b: number) => badge(lon(a), lat(b), s);
 p['9-cog-harita-gunes'] = map(place('K', 26.9, 41.4), place('L', 30.6, 39.8), place('M', 36.2, 40.6), place('N', 43.7, 39.6));
 p['9-cog-harita-meridyen'] = map([30, 42].map((l) => line(lon(l), 4, lon(l), 252, { stroke: YELLOW, 'stroke-width': 4, 'stroke-dasharray': '10 8' }) + text(lon(l), 266, `${l}° D`, { ...TY, 'font-size': 26 })).join(''), badge(lon(30), lat(39.2), 'K'), badge(lon(42), lat(39.2), 'L'));
 p['9-cog-harita-iklim'] = map(place('I', 40.4, 40.6), place('II', 30.9, 37.3), place('III', 33, 39.2), place('IV', 42.7, 39.5));
