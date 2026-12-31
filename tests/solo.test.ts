@@ -100,6 +100,32 @@ test('a student practises alone and clears the mistakes', { timeout: 90000 }, as
   assert.deepEqual(errors, []);
 });
 
+test('English says True / False', { timeout: 60000 }, async () => {
+  const page = await open('calis', 360, 640);
+  const english = pool('5-ingilizce');
+  await page.getByRole('button', { name: '5', exact: true }).click();
+  await page.getByRole('button', { name: 'İngilizce', exact: true }).click();
+  await page.getByRole('button', { name: 'School Life', exact: true }).click();
+  await page.getByRole('button', { name: '10 soruya başla' }).click();
+  let two = 0;
+  for (let i = 0; i < 10; i++) {
+    await page.getByText(`Soru ${i + 1} / 10`).waitFor();
+    if ((await page.locator('.tile').count()) === 2) {
+      assert.deepEqual(await page.locator('.tile').allTextContents(), ['T)True', 'F)False']);
+      if (two++ === 0) await shot(page, 's9-true-false');
+      await answer(page, english, false); // the mistake is still found by its text in the question file
+    } else await answer(page, english, true);
+    await page.getByRole('button', { name: i === 9 ? 'Sonucumu göster' : 'Sıradaki soru' }).click();
+  }
+  assert.equal(two, 3);
+  await page.getByRole('button', { name: '3 yanlışımı şimdi çöz' }).click();
+  for (let i = 0; i < 3; i++) {
+    await answer(page, english, true);
+    await page.getByRole('button', { name: i === 2 ? 'Sonucumu göster' : 'Sıradaki soru' }).click();
+  }
+  assert.equal(await saved(page), 0);
+});
+
 test('every subject and topic opens on a phone, without Firebase', { timeout: 60000 }, async () => {
   const page = await open('calis', 360, 640);
   const asked: string[] = [];

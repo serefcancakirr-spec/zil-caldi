@@ -101,7 +101,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
           <div className="b-tiles" style={{ fontSize: wide ? 'calc(2.05em * var(--fit))' : sizeOf(longest, [[24, '2.6em'], [40, '2.2em'], [60, '1.85em'], [9999, '1.65em']]) }}>
             {q.options.map((option, i) => (
               <div key={option} className="tile">
-                <span className="letter">{signOf(q.type, i)}</span>
+                <span className="letter">{signOf(q, i)}</span>
                 <span>{option}</span>
               </div>
             ))}
@@ -128,7 +128,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
         <div className="card slate b-bars">
           {q.options.map((option, i) => (
             <div key={option} className={i === state.correct ? 'right' : ''}>
-              <span className="b-option" style={{ fontSize: sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']]) }}>{`${signOf(q.type, i)} ${option}`}</span>
+              <span className="b-option" style={{ fontSize: sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']]) }}>{`${signOf(q, i)} ${option}`}</span>
               <span className="b-bar">
                 <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
               </span>

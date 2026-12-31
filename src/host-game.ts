@@ -31,7 +31,7 @@ export class HostGame {
   static async create(uid: string, poolId: string, questionSet: QuestionSet, seconds: number, show: (view: HostView | null) => void): Promise<HostGame> {
     const old = (await get(ref(db, `hosts/${uid}`))).val() as string | null;
     if (old) await remove(ref(db, `games/${old}`)).catch(() => undefined);
-    const questions = questionSet.questions.map((q) => prepare(q));
+    const questions = questionSet.questions.map((q) => prepare(q, poolId));
     // Codes hold dots, which a database key may not: kept as a list.
     const outcomeList = Object.entries(questionSet.outcomes).map(([code, text]) => ({ code, text }));
     const state: GameState = { phase: 'lobby', index: -1, count: questions.length, total: placeOf(questions, 0).total, title: questionSet.title, durationMs: seconds * 1000 };

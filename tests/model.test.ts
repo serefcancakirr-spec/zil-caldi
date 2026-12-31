@@ -30,6 +30,10 @@ test('mixing the options keeps the right answer right', () => {
   }
   assert.equal(places.size, 4);
   assert.deepEqual(prepare({ ...seed, type: 'tf', options: [], correct: 1 }).options, ['Doğru', 'Yanlış']);
+  const tf = { ...seed, type: 'tf' as const, options: [], correct: 1 };
+  assert.deepEqual(prepare(tf, '9-fizik').options, ['Doğru', 'Yanlış']);
+  assert.deepEqual([prepare(tf, '7-ingilizce').options, prepare(tf, '7-ingilizce').correct], [['True', 'False'], 1]);
+  assert.deepEqual(prepare({ ...tf, fun: true }, '7-ingilizce').options, ['Doğru', 'Yanlış'], 'a fun question is in Turkish');
 });
 
 test('grading counts every option and ignores impossible choices', () => {

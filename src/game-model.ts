@@ -42,9 +42,10 @@ export const mix = <T>(items: T[], random: () => number = Math.random): T[] => {
   return out;
 };
 
-export const prepare = (seed: SeedQuestion, random: () => number = Math.random): PlayQuestion => {
+/** A question of an English subject says True / False. Only the words shown change: saved mistakes are found by the text in the question files. */
+export const prepare = (seed: SeedQuestion, poolId = '', random: () => number = Math.random): PlayQuestion => {
   const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}), ...(seed.fun ? { fun: true } : {}) };
-  if (seed.type === 'tf') return { type: 'tf', ...common, options: ['Doğru', 'Yanlış'], correct: seed.correct ?? 0 };
+  if (seed.type === 'tf') return { type: 'tf', ...common, options: poolId.endsWith('-ingilizce') && !seed.fun ? ['True', 'False'] : ['Doğru', 'Yanlış'], correct: seed.correct ?? 0 };
   const order = mix(seed.options.map((_, i) => i), random);
   return { type: 'mc', ...common, options: order.map((i) => seed.options[i]), correct: order.indexOf(0) };
 };

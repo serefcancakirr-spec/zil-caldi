@@ -190,7 +190,7 @@ function Question({ back, code, uid, state, name, total }: { back: () => void; c
       <div className="choices">
         {question.options.map((option, i) => (
           <button key={option} className={`tile ${answer ? (answer.choice === i ? 'chosen' : 'faded') : ''}`} disabled={answer !== null || left === 0} aria-pressed={answer?.choice === i} onClick={() => choose(i)}>
-            <span className="letter">{signOf(question.type, i)}</span>
+            <span className="letter">{signOf(question, i)}</span>
             <span>{option}</span>
           </button>
         ))}

@@ -203,7 +203,7 @@ function Choose({ choice, setChoice, waiting, open, start }: { choice: Choice; s
 }
 
 function Practice({ round, back, saves, answered, finish }: { round: Round; back: () => void; saves: boolean; answered: (seed: SeedQuestion, right: boolean) => void; finish: (rights: boolean[]) => void }) {
-  const [questions] = useState<PlayQuestion[]>(() => round.seeds.map((seed) => prepare(seed)));
+  const [questions] = useState<PlayQuestion[]>(() => round.seeds.map((seed) => prepare(seed, round.poolId)));
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<number | null>(null);
   const [rights, setRights] = useState<boolean[]>([]);
@@ -235,7 +235,7 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
                 answered(round.seeds[index], i === q.correct);
               }}
             >
-              <span className="letter">{mark === 'right-one' ? '✓' : mark === 'wrong-one' ? '✕' : signOf(q.type, i)}</span>
+              <span className="letter">{mark === 'right-one' ? '✓' : mark === 'wrong-one' ? '✕' : signOf(q, i)}</span>
               <span>
                 {option}
                 {mark === 'right-one' && <small>{right ? 'Senin cevabın, doğru' : 'Doğru cevap'}</small>}

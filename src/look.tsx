@@ -39,8 +39,8 @@ export const Prompt = ({ of, className, style }: { of: { type?: 'mc' | 'tf'; pro
   );
 };
 
-/** The sign before an option: A) B) C) D), or D) Y) for Doğru / Yanlış. */
-export const signOf = (type: 'mc' | 'tf', i: number): string => `${(type === 'tf' ? ['D', 'Y'] : LETTERS)[i]})`;
+/** The sign before an option: A) B) C) D), or D) Y) for Doğru / Yanlış and T) F) for True / False. */
+export const signOf = (q: { type: 'mc' | 'tf'; options: string[] }, i: number): string => `${q.type === 'tf' ? q.options[i][0] : LETTERS[i]})`;
 
 /** The red bell on its yellow tile (the same drawing as public/bell.svg). */
 export const Bell = ({ size }: { size: string }) => (

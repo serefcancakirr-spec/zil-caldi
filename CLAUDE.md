@@ -19,6 +19,7 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- True/false questions of İngilizce are shown as True / False, `T)` `F)` (teacher's wish; `prepare(seed, poolId)`). The files keep Doğru / Yanlış: saved mistakes are found by that text.
 - Questions (teacher's choice, 30 Dec 2026): `Prompt` in `src/look.tsx` writes the question itself (last sentence, `splitPrompt`) bold and the text before it
   normal, on every screen. Options are in thin frames, all the same green (never four colours). Off-white and pale yellow instead of bright white and yellow.
   On the board a prompt over 150 characters goes over the whole width with the options under it in two columns; `fitted` finds the largest size that fits.
