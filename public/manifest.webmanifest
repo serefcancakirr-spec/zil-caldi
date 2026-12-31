@@ -1,0 +1,22 @@
+{
+  "name": "Zil Çaldı",
+  "short_name": "Zil Çaldı",
+  "description": "Sınıfta birlikte oynanan canlı soru yarışması ve tek başına çalışma.",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#234A3C",
+  "theme_color": "#234A3C",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Tek başına çalış", "url": "./#/calis", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Öğretmen girişi", "url": "./#/ogretmen", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

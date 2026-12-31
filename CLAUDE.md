@@ -19,6 +19,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- Install as an app (teacher's wish, 31 Dec 2026): `public/manifest.webmanifest`, icons from `node scripts/make-icons.cjs`, `src/install.tsx` ("Uygulama olarak yükle" on the
+  first page and the teacher's page; steps where the browser offers nothing). `pwa/plugin.ts` writes `sw.js` from `pwa/sw.js` at build time. A page always comes from the net
+  first, so there is no update notice; an open game keeps its files. Phones in class save only the core and the questions they use; the installed app saves every subject.
+  Practising alone works without internet, a live game does not. Tests: `tests/pwa.test.ts`.
 - End of a game on the phone (teacher's wish, 31 Dec 2026): `results/<uid>/targets` = the student's own result per outcome (or theme), next to the class without names
   (`ownTargets`, written once by the host at 'end'; no new database rules). "Bu çıktıyı çalış" opens `#/calis/<pool>/<theme|outcome>`: a round of only that outcome.
   `src/last-game.ts` keeps the result in memory only, so it can be read after the teacher closes the game, until the page is refreshed.

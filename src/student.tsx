@@ -4,6 +4,7 @@ import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
 import { numberText, type GameState, type OwnTarget, type Result } from './game-data.ts';
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
+import { InstallApp } from './install.tsx';
 import { keepGame, lastGame, practiceLink } from './last-game.ts';
 import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
 
@@ -74,6 +75,7 @@ function Join({ uid, code: given = '' }: { uid: string | null; code?: string }) 
       <a className="quiet" href="#/ogretmen">
         Öğretmen girişi
       </a>
+      <InstallApp />
     </main>
   );
 }

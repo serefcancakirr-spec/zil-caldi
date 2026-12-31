@@ -5,6 +5,7 @@ import '@fontsource/baloo-2/latin-ext-800.css';
 import { lazy, StrictMode, Suspense, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { CONFIGURED } from './firebase-config.ts';
+import { startApp } from './install.tsx';
 import { readPractice } from './last-game.ts';
 import './style.css';
 
@@ -37,6 +38,7 @@ function App() {
   );
 }
 
+startApp();
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
