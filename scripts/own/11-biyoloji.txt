@@ -262,3 +262,52 @@ F Bir organ sistemindeki bozukluk öbür sistemleri etkilemez.
 > Üre protein yıkımından oluşan bir atıktır. Böbrek yetmezliğinde diyalizle uzaklaştırılır.
 T Sıcak çarpmasında vücut sıcaklığı düzenlenemediği için kişi hemen serin bir yere alınmalıdır.
 > 112 aranmalı, kişi ıslak bezlerle serinletilmelidir. Bilinci kapalı kişiye su içirilmez.
+# BİY.11.1.4
+? Pencere önündeki bitki, ışığın geldiği yöne doğru büyüyor. Bu hareketin adı nedir?
+= Fototropizma | Gravitropizma | Hidrotropizma | Tigmotropizma
+! 11-biy-isik | Saksıdaki bitkinin gövdesi sol taraftaki pencereye doğru eğilmiş.
+> Bitkinin ışığa bağlı yönelme hareketine fototropizma denir. Oksin gölgede kalan tarafta birikir, o taraf daha çok uzar.
+# BİY.11.1.7
+? Nöronda uyarıları alıp hücre gövdesine ileten yapı hangi numarayla gösterilmiştir?
+= 1 | 2 | 3 | 4
+! 11-biy-noron | 1: gövdeden çıkan kısa dallar. 2: gövde. 3: uzun uzantı. 4: uzun uzantının uçları.
+> Kısa ve dallı uzantılar dendrittir. Uyarı dendritten gövdeye, oradan aksonla uç kısma iletilir.
+? Vücut dengesinin sağlanmasında asıl görevli yapı hangi numarayla gösterilmiştir?
+= 2 | 1 | 3 | 4
+! 11-biy-beyin | Baş kesiti. 1: en büyük, kıvrımlı bölüm. 2: onun arka altındaki küçük bölüm. 3: beyin sapı bölgesi. 4: aşağı uzanan omurilik.
+> Beyincik, kas hareketlerini uyumlu hâle getirir ve dengeyi sağlar. Beynin arka alt bölümünde yer alır.
+# BİY.11.1.8
+? Refleks yayında M ile gösterilen nöronun görevi hangisidir?
+= Emri kasa iletmek | Uyarıyı deriden almak | Bilgiyi değerlendirmek | Uyarıyı beyne iletmek
+! 11-biy-refleks | K nöronu deriden omuriliğe, L nöronu omuriliğin içinde, M nöronu omurilikten kasa uzanıyor.
+> M motor nörondur, omuriliğin emrini kasa taşır. K duyu nöronu, L ara nörondur.
+# BİY.11.1.9
+? Kol dirsekten bükülürken K ve L kaslarının durumu nasıldır?
+= K kasılır, L gevşer | K gevşer, L kasılır | İkisi de kasılır | İkisi de gevşer
+! 11-biy-kol | Dirsekten bükülmüş kol. K üst kolun ön yüzündeki kalınlaşmış kas, L arka yüzündeki ince kas.
+> Bu iki kas birbirine zıt (antagonist) çalışır. Öndeki kas kasılıp kolu bükerken arkadaki kas gevşer.
+# BİY.11.1.10
+? Kas kasılırken X ile gösterilen bölümün boyu değişmiyor. X hangisidir?
+= A bandı | I bandı | H bölgesi | Sarkomer
+! 11-biy-sarkomer | Gevşek ve kasılmış sarkomer. X, kalın ipliklerin bulunduğu bölümün boyu ve iki çizimde de aynı.
+> A bandı kalın miyozin ipliklerinin boyudur. Kasılmada ince iplikler bunların arasına kayar, I bandı ve H bölgesi daralır.
+# BİY.11.2.5
+? Yemekten sonra yükselen kan şekerinin K ile L arasında düşmesini sağlayan hormon hangisidir?
+= İnsülin | Glukagon | Adrenalin | Kortizol
+! 11-biy-seker | Kan şekeri yemekten sonra 1. saatte en yükseğe (K) çıkıyor, 2,5 saat sonra normale (L) iniyor.
+> İnsülin, glikozun kandan hücrelere geçmesini ve karaciğerde glikojen olarak depolanmasını sağlar.
+# BİY.11.2.6
+? Oksijence zengin kanı aorta pompalayan kalp bölümü hangisidir?
+= 4 | 1 | 2 | 3
+! 11-biy-kalp | Kalbin dört odacığı. Sağ tarafta 1 üstte, 2 altta. Sol tarafta 3 üstte, 4 altta.
+> Akciğerlerden gelen oksijence zengin kan sol kulakçıktan sol karıncığa geçer. Sol karıncık kanı aortla bütün vücuda pompalar.
+# BİY.11.2.7
+? Alveol ile kılcal damar arasında geçen K ve L gazları sırasıyla hangisidir?
+= O₂ ve CO₂ | CO₂ ve O₂ | N₂ ve O₂ | CO₂ ve N₂
+! 11-biy-alveol | K oku alveolden kana, L oku kandan alveole gidiyor.
+> Oksijen alveolden kana, karbondioksit kandan alveole difüzyonla geçer.
+# BİY.11.2.8
+? Nefronda kanın süzüldüğü bölüm hangi numarayla gösterilmiştir?
+= 1 | 2 | 3 | 4
+! 11-biy-nefron | 1: kapsül içindeki kılcal damar yumağı. 2: ilk kıvrımlı kanalcık. 3: U biçimli kanalcık. 4: toplama kanalı.
+> Kan, glomerulus kılcallarından Bowman kapsülüne süzülür. Öteki bölümlerde geri emilim ve salgılama olur.

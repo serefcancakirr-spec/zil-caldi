@@ -2081,6 +2081,246 @@
    ],
    "correct": 0,
    "explanation": "Göz merceği yakınsaktır. Beyin bu görüntüyü düz olarak yorumlar."
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.2",
+   "prompt": "Serbest bırakılan cisim 3 saniyede yere düşüyor. Grafiğe göre kaç metre yükseklikten bırakılmıştır?",
+   "options": [
+    "45",
+    "30",
+    "90",
+    "60"
+   ],
+   "explanation": "Alınan yol, grafiğin altındaki üçgenin alanıdır: 3 · 30 / 2 = 45 m.",
+   "pic": {
+    "name": "11-fiz-dusme",
+    "alt": "Hız-zaman grafiği. Hız 0’dan başlayıp 3. saniyede 30 m/s oluyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.3",
+   "prompt": "20 m yükseklikten yatay atılan cisim kaç metre uzağa düşer? (g = 10 m/s², hava direnci yok)",
+   "options": [
+    "30",
+    "15",
+    "20",
+    "60"
+   ],
+   "explanation": "Düşeyde 20 = 5t² ile t = 2 s bulunur. Yatay hız değişmez: 15 · 2 = 30 m.",
+   "pic": {
+    "name": "11-fiz-atis",
+    "alt": "20 m yükseklikten 15 m/s hızla yatay atılan cisim. Yatayda aldığı yol soruluyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.4",
+   "prompt": "Sürtünmesiz yüzeyde iple bağlı iki cismin ortak ivmesi kaç m/s²’dir?",
+   "options": [
+    "4",
+    "10",
+    "5",
+    "20"
+   ],
+   "explanation": "Kuvvet iki cismi birlikte hızlandırır: a = F / m = 20 / (2 + 3) = 4 m/s².",
+   "pic": {
+    "name": "11-fiz-iki-cisim",
+    "alt": "2 kg ve 3 kg’lık iki cisim iple bağlı. Sistem 20 N’luk yatay kuvvetle çekiliyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.5",
+   "prompt": "Serbest cisim diyagramı verilen 4 kg kütleli cismin ivmesi kaç m/s²’dir?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "2"
+   ],
+   "explanation": "Yataydaki net kuvvet 20 − 8 = 12 N’dur. İvme 12 / 4 = 3 m/s² olur.",
+   "pic": {
+    "name": "11-fiz-kuvvetler",
+    "alt": "4 kg’lık cisme sağa 20 N kuvvet, sola 8 N sürtünme etki ediyor. Ağırlık ve tepki kuvveti dengede."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.6",
+   "prompt": "Grafiğe göre durgun cisme etki eden en büyük statik sürtünme kuvveti kaç N’dur?",
+   "options": [
+    "12",
+    "8",
+    "20",
+    "4"
+   ],
+   "explanation": "Cisim hareket edene kadar sürtünme uygulanan kuvvet kadardır, en çok 12 N olur. Hareket başlayınca kinetik sürtünme 8 N’dur.",
+   "pic": {
+    "name": "11-fiz-surtunme",
+    "alt": "Sürtünme, uygulanan kuvvetle birlikte 12 N’a kadar artıyor, sonra 8 N’a düşüp sabit kalıyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Hareket",
+   "outcome": "FİZ.11.1.9",
+   "prompt": "Cisim saat yönünün tersine düzgün çembersel hareket yapıyor. Hız vektörünü hangi ok gösterir?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Hız vektörü her an çembere teğettir ve dönme yönünü gösterir. Merkeze yönelen vektör merkezcil ivmedir.",
+   "pic": {
+    "name": "11-fiz-cember",
+    "alt": "Çember üzerindeki cisimden dört ok çıkıyor. I ve IV çembere teğet, II merkeze, III dışarı doğru. Dönme yönü saatin tersi."
+   }
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.1",
+   "prompt": "Yükler arasındaki uzaklık d’den 2d’ye çıkarılıyor. Elektriksel kuvvet kaç F olur?",
+   "options": [
+    "F/4",
+    "F/2",
+    "2F",
+    "4F"
+   ],
+   "explanation": "Coulomb Yasası’na göre kuvvet uzaklığın karesiyle ters orantılıdır. Uzaklık 2 katına çıkınca kuvvet 1/4’üne iner.",
+   "pic": {
+    "name": "11-fiz-coulomb",
+    "alt": "Üstte d uzaklıktaki iki +q yükü birbirini F kuvvetiyle itiyor. Altta aynı yükler 2d uzaklıkta."
+   }
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.2",
+   "prompt": "Elektrik alan çizgileri verilen K ve L yüklerinin işaretleri nasıldır?",
+   "options": [
+    "K artı, L eksi",
+    "K eksi, L artı",
+    "İkisi de artı",
+    "İkisi de eksi"
+   ],
+   "explanation": "Elektrik alan çizgileri pozitif yükten çıkar, negatif yüke girer.",
+   "pic": {
+    "name": "11-fiz-alan",
+    "alt": "Alan çizgileri K yükünden çıkıp L yüküne giriyor."
+   }
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.4",
+   "prompt": "Mıknatıslar birbirini itiyor. K ve L uçları sırasıyla hangi kutuplardır?",
+   "options": [
+    "N ve S",
+    "S ve N",
+    "N ve N",
+    "S ve S"
+   ],
+   "explanation": "Aynı kutuplar birbirini iter. N’nin karşısındaki uç da N’dir. Her mıknatısın öteki ucu zıt kutuptur.",
+   "pic": {
+    "name": "11-fiz-miknatis",
+    "alt": "Soldaki mıknatısın N ucu, sağdaki mıknatısın K ucuna bakıyor. K’nin öteki ucu L."
+   }
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.5",
+   "prompt": "Akım geçen uzun düz telin K’deki manyetik alanı B’dir. L noktasındaki alan ne kadardır?",
+   "options": [
+    "B/2",
+    "B/4",
+    "B",
+    "2B"
+   ],
+   "explanation": "Uzun düz telin manyetik alanı tele olan dik uzaklıkla ters orantılıdır. Uzaklık 2 katına çıkınca alan yarıya iner.",
+   "pic": {
+    "name": "11-fiz-tel",
+    "alt": "Düşey bir telden i akımı geçiyor. K noktası tele d, L noktası 2d uzaklıkta."
+   }
+  },
+  {
+   "theme": "Elektrik ve Manyetizma",
+   "outcome": "FİZ.11.2.13",
+   "prompt": "Şekildeki ideal transformatörün çıkış gerilimi kaç V’tur?",
+   "options": [
+    "25",
+    "50",
+    "100",
+    "400"
+   ],
+   "explanation": "Gerilimler sarım sayılarıyla doğru orantılıdır. Sarım sayısı 1/4’e indiği için gerilim de 100 / 4 = 25 V olur.",
+   "pic": {
+    "name": "11-fiz-trafo",
+    "alt": "Girişte 200 sarım ve 100 V, çıkışta 50 sarım var. Çıkış gerilimi soruluyor."
+   }
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.2",
+   "prompt": "Düzlem aynadaki görüntü ile cisim arasındaki uzaklık kaç metredir?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "explanation": "Düzlem aynada görüntü, aynanın arkasında cisimle aynı uzaklıkta oluşur: 2 + 2 = 4 m.",
+   "pic": {
+    "name": "11-fiz-ayna",
+    "alt": "Cisim düzlem aynanın 2 m önünde duruyor."
+   }
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.4",
+   "prompt": "Çukur aynaya asal eksene paralel gelen ışın hangi yolu izleyerek yansır?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Çukur aynada asal eksene paralel gelen ışınlar yansıdıktan sonra odak noktasından geçer.",
+   "pic": {
+    "name": "11-fiz-cukur",
+    "alt": "Işın aynaya paralel geliyor. Yansıma yollarından I odaktan (F), III merkezden (M) geçiyor; II yukarı, IV aşağı gidiyor."
+   }
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.5",
+   "prompt": "Havadan suya eğik gelen ışın hangi yolu izler?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Su, ışığı havadan daha çok kırar ve ışık suda yavaşlar. Işın bu yüzden normale yaklaşarak kırılır.",
+   "pic": {
+    "name": "11-fiz-kirilma",
+    "alt": "Suya giren dört yol: I normale yaklaşıyor, II doğrultusunu koruyor, III normalden uzaklaşıyor, IV yüzeyi izliyor."
+   }
+  },
+  {
+   "theme": "Optik",
+   "outcome": "FİZ.11.3.10",
+   "prompt": "İnce kenarlı merceğin önündeki cismin görüntüsü hangi noktada oluşur?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "explanation": "İnce kenarlı mercekte 2F’ye konan cismin görüntüsü öteki tarafta 2F’de oluşur; ters ve cisimle aynı boydadır.",
+   "pic": {
+    "name": "11-fiz-mercek",
+    "alt": "Cisim mercekten 2F uzaklıkta. Öteki tarafta K odaktan yakında, L odakta, M 2F’de, N daha uzakta."
+   }
   }
  ]
 }

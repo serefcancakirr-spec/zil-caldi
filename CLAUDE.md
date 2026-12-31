@@ -124,7 +124,8 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - A question with a drawing needs a text no other question has (the app finds questions by their text). `tests/pictures.test.ts`, `model.test.ts`, `board.test.ts` check them.
 - Grade 10 (31 Dec 2026; samples approved): 60 more (Matematik 15, Fizik 15, Kimya 10, Biyoloji 10, Coğrafya 10), drawn in `scripts/pictures/10.ts`, at the end of
   `scripts/own/10-*.txt`. Total 6,351 questions, own 4,124, 120 drawings. They come on top of the 3 + 1 questions per outcome.
-- Next: grade 11, the same numbers (samples and plan approved; only after the teacher has tried grade 10).
+- Grade 11 (the same samples and plan): 60 more, the same numbers per subject, drawn in `scripts/pictures/11.ts`. Total 6,411 questions, own 4,184, 180 drawings.
+- Next (plan first): other grades.
 
 ## A photo in the teacher's own question (31 Dec 2026; "Parça 2", 5 sample screens approved)
 - `src/crop-photo.tsx`: camera or gallery → crop (corners, frame, keys), turn → small JPEG as text (at most 130,000 characters, long side 1000 px, a little

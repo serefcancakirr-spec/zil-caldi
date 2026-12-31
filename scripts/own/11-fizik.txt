@@ -394,3 +394,78 @@ F Bir merceğin odak uzaklığı, içinde bulunduğu ortama bağlı değildir.
 > 1/10 = 1/20 + 1/d olduğundan d = 20 cm. Görüntü cisimle aynı boydadır.
 T Gözümüzde ağ tabaka üzerinde oluşan görüntü ters ve gerçektir.
 > Göz merceği yakınsaktır. Beyin bu görüntüyü düz olarak yorumlar.
+# FİZ.11.1.2
+? Serbest bırakılan cisim 3 saniyede yere düşüyor. Grafiğe göre kaç metre yükseklikten bırakılmıştır?
+= 45 | 30 | 90 | 60
+! 11-fiz-dusme | Hız-zaman grafiği. Hız 0’dan başlayıp 3. saniyede 30 m/s oluyor.
+> Alınan yol, grafiğin altındaki üçgenin alanıdır: 3 · 30 / 2 = 45 m.
+# FİZ.11.1.3
+? 20 m yükseklikten yatay atılan cisim kaç metre uzağa düşer? (g = 10 m/s², hava direnci yok)
+= 30 | 15 | 20 | 60
+! 11-fiz-atis | 20 m yükseklikten 15 m/s hızla yatay atılan cisim. Yatayda aldığı yol soruluyor.
+> Düşeyde 20 = 5t² ile t = 2 s bulunur. Yatay hız değişmez: 15 · 2 = 30 m.
+# FİZ.11.1.4
+? Sürtünmesiz yüzeyde iple bağlı iki cismin ortak ivmesi kaç m/s²’dir?
+= 4 | 10 | 5 | 20
+! 11-fiz-iki-cisim | 2 kg ve 3 kg’lık iki cisim iple bağlı. Sistem 20 N’luk yatay kuvvetle çekiliyor.
+> Kuvvet iki cismi birlikte hızlandırır: a = F / m = 20 / (2 + 3) = 4 m/s².
+# FİZ.11.1.5
+? Serbest cisim diyagramı verilen 4 kg kütleli cismin ivmesi kaç m/s²’dir?
+= 3 | 5 | 7 | 2
+! 11-fiz-kuvvetler | 4 kg’lık cisme sağa 20 N kuvvet, sola 8 N sürtünme etki ediyor. Ağırlık ve tepki kuvveti dengede.
+> Yataydaki net kuvvet 20 − 8 = 12 N’dur. İvme 12 / 4 = 3 m/s² olur.
+# FİZ.11.1.6
+? Grafiğe göre durgun cisme etki eden en büyük statik sürtünme kuvveti kaç N’dur?
+= 12 | 8 | 20 | 4
+! 11-fiz-surtunme | Sürtünme, uygulanan kuvvetle birlikte 12 N’a kadar artıyor, sonra 8 N’a düşüp sabit kalıyor.
+> Cisim hareket edene kadar sürtünme uygulanan kuvvet kadardır, en çok 12 N olur. Hareket başlayınca kinetik sürtünme 8 N’dur.
+# FİZ.11.1.9
+? Cisim saat yönünün tersine düzgün çembersel hareket yapıyor. Hız vektörünü hangi ok gösterir?
+= I | II | III | IV
+! 11-fiz-cember | Çember üzerindeki cisimden dört ok çıkıyor. I ve IV çembere teğet, II merkeze, III dışarı doğru. Dönme yönü saatin tersi.
+> Hız vektörü her an çembere teğettir ve dönme yönünü gösterir. Merkeze yönelen vektör merkezcil ivmedir.
+# FİZ.11.2.1
+? Yükler arasındaki uzaklık d’den 2d’ye çıkarılıyor. Elektriksel kuvvet kaç F olur?
+= F/4 | F/2 | 2F | 4F
+! 11-fiz-coulomb | Üstte d uzaklıktaki iki +q yükü birbirini F kuvvetiyle itiyor. Altta aynı yükler 2d uzaklıkta.
+> Coulomb Yasası’na göre kuvvet uzaklığın karesiyle ters orantılıdır. Uzaklık 2 katına çıkınca kuvvet 1/4’üne iner.
+# FİZ.11.2.2
+? Elektrik alan çizgileri verilen K ve L yüklerinin işaretleri nasıldır?
+= K artı, L eksi | K eksi, L artı | İkisi de artı | İkisi de eksi
+! 11-fiz-alan | Alan çizgileri K yükünden çıkıp L yüküne giriyor.
+> Elektrik alan çizgileri pozitif yükten çıkar, negatif yüke girer.
+# FİZ.11.2.4
+? Mıknatıslar birbirini itiyor. K ve L uçları sırasıyla hangi kutuplardır?
+= N ve S | S ve N | N ve N | S ve S
+! 11-fiz-miknatis | Soldaki mıknatısın N ucu, sağdaki mıknatısın K ucuna bakıyor. K’nin öteki ucu L.
+> Aynı kutuplar birbirini iter. N’nin karşısındaki uç da N’dir. Her mıknatısın öteki ucu zıt kutuptur.
+# FİZ.11.2.5
+? Akım geçen uzun düz telin K’deki manyetik alanı B’dir. L noktasındaki alan ne kadardır?
+= B/2 | B/4 | B | 2B
+! 11-fiz-tel | Düşey bir telden i akımı geçiyor. K noktası tele d, L noktası 2d uzaklıkta.
+> Uzun düz telin manyetik alanı tele olan dik uzaklıkla ters orantılıdır. Uzaklık 2 katına çıkınca alan yarıya iner.
+# FİZ.11.2.13
+? Şekildeki ideal transformatörün çıkış gerilimi kaç V’tur?
+= 25 | 50 | 100 | 400
+! 11-fiz-trafo | Girişte 200 sarım ve 100 V, çıkışta 50 sarım var. Çıkış gerilimi soruluyor.
+> Gerilimler sarım sayılarıyla doğru orantılıdır. Sarım sayısı 1/4’e indiği için gerilim de 100 / 4 = 25 V olur.
+# FİZ.11.3.2
+? Düzlem aynadaki görüntü ile cisim arasındaki uzaklık kaç metredir?
+= 4 | 2 | 1 | 8
+! 11-fiz-ayna | Cisim düzlem aynanın 2 m önünde duruyor.
+> Düzlem aynada görüntü, aynanın arkasında cisimle aynı uzaklıkta oluşur: 2 + 2 = 4 m.
+# FİZ.11.3.4
+? Çukur aynaya asal eksene paralel gelen ışın hangi yolu izleyerek yansır?
+= I | II | III | IV
+! 11-fiz-cukur | Işın aynaya paralel geliyor. Yansıma yollarından I odaktan (F), III merkezden (M) geçiyor; II yukarı, IV aşağı gidiyor.
+> Çukur aynada asal eksene paralel gelen ışınlar yansıdıktan sonra odak noktasından geçer.
+# FİZ.11.3.5
+? Havadan suya eğik gelen ışın hangi yolu izler?
+= I | II | III | IV
+! 11-fiz-kirilma | Suya giren dört yol: I normale yaklaşıyor, II doğrultusunu koruyor, III normalden uzaklaşıyor, IV yüzeyi izliyor.
+> Su, ışığı havadan daha çok kırar ve ışık suda yavaşlar. Işın bu yüzden normale yaklaşarak kırılır.
+# FİZ.11.3.10
+? İnce kenarlı merceğin önündeki cismin görüntüsü hangi noktada oluşur?
+= M | K | L | N
+! 11-fiz-mercek | Cisim mercekten 2F uzaklıkta. Öteki tarafta K odaktan yakında, L odakta, M 2F’de, N daha uzakta.
+> İnce kenarlı mercekte 2F’ye konan cismin görüntüsü öteki tarafta 2F’de oluşur; ters ve cisimle aynı boydadır.

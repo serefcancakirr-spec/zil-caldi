@@ -3,8 +3,9 @@
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { pictures as nine } from './pictures/9.ts';
 import { pictures as ten } from './pictures/10.ts';
+import { pictures as eleven } from './pictures/11.ts';
 
-const pictures = { ...nine, ...ten };
+const pictures = { ...nine, ...ten, ...eleven };
 
 const out = new URL('../src/pictures/', import.meta.url);
 rmSync(out, { recursive: true, force: true });

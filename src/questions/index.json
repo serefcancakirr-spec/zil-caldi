@@ -261,25 +261,25 @@
   "id": "11-matematik",
   "grade": "11",
   "subject": "Matematik",
-  "count": 90
+  "count": 105
  },
  {
   "id": "11-fizik",
   "grade": "11",
   "subject": "Fizik",
-  "count": 170
+  "count": 185
  },
  {
   "id": "11-kimya",
   "grade": "11",
   "subject": "Kimya",
-  "count": 132
+  "count": 142
  },
  {
   "id": "11-biyoloji",
   "grade": "11",
   "subject": "Biyoloji",
-  "count": 114
+  "count": 124
  },
  {
   "id": "11-edebiyat",
@@ -297,7 +297,7 @@
   "id": "11-cografya",
   "grade": "11",
   "subject": "Coğrafya",
-  "count": 99
+  "count": 109
  },
  {
   "id": "11-felsefe",

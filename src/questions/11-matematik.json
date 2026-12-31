@@ -1103,6 +1103,246 @@
    ],
    "correct": 0,
    "explanation": "f(x) − g(x) = 0 olması f(x) = g(x) olması demektir."
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.1",
+   "prompt": "Saçılım grafiğine göre ekran süresi ile uyku süresi arasında nasıl bir ilişki vardır?",
+   "options": [
+    "Biri artarken öteki azalır",
+    "Biri artarken öteki de artar",
+    "Aralarında bir ilişki yoktur",
+    "İkisi de hep aynı kalır"
+   ],
+   "explanation": "Ekran süresi arttıkça noktalar aşağı iner, yani uyku süresi azalır. Bu, negatif yönlü bir ilişkidir.",
+   "pic": {
+    "name": "11-mat-sacilim",
+    "alt": "Noktalar soldan sağa doğru aşağı iniyor. Yatay eksende ekran süresi, düşey eksende uyku süresi var."
+   }
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.11.1.2",
+   "prompt": "Saçılım grafiğinde genel eğilime uymayan (aykırı) nokta hangisidir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "explanation": "Öteki noktalarda çalışma süresi arttıkça not da artar. K’de süre uzun, not ise düşüktür. Böyle noktalar yorumu yanıltabilir.",
+   "pic": {
+    "name": "11-mat-aykiri",
+    "alt": "Noktalar soldan sağa yükseliyor. L solda altta, M ortada, N sağda üstte; K ise sağda ama aşağıda."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "ABCD dörtgeninde x açısı kaç derecedir?",
+   "options": [
+    "110",
+    "100",
+    "120",
+    "90"
+   ],
+   "explanation": "Dörtgenin iç açıları toplamı 360°’dir: 360 − (70 + 80 + 100) = 110.",
+   "pic": {
+    "name": "11-mat-dortgen-aci",
+    "alt": "Üç iç açısı 70°, 80° ve 100° olan dörtgen. Dördüncü iç açı x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.1",
+   "prompt": "Köşegenleri birbirine dik olan ABCD dörtgeninin alanı kaç cm²’dir?",
+   "options": [
+    "40",
+    "80",
+    "20",
+    "18"
+   ],
+   "explanation": "Köşegenler dik kesişince alan, köşegenlerin çarpımının yarısıdır: 10 · 8 / 2 = 40 cm².",
+   "pic": {
+    "name": "11-mat-kosegen",
+    "alt": "Köşegenleri dik kesişen dörtgen. AC köşegeni 10 cm, BD köşegeni 8 cm."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "Şekildeki eşkenar dörtgenin bir kenarı olan x kaç birimdir?",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "10"
+   ],
+   "explanation": "Eşkenar dörtgende köşegenler birbirini dik ortalar. Dik üçgende x² = 4² + 3² = 25, x = 5.",
+   "pic": {
+    "name": "11-mat-eskenar",
+    "alt": "Köşegenleri çizilmiş eşkenar dörtgen. Köşegenlerin yarıları 4 ve 3 birim."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "ABCD yamuğunda [EF] orta tabandır. x kaç birimdir?",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "16"
+   ],
+   "explanation": "Orta taban, paralel kenarların toplamının yarısıdır: (6 + 10) / 2 = 8.",
+   "pic": {
+    "name": "11-mat-yamuk",
+    "alt": "Paralel kenarları 6 ve 10 birim olan yamuk. E ve F yan kenarların orta noktaları, EF uzunluğu x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.2",
+   "prompt": "ABCD paralelkenarında x açısı kaç derecedir?",
+   "options": [
+    "115",
+    "65",
+    "125",
+    "25"
+   ],
+   "explanation": "Paralelkenarda ardışık açılar birbirini 180°’ye tamamlar: 180 − 65 = 115.",
+   "pic": {
+    "name": "11-mat-paralelkenar",
+    "alt": "A açısı 65° olan paralelkenar. Onun yanındaki B açısı x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.3",
+   "prompt": "Şekildeki çokgenlerden hangisi içbükeydir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "explanation": "İçbükey çokgende 180°’den büyük bir iç açı bulunur. M’nin bir köşesi içeri doğru girmiştir.",
+   "pic": {
+    "name": "11-mat-icbukey",
+    "alt": "K düzgün altıgen, L dörtgen, M bir köşesi içeri girmiş beşgen, N düzgün beşgen."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.4",
+   "prompt": "Şekildeki düzgün altıgenin bir iç açısı kaç derecedir?",
+   "options": [
+    "120",
+    "108",
+    "135",
+    "60"
+   ],
+   "explanation": "İç açılar toplamı (6 − 2) · 180 = 720°’dir. Düzgün altıgende her açı 720 / 6 = 120° olur.",
+   "pic": {
+    "name": "11-mat-altigen",
+    "alt": "Bütün kenarları eşit bir altıgen. Bir iç açısı x ile gösterilmiş."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.11.2.5",
+   "prompt": "Dikdörtgen bir bahçenin köşesinden dik üçgen biçiminde bir parça ayrılıyor. Kalan alan kaç m²’dir?",
+   "options": [
+    "54",
+    "48",
+    "60",
+    "57"
+   ],
+   "explanation": "Dikdörtgenin alanı 10 · 6 = 60 m², ayrılan üçgenin alanı 4 · 3 / 2 = 6 m²’dir. Kalan 54 m² olur.",
+   "pic": {
+    "name": "11-mat-bahce",
+    "alt": "Kenarları 10 m ve 6 m olan dikdörtgenin bir köşesinden, dik kenarları 4 m ve 3 m olan üçgen çıkarılmış."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "Grafiği verilen fonksiyonun kuralı hangisidir?",
+   "options": [
+    "y = 3 sin 2x",
+    "y = 3 sin x",
+    "y = 2 sin 3x",
+    "y = 3 cos 2x"
+   ],
+   "explanation": "En büyük değer 3 olduğundan katsayı 3’tür. Grafik 2π boyunca iki kez tekrarlar, periyodu π’dir; bu da 2x ile sağlanır.",
+   "pic": {
+    "name": "11-mat-sinus",
+    "alt": "0 ile 2π arasında iki tam dalga yapan sinüs grafiği. En büyük değer 3, en küçük değer −3."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.1",
+   "prompt": "Kosinüs fonksiyonundan türetilen bu grafiğin kuralı hangisidir?",
+   "options": [
+    "y = 2 cos x + 1",
+    "y = 2 cos x − 1",
+    "y = 3 cos x + 1",
+    "y = cos 2x + 2"
+   ],
+   "explanation": "En büyük değer 3, en küçük değer −1’dir. Orta çizgi 1, genlik 2 olur: y = 2 cos x + 1.",
+   "pic": {
+    "name": "11-mat-kosinus",
+    "alt": "0’da en büyük değeri 3’ü, π’de en küçük değeri −1’i alan kosinüs grafiği."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.3",
+   "prompt": "(0, 1), (1, 2) ve (2, 4) noktalarından geçen grafiğin kuralı hangisidir?",
+   "options": [
+    "y = 2ˣ",
+    "y = x²",
+    "y = 2x",
+    "y = x + 1"
+   ],
+   "explanation": "x her 1 arttığında y iki katına çıkar: 1, 2, 4. Bu üstel büyümedir ve tabanı 2’dir.",
+   "pic": {
+    "name": "11-mat-ustel",
+    "alt": "Sola doğru x eksenine yaklaşan, sağa doğru hızla yükselen eğri. (0, 1), (1, 2), (2, 4) işaretli."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.5",
+   "prompt": "y eksenine yaklaşan ama onu kesmeyen bu artan eğri hangi fonksiyona aittir?",
+   "options": [
+    "y = log₂ x",
+    "y = log₄ x",
+    "y = 2ˣ",
+    "y = √x"
+   ],
+   "explanation": "log₂ 1 = 0, log₂ 2 = 1, log₂ 4 = 2 olur. Logaritma, tabanın kaçıncı kuvvetinin alındığını verir.",
+   "pic": {
+    "name": "11-mat-log",
+    "alt": "y eksenine yaklaşan ve sağa doğru yavaşça yükselen eğri. (1, 0), (2, 1), (4, 2) işaretli."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.11.3.7",
+   "prompt": "Şemaya göre (g ∘ f)(2) kaçtır?",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "explanation": "Önce f uygulanır: f(2) = 6. Sonra g uygulanır: g(6) = 8.",
+   "pic": {
+    "name": "11-mat-bileske",
+    "alt": "f: 1→4, 2→6, 3→5. g: 4→9, 5→7, 6→8."
+   }
   }
  ]
 }

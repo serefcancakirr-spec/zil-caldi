@@ -1219,6 +1219,166 @@
    ],
    "correct": 0,
    "explanation": "Bu bağımlılığı azaltmak için kaynak çeşitlendirme, tasarruf ve yenilenebilir enerji önemlidir."
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Grafikte dünyadaki tatlı suyun dağılımı verilmiştir. En büyük pay olan K hangisidir?",
+   "options": [
+    "Buzullar",
+    "Göller",
+    "Akarsular",
+    "Bataklıklar"
+   ],
+   "explanation": "Tatlı suyun üçte ikisinden çoğu buzullarda ve kalıcı karlardadır. Göl ve akarsuların payı çok küçüktür.",
+   "pic": {
+    "name": "11-cog-tatli-su",
+    "alt": "Daire grafiği: K yüzde 69, yer altı suyu yüzde 30, yüzey suyu yüzde 1."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.1",
+   "prompt": "Şekildeki artezyen kuyusunda su neden kendiliğinden yüzeye çıkar?",
+   "options": [
+    "Su basınç altındadır",
+    "Su yüzeye çok yakındır",
+    "Su çok fazla ısınmıştır",
+    "Su denizden beslenir"
+   ],
+   "explanation": "İki geçirimsiz tabaka arasına sıkışan su, kenarlardaki yüksek su seviyesinin etkisiyle basınçlıdır. Kuyu açılınca yükselir.",
+   "pic": {
+    "name": "11-cog-artezyen",
+    "alt": "Tekne biçimli iki geçirimsiz tabakanın arasında su var. Çukur yerde açılan kuyudan su fışkırıyor."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.11.3.2",
+   "prompt": "Fırat Nehri üzerindeki Atatürk Barajı haritada hangi numarayla gösterilmiştir?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "Atatürk Barajı, Şanlıurfa ile Adıyaman illeri arasındadır. GAP’ın en büyük barajıdır.",
+   "pic": {
+    "name": "11-cog-harita-baraj",
+    "alt": "I: Sakarya Nehri çevresi. II: Şanlıurfa-Adıyaman arası. III: Kızılırmak’ın aşağı bölümü. IV: Gediz Havzası."
+   }
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.11.4.2",
+   "prompt": "Hangi yerleşmenin etki alanı en geniştir?",
+   "options": [
+    "M’nin, çünkü işlevleri çok çeşitlidir",
+    "K’nin, çünkü nüfusu en azdır",
+    "L’nin, çünkü ikisinin arasındadır",
+    "Hepsi eşittir, çünkü üçü de yerleşmedir"
+   ],
+   "explanation": "Büyük şehirler üniversite, uzman hastane ve büyük iş yerleri gibi işlevleriyle uzak yerleşmelerden de insan çeker.",
+   "pic": {
+    "name": "11-cog-etki",
+    "alt": "K köy, L ilçe merkezi, M büyük şehir. Kesikli çizgiler etki alanlarını gösteriyor; M’ninki en büyük."
+   }
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.2",
+   "prompt": "Aynı tarlada hangi sulama yöntemi daha az su harcar?",
+   "options": [
+    "K, çünkü su doğrudan köke verilir",
+    "L, çünkü su bütün tarlaya yayılır",
+    "L, çünkü su hızla buharlaşır",
+    "K, çünkü bitkiler hiç su almaz"
+   ],
+   "explanation": "Damla sulamada buharlaşma ve sızma kaybı azdır. Salma sulama su israfına ve toprağın tuzlanmasına yol açabilir.",
+   "pic": {
+    "name": "11-cog-sulama",
+    "alt": "K’de borudan her bitkinin dibine su damlıyor. L’de su bütün tarlanın yüzeyini kaplıyor."
+   }
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.3",
+   "prompt": "Numaralanan yerlerin hangisi bor yataklarıyla öne çıkar?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Türkiye’nin bor yatakları Balıkesir, Kütahya, Eskişehir ve Bursa çevresindedir. Türkiye dünya rezervinde ilk sıradadır.",
+   "pic": {
+    "name": "11-cog-harita-bor",
+    "alt": "I: Kütahya-Balıkesir-Eskişehir çevresi. II: Batı Karadeniz. III: Artvin çevresi. IV: Batman çevresi."
+   }
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.4",
+   "prompt": "Jeotermal enerji santralleri Türkiye’de en çok hangi numaralı yerde toplanmıştır?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Aydın, Denizli ve Manisa’daki kırıklı arazide sıcak su yüzeye yakındır. Santrallerin büyük bölümü bu yüzden buradadır.",
+   "pic": {
+    "name": "11-cog-harita-jeotermal",
+    "alt": "I: Aydın-Denizli çevresi. II: Trakya. III: Karaman çevresi. IV: Doğu Karadeniz."
+   }
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.11.5.5",
+   "prompt": "Hangi numaralı yerdeki demir-çelik sanayisi taş kömürü havzasına yakın olduğu için kurulmuştur?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "Karabük ve Ereğli tesisleri Zonguldak taş kömürü havzasına yakındır. Ham maddeye ve enerjiye yakınlık sanayinin yerini belirler.",
+   "pic": {
+    "name": "11-cog-harita-celik",
+    "alt": "I: İskenderun Körfezi. II: Karabük-Ereğli. III: Aliağa. IV: Kayseri."
+   }
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.2",
+   "prompt": "Sera gazları artarsa K ile gösterilen ısı ve yeryüzü nasıl değişir?",
+   "options": [
+    "K artar, yeryüzü ısınır",
+    "K azalır, yeryüzü ısınır",
+    "K artar, yeryüzü soğur",
+    "K azalır, yeryüzü soğur"
+   ],
+   "explanation": "Sera gazları, yeryüzünden yayılan ısının bir bölümünü tutup geri gönderir. Gazlar artınca geri dönen ısı da artar.",
+   "pic": {
+    "name": "11-cog-sera",
+    "alt": "Güneş ışını yeryüzüne ulaşıyor. Yeryüzünden çıkan ısının bir bölümü sera gazlarından geri dönüyor (K)."
+   }
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.11.6.3",
+   "prompt": "Türkiye’de suyun kullanıldığı alanları gösteren grafikte en büyük pay olan K hangisidir?",
+   "options": [
+    "Tarım",
+    "Sanayi",
+    "Turizm",
+    "Evler"
+   ],
+   "explanation": "Türkiye’de suyun yaklaşık dörtte üçü tarımda, sulama için kullanılır. Bu yüzden damla sulama gibi yöntemler çok su kazandırır.",
+   "pic": {
+    "name": "11-cog-su-kullanim",
+    "alt": "Üç dilimli daire grafiği. K dilimi dairenin yaklaşık dörtte üçünü kaplıyor."
+   }
   }
  ]
 }

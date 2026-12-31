@@ -298,3 +298,52 @@ T Nanoteknolojik ürünlerin yararları kadar çevreye ve sağlığa olası risk
 > Çok küçük oldukları için ölçülmeleri ve sudan ayrılmaları da daha zordur.
 F Mikroplastikler yalnızca denizlerde bulunur.
 > Toprakta, havada, içme suyunda ve besinlerde de bulunmuştur.
+# KİM.11.1.1
+? Enerji grafiği verilen tepkime için hangisi doğrudur?
+= Ekzotermiktir, çevreye ısı verir | Endotermiktir, çevreye ısı verir | Endotermiktir, çevreden ısı alır | Ekzotermiktir, çevreden ısı alır
+! 11-kim-isi | Girenlerin enerjisi 80 kJ, ürünlerin enerjisi 30 kJ.
+> Ürünlerin enerjisi girenlerden düşüktür. Aradaki 50 kJ çevreye ısı olarak verilir: ΔH = −50 kJ.
+# KİM.11.1.5
+? Grafiğe göre ileri tepkimenin aktifleşme enerjisi kaç kJ’dür?
+= 60 | 20 | 80 | 100
+! 11-kim-enerji | Girenlerin enerjisi 40 kJ, tepe noktası 100 kJ, ürünlerin enerjisi 20 kJ.
+> Aktifleşme enerjisi, girenlerden tepe noktasına kadar aşılması gereken enerjidir: 100 − 40 = 60 kJ.
+# KİM.11.1.6
+? Grafiğe göre A maddesinin ilk 20 saniyedeki ortalama harcanma hızı kaç M/s’dir?
+= 0,02 | 0,04 | 0,2 | 0,4
+! 11-kim-hiz | A’nın derişimi 0. saniyede 0,8 M, 20. saniyede 0,4 M.
+> Derişimdeki azalma 0,8 − 0,4 = 0,4 M’dir. 0,4 / 20 = 0,02 M/s bulunur.
+# KİM.11.1.7
+? Tepkimeye katalizör ekleniyor. Grafiğe göre hangisi değişir?
+= Aktifleşme enerjisi | Tepkime entalpisi | Girenlerin enerjisi | Ürünlerin enerjisi
+! 11-kim-katalizor | Aynı girenler ve ürünler için iki eğri. Katalizörlü eğrinin tepe noktası daha alçakta.
+> Katalizör, tepkimeye daha düşük enerjili bir yol açar. Girenlerin ve ürünlerin enerjisi aynı kaldığı için ΔH değişmez.
+? Eşit kütlede toz ve şerit magnezyum aynı asitle tepkimeye giriyor. K eğrisi hangisine aittir?
+= Toza, çünkü temas yüzeyi büyüktür | Şeride, çünkü temas yüzeyi büyüktür | Toza, çünkü mol sayısı daha çoktur | Şeride, çünkü kütlesi daha büyüktür
+! 11-kim-yuzey | Çıkan hidrojen hacmi iki eğriyle verilmiş. K daha dik yükseliyor, iki eğri sonunda aynı değere ulaşıyor.
+> Temas yüzeyi büyüdükçe tepkime hızlanır. Kütleler eşit olduğundan sonunda çıkan gazın hacmi de eşittir.
+# KİM.11.2.2
+? Grafikte t anından sonra tepkime için ne söylenir?
+= İleri ve geri hızlar eşittir | Tepkime tamamen durmuştur | Yalnız geri tepkime sürmektedir | Girenlerin tamamı bitmiştir
+! 11-kim-denge | İleri tepkimenin hızı azalıyor, geri tepkimenin hızı artıyor. İki eğri t anında birleşip sabit kalıyor.
+> t anında denge kurulur. Denge dinamiktir: iki tepkime de eşit hızla sürer, derişimler değişmez.
+# KİM.11.2.3
+? A(g) ⇌ 2B(g) tepkimesinin grafiği verilmiştir. Derişimler cinsinden denge sabiti (Kc) kaçtır?
+= 8 | 2 | 4 | 16
+! 11-kim-denge-sabiti | A’nın derişimi 4 M’den 2 M’ye iniyor, B’nin derişimi 0’dan 4 M’ye çıkıyor ve sabit kalıyor.
+> Kc = [B]² / [A] = 4² / 2 = 8.
+# KİM.11.2.5
+? Dengedeki sistemin hacmi sabit sıcaklıkta küçültülüyor. Denge hangi yöne kayar?
+= Girenler yönüne | Ürünler yönüne | Hiçbir yöne kaymaz | Önce sağa, sonra sola
+! 11-kim-sikistirma | Pistonlu kapta N₂O₄(g) ⇌ 2NO₂(g) dengesi. Piston aşağı itilerek hacim azaltılıyor.
+> Hacim küçülünce basınç artar. Denge, gaz mol sayısı az olan yöne kayar: solda 1 mol, sağda 2 mol gaz vardır.
+# KİM.11.2.9
+? pH değerleri gösterilen çözeltilerden hangisinde H⁺ derişimi en büyüktür?
+= K | L | M | N
+! 11-kim-ph | pH ölçeğinde K 2’de, L 6’da, M 8’de, N 13’te.
+> pH küçüldükçe H⁺ derişimi büyür. En küçük pH değeri 2’dir.
+# KİM.11.2.11
+? 50 mL HCl çözeltisi 0,1 M NaOH ile titre ediliyor. Grafiğe göre HCl’nin derişimi kaç M’dir?
+= 0,05 | 0,1 | 0,2 | 0,5
+! 11-kim-titrasyon | Titrasyon eğrisi. pH 7 olduğunda eklenen NaOH hacmi 25 mL.
+> Eşdeğerlik noktasında H⁺ ve OH⁻ mol sayıları eşittir: M · 50 = 0,1 · 25, buradan M = 0,05.

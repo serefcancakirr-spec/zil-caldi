@@ -1617,6 +1617,166 @@
    ],
    "correct": 1,
    "explanation": "Toprakta, havada, içme suyunda ve besinlerde de bulunmuştur."
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.1",
+   "prompt": "Enerji grafiği verilen tepkime için hangisi doğrudur?",
+   "options": [
+    "Ekzotermiktir, çevreye ısı verir",
+    "Endotermiktir, çevreye ısı verir",
+    "Endotermiktir, çevreden ısı alır",
+    "Ekzotermiktir, çevreden ısı alır"
+   ],
+   "explanation": "Ürünlerin enerjisi girenlerden düşüktür. Aradaki 50 kJ çevreye ısı olarak verilir: ΔH = −50 kJ.",
+   "pic": {
+    "name": "11-kim-isi",
+    "alt": "Girenlerin enerjisi 80 kJ, ürünlerin enerjisi 30 kJ."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.5",
+   "prompt": "Grafiğe göre ileri tepkimenin aktifleşme enerjisi kaç kJ’dür?",
+   "options": [
+    "60",
+    "20",
+    "80",
+    "100"
+   ],
+   "explanation": "Aktifleşme enerjisi, girenlerden tepe noktasına kadar aşılması gereken enerjidir: 100 − 40 = 60 kJ.",
+   "pic": {
+    "name": "11-kim-enerji",
+    "alt": "Girenlerin enerjisi 40 kJ, tepe noktası 100 kJ, ürünlerin enerjisi 20 kJ."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.6",
+   "prompt": "Grafiğe göre A maddesinin ilk 20 saniyedeki ortalama harcanma hızı kaç M/s’dir?",
+   "options": [
+    "0,02",
+    "0,04",
+    "0,2",
+    "0,4"
+   ],
+   "explanation": "Derişimdeki azalma 0,8 − 0,4 = 0,4 M’dir. 0,4 / 20 = 0,02 M/s bulunur.",
+   "pic": {
+    "name": "11-kim-hiz",
+    "alt": "A’nın derişimi 0. saniyede 0,8 M, 20. saniyede 0,4 M."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Tepkimeye katalizör ekleniyor. Grafiğe göre hangisi değişir?",
+   "options": [
+    "Aktifleşme enerjisi",
+    "Tepkime entalpisi",
+    "Girenlerin enerjisi",
+    "Ürünlerin enerjisi"
+   ],
+   "explanation": "Katalizör, tepkimeye daha düşük enerjili bir yol açar. Girenlerin ve ürünlerin enerjisi aynı kaldığı için ΔH değişmez.",
+   "pic": {
+    "name": "11-kim-katalizor",
+    "alt": "Aynı girenler ve ürünler için iki eğri. Katalizörlü eğrinin tepe noktası daha alçakta."
+   }
+  },
+  {
+   "theme": "Etkileşim",
+   "outcome": "KİM.11.1.7",
+   "prompt": "Eşit kütlede toz ve şerit magnezyum aynı asitle tepkimeye giriyor. K eğrisi hangisine aittir?",
+   "options": [
+    "Toza, çünkü temas yüzeyi büyüktür",
+    "Şeride, çünkü temas yüzeyi büyüktür",
+    "Toza, çünkü mol sayısı daha çoktur",
+    "Şeride, çünkü kütlesi daha büyüktür"
+   ],
+   "explanation": "Temas yüzeyi büyüdükçe tepkime hızlanır. Kütleler eşit olduğundan sonunda çıkan gazın hacmi de eşittir.",
+   "pic": {
+    "name": "11-kim-yuzey",
+    "alt": "Çıkan hidrojen hacmi iki eğriyle verilmiş. K daha dik yükseliyor, iki eğri sonunda aynı değere ulaşıyor."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.2",
+   "prompt": "Grafikte t anından sonra tepkime için ne söylenir?",
+   "options": [
+    "İleri ve geri hızlar eşittir",
+    "Tepkime tamamen durmuştur",
+    "Yalnız geri tepkime sürmektedir",
+    "Girenlerin tamamı bitmiştir"
+   ],
+   "explanation": "t anında denge kurulur. Denge dinamiktir: iki tepkime de eşit hızla sürer, derişimler değişmez.",
+   "pic": {
+    "name": "11-kim-denge",
+    "alt": "İleri tepkimenin hızı azalıyor, geri tepkimenin hızı artıyor. İki eğri t anında birleşip sabit kalıyor."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.3",
+   "prompt": "A(g) ⇌ 2B(g) tepkimesinin grafiği verilmiştir. Derişimler cinsinden denge sabiti (Kc) kaçtır?",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "16"
+   ],
+   "explanation": "Kc = [B]² / [A] = 4² / 2 = 8.",
+   "pic": {
+    "name": "11-kim-denge-sabiti",
+    "alt": "A’nın derişimi 4 M’den 2 M’ye iniyor, B’nin derişimi 0’dan 4 M’ye çıkıyor ve sabit kalıyor."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.5",
+   "prompt": "Dengedeki sistemin hacmi sabit sıcaklıkta küçültülüyor. Denge hangi yöne kayar?",
+   "options": [
+    "Girenler yönüne",
+    "Ürünler yönüne",
+    "Hiçbir yöne kaymaz",
+    "Önce sağa, sonra sola"
+   ],
+   "explanation": "Hacim küçülünce basınç artar. Denge, gaz mol sayısı az olan yöne kayar: solda 1 mol, sağda 2 mol gaz vardır.",
+   "pic": {
+    "name": "11-kim-sikistirma",
+    "alt": "Pistonlu kapta N₂O₄(g) ⇌ 2NO₂(g) dengesi. Piston aşağı itilerek hacim azaltılıyor."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.9",
+   "prompt": "pH değerleri gösterilen çözeltilerden hangisinde H⁺ derişimi en büyüktür?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "explanation": "pH küçüldükçe H⁺ derişimi büyür. En küçük pH değeri 2’dir.",
+   "pic": {
+    "name": "11-kim-ph",
+    "alt": "pH ölçeğinde K 2’de, L 6’da, M 8’de, N 13’te."
+   }
+  },
+  {
+   "theme": "Çeşitlilik",
+   "outcome": "KİM.11.2.11",
+   "prompt": "50 mL HCl çözeltisi 0,1 M NaOH ile titre ediliyor. Grafiğe göre HCl’nin derişimi kaç M’dir?",
+   "options": [
+    "0,05",
+    "0,1",
+    "0,2",
+    "0,5"
+   ],
+   "explanation": "Eşdeğerlik noktasında H⁺ ve OH⁻ mol sayıları eşittir: M · 50 = 0,1 · 25, buradan M = 0,05.",
+   "pic": {
+    "name": "11-kim-titrasyon",
+    "alt": "Titrasyon eğrisi. pH 7 olduğunda eklenen NaOH hacmi 25 mL."
+   }
   }
  ]
 }

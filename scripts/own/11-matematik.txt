@@ -178,3 +178,74 @@ F (f ∘ g)(x) bulunurken önce f, sonra g uygulanır.
 > f + g yalnızca iki fonksiyonun da tanımlı olduğu elemanlarda tanımlıdır.
 T (f − g)(x) fonksiyonunun sıfır olduğu yerler, f ile g’nin grafiklerinin kesiştiği noktaların apsisleridir.
 > f(x) − g(x) = 0 olması f(x) = g(x) olması demektir.
+# MAT.11.1.1
+? Saçılım grafiğine göre ekran süresi ile uyku süresi arasında nasıl bir ilişki vardır?
+= Biri artarken öteki azalır | Biri artarken öteki de artar | Aralarında bir ilişki yoktur | İkisi de hep aynı kalır
+! 11-mat-sacilim | Noktalar soldan sağa doğru aşağı iniyor. Yatay eksende ekran süresi, düşey eksende uyku süresi var.
+> Ekran süresi arttıkça noktalar aşağı iner, yani uyku süresi azalır. Bu, negatif yönlü bir ilişkidir.
+# MAT.11.1.2
+? Saçılım grafiğinde genel eğilime uymayan (aykırı) nokta hangisidir?
+= K | L | M | N
+! 11-mat-aykiri | Noktalar soldan sağa yükseliyor. L solda altta, M ortada, N sağda üstte; K ise sağda ama aşağıda.
+> Öteki noktalarda çalışma süresi arttıkça not da artar. K’de süre uzun, not ise düşüktür. Böyle noktalar yorumu yanıltabilir.
+# MAT.11.2.1
+? ABCD dörtgeninde x açısı kaç derecedir?
+= 110 | 100 | 120 | 90
+! 11-mat-dortgen-aci | Üç iç açısı 70°, 80° ve 100° olan dörtgen. Dördüncü iç açı x.
+> Dörtgenin iç açıları toplamı 360°’dir: 360 − (70 + 80 + 100) = 110.
+? Köşegenleri birbirine dik olan ABCD dörtgeninin alanı kaç cm²’dir?
+= 40 | 80 | 20 | 18
+! 11-mat-kosegen | Köşegenleri dik kesişen dörtgen. AC köşegeni 10 cm, BD köşegeni 8 cm.
+> Köşegenler dik kesişince alan, köşegenlerin çarpımının yarısıdır: 10 · 8 / 2 = 40 cm².
+# MAT.11.2.2
+? Şekildeki eşkenar dörtgenin bir kenarı olan x kaç birimdir?
+= 5 | 7 | 6 | 10
+! 11-mat-eskenar | Köşegenleri çizilmiş eşkenar dörtgen. Köşegenlerin yarıları 4 ve 3 birim.
+> Eşkenar dörtgende köşegenler birbirini dik ortalar. Dik üçgende x² = 4² + 3² = 25, x = 5.
+? ABCD yamuğunda [EF] orta tabandır. x kaç birimdir?
+= 8 | 7 | 9 | 16
+! 11-mat-yamuk | Paralel kenarları 6 ve 10 birim olan yamuk. E ve F yan kenarların orta noktaları, EF uzunluğu x.
+> Orta taban, paralel kenarların toplamının yarısıdır: (6 + 10) / 2 = 8.
+? ABCD paralelkenarında x açısı kaç derecedir?
+= 115 | 65 | 125 | 25
+! 11-mat-paralelkenar | A açısı 65° olan paralelkenar. Onun yanındaki B açısı x.
+> Paralelkenarda ardışık açılar birbirini 180°’ye tamamlar: 180 − 65 = 115.
+# MAT.11.2.3
+? Şekildeki çokgenlerden hangisi içbükeydir?
+= M | K | L | N
+! 11-mat-icbukey | K düzgün altıgen, L dörtgen, M bir köşesi içeri girmiş beşgen, N düzgün beşgen.
+> İçbükey çokgende 180°’den büyük bir iç açı bulunur. M’nin bir köşesi içeri doğru girmiştir.
+# MAT.11.2.4
+? Şekildeki düzgün altıgenin bir iç açısı kaç derecedir?
+= 120 | 108 | 135 | 60
+! 11-mat-altigen | Bütün kenarları eşit bir altıgen. Bir iç açısı x ile gösterilmiş.
+> İç açılar toplamı (6 − 2) · 180 = 720°’dir. Düzgün altıgende her açı 720 / 6 = 120° olur.
+# MAT.11.2.5
+? Dikdörtgen bir bahçenin köşesinden dik üçgen biçiminde bir parça ayrılıyor. Kalan alan kaç m²’dir?
+= 54 | 48 | 60 | 57
+! 11-mat-bahce | Kenarları 10 m ve 6 m olan dikdörtgenin bir köşesinden, dik kenarları 4 m ve 3 m olan üçgen çıkarılmış.
+> Dikdörtgenin alanı 10 · 6 = 60 m², ayrılan üçgenin alanı 4 · 3 / 2 = 6 m²’dir. Kalan 54 m² olur.
+# MAT.11.3.1
+? Grafiği verilen fonksiyonun kuralı hangisidir?
+= y = 3 sin 2x | y = 3 sin x | y = 2 sin 3x | y = 3 cos 2x
+! 11-mat-sinus | 0 ile 2π arasında iki tam dalga yapan sinüs grafiği. En büyük değer 3, en küçük değer −3.
+> En büyük değer 3 olduğundan katsayı 3’tür. Grafik 2π boyunca iki kez tekrarlar, periyodu π’dir; bu da 2x ile sağlanır.
+? Kosinüs fonksiyonundan türetilen bu grafiğin kuralı hangisidir?
+= y = 2 cos x + 1 | y = 2 cos x − 1 | y = 3 cos x + 1 | y = cos 2x + 2
+! 11-mat-kosinus | 0’da en büyük değeri 3’ü, π’de en küçük değeri −1’i alan kosinüs grafiği.
+> En büyük değer 3, en küçük değer −1’dir. Orta çizgi 1, genlik 2 olur: y = 2 cos x + 1.
+# MAT.11.3.3
+? (0, 1), (1, 2) ve (2, 4) noktalarından geçen grafiğin kuralı hangisidir?
+= y = 2ˣ | y = x² | y = 2x | y = x + 1
+! 11-mat-ustel | Sola doğru x eksenine yaklaşan, sağa doğru hızla yükselen eğri. (0, 1), (1, 2), (2, 4) işaretli.
+> x her 1 arttığında y iki katına çıkar: 1, 2, 4. Bu üstel büyümedir ve tabanı 2’dir.
+# MAT.11.3.5
+? y eksenine yaklaşan ama onu kesmeyen bu artan eğri hangi fonksiyona aittir?
+= y = log₂ x | y = log₄ x | y = 2ˣ | y = √x
+! 11-mat-log | y eksenine yaklaşan ve sağa doğru yavaşça yükselen eğri. (1, 0), (2, 1), (4, 2) işaretli.
+> log₂ 1 = 0, log₂ 2 = 1, log₂ 4 = 2 olur. Logaritma, tabanın kaçıncı kuvvetinin alındığını verir.
+# MAT.11.3.7
+? Şemaya göre (g ∘ f)(2) kaçtır?
+= 8 | 6 | 7 | 9
+! 11-mat-bileske | f: 1→4, 2→6, 3→5. g: 4→9, 5→7, 6→8.
+> Önce f uygulanır: f(2) = 6. Sonra g uygulanır: g(6) = 8.
