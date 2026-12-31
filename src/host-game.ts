@@ -206,7 +206,7 @@ export class HostGame {
     const index = state.index + 1;
     const question = this.questions[index];
     const { type, prompt, options } = question;
-    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, ...(this.teamCount ? { teams: this.teamCount } : {}), question: { type, prompt, options, label: labelOf(question, state.title), ...(question.own ? { own: true } : {}) }, startedAt: serverTimestamp() };
+    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, ...(this.teamCount ? { teams: this.teamCount } : {}), question: { type, prompt, options, label: labelOf(question, state.title), ...(question.own ? { own: true } : {}), ...(question.pic ? { pic: question.pic } : {}) }, startedAt: serverTimestamp() };
     await update(this.at(''), { state: nextState, 'live/answered': 0 });
   }
 

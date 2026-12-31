@@ -160,7 +160,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
       }
     }
   }
-  assert.equal(total, 4004);
+  assert.equal(total, 4064);
   // The right answer must not give itself away by being the longest one (grades 8-11).
   for (const { id, pool } of pools.filter((p) => ['8', '9', '10', '11'].includes(p.pool.grade))) {
     const mc = pool.questions.filter((q) => q.type !== 'tf');
@@ -174,6 +174,22 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
     assert.deepEqual(mine.flatMap((p) => Object.keys(p.pool.outcomes)).sort(), Object.keys(official).sort());
     assert.equal(Object.keys(official).length, count);
     for (const { id, pool } of mine) for (const x of pool.questions) assert.doesNotMatch(x.explanation, /(birinci|ikinci|üçüncü|dördüncü|ilk|son) (seçenek|şık)/i, id);
+  }
+});
+
+test('questions with a drawing: 60 in grade 9, each with its own drawing and a description, no drawing left over', () => {
+  const drawn = pools.flatMap(({ id, pool }) => pool.questions.filter((q) => q.pic).map((q) => ({ id, q, pool })));
+  const count = (id: string) => drawn.filter((x) => x.id === id).length;
+  assert.deepEqual([count('9-matematik'), count('9-fizik'), count('9-cografya'), count('9-biyoloji'), drawn.length], [20, 15, 15, 10, 60]);
+  const files = readdirSync(new URL('../src/pictures/', import.meta.url)).map((f) => f.replace('.svg', '')).sort();
+  assert.deepEqual(drawn.map(({ q }) => q.pic!.name).sort(), files);
+  for (const { q, pool } of drawn) {
+    // The app knows a question by its text, so a text may not come back with another drawing.
+    assert.equal(pool.questions.filter((x) => x.prompt === q.prompt).length, 1, q.prompt);
+    assert.ok(q.pic!.alt.length >= 20 && q.pic!.alt.length <= 200, q.prompt);
+    const svg = readFileSync(new URL(`../src/pictures/${q.pic!.name}.svg`, import.meta.url), 'utf8');
+    assert.doesNotMatch(svg, /NaN|undefined|<script|href/, q.pic!.name);
+    assert.deepEqual(prepare(q).pic, q.pic);
   }
 });
 

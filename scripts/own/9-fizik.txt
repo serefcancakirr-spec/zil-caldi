@@ -254,3 +254,76 @@ F Isı, boşlukta iletim yoluyla yayılır.
 > Yalıtım için ısı iletkenliği küçük, içinde hava bulunan malzemeler seçilir.
 T Duvarın iki yüzü arasındaki sıcaklık farkı arttıkça ısı kaybı hızlanır.
 > Isı iletim hızı sıcaklık farkıyla doğru orantılıdır.
+# FİZ.9.2.3
+? Kareleri 1 birim olan düzlemde K ve L vektörleri verilmiştir. K + L vektörünün büyüklüğü ve yönü nedir?
+= 2 birim, sola | 2 birim, sağa | 8 birim, sola | 8 birim, sağa
+! 9-fiz-vektor-1 | K vektörü sağa doğru 3 kare, L vektörü sola doğru 5 kare uzunluğunda.
+> K sağa 3, L sola 5 birimdir. Zıt yönlü vektörlerde büyüklükler çıkarılır, yön büyük olanın yönüdür: 5 − 3 = 2 birim, sola.
+# FİZ.9.2.4
+? Kareleri 1 birim olan düzlemde K ve L uç uca eklenmiştir. K + L vektörünün büyüklüğü kaç birimdir?
+= 5 | 7 | 1 | 12
+! 9-fiz-vektor-2 | K sağa doğru 3 kare. L, K’nin ucundan başlayıp yukarı doğru 4 kare.
+> Toplam vektör K’nin başından L’nin ucuna çizilir. Dik üçgende 3² + 4² = 25, büyüklük 5 birimdir.
+? Kareleri 1 N olan düzlemde F kuvveti verilmiştir. F’nin yatay ve düşey bileşenleri sırasıyla kaç N’dur?
+= 4 ve 3 | 3 ve 4 | 5 ve 3 | 4 ve 5
+! 9-fiz-bilesen | F kuvveti başladığı noktadan 4 kare sağa ve 3 kare yukarı uzanıyor.
+> Kuvvetin başından ucuna yatayda 4 kare, düşeyde 3 kare gidilir. Bileşenler 4 N ve 3 N’dur (kuvvetin kendisi 5 N).
+# FİZ.9.2.6
+? Bir öğrenci A’dan B’ye, oradan C’ye yürüyor. Yer değiştirmesinin büyüklüğü kaç metredir?
+= 50 | 70 | 10 | 35
+! 9-fiz-yol | A’dan B’ye doğuya 40 m, B’den C’ye kuzeye 30 m.
+> Yer değiştirme A’dan C’ye çizilen vektördür: 30² + 40² = 50², yani 50 m. 70 m ise alınan yoldur.
+# FİZ.9.2.7
+? Sarkaç K ile M noktaları arasında L’den geçerek gidip geliyor. Bu hareketin türü hangisidir?
+= Titreşim hareketi | Öteleme hareketi | Dönme hareketi | Düzgün doğrusal hareket
+! 9-fiz-sarkac | İpe asılı bir top K, L ve M noktaları arasında salınıyor.
+> Cismin denge konumu (L) çevresinde iki nokta arasında tekrar tekrar gidip gelmesine titreşim hareketi denir.
+# FİZ.9.3.1
+? Özdeş üç tuğla, yere değen alanları 3S, 2S ve S olacak şekilde konmuştur. Yere yaptıkları basınçların sıralaması nasıldır?
+= M > L > K | K > L > M | L > M > K | K = L = M
+! 9-fiz-tugla | K tuğlası 3S, L tuğlası 2S, M tuğlası S alanı üzerinde duruyor.
+> Tuğlaların ağırlıkları eşittir. Aynı ağırlık daha küçük alana yayılırsa basınç büyür: en küçük alan M’de, en büyük alan K’dedir.
+# FİZ.9.3.2
+? Kaptaki suyun içinde K, L ve M noktaları verilmiştir. Sıvı basıncı hangi noktada en büyüktür?
+= M, çünkü en derindedir | K, çünkü yüzeye en yakındır | L, çünkü kabın ortasındadır | Eşittir, çünkü sıvı aynıdır
+! 9-fiz-derinlik | Su dolu kapta K yüzeye yakın, L ortada, M dibe yakın.
+> Durgun bir sıvıda basınç derinlikle artar. M noktası su yüzeyinden en uzakta, yani en derindedir.
+? Üç kapta da su aynı yüksekliktedir. Kapların tabanındaki sıvı basınçları için ne söylenir?
+= Üçünde de eşittir | L kabında en büyüktür | M kabında en büyüktür | K kabında en küçüktür
+! 9-fiz-kaplar | K kabı düz, L kabı yukarı doğru genişliyor, M kabı yukarı doğru daralıyor. Su yükseklikleri aynı.
+> Sıvı basıncı derinliğe ve sıvının yoğunluğuna bağlıdır, kabın şekline bağlı değildir. İkisi de aynı olduğu için basınçlar eşittir.
+# FİZ.9.3.4
+? Deniz kıyısında kurulan şekildeki düzenek yüksek bir dağa çıkarılıyor. Cıva yüksekliği h nasıl değişir?
+= Azalır, çünkü açık hava basıncı düşer | Artar, çünkü açık hava basıncı yükselir | Değişmez, çünkü cıva miktarı aynıdır | Sıfır olur, çünkü dağda hava yoktur
+! 9-fiz-barometre | Cıva kabına ters çevrilmiş tüp. Tüpteki cıvanın yüksekliği h, üstünde boşluk var.
+> Tüpteki cıvayı açık hava basıncı dengeler. Yükseklere çıkıldıkça hava basıncı azalır, dengelenen cıva sütunu da kısalır.
+# FİZ.9.3.5
+? Eşit hacimli K, L ve M cisimleri suda şekildeki gibi duruyor. Kaldırma kuvvetleri için hangisi doğrudur?
+= L = M > K | K > L > M | K = L = M | M > L > K
+! 9-fiz-yuzme | K’nin bir bölümü su üstünde, L suyun içinde asılı, M dipte. L ve M’nin tamamı suda.
+> Kaldırma kuvveti batan hacme bağlıdır. L ve M’nin tamamı, K’nin ise yalnızca bir bölümü batmıştır. Dipte olmak kuvveti artırmaz.
+# FİZ.9.3.7
+? Boruda su K’den L’ye akıyor. L’deki suyun sürati ve basıncı K’dekine göre nasıldır?
+= Sürat büyük, basınç küçük | Sürat küçük, basınç büyük | Sürat ve basınç büyük | Sürat ve basınç küçük
+! 9-fiz-boru | Su, borunun geniş K bölümünden dar L bölümüne akıyor.
+> Boru daralınca aynı miktar suyun geçebilmesi için sürat artar. Akışkanın süratinin arttığı yerde çepere yaptığı basınç azalır.
+# FİZ.9.4.2
+? Eşit kütleli K ve L sıvıları özdeş ısıtıcılarla ısıtılıyor. L’nin öz ısısı K’ninkinin kaç katıdır?
+= 3 | 2 | 4 | 6
+! 9-fiz-oz-isi | 4 dakikada K sıvısı 20 °C’den 80 °C’ye, L sıvısı 20 °C’den 40 °C’ye çıkıyor.
+> Aynı ısıyla K 60 °C, L 20 °C ısınmıştır. Kütleler eşitken sıcaklığı 3 kat az değişen L’nin öz ısısı 3 kat büyüktür.
+# FİZ.9.4.3
+? Buzun ısıtılmasıyla çizilen grafikte buz hangi bölümde erimektedir?
+= II | I | III | IV
+! 9-fiz-hal | Sıcaklık-zaman grafiği: I −20’den 0’a, II 0’da sabit, III 0’dan 100’e, IV 100’de sabit, V 100’den 120’ye.
+> Saf madde hâl değiştirirken sıcaklığı değişmez. 0 °C’de sabit kalan bölümde buz erir, 100 °C’de sabit kalan bölümde su kaynar.
+# FİZ.9.4.4
+? Isıca yalıtılmış bir kapta K ve L sıvıları karıştırılıyor. Sıvılar kaçıncı dakikada ısıl dengeye ulaşır?
+= 6 | 2 | 4 | 8
+! 9-fiz-isil-denge | K sıvısının sıcaklığı 90 °C’den düşüyor, L’ninki 10 °C’den yükseliyor. İki eğri 6. dakikada 50 °C’de birleşiyor.
+> Isıl denge, sıcaklıkların eşitlendiği andır. İki eğri 6. dakikada 50 °C’de birleşir, bundan sonra sıcaklık değişmez.
+# FİZ.9.4.6
+? Aynı metalden yapılmış üç çubuğun ucuna özdeş buzlar konuyor. Buzlar hangi sırayla erimeye başlar?
+= K, L, M | M, L, K | L, K, M | Üçü aynı anda
+! 9-fiz-cubuk | 90 °C’lik levhaya bağlı çubuklar: K kalın ve kısa, L ince ve kısa, M ince ve uzun.
+> Isı, kalın ve kısa çubukta daha hızlı iletilir. K kalın ve kısa, L ince ve kısa, M ise ince ve uzundur.

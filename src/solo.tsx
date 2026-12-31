@@ -6,6 +6,7 @@ import { lastGame } from './last-game.ts';
 import { Bell, Brand, Message, Picks, Prompt, signOf, TimeBar } from './look.tsx';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed, SOLO } from './question-pools.ts';
 import { afterAnswer, mistakeGroups, parseMistakes, repeatRound, ROUND, stillAsked, type Mistake } from './solo-model.ts';
+import { Picture } from './picture.tsx';
 
 const KEY = 'zil-caldi:mistakes:v1';
 const ALL = 'Hepsi';
@@ -240,6 +241,7 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
       <Brand back={back} right={`Soru ${index + 1} / ${questions.length}`} />
       <TimeBar left={index + 1} of={questions.length} />
       <Prompt className="prompt" of={q} />
+      <Picture of={q.pic} />
       <div className="choices">
         {q.options.map((option, i) => {
           const mark = chosen === null ? '' : i === q.correct ? 'right-one' : i === chosen ? 'wrong-one' : 'other';

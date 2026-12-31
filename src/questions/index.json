@@ -147,13 +147,13 @@
   "id": "9-matematik",
   "grade": "9",
   "subject": "Matematik",
-  "count": 128
+  "count": 148
  },
  {
   "id": "9-fizik",
   "grade": "9",
   "subject": "Fizik",
-  "count": 144
+  "count": 159
  },
  {
   "id": "9-kimya",
@@ -165,7 +165,7 @@
   "id": "9-biyoloji",
   "grade": "9",
   "subject": "Biyoloji",
-  "count": 84
+  "count": 94
  },
  {
   "id": "9-edebiyat",
@@ -183,7 +183,7 @@
   "id": "9-cografya",
   "grade": "9",
   "subject": "Coğrafya",
-  "count": 123
+  "count": 138
  },
  {
   "id": "9-din",

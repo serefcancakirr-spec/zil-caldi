@@ -113,7 +113,16 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 8 (30 Dec 2026, 10 samples approved): 215 own questions (`scripts/own/8-*.txt`, LGS style: a short situation, experiment or text), so Din, İnkılap and
   Fen have 30 per unit and Türkçe Paragraf 30 (the other Türkçe topics 20). 301 of the site's questions got balanced options (`scripts/option-fixes-8.json`; `model.test.ts`
   checks grades 8–11). The import also rewrites "İlk cümlede …" in explanations, because the options are mixed (`placeless`). Total 6,165 questions, own 3,938.
-- Edebiyat 9–11 (31 Dec 2026, 8 samples approved): 66 more own questions (12, 24, 30), so every outcome of a theme has at least 4 (`model.test.ts` checks it). Total 6,231, own 4,004.
+- Edebiyat 9–11 (31 Dec 2026, 8 samples approved): 66 more own questions (12, 24, 30), so every outcome of a theme has at least 4 (`model.test.ts` checks it). Total then 6,231, own 4,004.
+
+## Questions with a drawing (31 Dec 2026; "Parça 1", 5 sample screens approved)
+- 60 in grade 9: Matematik 20, Fizik 15, Coğrafya 15, Biyoloji 10 (at the end of `scripts/own/9-*.txt`). Mark `! <name> | <what it shows, without the answer>`
+  in the question; the imported row has `pic: { name, alt }`. The game state holds only this, so no database rule changed. Total 6,291 questions, own 4,064.
+- Every drawing is made here (nothing copied): `scripts/pictures/9.ts` with the tools in `draw.ts` → `node scripts/make-pictures.ts` → `src/pictures/<name>.svg`
+  (generated, do not edit). Outline of Türkiye: Natural Earth, public domain. A name with `-harita-` is a wide picture. Look at each new drawing next to its answer.
+- `src/picture.tsx` shows it: board question and answer screen, tablet, phone, solo practice, most-missed list, PDF, reports. The files load when needed; an installed app keeps all.
+- A question with a drawing needs a text no other question has (the app finds questions by their text). `tests/pictures.test.ts`, `model.test.ts`, `board.test.ts` check them.
+- Next (plan first): other grades; "Parça 2" = a photo in the teacher's own question.
 
 ## Fun questions between lesson questions (30 Dec 2026; plan 1A 2A 3A and 12 samples approved)
 - Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first

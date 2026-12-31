@@ -1,5 +1,5 @@
 // What is kept in the database under games/<code>. Everything is deleted when the teacher closes the game.
-import type { TeamRow } from './game-model.ts';
+import type { Pic, TeamRow } from './game-model.ts';
 
 export type Phase = 'lobby' | 'question' | 'closed' | 'reveal' | 'ranking' | 'end';
 export type TopRow = { name: string; total: number; rank: number };
@@ -13,7 +13,7 @@ export type GameState = {
   fun?: boolean;
   nextFun?: boolean;
   title: string;
-  question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string; own?: boolean };
+  question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string; own?: boolean; pic?: Pic };
   startedAt?: number;
   durationMs?: number;
   /** Only from 'reveal' on. */

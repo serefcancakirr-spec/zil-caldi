@@ -1,6 +1,7 @@
 // The question as the board shows it: used by the board and by the teacher's "Tahtada gör".
 import type { GameState } from './game-data.ts';
 import { Prompt, signOf } from './look.tsx';
+import { isWide, Picture } from './picture.tsx';
 
 /** The largest writing that fits on the slate: `--fit` goes down from 1.2 (or from 1 with data-most="100") until nothing is cut off. */
 export const fitted = (slate: HTMLElement | null) => {
@@ -27,6 +28,23 @@ export function BoardQuestion({ question: q }: { question: NonNullable<GameState
   const wide = q.own ? q.prompt.length > 150 || breaks > 2 : q.prompt.length > 150 && breaks < 3;
   // The usual sizes, measured too for a teacher's own question: nobody has checked its length on the board.
   const step = (size: string) => (q.own ? `calc(${size} * var(--fit))` : size);
+  const tiles = q.options.map((option, i) => (
+    <div key={option} className="tile">
+      <span className="letter">{signOf(q, i)}</span>
+      <span>{option}</span>
+    </div>
+  ));
+  if (q.pic)
+    return (
+      <div key={q.prompt} ref={fitted} data-most={100} className={`card slate b-img ${isWide(q.pic) ? 'b-map' : ''}`}>
+        <Prompt of={q} style={{ fontSize: `calc(${sizeOf(q.prompt.length, [[90, '2.6em'], [170, '2.2em'], [9999, '1.9em']])} * var(--fit))` }} />
+        <Picture of={q.pic} className="b-pic" />
+        <div>
+          <div className="b-tiles" style={{ fontSize: `calc(${sizeOf(longest, [[14, '2.4em'], [30, '2.1em'], [50, '1.8em'], [9999, '1.6em']])} * var(--fit))` }}>{tiles}</div>
+          <p className="b-label">{q.label}</p>
+        </div>
+      </div>
+    );
   return (
     <div key={`${wide} ${q.prompt}`} ref={wide || q.own ? fitted : undefined} data-most={wide ? undefined : 100} className={`card slate b-question ${wide ? 'wide-one' : ''}`}>
       <div>
@@ -34,12 +52,7 @@ export function BoardQuestion({ question: q }: { question: NonNullable<GameState
         <p className="b-label">{q.label}</p>
       </div>
       <div className="b-tiles" style={{ fontSize: wide ? 'calc(2.05em * var(--fit))' : step(sizeOf(longest, [[24, '2.6em'], [40, '2.2em'], [60, '1.85em'], [9999, '1.65em']])) }}>
-        {q.options.map((option, i) => (
-          <div key={option} className="tile">
-            <span className="letter">{signOf(q, i)}</span>
-            <span>{option}</span>
-          </div>
-        ))}
+        {tiles}
       </div>
     </div>
   );

@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { HostGame, HostView } from './host-game.ts';
+import { Picture } from './picture.tsx';
 
 const NOTE_MAX = 60;
 const share = (right: number, answered: number) => Math.round((100 * right) / answered);
@@ -113,6 +114,7 @@ function Paper({ view, game, note, day }: { view: HostView; game: HostGame; note
       {hard.map((h) => (
         <div className="paper-question" key={h.index}>
           <p>{h.prompt}</p>
+          <Picture of={game.question(h.index)?.pic} className="paper-pic" />
           <p>
             <b>Doğrusu:</b> {h.answer} · {h.answered} cevaptan {h.right} doğru
           </p>

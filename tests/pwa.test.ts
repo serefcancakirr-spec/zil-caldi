@@ -29,10 +29,10 @@ test('practising alone works without internet', { timeout: 60000 }, async () => 
   await page.evaluate(ready);
   const cached = () => page.evaluate(async () => (await caches.open((await caches.keys())[0])).keys().then((all) => all.filter((r) => /assets\/\d+-/.test(r.url)).length));
   assert.equal(await cached(), 0, 'a phone in class does not download all the questions');
-  // The installed app keeps every subject.
+  // The installed app keeps every subject (53) and every drawing (60).
   await page.evaluate(() => navigator.serviceWorker.ready.then((r) => r.active!.postMessage('save-all')));
-  for (let i = 0; i < 100 && (await cached()) < 53; i++) await page.waitForTimeout(100);
-  assert.equal(await cached(), 53);
+  for (let i = 0; i < 100 && (await cached()) < 113; i++) await page.waitForTimeout(100);
+  assert.equal(await cached(), 113);
   await page.context().setOffline(true);
   await page.goto(`${HOME}#/calis`);
   await page.reload();

@@ -9,14 +9,14 @@ test('every question fits on the board, also the longest ones', { timeout: 18000
   const dir = new globalThis.URL('../src/questions/', import.meta.url);
   const host = await connect('fits');
   crowd.push(host);
-  type Q = { own?: boolean; type?: string; prompt: string; options: string[]; explanation: string };
+  type Q = { own?: boolean; type?: string; prompt: string; options: string[]; explanation: string; pic?: { name: string; alt: string } };
   const all = readdirSync(dir).filter((f) => f !== 'index.json').flatMap((f) => (JSON.parse(readFileSync(new globalThis.URL(f, dir), 'utf8')).questions as Q[]).map((q) => ({ f, q })));
   const size = (q: Q) => q.prompt.length + 40 * (q.prompt.split('\n').length - 1) + 4 * Math.max(...q.options.map((o) => o.length));
-  const pick = [...all.sort((a, b) => size(b.q) - size(a.q)).slice(0, 60), ...[...all].sort((a, b) => b.q.explanation.length - a.q.explanation.length).slice(0, 15), ...all.filter(({ q }) => q.type === 'tf')];
+  const pick = [...all.sort((a, b) => size(b.q) - size(a.q)).slice(0, 60), ...[...all].sort((a, b) => b.q.explanation.length - a.q.explanation.length).slice(0, 15), ...all.filter(({ q }) => q.type === 'tf' || q.pic)];
   // The fullest question of every length of prompt and options, because the sizes of the writing go in steps.
   const steps = new Map<string, (typeof all)[number]>();
   for (const x of all) {
-    if (x.q.type === 'tf') continue;
+    if (x.q.type === 'tf' || x.q.pic) continue;
     const step = [x.q.prompt.length / 15, Math.max(...x.q.options.map((o) => o.length)) / 10, x.q.prompt.split('\n').length].map(Math.floor).join();
     if (!steps.has(step)) steps.set(step, x);
   }
@@ -30,9 +30,11 @@ test('every question fits on the board, also the longest ones', { timeout: 18000
     for (const { f, q } of mine) {
       for (const phase of ['question', 'reveal']) {
         const label = `${++index}`;
-        await admin(`games/${code}/state`, { phase, index, count: 999, title: 't', question: { type: q.type ?? 'mc', prompt: q.prompt, options: q.options, label, ...(q.own ? { own: true } : {}) }, startedAt: Date.now(), durationMs: 60000, correct: 0, counts: [30, 1, 2, 3].slice(0, q.options.length), explanation: q.explanation });
+        await admin(`games/${code}/state`, { phase, index, count: 999, title: 't', question: { type: q.type ?? 'mc', prompt: q.prompt, options: q.options, label, ...(q.own ? { own: true } : {}), ...(q.pic ? { pic: q.pic } : {}) }, startedAt: Date.now(), durationMs: 60000, correct: 0, counts: [30, 1, 2, 3].slice(0, q.options.length), explanation: q.explanation });
         await board.getByText(`Soru ${index + 1} / 999`).waitFor();
+        if (q.pic) await board.locator('.b-pic').evaluate((i: HTMLImageElement) => i.decode());
         await fits(board, `${f} ${phase} ${q.prompt.slice(0, 50)}`).catch((e: Error) => bad.push(e.message));
+        if (q.pic?.name === '9-cog-harita-iklim' || q.pic?.name === '9-cog-piramit-1') await board.screenshot({ path: new globalThis.URL(`out/r-${q.pic.name}-${phase}.png`, import.meta.url).pathname });
         if (!seen && phase === 'question' && q.prompt.startsWith('Zeytin ağacı yüzlerce')) { seen = true; await board.screenshot({ path: new globalThis.URL('out/6c-tahta-uzun-soru.png', import.meta.url).pathname }); }
       }
     }

@@ -29,7 +29,7 @@ export const fits = async (page: Page, what: string) => {
   const over = await page.evaluate(() => {
     const board = document.querySelector('.board');
     const el = board ?? document.documentElement;
-    const cut = board ? [...board.querySelectorAll('.card, .b-lobby-teams, .b-teams, .tile, .b-question, .b-tiles, .b-foot, .b-explain, .b-top, .b-bars, .b-names, li')].filter((e) => e.getBoundingClientRect().bottom > innerHeight + 1 || e.scrollHeight > e.clientHeight + 6).map((e) => e.className) : [];
+    const cut = board ? [...board.querySelectorAll('.card, .b-lobby-teams, .b-teams, .tile, .b-question, .b-img, .b-shown, .b-pic, .b-tiles, .b-foot, .b-explain, .b-top, .b-bars, .b-names, li')].filter((e) => e.getBoundingClientRect().bottom > innerHeight + 1 || e.scrollHeight > e.clientHeight + 6).map((e) => e.className) : [];
     return { x: el.scrollWidth - el.clientWidth, y: board ? el.scrollHeight - el.clientHeight : 0, cut };
   });
   assert.ok(over.x <= 1 && over.y <= 1 && over.cut.length === 0, `${what}: ${JSON.stringify(over)}`);

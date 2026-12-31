@@ -112,3 +112,95 @@ F Ortalaması aynı olan iki sınıfın notlarının dağılımı da kesinlikle 
 # MAT.9.7.1
 F Bir para art arda 5 kez tura geldiyse altıncı atışta yazı gelme olasılığı %50’den fazladır.
 > Atışlar birbirini etkilemez. Hilesiz parada her atışta yazı gelme olasılığı %50’dir.
+# MAT.9.1.2
+? Sayı doğrusunda A ve B aralıkları gösterilmiştir. Buna göre A ∩ B hangisidir?
+= (2, 4) | [2, 4] | [−1, 6] | (4, 6]
+! 9-mat-aralik-1 | Sayı doğrusu. A: −1 dolu, 4 boş nokta arası. B: 2 boş, 6 dolu nokta arası.
+> A = [−1, 4) ve B = (2, 6]’dır. Ortak kısım 2 ile 4 arasıdır. 2, B’de; 4 ise A’da olmadığı için iki uç da açıktır.
+? Sayı doğrusunda sarı renkle gösterilen sayıların kümesi hangisidir?
+= (−∞, −2] ∪ (3, ∞) | (−∞, −2) ∪ [3, ∞) | (−∞, 3) ∪ [−2, ∞) | [−2, 3)
+! 9-mat-aralik-2 | Sayı doğrusu. −2 dolu nokta ve solu, 3 boş nokta ve sağı boyalı.
+> Dolu nokta −2’nin kümede olduğunu, boş nokta 3’ün kümede olmadığını gösterir. İki ayrı parça birleşim ile yazılır.
+# MAT.9.2.1
+? Grafikte f doğrusal fonksiyonu verilmiştir. Buna göre f(3) kaçtır?
+= 2 | 1 | 3 | 6
+! 9-mat-dogru-1 | f doğrusu x eksenini 2’de, y eksenini −4’te kesiyor.
+> Doğru (0, −4) ve (2, 0) noktalarından geçer: x 2 artınca y 4 artar. f(x) = 2x − 4 olur, f(3) = 6 − 4 = 2’dir.
+? Grafikteki doğru hangi fonksiyona aittir?
+= f(x) = −x + 3 | f(x) = x + 3 | f(x) = −x − 3 | f(x) = 3x + 3
+! 9-mat-dogru-2 | Azalan bir doğru iki ekseni de 3’te kesiyor.
+> Doğru azalandır, öyleyse x’in katsayısı negatiftir. x = 0 için y = 3 ve y = 0 için x = 3 olur: f(x) = −x + 3.
+? Kesikli çizgi f(x) = x fonksiyonudur. f ötelenerek g elde edilmiştir. g(x) hangisidir?
+= x + 2 | x − 2 | 2x | x/2
+! 9-mat-oteleme | Kesikli f doğrusu başlangıç noktasından geçiyor. g ona paralel ve y eksenini 2’de kesiyor.
+> g doğrusu f’ye paraleldir ve y eksenini 2’de keser. Yani f, 2 birim yukarı ötelenmiştir: g(x) = x + 2.
+# MAT.9.2.2
+? V biçimindeki bu grafik hangi mutlak değer fonksiyonuna aittir?
+= |x − 2| − 1 | |x + 2| − 1 | |x − 1| − 2 | |x − 2| + 1
+! 9-mat-mutlak-1 | Tepesi (2, −1) olan, yukarı açılan V grafiği. x eksenini 1 ve 3’te kesiyor.
+> |x| grafiği 2 birim sağa, 1 birim aşağı ötelenmiştir. Tepe noktası (2, −1) olan fonksiyon |x − 2| − 1’dir.
+? Grafiği verilen fonksiyonun alabileceği en büyük değer kaçtır?
+= 3 | −1 | 2 | 4
+! 9-mat-mutlak-2 | Tepesi (−1, 3) olan, aşağı açılan ters V grafiği. x eksenini −4 ve 2’de kesiyor.
+> En büyük değer tepe noktasının y değeridir. Tepe noktası (−1, 3) olduğu için fonksiyon en çok 3 olur; bunu x = −1’de alır.
+# MAT.9.2.3
+? Grafik, K ve L taksilerinin gidilen yola göre ücretini gösteriyor. K taksisi hangi yollarda L’den ucuzdur?
+= 4 km’den uzun yollarda | 4 km’den kısa yollarda | Gidilen bütün yollarda | Yalnızca 4 km’lik yolda
+! 9-mat-taksi | K doğrusu 20 TL’den, L doğrusu 0 TL’den başlıyor. İki doğru 4 km ve 60 TL’de kesişiyor.
+> İki doğru 4 km’de kesişir, ücretler orada eşittir (60 TL). 4 km’den sonra K doğrusu L’nin altında kalır, yani K daha ucuzdur.
+# MAT.9.3.1
+? Şekilde B, C ve D noktaları aynı doğru üzerindedir. Buna göre x kaç derecedir?
+= 70 | 60 | 50 | 80
+! 9-mat-dis-aci | ABC üçgeninde B açısı 50°, C’deki dış açı 120°, A açısı x.
+> Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir: 120° = 50° + x, buradan x = 70° olur.
+? Şekildeki ABC üçgeninin en uzun kenarı hangisidir?
+= BC kenarı | AB kenarı | AC kenarı | Üç kenar eşittir
+! 9-mat-uzun-kenar | ABC üçgeninde B açısı 60°, C açısı 40°.
+> A açısı 180° − (60° + 40°) = 80°’dir. En büyük açının karşısında en uzun kenar bulunur: A’nın karşısı BC’dir.
+? Şekilde AB ve AC kenarları eşit uzunluktadır. Buna göre x kaç derecedir?
+= 50 | 65 | 60 | 115
+! 9-mat-ikizkenar | ABC ikizkenar üçgeninde B açısı 65°, tepe açısı x.
+> İkizkenar üçgende taban açıları eşittir: C açısı da 65°’dir. x = 180° − 2 · 65° = 50° olur.
+# MAT.9.4.1
+? K üçgenine hangi dönüşüm uygulanırsa L üçgeni elde edilir?
+= y eksenine göre yansıma | x eksenine göre yansıma | 5 birim sağa öteleme | 90° saat yönünde dönme
+! 9-mat-yansima | K ve L üçgenleri y ekseninin iki yanında, eksenden eşit uzaklıkta ve birbirinin ayna görüntüsü.
+> Üçgenlerin karşılıklı köşeleri y eksenine eşit uzaklıktadır ve yönleri terstir. Öteleme yönü değiştirmezdi, bu bir yansımadır.
+? A noktası, orijin etrafında saat yönünün tersine 90° döndürülüyor. Yeni noktanın koordinatları nedir?
+= (−1, 3) | (1, −3) | (−3, 1) | (1, 3)
+! 9-mat-donme | Koordinat düzleminde A(3, 1) noktası.
+> A(3, 1) noktası saat yönünün tersine 90° dönünce (x, y) → (−y, x) olur: (−1, 3).
+# MAT.9.4.2
+? Şekildeki iki üçgenin benzer olduğu hangi kuralla söylenebilir?
+= Kenar-Açı-Kenar | Açı-Açı | Kenar-Kenar-Kenar | Açı-Kenar-Açı
+! 9-mat-benzer-kak | 4 ve 6 birimlik kenarları arasında 50° olan üçgen ile 6 ve 9 birimlik kenarları arasında 50° olan üçgen.
+> 4/6 = 6/9 = 2/3 olduğu için iki kenar orantılıdır ve aralarındaki açılar 50°’dir. Bu, Kenar-Açı-Kenar benzerliğidir.
+# MAT.9.4.4
+? Şekilde DE doğru parçası BC kenarına paraleldir. Buna göre x kaçtır?
+= 3 | 4 | 2 | 5
+! 9-mat-tales | ABC üçgeninde AD = 4, DB = 2, AE = 6, EC = x.
+> Tales teoremine göre paralel doğru kenarları aynı oranda böler: 4/2 = 6/x, buradan x = 3 olur.
+? Şekilde BAC açısı 90° ve AH yüksekliktir. Buna göre h kaçtır?
+= 6 | 5 | 13 | 36
+! 9-mat-oklid | A açısı dik olan ABC üçgeninde BH = 4, HC = 9 ve AH = h.
+> Öklid teoremine göre h² = BH · HC = 4 · 9 = 36, buradan h = 6 olur.
+# MAT.9.4.5
+? Şekilde bir kişinin ve bir ağacın aynı anda oluşan gölgeleri verilmiştir. Ağacın boyu kaç metredir?
+= 8 | 5 | 10 | 16
+! 9-mat-golge | 1,6 m boyundaki kişinin gölgesi 2 m, boyu x olan ağacın gölgesi 10 m.
+> Güneş ışınları paralel geldiği için oluşan üçgenler benzerdir: 1,6/2 = x/10, buradan x = 8 m olur.
+# MAT.9.5.1
+? Şekildeki akış şemasına göre algoritma sonunda hangi sayıyı yazar?
+= 24 | 12 | 20 | 48
+! 9-mat-akis | Akış şeması: n = 3 ile başla. n < 20 ise n = 2n yap ve soruya dön. Değilse n’yi yaz.
+> n sırayla 3, 6, 12 ve 24 olur. 24 sayısı 20’den küçük olmadığı için döngü biter ve 24 yazılır.
+# MAT.9.6.1
+? Kutu grafiği bir sınıfın sınav puanlarını gösteriyor. Sınıfın ortanca (medyan) puanı kaçtır?
+= 70 | 55 | 80 | 95
+! 9-mat-kutu | Kutu grafiği: uçlar 40 ve 95, kutu 55 ile 80 arasında, içindeki çizgi 70’te.
+> Kutunun içindeki çizgi ortancayı gösterir: 70. Kutunun kenarları 55 ve 80 çeyrekleri, uçlar en küçük ve en büyük puanı gösterir.
+# MAT.9.6.2
+? Grafiğe bakan biri “B okulu A okulundan iki kat başarılı.” diyor. Onu yanıltan nedir?
+= Dikey eksenin sıfırdan başlamaması | Çubukların farklı renklerde çizilmesi | Yalnızca iki okulun karşılaştırılması | Puanların tam sayı olarak verilmesi
+! 9-mat-yaniltici | Sütun grafiği: A okulu 50, B okulu 52. Dikey eksen 48’den başlıyor.
+> Eksen 48’den başladığı için B’nin çubuğu iki kat uzun görünür. Oysa puanlar 50 ve 52’dir, aradaki fark yalnızca 2 puandır.

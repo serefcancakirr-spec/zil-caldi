@@ -8,6 +8,7 @@ import { poolTitle } from './own-form.tsx';
 import { loadFun, loadPool } from './question-pools.ts';
 import { reportText, KINDS, NOTE_MAX, type Kind, type Report } from './report-model.ts';
 import { Brand, Offline, Picks, Prompt, useValue } from './shared.tsx';
+import { Picture } from './picture.tsx';
 
 const place = (r: Report) => [r.pool === FUN_POOL ? 'Eğlence sorusu' : poolTitle(r.pool), ...targetOf(r).split('|')].filter(Boolean).join(' · ');
 /** Reported since the page was opened: the button then says so. */
@@ -161,6 +162,7 @@ function Whole({ report }: { report: Report }) {
       {q === null && <p>Bu soru uygulamada artık böyle geçmiyor. Düzeltilmiş ya da çıkarılmış olabilir.</p>}
       {q && (
         <>
+          <Picture of={q.pic} />
           <ul className="whole">
             {q.options.map((option, i) => {
               const right = i === (q.type === 'tf' ? q.correct : 0);

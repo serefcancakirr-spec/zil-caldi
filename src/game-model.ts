@@ -1,5 +1,7 @@
 // The rules of the game: pure functions, no Firebase, no screen. Tested in tests/model.test.ts.
 
+/** A drawing that belongs to a question: src/pictures/<name>.svg and what it shows. */
+export type Pic = { name: string; alt: string };
 export type SeedQuestion = {
   /** Left out in the imported files: multiple choice. */
   type?: 'mc' | 'tf';
@@ -16,12 +18,13 @@ export type SeedQuestion = {
   fun?: boolean;
   /** Written by the teacher who opened the game. */
   own?: boolean;
+  pic?: Pic;
 };
 /** One grade and subject: src/questions/<grade>-<subject>.json */
 export type Pool = { grade: string; subject: string; themes: string[]; outcomes: Record<string, string>; questions: SeedQuestion[] };
 export type QuestionSet = { title: string; questions: SeedQuestion[]; outcomes: Record<string, string> };
 /** A question as it is played: options in their final order. */
-export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string; fun?: boolean; own?: boolean };
+export type PlayQuestion = { type: 'mc' | 'tf'; prompt: string; options: string[]; correct: number; explanation: string; theme: string; outcome?: string; fun?: boolean; own?: boolean; pic?: Pic };
 export type Answer = { choice: number; at: number };
 /** One graded answer: chosen option, points and, for a right answer, the milliseconds it took. */
 export type Graded = { c: number; p: number; t?: number };
@@ -46,7 +49,7 @@ export const mix = <T>(items: T[], random: () => number = Math.random): T[] => {
 
 /** A question of an English subject says True / False. Only the words shown change: saved mistakes are found by the text in the question files. */
 export const prepare = (seed: SeedQuestion, poolId = '', random: () => number = Math.random): PlayQuestion => {
-  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}), ...(seed.fun ? { fun: true } : {}), ...(seed.own ? { own: true } : {}) };
+  const common = { prompt: seed.prompt, explanation: seed.explanation, theme: seed.theme, ...(seed.outcome ? { outcome: seed.outcome } : {}), ...(seed.fun ? { fun: true } : {}), ...(seed.own ? { own: true } : {}), ...(seed.pic ? { pic: seed.pic } : {}) };
   if (seed.type === 'tf') return { type: 'tf', ...common, options: poolId.endsWith('-ingilizce') && !seed.fun ? ['True', 'False'] : ['Doğru', 'Yanlış'], correct: seed.correct ?? 0 };
   const order = mix(seed.options.map((_, i) => i), random);
   return { type: 'mc', ...common, options: order.map((i) => seed.options[i]), correct: order.indexOf(0) };

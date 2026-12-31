@@ -7,6 +7,7 @@ import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
 import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
 import { Bell, Brand, Message, Offline, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Picture } from './picture.tsx';
 
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
 
@@ -89,21 +90,33 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     );
   } else if (state.phase === 'reveal' && q) {
     const most = Math.max(1, ...(state.counts ?? []));
+    const bars = (
+      <div className="card slate b-bars" ref={q.own || q.pic ? fitted : undefined} data-most={100}>
+        {q.options.map((option, i) => (
+          <div key={option} className={i === state.correct ? 'right' : ''}>
+            <span className="b-option" style={{ fontSize: `calc(${sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']])} * var(--fit, 1))` }}>{`${signOf(q, i)} ${option}`}</span>
+            <span className="b-bar">
+              <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
+            </span>
+            <span className="b-count">{state.counts?.[i] ?? 0} kişi</span>
+          </div>
+        ))}
+      </div>
+    );
     body = (
       <>
         <Brand right={number} />
         <h1 style={{ fontSize: sizeOf(q.options[state.correct ?? 0].length, [[24, '3.2em'], [45, '2.3em'], [9999, '1.8em']]) }}>Doğru cevap: {q.options[state.correct ?? 0]}</h1>
-        <div className="card slate b-bars" ref={q.own ? fitted : undefined} data-most={100}>
-          {q.options.map((option, i) => (
-            <div key={option} className={i === state.correct ? 'right' : ''}>
-              <span className="b-option" style={{ fontSize: `calc(${sizeOf(Math.max(...q.options.map((o) => o.length)), [[24, '2.4em'], [45, '1.95em'], [9999, '1.6em']])} * var(--fit, 1))` }}>{`${signOf(q, i)} ${option}`}</span>
-              <span className="b-bar">
-                <i style={{ width: `${((state.counts?.[i] ?? 0) / most) * 100}%` }} />
-              </span>
-              <span className="b-count">{state.counts?.[i] ?? 0} kişi</span>
+        {q.pic ? (
+          <div className="b-shown">
+            <div className="card slate">
+              <Picture of={q.pic} className="b-pic" />
             </div>
-          ))}
-        </div>
+            {bars}
+          </div>
+        ) : (
+          bars
+        )}
         <p className="b-explain" style={{ fontSize: sizeOf(state.explanation?.length ?? 0, [[160, '2em'], [280, '1.65em'], [9999, '1.35em']]) }}>
           {state.explanation}
         </p>

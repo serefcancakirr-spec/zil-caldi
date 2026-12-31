@@ -100,3 +100,72 @@ F Kuraklık, birkaç dakika içinde ortaya çıkan ani bir afettir.
 > Zarar azaltma, afet olmadan önce riski kalıcı biçimde küçülten çalışmalardır.
 F Afet yönetimi yalnızca afet olduktan sonra yapılan yardımlardan oluşur.
 > Bütüncül afet yönetimi; afet öncesini, sırasını ve sonrasını kapsar.
+# COĞ.9.2.1
+? Eş yükselti eğrileriyle gösterilen tepenin en dik yamacı hangi yöndedir?
+= Doğu | Batı | Kuzey | Güney
+! 9-cog-yamac | Bir tepenin eş yükselti eğrileri. Eğriler sağ tarafta birbirine çok yakın, sol tarafta seyrek. K oku yukarıyı gösteriyor.
+> Eğriler sıklaştıkça eğim artar. Haritada kuzey yukarıdadır, eğrilerin en sık olduğu sağ taraf doğudur.
+? Eğriler 50 metrede bir çizilmiştir. Buna göre K noktasının yükseltisi kaç metredir?
+= 300 | 250 | 350 | 200
+! 9-cog-yukselti | İç içe dört eş yükselti eğrisi. En dıştaki 200 m. K noktası dıştan üçüncü eğrinin üzerinde.
+> Bir tepede içe doğru yükselti artar. Dıştan başlayarak eğriler 200, 250 ve 300 metredir; K üçüncü eğrinin üzerindedir.
+? Çizgi ölçeği verilen haritada A ile B arasındaki kuş uçuşu uzaklık kaç kilometredir?
+= 30 | 20 | 40 | 60
+! 9-cog-olcek | Kareli haritada A ile B arası 6 kare. Çizgi ölçekte 2 kare 10 km.
+> Çizgi ölçekte 2 kare 10 km’yi gösterir. A ile B arası 6 kare, yani 3 · 10 = 30 km’dir.
+# COĞ.9.2.2
+? 21 Mart günü Güneş, haritadaki yerlerin hangisinde en önce doğar?
+= N | K | L | M
+! 9-cog-harita-gunes | Türkiye haritasında batıdan doğuya doğru K, L, M ve N noktaları.
+> Dünya batıdan doğuya döndüğü için Güneş doğudaki yerlerde daha erken doğar. En doğudaki nokta N’dir.
+? Haritadaki K ve L merkezleri arasındaki yerel saat farkı kaç dakikadır?
+= 48 | 12 | 60 | 72
+! 9-cog-harita-meridyen | Türkiye haritasında K merkezi 30° Doğu, L merkezi 42° Doğu meridyeni üzerinde.
+> İki merkez arasında 42 − 30 = 12 meridyen vardır. Ardışık iki meridyen arası 4 dakikadır: 12 · 4 = 48 dakika.
+# COĞ.9.3.1
+? Yaz günü öğle vakti çizilen şekilde rüzgâr hangi yönde eser?
+= Denizden karaya | Karadan denize | Kıyı boyunca | Rüzgâr esmez
+! 9-cog-meltem | Kara 35 °C ve alçak basınç, deniz 24 °C ve yüksek basınç.
+> Rüzgâr yüksek basınçtan alçak basınca eser. Gündüz kara daha çok ısınır, alçak basınç olur: deniz meltemi karaya doğru eser.
+# COĞ.9.3.3
+? Haritada numaralanan yerlerin hangisinde Akdeniz iklimi görülür?
+= II | I | III | IV
+! 9-cog-harita-iklim | Türkiye haritasında I Doğu Karadeniz kıyısı, II Antalya çevresi, III İç Anadolu, IV Doğu Anadolu.
+> II numaralı yer Akdeniz kıyısındaki Antalya çevresidir. I’de Karadeniz iklimi, III ve IV’te karasal iklim görülür.
+? Bu iklim grafiği aşağıdaki şehirlerden hangisine ait olabilir?
+= Antalya | Rize | Erzurum | Konya
+! 9-cog-grafik-1 | Sıcaklık ocakta 10 °C, temmuzda 28 °C. Yağış kışın 200 mm üzerinde, yazın 10 mm altında.
+> Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Bu özellikler Akdeniz ikliminindir; Antalya’da bu iklim görülür.
+? Bu grafikteki sıcaklık ve yağış değerleri hangi iklim türüne aittir?
+= Ekvatoral iklim | Muson iklimi | Çöl iklimi | Ilıman okyanus iklimi
+! 9-cog-grafik-2 | Sıcaklık bütün yıl 26–27 °C. Yağış her ay 160 ile 280 mm arasında.
+> Sıcaklık bütün yıl 26–27 °C çevresindedir ve her ay bol yağış vardır. Yıllık sıcaklık farkının çok az olması ekvatoral iklimin özelliğidir.
+# COĞ.9.4.1
+? Türkiye’nin nüfusu 1950’den 1990’a kadar yaklaşık kaç milyon artmıştır?
+= 35 | 20 | 53 | 56
+! 9-cog-nufus | Türkiye nüfusu, milyon: 1950’de 21, 1970’te 36, 1990’da 56, 2010’da 74.
+> Grafikte 1950 nüfusu 21 milyon, 1990 nüfusu 56 milyondur. Artış 56 − 21 = 35 milyondur.
+# COĞ.9.4.2
+? Numaralı yerlerin hangisinde nüfus yoğunluğu en azdır?
+= IV | I | II | III
+! 9-cog-harita-yogunluk | Türkiye haritasında I İstanbul çevresi, II İzmir çevresi, III Çukurova, IV Hakkâri yöresi.
+> IV, dağlık ve engebeli Hakkâri yöresidir; tarım alanı ve sanayi azdır. İstanbul, İzmir ve Çukurova çevresi ise sık nüfusludur.
+# COĞ.9.4.3
+? Nüfus piramidi verilen ülke önümüzdeki yıllarda en çok hangi yatırıma ihtiyaç duyar?
+= Yeni okullar ve çocuk sağlığı merkezleri | Yaşlı bakım evleri ve emekli kulüpleri | Yurt dışından işçi getiren kurumlar | Doğum oranını artıran destekler
+! 9-cog-piramit-1 | Tabanı çok geniş, yukarı doğru hızla daralan nüfus piramidi.
+> Tabanın geniş olması çocuk nüfusun çok fazla olduğunu gösterir. Bu çocuklar için okul ve sağlık hizmeti gerekir.
+? K ve L ülkelerinin nüfus piramitleri karşılaştırılırsa hangisi söylenebilir?
+= L’de yaşlı nüfus oranı daha yüksektir | L’de doğum oranı daha yüksektir | K’de ortalama yaşam süresi daha uzundur | K’de çocuk nüfus oranı daha düşüktür
+! 9-cog-piramit-2 | K’nin piramidi geniş tabanlı ve sivri tepeli. L’ninki dar tabanlı, orta ve üst bölümleri geniş.
+> K’nin tabanı geniştir: doğum oranı yüksektir. L’nin tabanı dar, üst bölümü geniştir: doğum azalmış, nüfus yaşlanmıştır.
+# COĞ.9.5.1
+? Grafik, K ve L ülkelerinde çalışanların sektörlere dağılımını gösteriyor. Hangi yorum doğrudur?
+= L’de hizmet sektörü daha gelişmiştir | L’de çalışanların çoğu tarımdadır | K’de sanayi en büyük sektördür | K ile L’nin tarım payı eşittir
+! 9-cog-sektor | K: tarım %58, sanayi %14, hizmet %28. L: tarım %3, sanayi %24, hizmet %73.
+> L’de çalışanların %73’ü hizmet, %3’ü tarım sektöründedir. K’de ise en büyük pay %58 ile tarımındır.
+# COĞ.9.6.3
+? Afet yönetimi döngüsünde soru işaretiyle gösterilen aşama hangisidir?
+= İyileştirme | Erken uyarı | Tahliye | Risk analizi
+! 9-cog-afet | Döngü: zarar azaltma, hazırlık, afet, müdahale, soru işareti, yeniden zarar azaltma.
+> Müdahaleden sonra kalıcı konutların yapılması, yolların ve hizmetlerin onarılması gelir. Bu aşamaya iyileştirme denir.

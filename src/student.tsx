@@ -8,6 +8,7 @@ import { InstallApp } from './install.tsx';
 import { keepGame, lastGame, practiceLink } from './last-game.ts';
 import { showAverage, TeamIcon, TEAMS, TeamTag } from './teams.tsx';
 import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
+import { Picture } from './picture.tsx';
 
 export function Student({ code }: { code: string }) {
   const { uid, failed } = useUid();
@@ -277,6 +278,7 @@ function Question({ back, code, uid, state, name, total }: { back: () => void; c
     <main className="page narrow play">
       <Brand back={back} right={state.fun ? 'Eğlence' : numberText(state)} />
       <Prompt className="prompt" of={question} />
+      <Picture of={question.pic} />
       <TimeBar left={left} of={state.durationMs ?? 0} />
       <div className="choices">
         {question.options.map((option, i) => (

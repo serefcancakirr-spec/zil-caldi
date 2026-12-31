@@ -124,3 +124,50 @@ T Bakteriler ve arkeler prokaryot hücre yapısındadır.
 > Türkiye üç binden fazla endemik bitki türüne ev sahipliği yapar.
 F Bir bölgeye dışarıdan getirilen istilacı türler biyoçeşitliliği her zaman artırır.
 > İstilacı türler yerli türlerin besinini ve yaşam alanını azaltarak onlara zarar verebilir.
+# BİY.9.1.6
+? Şekilde DNA’nın bir zincirindeki bazlar verilmiştir. Karşı zincirdeki bazlar sırasıyla hangisidir?
+= T – A – C – G | A – T – G – C | G – C – A – T | U – A – C – G
+! 9-biy-dna | DNA’nın 1. zinciri: A, T, G, C. 2. zincirdeki dört baz soru işareti.
+> DNA’da adenin timinle, guanin sitozinle eşleşir: A–T, T–A, G–C, C–G. Urasil DNA’da değil, RNA’da bulunur.
+# BİY.9.1.8
+? İnsandaki bir enzimin çalışması grafikte gösterilmiştir. Tepkime 55 °C’de neden durmuştur?
+= Enzimin yapısı bozulmuştur | Enzim tepkimede tükenmiştir | Sıcaklık çok düşük kalmıştır | Enzim en hızlı hâline ulaşmıştır
+! 9-biy-enzim-isi | Tepkime hızı 37 °C’ye kadar artıyor, sonra hızla düşüyor ve 55 °C’de sıfır oluyor.
+> Enzimlerin yapısında protein vardır. Yüksek sıcaklık bu proteinin yapısını bozar ve enzim çalışamaz. Enzimler tepkimede tükenmez.
+? Sindirimde görevli K ve L enzimlerinin hızı pH’a göre verilmiştir. K enzimi hangi organda çalışır?
+= Mide | Ağız | İnce bağırsak | Kalın bağırsak
+! 9-biy-enzim-ph | K enzimi en hızlı pH 2’de, L enzimi en hızlı pH 8’de çalışıyor.
+> K en hızlı pH 2’de, yani güçlü asit ortamda çalışır. Vücutta bu ortam midededir. L ise ince bağırsak gibi hafif bazik ortamda çalışır.
+# BİY.9.2.1
+? Hayvan hücresinde oksijenli solunumla ATP üretilen yapı hangi numarayla gösterilmiştir?
+= 2 | 1 | 3 | 4
+! 9-biy-hucre | Hayvan hücresi: 1 çekirdek, 2 içinde kıvrımlar olan oval yapı, 3 üst üste kesecikler, 4 hücrenin dış sınırı.
+> 2 numara mitokondridir, oksijenli solunumla ATP üretir. 1 çekirdek, 3 Golgi cisimciği, 4 hücre zarıdır.
+? Bitki hücresinde 3 numarayla gösterilen yapının görevi nedir?
+= Su ve bazı maddeleri depolamak | Işık enerjisiyle besin üretmek | Hücrenin yönetimini sağlamak | Hücreye sertlik ve destek vermek
+! 9-biy-bitki | Bitki hücresi: 1 en dıştaki kalın tabaka, 2 yeşil oval yapı, 3 ortadaki büyük mavi kese, 4 çekirdek.
+> 3 numara büyük merkezî kofuldur; su, mineral ve atık maddeleri depolar. 1 hücre duvarı, 2 kloroplast, 4 çekirdektir.
+# BİY.9.2.2
+? Şekildeki madde geçişinin adı nedir?
+= Aktif taşıma | Kolaylaştırılmış difüzyon | Basit difüzyon | Osmoz
+! 9-biy-aktif | Hücre dışında az, hücre içinde çok tanecik var. Tanecikler zardaki proteinden içeri geçiyor ve ATP harcanıyor.
+> Tanecikler az oldukları yerden çok oldukları yere, protein yardımıyla ve ATP harcanarak geçiyor. Bu, aktif taşımadır.
+# BİY.9.2.3
+? Bir alyuvar sıvıya konunca şekildeki değişim olmuştur. Konulduğu sıvı hangisidir?
+= Çok tuzlu su | Saf su | Kan plazması | Az tuzlu su
+! 9-biy-alyuvar | Önce yuvarlak ve dolgun olan alyuvar, sonra küçülmüş ve büzüşmüş.
+> Hücre su kaybedip büzüşmüştür. Su, hücreden daha yoğun olan (hipertonik) tuzlu suya osmozla çıkmıştır. Saf suda hücre şişerdi.
+? Torbanın zarından yalnızca su geçebiliyor. Bir süre sonra ne gözlenir?
+= Torba su alarak şişer | Torba su vererek büzüşür | Kaptaki su şekerli olur | Hiçbir değişiklik olmaz
+! 9-biy-torba | Saf su dolu kabın içinde, şekerli su dolu bir torba asılı.
+> Su, çok olduğu saf sudan az olduğu şekerli suya osmozla geçer; torba şişer. Şeker zardan geçemediği için dışarı çıkmaz.
+# BİY.9.2.4
+? Sınıflandırma basamaklarında soru işaretinin yerine hangisi gelmelidir?
+= Familya | Popülasyon | Ekosistem | Üst âlem
+! 9-biy-basamak | Yukarıdan aşağıya: âlem, şube, sınıf, takım, soru işareti, cins, tür.
+> Basamaklar büyükten küçüğe âlem, şube, sınıf, takım, familya, cins ve türdür. Familya, takım ile cins arasındadır.
+# BİY.9.2.5
+? Üç üst âlemi gösteren şemaya göre arkelerin en yakın akrabası hangisidir?
+= Ökaryotlar | Bakteriler | Virüsler | İkisi eşit yakınlıkta
+! 9-biy-ust-alem | Ortak atadan önce bakteriler ayrılıyor. Öteki dal daha sonra arkeler ve ökaryotlar olarak ikiye ayrılıyor.
+> Arkeler ile ökaryotların ortak atası, bakterilerle olan ortak atadan daha sonra ayrılmıştır. Bu yüzden birbirlerine daha yakındırlar.

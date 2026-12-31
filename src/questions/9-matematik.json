@@ -1568,6 +1568,326 @@
    ],
    "correct": 1,
    "explanation": "Atışlar birbirini etkilemez. Hilesiz parada her atışta yazı gelme olasılığı %50’dir."
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.2",
+   "prompt": "Sayı doğrusunda A ve B aralıkları gösterilmiştir. Buna göre A ∩ B hangisidir?",
+   "options": [
+    "(2, 4)",
+    "[2, 4]",
+    "[−1, 6]",
+    "(4, 6]"
+   ],
+   "explanation": "A = [−1, 4) ve B = (2, 6]’dır. Ortak kısım 2 ile 4 arasıdır. 2, B’de; 4 ise A’da olmadığı için iki uç da açıktır.",
+   "pic": {
+    "name": "9-mat-aralik-1",
+    "alt": "Sayı doğrusu. A: −1 dolu, 4 boş nokta arası. B: 2 boş, 6 dolu nokta arası."
+   }
+  },
+  {
+   "theme": "Sayılar",
+   "outcome": "MAT.9.1.2",
+   "prompt": "Sayı doğrusunda sarı renkle gösterilen sayıların kümesi hangisidir?",
+   "options": [
+    "(−∞, −2] ∪ (3, ∞)",
+    "(−∞, −2) ∪ [3, ∞)",
+    "(−∞, 3) ∪ [−2, ∞)",
+    "[−2, 3)"
+   ],
+   "explanation": "Dolu nokta −2’nin kümede olduğunu, boş nokta 3’ün kümede olmadığını gösterir. İki ayrı parça birleşim ile yazılır.",
+   "pic": {
+    "name": "9-mat-aralik-2",
+    "alt": "Sayı doğrusu. −2 dolu nokta ve solu, 3 boş nokta ve sağı boyalı."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.1",
+   "prompt": "Grafikte f doğrusal fonksiyonu verilmiştir. Buna göre f(3) kaçtır?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "explanation": "Doğru (0, −4) ve (2, 0) noktalarından geçer: x 2 artınca y 4 artar. f(x) = 2x − 4 olur, f(3) = 6 − 4 = 2’dir.",
+   "pic": {
+    "name": "9-mat-dogru-1",
+    "alt": "f doğrusu x eksenini 2’de, y eksenini −4’te kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.1",
+   "prompt": "Grafikteki doğru hangi fonksiyona aittir?",
+   "options": [
+    "f(x) = −x + 3",
+    "f(x) = x + 3",
+    "f(x) = −x − 3",
+    "f(x) = 3x + 3"
+   ],
+   "explanation": "Doğru azalandır, öyleyse x’in katsayısı negatiftir. x = 0 için y = 3 ve y = 0 için x = 3 olur: f(x) = −x + 3.",
+   "pic": {
+    "name": "9-mat-dogru-2",
+    "alt": "Azalan bir doğru iki ekseni de 3’te kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.1",
+   "prompt": "Kesikli çizgi f(x) = x fonksiyonudur. f ötelenerek g elde edilmiştir. g(x) hangisidir?",
+   "options": [
+    "x + 2",
+    "x − 2",
+    "2x",
+    "x/2"
+   ],
+   "explanation": "g doğrusu f’ye paraleldir ve y eksenini 2’de keser. Yani f, 2 birim yukarı ötelenmiştir: g(x) = x + 2.",
+   "pic": {
+    "name": "9-mat-oteleme",
+    "alt": "Kesikli f doğrusu başlangıç noktasından geçiyor. g ona paralel ve y eksenini 2’de kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.2",
+   "prompt": "V biçimindeki bu grafik hangi mutlak değer fonksiyonuna aittir?",
+   "options": [
+    "|x − 2| − 1",
+    "|x + 2| − 1",
+    "|x − 1| − 2",
+    "|x − 2| + 1"
+   ],
+   "explanation": "|x| grafiği 2 birim sağa, 1 birim aşağı ötelenmiştir. Tepe noktası (2, −1) olan fonksiyon |x − 2| − 1’dir.",
+   "pic": {
+    "name": "9-mat-mutlak-1",
+    "alt": "Tepesi (2, −1) olan, yukarı açılan V grafiği. x eksenini 1 ve 3’te kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.2",
+   "prompt": "Grafiği verilen fonksiyonun alabileceği en büyük değer kaçtır?",
+   "options": [
+    "3",
+    "−1",
+    "2",
+    "4"
+   ],
+   "explanation": "En büyük değer tepe noktasının y değeridir. Tepe noktası (−1, 3) olduğu için fonksiyon en çok 3 olur; bunu x = −1’de alır.",
+   "pic": {
+    "name": "9-mat-mutlak-2",
+    "alt": "Tepesi (−1, 3) olan, aşağı açılan ters V grafiği. x eksenini −4 ve 2’de kesiyor."
+   }
+  },
+  {
+   "theme": "Nicelikler ve Değişimler",
+   "outcome": "MAT.9.2.3",
+   "prompt": "Grafik, K ve L taksilerinin gidilen yola göre ücretini gösteriyor. K taksisi hangi yollarda L’den ucuzdur?",
+   "options": [
+    "4 km’den uzun yollarda",
+    "4 km’den kısa yollarda",
+    "Gidilen bütün yollarda",
+    "Yalnızca 4 km’lik yolda"
+   ],
+   "explanation": "İki doğru 4 km’de kesişir, ücretler orada eşittir (60 TL). 4 km’den sonra K doğrusu L’nin altında kalır, yani K daha ucuzdur.",
+   "pic": {
+    "name": "9-mat-taksi",
+    "alt": "K doğrusu 20 TL’den, L doğrusu 0 TL’den başlıyor. İki doğru 4 km ve 60 TL’de kesişiyor."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.9.3.1",
+   "prompt": "Şekilde B, C ve D noktaları aynı doğru üzerindedir. Buna göre x kaç derecedir?",
+   "options": [
+    "70",
+    "60",
+    "50",
+    "80"
+   ],
+   "explanation": "Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir: 120° = 50° + x, buradan x = 70° olur.",
+   "pic": {
+    "name": "9-mat-dis-aci",
+    "alt": "ABC üçgeninde B açısı 50°, C’deki dış açı 120°, A açısı x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.9.3.1",
+   "prompt": "Şekildeki ABC üçgeninin en uzun kenarı hangisidir?",
+   "options": [
+    "BC kenarı",
+    "AB kenarı",
+    "AC kenarı",
+    "Üç kenar eşittir"
+   ],
+   "explanation": "A açısı 180° − (60° + 40°) = 80°’dir. En büyük açının karşısında en uzun kenar bulunur: A’nın karşısı BC’dir.",
+   "pic": {
+    "name": "9-mat-uzun-kenar",
+    "alt": "ABC üçgeninde B açısı 60°, C açısı 40°."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.9.3.1",
+   "prompt": "Şekilde AB ve AC kenarları eşit uzunluktadır. Buna göre x kaç derecedir?",
+   "options": [
+    "50",
+    "65",
+    "60",
+    "115"
+   ],
+   "explanation": "İkizkenar üçgende taban açıları eşittir: C açısı da 65°’dir. x = 180° − 2 · 65° = 50° olur.",
+   "pic": {
+    "name": "9-mat-ikizkenar",
+    "alt": "ABC ikizkenar üçgeninde B açısı 65°, tepe açısı x."
+   }
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.1",
+   "prompt": "K üçgenine hangi dönüşüm uygulanırsa L üçgeni elde edilir?",
+   "options": [
+    "y eksenine göre yansıma",
+    "x eksenine göre yansıma",
+    "5 birim sağa öteleme",
+    "90° saat yönünde dönme"
+   ],
+   "explanation": "Üçgenlerin karşılıklı köşeleri y eksenine eşit uzaklıktadır ve yönleri terstir. Öteleme yönü değiştirmezdi, bu bir yansımadır.",
+   "pic": {
+    "name": "9-mat-yansima",
+    "alt": "K ve L üçgenleri y ekseninin iki yanında, eksenden eşit uzaklıkta ve birbirinin ayna görüntüsü."
+   }
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.1",
+   "prompt": "A noktası, orijin etrafında saat yönünün tersine 90° döndürülüyor. Yeni noktanın koordinatları nedir?",
+   "options": [
+    "(−1, 3)",
+    "(1, −3)",
+    "(−3, 1)",
+    "(1, 3)"
+   ],
+   "explanation": "A(3, 1) noktası saat yönünün tersine 90° dönünce (x, y) → (−y, x) olur: (−1, 3).",
+   "pic": {
+    "name": "9-mat-donme",
+    "alt": "Koordinat düzleminde A(3, 1) noktası."
+   }
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.2",
+   "prompt": "Şekildeki iki üçgenin benzer olduğu hangi kuralla söylenebilir?",
+   "options": [
+    "Kenar-Açı-Kenar",
+    "Açı-Açı",
+    "Kenar-Kenar-Kenar",
+    "Açı-Kenar-Açı"
+   ],
+   "explanation": "4/6 = 6/9 = 2/3 olduğu için iki kenar orantılıdır ve aralarındaki açılar 50°’dir. Bu, Kenar-Açı-Kenar benzerliğidir.",
+   "pic": {
+    "name": "9-mat-benzer-kak",
+    "alt": "4 ve 6 birimlik kenarları arasında 50° olan üçgen ile 6 ve 9 birimlik kenarları arasında 50° olan üçgen."
+   }
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.4",
+   "prompt": "Şekilde DE doğru parçası BC kenarına paraleldir. Buna göre x kaçtır?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "explanation": "Tales teoremine göre paralel doğru kenarları aynı oranda böler: 4/2 = 6/x, buradan x = 3 olur.",
+   "pic": {
+    "name": "9-mat-tales",
+    "alt": "ABC üçgeninde AD = 4, DB = 2, AE = 6, EC = x."
+   }
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.4",
+   "prompt": "Şekilde BAC açısı 90° ve AH yüksekliktir. Buna göre h kaçtır?",
+   "options": [
+    "6",
+    "5",
+    "13",
+    "36"
+   ],
+   "explanation": "Öklid teoremine göre h² = BH · HC = 4 · 9 = 36, buradan h = 6 olur.",
+   "pic": {
+    "name": "9-mat-oklid",
+    "alt": "A açısı dik olan ABC üçgeninde BH = 4, HC = 9 ve AH = h."
+   }
+  },
+  {
+   "theme": "Eşlik ve Benzerlik",
+   "outcome": "MAT.9.4.5",
+   "prompt": "Şekilde bir kişinin ve bir ağacın aynı anda oluşan gölgeleri verilmiştir. Ağacın boyu kaç metredir?",
+   "options": [
+    "8",
+    "5",
+    "10",
+    "16"
+   ],
+   "explanation": "Güneş ışınları paralel geldiği için oluşan üçgenler benzerdir: 1,6/2 = x/10, buradan x = 8 m olur.",
+   "pic": {
+    "name": "9-mat-golge",
+    "alt": "1,6 m boyundaki kişinin gölgesi 2 m, boyu x olan ağacın gölgesi 10 m."
+   }
+  },
+  {
+   "theme": "Algoritma ve Bilişim",
+   "outcome": "MAT.9.5.1",
+   "prompt": "Şekildeki akış şemasına göre algoritma sonunda hangi sayıyı yazar?",
+   "options": [
+    "24",
+    "12",
+    "20",
+    "48"
+   ],
+   "explanation": "n sırayla 3, 6, 12 ve 24 olur. 24 sayısı 20’den küçük olmadığı için döngü biter ve 24 yazılır.",
+   "pic": {
+    "name": "9-mat-akis",
+    "alt": "Akış şeması: n = 3 ile başla. n < 20 ise n = 2n yap ve soruya dön. Değilse n’yi yaz."
+   }
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.9.6.1",
+   "prompt": "Kutu grafiği bir sınıfın sınav puanlarını gösteriyor. Sınıfın ortanca (medyan) puanı kaçtır?",
+   "options": [
+    "70",
+    "55",
+    "80",
+    "95"
+   ],
+   "explanation": "Kutunun içindeki çizgi ortancayı gösterir: 70. Kutunun kenarları 55 ve 80 çeyrekleri, uçlar en küçük ve en büyük puanı gösterir.",
+   "pic": {
+    "name": "9-mat-kutu",
+    "alt": "Kutu grafiği: uçlar 40 ve 95, kutu 55 ile 80 arasında, içindeki çizgi 70’te."
+   }
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.9.6.2",
+   "prompt": "Grafiğe bakan biri “B okulu A okulundan iki kat başarılı.” diyor. Onu yanıltan nedir?",
+   "options": [
+    "Dikey eksenin sıfırdan başlamaması",
+    "Çubukların farklı renklerde çizilmesi",
+    "Yalnızca iki okulun karşılaştırılması",
+    "Puanların tam sayı olarak verilmesi"
+   ],
+   "explanation": "Eksen 48’den başladığı için B’nin çubuğu iki kat uzun görünür. Oysa puanlar 50 ve 52’dir, aradaki fark yalnızca 2 puandır.",
+   "pic": {
+    "name": "9-mat-yaniltici",
+    "alt": "Sütun grafiği: A okulu 50, B okulu 52. Dikey eksen 48’den başlıyor."
+   }
   }
  ]
 }

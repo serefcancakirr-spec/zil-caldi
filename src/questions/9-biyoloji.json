@@ -1029,6 +1029,166 @@
    ],
    "correct": 1,
    "explanation": "İstilacı türler yerli türlerin besinini ve yaşam alanını azaltarak onlara zarar verebilir."
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.6",
+   "prompt": "Şekilde DNA’nın bir zincirindeki bazlar verilmiştir. Karşı zincirdeki bazlar sırasıyla hangisidir?",
+   "options": [
+    "T – A – C – G",
+    "A – T – G – C",
+    "G – C – A – T",
+    "U – A – C – G"
+   ],
+   "explanation": "DNA’da adenin timinle, guanin sitozinle eşleşir: A–T, T–A, G–C, C–G. Urasil DNA’da değil, RNA’da bulunur.",
+   "pic": {
+    "name": "9-biy-dna",
+    "alt": "DNA’nın 1. zinciri: A, T, G, C. 2. zincirdeki dört baz soru işareti."
+   }
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "İnsandaki bir enzimin çalışması grafikte gösterilmiştir. Tepkime 55 °C’de neden durmuştur?",
+   "options": [
+    "Enzimin yapısı bozulmuştur",
+    "Enzim tepkimede tükenmiştir",
+    "Sıcaklık çok düşük kalmıştır",
+    "Enzim en hızlı hâline ulaşmıştır"
+   ],
+   "explanation": "Enzimlerin yapısında protein vardır. Yüksek sıcaklık bu proteinin yapısını bozar ve enzim çalışamaz. Enzimler tepkimede tükenmez.",
+   "pic": {
+    "name": "9-biy-enzim-isi",
+    "alt": "Tepkime hızı 37 °C’ye kadar artıyor, sonra hızla düşüyor ve 55 °C’de sıfır oluyor."
+   }
+  },
+  {
+   "theme": "Yaşam",
+   "outcome": "BİY.9.1.8",
+   "prompt": "Sindirimde görevli K ve L enzimlerinin hızı pH’a göre verilmiştir. K enzimi hangi organda çalışır?",
+   "options": [
+    "Mide",
+    "Ağız",
+    "İnce bağırsak",
+    "Kalın bağırsak"
+   ],
+   "explanation": "K en hızlı pH 2’de, yani güçlü asit ortamda çalışır. Vücutta bu ortam midededir. L ise ince bağırsak gibi hafif bazik ortamda çalışır.",
+   "pic": {
+    "name": "9-biy-enzim-ph",
+    "alt": "K enzimi en hızlı pH 2’de, L enzimi en hızlı pH 8’de çalışıyor."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Hayvan hücresinde oksijenli solunumla ATP üretilen yapı hangi numarayla gösterilmiştir?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "explanation": "2 numara mitokondridir, oksijenli solunumla ATP üretir. 1 çekirdek, 3 Golgi cisimciği, 4 hücre zarıdır.",
+   "pic": {
+    "name": "9-biy-hucre",
+    "alt": "Hayvan hücresi: 1 çekirdek, 2 içinde kıvrımlar olan oval yapı, 3 üst üste kesecikler, 4 hücrenin dış sınırı."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.1",
+   "prompt": "Bitki hücresinde 3 numarayla gösterilen yapının görevi nedir?",
+   "options": [
+    "Su ve bazı maddeleri depolamak",
+    "Işık enerjisiyle besin üretmek",
+    "Hücrenin yönetimini sağlamak",
+    "Hücreye sertlik ve destek vermek"
+   ],
+   "explanation": "3 numara büyük merkezî kofuldur; su, mineral ve atık maddeleri depolar. 1 hücre duvarı, 2 kloroplast, 4 çekirdektir.",
+   "pic": {
+    "name": "9-biy-bitki",
+    "alt": "Bitki hücresi: 1 en dıştaki kalın tabaka, 2 yeşil oval yapı, 3 ortadaki büyük mavi kese, 4 çekirdek."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.2",
+   "prompt": "Şekildeki madde geçişinin adı nedir?",
+   "options": [
+    "Aktif taşıma",
+    "Kolaylaştırılmış difüzyon",
+    "Basit difüzyon",
+    "Osmoz"
+   ],
+   "explanation": "Tanecikler az oldukları yerden çok oldukları yere, protein yardımıyla ve ATP harcanarak geçiyor. Bu, aktif taşımadır.",
+   "pic": {
+    "name": "9-biy-aktif",
+    "alt": "Hücre dışında az, hücre içinde çok tanecik var. Tanecikler zardaki proteinden içeri geçiyor ve ATP harcanıyor."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Bir alyuvar sıvıya konunca şekildeki değişim olmuştur. Konulduğu sıvı hangisidir?",
+   "options": [
+    "Çok tuzlu su",
+    "Saf su",
+    "Kan plazması",
+    "Az tuzlu su"
+   ],
+   "explanation": "Hücre su kaybedip büzüşmüştür. Su, hücreden daha yoğun olan (hipertonik) tuzlu suya osmozla çıkmıştır. Saf suda hücre şişerdi.",
+   "pic": {
+    "name": "9-biy-alyuvar",
+    "alt": "Önce yuvarlak ve dolgun olan alyuvar, sonra küçülmüş ve büzüşmüş."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.3",
+   "prompt": "Torbanın zarından yalnızca su geçebiliyor. Bir süre sonra ne gözlenir?",
+   "options": [
+    "Torba su alarak şişer",
+    "Torba su vererek büzüşür",
+    "Kaptaki su şekerli olur",
+    "Hiçbir değişiklik olmaz"
+   ],
+   "explanation": "Su, çok olduğu saf sudan az olduğu şekerli suya osmozla geçer; torba şişer. Şeker zardan geçemediği için dışarı çıkmaz.",
+   "pic": {
+    "name": "9-biy-torba",
+    "alt": "Saf su dolu kabın içinde, şekerli su dolu bir torba asılı."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.4",
+   "prompt": "Sınıflandırma basamaklarında soru işaretinin yerine hangisi gelmelidir?",
+   "options": [
+    "Familya",
+    "Popülasyon",
+    "Ekosistem",
+    "Üst âlem"
+   ],
+   "explanation": "Basamaklar büyükten küçüğe âlem, şube, sınıf, takım, familya, cins ve türdür. Familya, takım ile cins arasındadır.",
+   "pic": {
+    "name": "9-biy-basamak",
+    "alt": "Yukarıdan aşağıya: âlem, şube, sınıf, takım, soru işareti, cins, tür."
+   }
+  },
+  {
+   "theme": "Organizasyon",
+   "outcome": "BİY.9.2.5",
+   "prompt": "Üç üst âlemi gösteren şemaya göre arkelerin en yakın akrabası hangisidir?",
+   "options": [
+    "Ökaryotlar",
+    "Bakteriler",
+    "Virüsler",
+    "İkisi eşit yakınlıkta"
+   ],
+   "explanation": "Arkeler ile ökaryotların ortak atası, bakterilerle olan ortak atadan daha sonra ayrılmıştır. Bu yüzden birbirlerine daha yakındırlar.",
+   "pic": {
+    "name": "9-biy-ust-alem",
+    "alt": "Ortak atadan önce bakteriler ayrılıyor. Öteki dal daha sonra arkeler ve ökaryotlar olarak ikiye ayrılıyor."
+   }
   }
  ]
 }

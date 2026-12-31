@@ -1507,6 +1507,246 @@
    ],
    "correct": 1,
    "explanation": "Bütüncül afet yönetimi; afet öncesini, sırasını ve sonrasını kapsar."
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Eş yükselti eğrileriyle gösterilen tepenin en dik yamacı hangi yöndedir?",
+   "options": [
+    "Doğu",
+    "Batı",
+    "Kuzey",
+    "Güney"
+   ],
+   "explanation": "Eğriler sıklaştıkça eğim artar. Haritada kuzey yukarıdadır, eğrilerin en sık olduğu sağ taraf doğudur.",
+   "pic": {
+    "name": "9-cog-yamac",
+    "alt": "Bir tepenin eş yükselti eğrileri. Eğriler sağ tarafta birbirine çok yakın, sol tarafta seyrek. K oku yukarıyı gösteriyor."
+   }
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Eğriler 50 metrede bir çizilmiştir. Buna göre K noktasının yükseltisi kaç metredir?",
+   "options": [
+    "300",
+    "250",
+    "350",
+    "200"
+   ],
+   "explanation": "Bir tepede içe doğru yükselti artar. Dıştan başlayarak eğriler 200, 250 ve 300 metredir; K üçüncü eğrinin üzerindedir.",
+   "pic": {
+    "name": "9-cog-yukselti",
+    "alt": "İç içe dört eş yükselti eğrisi. En dıştaki 200 m. K noktası dıştan üçüncü eğrinin üzerinde."
+   }
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.1",
+   "prompt": "Çizgi ölçeği verilen haritada A ile B arasındaki kuş uçuşu uzaklık kaç kilometredir?",
+   "options": [
+    "30",
+    "20",
+    "40",
+    "60"
+   ],
+   "explanation": "Çizgi ölçekte 2 kare 10 km’yi gösterir. A ile B arası 6 kare, yani 3 · 10 = 30 km’dir.",
+   "pic": {
+    "name": "9-cog-olcek",
+    "alt": "Kareli haritada A ile B arası 6 kare. Çizgi ölçekte 2 kare 10 km."
+   }
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "21 Mart günü Güneş, haritadaki yerlerin hangisinde en önce doğar?",
+   "options": [
+    "N",
+    "K",
+    "L",
+    "M"
+   ],
+   "explanation": "Dünya batıdan doğuya döndüğü için Güneş doğudaki yerlerde daha erken doğar. En doğudaki nokta N’dir.",
+   "pic": {
+    "name": "9-cog-harita-gunes",
+    "alt": "Türkiye haritasında batıdan doğuya doğru K, L, M ve N noktaları."
+   }
+  },
+  {
+   "theme": "Mekânsal Bilgi Teknolojileri",
+   "outcome": "COĞ.9.2.2",
+   "prompt": "Haritadaki K ve L merkezleri arasındaki yerel saat farkı kaç dakikadır?",
+   "options": [
+    "48",
+    "12",
+    "60",
+    "72"
+   ],
+   "explanation": "İki merkez arasında 42 − 30 = 12 meridyen vardır. Ardışık iki meridyen arası 4 dakikadır: 12 · 4 = 48 dakika.",
+   "pic": {
+    "name": "9-cog-harita-meridyen",
+    "alt": "Türkiye haritasında K merkezi 30° Doğu, L merkezi 42° Doğu meridyeni üzerinde."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.1",
+   "prompt": "Yaz günü öğle vakti çizilen şekilde rüzgâr hangi yönde eser?",
+   "options": [
+    "Denizden karaya",
+    "Karadan denize",
+    "Kıyı boyunca",
+    "Rüzgâr esmez"
+   ],
+   "explanation": "Rüzgâr yüksek basınçtan alçak basınca eser. Gündüz kara daha çok ısınır, alçak basınç olur: deniz meltemi karaya doğru eser.",
+   "pic": {
+    "name": "9-cog-meltem",
+    "alt": "Kara 35 °C ve alçak basınç, deniz 24 °C ve yüksek basınç."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Haritada numaralanan yerlerin hangisinde Akdeniz iklimi görülür?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "II numaralı yer Akdeniz kıyısındaki Antalya çevresidir. I’de Karadeniz iklimi, III ve IV’te karasal iklim görülür.",
+   "pic": {
+    "name": "9-cog-harita-iklim",
+    "alt": "Türkiye haritasında I Doğu Karadeniz kıyısı, II Antalya çevresi, III İç Anadolu, IV Doğu Anadolu."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bu iklim grafiği aşağıdaki şehirlerden hangisine ait olabilir?",
+   "options": [
+    "Antalya",
+    "Rize",
+    "Erzurum",
+    "Konya"
+   ],
+   "explanation": "Yazlar sıcak ve kurak, kışlar ılık ve yağışlıdır. Bu özellikler Akdeniz ikliminindir; Antalya’da bu iklim görülür.",
+   "pic": {
+    "name": "9-cog-grafik-1",
+    "alt": "Sıcaklık ocakta 10 °C, temmuzda 28 °C. Yağış kışın 200 mm üzerinde, yazın 10 mm altında."
+   }
+  },
+  {
+   "theme": "Doğal Sistemler ve Süreçler",
+   "outcome": "COĞ.9.3.3",
+   "prompt": "Bu grafikteki sıcaklık ve yağış değerleri hangi iklim türüne aittir?",
+   "options": [
+    "Ekvatoral iklim",
+    "Muson iklimi",
+    "Çöl iklimi",
+    "Ilıman okyanus iklimi"
+   ],
+   "explanation": "Sıcaklık bütün yıl 26–27 °C çevresindedir ve her ay bol yağış vardır. Yıllık sıcaklık farkının çok az olması ekvatoral iklimin özelliğidir.",
+   "pic": {
+    "name": "9-cog-grafik-2",
+    "alt": "Sıcaklık bütün yıl 26–27 °C. Yağış her ay 160 ile 280 mm arasında."
+   }
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.1",
+   "prompt": "Türkiye’nin nüfusu 1950’den 1990’a kadar yaklaşık kaç milyon artmıştır?",
+   "options": [
+    "35",
+    "20",
+    "53",
+    "56"
+   ],
+   "explanation": "Grafikte 1950 nüfusu 21 milyon, 1990 nüfusu 56 milyondur. Artış 56 − 21 = 35 milyondur.",
+   "pic": {
+    "name": "9-cog-nufus",
+    "alt": "Türkiye nüfusu, milyon: 1950’de 21, 1970’te 36, 1990’da 56, 2010’da 74."
+   }
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.2",
+   "prompt": "Numaralı yerlerin hangisinde nüfus yoğunluğu en azdır?",
+   "options": [
+    "IV",
+    "I",
+    "II",
+    "III"
+   ],
+   "explanation": "IV, dağlık ve engebeli Hakkâri yöresidir; tarım alanı ve sanayi azdır. İstanbul, İzmir ve Çukurova çevresi ise sık nüfusludur.",
+   "pic": {
+    "name": "9-cog-harita-yogunluk",
+    "alt": "Türkiye haritasında I İstanbul çevresi, II İzmir çevresi, III Çukurova, IV Hakkâri yöresi."
+   }
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "Nüfus piramidi verilen ülke önümüzdeki yıllarda en çok hangi yatırıma ihtiyaç duyar?",
+   "options": [
+    "Yeni okullar ve çocuk sağlığı merkezleri",
+    "Yaşlı bakım evleri ve emekli kulüpleri",
+    "Yurt dışından işçi getiren kurumlar",
+    "Doğum oranını artıran destekler"
+   ],
+   "explanation": "Tabanın geniş olması çocuk nüfusun çok fazla olduğunu gösterir. Bu çocuklar için okul ve sağlık hizmeti gerekir.",
+   "pic": {
+    "name": "9-cog-piramit-1",
+    "alt": "Tabanı çok geniş, yukarı doğru hızla daralan nüfus piramidi."
+   }
+  },
+  {
+   "theme": "Beşerî Sistemler ve Süreçler",
+   "outcome": "COĞ.9.4.3",
+   "prompt": "K ve L ülkelerinin nüfus piramitleri karşılaştırılırsa hangisi söylenebilir?",
+   "options": [
+    "L’de yaşlı nüfus oranı daha yüksektir",
+    "L’de doğum oranı daha yüksektir",
+    "K’de ortalama yaşam süresi daha uzundur",
+    "K’de çocuk nüfus oranı daha düşüktür"
+   ],
+   "explanation": "K’nin tabanı geniştir: doğum oranı yüksektir. L’nin tabanı dar, üst bölümü geniştir: doğum azalmış, nüfus yaşlanmıştır.",
+   "pic": {
+    "name": "9-cog-piramit-2",
+    "alt": "K’nin piramidi geniş tabanlı ve sivri tepeli. L’ninki dar tabanlı, orta ve üst bölümleri geniş."
+   }
+  },
+  {
+   "theme": "Ekonomik Faaliyetler ve Etkileri",
+   "outcome": "COĞ.9.5.1",
+   "prompt": "Grafik, K ve L ülkelerinde çalışanların sektörlere dağılımını gösteriyor. Hangi yorum doğrudur?",
+   "options": [
+    "L’de hizmet sektörü daha gelişmiştir",
+    "L’de çalışanların çoğu tarımdadır",
+    "K’de sanayi en büyük sektördür",
+    "K ile L’nin tarım payı eşittir"
+   ],
+   "explanation": "L’de çalışanların %73’ü hizmet, %3’ü tarım sektöründedir. K’de ise en büyük pay %58 ile tarımındır.",
+   "pic": {
+    "name": "9-cog-sektor",
+    "alt": "K: tarım %58, sanayi %14, hizmet %28. L: tarım %3, sanayi %24, hizmet %73."
+   }
+  },
+  {
+   "theme": "Afetler ve Sürdürülebilir Çevre",
+   "outcome": "COĞ.9.6.3",
+   "prompt": "Afet yönetimi döngüsünde soru işaretiyle gösterilen aşama hangisidir?",
+   "options": [
+    "İyileştirme",
+    "Erken uyarı",
+    "Tahliye",
+    "Risk analizi"
+   ],
+   "explanation": "Müdahaleden sonra kalıcı konutların yapılması, yolların ve hizmetlerin onarılması gelir. Bu aşamaya iyileştirme denir.",
+   "pic": {
+    "name": "9-cog-afet",
+    "alt": "Döngü: zarar azaltma, hazırlık, afet, müdahale, soru işareti, yeniden zarar azaltma."
+   }
   }
  ]
 }
