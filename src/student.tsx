@@ -100,9 +100,14 @@ function InGame({ code, uid }: { code: string; uid: string }) {
   );
 
   const again = (
-    <a className="btn" href="#/">
-      Başka oyuna katıl
-    </a>
+    <span className="next-steps">
+      <a className="btn" href="#/">
+        Başka oyuna katıl
+      </a>
+      <a className="btn light" href="#/calis">
+        Tek başına çalış
+      </a>
+    </span>
   );
   if (state === undefined || player === undefined) return <Message title="Bağlanıyor…" />;
   if (state === null) return wasIn ? <Message title="Oyun kapandı">{again}</Message> : <Message title="Bu kodla açık oyun yok">{again}</Message>;
@@ -119,6 +124,7 @@ function InGame({ code, uid }: { code: string; uid: string }) {
         <h1>{result?.rank && result.rank <= 3 ? `Harika, ${result.rank}. oldun!` : 'Oyun bitti!'}</h1>
         <p className="lead">Emeğine sağlık, {name}.</p>
         <Score result={result} />
+        {again}
         <Offline />
       </main>
     );

@@ -165,6 +165,7 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await shot(board, '11-tahta-kazananlar');
   await p1.getByText(/oldun!|Oyun bitti!/).waitFor();
   assert.equal(await p1.locator('.score strong').first().innerText().then((t: string) => t.endsWith('/ 29')), true);
+  await p1.getByRole('link', { name: 'Tek başına çalış' }).waitFor();
   await shot(p1, '12-ogrenci-son');
   await teacher.getByText('Öğrenme çıktılarına göre sınıf').waitFor();
   assert.match(await teacher.locator('[data-testid=targets]').innerText(), /MAT\.9\.1\.\d/);
@@ -181,6 +182,10 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await teacher.getByRole('button', { name: 'Oyunu kapat ve sil' }).click();
   await teacher.getByText('Yeni oyun').waitFor();
   await p1.getByText('Oyun kapandı').waitFor();
+  await shot(p1, '14-ogrenci-kapandi');
+  await p1.getByRole('link', { name: 'Başka oyuna katıl' }).waitFor();
+  await p1.getByRole('link', { name: 'Tek başına çalış' }).click();
+  await p1.getByRole('heading', { name: 'Tek başına çalış' }).waitFor();
   assert.equal(await peek(`games/${code}`), null, 'everything is deleted');
   assert.equal(await peek(`hosts/${uid}`), null);
   assert.deepEqual(errors, []);
