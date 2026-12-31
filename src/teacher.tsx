@@ -7,6 +7,7 @@ import { LEVELS, levelFor, NO_TOPIC, OWN, showCode, targetOf, withFun, type Leve
 import { numberText } from './game-data.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
+import { ReportButton, ReportList } from './reports.tsx';
 import { SoloQr, JoinQr } from './qr.tsx';
 import { ownList, pickLesson, seedOf, type OwnAll, type Source } from './own-model.ts';
 import { OwnQuestions } from './own-questions.tsx';
@@ -93,9 +94,10 @@ function Desk({ uid }: { uid: string }) {
   const [view, setView] = useState<HostView | null | undefined>(undefined);
   const [preset, setPreset] = useState<Preset | null>(null);
   const [error, setError] = useState('');
-  const [page, setPage] = useState<'game' | 'teachers' | 'invite'>('game');
+  const [page, setPage] = useState<'game' | 'teachers' | 'invite' | 'reports'>('game');
   const owner = useValue<string>('owner') === uid;
   const waiting = Object.keys(useValue<Record<string, Request>>(owner ? 'requests' : null) ?? {}).length;
+  const reported = Object.keys(useValue<Record<string, unknown>>(owner ? 'reports' : null) ?? {}).length;
   const back = () => setPage(page === 'invite' && owner ? 'teachers' : 'game');
   useBack(page !== 'game' && !view, () => {
     back();
@@ -122,6 +124,7 @@ function Desk({ uid }: { uid: string }) {
   if (view && game.current)
     return (
       <Running
+        uid={uid}
         view={view}
         game={game.current}
         again={async (targets) => {
@@ -131,11 +134,14 @@ function Desk({ uid }: { uid: string }) {
       />
     );
   if (page === 'teachers') return <TeacherList uid={uid} back={back} invite={() => setPage('invite')} />;
+  if (page === 'reports') return <ReportList uid={uid} back={back} />;
   if (page === 'invite') return <Invite uid={uid} owner={owner} back={back} />;
   return (
     <Setup
       owner={owner}
       waiting={waiting}
+      reported={reported}
+      reports={() => { setPage('reports'); scrollTo(0, 0); }}
       people={() => setPage(owner ? 'teachers' : 'invite')}
       key={preset?.poolId ?? ''}
       preset={preset}
@@ -160,7 +166,7 @@ type Start = (poolId: string, pool: Pool, lesson: SeedQuestion[], seconds: numbe
 
 const isOwn = (target: string) => target.endsWith(`|${OWN}`);
 
-function Setup({ uid, owner, waiting, people, preset, error, start }: { uid: string; owner: boolean; waiting: number; people: () => void; preset: Preset | null; error: string; start: Start }) {
+function Setup({ uid, owner, waiting, reported, reports, people, preset, error, start }: { uid: string; owner: boolean; waiting: number; reported: number; reports: () => void; people: () => void; preset: Preset | null; error: string; start: Start }) {
   const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
   const [poolId, setPoolId] = useState(preset?.poolId ?? '');
   const [pool, setPool] = useState<Pool | null>(null);
@@ -229,6 +235,14 @@ function Setup({ uid, owner, waiting, people, preset, error, start }: { uid: str
         <section className="card line">
           <strong>{waiting} öğretmen katılmak istiyor</strong>
           <button className="btn light small-btn" aria-label="Katılma isteklerini aç" onClick={people}>
+            Aç
+          </button>
+        </section>
+      )}
+      {reported > 0 && (
+        <section className="card line">
+          <strong>{reported} soru bildirildi</strong>
+          <button className="btn light small-btn" aria-label="Bildirilen soruları aç" onClick={reports}>
             Aç
           </button>
         </section>
@@ -353,7 +367,7 @@ function Setup({ uid, owner, waiting, people, preset, error, start }: { uid: str
   );
 }
 
-function Running({ view, game, again }: { view: HostView; game: HostGame; again: (targets: string[]) => Promise<void> }) {
+function Running({ uid, view, game, again }: { uid: string; view: HostView; game: HostGame; again: (targets: string[]) => Promise<void> }) {
   useAwake();
   const { state, code, names, answered, hard, targets, outcomes } = view;
   const [busy, setBusy] = useState(false);
@@ -375,6 +389,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
       setBusy(false);
     }
   };
+  const asked = game.question(state.index);
   const weak = targets.filter((t) => t.right / t.answered < 0.6);
 
   return (
@@ -418,6 +433,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
             </>
           )}
           {state.explanation && <p>{state.explanation}</p>}
+          {asked && (state.phase === 'reveal' || state.phase === 'ranking') && <ReportButton key={state.index} uid={uid} poolId={view.poolId} question={asked} />}
         </>
       )}
       {state.phase === 'end' && (
@@ -459,6 +475,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
                   <p>
                     Doğrusu: <strong>{h.answer}</strong> · {h.answered} cevaptan {h.right} doğru
                   </p>
+                  <ReportButton uid={uid} poolId={view.poolId} question={game.question(h.index)!} />
                 </div>
               ))}
             </section>

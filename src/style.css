@@ -157,6 +157,11 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .found.out > :not(.found-head):not(.two) { display: none; }
 .how li { margin: 0 0 6px 20px; } .how ul { margin: 0; padding: 0; }
 
+/* Reporting a mistake */
+.report-open { align-self: flex-start; } .card > .report-open { margin-top: 10px; }
+.report { width: min(620px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow-y: auto; } .report .picks button { min-height: 46px; padding: 4px 14px; } .report h2 { font-size: 22px; } .report p { overflow-wrap: anywhere; }
+.whole { margin: 4px 0 8px; padding-left: 22px; } .copied { white-space: pre-wrap; }
+
 /* Team race */
 .team-tag, .team-name { display: inline-flex; align-items: center; gap: .35em; } .team-tag { padding: 4px 14px; border: 2px solid; border-radius: 10px; font-weight: 800; }
 .team-setup .small { margin-top: 10px; }

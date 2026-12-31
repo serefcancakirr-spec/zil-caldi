@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { byTarget, labelOf, ownTargets, prepare, type Pool } from '../src/game-model.ts';
+import { reportText } from '../src/report-model.ts';
 import { checkDraft, draftOf, emptyDraft, ownList, pickLesson, seedOf, type OwnSaved } from '../src/own-model.ts';
 
 const good = { ...emptyDraft(), prompt: '  Ali plays\n\n\n\nfootball. ', options: ['a', ' b ', 'c', 'd'], right: 1 };
@@ -47,4 +48,9 @@ test('the list: newest first, broken ones left out', () => {
   const q = (at: number): OwnSaved => ({ type: 'tf', prompt: 'abc', correct: 0, at });
   assert.deepEqual(ownList({ '9-tarih': { a: q(1), b: q(3), c: { ...q(2), type: 'mc' } } }, '9-tarih').map((x) => x.id), ['b', 'a']);
   assert.deepEqual(ownList(null, '9-tarih'), []);
+});
+
+test('the copied list of reports holds no names or account codes', () => {
+  const text = reportText([{ uid: 'SECRET', kind: 'typo', pool: '9-matematik', prompt: 'Soru?', theme: 'Sayılar', note: 'eksik harf', at: 1, place: '9. sınıf Matematik · Sayılar' }]);
+  assert.equal(text, 'Zil Çaldı: 1 soru bildirildi. Kontrol edip düzelt.\n\n1) Yazım hatası\nYer: 9. sınıf Matematik · Sayılar (9-matematik)\nSoru: Soru?\nÖğretmenin notu: eksik harf');
 });

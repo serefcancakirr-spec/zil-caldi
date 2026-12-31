@@ -97,6 +97,20 @@ test('own questions: only the teacher who wrote them, only complete ones', async
   await remove(own(teacher, teacher.uid, 'q2'));
 });
 
+test('reports: a teacher writes one, nobody but the owner reads or deletes', async () => {
+  const mine = { uid: teacher.uid, kind: 'typo', pool: '9-tarih', prompt: 'Soru', theme: 'T', at: serverTimestamp() };
+  const at = (who: typeof a, id = 'r1') => ref(who.db, `reports/${id}`);
+  await no(set(at(a), { ...mine, uid: a.uid }), 'a student reports');
+  await no(set(at(other), mine), 'in the name of another teacher');
+  for (const bad of [{ ...mine, kind: 'x' }, { ...mine, note: 'x'.repeat(301) }, { ...mine, email: 'x' }, { ...mine, at: 5 }]) await no(set(at(teacher), bad), JSON.stringify(bad).slice(0, 60));
+  await set(at(teacher), { ...mine, note: 'n', outcome: 'TAR.9.1.1' });
+  await no(set(at(teacher), { ...mine, kind: 'other' }), 'changes a report');
+  await no(remove(at(teacher)), 'a teacher deletes');
+  await no(get(at(teacher)), 'a teacher reads');
+  await no(get(ref(other.db, 'reports')), 'another teacher reads all');
+  await admin('reports/r1', null);
+});
+
 test('teachers: ask for yourself only, and only the owner decides', async () => {
   const owner = await connect('owner');
   const fresh = await connect('teacher-new');
@@ -122,5 +136,8 @@ test('teachers: ask for yourself only, and only the owner decides', async () => 
   assert.equal((await get(ref(fresh.db, `teachers/${fresh.uid}`))).val(), true);
   await update(ref(owner.db), { [`teachers/${fresh.uid}`]: null, [`profiles/${fresh.uid}`]: null });
   await no(set(ref(fresh.db, 'games/333444'), game(fresh.uid)), 'opens a game after being taken out');
+  await admin('reports/r2', { uid: teacher.uid, kind: 'typo', pool: 'x', prompt: 'x', theme: 'x', at: 1 });
+  assert.ok((await get(ref(owner.db, 'reports'))).exists());
+  await remove(ref(owner.db, 'reports/r2'));
   await Promise.all([owner.stop(), fresh.stop()]);
 });

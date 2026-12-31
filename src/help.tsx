@@ -7,7 +7,7 @@ const STEPS: [string, string][] = [
   ['Tahtayı hazırla', 'Tahtanın tarayıcısında tablette yazan adresi aç, 6 rakamlı kodu yaz.'],
   ['Öğrenciler katılsın', 'Tahtadaki karekodu okutup takma ad yazarlar. Hesap açmazlar, gerçek adlarını yazmazlar.'],
   ['Zili çal', 'Soru tahtada, cevap düğmeleri telefonda. Oyunu tabletten sen ilerletirsin.'],
-  ['Sonuca bak', 'Sınıfın zorlandığı öğrenme çıktılarını gör, onlardan yeni oyun hazırla.'],
+  ['Sonuca bak', 'Sınıfın zorlandığı öğrenme çıktılarını gör, onlardan yeni oyun hazırla. Hatalı bir soru görürsen cevabın altından bildir.'],
 ];
 export const Help = () => (
   <main className="page narrow">

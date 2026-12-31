@@ -230,6 +230,11 @@ export class HostGame {
     await update(this.at(''), { [`players/${uid}`]: null, [`results/${uid}`]: null, [`banned/${uid}`]: true });
   }
 
+  /** A question as it is played, with its answer. */
+  question(index: number): PlayQuestion | undefined {
+    return this.questions[index];
+  }
+
   /** Closes the game and deletes everything about it. */
   async finish() {
     this.stop();

@@ -19,6 +19,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- "Hata bildir" (31 Dec 2026; samples and 1A 2A approved): only teachers report, about ready and fun questions (not own ones), on the tablet after the answer and at the end of a game
+  (`src/reports.tsx`, `src/report-model.ts`). Kept in `reports/<id>` {uid, kind, pool, prompt, theme, outcome?, note?, at}; a teacher only writes, only the owner reads and deletes
+  (NEW DATABASE RULES, pasted once by the teacher). The owner sees names from `profiles`; "Listeyi kopyala" leaves out names and uids. When the teacher pastes such a list: check each question,
+  show what would change, wait for approval; fix ready questions on the site and import again. Tests: second test of `teachers`, `rules`, `own-model`.
 - "Soruları toplu yapıştır" (31 Dec 2026; samples and 1A 2A approved): text from Word, PDF or WhatsApp is cut into questions by fixed rules, no AI (`src/paste-model.ts`: `findQuestions`,
   `stillTo`, `dropped`), looked at in `src/paste-questions.tsx` and saved like other own questions (at most 40, only the ready ones, only on "Kaydet"). Five options: the last wrong one
   goes. No answer, not four options, underlined text, a picture in the prompt, or already there = pink, not saved until the teacher acts. `src/own-form.tsx` = the form shared with
