@@ -1,8 +1,10 @@
 // The form for one own question and the look at the board.
 import { useMemo, useRef, useState } from 'react';
 import { BoardQuestion } from './board-question.tsx';
+import { Choose } from './crop-photo.tsx';
 import { labelOf, prepare } from './game-model.ts';
-import { checkDraft, LIMITS, seedOf, type Draft, type OwnSaved } from './own-model.ts';
+import { checkDraft, LIMITS, PHOTOS, seedOf, type Draft, type DraftPhoto, type OwnSaved } from './own-model.ts';
+import { OwnPhoto, Photo } from './photo.tsx';
 import { POOLS } from './question-pools.ts';
 import { Brand, LETTERS, Offline, Picks } from './shared.tsx';
 
@@ -13,7 +15,12 @@ export const poolTitle = (id: string): string => {
 };
 export const tfWords = (poolId: string) => (poolId.endsWith('-ingilizce') ? ['True', 'False'] : ['Doğru', 'Yanlış']);
 
-export function Write({ title, words, fresh, draft, change, look, save, back, saveText = 'Kaydet' }: { saveText?: string; title: string; words: string[]; fresh: boolean; draft: Draft; change: (draft: Draft) => void; look: (q: ToSave) => void; save: (q: ToSave) => Promise<void>; back: () => void }) {
+/** The photo of the question on the form, new or saved. */
+const DraftPicture = ({ uid, photo, className }: { uid: string; photo: DraftPhoto; className?: string }) => ('data' in photo ? <Photo src={photo.data} className={className} /> : <OwnPhoto uid={uid} place={photo.place} className={className} />);
+/** Photos on the form: how many are kept, whether this question holds a place already, and what opens the crop page. */
+type Photos = { uid: string; used: number; own: boolean; pick: (file: File) => void };
+
+export function Write({ photos, title, words, fresh, draft, change, look, save, back, saveText = 'Kaydet' }: { photos?: Photos; saveText?: string; title: string; words: string[]; fresh: boolean; draft: Draft; change: (draft: Draft) => void; look: (q: ToSave) => void; save: (q: ToSave) => Promise<void>; back: () => void }) {
   const [problem, setProblem] = useState('');
   const [busy, setBusy] = useState(false);
   const put = (part: Partial<Draft>) => {
@@ -49,6 +56,35 @@ export function Write({ title, words, fresh, draft, change, look, save, back, sa
         <label htmlFor="own-prompt">{draft.type === 'mc' ? 'Soru' : 'Cümle'}</label>
         <textarea id="own-prompt" rows={3} maxLength={LIMITS.prompt} value={draft.prompt} onChange={(e) => put({ prompt: e.target.value })} />
         <p className="small">Gerçek kişi adı ve kişisel bilgi yazma.</p>
+        {photos && (
+          <section className={`own-photo ${draft.photo ? 'has' : ''}`} aria-label="Resim">
+            <h2>Resim (istersen)</h2>
+            {draft.photo ? (
+              <div className="own-photo-box">
+                <DraftPicture uid={photos.uid} photo={draft.photo} className="thumb" />
+                <div>
+                  <p className="small">Resim, soruyla birlikte tahtada ve telefonda görünür.</p>
+                  <Choose small text="Değiştir" pick={photos.pick} />
+                  <button className="btn light small-btn" onClick={() => put({ photo: undefined })}>
+                    Resmi kaldır
+                  </button>
+                </div>
+              </div>
+            ) : photos.used >= PHOTOS && !photos.own ? (
+              <p className="own-photo-box">{PHOTOS} resimlik yerin doldu. Yeni resim için eski bir sorudaki resmi kaldır.</p>
+            ) : (
+              <div className="own-photo-box">
+                <div className="two own-buttons">
+                  <Choose text="Fotoğraf çek" camera pick={photos.pick} />
+                  <Choose text="Galeriden seç" pick={photos.pick} />
+                </div>
+                <p className="small">
+                  Çizdiğin şekil, deney düzeneği, harita… Hesabında {PHOTOS} resimlik yer var, {photos.used} tanesi dolu.
+                </p>
+              </div>
+            )}
+          </section>
+        )}
         {draft.type === 'mc' ? (
           <fieldset>
             <legend>Seçenekler</legend>
@@ -98,7 +134,7 @@ export function Write({ title, words, fresh, draft, change, look, save, back, sa
 }
 
 /** The question on a small 1280 × 720 board, made smaller to the width of the page. */
-export function OnBoard({ question, poolId, back }: { question: ToSave; poolId: string; back: () => void }) {
+export function OnBoard({ question, poolId, back, uid = '', photo }: { question: ToSave; poolId: string; back: () => void; uid?: string; photo?: DraftPhoto }) {
   const [width, setWidth] = useState(0);
   const played = useMemo(() => prepare(seedOf(question), poolId), [question, poolId]);
   const measure = (box: HTMLDivElement | null) => {
@@ -115,7 +151,7 @@ export function OnBoard({ question, poolId, back }: { question: ToSave; poolId: 
       <div className="mini" ref={box.current} style={{ height: (width * 720) / 1280 }}>
         <div className="board" style={{ width: 1280, height: 720, fontSize: 16, transform: `scale(${width / 1280})` }}>
           <Brand right="Soru 1 / 10" />
-          <BoardQuestion question={{ type: played.type, prompt: played.prompt, options: played.options, label: labelOf(played, poolTitle(poolId)), own: true }} />
+          <BoardQuestion question={{ type: played.type, prompt: played.prompt, options: played.options, label: labelOf(played, poolTitle(poolId)), own: true }} photo={photo && <DraftPicture uid={uid} photo={photo} className="b-pic" />} />
         </div>
       </div>
       <p>Seçeneklerin yeri her oyunda karışır.</p>

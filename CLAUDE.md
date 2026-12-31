@@ -122,7 +122,17 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
   (generated, do not edit). Outline of Türkiye: Natural Earth, public domain. A name with `-harita-` is a wide picture. Look at each new drawing next to its answer.
 - `src/picture.tsx` shows it: board question and answer screen, tablet, phone, solo practice, most-missed list, PDF, reports. The files load when needed; an installed app keeps all.
 - A question with a drawing needs a text no other question has (the app finds questions by their text). `tests/pictures.test.ts`, `model.test.ts`, `board.test.ts` check them.
-- Next (plan first): other grades; "Parça 2" = a photo in the teacher's own question.
+- Next (plan first): other grades.
+
+## A photo in the teacher's own question (31 Dec 2026; "Parça 2", 5 sample screens approved)
+- `src/crop-photo.tsx`: camera or gallery → crop (corners, frame, keys), turn → small JPEG as text (at most 130,000 characters, long side 1000 px, a little
+  darker so paper does not dazzle). Drawn anew on the device, so the camera's place and time are gone. A note about faces, names and book pages.
+- Kept apart from the questions: `ownPhotos/<uid>/<1..50>` (the 50 places are the limit, also in the rules); the question holds only `photo: "<place>"`.
+  Question and photo are always written together (`changesFor` in `own-model.ts`): a changed photo keeps its place, a removed one or a deleted question frees it.
+- Game: `HostGame` puts only the open question's photo at `games/<code>/photo`, in the same write as the question; gone with the next question or the game.
+  `state.question.photo` is only `true`. Lists and the PDF read the teacher's own copy (`OwnPhoto`).
+- No photos in "toplu yapıştırma" and none in solo practice. Needs the rules of 31 Dec 2026; with older rules everything without a photo still works.
+- `tests/photo.test.ts` (whole flow), `rules.test.ts`, `own-model.test.ts`, `board.test.ts` (long texts with a photo).
 
 ## Fun questions between lesson questions (30 Dec 2026; plan 1A 2A 3A and 12 samples approved)
 - Teacher's setup: "Araya eğlence sorusu koy" (off at first): one after every 5 lesson questions (`withFun`), each from another topic, new ones first

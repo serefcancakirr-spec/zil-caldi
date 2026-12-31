@@ -18,6 +18,7 @@ import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
 import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue, Prompt } from './shared.tsx';
 import { AskToJoin, hasAsked, Invite, noteAsked, TeacherList, type Request } from './teachers.tsx';
 import { Picture } from './picture.tsx';
+import { LivePhoto, OwnPhoto } from './photo.tsx';
 
 export function Teacher() {
   const [user, setUser] = useState<User | null | undefined>(undefined);
@@ -431,6 +432,7 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
           </p>
           <Prompt className="card prompt" of={state.question} />
           <Picture of={state.question.pic} />
+          {state.question.photo && <LivePhoto key={state.index} code={code} />}
           <p className="answer">
             Doğru cevap: <strong>{view.correctText}</strong>
           </p>
@@ -485,6 +487,7 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
                 <div className="card" key={h.index}>
                   <p>{h.prompt}</p>
                   <Picture of={game.question(h.index)?.pic} />
+                  {game.question(h.index)?.photo && <OwnPhoto uid={uid} place={game.question(h.index)!.photo!} />}
                   <p>
                     Doğrusu: <strong>{h.answer}</strong> · {h.answered} cevaptan {h.right} doğru
                   </p>

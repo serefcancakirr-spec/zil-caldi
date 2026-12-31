@@ -1,4 +1,5 @@
 // The question as the board shows it: used by the board and by the teacher's "Tahtada gör".
+import type { ReactNode } from 'react';
 import type { GameState } from './game-data.ts';
 import { Prompt, signOf } from './look.tsx';
 import { isWide, Picture } from './picture.tsx';
@@ -21,7 +22,7 @@ export const fitted = (slate: HTMLElement | null) => {
 /** Long texts get a smaller size so that everything stays on the screen. */
 export const sizeOf = (length: number, steps: [number, string][]): string => steps.find(([max]) => length <= max)?.[1] ?? steps[steps.length - 1][1];
 
-export function BoardQuestion({ question: q }: { question: NonNullable<GameState['question']> }) {
+export function BoardQuestion({ question: q, photo }: { question: NonNullable<GameState['question']>; photo?: ReactNode }) {
   const longest = Math.max(...q.options.map((o) => o.length));
   // A long text goes over the whole width with the options under it; a list of short lines stays on the left (a teacher's own list may be longer).
   const breaks = q.prompt.split('\n').length - 1;
@@ -34,11 +35,11 @@ export function BoardQuestion({ question: q }: { question: NonNullable<GameState
       <span>{option}</span>
     </div>
   ));
-  if (q.pic)
+  if (q.pic || photo)
     return (
-      <div key={q.prompt} ref={fitted} data-most={100} className={`card slate b-img ${isWide(q.pic) ? 'b-map' : ''}`}>
+      <div key={q.prompt} ref={fitted} data-most={100} className={`card slate b-img ${q.pic && isWide(q.pic) ? 'b-map' : ''}`}>
         <Prompt of={q} style={{ fontSize: `calc(${sizeOf(q.prompt.length, [[90, '2.6em'], [170, '2.2em'], [9999, '1.9em']])} * var(--fit))` }} />
-        <Picture of={q.pic} className="b-pic" />
+        {q.pic ? <Picture of={q.pic} className="b-pic" /> : photo}
         <div>
           <div className="b-tiles" style={{ fontSize: `calc(${sizeOf(longest, [[14, '2.4em'], [30, '2.1em'], [50, '1.8em'], [9999, '1.6em']])} * var(--fit))` }}>{tiles}</div>
           <p className="b-label">{q.label}</p>

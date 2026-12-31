@@ -2,15 +2,19 @@
 import { NO_TOPIC, pickQuestions, targetOf, type Pool, type SeedQuestion } from './game-model.ts';
 
 export const LIMITS = { prompt: 400, lines: 8, option: 80, explanation: 250, topic: 50 };
+/** A teacher can keep 50 photos: places 1 to 50 (the database rules know no other), each a JPEG text of at most this length. */
+export const PHOTOS = 50, PHOTO_MAX = 130000;
 /** mc: four options, the first one is correct. tf: `correct` 0 = Doğru, 1 = Yanlış, no options. */
-export type OwnSaved = { type: 'mc' | 'tf'; prompt: string; options?: string[]; correct?: 0 | 1; explanation?: string; topic?: string; at: number };
+export type OwnSaved = { type: 'mc' | 'tf'; prompt: string; options?: string[]; correct?: 0 | 1; explanation?: string; topic?: string; photo?: string; at: number };
 export type OwnQuestion = OwnSaved & { id: string };
 export type OwnAll = Record<string, Record<string, OwnSaved>>;
 /** What is on the form: `right` = the option marked as correct (tf: 0 Doğru, 1 Yanlış). */
-export type Draft = { type: 'mc' | 'tf'; prompt: string; options: string[]; right: number | null; explanation: string; topic: string };
+export type Draft = { type: 'mc' | 'tf'; prompt: string; options: string[]; right: number | null; explanation: string; topic: string; photo?: DraftPhoto };
+/** Saved already (`place`) or new (`data`). */
+export type DraftPhoto = { place: string } | { data: string };
 
 export const emptyDraft = (type: Draft['type'] = 'mc', topic = ''): Draft => ({ type, prompt: '', options: ['', '', '', ''], right: null, explanation: '', topic });
-export const draftOf = (q: OwnSaved): Draft => ({ type: q.type, prompt: q.prompt, options: q.type === 'mc' ? [...q.options!] : ['', '', '', ''], right: q.type === 'mc' ? 0 : (q.correct ?? 0), explanation: q.explanation ?? '', topic: q.topic ?? '' });
+export const draftOf = (q: OwnSaved): Draft => ({ type: q.type, prompt: q.prompt, options: q.type === 'mc' ? [...q.options!] : ['', '', '', ''], right: q.type === 'mc' ? 0 : (q.correct ?? 0), explanation: q.explanation ?? '', topic: q.topic ?? '', ...(q.photo ? { photo: { place: q.photo } } : {}) });
 
 const line = (s: string) => s.replace(/[\p{Cc}\p{Cf}]/gu, ' ').replace(/\s+/g, ' ').trim();
 const text = (s: string) => s.split('\n').map(line).join('\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -40,7 +44,25 @@ export const ownList = (all: OwnAll | null | undefined, poolId: string): OwnQues
     .map(([id, q]) => ({ ...q, id }))
     .sort((a, b) => b.at - a.at || a.id.localeCompare(b.id));
 
-export const seedOf = (q: Omit<OwnSaved, 'at'>): SeedQuestion => ({ type: q.type, prompt: q.prompt, options: q.options ?? ['Doğru', 'Yanlış'], ...(q.type === 'tf' ? { correct: q.correct } : {}), explanation: q.explanation ?? '', theme: q.topic || NO_TOPIC, own: true });
+export const seedOf = (q: Omit<OwnSaved, 'at'>): SeedQuestion => ({ type: q.type, prompt: q.prompt, options: q.options ?? ['Doğru', 'Yanlış'], ...(q.type === 'tf' ? { correct: q.correct } : {}), explanation: q.explanation ?? '', theme: q.topic || NO_TOPIC, own: true, ...(q.photo ? { photo: q.photo } : {}) });
+
+/** The places in use, over all subjects. */
+export const usedPlaces = (all: OwnAll | null | undefined): Set<string> => new Set(Object.values(all ?? {}).flatMap((pool) => Object.values(pool).flatMap((q) => q?.photo ?? [])));
+export const freePlace = (all: OwnAll | null | undefined): string | undefined => {
+  const used = usedPlaces(all);
+  return Array.from({ length: PHOTOS }, (_, i) => `${i + 1}`).find((place) => !used.has(place));
+};
+/** What is written for one question: its own place, a new photo, and an old photo that is not used any more. All of it or nothing. */
+export const changesFor = (uid: string, poolId: string, id: string, question: object | null, photo: DraftPhoto | undefined, all: OwnAll | null | undefined): Record<string, unknown> => {
+  const old = all?.[poolId]?.[id]?.photo;
+  const place = question && photo ? ('place' in photo ? photo.place : (old ?? freePlace(all))) : undefined;
+  if (question && photo && !place) throw new Error('no place for a photo');
+  return {
+    [`own/${uid}/${poolId}/${id}`]: question && { ...question, ...(place ? { photo: place } : {}) },
+    ...(photo && 'data' in photo && place ? { [`ownPhotos/${uid}/${place}`]: photo.data } : {}),
+    ...(old && old !== place ? { [`ownPhotos/${uid}/${old}`]: null } : {}),
+  };
+};
 
 export type Source = 'ready' | 'own' | 'mix';
 /** The lesson questions of a game. Mixed: the teacher's own questions first, the rest from the ready ones. */

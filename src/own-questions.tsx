@@ -1,21 +1,23 @@
 // "Sorularım": the teacher's own questions of one subject – list, form and a look at the board. Only the teacher who wrote them can read them.
-import { push, ref, remove, serverTimestamp, set } from 'firebase/database';
+import { push, ref, serverTimestamp, update } from 'firebase/database';
 import { useRef, useState } from 'react';
 import { Ask, useBack } from './back.tsx';
 import { db } from './firebase.ts';
+import { CropPhoto } from './crop-photo.tsx';
 import { OnBoard, poolTitle, tfWords, Write, type ToSave } from './own-form.tsx';
-import { draftOf, emptyDraft, ownList, type Draft, type OwnAll, type OwnQuestion } from './own-model.ts';
+import { changesFor, draftOf, emptyDraft, ownList, usedPlaces, type Draft, type DraftPhoto, type OwnAll, type OwnQuestion } from './own-model.ts';
 import { PasteQuestions } from './paste-questions.tsx';
 import { POOLS } from './question-pools.ts';
 import { Brand, Offline, Picks, Prompt } from './shared.tsx';
 
 type Form = { id: string; at: number | null; draft: Draft; first: string };
-type Look = { question: ToSave };
+type Look = { question: ToSave; photo?: DraftPhoto };
 
 export function OwnQuestions({ uid, all, start, back }: { uid: string; all: OwnAll | null | undefined; start: string; back: () => void }) {
   const [poolId, setPoolId] = useState(start);
   const [form, setForm] = useState<Form | null>(null);
   const [look, setLook] = useState<Look | null>(null);
+  const [cropping, setCropping] = useState<File | null>(null);
   const [leaving, setLeaving] = useState(false);
   const [removing, setRemoving] = useState<OwnQuestion | null>(null);
   const [note, setNote] = useState('');
@@ -32,15 +34,24 @@ export function OwnQuestions({ uid, all, start, back }: { uid: string; all: OwnA
     setForm({ id: q?.id ?? push(ref(db, `own/${uid}/${poolId}`)).key!, at: q?.at ?? null, draft, first: JSON.stringify(draft) });
     scrollTo(0, 0);
   };
-  const show = (question: ToSave) => {
+  const show = (question: ToSave, photo?: DraftPhoto) => {
     scroll.current = scrollY;
-    setLook({ question });
+    setLook({ question, photo });
     scrollTo(0, 0);
   };
+  const crop = (file: File) => {
+    if (!cropping) scroll.current = scrollY;
+    setCropping(file);
+    scrollTo(0, 0);
+  };
+  const toForm = () => {
+    setLook(null);
+    setCropping(null);
+    requestAnimationFrame(() => scrollTo(0, scroll.current));
+  };
   const stepBack = (): boolean => {
-    if (look) {
-      setLook(null);
-      requestAnimationFrame(() => scrollTo(0, scroll.current));
+    if (look || cropping) {
+      toForm();
       return true;
     }
     if (pasting) {
@@ -58,7 +69,8 @@ export function OwnQuestions({ uid, all, start, back }: { uid: string; all: OwnA
   useBack(true, stepBack);
 
   const title = poolTitle(poolId);
-  if (look) return <OnBoard question={look.question} poolId={poolId} back={stepBack} />;
+  if (look) return <OnBoard question={look.question} poolId={poolId} back={stepBack} uid={uid} photo={look.photo} />;
+  if (form && cropping) return <CropPhoto file={cropping} title={title} pick={crop} back={stepBack} use={(data) => { setForm({ ...form, draft: { ...form.draft, photo: { data } } }); toForm(); }} />;
   if (pasting) return <PasteQuestions uid={uid} poolId={poolId} own={list} title={title} back={stepBack} onBack={pasteBack} done={(n) => { setPasting(false); setNote(`${n} soru kaydedildi.`); scrollTo(0, 0); }} />;
   if (form)
     return (
@@ -74,10 +86,11 @@ export function OwnQuestions({ uid, all, start, back }: { uid: string; all: OwnA
           fresh={form.at === null}
           draft={form.draft}
           change={(draft) => setForm({ ...form, draft })}
-          look={show}
+          look={(q) => show(q, form.draft.photo)}
+          photos={{ uid, used: usedPlaces(all).size, own: Boolean(all?.[poolId]?.[form.id]?.photo), pick: crop }}
           back={stepBack}
           save={async (saved) => {
-            await set(ref(db, `own/${uid}/${poolId}/${form.id}`), { ...saved, at: form.at ?? serverTimestamp() });
+            await update(ref(db), changesFor(uid, poolId, form.id, { ...saved, at: form.at ?? serverTimestamp() }, form.draft.photo, all));
             setForm(null);
             setNote('Soru kaydedildi.');
             scrollTo(0, 0);
@@ -92,7 +105,7 @@ export function OwnQuestions({ uid, all, start, back }: { uid: string; all: OwnA
         <Ask title="Bu soruyu silmek istiyor musun?" no="Hayır, kalsın" yes="Evet, sil" stay={() => setRemoving(null)} leave={() => {
           const { id } = removing;
           setRemoving(null);
-          remove(ref(db, `own/${uid}/${poolId}/${id}`)).then(() => setNote('Soru silindi.'), () => setNote('Soru silinemedi. Yeniden dene.'));
+          update(ref(db), changesFor(uid, poolId, id, null, undefined, all)).then(() => setNote('Soru silindi.'), () => setNote('Soru silinemedi. Yeniden dene.'));
         }}>
           {removing.prompt.length > 120 ? `${removing.prompt.slice(0, 120)}…` : removing.prompt}
         </Ask>
@@ -114,12 +127,13 @@ export function OwnQuestions({ uid, all, start, back }: { uid: string; all: OwnA
           <p className="small">
             Doğrusu: <strong className="own-right">{q.type === 'mc' ? q.options![0] : tfWords(poolId)[q.correct ?? 0]}</strong>
             {q.topic ? ` · ${q.topic}` : ''}
+            {q.photo ? ' · Resimli' : ''}
           </p>
           <div className="two">
             <button className="btn light small-btn" onClick={() => edit(q)}>
               Düzelt
             </button>
-            <button className="btn light small-btn" onClick={() => show(q)}>
+            <button className="btn light small-btn" onClick={() => show(q, q.photo ? { place: q.photo } : undefined)}>
               Tahtada gör
             </button>
             <button className="btn light small-btn" onClick={() => setRemoving(q)}>

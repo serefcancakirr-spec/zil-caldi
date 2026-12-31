@@ -14,12 +14,13 @@ export class HostGame {
   private timer: ReturnType<typeof setTimeout> | undefined;
   private state: GameState | null = null;
   private answers: Record<string, Answer> = {};
+  private readonly photos = new Map<string, Promise<string | null>>();
   private closing = false;
   private stopped = false;
 
   private constructor(
     readonly code: string,
-    private readonly uid: string,
+    readonly uid: string,
     private readonly questions: PlayQuestion[],
     private names: Record<string, string>,
     private rounds: Array<Record<string, Graded> | undefined>,
@@ -124,7 +125,20 @@ export class HostGame {
     }
     // A refresh between "time is over" and the points: finish the points now.
     if (state.phase === 'closed' && !this.closing) void this.grade(state);
+    this.photoOf(this.questions[state.index + 1])?.catch(() => undefined); // ready before the next question opens
     this.emit();
+  }
+
+  /** The teacher's photo of an own question. */
+  private photoOf(question: PlayQuestion | undefined): Promise<string | null> | undefined {
+    const place = question?.photo;
+    if (!place) return undefined;
+    const known = this.photos.get(place);
+    if (known) return known;
+    const photo = get(ref(db, `ownPhotos/${this.uid}/${place}`)).then((snap) => snap.val() as string | null);
+    this.photos.set(place, photo);
+    photo.catch(() => this.photos.delete(place));
+    return photo;
   }
 
   private listenAnswers(index: number) {
@@ -206,8 +220,10 @@ export class HostGame {
     const index = state.index + 1;
     const question = this.questions[index];
     const { type, prompt, options } = question;
-    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, ...(this.teamCount ? { teams: this.teamCount } : {}), question: { type, prompt, options, label: labelOf(question, state.title), ...(question.own ? { own: true } : {}), ...(question.pic ? { pic: question.pic } : {}) }, startedAt: serverTimestamp() };
-    await update(this.at(''), { state: nextState, 'live/answered': 0 });
+    const photo = (await this.photoOf(question)) ?? null;
+    const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, ...(this.teamCount ? { teams: this.teamCount } : {}), question: { type, prompt, options, label: labelOf(question, state.title), ...(question.own ? { own: true } : {}), ...(question.pic ? { pic: question.pic } : {}), ...(photo ? { photo: true } : {}) }, startedAt: serverTimestamp() };
+    // Only the open question's photo is in the game, and it comes together with the question.
+    await update(this.at(''), { state: nextState, photo, 'live/answered': 0 });
   }
 
   /** The end: every student gets their own result per learning outcome, next to the class result without names. */

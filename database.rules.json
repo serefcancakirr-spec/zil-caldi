@@ -58,9 +58,21 @@
             "correct": { ".validate": "newData.val() === 0 || newData.val() === 1" },
             "explanation": { ".validate": "newData.isString() && newData.val().length <= 250" },
             "topic": { ".validate": "newData.isString() && newData.val().length <= 50" },
+            "photo": { ".validate": "newData.isString() && newData.val().matches(/^([1-9]|[1-4][0-9]|50)$/)" },
             "at": { ".validate": "newData.isNumber() && newData.val() <= now" },
             "$other": { ".validate": false }
           }
+        }
+      }
+    },
+
+    // The photos of these questions: 50 places for each teacher, each one small picture written as text.
+    "ownPhotos": {
+      "$uid": {
+        "$place": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid && root.child('teachers').child(auth.uid).val() === true",
+          ".validate": "$place.matches(/^([1-9]|[1-4][0-9]|50)$/) && newData.isString() && newData.val().beginsWith('data:image/jpeg;base64,') && newData.val().length <= 130000"
         }
       }
     },
@@ -104,6 +116,8 @@
         "state": { ".read": "auth != null" },
         "lobby": { ".read": "auth != null" },
         "live": { ".read": "auth != null" },
+        // The photo of the open question; gone with the next question or the game.
+        "photo": { ".read": "auth != null", ".validate": "newData.isString() && newData.val().beginsWith('data:image/jpeg;base64,') && newData.val().length <= 130000" },
 
         // A student adds only their own nickname, once.
         "players": {

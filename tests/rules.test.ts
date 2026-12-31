@@ -93,6 +93,19 @@ test('own questions: only the teacher who wrote them, only complete ones', async
   await no(get(own(a, teacher.uid)), 'a student reads');
   await no(get(ref(teacher.db, 'own')), 'reads everyone’s');
   assert.equal(Object.keys((await get(ref(teacher.db, `own/${teacher.uid}/9-ingilizce`))).val()).length, 2);
+  // Photos: 50 places, only the teacher's own, only a small JPEG text; the question and its photo are written together.
+  const jpeg = 'data:image/jpeg;base64,AAAA';
+  const photo = (who: typeof a, uid: string, place = '7') => ref(who.db, `ownPhotos/${uid}/${place}`);
+  await no(set(photo(a, a.uid), jpeg), 'a student keeps a photo');
+  await no(set(photo(other, teacher.uid), jpeg), 'a photo for another teacher');
+  for (const place of ['0', '51', '07', 'x']) await no(set(photo(teacher, teacher.uid, place), jpeg), `place ${place}`);
+  for (const bad of ['http://example.com/a.jpg', 'data:image/svg+xml;base64,AAAA', 5, `${jpeg}${'A'.repeat(130000)}`]) await no(set(photo(teacher, teacher.uid), bad), 'not a small JPEG');
+  await no(set(own(teacher, teacher.uid), { ...fine, photo: '51' }), 'a place that is not there');
+  await update(ref(teacher.db), { [`own/${teacher.uid}/9-ingilizce/q1`]: { ...fine, photo: '50' }, [`ownPhotos/${teacher.uid}/50`]: jpeg });
+  await no(get(photo(other, teacher.uid, '50')), 'another teacher sees the photo');
+  await no(get(photo(a, teacher.uid, '50')), 'a student sees the photo');
+  assert.equal((await get(photo(teacher, teacher.uid, '50'))).val(), jpeg);
+  await remove(photo(teacher, teacher.uid, '50'));
   await remove(own(teacher, teacher.uid));
   await remove(own(teacher, teacher.uid, 'q2'));
 });

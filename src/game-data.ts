@@ -13,7 +13,7 @@ export type GameState = {
   fun?: boolean;
   nextFun?: boolean;
   title: string;
-  question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string; own?: boolean; pic?: Pic };
+  question?: { type: 'mc' | 'tf'; prompt: string; options: string[]; label: string; own?: boolean; pic?: Pic; photo?: boolean };
   startedAt?: number;
   durationMs?: number;
   /** Only from 'reveal' on. */

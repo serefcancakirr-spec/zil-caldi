@@ -8,6 +8,7 @@ import { allowSound, ring } from './ring.ts';
 import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
 import { Bell, Brand, Message, Offline, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
 import { Picture } from './picture.tsx';
+import { LivePhoto } from './photo.tsx';
 
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
 
@@ -68,6 +69,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     );
 
   const q = state.question;
+  const photo = q?.photo && <LivePhoto key={state.index} code={code} className="b-pic" />;
   const number = numberText(state);
   let body;
   if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} teams={teams ?? []} />;
@@ -75,7 +77,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
     body = (
       <>
         <Brand right={number} />
-        <BoardQuestion question={q} />
+        <BoardQuestion question={q} photo={photo} />
         <div className="b-foot">
           <TimeBar left={state.phase === 'closed' ? 0 : left} of={state.durationMs ?? 0} />
           {state.phase === 'closed' ? (
@@ -107,10 +109,10 @@ function Shown({ code, back }: { code: string; back: () => void }) {
       <>
         <Brand right={number} />
         <h1 style={{ fontSize: sizeOf(q.options[state.correct ?? 0].length, [[24, '3.2em'], [45, '2.3em'], [9999, '1.8em']]) }}>Doğru cevap: {q.options[state.correct ?? 0]}</h1>
-        {q.pic ? (
+        {q.pic || photo ? (
           <div className="b-shown">
             <div className="card slate">
-              <Picture of={q.pic} className="b-pic" />
+              {q.pic ? <Picture of={q.pic} className="b-pic" /> : photo}
             </div>
             {bars}
           </div>

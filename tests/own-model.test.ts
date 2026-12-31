@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { byTarget, labelOf, ownTargets, prepare, type Pool } from '../src/game-model.ts';
 import { reportText } from '../src/report-model.ts';
-import { checkDraft, draftOf, emptyDraft, ownList, pickLesson, seedOf, type OwnSaved } from '../src/own-model.ts';
+import { checkDraft, draftOf, emptyDraft, ownList, pickLesson, seedOf, type OwnSaved, changesFor, freePlace, usedPlaces } from '../src/own-model.ts';
 
 const good = { ...emptyDraft(), prompt: '  Ali plays\n\n\n\nfootball. ', options: ['a', ' b ', 'c', 'd'], right: 1 };
 test('checking the form', () => {
@@ -53,4 +53,22 @@ test('the list: newest first, broken ones left out', () => {
 test('the copied list of reports holds no names or account codes', () => {
   const text = reportText([{ uid: 'SECRET', kind: 'typo', pool: '9-matematik', prompt: 'Soru?', theme: 'Sayılar', note: 'eksik harf', at: 1, place: '9. sınıf Matematik · Sayılar' }]);
   assert.equal(text, 'Zil Çaldı: 1 soru bildirildi. Kontrol edip düzelt.\n\n1) Yazım hatası\nYer: 9. sınıf Matematik · Sayılar (9-matematik)\nSoru: Soru?\nÖğretmenin notu: eksik harf');
+});
+
+test('photos: a free place, the same place for a new photo, and nothing left behind', () => {
+  const q = { type: 'mc' as const, prompt: 'Soru', options: ['a', 'b', 'c', 'd'], at: 1 };
+  const all = { '9-fizik': { k1: { ...q, photo: '1' }, k2: q }, '10-tarih': { k3: { ...q, photo: '3' } } };
+  assert.deepEqual([...usedPlaces(all)], ['1', '3']);
+  assert.equal(freePlace(all), '2');
+  assert.equal(freePlace(null), '1');
+  const data = 'data:image/jpeg;base64,AAAA';
+  assert.deepEqual(changesFor('u', '9-fizik', 'k2', q, { data }, all), { 'own/u/9-fizik/k2': { ...q, photo: '2' }, 'ownPhotos/u/2': data });
+  assert.deepEqual(changesFor('u', '9-fizik', 'k1', q, { data }, all), { 'own/u/9-fizik/k1': { ...q, photo: '1' }, 'ownPhotos/u/1': data }, 'the new photo takes the old place');
+  assert.deepEqual(changesFor('u', '9-fizik', 'k1', q, { place: '1' }, all), { 'own/u/9-fizik/k1': { ...q, photo: '1' } }, 'the photo is not written again');
+  assert.deepEqual(changesFor('u', '9-fizik', 'k1', q, undefined, all), { 'own/u/9-fizik/k1': q, 'ownPhotos/u/1': null }, 'taken off');
+  assert.deepEqual(changesFor('u', '9-fizik', 'k1', null, undefined, all), { 'own/u/9-fizik/k1': null, 'ownPhotos/u/1': null }, 'deleted with its question');
+  assert.deepEqual(changesFor('u', '9-fizik', 'k2', null, undefined, all), { 'own/u/9-fizik/k2': null });
+  const full = { '9-fizik': Object.fromEntries(Array.from({ length: 50 }, (_, i) => [`k${i}`, { ...q, photo: `${i + 1}` }])) };
+  assert.equal(freePlace(full), undefined);
+  assert.throws(() => changesFor('u', '9-fizik', 'new', q, { data }, full));
 });
