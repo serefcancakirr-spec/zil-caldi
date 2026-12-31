@@ -173,3 +173,20 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .b-teams li { display: grid; grid-template-columns: 1.2em 6em 1fr 2.8em; align-items: center; gap: .5em; font-size: 2.7em; font-weight: 800; } .b-teams li i { display: block; min-width: .2em; height: .75em; border-radius: .2em; } .b-teams li > :last-child { text-align: right; }
 @media (prefers-reduced-motion: reduce) { .time-bar div { transition: none; } }
 .fun .block { margin-top: 18px; }
+
+/* The class result on paper: only there when it is printed or saved as a PDF */
+.paper { display: none; }
+@page { size: A4; margin: 13mm 15mm; }
+@media print {
+  :root:has(.paper) { color-scheme: light; }
+  html:has(.paper), body:has(.paper) { margin: 0; padding: 0; min-height: 0; background: #fff; }
+  body:has(.paper) > :not(.paper) { display: none; }
+  .paper { display: block; color: #111; font: 500 11pt/1.3 'Baloo 2', sans-serif; print-color-adjust: exact; -webkit-print-color-adjust: exact; overflow-wrap: anywhere; }
+  .paper h1 { margin: 0; font-size: 21pt; line-height: 1.15; } .paper h2 { margin: 5mm 0 1.5mm; font-size: 14pt; break-after: avoid; } .paper p { margin: 0; white-space: pre-line; } .paper small { font-size: 9.5pt; color: #444; }
+  .paper header { display: flex; justify-content: space-between; align-items: center; gap: 8mm; padding-bottom: 3mm; border-bottom: 2px solid #111; }
+  .paper-name { display: flex; flex: none; align-items: center; gap: 2mm; font-weight: 700; } .paper-name img { width: 7mm; height: 7mm; }
+  .paper-facts { display: flex; gap: 12mm; margin-top: 4mm; } .paper-facts b { display: block; font-size: 17pt; line-height: 1.2; }
+  .paper-row { display: grid; grid-template-columns: 1fr 34mm 32mm; gap: 4mm; align-items: center; padding: 2mm 0; border-bottom: 1px solid #bbb; break-inside: avoid; }
+  .paper-bar { display: block; height: 3mm; border: 1px solid #111; border-radius: 2mm; overflow: hidden; } .paper-bar i { display: block; height: 100%; background: #24493d; } .paper-weak { font-weight: 700; }
+  .paper-question { margin-bottom: 2.5mm; padding: 2.5mm 3.5mm; border: 1px solid #999; border-radius: 2mm; break-inside: avoid; }
+}

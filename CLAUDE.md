@@ -19,6 +19,8 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- "Sonucu PDF yap" (31 Dec 2026; samples and 1A 2A approved): `src/result-paper.tsx`, on the teacher's end screen. An A4 sheet (`.paper`, print styles at the end of `style.css`) for the
+  print page of the browser: totals, outcomes or topics (below 60% "Tekrar edilmeli"), the three most missed questions. Never nicknames or the ranking; nothing is stored. Test: `game`.
 - "Hata bildir" (31 Dec 2026; samples and 1A 2A approved): only teachers report, about ready and fun questions (not own ones), on the tablet after the answer and at the end of a game
   (`src/reports.tsx`, `src/report-model.ts`). Kept in `reports/<id>` {uid, kind, pool, prompt, theme, outcome?, note?, at}; a teacher only writes, only the owner reads and deletes
   (NEW DATABASE RULES, pasted once by the teacher). The owner sees names from `profiles`; "Listeyi kopyala" leaves out names and uids. When the teacher pastes such a list: check each question,

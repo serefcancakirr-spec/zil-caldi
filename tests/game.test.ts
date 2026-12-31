@@ -178,6 +178,29 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   assert.match(await teacher.locator('[data-testid=targets]').innerText(), /MAT\.9\.1\.\d/);
   assert.equal(await teacher.getByText(/^(Film ve Dizi|Müzik|Spor|Oyunlar|İlginç Bilgiler|Türk Sineması)/).count(), 0);
   await shot(teacher, '13-ogretmen-rapor');
+  // The class result as a PDF: the sheet alone, without nicknames; the window for it stays open meanwhile.
+  await teacher.evaluate(() => Object.assign(window, { print: () => document.body.setAttribute('data-printed', document.title) }));
+  await teacher.getByRole('button', { name: 'Sonucu PDF yap' }).click();
+  await teacher.getByLabel('Sınıf ya da not (istersen)').fill('9-A, 1. tekrar');
+  await shot(teacher, '13b-pdf-penceresi');
+  await teacher.getByRole('button', { name: 'PDF sayfasını aç' }).click();
+  assert.match((await teacher.getAttribute('body', 'data-printed')) ?? '', /^Zil Çaldı - 9\. sınıf Matematik - \d+ \S+ \d{4}$/);
+  await teacher.pdf({ path: new URL('./out/sonuc.pdf', import.meta.url).pathname, preferCSSPageSize: true });
+  await teacher.emulateMedia({ media: 'print' });
+  assert.equal(await teacher.getByRole('button', { includeHidden: false }).count(), 0, 'only the sheet is printed');
+  const sheet = (await teacher.locator('.paper').innerText()) as string;
+  assert.match(sheet, /9-A, 1\. tekrar · /);
+  assert.match(sheet, /29\s+oyuncu/);
+  assert.match(sheet, /\b5\s+soru/, 'fun questions do not count');
+  assert.match(sheet, /MAT\.9\.1\.\d/);
+  assert.match(sheet, /Tekrar edilmeli/);
+  assert.match(sheet, /En çok yanlış yapılan sorular/);
+  const nicknames = Object.values((await peek(`games/${code}/host/names`)) as Record<string, string>);
+  assert.ok(nicknames.length === 29 && nicknames.every((name) => !sheet.includes(name)), 'no nicknames');
+  await teacher.emulateMedia({ media: 'screen' });
+  await teacher.getByRole('button', { name: 'Kapat', exact: true }).click();
+  assert.equal(await teacher.locator('.paper').count(), 0);
+  assert.equal(await teacher.title(), 'Zil Çaldı');
 
   // The database agrees: totals are the sum of the graded rounds, and no answer was refused.
   const game = await peek(`games/${code}`);

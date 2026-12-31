@@ -8,6 +8,7 @@ import { numberText } from './game-data.ts';
 import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
 import { ReportButton, ReportList } from './reports.tsx';
+import { ResultPaper } from './result-paper.tsx';
 import { SoloQr, JoinQr } from './qr.tsx';
 import { ownList, pickLesson, seedOf, type OwnAll, type Source } from './own-model.ts';
 import { OwnQuestions } from './own-questions.tsx';
@@ -480,9 +481,10 @@ function Running({ uid, view, game, again }: { uid: string; view: HostView; game
               ))}
             </section>
           )}
-          <p className="small">Oyunu kapatınca bu sonuçlar silinir.</p>
+          {targets.length > 0 && <ResultPaper view={view} game={game} />}
+          <p className="small">Oyunu kapatınca bu sonuçlar silinir. {targets.length > 0 && 'Saklamak istersen önce PDF yap.'}</p>
           {weak.length > 0 && (
-            <button className="btn" onClick={() => void again(weak.map((t) => t.target))}>
+            <button className="btn light" onClick={() => void again(weak.map((t) => t.target))}>
               Zorlanılanlardan yeni oyun hazırla
             </button>
           )}
