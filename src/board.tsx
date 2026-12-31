@@ -4,6 +4,7 @@ import { numberText, type GameState, type Live } from './game-data.ts';
 import { cleanCode, showCode, showPoints } from './game-model.ts';
 import { siteAddress } from './qr.tsx';
 import { allowSound, ring } from './ring.ts';
+import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
 import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useAwake, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 const shortAddress = () => siteAddress().replace(/^https?:\/\//, '').replace(/\/$/, '');
@@ -63,6 +64,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
   const state = useValue<GameState>(`games/${code}/state`);
   const live = useValue<Live>(`games/${code}/live`);
   const names = useValue<string[]>(`games/${code}/lobby/names`);
+  const teams = useValue<number[]>(`games/${code}/lobby/teams`);
   const left = useTimeLeft(state?.phase === 'question' ? state.startedAt : undefined, state?.durationMs);
   const rung = useRef(-1);
   useEffect(() => {
@@ -84,7 +86,7 @@ function Shown({ code, back }: { code: string; back: () => void }) {
   const q = state.question;
   const number = numberText(state);
   let body;
-  if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} />;
+  if (state.phase === 'lobby') body = <Lobby code={code} state={state} names={names ?? []} teams={teams ?? []} />;
   else if ((state.phase === 'question' || state.phase === 'closed') && q) {
     const longest = Math.max(...q.options.map((o) => o.length));
     // A long text goes over the whole width with the options under it; a list of short lines stays on the left.
@@ -141,13 +143,42 @@ function Shown({ code, back }: { code: string; back: () => void }) {
         </p>
       </>
     );
-  } else if (state.phase === 'ranking' || state.phase === 'end') {
-    const end = state.phase === 'end';
-    const done = state.no ?? state.index + 1;
-    const leftOver = (state.total ?? state.count) - done;
+  } else if ((state.phase === 'ranking' || state.phase === 'end') && state.teamRows) {
+    const end = state.phase === 'end', rows = state.teamRows;
+    const first = end && rows.filter((row) => row.rank === 1).length === 1 ? rows[0].team : undefined;
+    const most = Math.max(1, ...rows.map((row) => row.points));
     body = (
       <>
-        <Brand right={end ? state.title : `${done} soru bitti, ${state.nextFun ? 'sırada eğlence molası' : `${leftOver} soru kaldı`}`} />
+        <Brand right={end ? state.title : rankingText(state)} />
+        <div className="card slate b-teams">
+          <h1 className={first === undefined ? '' : 'team-name'} style={{ color: first === undefined ? undefined : TEAMS[first].colour }}>
+            {first !== undefined && <TeamIcon team={first} />}
+            {end ? winnersText(rows) : 'Takımlar'}
+          </h1>
+          <ol>
+            {rows.map((row) => (
+              <li key={row.team} style={{ color: TEAMS[row.team].colour }}>
+                <span>{row.rank}.</span>
+                <span className="team-name">
+                  <TeamIcon team={row.team} />
+                  {TEAMS[row.team].name}
+                </span>
+                <span>
+                  <i style={{ width: `${(row.points / most) * 100}%`, background: TEAMS[row.team].colour }} />
+                </span>
+                <span>{showAverage(row.points)}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <p className="b-explain">{end ? `En çok puan toplayanlar: ${(state.top ?? []).map((row) => `${row.name} ${showPoints(row.total)}`).join(' · ')}` : 'Takım puanı, takımdaki herkesin puanının ortalamasıdır.'}</p>
+      </>
+    );
+  } else if (state.phase === 'ranking' || state.phase === 'end') {
+    const end = state.phase === 'end';
+    body = (
+      <>
+        <Brand right={end ? state.title : rankingText(state)} />
         <div className="card slate b-top">
           <h1>{end ? 'Tebrikler!' : 'Tahtaya kalkanlar'}</h1>
           <ol>
@@ -172,15 +203,20 @@ function Shown({ code, back }: { code: string; back: () => void }) {
   );
 }
 
-function Lobby({ code, state, names }: { code: string; state: GameState; names: string[] }) {
+const rankingText = (state: GameState): string => {
+  const done = state.no ?? state.index + 1;
+  return `${done} soru bitti, ${state.nextFun ? 'sırada eğlence molası' : `${(state.total ?? state.count) - done} soru kaldı`}`;
+};
+
+function Lobby({ code, state, names, teams }: { code: string; state: GameState; names: string[]; teams: number[] }) {
   const [qr, setQr] = useState('');
   useEffect(() => {
     QRCode.toDataURL(`${siteAddress()}#/oyna/${code}`, { margin: 1, width: 480, color: { dark: '#1C3D31', light: '#ffffff' } }).then(setQr, () => undefined);
   }, [code]);
   return (
     <>
-      <Brand right={`${state.title} · ${state.total ?? state.count} soru`} />
-      <div className="card b-code">
+      <Brand right={`${state.title} · ${state.total ?? state.count} soru${state.teams ? ` · ${state.teams} takım` : ''}`} />
+      <div className={`card b-code ${state.teams ? 'small-qr' : ''}`}>
         <div>
           <h1>Karekodu okut ya da siteye girip kodu yaz</h1>
           <p className="b-address">{shortAddress()}</p>
@@ -188,11 +224,28 @@ function Lobby({ code, state, names }: { code: string; state: GameState; names: 
         </div>
         {qr && <img src={qr} alt="Oyuna katılma karekodu" />}
       </div>
-      <div className={`b-names ${names.length > 24 ? 'many' : ''}`}>
-        {names.map((name) => (
-          <span key={name}>{name}</span>
-        ))}
-      </div>
+      {state.teams ? (
+        <div key={names.join()} ref={fitted} className="b-lobby-teams" style={{ gridTemplateColumns: `repeat(${state.teams}, 1fr)` }}>
+          {TEAMS.slice(0, state.teams).map((team, i) => {
+            const mine = names.filter((_, n) => teams[n] === i);
+            return (
+              <section className="card" key={team.name} style={{ borderColor: team.colour }}>
+                <h2 className="team-name" style={{ color: team.colour }}>
+                  <TeamIcon team={i} /> {team.name}
+                </h2>
+                <p>{mine.join(', ')}</p>
+                <span className="size">{mine.length} kişi</span>
+              </section>
+            );
+          })}
+        </div>
+      ) : (
+        <div className={`b-names ${names.length > 24 ? 'many' : ''}`}>
+          {names.map((name) => (
+            <span key={name}>{name}</span>
+          ))}
+        </div>
+      )}
       <p className="b-ready">{names.length === 0 ? 'İlk katılan sen ol!' : `${names.length} kişi hazır`}</p>
     </>
   );

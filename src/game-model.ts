@@ -80,6 +80,21 @@ export const standings = (names: Record<string, string>, rounds: Array<Record<st
   return rows;
 };
 
+/** The team for someone who joins now: the smallest one, so that the teams stay equal. */
+export const nextTeam = (teamOf: Record<string, number>, count: number): number => {
+  const sizes = Array.from({ length: count }, (_, team) => Object.values(teamOf).filter((t) => t === team).length);
+  return sizes.indexOf(Math.min(...sizes));
+};
+export type TeamRow = { team: number; points: number; rank: number };
+/** Teams with at least one student, best first. Points = the average of the members (one decimal), so that a bigger team has no advantage. */
+export const teamStandings = (rows: Array<{ uid: string; total: number }>, teamOf: Record<string, number>, count: number): TeamRow[] => {
+  const out = Array.from({ length: count }, (_, team) => {
+    const mine = rows.filter((row) => teamOf[row.uid] === team);
+    return { team, size: mine.length, points: Math.round((mine.reduce((sum, row) => sum + row.total, 0) / mine.length) * 10) / 10 };
+  }).filter((row) => row.size > 0);
+  return out.map(({ team, points }) => ({ team, points, rank: 1 + out.filter((other) => other.points > points).length })).sort((a, b) => a.rank - b.rank || a.team - b.team);
+};
+
 export type Hard = { index: number; prompt: string; answer: string; right: number; answered: number };
 /** Questions with at least one wrong answer, the lowest share of right answers first. */
 export const hardest = (questions: PlayQuestion[], rounds: Array<Record<string, Graded> | undefined>, limit = 3): Hard[] =>

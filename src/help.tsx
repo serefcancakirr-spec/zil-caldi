@@ -3,7 +3,7 @@ import { goHome } from './back.tsx';
 import { Brand } from './look.tsx';
 
 const STEPS: [string, string][] = [
-  ['Oyunu tabletinde aç', 'Sınıfı, dersi ve yazılıda çıkacak konuları seç. İstersen araya eğlence soruları koy. “Oyunu aç” düğmesine dokun.'],
+  ['Oyunu tabletinde aç', 'Sınıfı, dersi ve yazılıda çıkacak konuları seç. İstersen sınıfı takımlara ayır, araya eğlence soruları koy. “Oyunu aç” düğmesine dokun.'],
   ['Tahtayı hazırla', 'Tahtanın tarayıcısında tablette yazan adresi aç, 6 rakamlı kodu yaz.'],
   ['Öğrenciler katılsın', 'Tahtadaki karekodu okutup takma ad yazarlar. Hesap açmazlar, gerçek adlarını yazmazlar.'],
   ['Zili çal', 'Soru tahtada, cevap düğmeleri telefonda. Oyunu tabletten sen ilerletirsin.'],

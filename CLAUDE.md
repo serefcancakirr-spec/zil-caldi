@@ -19,6 +19,10 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- Team race (31 Dec 2026; samples and 1A 2A 3A approved): "Takım yarışı" on the teacher's setup (off / 2 / 3 / 4). Teams Tebeşir, Silgi, Cetvel, Pergel (`src/teams.tsx`: name,
+  colour, drawing). `nextTeam` puts everyone who joins in the smallest team; team points = average of the members, one decimal (`teamStandings`). During the game the board
+  shows only the teams, at the end also the best three students. Who is in which team: `host/teams`, `lobby/teams` (same order as the names), `results/<uid>/team…`. No new database
+  rules. Tests: `tests/teams.test.ts`.
 - Install as an app (teacher's wish, 31 Dec 2026): `public/manifest.webmanifest`, icons from `node scripts/make-icons.cjs`, `src/install.tsx` ("Uygulama olarak yükle" on the
   first page and the teacher's page; steps where the browser offers nothing). `pwa/plugin.ts` writes `sw.js` from `pwa/sw.js` at build time. A page always comes from the net
   first, so there is no update notice; an open game keeps its files. Phones in class save only the core and the questions they use; the installed app saves every subject.

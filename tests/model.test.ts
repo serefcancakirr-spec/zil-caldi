@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { parseOwn } from '../scripts/own-questions.ts';
-import { byTarget, ownTargets, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
+import { byTarget, nextTeam, teamStandings, ownTargets, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
 
 const dir = new URL('../src/questions/', import.meta.url);
 const pools = readdirSync(dir).filter((f) => f !== 'index.json').map((f) => ({ id: f.replace('.json', ''), pool: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Pool }));
@@ -58,6 +58,18 @@ test('results per learning outcome and hardest questions', () => {
     { target: 'T|X.9.1.2', right: 0, of: 1 },
     { target: 'T|X.9.1.1', right: 1, of: 2 },
   ]);
+});
+
+test('teams: equal in size, points are the average, a full tie shares the rank', () => {
+  const teamOf: Record<string, number> = {};
+  for (const uid of 'abcdefghij') teamOf[uid] = nextTeam(teamOf, 4);
+  assert.deepEqual([0, 1, 2, 3].map((t) => Object.values(teamOf).filter((x) => x === t).length), [3, 3, 2, 2]);
+  delete teamOf.c; // someone leaves team 2: the next one goes there
+  assert.equal(nextTeam(teamOf, 4), 2);
+  const rows = [{ uid: 'a', total: 20 }, { uid: 'b', total: 19 }, { uid: 'c', total: 0 }, { uid: 'd', total: 10 }];
+  assert.deepEqual(teamStandings(rows, { a: 0, b: 1, c: 1, d: 2 }, 4), [{ team: 0, points: 20, rank: 1 }, { team: 2, points: 10, rank: 2 }, { team: 1, points: 9.5, rank: 3 }]);
+  assert.deepEqual(teamStandings(rows.slice(0, 2).map((r) => ({ ...r, total: 7 })), { a: 0, b: 1 }, 2).map((r) => r.rank), [1, 1]);
+  assert.deepEqual(teamStandings(rows, {}, 0), []);
 });
 
 test('names and codes', () => {

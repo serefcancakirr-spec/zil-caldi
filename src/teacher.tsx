@@ -9,6 +9,7 @@ import { HostGame, type HostView } from './host-game.ts';
 import { addPlayed, FUN, GRADES, loadFun, loadPool, POOLS, readPlayed } from './question-pools.ts';
 import { SoloQr, JoinQr } from './qr.tsx';
 import { InstallApp } from './install.tsx';
+import { showAverage, TeamIcon, TEAMS, winnersText } from './teams.tsx';
 import { Brand, Message, Offline, Picks, TimeBar, useAwake, useTimeLeft, useValue, Prompt } from './shared.tsx';
 import { AskToJoin, hasAsked, Invite, noteAsked, TeacherList, type Request } from './teachers.tsx';
 
@@ -137,12 +138,12 @@ function Desk({ uid }: { uid: string }) {
       key={preset?.poolId ?? ''}
       preset={preset}
       error={error}
-      start={async (poolId, pool, targets, count, seconds, fun) => {
+      start={async (poolId, pool, targets, count, seconds, fun, teams) => {
         setError('');
         try {
           const lesson = pickQuestions(pool, targets, count, readPlayed());
           const questions = fun ? withFun(lesson, await loadFun(), fun, readPlayed(FUN)) : lesson;
-          game.current = await HostGame.create(uid, poolId, { title: `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, setView);
+          game.current = await HostGame.create(uid, poolId, { title: `${pool.grade}. sınıf ${pool.subject}`, questions, outcomes: pool.outcomes }, seconds, teams, setView);
           addPlayed(lesson.map((q) => q.prompt));
           addPlayed(questions.filter((q) => q.fun).map((q) => q.prompt), FUN);
         } catch {
@@ -153,7 +154,7 @@ function Desk({ uid }: { uid: string }) {
   );
 }
 
-type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number, fun: Level | null) => Promise<void>;
+type Start = (poolId: string, pool: Pool, targets: string[], count: number, seconds: number, fun: Level | null, teams: number) => Promise<void>;
 
 function Setup({ owner, waiting, people, preset, error, start }: { owner: boolean; waiting: number; people: () => void; preset: Preset | null; error: string; start: Start }) {
   const [grade, setGrade] = useState(preset?.poolId.split('-')[0] ?? '');
@@ -162,6 +163,7 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
   const [chosen, setChosen] = useState<Set<string>>(new Set(preset?.targets));
   const [count, setCount] = useState(10);
   const [seconds, setSeconds] = useState(30);
+  const [teams, setTeams] = useState(0);
   const [fun, setFun] = useState(false);
   /** Empty until the teacher chooses another level than the usual one of the grade. */
   const [level, setLevel] = useState<Level | null>(null);
@@ -257,6 +259,10 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
         <>
           <Picks label="Soru sayısı" values={[5, 10, 15, 20]} value={count} show={String} choose={setCount} />
           <Picks label="Soru başına süre" values={[20, 30, 45, 60, 90]} value={seconds} show={(s) => `${s} sn`} choose={setSeconds} />
+          <section className="card team-setup">
+            <Picks label="Takım yarışı" values={[0, 2, 3, 4]} value={teams} show={(n) => (n ? `${n} takım` : 'Kapalı')} choose={setTeams} />
+            <p className="small">Uygulama katılanları takımlara eşit dağıtır. Takım puanı, üyelerin puan ortalamasıdır.</p>
+          </section>
           <section className="card fun">
             <label className="check">
               <input type="checkbox" checked={fun} onChange={() => setFun(!fun)} />
@@ -273,7 +279,7 @@ function Setup({ owner, waiting, people, preset, error, start }: { owner: boolea
               disabled={busy || available === 0}
               onClick={async () => {
                 setBusy(true);
-                await start(poolId, pool, [...chosen], count, seconds, fun ? (level ?? levelFor(grade)) : null);
+                await start(poolId, pool, [...chosen], count, seconds, fun ? (level ?? levelFor(grade)) : null, teams);
                 setBusy(false);
               }}
             >
@@ -368,6 +374,19 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
       {state.phase === 'end' && (
         <>
           <h1>Oyun bitti</h1>
+          {state.teamRows && (
+            <section className="card block" data-testid="team-rows">
+              <h2>{winnersText(state.teamRows)}</h2>
+              {state.teamRows.map((row) => (
+                <div className="line" key={row.team}>
+                  <span className="team-name">
+                    {row.rank}. <TeamIcon team={row.team} /> {TEAMS[row.team].name}
+                  </span>
+                  <strong>{showAverage(row.points)}</strong>
+                </div>
+              ))}
+            </section>
+          )}
           <section className="block" data-testid="targets">
             <h2>{targets.some((t) => t.outcome) ? 'Öğrenme çıktılarına göre sınıf' : 'Konulara göre sınıf'}</h2>
             {targets.map((t) => (
@@ -415,7 +434,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
           <h2>{players.length === 0 ? 'Henüz katılan yok' : `${players.length} kişi oyunda`}</h2>
           <div className="people">
             {players.map(([uid, name]) => (
-              <Person key={uid} name={name} remove={() => void game.kick(uid)} />
+              <Person key={uid} name={name} team={view.teamOf[uid]} remove={() => void game.kick(uid)} />
             ))}
           </div>
         </section>
@@ -443,7 +462,7 @@ function Running({ view, game, again }: { view: HostView; game: HostGame; again:
   );
 }
 
-function Person({ name, remove }: { name: string; remove: () => void }) {
+function Person({ name, team, remove }: { name: string; team?: number; remove: () => void }) {
   const [sure, setSure] = useState(false);
   return sure ? (
     <span className="person">
@@ -455,7 +474,7 @@ function Person({ name, remove }: { name: string; remove: () => void }) {
   ) : (
     <span className="person">
       <button aria-label={`${name}, oyundan çıkar`} onClick={() => setSure(true)}>
-        {name} <b aria-hidden="true">×</b>
+        {team !== undefined && <TeamIcon team={team} />} {name} <b aria-hidden="true">×</b>
       </button>
     </span>
   );

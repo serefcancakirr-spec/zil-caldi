@@ -138,5 +138,14 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .b-top li:last-child { border-bottom: 0; }
 .b-top li span:first-child { width: 1.4em; } .b-top li span:nth-child(2) { flex: 1; overflow-wrap: anywhere; }
 .b-top .first { color: var(--yellow); }
+/* Team race */
+.team-tag, .team-name { display: inline-flex; align-items: center; gap: .35em; } .team-tag { padding: 4px 14px; border: 2px solid; border-radius: 10px; font-weight: 800; }
+.team-setup .small { margin-top: 10px; }
+.own-team { align-items: center; gap: 4px; } .own-team h2 { font-size: 34px; line-height: 1.1; }
+.b-code.small-qr img { width: 11em; height: 11em; } .b-code.small-qr .b-digits { font-size: 6em; }
+.b-lobby-teams { flex: 1; min-height: 0; display: grid; gap: 1em; } .b-lobby-teams .card { display: flex; flex-direction: column; padding: .6em 1em; min-width: 0; }
+.b-lobby-teams h2 { font-size: 2.1em; line-height: 1.15; } .b-lobby-teams p { font-size: calc(1.6em * var(--fit, 1)); line-height: 1.3; overflow-wrap: anywhere; } .b-lobby-teams .size { font-size: 1.4em; margin-top: auto; color: #cfe0d8; }
+.b-teams { flex: 1; min-height: 0; display: flex; flex-direction: column; } .b-teams ol { flex: 1; padding: 0; list-style: none; display: flex; flex-direction: column; justify-content: space-evenly; }
+.b-teams li { display: grid; grid-template-columns: 1.2em 6em 1fr 2.8em; align-items: center; gap: .5em; font-size: 2.7em; font-weight: 800; } .b-teams li i { display: block; min-width: .2em; height: .75em; border-radius: .2em; } .b-teams li > :last-child { text-align: right; }
 @media (prefers-reduced-motion: reduce) { .time-bar div { transition: none; } }
 .fun .block { margin-top: 18px; }

@@ -6,6 +6,7 @@ import { numberText, type GameState, type OwnTarget, type Result } from './game-
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
 import { InstallApp } from './install.tsx';
 import { keepGame, lastGame, practiceLink } from './last-game.ts';
+import { showAverage, TeamIcon, TEAMS, TeamTag } from './teams.tsx';
 import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 export function Student({ code }: { code: string }) {
@@ -84,6 +85,7 @@ function InGame({ code, uid }: { code: string; uid: string }) {
   const state = useValue<GameState>(`games/${code}/state`);
   const player = useValue<{ name: string }>(`games/${code}/players/${uid}`);
   const result = useValue<Result>(`games/${code}/results/${uid}`);
+  const lobby = useValue<{ names?: string[]; teams?: number[] }>(state?.phase === 'lobby' && state.teams ? `games/${code}/lobby` : null);
   const [wasIn, setWasIn] = useState(false);
   useEffect(() => {
     if (player) setWasIn(true);
@@ -122,7 +124,8 @@ function InGame({ code, uid }: { code: string; uid: string }) {
   if (state === null && kept)
     return (
       <Message title="Oyun kapandı">
-        <Score result={kept} />
+        {kept.team !== undefined && <TeamTag team={kept.team} />}
+        <Score result={kept} end />
         <Targets result={kept} />
         {again}
       </Message>
@@ -138,9 +141,10 @@ function InGame({ code, uid }: { code: string; uid: string }) {
       <main className="page narrow center">
         <Back float onClick={back} />
         <Bell size="8rem" />
-        <h1>{result?.rank && result.rank <= 3 ? `Harika, ${result.rank}. oldun!` : 'Oyun bitti!'}</h1>
+        <h1>{result?.teamRank === 1 ? 'Takımın kazandı!' : result?.rank && result.rank <= 3 ? `Harika, ${result.rank}. oldun!` : 'Oyun bitti!'}</h1>
         <p className="lead">Emeğine sağlık, {name}.</p>
-        <Score result={result} />
+        {result?.team !== undefined && <TeamTag team={result.team} />}
+        <Score result={result} end />
         <Targets result={result} />
         {again}
         <Offline />
@@ -161,6 +165,8 @@ function InGame({ code, uid }: { code: string; uid: string }) {
           <p className="lead">{state.explanation}</p>
           </section>
           <Score result={result} />
+          {result?.team !== undefined && <TeamTag team={result.team} />}
+          {result?.teamRank && <p>Takımın {result.teamRank}. sırada · {showAverage(result.teamPoints ?? 0)} puan</p>}
           <Offline />
         </main>
       </div>
@@ -172,15 +178,36 @@ function InGame({ code, uid }: { code: string; uid: string }) {
       {ask}
       <Bell size="8rem" />
       <h1>{state.phase === 'lobby' ? `Hoş geldin, ${name}!` : state.phase === 'closed' ? 'Süre bitti' : `Merhaba, ${name}!`}</h1>
+      {result?.team !== undefined && (
+        <section className="card block wide own-team" style={{ borderColor: TEAMS[result.team].colour }}>
+          <p>Takımın</p>
+          <TeamIcon team={result.team} size="64px" />
+          <h2 style={{ color: TEAMS[result.team].colour }}>{TEAMS[result.team].name}</h2>
+          {state.phase === 'lobby' && <Mates names={lobby?.names} teams={lobby?.teams} team={result.team} me={name} />}
+        </section>
+      )}
       <p className="lead">{state.phase === 'lobby' ? 'Adın tahtada görünüyor. Zil çalınca başlıyoruz.' : state.phase === 'closed' ? 'Cevaplar sayılıyor…' : 'Sıradaki soruyla oyundasın.'}</p>
       <Offline />
     </main>
   );
 }
 
-const Score = ({ result }: { result: Result | null | undefined }) =>
+const Mates = ({ names = [], teams = [], team, me }: { names?: string[]; teams?: number[]; team: number; me: string }) => {
+  const mates = names.filter((name, i) => teams[i] === team && name !== me);
+  return <p>{mates.length > 0 ? `Takım arkadaşların: ${mates.join(', ')}` : 'Takım arkadaşların birazdan gelir.'}</p>;
+};
+
+const Score = ({ result, end }: { result: Result | null | undefined; end?: boolean }) =>
   result?.rank ? (
     <div className="score">
+      {end && result.teamRank && (
+        <div>
+          Takımın
+          <strong>
+            {result.teamRank} / {result.teamsOf}
+          </strong>
+        </div>
+      )}
       <div>
         Sıran
         <strong>
