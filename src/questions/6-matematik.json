@@ -1187,6 +1187,406 @@
    ],
    "correct": 1,
    "explanation": "Az denemede sonuç değişebilir. Deneme sayısı çok arttıkça oran 1/2’ye yaklaşır."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.1",
+   "prompt": "Şekildeki dikdörtgenlere göre 12’nin çarpanlarının tamamı hangisidir?",
+   "options": [
+    "1, 2, 3, 4, 6, 12",
+    "2, 3, 4, 6",
+    "1, 2, 3, 4",
+    "12, 24, 36, 48"
+   ],
+   "explanation": "Dikdörtgenlerin kenar uzunlukları 12’nin çarpanlarıdır: 1 ve 12, 2 ve 6, 3 ve 4.",
+   "pic": {
+    "name": "6-mat-carpan",
+    "alt": "12 kareyle kurulan üç dikdörtgen: 1 × 12, 2 × 6 ve 3 × 4."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.2",
+   "prompt": "Üç basamaklı 45? sayısı 9 ile tam bölünüyor. “?” yerine hangi rakam gelebilir?",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "1"
+   ],
+   "explanation": "9 ile bölünebilmek için rakamların toplamı 9’un katı olmalıdır: 4 + 5 + 9 = 18.",
+   "pic": {
+    "name": "6-mat-bolunebilme",
+    "alt": "Üç kart yan yana: 4, 5 ve soru işareti."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.3",
+   "prompt": "60’ın çarpan ağacında “?” yerine hangi sayı gelir?",
+   "options": [
+    "5",
+    "3",
+    "12",
+    "10"
+   ],
+   "explanation": "15 = 3 × 5 olduğundan 60 = 2 × 2 × 3 × 5’tir.",
+   "pic": {
+    "name": "6-mat-agac",
+    "alt": "Çarpan ağacı: 60 = 2 × 30, 30 = 2 × 15, 15 = 3 × ?"
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.4",
+   "prompt": "4 cm’lik ve 6 cm’lik çubuklar uç uca diziliyor. Uçlar ilk kez kaç cm’de buluşur?",
+   "options": [
+    "12",
+    "24",
+    "10",
+    "18"
+   ],
+   "explanation": "4 ve 6’nın en küçük ortak katı 12’dir.",
+   "pic": {
+    "name": "6-mat-ekok",
+    "alt": "K sırasında 4 cm’lik üç çubuk, L sırasında 6 cm’lik iki çubuk var. Uçları aynı hizada."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.5",
+   "prompt": "Sayı doğrusunda K noktası hangi sayıyı gösterir?",
+   "options": [
+    "2,7",
+    "2,07",
+    "7,2",
+    "2,3"
+   ],
+   "explanation": "Her aralık onda birdir. K, 2’den 7 aralık ötededir: 2 + 7/10.",
+   "pic": {
+    "name": "6-mat-ondalik",
+    "alt": "2 ile 3 arası 10 eş parçaya bölünmüş. K, 2’den sonraki yedinci çizgide."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.6",
+   "prompt": "3 pide 5 kişiye eşit paylaştırılıyor. Bir kişiye ne kadar pide düşer?",
+   "options": [
+    "3/5",
+    "5/3",
+    "1/5",
+    "1/3"
+   ],
+   "explanation": "Her kişi her pideden beşte bir alır: 3 : 5 = 3/5.",
+   "pic": {
+    "name": "6-mat-bolme",
+    "alt": "5 eş dilime ayrılmış üç pide ve altında beş kişi. Her pidenin bir dilimi boyalı."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.7",
+   "prompt": "200 öğrencili okulda boyalı bölüm servisle gelenleri gösteriyor. Kaç öğrenci servisle gelir?",
+   "options": [
+    "80",
+    "40",
+    "60",
+    "120"
+   ],
+   "explanation": "10 parçanın 4’ü %40’tır. 200’ün %40’ı 80 eder.",
+   "pic": {
+    "name": "6-mat-yuzde-1",
+    "alt": "10 eş parçaya bölünmüş şeridin 4 parçası boyalı. Şeridin tamamı 200 öğrenci."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.7",
+   "prompt": "Etiketi verilen çantanın indirimli fiyatı kaç TL’dir?",
+   "options": [
+    "300",
+    "375",
+    "100",
+    "325"
+   ],
+   "explanation": "400’ün %25’i 100 TL’dir. 400 − 100 = 300 TL ödenir.",
+   "pic": {
+    "name": "6-mat-yuzde-2",
+    "alt": "Etikette 400 TL ve %25 indirim yazıyor."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.6.1.8",
+   "prompt": "Cetvele göre kalemin boyu kaç mm’dir?",
+   "options": [
+    "55",
+    "75",
+    "5,5",
+    "65"
+   ],
+   "explanation": "7,5 − 2 = 5,5 cm’dir. 1 cm = 10 mm olduğundan 55 mm eder.",
+   "pic": {
+    "name": "6-mat-cetvel",
+    "alt": "Kalemin bir ucu 2 cm’de, öteki ucu 7,5 cm’de."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+   "outcome": "MAT.6.2.1",
+   "prompt": "Terazi dengededir. x kaçtır?",
+   "options": [
+    "7",
+    "14",
+    "12",
+    "28"
+   ],
+   "explanation": "İki x birlikte 14’e eşittir. Biri 14 : 2 = 7 eder.",
+   "pic": {
+    "name": "6-mat-denge",
+    "alt": "Sol kefede iki tane x, sağ kefede 14 var."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+   "outcome": "MAT.6.2.1",
+   "prompt": "Şekildeki dikdörtgenin çevresini veren cebirsel ifade hangisidir?",
+   "options": [
+    "2a + 10",
+    "a + 5",
+    "5a",
+    "2a + 5"
+   ],
+   "explanation": "İki kenar a, iki kenar 5 cm’dir: a + a + 5 + 5 = 2a + 10.",
+   "pic": {
+    "name": "6-mat-cevre",
+    "alt": "Uzun kenarı a, kısa kenarı 5 cm olan bir dikdörtgen."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+   "outcome": "MAT.6.2.2",
+   "prompt": "Çubuklarla kurulan örüntünün n. adımında kaç çubuk vardır?",
+   "options": [
+    "2n + 1",
+    "3n",
+    "n + 2",
+    "2n + 3"
+   ],
+   "explanation": "Her adımda 2 çubuk artar ve ilk adımda 3 çubuk vardır. n = 3 için 2 × 3 + 1 = 7 olur.",
+   "pic": {
+    "name": "6-mat-oruntu",
+    "alt": "Yan yana üçgenler. 1. adımda 3, 2. adımda 5, 3. adımda 7 çubuk var."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme ve Değişimler",
+   "outcome": "MAT.6.2.3",
+   "prompt": "Akış şemasının sonunda hangi cebirsel ifade elde edilir?",
+   "options": [
+    "2n + 5",
+    "2(n + 5)",
+    "7n",
+    "n + 7"
+   ],
+   "explanation": "Önce 2 ile çarpılır: 2n. Sonra 5 eklenir. İlk işlem çarpma olduğu için 5, 2 ile çarpılmaz.",
+   "pic": {
+    "name": "6-mat-algoritma",
+    "alt": "Akış şeması: bir sayı seç (n), 2 ile çarp, 5 ekle, sonucu yaz."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.6.3.1",
+   "prompt": "d₁ ve d₂ doğruları paraleldir. x açısı kaç derecedir?",
+   "options": [
+    "115",
+    "65",
+    "90",
+    "125"
+   ],
+   "explanation": "65°’lik açının yöndeşi d₂ üzerinde x’in yanındadır ve onu 180’e tamamlar: 180 − 65 = 115.",
+   "pic": {
+    "name": "6-mat-paralel-1",
+    "alt": "İki paralel doğruyu bir doğru kesiyor. Üstteki sağ üst açı 65°, alttaki sol üst açı x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.6.3.1",
+   "prompt": "d₁ ve d₂ paraleldir. 4 numaralı açı ile yöndeş olan açı hangisidir?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Hiçbiri"
+   ],
+   "explanation": "Yöndeş açılar kesişim noktalarına göre aynı yöndedir ve ölçüleri eşittir.",
+   "pic": {
+    "name": "6-mat-paralel-2",
+    "alt": "Üst doğruda 1 sağ üstte, 2 sol üstte, 3 sol altta. Alt doğruda 4 sağ üstte."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.6.3.3",
+   "prompt": "Köşegenleri eş olan ve birbirini ortalayan, ama dik kesişmeyen dörtgen hangisidir?",
+   "options": [
+    "Dikdörtgen",
+    "Kare",
+    "Eşkenar dörtgen",
+    "Yamuk"
+   ],
+   "explanation": "Köşegenler bir de dik kesişseydi dörtgen kare olurdu.",
+   "pic": {
+    "name": "6-mat-kosegen",
+    "alt": "İki köşegeni çizilmiş dörtgen. Köşegenlerin dört parçası da eş işaretli."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.6.3.4",
+   "prompt": "Üçgende x açısı kaç derecedir?",
+   "options": [
+    "80",
+    "100",
+    "90",
+    "70"
+   ],
+   "explanation": "Üçgenin iç açılarının toplamı 180 derecedir: 180 − (60 + 40) = 80.",
+   "pic": {
+    "name": "6-mat-ucgen-aci",
+    "alt": "Tabanındaki açıları 60° ve 40°, tepe açısı x olan bir üçgen."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.6.3.4",
+   "prompt": "Şekildeki paralelkenarda x açısı kaç derecedir?",
+   "options": [
+    "115",
+    "65",
+    "125",
+    "25"
+   ],
+   "explanation": "Paralelkenarda komşu açıların toplamı 180 derecedir: 180 − 65 = 115.",
+   "pic": {
+    "name": "6-mat-paralelkenar-aci",
+    "alt": "Paralelkenarın sol alt açısı 65°, sağ alt açısı x."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.6.4.2",
+   "prompt": "Şekildeki üçgenin alanı kaç cm²’dir?",
+   "options": [
+    "20",
+    "40",
+    "13",
+    "26"
+   ],
+   "explanation": "Üçgenin alanı taban ile yüksekliğin çarpımının yarısıdır: 8 × 5 : 2 = 20.",
+   "pic": {
+    "name": "6-mat-ucgen-alan",
+    "alt": "Tabanı 8 cm, bu tabana ait yüksekliği 5 cm olan bir üçgen."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.6.4.2",
+   "prompt": "Şekildeki paralelkenarın alanı kaç cm²’dir?",
+   "options": [
+    "54",
+    "63",
+    "27",
+    "32"
+   ],
+   "explanation": "Alan, taban ile o tabana ait yüksekliğin çarpımıdır: 9 × 6 = 54. Yan kenar kullanılmaz.",
+   "pic": {
+    "name": "6-mat-paralelkenar-alan",
+    "alt": "Tabanı 9 cm, yan kenarı 7 cm, tabana ait yüksekliği 6 cm olan paralelkenar."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.6.4.3",
+   "prompt": "Şekildeki odanın zemini kaç m²’dir?",
+   "options": [
+    "40",
+    "56",
+    "52",
+    "22"
+   ],
+   "explanation": "Üstteki bölüm 8 × 3 = 24 m², alttaki bölüm 4 × 4 = 16 m²’dir. Toplam 40 m² eder.",
+   "pic": {
+    "name": "6-mat-bilesik",
+    "alt": "L biçiminde bir oda. Üst kenar 8 m, sol kenar 7 m, sağ kenar 3 m, alt kenar 4 m."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.6.4.5",
+   "prompt": "Tekerlek bir tam tur atınca kaç cm yol alır? (π = 3)",
+   "options": [
+    "150",
+    "75",
+    "300",
+    "53"
+   ],
+   "explanation": "Tekerlek bir turda çevresi kadar yol alır: 3 × 50 = 150 cm.",
+   "pic": {
+    "name": "6-mat-teker",
+    "alt": "Çapı 50 cm olan bir bisiklet tekerleği."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.6.4.6",
+   "prompt": "Çemberin uzunluğu 48 cm’dir. 90°’lik açının gördüğü yay kaç cm’dir?",
+   "options": [
+    "12",
+    "24",
+    "16",
+    "6"
+   ],
+   "explanation": "90°, tam açının dörtte biridir. Yay da çemberin dörtte biri olur: 48 : 4 = 12.",
+   "pic": {
+    "name": "6-mat-yay",
+    "alt": "Merkez açısı 90° olan bir yay kalın çizgiyle gösterilmiş."
+   }
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.6.5.1",
+   "prompt": "Nokta grafiğine göre en çok görülen kardeş sayısı kaçtır?",
+   "options": [
+    "1",
+    "5",
+    "0",
+    "2"
+   ],
+   "explanation": "En çok nokta 1’in üstündedir. 5 ise kardeş sayısı değil, öğrenci sayısıdır.",
+   "pic": {
+    "name": "6-mat-nokta",
+    "alt": "Nokta grafiği: 0 kardeşi olan 3, 1 kardeşi olan 5, 2 kardeşi olan 2, 3 kardeşi olan 1 öğrenci."
+   }
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.6.6.1",
+   "prompt": "Bardak 50 kez atıldı. Tabloya göre dik gelme olasılığı yaklaşık kaçtır?",
+   "options": [
+    "%24",
+    "%12",
+    "%38",
+    "%50"
+   ],
+   "explanation": "50 atışın 12’sinde dik gelmiştir: 12/50 = 24/100.",
+   "pic": {
+    "name": "6-mat-deney",
+    "alt": "Atılan bir plastik bardak. Sonuçlar: dik geldi 12, yan yattı 38."
+   }
   }
  ]
 }

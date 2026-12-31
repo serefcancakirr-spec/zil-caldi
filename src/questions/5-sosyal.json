@@ -942,6 +942,166 @@
    ],
    "correct": 1,
    "explanation": "Bilgi, güvenilir birkaç kaynaktan karşılaştırılarak doğrulanmalıdır."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.1",
+   "prompt": "Haritada I numaralı ile göre II numaralı il hangi yöndedir?",
+   "options": [
+    "Doğu",
+    "Batı",
+    "Kuzey",
+    "Güney"
+   ],
+   "explanation": "Haritada üst taraf kuzeydir. Kuzeye bakınca sağımız doğu, solumuz batıdır.",
+   "pic": {
+    "name": "5-sos-harita-yon",
+    "alt": "I ülkenin ortasında, II onun sağında. Haritanın köşesinde kuzeyi gösteren bir ok var."
+   }
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.3",
+   "prompt": "Haritada K ile gösterilen, dik yamaçlı ve çok yağışlı yerde en sık hangi afet görülür?",
+   "options": [
+    "Heyelan",
+    "Kuraklık",
+    "Çöl fırtınası",
+    "Volkan patlaması"
+   ],
+   "explanation": "Çok yağış alan dik yamaçlarda toprak suyla ağırlaşır ve kayar. Ağaçlar toprağı tutarak bu tehlikeyi azaltır.",
+   "pic": {
+    "name": "5-sos-harita-heyelan",
+    "alt": "Doğu Karadeniz kıyısı K ile işaretlenmiş."
+   }
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.4",
+   "prompt": "IV ile gösterilen komşumuz hangisidir?",
+   "options": [
+    "Suriye",
+    "İran",
+    "Gürcistan",
+    "Irak"
+   ],
+   "explanation": "Ülkemizin en uzun kara sınırı güneydeki Suriye iledir.",
+   "pic": {
+    "name": "5-sos-harita-komsu-1",
+    "alt": "Türkiye haritasında dört komşu ülkenin yeri: I kuzeybatıda, II kuzeydoğuda, III doğuda, IV güneyde."
+   }
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.5.2.4",
+   "prompt": "Haritada kuzeydoğu komşumuz Gürcistan hangi harfle gösterilmiştir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "explanation": "Gürcistan, Karadeniz’in doğu ucunda yer alır. Ülkemizden oraya Sarp Sınır Kapısı ile geçilir.",
+   "pic": {
+    "name": "5-sos-harita-komsu-2",
+    "alt": "Sınır boyunda dört harf: K Trakya sınırında, L Karadeniz’in doğu ucunda, M doğuda, N güneydoğuda."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.1",
+   "prompt": "Şanlıurfa’daki Göbeklitepe haritada hangi numarayla gösterilmiştir?",
+   "options": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "explanation": "Şanlıurfa Güneydoğu Anadolu’dadır. Göbeklitepe UNESCO Dünya Mirası Listesi’ndedir.",
+   "pic": {
+    "name": "5-sos-harita-gobeklitepe",
+    "alt": "Dört yer: I Marmara’da, II İç Anadolu’da, III Güneydoğu Anadolu’da, IV Doğu Anadolu’da."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.2",
+   "prompt": "Konya’daki Çatalhöyük haritada hangi numarayla gösterilmiştir?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "Çatalhöyük, insanların tarım yaparak yerleşik yaşadığı en eski yerlerden biridir.",
+   "pic": {
+    "name": "5-sos-harita-catalhoyuk",
+    "alt": "Dört yer: I Ege’de, II İç Anadolu’nun güneyinde, III Van Gölü çevresinde, IV Orta Karadeniz’de."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.3",
+   "prompt": "Mezopotamya, haritadaki K ve L ırmaklarının arasındaki bölgedir. Bu ırmaklar hangileridir?",
+   "options": [
+    "Fırat ve Dicle",
+    "Kızılırmak ve Sakarya",
+    "Gediz ve Menderes",
+    "Seyhan ve Ceyhan"
+   ],
+   "explanation": "Mezopotamya “iki ırmak arası” demektir. Sümerler gibi uygarlıklar burada kurulmuştur.",
+   "pic": {
+    "name": "5-sos-harita-irmak",
+    "alt": "Doğu Anadolu’dan doğup güneye akan ve sınırdan çıkan iki ırmak."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.5.3.3",
+   "prompt": "Tabloda Lidyalıların karşısındaki “?” yerine hangisi gelir?",
+   "options": [
+    "Para",
+    "Kâğıt",
+    "Barut",
+    "Pusula"
+   ],
+   "explanation": "Lidyalılar madenî parayı kullanarak ticareti kolaylaştırmıştır.",
+   "pic": {
+    "name": "5-sos-miras",
+    "alt": "Uygarlıklar ve katkıları: Sümerler yazı, Lidyalılar soru işareti, Hititler anal (yıllık)."
+   }
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.5.4.4",
+   "prompt": "Resimdeki durumu gördüğünde hangi numarayı aramalısın?",
+   "options": [
+    "112",
+    "182",
+    "171",
+    "118"
+   ],
+   "explanation": "112 Acil Çağrı Merkezi; itfaiye, ambulans ve polis için aranır. Gereksiz yere aranmaz.",
+   "pic": {
+    "name": "5-sos-yangin",
+    "alt": "Pencerelerinden alevler çıkan bir ev."
+   }
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.5.5.2",
+   "prompt": "Bütçeye göre bu hafta kaç TL birikir?",
+   "options": [
+    "50",
+    "100",
+    "150",
+    "450"
+   ],
+   "explanation": "Giderler 200 + 150 + 100 = 450 TL’dir. Harçlıktan 500 − 450 = 50 TL kalır.",
+   "pic": {
+    "name": "5-sos-butce",
+    "alt": "500 TL harçlık. Giderler: yemek 200, ulaşım 150, kitap 100 TL."
+   }
   }
  ]
 }

@@ -1727,6 +1727,406 @@
    ],
    "correct": 1,
    "explanation": "Suyun yaklaşık %97’si tuzludur. Tatlı suyun da çoğu buzullardadır."
+  },
+  {
+   "theme": "Uzay Çağı",
+   "outcome": "FB.7.1.4",
+   "prompt": "Güneş büyüklüğündeki bir yıldızın yaşamında “?” yerine hangisi gelir?",
+   "options": [
+    "Beyaz cüce",
+    "Kara delik",
+    "Gezegen",
+    "Galaksi"
+   ],
+   "explanation": "Kara delik, Güneş’ten çok daha büyük kütleli yıldızların yaşamı sonunda oluşabilir.",
+   "pic": {
+    "name": "7-fen-yildiz",
+    "alt": "Sırayla: bulutsu, yıldız, kırmızı dev, soru işareti."
+   }
+  },
+  {
+   "theme": "Uzay Çağı",
+   "outcome": "FB.7.1.5",
+   "prompt": "K evreni gösteriyor. L ile gösterilen, milyarlarca yıldızdan oluşan yapı hangisidir?",
+   "options": [
+    "Galaksi",
+    "Gezegen",
+    "Güneş sistemi",
+    "Uydu"
+   ],
+   "explanation": "Güneş de Samanyolu Galaksisi’ndeki yıldızlardan biridir.",
+   "pic": {
+    "name": "7-fen-evren",
+    "alt": "İç içe üç halka: en dışta K, ortada L, en içte yıldız."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Enerjiyi Keşfedelim",
+   "outcome": "FB.7.2.1",
+   "prompt": "Fiziksel anlamda iş yapılan durum hangisidir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "K ve M"
+   ],
+   "explanation": "İş yapılması için cismin uygulanan kuvvet doğrultusunda yol alması gerekir.",
+   "pic": {
+    "name": "7-fen-is",
+    "alt": "K: duvarı itiyor, duvar duruyor. L: kutuyu itip götürüyor. M: elinde kutuyla yerinde duruyor."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Enerjiyi Keşfedelim",
+   "outcome": "FB.7.2.2",
+   "prompt": "Özdeş toplar raflarda duruyor. Yere göre çekim potansiyel enerjisi en büyük olan hangisidir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Hepsi eşittir"
+   ],
+   "explanation": "Kütleleri aynı cisimlerde yükseklik arttıkça çekim potansiyel enerjisi de artar.",
+   "pic": {
+    "name": "7-fen-raf",
+    "alt": "Üç raflı dolap. K en üstte, L ortada, M en altta."
+   }
+  },
+  {
+   "theme": "Kuvvet ve Enerjiyi Keşfedelim",
+   "outcome": "FB.7.2.3",
+   "prompt": "Araba K’den bırakılıyor. Sürtünme yoksa kinetik enerjisi en büyük olduğu yer neresidir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "Her yerde aynıdır"
+   ],
+   "explanation": "Araba alçaldıkça potansiyel enerji kinetik enerjiye dönüşür. Toplam enerji değişmez.",
+   "pic": {
+    "name": "7-fen-ray",
+    "alt": "Eğri bir ray. K en yüksek, L en alçak, M orta yükseklikte."
+   }
+  },
+  {
+   "theme": "Vücudumuzdaki Sistemler",
+   "outcome": "FB.7.3.1",
+   "prompt": "Besinlerin mide öz suyuyla karıştırıldığı organ hangi harfle gösterilmiştir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "explanation": "Midede proteinlerin kimyasal sindirimi başlar. Kasılmalar da besinleri karıştırır.",
+   "pic": {
+    "name": "7-fen-sindirim",
+    "alt": "Sindirim sistemi. K ağızda, L ince uzun boruda, M torba biçimli organda, N kıvrımlı bağırsakta."
+   }
+  },
+  {
+   "theme": "Vücudumuzdaki Sistemler",
+   "outcome": "FB.7.3.3",
+   "prompt": "Şemada 1 ile gösterilen, kalp ile akciğerler arasındaki dolaşım hangisidir?",
+   "options": [
+    "Küçük kan dolaşımı",
+    "Büyük kan dolaşımı",
+    "Lenf dolaşımı",
+    "Boşaltım"
+   ],
+   "explanation": "Küçük kan dolaşımında kan akciğerlerde temizlenir. Büyük kan dolaşımı ise vücuda oksijen taşır.",
+   "pic": {
+    "name": "7-fen-dolasim",
+    "alt": "Üstte akciğerler, ortada kalp, altta vücut. 1 kalp ile akciğerler, 2 kalp ile vücut arasında."
+   }
+  },
+  {
+   "theme": "Vücudumuzdaki Sistemler",
+   "outcome": "FB.7.3.6",
+   "prompt": "Kan ile hava arasında gaz alışverişinin yapıldığı alveoller hangi harfle gösterilmiştir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "explanation": "Alveoller çok incedir ve kılcal damarlarla sarılıdır. Oksijen buradan kana geçer.",
+   "pic": {
+    "name": "7-fen-solunum",
+    "alt": "Solunum sistemi. K soluk borusunda, L borunun ayrılan kolunda, M kolların ucundaki keseciklerde, N akciğerlerin altındaki kasta."
+   }
+  },
+  {
+   "theme": "Vücudumuzdaki Sistemler",
+   "outcome": "FB.7.3.8",
+   "prompt": "Kanı süzerek idrarı oluşturan organ hangi harfle gösterilmiştir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "explanation": "Böbrekler kanı süzer. İdrar, idrar borusuyla idrar kesesine taşınır.",
+   "pic": {
+    "name": "7-fen-bosaltim",
+    "alt": "Boşaltım sistemi. K fasulye biçimli organda, L ince boruda, M kesede, N en alttaki kanalda."
+   }
+  },
+  {
+   "theme": "Işığın Kırılması ve Mercekler",
+   "outcome": "FB.7.4.1",
+   "prompt": "Işık havadan suya geçince hangi yolu izler?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Geri döner"
+   ],
+   "explanation": "Su, havadan daha yoğun bir ortamdır. Işık yoğun ortama eğik girince normale yaklaşır.",
+   "pic": {
+    "name": "7-fen-kirilma",
+    "alt": "Havadan suya gelen ışın. Suda üç yol: L düz devam ediyor, K normalden uzaklaşıyor, M normale yaklaşıyor."
+   }
+  },
+  {
+   "theme": "Işığın Kırılması ve Mercekler",
+   "outcome": "FB.7.4.2",
+   "prompt": "Paralel ışınları şekildeki gibi bir noktada toplayan K merceği hangisidir?",
+   "options": [
+    "İnce kenarlı mercek",
+    "Kalın kenarlı mercek",
+    "Düz ayna",
+    "Tümsek ayna"
+   ],
+   "explanation": "İnce kenarlı mercek ışığı toplar. Büyüteç bu mercekten yapılır.",
+   "pic": {
+    "name": "7-fen-mercek",
+    "alt": "Ortası kalın, kenarları ince bir merceğe gelen paralel ışınlar odakta birleşiyor."
+   }
+  },
+  {
+   "theme": "Işığın Kırılması ve Mercekler",
+   "outcome": "FB.7.4.3",
+   "prompt": "Görüntünün retinanın önünde oluştuğu bu göz kusuru nasıl düzeltilir?",
+   "options": [
+    "Kalın kenarlı mercekle",
+    "İnce kenarlı mercekle",
+    "Düz camla",
+    "Çukur aynayla"
+   ],
+   "explanation": "Bu kusur miyopluktur, uzak net görülmez. Kalın kenarlı mercek ışığı dağıtarak görüntüyü retinaya taşır.",
+   "pic": {
+    "name": "7-fen-goz",
+    "alt": "Göze gelen ışınlar retinaya ulaşmadan birleşiyor."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.1",
+   "prompt": "Modeli verilen atomun atom numarası kaçtır?",
+   "options": [
+    "3",
+    "4",
+    "7",
+    "10"
+   ],
+   "explanation": "Atom numarası proton sayısına eşittir. Proton ile nötronun toplamı olan 7 ise kütle numarasıdır.",
+   "pic": {
+    "name": "7-fen-atom",
+    "alt": "Çekirdekte 3 proton ve 4 nötron, katmanlarda 3 elektron var."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.3",
+   "prompt": "Modeli verilen molekülün formülü hangisidir?",
+   "options": [
+    "NH₃",
+    "N₃H",
+    "NH₂",
+    "HNO₃"
+   ],
+   "explanation": "Formülde sağ alttaki sayı, kendinden önceki atomdan kaç tane olduğunu gösterir. Bu molekül amonyaktır.",
+   "pic": {
+    "name": "7-fen-molekul",
+    "alt": "Bir azot (N) atomuna bağlı üç hidrojen (H) atomu."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.4",
+   "prompt": "Hangi kapta yalnızca bileşik vardır?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "K ve M"
+   ],
+   "explanation": "Bileşik, farklı element atomlarının birleşmesiyle oluşur ve bütün molekülleri aynıdır. M bir karışımdır.",
+   "pic": {
+    "name": "7-fen-bilesik",
+    "alt": "K’de iki eş atomdan oluşan moleküller, L’de iki farklı atomdan oluşan moleküller, M’de ikisi karışık."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.6",
+   "prompt": "X elementinin periyodik tablodaki yeri hangisidir?",
+   "options": [
+    "3. periyot, 2. grup",
+    "2. periyot, 3. grup",
+    "3. periyot, 1. grup",
+    "2. periyot, 2. grup"
+   ],
+   "explanation": "Yatay sıralar periyot, dikey sütunlar gruptur. Bu yerdeki element magnezyumdur.",
+   "pic": {
+    "name": "7-fen-periyodik",
+    "alt": "Periyodik tablonun ilk üç satırı. X üçüncü satırda, ikinci sütunda."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.8",
+   "prompt": "Karışımlardan hangisi homojendir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "L ve M"
+   ],
+   "explanation": "Homojen karışımın her yeri aynı görünür. Homojen karışımlara çözelti de denir.",
+   "pic": {
+    "name": "7-fen-homojen",
+    "alt": "K: tuz ve su, her yeri aynı. L: kum ve su, kum dibe çökmüş. M: yağ ve su, iki tabaka hâlinde."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.9",
+   "prompt": "Bardaklarda eşit su ve eşit şeker var. Şeker en hızlı hangisinde çözünür?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Hepsinde aynıdır"
+   ],
+   "explanation": "Sıcaklık arttıkça ve tanecikler küçüldükçe çözünme hızlanır.",
+   "pic": {
+    "name": "7-fen-cozunme",
+    "alt": "K: 20 °C, küp şeker. L: 80 °C, küp şeker. M: 80 °C, toz şeker."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.10",
+   "prompt": "Şekildeki düzenekle hangi karışım ayrılır?",
+   "options": [
+    "Kum ve su",
+    "Tuzlu su",
+    "Şekerli su",
+    "Alkollü su"
+   ],
+   "explanation": "Süzme, suda çözünmeyen katıları ayırır. Çözünen tuz ve şeker kâğıttan suyla birlikte geçer.",
+   "pic": {
+    "name": "7-fen-suzme",
+    "alt": "Hunideki süzgeç kâğıdının üstünde katı kalıyor, altındaki kaba su damlıyor."
+   }
+  },
+  {
+   "theme": "Maddenin Doğasına Yolculuk",
+   "outcome": "FB.7.5.10",
+   "prompt": "Yağ ve su karışımı bu huniyle ayrılıyor. Yöntem hangi özelliğe dayanır?",
+   "options": [
+    "Yoğunluk farkına",
+    "Renk farkına",
+    "Mıknatıslanmaya",
+    "Tanecik büyüklüğüne"
+   ],
+   "explanation": "Yoğunluğu büyük olan su altta kalır ve musluk açılınca önce o akar.",
+   "pic": {
+    "name": "7-fen-huni",
+    "alt": "Ayırma hunisi: üstte yağ, altta su, en altta musluk."
+   }
+  },
+  {
+   "theme": "Elektriklenme",
+   "outcome": "FB.7.6.2",
+   "prompt": "Yüne sürtülen balon kâğıt parçalarını çekiyor. Balon nasıl elektriklenmiştir?",
+   "options": [
+    "Sürtünme ile",
+    "Dokunma ile",
+    "Isınma ile",
+    "Işıkla"
+   ],
+   "explanation": "Sürtünme sırasında elektronlar bir maddeden ötekine geçer. İki madde zıt yüklenir.",
+   "pic": {
+    "name": "7-fen-balon",
+    "alt": "Balon yün parçasına ileri geri sürtülüyor. Yanda küçük kâğıt parçaları var."
+   }
+  },
+  {
+   "theme": "Elektriklenme",
+   "outcome": "FB.7.6.3",
+   "prompt": "İpe asılı yüklü iki küre birbirini itiyor. K’nin yükü + ise L’nin yükü nedir?",
+   "options": [
+    "+",
+    "−",
+    "Nötr",
+    "Bilinemez"
+   ],
+   "explanation": "Aynı cins yükler birbirini iter, zıt yükler birbirini çeker.",
+   "pic": {
+    "name": "7-fen-itme",
+    "alt": "İplerle asılı iki küre birbirinden uzaklaşmış. K’nin yükü +, L’nin yükü soru işareti."
+   }
+  },
+  {
+   "theme": "Elektriklenme",
+   "outcome": "FB.7.6.3",
+   "prompt": "K cisminin elektrik yükü için hangisi doğrudur?",
+   "options": [
+    "Pozitif yüklüdür",
+    "Negatif yüklüdür",
+    "Nötrdür",
+    "Hiç yükü yoktur"
+   ],
+   "explanation": "Pozitif yük sayısı negatif yük sayısından fazladır. Sayılar eşit olsaydı cisim nötr olurdu.",
+   "pic": {
+    "name": "7-fen-yuk",
+    "alt": "Bir cismin içinde 5 artı ve 3 eksi yük var."
+   }
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Enerji",
+   "outcome": "FB.7.7.1",
+   "prompt": "Şemadaki besin zincirinde ikincil tüketici hangisidir?",
+   "options": [
+    "Kurbağa",
+    "Çekirge",
+    "Yılan",
+    "Ot"
+   ],
+   "explanation": "Ot üretici, onu yiyen çekirge birincil tüketicidir. Çekirgeyi yiyen canlı ikincil tüketici olur.",
+   "pic": {
+    "name": "7-fen-zincir",
+    "alt": "Besin zinciri: ot, çekirge, kurbağa, yılan."
+   }
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Enerji",
+   "outcome": "FB.7.7.1",
+   "prompt": "Enerji piramidinin en altında, N katında hangi canlılar bulunur?",
+   "options": [
+    "Üreticiler",
+    "Etçiller",
+    "Otçullar",
+    "Hepçiller"
+   ],
+   "explanation": "Bitkiler gibi üreticiler besinini kendi yapar. Yukarı çıkıldıkça aktarılan enerji azalır.",
+   "pic": {
+    "name": "7-fen-piramit",
+    "alt": "Dört katlı piramit. Yukarıdan aşağıya K, L, M, N. En geniş kat N."
+   }
   }
  ]
 }

@@ -430,3 +430,128 @@ T Kömür ve odun dumanı, solunum yolu hastalıklarını artırabilir.
 > Atıklardaki besin maddeleri ve ısınan deniz suyu, bazı canlıların aşırı çoğalmasına yol açar.
 F Ormanda cam şişe bırakmanın yangınla ilgisi yoktur.
 > Cam şişeler güneş ışığını toplayıp yangın riski oluşturabilir. Ayrıca doğada çok uzun süre kalır.
+# FB.6.1.1
+? Güneş’e yakınlık sırasına göre 4 numaralı gezegen hangisidir?
+= Mars | Dünya | Venüs | Satürn
+! 6-fen-gezegen | Güneş’ten uzaklaşan beş gezegen, 1’den 5’e numaralı. Boyutlar gerçek ölçekte değil.
+> Sıralama Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün biçimindedir.
+# FB.6.1.3
+? Şekilde Ay, Güneş ile Dünya’nın arasına girmiştir. Hangi olay gerçekleşir?
+= Güneş tutulması | Ay tutulması | Dolunay | Mevsim değişimi
+! 6-fen-gunes-tutulma | Sırayla Güneş, K (Ay) ve L (Dünya) aynı doğrultuda. K’nin gölgesi L’ye düşüyor.
+> Ay’ın gölgesi Dünya’ya düşer. Gölgenin düştüğü yerlerde Güneş görünmez olur.
+# FB.6.1.4
+? Şekildeki dizilişte Ay, Dünya’nın gölgesine giriyor. Bu sırada Ay hangi evrededir?
+= Dolunay | Yeni ay | İlk dördün | Son dördün
+! 6-fen-ay-tutulma | Sırayla Güneş, Dünya ve Ay aynı doğrultuda. Ay, Dünya’nın gölgesinin içinde.
+> Ay tutulması, Dünya ortadayken olur. Bu diziliş yalnızca dolunay evresinde gerçekleşebilir.
+# FB.6.2.1
+? Kutuya etki eden bileşke kuvvet hangisidir?
+= 8 N, sağa | 8 N, sola | 17 N, sağa | 26 N, sağa
+! 6-fen-bileske | Kutuya sağa doğru 12 N ve 5 N, sola doğru 9 N kuvvet etki ediyor.
+> Sağa toplam 12 + 5 = 17 N etki eder. Zıt yöndeki 9 N çıkarılır: 17 − 9 = 8 N.
+# FB.6.2.2
+? Duran kutulardan hangisi dengelenmiş kuvvetlerin etkisindedir?
+= L | K | M | K ve M
+! 6-fen-denge | Üç kutu. K: sola 4 N, sağa 8 N. L: sola 6 N, sağa 6 N. M: sola 8 N, sağa 5 N.
+> Eşit büyüklükte ve zıt yönlü kuvvetlerin bileşkesi sıfırdır.
+# FB.6.2.3
+? Yol-zaman grafiği verilen bisikletlinin sürati kaç m/s’dir?
+= 10 | 40 | 4 | 20
+! 6-fen-surat | Düz bir çizgi: 1. saniyede 10 m, 2. saniyede 20 m, 4. saniyede 40 m.
+> Sürat, alınan yolun zamana bölümüdür: 40 : 4 = 10 m/s.
+# FB.6.3.2
+? Çiçekte polen üreten başçık hangi harfle gösterilmiştir?
+= K | L | M | N
+! 6-fen-cicek | Çiçeğin kısımları. K: ince sapın ucundaki sarı kesecik. L: ortadaki şişe biçimli yapı. M: renkli büyük yaprak. N: alttaki yeşil yaprakçık.
+> Başçık ve sapçık, çiçeğin erkek organını oluşturur. Ortadaki şişe biçimli yapı dişi organdır.
+# FB.6.3.3
+? K ve L saksıları karşılaştırılırsa çimlenmenin neye bağlı olduğu anlaşılır?
+= Suya | Sıcaklığa | Işığa | Saksının rengine
+! 6-fen-cimlenme | Üç saksı. K: su var, 22 °C, filiz çıkmış. L: su yok, 22 °C, filiz yok. M: su var, 0 °C, filiz yok.
+> K ve L’nin sıcaklığı aynıdır, yalnızca suyu farklıdır. Deneyde tek bir etken değiştirilir.
+# FB.6.3.4
+? Kurbağanın gelişiminde “?” yerine hangisi gelir?
+= İribaş | Tırtıl | Koza | Pupa
+! 6-fen-kurbaga | Gelişim şeması: yumurta, soru işareti, genç kurbağa, ergin kurbağa.
+> Yumurtadan çıkan iribaş suda yaşar ve solungaçla solur. Zamanla bacakları ve akciğerleri gelişir.
+# FB.6.3.6
+? Vücudun dengesini sağlayan beyincik hangi harfle gösterilmiştir?
+= L | K | M | N
+! 6-fen-beyin | Beynin yandan görünüşü. K: en büyük kıvrımlı bölüm. L: arkada, altta küçük bölüm. M: sapın üst bölümü. N: aşağı inen uzun bölüm.
+> Beyincik, beynin arka alt bölümündedir. Kasların uyumlu çalışmasını ve dengeyi sağlar.
+# FB.6.3.7
+? Kan şekerini düzenleyen insülini salgılayan pankreas hangi harfle gösterilmiştir?
+= N | K | L | M
+! 6-fen-bezler | Vücutta dört iç salgı bezi. K: başın içinde. L: boyunda. M: böbreklerin üstünde. N: karın bölgesinde, enine uzanıyor.
+> Pankreas midenin arkasındadır. İnsülin ve glukagon hormonlarıyla kan şekerini dengeler.
+# FB.6.4.1
+? L yüzeyinde gerçekleşen yansıma hangisidir?
+= Dağınık yansıma | Düzgün yansıma | Tam gölge | Kırılma
+! 6-fen-yansima-1 | K pürüzsüz bir yüzey, yansıyan ışınlar paralel. L pürüzlü bir yüzey, yansıyan ışınlar farklı yönlere gidiyor.
+> Pürüzlü yüzeyde ışınlar farklı yönlere yansır. Ayna gibi pürüzsüz yüzeylerde ise birbirine paralel yansır.
+# FB.6.4.2
+? Gelen ışın ile normal arasındaki açı 40°’dir. “?” ile gösterilen yansıma açısı kaç derecedir?
+= 40 | 50 | 80 | 90
+! 6-fen-yansima-2 | Düz aynaya gelen ışın ve yansıyan ışın. Gelen ışın ile normal arasındaki açı 40°.
+> Gelme açısı yansıma açısına eşittir. İki açı da normal ile ölçülür.
+# FB.6.4.3
+? Paralel ışınları bir noktada toplayan K aynası nerede kullanılır?
+= Makyaj aynasında | Dikiz aynasında | Kavşak aynasında | Boy aynasında
+! 6-fen-ayna | K aynasının iç yüzeyine gelen paralel ışınlar yansıyınca bir noktada toplanıyor. L aynası dışa doğru şişkin.
+> K bir çukur aynadır, yakındaki cismi büyük gösterir. Dikiz ve kavşak aynaları tümsektir.
+# FB.6.4.4
+? İki özdeş kutu güneşte bir saat bekliyor. Hangisi daha çok ısınır?
+= Siyah kutu | Beyaz kutu | İkisi eşit ısınır | İkisi de soğur
+! 6-fen-isik-emme | Güneş altında duran siyah ve beyaz iki kutu.
+> Koyu renkler ışığı daha çok soğurur. Bu yüzden yazın açık renkli giysiler daha serin tutar.
+# FB.6.4.5
+? Şekildeki olay beyaz ışıkla ilgili neyi gösterir?
+= Farklı renklerden oluştuğunu | Prizmanın ışık ürettiğini | Işığın eğri yolda yayıldığını | Tek bir renkten oluştuğunu
+! 6-fen-prizma | Beyaz ışık bir prizmadan geçince kırmızıdan mora kadar renklere ayrılıyor.
+> Prizma ışığa renk katmaz, içindeki renkleri birbirinden ayırır. Gökkuşağı da böyle oluşur.
+# FB.6.4.6
+? Elmaya beyaz ışık geliyor. “?” ile gösterilen, elmadan göze ulaşan ışık hangi renktir?
+= Kırmızı | Yeşil | Mavi | Beyaz
+! 6-fen-renk | Kırmızı bir elmaya kırmızı, yeşil ve mavi ışık geliyor. Elmadan çıkan tek okun rengi belirtilmemiş.
+> Elma öteki renkleri soğurur, kendi rengini yansıtır. Bütün renkleri yansıtan cisim beyaz görünür.
+# FB.6.5.1
+? Halkadan geçen metal top ısıtılınca geçmiyor. Bunun nedeni hangisidir?
+= Topun genleşmesi | Topun büzülmesi | Halkanın erimesi | Topun kütlesinin artması
+! 6-fen-genlesme | Isıtmadan önce top halkadan geçmiş. Isıtınca halkanın üstünde kalmış.
+> Isınan maddenin hacmi artar, kütlesi değişmez. Tren raylarında bu yüzden boşluk bırakılır.
+# FB.6.5.2
+? Suyun ısınma grafiğinde L bölümünde hangi olay gerçekleşir?
+= Kaynama | Erime | Donma | Yoğuşma
+! 6-fen-kaynama | Sıcaklık-zaman grafiği −20 °C’den başlıyor. K bölümünde 0 °C’de, L bölümünde 100 °C’de düz gidiyor.
+> Saf su deniz seviyesinde 100 °C’de kaynar. Hâl değişimi sürerken sıcaklık değişmez.
+# FB.6.5.3
+? K cisminin yoğunluğu kaç g/cm³’tür?
+= 3 | 320 | 160 | 30
+! 6-fen-yogunluk | Kütlesi 240 g, hacmi 80 cm³ olan bir cisim. Yoğunluk = kütle bölü hacim.
+> 240 : 80 = 3 g/cm³.
+# FB.6.5.4
+? Birbirine karışmayan üç sıvı şekildeki gibi duruyor. Yoğunluğu en büyük olan hangisidir?
+= M | K | L | Hepsi eşittir
+! 6-fen-sivilar | Bir kapta üst üste üç sıvı: K üstte, L ortada, M altta.
+> Yoğunluğu büyük olan sıvı alta çöker. Zeytinyağı bu yüzden suyun üstünde kalır.
+# FB.6.5.5
+? Göl donunca balıklar buzun altında yaşamaya devam eder. Bunu sağlayan özellik hangisidir?
+= Buzun yoğunluğunun sudan küçük olması | Buzun yoğunluğunun sudan büyük olması | Buzun tuzlu olması | Suyun donunca küçülmesi
+! 6-fen-buz | Üstü buz tutmuş göl. Buzun hemen altı 0 °C, dip 4 °C. Suyun içinde bir balık var.
+> Buz suyun üstünde kalır ve alttaki suyun donmasını geciktirir.
+# FB.6.6.1
+? Devrelere göre hangi madde elektrik yalıtkanıdır?
+= Tahta | Demir çivi | Bakır tel | Hepsi
+! 6-fen-iletken | Üç devre. Demir çivi ve bakır tel bağlıyken lamba yanıyor, tahta bağlıyken yanmıyor.
+> Tahta, plastik ve cam elektriği iletmez. Metaller ise iletkendir.
+# FB.6.6.2
+? Bakır tellerden hangisi devreye bağlanırsa ampul en parlak yanar?
+= M | K | L | Hepsinde aynıdır
+! 6-fen-direnc | Üç bakır tel. K uzun ve ince, L kısa ve ince, M kısa ve kalın.
+> Kısa ve kalın telin direnci en küçüktür. Direnç azaldıkça ampul daha parlak yanar.
+# FB.6.6.3
+? Reosta ile devrenin direnci artırılırsa ampulün parlaklığı nasıl değişir?
+= Azalır | Artar | Değişmez | Önce söner, sonra artar
+! 6-fen-reosta | Pil, ampul ve reosta bulunan bir devre.
+> Direnç artınca akım azalır. Işığı kısılabilen lambalar bu yolla çalışır.

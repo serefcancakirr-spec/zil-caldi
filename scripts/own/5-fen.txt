@@ -322,3 +322,125 @@ T Alüminyum kutuların geri dönüştürülmesi, yeni alüminyum üretmekten da
 > Piller zararlı maddeler içerir. Toprağa ve suya karışmaması için ayrı toplanır.
 F Atık yönetimi yalnız belediyelerin görevidir.
 > Atıkları azaltmak ve ayrı toplamak evde, okulda ve iş yerinde herkesin sorumluluğudur.
+# FB.5.1.1
+? Güneş’teki lekelerin yer değiştirdiği görülüyor. Bu gözlem neyi gösterir?
+= Güneş’in kendi çevresinde döndüğünü | Güneş’in giderek küçüldüğünü | Güneş’in ışığının azaldığını | Güneş’in Dünya çevresinde dolandığını
+! 5-fen-leke | Güneş’in iki görüntüsü. Pazartesi solda duran lekeler, bir hafta sonra sağda.
+> Lekeler Güneş ile birlikte döner. Bu yüzden Dünya’dan bakınca yerleri değişmiş görünür.
+# FB.5.1.3
+? Ay K konumundayken hangi evrededir?
+= Yeni ay | İlk dördün | Dolunay | Son dördün
+! 5-fen-ay-1 | Güneş ışığı soldan geliyor. Ay’ın dört konumu: K Güneş ile Dünya’nın arasında, M Dünya’nın arkasında, N üstte, L altta.
+> K’de Ay’ın aydınlık yüzü Güneş’e dönüktür. Dünya’dan karanlık yüzüne baktığımız için Ay’ı göremeyiz.
+? Türkiye’den bakılınca Ay şekildeki gibi görünüyor. Bu evre hangisidir?
+= İlk dördün | Son dördün | Dolunay | Yeni ay
+! 5-fen-ay-2 | Ay’ın sağ yarısı aydınlık, sol yarısı karanlık.
+> Ülkemizden bakınca ilk dördünde Ay’ın sağ yarısı, son dördünde sol yarısı aydınlık görünür.
+# FB.5.1.4
+? Şekilde Güneş, Dünya ve Ay büyüklük sırasıyla gösterilmiştir. M hangisidir?
+= Ay | Dünya | Güneş | Mars
+! 5-fen-boyut | Üç yuvarlak: K çok büyük, L küçük, M en küçük. Boyutlar gerçek ölçekte değil.
+> Üçünün en büyüğü Güneş, en küçüğü Ay’dır.
+? Dünya’nın Güneş çevresindeki bir dolanımı yaklaşık ne kadar sürer?
+= 1 yıl | 1 gün | 1 ay | 1 hafta
+! 5-fen-dolanma | Güneş ortada, Dünya onun çevresinde, Ay da Dünya’nın çevresinde bir yolda.
+> Dünya, Güneş çevresinde yaklaşık 365 günde dolanır. Kendi çevresinde ise 1 günde döner.
+# FB.5.2.1
+? Dinamometre cismin ağırlığını kaç N gösteriyor?
+= 6 | 3 | 8 | 60
+! 5-fen-dinamometre | Tavana asılı dinamometre. Çizgiler 0, 2, 4, 6, 8, 10 diye gidiyor. Gösterge dördüncü çizgide.
+> Çizgiler 2’şer artıyor. Gösterge 6’nın karşısındadır.
+# FB.5.2.3
+? Şekildeki araçla elmanın hangi özelliği ölçülür?
+= Kütlesi | Sıcaklığı | Boyu | Sertliği
+! 5-fen-terazi | Eşit kollu terazi. Bir kefede elma, öteki kefede 200 g’lık kütle var ve terazi dengede.
+> Eşit kollu terazi kütle ölçer, birimi gram ya da kilogramdır. Ağırlık ise dinamometre ile ölçülür.
+# FB.5.2.4
+? Aynı araba aynı itmeyle üç yüzeyde kayıyor. Sürtünme hangi yüzeyde en azdır?
+= K’de | L’de | M’de | Hepsinde aynıdır
+! 5-fen-surtunme | Üç yol: araba K’de en uzağa, L’de orta uzaklığa, M’de en yakına gidiyor.
+> Sürtünme kuvveti hareketi zorlaştırır. Sürtünme azaldıkça araba daha uzağa gider.
+# FB.5.3.1
+? Bitki hücresinde bulunan, hayvan hücresinde bulunmayan yapı hangi numarayla gösterilmiştir?
+= 1 | 2 | 3 | 4
+! 5-fen-hucre | Köşeli bitki hücresi. 1: en dıştaki kalın tabaka. 2: içi dolduran sıvı. 3: içteki büyük kesecik. 4: yuvarlak koyu yapı.
+> En dıştaki kalın tabaka hücre duvarıdır. Bitki hücresine dayanıklılık ve köşeli bir şekil verir.
+# FB.5.3.2
+? Şemadaki “?” yerine hangisi gelir?
+= Doku | Atom | Kemik | Kan
+! 5-fen-sistem | Küçükten büyüğe sıralama: hücre, soru işareti, organ, sistem, organizma.
+> Benzer hücreler dokuyu, dokular organı, organlar sistemi oluşturur.
+# FB.5.3.3
+? Şekilde K ile gösterilen, kemiklerin birleştiği yere ne denir?
+= Eklem | Kas | Omurga | Kıkırdak
+! 5-fen-eklem | Bir bacağın içi. K, iki uzun kemiğin birleştiği dizi gösteriyor.
+> Diz ve dirsek gibi oynar eklemler hareket etmemizi sağlar.
+# FB.5.4.1
+? Ortadaki kart kaydırılınca göz mumun ışığını göremiyor. Bunun nedeni hangisidir?
+= Işığın doğrusal yolda yayılması | Işığın kartların içinden geçmesi | Mumun ışığının sönmesi | Işığın havada durması
+! 5-fen-karton | Mum, delikli üç kart ve göz. Ortadaki kart kaymış, delikler aynı hizada değil.
+> Işık dümdüz ilerler, kıvrılıp öteki deliğe gidemez. Delikler aynı hizaya gelince ışık görülür.
+# FB.5.4.2
+? Şekildeki maddelerden hangisi yarı saydamdır?
+= L | K | M | K ve M
+! 5-fen-gecirgen | Üç maddeye ışık geliyor. K’den ışığın tamamı, L’den bir kısmı geçiyor, M’den hiç geçmiyor.
+> Işığın bir kısmını geçiren maddelere yarı saydam denir. Buzlu cam ve yağlı kâğıt buna örnektir.
+# FB.5.4.3
+? Top ışık kaynağından uzaklaştırılıp perdeye yaklaştırılıyor. Gölgesi nasıl değişir?
+= Küçülür | Büyür | Aynı kalır | Kaybolur
+! 5-fen-golge-1 | Işık kaynağı, önünde bir top ve arkada perde. Perdede topun gölgesi var.
+> Kaynaktan uzaklaşan cisim ışığın daha küçük bir bölümünü keser.
+? Güneş hangi konumdayken direğin gölgesi en kısadır?
+= L | K | M | K ve M
+! 5-fen-golge-2 | Güneş’in gün içindeki üç konumu: K doğuda alçakta, L tepede, M batıda alçakta. Ortada bir direk var.
+> Güneş gökyüzünde en yüksekte olduğunda ışınlar daha dik gelir ve gölge kısalır.
+# FB.5.5.1
+? Tanecik modellerinden hangisi gaz hâldeki maddeyi gösterir?
+= M | K | L | K ve L
+! 5-fen-tanecik | Üç kap. K’de tanecikler düzenli ve bitişik, L’de yakın ama düzensiz, M’de birbirinden çok uzak.
+> Gaz tanecikleri arasında çok boşluk vardır ve tanecikler kabın her yerine yayılır.
+# FB.5.5.2
+? Termometre kaç °C gösteriyor?
+= 35 | 30 | 40 | 25
+! 5-fen-termometre | 10’ar 10’ar yazılmış termometre. Sıvının ucu 30 ile 40’ın tam ortasında.
+> Sıvının ucu 30 ile 40’ın tam ortasındaki küçük çizgidedir.
+# FB.5.5.3
+? Eşit miktarda sıcak ve soğuk su karıştırılıyor. Karışımın sıcaklığı yaklaşık kaç °C olur?
+= 50 | 100 | 60 | 80
+! 5-fen-karisim | 80 °C’deki su ile 20 °C’deki eşit miktarda su aynı kaba dökülüyor.
+> Sıcak su ısı verir, soğuk su ısı alır. Miktarlar eşit olduğu için sonuç tam ortada olur: (80 + 20) : 2.
+# FB.5.5.4
+? Şekilde K ile gösterilen hâl değişimi hangisidir?
+= Erime | Donma | Buharlaşma | Yoğuşma
+! 5-fen-hal | Buz, su ve su buharı. K oku buzdan suya, L oku sudan su buharına gidiyor.
+> Katının ısı alarak sıvıya dönüşmesine erime denir. L oku ise buharlaşmayı gösterir.
+# FB.5.5.5
+? Kaşıkların ucuna yağ konuyor. K metal, L tahta, M plastiktir. Yağ önce hangisinde erir?
+= K | L | M | Hepsinde aynı anda
+! 5-fen-kasik | Sıcak su dolu kapta üç kaşık. Kaşıkların üst ucunda birer parça yağ var.
+> Metaller ısıyı iyi iletir. Tahta ve plastik ise ısı yalıtkanıdır.
+# FB.5.5.6
+? Çift camlı pencerede iki cam arasındaki havanın görevi nedir?
+= Isı kaybını azaltmak | Işığı tamamen kesmek | Camı ağırlaştırmak | Odayı havalandırmak
+! 5-fen-cam | İki cam ve aralarında hava. Evin içi 22 °C, dışarısı 2 °C.
+> Durgun hava ısıyı kötü iletir. Böylece ev daha geç soğur ve yakıttan tasarruf edilir.
+# FB.5.6.1
+? Devre şemasında K ile gösterilen devre elemanı hangisidir?
+= Lamba | Pil | Anahtar | Kablo
+! 5-fen-sembol | Devre şeması. K: içinde çarpı olan daire. L: biri uzun, biri kısa iki çizgi. M: açılıp kapanan kol.
+> Lamba, içinde çarpı olan daireyle gösterilir. İki paralel çizgi pilin sembolüdür.
+# FB.5.6.2
+? Şekildeki devrede lamba neden yanmaz?
+= Anahtar açık olduğu için | Pil kullanıldığı için | Kablo uzun olduğu için | Lamba tek olduğu için
+! 5-fen-devre | Pil, lamba ve anahtardan oluşan devre. Anahtarın kolu kalkık, uçları birbirine değmiyor.
+> Anahtarın kolu kalkıkken devre tamamlanmaz ve elektrik akımı dolaşamaz.
+# FB.5.6.3
+? Lambalar ve piller özdeştir. Hangi devrede lamba en parlak yanar?
+= M | K | L | Hepsinde aynıdır
+! 5-fen-parlaklik | Birer lambalı üç devre: K’de 1, L’de 2, M’de 3 pil var.
+> Lamba sayısı aynıyken pil sayısı artarsa parlaklık da artar.
+# FB.5.7.1
+? Resimdeki atıklardan hangisi geri dönüşüm kutusuna atılmaz?
+= Muz kabuğu | Cam şişe | Gazete | Metal kutu
+! 5-fen-donusum | Dört atık: cam şişe, gazete, muz kabuğu ve metal kutu.
+> Cam, kâğıt ve metal geri dönüştürülür. Meyve kabukları organik atıktır, kompost yapılabilir.

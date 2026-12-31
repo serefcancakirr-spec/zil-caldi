@@ -1138,6 +1138,406 @@
    ],
    "correct": 1,
    "explanation": "Az olasılıklı olay nadiren de olsa gerçekleşebilir. Hiç gerçekleşmeyecek olay imkânsızdır."
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.1",
+   "prompt": "Bölük tablosundaki sayının okunuşu hangisidir?",
+   "options": [
+    "Dört milyon elli bin üç yüz iki",
+    "Dört milyon beş bin üç yüz iki",
+    "Dört milyon beş yüz bin üç yüz iki",
+    "Kırk milyon elli bin üç yüz iki"
+   ],
+   "explanation": "Her bölük kendi içinde okunur: 4 milyon, 050 bin yani elli bin, 302 yani üç yüz iki.",
+   "pic": {
+    "name": "5-mat-basamak",
+    "alt": "Bölük tablosu: milyonlar bölüğünde 4, binler bölüğünde 050, birler bölüğünde 302."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "Boyalı bölüm bütünün kaçta kaçıdır?",
+   "options": [
+    "3/8",
+    "3/5",
+    "5/8",
+    "8/3"
+   ],
+   "explanation": "Bütün 8 eş parçaya bölünmüş, 3 parça boyanmıştır: 3/8.",
+   "pic": {
+    "name": "5-mat-kesir-1",
+    "alt": "8 eş parçaya bölünmüş bir şerit. Parçalardan 3’ü boyalı."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "Dairenin boyanmamış bölümü hangi kesirle gösterilir?",
+   "options": [
+    "1/3",
+    "2/3",
+    "1/2",
+    "2/4"
+   ],
+   "explanation": "6 dilimin 2’si boyanmamıştır: 2/6. Sadeleşince 1/3 olur.",
+   "pic": {
+    "name": "5-mat-kesir-2",
+    "alt": "6 eş dilime ayrılmış daire. Dilimlerden 4’ü boyalı."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "Boyalı dilimlerin hepsi hangi kesirle gösterilir?",
+   "options": [
+    "7/4",
+    "7/8",
+    "3/4",
+    "4/7"
+   ],
+   "explanation": "Bir bütün 4/4’tür. 4/4 ile 3/4 toplanınca 7/4, yani 1 tam 3/4 eder.",
+   "pic": {
+    "name": "5-mat-kesir-3",
+    "alt": "Her biri 4 eş dilime ayrılmış iki daire. İlk dairenin tamamı, ikincinin 3 dilimi boyalı."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "Sayı doğrusundaki K noktası hangi kesri gösterir?",
+   "options": [
+    "3/5",
+    "3/6",
+    "2/5",
+    "3/4"
+   ],
+   "explanation": "0 ile 1 arasında 5 eş aralık vardır. K, 0’dan 3 aralık ötededir.",
+   "pic": {
+    "name": "5-mat-kesir-4",
+    "alt": "0 ile 1 arası 5 eş parçaya bölünmüş. K, 0’dan sonraki üçüncü çizgide."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.3",
+   "prompt": "100 eş kareden boyalı olanlar hangi ondalık gösterimle yazılır?",
+   "options": [
+    "0,35",
+    "3,5",
+    "0,035",
+    "0,65"
+   ],
+   "explanation": "35 kare boyalıdır: 35/100 = 0,35.",
+   "pic": {
+    "name": "5-mat-ondalik",
+    "alt": "100 kareye bölünmüş büyük kare. Üstteki üç sıra ile dördüncü sıranın 5 karesi boyalı."
+   }
+  },
+  {
+   "theme": "Sayılar ve Nicelikler",
+   "outcome": "MAT.5.1.4",
+   "prompt": "K ve L şeritleri eş uzunluktadır. Boyalı bölümler için hangisi doğrudur?",
+   "options": [
+    "1/2 = 2/4",
+    "1/2 < 2/4",
+    "1/2 > 2/4",
+    "1/4 = 2/2"
+   ],
+   "explanation": "İki şeritte de aynı uzunluk boyalıdır. 1/2 kesri 2 ile genişletilince 2/4 olur.",
+   "pic": {
+    "name": "5-mat-kesir-5",
+    "alt": "Eş uzunlukta iki şerit. K 2 eş parçaya bölünmüş, 1’i boyalı. L 4 eş parçaya bölünmüş, 2’si boyalı."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.1",
+   "prompt": "Terazi dengededir. “?” yerine hangi sayı gelir?",
+   "options": [
+    "8",
+    "12",
+    "16",
+    "9"
+   ],
+   "explanation": "Sol kefede 7 + 5 = 12 vardır. Sağ kefenin de 12 olması için 12 − 4 = 8 gerekir.",
+   "pic": {
+    "name": "5-mat-esitlik",
+    "alt": "Sol kefede 7 ve 5, sağ kefede “?” ve 4 var."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.2",
+   "prompt": "Şekildeki elmaların toplam sayısını veren işlem hangisidir?",
+   "options": [
+    "3 × 4 + 2",
+    "3 × (4 + 2)",
+    "3 + 4 + 2",
+    "3 + 4 × 2"
+   ],
+   "explanation": "Kutularda 3 × 4 = 12 elma vardır. Dışarıdaki 2 elma eklenince 14 eder.",
+   "pic": {
+    "name": "5-mat-islem",
+    "alt": "Her birinde 4 elma olan 3 kutu ve dışarıda 2 elma."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.3",
+   "prompt": "Kibrit çöpleriyle kurulan örüntünün 5. adımında kaç çöp kullanılır?",
+   "options": [
+    "16",
+    "15",
+    "20",
+    "13"
+   ],
+   "explanation": "Her adımda 3 çöp eklenir: 4, 7, 10, 13, 16.",
+   "pic": {
+    "name": "5-mat-oruntu",
+    "alt": "Yan yana kareler. 1. adımda 4, 2. adımda 7, 3. adımda 10 kibrit çöpü var."
+   }
+  },
+  {
+   "theme": "İşlemlerle Cebirsel Düşünme",
+   "outcome": "MAT.5.2.4",
+   "prompt": "Akış şemasına göre “?” yerine hangi sayı gelir?",
+   "options": [
+    "14",
+    "18",
+    "6",
+    "22"
+   ],
+   "explanation": "Adımlar sırayla yapılır: 6 × 3 = 18, sonra 18 − 4 = 14.",
+   "pic": {
+    "name": "5-mat-algoritma",
+    "alt": "Akış şeması: 6 ile başla, 3 ile çarp, 4 çıkar, sonucu yaz."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.1",
+   "prompt": "Şekildeki doğrulardan hangisi d doğrusuna paraleldir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Hiçbiri"
+   ],
+   "explanation": "Paralel doğrular arasındaki uzaklık hep aynıdır, bu doğrular hiç kesişmez.",
+   "pic": {
+    "name": "5-mat-dogru",
+    "alt": "d doğrusu ile K, L ve M doğruları. L ve M, d’yi kesiyor; K kesmiyor."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.3",
+   "prompt": "İletkide gösterilen açı kaç derecedir?",
+   "options": [
+    "50",
+    "60",
+    "130",
+    "40"
+   ],
+   "explanation": "Küçük çizgilerin arası 10 derecedir. İkinci kol 60’tan bir önceki çizgiden geçer.",
+   "pic": {
+    "name": "5-mat-iletki",
+    "alt": "Bir kolu 0°’de olan açı. Öteki kolu 30 ile 60 arasında, 60’tan bir küçük çizgi önce."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.4",
+   "prompt": "İki doğru şekildeki gibi kesişiyor. x açısı kaç derecedir?",
+   "options": [
+    "140",
+    "40",
+    "50",
+    "150"
+   ],
+   "explanation": "Bu iki açı bir doğru açıyı tamamlar: 180 − 40 = 140.",
+   "pic": {
+    "name": "5-mat-kesisen",
+    "alt": "Kesişen iki doğru. Yan yana duran açılardan biri 40°, öteki x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.4",
+   "prompt": "Şekildeki dik açı ikiye ayrılmıştır. x açısı kaç derecedir?",
+   "options": [
+    "55",
+    "65",
+    "45",
+    "145"
+   ],
+   "explanation": "Dik açı 90 derecedir: 90 − 35 = 55.",
+   "pic": {
+    "name": "5-mat-tumler",
+    "alt": "Bir dik açının içinden ışın geçiyor. Oluşan iki açıdan biri 35°, öteki x."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.5",
+   "prompt": "Şekillerden hangisi çokgen değildir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "N"
+   ],
+   "explanation": "Çokgenin bütün kenarları doğru parçasıdır. Yarım dairenin bir kenarı eğridir.",
+   "pic": {
+    "name": "5-mat-cokgen",
+    "alt": "K üçgen, L altıgen, M yarım daire, N dörtgen."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.6",
+   "prompt": "Şekildeki üçgen kenarlarına göre hangi türdendir?",
+   "options": [
+    "İkizkenar",
+    "Eşkenar",
+    "Çeşitkenar",
+    "Dik"
+   ],
+   "explanation": "İki kenarı eşit olan üçgene ikizkenar üçgen denir.",
+   "pic": {
+    "name": "5-mat-ucgen",
+    "alt": "Kenarları 6 cm, 6 cm ve 4 cm olan bir üçgen."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.6",
+   "prompt": "Altıgenin A köşesinden toplam kaç köşegen çizilebilir?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "explanation": "A, kendisi ve iki komşu köşesi dışındaki köşelerle birleştirilir: 6 − 3 = 3 köşegen.",
+   "pic": {
+    "name": "5-mat-kosegen",
+    "alt": "Bir altıgen. A köşesinden bir köşegen kesikli çizgiyle çizilmiş."
+   }
+  },
+  {
+   "theme": "Geometrik Şekiller",
+   "outcome": "MAT.5.3.7",
+   "prompt": "K ve L merkezli çemberlerin yarıçapları 5 cm’dir. KALB dörtgeninin çevresi kaç cm’dir?",
+   "options": [
+    "20",
+    "10",
+    "15",
+    "25"
+   ],
+   "explanation": "Dörtgenin dört kenarı da yarıçaptır: 4 × 5 = 20 cm. Bu yüzden KALB bir eşkenar dörtgendir.",
+   "pic": {
+    "name": "5-mat-cember",
+    "alt": "A ve B noktalarında kesişen iki eş çember. K ve L merkezleri A ve B ile birleştirilmiş."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.1",
+   "prompt": "Şekildeki dikdörtgenin çevresi kaç birimdir?",
+   "options": [
+    "20",
+    "24",
+    "10",
+    "12"
+   ],
+   "explanation": "Çevre, bütün kenarların toplamıdır: 6 + 4 + 6 + 4 = 20 birim.",
+   "pic": {
+    "name": "5-mat-cevre",
+    "alt": "Kareli dikdörtgen: uzun kenarı 6, kısa kenarı 4 birim."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.2",
+   "prompt": "Boyalı şeklin alanı kaç birimkaredir?",
+   "options": [
+    "16",
+    "20",
+    "18",
+    "14"
+   ],
+   "explanation": "Tam dikdörtgende 5 × 4 = 20 kare olurdu. Eksik 4 kare çıkarılınca 16 kalır.",
+   "pic": {
+    "name": "5-mat-alan",
+    "alt": "Her sırasında 5 kare olan 4 sıralı şeklin sağ üst köşesinden 4 kare eksik."
+   }
+  },
+  {
+   "theme": "Geometrik Nicelikler",
+   "outcome": "MAT.5.4.4",
+   "prompt": "Bahçenin çevresine bir sıra tel çekilecek. Kaç metre tel gerekir?",
+   "options": [
+    "38",
+    "19",
+    "84",
+    "31"
+   ],
+   "explanation": "Tel, bahçenin çevresi kadardır: 2 × (12 + 7) = 38 m.",
+   "pic": {
+    "name": "5-mat-bahce",
+    "alt": "Kenarları 12 m ve 7 m olan dikdörtgen biçiminde bir bahçe."
+   }
+  },
+  {
+   "theme": "İstatistiksel Araştırma Süreci",
+   "outcome": "MAT.5.5.1",
+   "prompt": "Grafiğe göre en çok ve en az sevilen meyveleri seçen öğrenci sayılarının farkı kaçtır?",
+   "options": [
+    "7",
+    "6",
+    "4",
+    "10"
+   ],
+   "explanation": "En çok çilek (10), en az kiraz (3) seçilmiştir: 10 − 3 = 7.",
+   "pic": {
+    "name": "5-mat-sutun",
+    "alt": "Sütun grafiği: elma 6, muz 4, kiraz 3, çilek 10 öğrenci."
+   }
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.1",
+   "prompt": "Torbadan bakmadan bir top çekiliyor. Topun kırmızı olması nasıl bir olaydır?",
+   "options": [
+    "İmkânsız",
+    "Kesin",
+    "Çok olasılıklı",
+    "Az olasılıklı"
+   ],
+   "explanation": "Torbada hiç kırmızı top yoktur. Olasılığı 0 olan olaylara imkânsız olay denir.",
+   "pic": {
+    "name": "5-mat-torba-2",
+    "alt": "İçinde 8 top olan torba. Topların hepsi yeşil."
+   }
+  },
+  {
+   "theme": "Veriden Olasılığa",
+   "outcome": "MAT.5.6.2",
+   "prompt": "Torbadan bakmadan bir top çekiliyor. Hangi rengin çıkma olasılığı en azdır?",
+   "options": [
+    "Mavi",
+    "Kırmızı",
+    "Sarı",
+    "Hepsi eşittir"
+   ],
+   "explanation": "Sayısı en az olan rengin çıkma olasılığı da en azdır.",
+   "pic": {
+    "name": "5-mat-torba-1",
+    "alt": "İçinde 8 kırmızı, 3 sarı ve 1 mavi top olan bir torba."
+   }
   }
  ]
 }

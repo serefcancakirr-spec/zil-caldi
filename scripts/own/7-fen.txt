@@ -418,3 +418,125 @@ T Zehirli maddeler besin zincirinin üst basamaklarındaki canlılarda daha çok
 > Tasarruf, geri dönüşüm ve yenilenebilir enerji bunun parçalarıdır.
 F Dünya’daki suyun büyük bölümü içilebilir tatlı sudur.
 > Suyun yaklaşık %97’si tuzludur. Tatlı suyun da çoğu buzullardadır.
+# FB.7.1.4
+? Güneş büyüklüğündeki bir yıldızın yaşamında “?” yerine hangisi gelir?
+= Beyaz cüce | Kara delik | Gezegen | Galaksi
+! 7-fen-yildiz | Sırayla: bulutsu, yıldız, kırmızı dev, soru işareti.
+> Kara delik, Güneş’ten çok daha büyük kütleli yıldızların yaşamı sonunda oluşabilir.
+# FB.7.1.5
+? K evreni gösteriyor. L ile gösterilen, milyarlarca yıldızdan oluşan yapı hangisidir?
+= Galaksi | Gezegen | Güneş sistemi | Uydu
+! 7-fen-evren | İç içe üç halka: en dışta K, ortada L, en içte yıldız.
+> Güneş de Samanyolu Galaksisi’ndeki yıldızlardan biridir.
+# FB.7.2.1
+? Fiziksel anlamda iş yapılan durum hangisidir?
+= L | K | M | K ve M
+! 7-fen-is | K: duvarı itiyor, duvar duruyor. L: kutuyu itip götürüyor. M: elinde kutuyla yerinde duruyor.
+> İş yapılması için cismin uygulanan kuvvet doğrultusunda yol alması gerekir.
+# FB.7.2.2
+? Özdeş toplar raflarda duruyor. Yere göre çekim potansiyel enerjisi en büyük olan hangisidir?
+= K | L | M | Hepsi eşittir
+! 7-fen-raf | Üç raflı dolap. K en üstte, L ortada, M en altta.
+> Kütleleri aynı cisimlerde yükseklik arttıkça çekim potansiyel enerjisi de artar.
+# FB.7.2.3
+? Araba K’den bırakılıyor. Sürtünme yoksa kinetik enerjisi en büyük olduğu yer neresidir?
+= L | K | M | Her yerde aynıdır
+! 7-fen-ray | Eğri bir ray. K en yüksek, L en alçak, M orta yükseklikte.
+> Araba alçaldıkça potansiyel enerji kinetik enerjiye dönüşür. Toplam enerji değişmez.
+# FB.7.3.1
+? Besinlerin mide öz suyuyla karıştırıldığı organ hangi harfle gösterilmiştir?
+= M | K | L | N
+! 7-fen-sindirim | Sindirim sistemi. K ağızda, L ince uzun boruda, M torba biçimli organda, N kıvrımlı bağırsakta.
+> Midede proteinlerin kimyasal sindirimi başlar. Kasılmalar da besinleri karıştırır.
+# FB.7.3.3
+? Şemada 1 ile gösterilen, kalp ile akciğerler arasındaki dolaşım hangisidir?
+= Küçük kan dolaşımı | Büyük kan dolaşımı | Lenf dolaşımı | Boşaltım
+! 7-fen-dolasim | Üstte akciğerler, ortada kalp, altta vücut. 1 kalp ile akciğerler, 2 kalp ile vücut arasında.
+> Küçük kan dolaşımında kan akciğerlerde temizlenir. Büyük kan dolaşımı ise vücuda oksijen taşır.
+# FB.7.3.6
+? Kan ile hava arasında gaz alışverişinin yapıldığı alveoller hangi harfle gösterilmiştir?
+= M | K | L | N
+! 7-fen-solunum | Solunum sistemi. K soluk borusunda, L borunun ayrılan kolunda, M kolların ucundaki keseciklerde, N akciğerlerin altındaki kasta.
+> Alveoller çok incedir ve kılcal damarlarla sarılıdır. Oksijen buradan kana geçer.
+# FB.7.3.8
+? Kanı süzerek idrarı oluşturan organ hangi harfle gösterilmiştir?
+= K | L | M | N
+! 7-fen-bosaltim | Boşaltım sistemi. K fasulye biçimli organda, L ince boruda, M kesede, N en alttaki kanalda.
+> Böbrekler kanı süzer. İdrar, idrar borusuyla idrar kesesine taşınır.
+# FB.7.4.1
+? Işık havadan suya geçince hangi yolu izler?
+= M | K | L | Geri döner
+! 7-fen-kirilma | Havadan suya gelen ışın. Suda üç yol: L düz devam ediyor, K normalden uzaklaşıyor, M normale yaklaşıyor.
+> Su, havadan daha yoğun bir ortamdır. Işık yoğun ortama eğik girince normale yaklaşır.
+# FB.7.4.2
+? Paralel ışınları şekildeki gibi bir noktada toplayan K merceği hangisidir?
+= İnce kenarlı mercek | Kalın kenarlı mercek | Düz ayna | Tümsek ayna
+! 7-fen-mercek | Ortası kalın, kenarları ince bir merceğe gelen paralel ışınlar odakta birleşiyor.
+> İnce kenarlı mercek ışığı toplar. Büyüteç bu mercekten yapılır.
+# FB.7.4.3
+? Görüntünün retinanın önünde oluştuğu bu göz kusuru nasıl düzeltilir?
+= Kalın kenarlı mercekle | İnce kenarlı mercekle | Düz camla | Çukur aynayla
+! 7-fen-goz | Göze gelen ışınlar retinaya ulaşmadan birleşiyor.
+> Bu kusur miyopluktur, uzak net görülmez. Kalın kenarlı mercek ışığı dağıtarak görüntüyü retinaya taşır.
+# FB.7.5.1
+? Modeli verilen atomun atom numarası kaçtır?
+= 3 | 4 | 7 | 10
+! 7-fen-atom | Çekirdekte 3 proton ve 4 nötron, katmanlarda 3 elektron var.
+> Atom numarası proton sayısına eşittir. Proton ile nötronun toplamı olan 7 ise kütle numarasıdır.
+# FB.7.5.3
+? Modeli verilen molekülün formülü hangisidir?
+= NH₃ | N₃H | NH₂ | HNO₃
+! 7-fen-molekul | Bir azot (N) atomuna bağlı üç hidrojen (H) atomu.
+> Formülde sağ alttaki sayı, kendinden önceki atomdan kaç tane olduğunu gösterir. Bu molekül amonyaktır.
+# FB.7.5.4
+? Hangi kapta yalnızca bileşik vardır?
+= L | K | M | K ve M
+! 7-fen-bilesik | K’de iki eş atomdan oluşan moleküller, L’de iki farklı atomdan oluşan moleküller, M’de ikisi karışık.
+> Bileşik, farklı element atomlarının birleşmesiyle oluşur ve bütün molekülleri aynıdır. M bir karışımdır.
+# FB.7.5.6
+? X elementinin periyodik tablodaki yeri hangisidir?
+= 3. periyot, 2. grup | 2. periyot, 3. grup | 3. periyot, 1. grup | 2. periyot, 2. grup
+! 7-fen-periyodik | Periyodik tablonun ilk üç satırı. X üçüncü satırda, ikinci sütunda.
+> Yatay sıralar periyot, dikey sütunlar gruptur. Bu yerdeki element magnezyumdur.
+# FB.7.5.8
+? Karışımlardan hangisi homojendir?
+= K | L | M | L ve M
+! 7-fen-homojen | K: tuz ve su, her yeri aynı. L: kum ve su, kum dibe çökmüş. M: yağ ve su, iki tabaka hâlinde.
+> Homojen karışımın her yeri aynı görünür. Homojen karışımlara çözelti de denir.
+# FB.7.5.9
+? Bardaklarda eşit su ve eşit şeker var. Şeker en hızlı hangisinde çözünür?
+= M | K | L | Hepsinde aynıdır
+! 7-fen-cozunme | K: 20 °C, küp şeker. L: 80 °C, küp şeker. M: 80 °C, toz şeker.
+> Sıcaklık arttıkça ve tanecikler küçüldükçe çözünme hızlanır.
+# FB.7.5.10
+? Şekildeki düzenekle hangi karışım ayrılır?
+= Kum ve su | Tuzlu su | Şekerli su | Alkollü su
+! 7-fen-suzme | Hunideki süzgeç kâğıdının üstünde katı kalıyor, altındaki kaba su damlıyor.
+> Süzme, suda çözünmeyen katıları ayırır. Çözünen tuz ve şeker kâğıttan suyla birlikte geçer.
+? Yağ ve su karışımı bu huniyle ayrılıyor. Yöntem hangi özelliğe dayanır?
+= Yoğunluk farkına | Renk farkına | Mıknatıslanmaya | Tanecik büyüklüğüne
+! 7-fen-huni | Ayırma hunisi: üstte yağ, altta su, en altta musluk.
+> Yoğunluğu büyük olan su altta kalır ve musluk açılınca önce o akar.
+# FB.7.6.2
+? Yüne sürtülen balon kâğıt parçalarını çekiyor. Balon nasıl elektriklenmiştir?
+= Sürtünme ile | Dokunma ile | Isınma ile | Işıkla
+! 7-fen-balon | Balon yün parçasına ileri geri sürtülüyor. Yanda küçük kâğıt parçaları var.
+> Sürtünme sırasında elektronlar bir maddeden ötekine geçer. İki madde zıt yüklenir.
+# FB.7.6.3
+? İpe asılı yüklü iki küre birbirini itiyor. K’nin yükü + ise L’nin yükü nedir?
+= + | − | Nötr | Bilinemez
+! 7-fen-itme | İplerle asılı iki küre birbirinden uzaklaşmış. K’nin yükü +, L’nin yükü soru işareti.
+> Aynı cins yükler birbirini iter, zıt yükler birbirini çeker.
+? K cisminin elektrik yükü için hangisi doğrudur?
+= Pozitif yüklüdür | Negatif yüklüdür | Nötrdür | Hiç yükü yoktur
+! 7-fen-yuk | Bir cismin içinde 5 artı ve 3 eksi yük var.
+> Pozitif yük sayısı negatif yük sayısından fazladır. Sayılar eşit olsaydı cisim nötr olurdu.
+# FB.7.7.1
+? Şemadaki besin zincirinde ikincil tüketici hangisidir?
+= Kurbağa | Çekirge | Yılan | Ot
+! 7-fen-zincir | Besin zinciri: ot, çekirge, kurbağa, yılan.
+> Ot üretici, onu yiyen çekirge birincil tüketicidir. Çekirgeyi yiyen canlı ikincil tüketici olur.
+? Enerji piramidinin en altında, N katında hangi canlılar bulunur?
+= Üreticiler | Etçiller | Otçullar | Hepçiller
+! 7-fen-piramit | Dört katlı piramit. Yukarıdan aşağıya K, L, M, N. En geniş kat N.
+> Bitkiler gibi üreticiler besinini kendi yapar. Yukarı çıkıldıkça aktarılan enerji azalır.

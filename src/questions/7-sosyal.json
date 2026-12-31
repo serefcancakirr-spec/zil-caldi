@@ -844,6 +844,166 @@
    ],
    "correct": 1,
    "explanation": "Veriler değiştirilmez, bu etik değildir. Tahmin gözden geçirilir ve yeniden araştırılır."
+  },
+  {
+   "theme": "Birlikte Yaşamak",
+   "outcome": "SB.7.1.1",
+   "prompt": "İletişim şemasında alıcının kaynağa verdiği karşılığı gösteren “?” hangisidir?",
+   "options": [
+    "Geri bildirim",
+    "Ortam",
+    "Gürültü",
+    "Ön yargı"
+   ],
+   "explanation": "Baş sallamak ya da soru sormak bir geri bildirimdir. Böylece mesajın anlaşıldığı görülür.",
+   "pic": {
+    "name": "7-sos-iletisim",
+    "alt": "Kaynak, mesaj, alıcı sırası. Alıcıdan kaynağa dönen okun üstünde soru işareti var."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.1",
+   "prompt": "1453’ten sonra Osmanlı Devleti’nin başkenti olan şehir hangi numarayla gösterilmiştir?",
+   "options": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "explanation": "Fatih Sultan Mehmet İstanbul’u fethedince başkent yapmıştır. Daha önce Bursa ve Edirne başkentti.",
+   "pic": {
+    "name": "7-sos-harita-baskent",
+    "alt": "Dört yer: I Marmara Denizi’nin güneyinde, II Trakya’nın batısında, III boğazda, IV İç Anadolu’da."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.1",
+   "prompt": "Osmanlı Devleti’nin zaman çizelgesinde 1453’te “?” yerine hangisi gelir?",
+   "options": [
+    "İstanbul’un Fethi",
+    "Malazgirt Savaşı",
+    "Ankara Savaşı",
+    "Preveze Deniz Savaşı"
+   ],
+   "explanation": "Bu fetihle Bizans İmparatorluğu sona ermiş, Boğazlar Osmanlı denetimine girmiştir.",
+   "pic": {
+    "name": "7-sos-cizelge-1",
+    "alt": "1299 kuruluş, 1326 Bursa’nın Fethi, 1453 soru işareti, 1517 Mısır’ın Fethi."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.7.3.2",
+   "prompt": "Yenilikler çizelgesinde 1876’da ilan edilen ilk Osmanlı anayasası hangisidir?",
+   "options": [
+    "Kanunuesasi",
+    "Sened-i İttifak",
+    "Teşkilatıesasiye",
+    "Mecelle"
+   ],
+   "explanation": "Kanunuesasi ile I. Meşrutiyet dönemi başlamış ve ilk kez bir meclis açılmıştır.",
+   "pic": {
+    "name": "7-sos-cizelge-2",
+    "alt": "1839 Tanzimat Fermanı, 1856 Islahat Fermanı, 1876 soru işareti, 1908 II. Meşrutiyet."
+   }
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.2",
+   "prompt": "Şemadaki “?” yerine hangisi gelir?",
+   "options": [
+    "Cumhurbaşkanı",
+    "Belediye",
+    "Anayasa",
+    "Sayıştay"
+   ],
+   "explanation": "Yasama yetkisi TBMM’nin, yürütme yetkisi Cumhurbaşkanı’nın, yargı yetkisi bağımsız mahkemelerindir.",
+   "pic": {
+    "name": "7-sos-guc",
+    "alt": "Devletin temel güçleri: yasama TBMM, yürütme soru işareti, yargı mahkemeler."
+   }
+  },
+  {
+   "theme": "Yaşayan Demokrasimiz",
+   "outcome": "SB.7.4.3",
+   "prompt": "Demokrasi çizelgesinde 1923’te “?” yerine hangisi gelir?",
+   "options": [
+    "Cumhuriyet’in ilanı",
+    "Tanzimat Fermanı",
+    "Çok partili seçim",
+    "Kanunuesasi’nin ilanı"
+   ],
+   "explanation": "29 Ekim 1923’te yönetim biçimimizin cumhuriyet olduğu kabul edilmiştir.",
+   "pic": {
+    "name": "7-sos-cizelge-3",
+    "alt": "1920 TBMM’nin açılması, 1923 soru işareti, 1934 kadınlara vekillik hakkı, 1950 seçimle iktidar değişimi."
+   }
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.1",
+   "prompt": "1923’te millî ekonominin hedeflerini belirleyen İktisat Kongresi haritada hangi numaralı şehirde toplandı?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "İzmir İktisat Kongresi’nde çiftçi, tüccar, sanayici ve işçi temsilcileri bir araya gelmiştir.",
+   "pic": {
+    "name": "7-sos-harita-izmir",
+    "alt": "Dört yer: I Ege kıyısında, II İç Anadolu’da, III Orta Karadeniz kıyısında, IV Doğu Anadolu’da."
+   }
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.7.5.2",
+   "prompt": "Ekonomi döngüsünde ürünlerin fabrikadan mağazalara ulaştırıldığı “?” aşaması hangisidir?",
+   "options": [
+    "Dağıtım",
+    "Tasarruf",
+    "Vergi",
+    "Reklam"
+   ],
+   "explanation": "Dağıtım, üretici ile tüketiciyi buluşturur. Ulaşım yolları geliştikçe kolaylaşır.",
+   "pic": {
+    "name": "7-sos-dongu",
+    "alt": "Döngü: üretim, soru işareti, tüketim ve yeniden üretim."
+   }
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.2",
+   "prompt": "İnsanın duygu ve davranışlarını inceleyen “?” hangi sosyal bilimdir?",
+   "options": [
+    "Psikoloji",
+    "Coğrafya",
+    "Arkeoloji",
+    "Tarih"
+   ],
+   "explanation": "Toplumu inceleyen bilim ise sosyolojidir.",
+   "pic": {
+    "name": "7-sos-bilim",
+    "alt": "Eşleştirme: kazı ve buluntular arkeoloji, duygu ve davranışlar soru işareti, para ve üretim ekonomi."
+   }
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.7.6.3",
+   "prompt": "Bilimsel araştırmanın adımlarında “?” yerine hangisi gelir?",
+   "options": [
+    "Veri toplama",
+    "Sonucu yayımlama",
+    "Konuyu değiştirme",
+    "Kopya çekme"
+   ],
+   "explanation": "Tahminin doğru olup olmadığı toplanan verilerle sınanır. Sonuca ancak bundan sonra varılır.",
+   "pic": {
+    "name": "7-sos-arastirma",
+    "alt": "Adımlar: problemi belirleme, tahminde bulunma, soru işareti, sonuca varma."
+   }
   }
  ]
 }

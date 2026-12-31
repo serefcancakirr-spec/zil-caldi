@@ -160,7 +160,7 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
       }
     }
   }
-  assert.equal(total, 4244);
+  assert.equal(total, 4424);
   // The right answer must not give itself away by being the longest one (grades 8-11).
   for (const { id, pool } of pools.filter((p) => ['8', '9', '10', '11'].includes(p.pool.grade))) {
     const mc = pool.questions.filter((q) => q.type !== 'tf');
@@ -177,13 +177,14 @@ test('own questions for grades 5 to 11: 3 multiple choice + 1 true/false per out
   }
 });
 
-test('questions with a drawing: 60 in each of the grades 8 to 11, each with its own drawing and a description, no drawing left over', () => {
+test('questions with a drawing: 60 in each of the grades 5 to 11, each with its own drawing and a description, no drawing left over', () => {
   const drawn = pools.flatMap(({ id, pool }) => pool.questions.filter((q) => q.pic).map((q) => ({ id, q, pool })));
   const count = (id: string) => drawn.filter((x) => x.id === id).length;
   assert.deepEqual([count('9-matematik'), count('9-fizik'), count('9-cografya'), count('9-biyoloji')], [20, 15, 15, 10]);
   for (const g of [10, 11]) assert.deepEqual(['matematik', 'fizik', 'kimya', 'biyoloji', 'cografya'].map((s) => count(`${g}-${s}`)), [15, 15, 10, 10, 10]);
   assert.deepEqual(['matematik', 'fen', 'inkilap'].map((s) => count(`8-${s}`)), [25, 25, 10]);
-  assert.equal(drawn.length, 240);
+  for (const g of [5, 6, 7]) assert.deepEqual(['matematik', 'fen', 'sosyal'].map((s) => count(`${g}-${s}`)), [25, 25, 10]);
+  assert.equal(drawn.length, 420);
   const files = readdirSync(new URL('../src/pictures/', import.meta.url)).map((f) => f.replace('.svg', '')).sort();
   assert.deepEqual(drawn.map(({ q }) => q.pic!.name).sort(), files);
   for (const { q, pool } of drawn) {

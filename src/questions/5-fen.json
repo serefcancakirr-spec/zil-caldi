@@ -1335,6 +1335,406 @@
    ],
    "correct": 1,
    "explanation": "Atıkları azaltmak ve ayrı toplamak evde, okulda ve iş yerinde herkesin sorumluluğudur."
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.1",
+   "prompt": "Güneş’teki lekelerin yer değiştirdiği görülüyor. Bu gözlem neyi gösterir?",
+   "options": [
+    "Güneş’in kendi çevresinde döndüğünü",
+    "Güneş’in giderek küçüldüğünü",
+    "Güneş’in ışığının azaldığını",
+    "Güneş’in Dünya çevresinde dolandığını"
+   ],
+   "explanation": "Lekeler Güneş ile birlikte döner. Bu yüzden Dünya’dan bakınca yerleri değişmiş görünür.",
+   "pic": {
+    "name": "5-fen-leke",
+    "alt": "Güneş’in iki görüntüsü. Pazartesi solda duran lekeler, bir hafta sonra sağda."
+   }
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.3",
+   "prompt": "Ay K konumundayken hangi evrededir?",
+   "options": [
+    "Yeni ay",
+    "İlk dördün",
+    "Dolunay",
+    "Son dördün"
+   ],
+   "explanation": "K’de Ay’ın aydınlık yüzü Güneş’e dönüktür. Dünya’dan karanlık yüzüne baktığımız için Ay’ı göremeyiz.",
+   "pic": {
+    "name": "5-fen-ay-1",
+    "alt": "Güneş ışığı soldan geliyor. Ay’ın dört konumu: K Güneş ile Dünya’nın arasında, M Dünya’nın arkasında, N üstte, L altta."
+   }
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.3",
+   "prompt": "Türkiye’den bakılınca Ay şekildeki gibi görünüyor. Bu evre hangisidir?",
+   "options": [
+    "İlk dördün",
+    "Son dördün",
+    "Dolunay",
+    "Yeni ay"
+   ],
+   "explanation": "Ülkemizden bakınca ilk dördünde Ay’ın sağ yarısı, son dördünde sol yarısı aydınlık görünür.",
+   "pic": {
+    "name": "5-fen-ay-2",
+    "alt": "Ay’ın sağ yarısı aydınlık, sol yarısı karanlık."
+   }
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.4",
+   "prompt": "Şekilde Güneş, Dünya ve Ay büyüklük sırasıyla gösterilmiştir. M hangisidir?",
+   "options": [
+    "Ay",
+    "Dünya",
+    "Güneş",
+    "Mars"
+   ],
+   "explanation": "Üçünün en büyüğü Güneş, en küçüğü Ay’dır.",
+   "pic": {
+    "name": "5-fen-boyut",
+    "alt": "Üç yuvarlak: K çok büyük, L küçük, M en küçük. Boyutlar gerçek ölçekte değil."
+   }
+  },
+  {
+   "theme": "Gökyüzündeki Komşularımız ve Biz",
+   "outcome": "FB.5.1.4",
+   "prompt": "Dünya’nın Güneş çevresindeki bir dolanımı yaklaşık ne kadar sürer?",
+   "options": [
+    "1 yıl",
+    "1 gün",
+    "1 ay",
+    "1 hafta"
+   ],
+   "explanation": "Dünya, Güneş çevresinde yaklaşık 365 günde dolanır. Kendi çevresinde ise 1 günde döner.",
+   "pic": {
+    "name": "5-fen-dolanma",
+    "alt": "Güneş ortada, Dünya onun çevresinde, Ay da Dünya’nın çevresinde bir yolda."
+   }
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.1",
+   "prompt": "Dinamometre cismin ağırlığını kaç N gösteriyor?",
+   "options": [
+    "6",
+    "3",
+    "8",
+    "60"
+   ],
+   "explanation": "Çizgiler 2’şer artıyor. Gösterge 6’nın karşısındadır.",
+   "pic": {
+    "name": "5-fen-dinamometre",
+    "alt": "Tavana asılı dinamometre. Çizgiler 0, 2, 4, 6, 8, 10 diye gidiyor. Gösterge dördüncü çizgide."
+   }
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.3",
+   "prompt": "Şekildeki araçla elmanın hangi özelliği ölçülür?",
+   "options": [
+    "Kütlesi",
+    "Sıcaklığı",
+    "Boyu",
+    "Sertliği"
+   ],
+   "explanation": "Eşit kollu terazi kütle ölçer, birimi gram ya da kilogramdır. Ağırlık ise dinamometre ile ölçülür.",
+   "pic": {
+    "name": "5-fen-terazi",
+    "alt": "Eşit kollu terazi. Bir kefede elma, öteki kefede 200 g’lık kütle var ve terazi dengede."
+   }
+  },
+  {
+   "theme": "Kuvveti Tanıyalım",
+   "outcome": "FB.5.2.4",
+   "prompt": "Aynı araba aynı itmeyle üç yüzeyde kayıyor. Sürtünme hangi yüzeyde en azdır?",
+   "options": [
+    "K’de",
+    "L’de",
+    "M’de",
+    "Hepsinde aynıdır"
+   ],
+   "explanation": "Sürtünme kuvveti hareketi zorlaştırır. Sürtünme azaldıkça araba daha uzağa gider.",
+   "pic": {
+    "name": "5-fen-surtunme",
+    "alt": "Üç yol: araba K’de en uzağa, L’de orta uzaklığa, M’de en yakına gidiyor."
+   }
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.1",
+   "prompt": "Bitki hücresinde bulunan, hayvan hücresinde bulunmayan yapı hangi numarayla gösterilmiştir?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "explanation": "En dıştaki kalın tabaka hücre duvarıdır. Bitki hücresine dayanıklılık ve köşeli bir şekil verir.",
+   "pic": {
+    "name": "5-fen-hucre",
+    "alt": "Köşeli bitki hücresi. 1: en dıştaki kalın tabaka. 2: içi dolduran sıvı. 3: içteki büyük kesecik. 4: yuvarlak koyu yapı."
+   }
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.2",
+   "prompt": "Şemadaki “?” yerine hangisi gelir?",
+   "options": [
+    "Doku",
+    "Atom",
+    "Kemik",
+    "Kan"
+   ],
+   "explanation": "Benzer hücreler dokuyu, dokular organı, organlar sistemi oluşturur.",
+   "pic": {
+    "name": "5-fen-sistem",
+    "alt": "Küçükten büyüğe sıralama: hücre, soru işareti, organ, sistem, organizma."
+   }
+  },
+  {
+   "theme": "Canlıların Yapısına Yolculuk",
+   "outcome": "FB.5.3.3",
+   "prompt": "Şekilde K ile gösterilen, kemiklerin birleştiği yere ne denir?",
+   "options": [
+    "Eklem",
+    "Kas",
+    "Omurga",
+    "Kıkırdak"
+   ],
+   "explanation": "Diz ve dirsek gibi oynar eklemler hareket etmemizi sağlar.",
+   "pic": {
+    "name": "5-fen-eklem",
+    "alt": "Bir bacağın içi. K, iki uzun kemiğin birleştiği dizi gösteriyor."
+   }
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.1",
+   "prompt": "Ortadaki kart kaydırılınca göz mumun ışığını göremiyor. Bunun nedeni hangisidir?",
+   "options": [
+    "Işığın doğrusal yolda yayılması",
+    "Işığın kartların içinden geçmesi",
+    "Mumun ışığının sönmesi",
+    "Işığın havada durması"
+   ],
+   "explanation": "Işık dümdüz ilerler, kıvrılıp öteki deliğe gidemez. Delikler aynı hizaya gelince ışık görülür.",
+   "pic": {
+    "name": "5-fen-karton",
+    "alt": "Mum, delikli üç kart ve göz. Ortadaki kart kaymış, delikler aynı hizada değil."
+   }
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.2",
+   "prompt": "Şekildeki maddelerden hangisi yarı saydamdır?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "K ve M"
+   ],
+   "explanation": "Işığın bir kısmını geçiren maddelere yarı saydam denir. Buzlu cam ve yağlı kâğıt buna örnektir.",
+   "pic": {
+    "name": "5-fen-gecirgen",
+    "alt": "Üç maddeye ışık geliyor. K’den ışığın tamamı, L’den bir kısmı geçiyor, M’den hiç geçmiyor."
+   }
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.3",
+   "prompt": "Top ışık kaynağından uzaklaştırılıp perdeye yaklaştırılıyor. Gölgesi nasıl değişir?",
+   "options": [
+    "Küçülür",
+    "Büyür",
+    "Aynı kalır",
+    "Kaybolur"
+   ],
+   "explanation": "Kaynaktan uzaklaşan cisim ışığın daha küçük bir bölümünü keser.",
+   "pic": {
+    "name": "5-fen-golge-1",
+    "alt": "Işık kaynağı, önünde bir top ve arkada perde. Perdede topun gölgesi var."
+   }
+  },
+  {
+   "theme": "Işığın Dünyası",
+   "outcome": "FB.5.4.3",
+   "prompt": "Güneş hangi konumdayken direğin gölgesi en kısadır?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "K ve M"
+   ],
+   "explanation": "Güneş gökyüzünde en yüksekte olduğunda ışınlar daha dik gelir ve gölge kısalır.",
+   "pic": {
+    "name": "5-fen-golge-2",
+    "alt": "Güneş’in gün içindeki üç konumu: K doğuda alçakta, L tepede, M batıda alçakta. Ortada bir direk var."
+   }
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.1",
+   "prompt": "Tanecik modellerinden hangisi gaz hâldeki maddeyi gösterir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "K ve L"
+   ],
+   "explanation": "Gaz tanecikleri arasında çok boşluk vardır ve tanecikler kabın her yerine yayılır.",
+   "pic": {
+    "name": "5-fen-tanecik",
+    "alt": "Üç kap. K’de tanecikler düzenli ve bitişik, L’de yakın ama düzensiz, M’de birbirinden çok uzak."
+   }
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.2",
+   "prompt": "Termometre kaç °C gösteriyor?",
+   "options": [
+    "35",
+    "30",
+    "40",
+    "25"
+   ],
+   "explanation": "Sıvının ucu 30 ile 40’ın tam ortasındaki küçük çizgidedir.",
+   "pic": {
+    "name": "5-fen-termometre",
+    "alt": "10’ar 10’ar yazılmış termometre. Sıvının ucu 30 ile 40’ın tam ortasında."
+   }
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.3",
+   "prompt": "Eşit miktarda sıcak ve soğuk su karıştırılıyor. Karışımın sıcaklığı yaklaşık kaç °C olur?",
+   "options": [
+    "50",
+    "100",
+    "60",
+    "80"
+   ],
+   "explanation": "Sıcak su ısı verir, soğuk su ısı alır. Miktarlar eşit olduğu için sonuç tam ortada olur: (80 + 20) : 2.",
+   "pic": {
+    "name": "5-fen-karisim",
+    "alt": "80 °C’deki su ile 20 °C’deki eşit miktarda su aynı kaba dökülüyor."
+   }
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.4",
+   "prompt": "Şekilde K ile gösterilen hâl değişimi hangisidir?",
+   "options": [
+    "Erime",
+    "Donma",
+    "Buharlaşma",
+    "Yoğuşma"
+   ],
+   "explanation": "Katının ısı alarak sıvıya dönüşmesine erime denir. L oku ise buharlaşmayı gösterir.",
+   "pic": {
+    "name": "5-fen-hal",
+    "alt": "Buz, su ve su buharı. K oku buzdan suya, L oku sudan su buharına gidiyor."
+   }
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.5",
+   "prompt": "Kaşıkların ucuna yağ konuyor. K metal, L tahta, M plastiktir. Yağ önce hangisinde erir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "Hepsinde aynı anda"
+   ],
+   "explanation": "Metaller ısıyı iyi iletir. Tahta ve plastik ise ısı yalıtkanıdır.",
+   "pic": {
+    "name": "5-fen-kasik",
+    "alt": "Sıcak su dolu kapta üç kaşık. Kaşıkların üst ucunda birer parça yağ var."
+   }
+  },
+  {
+   "theme": "Maddenin Doğası",
+   "outcome": "FB.5.5.6",
+   "prompt": "Çift camlı pencerede iki cam arasındaki havanın görevi nedir?",
+   "options": [
+    "Isı kaybını azaltmak",
+    "Işığı tamamen kesmek",
+    "Camı ağırlaştırmak",
+    "Odayı havalandırmak"
+   ],
+   "explanation": "Durgun hava ısıyı kötü iletir. Böylece ev daha geç soğur ve yakıttan tasarruf edilir.",
+   "pic": {
+    "name": "5-fen-cam",
+    "alt": "İki cam ve aralarında hava. Evin içi 22 °C, dışarısı 2 °C."
+   }
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.1",
+   "prompt": "Devre şemasında K ile gösterilen devre elemanı hangisidir?",
+   "options": [
+    "Lamba",
+    "Pil",
+    "Anahtar",
+    "Kablo"
+   ],
+   "explanation": "Lamba, içinde çarpı olan daireyle gösterilir. İki paralel çizgi pilin sembolüdür.",
+   "pic": {
+    "name": "5-fen-sembol",
+    "alt": "Devre şeması. K: içinde çarpı olan daire. L: biri uzun, biri kısa iki çizgi. M: açılıp kapanan kol."
+   }
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.2",
+   "prompt": "Şekildeki devrede lamba neden yanmaz?",
+   "options": [
+    "Anahtar açık olduğu için",
+    "Pil kullanıldığı için",
+    "Kablo uzun olduğu için",
+    "Lamba tek olduğu için"
+   ],
+   "explanation": "Anahtarın kolu kalkıkken devre tamamlanmaz ve elektrik akımı dolaşamaz.",
+   "pic": {
+    "name": "5-fen-devre",
+    "alt": "Pil, lamba ve anahtardan oluşan devre. Anahtarın kolu kalkık, uçları birbirine değmiyor."
+   }
+  },
+  {
+   "theme": "Yaşamımızdaki Elektrik",
+   "outcome": "FB.5.6.3",
+   "prompt": "Lambalar ve piller özdeştir. Hangi devrede lamba en parlak yanar?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Hepsinde aynıdır"
+   ],
+   "explanation": "Lamba sayısı aynıyken pil sayısı artarsa parlaklık da artar.",
+   "pic": {
+    "name": "5-fen-parlaklik",
+    "alt": "Birer lambalı üç devre: K’de 1, L’de 2, M’de 3 pil var."
+   }
+  },
+  {
+   "theme": "Sürdürülebilir Yaşam ve Geri Dönüşüm",
+   "outcome": "FB.5.7.1",
+   "prompt": "Resimdeki atıklardan hangisi geri dönüşüm kutusuna atılmaz?",
+   "options": [
+    "Muz kabuğu",
+    "Cam şişe",
+    "Gazete",
+    "Metal kutu"
+   ],
+   "explanation": "Cam, kâğıt ve metal geri dönüştürülür. Meyve kabukları organik atıktır, kompost yapılabilir.",
+   "pic": {
+    "name": "5-fen-donusum",
+    "alt": "Dört atık: cam şişe, gazete, muz kabuğu ve metal kutu."
+   }
   }
  ]
 }

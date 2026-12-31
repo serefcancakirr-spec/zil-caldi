@@ -1776,6 +1776,406 @@
    ],
    "correct": 1,
    "explanation": "Cam şişeler güneş ışığını toplayıp yangın riski oluşturabilir. Ayrıca doğada çok uzun süre kalır."
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.1",
+   "prompt": "Güneş’e yakınlık sırasına göre 4 numaralı gezegen hangisidir?",
+   "options": [
+    "Mars",
+    "Dünya",
+    "Venüs",
+    "Satürn"
+   ],
+   "explanation": "Sıralama Merkür, Venüs, Dünya, Mars, Jüpiter, Satürn, Uranüs, Neptün biçimindedir.",
+   "pic": {
+    "name": "6-fen-gezegen",
+    "alt": "Güneş’ten uzaklaşan beş gezegen, 1’den 5’e numaralı. Boyutlar gerçek ölçekte değil."
+   }
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.3",
+   "prompt": "Şekilde Ay, Güneş ile Dünya’nın arasına girmiştir. Hangi olay gerçekleşir?",
+   "options": [
+    "Güneş tutulması",
+    "Ay tutulması",
+    "Dolunay",
+    "Mevsim değişimi"
+   ],
+   "explanation": "Ay’ın gölgesi Dünya’ya düşer. Gölgenin düştüğü yerlerde Güneş görünmez olur.",
+   "pic": {
+    "name": "6-fen-gunes-tutulma",
+    "alt": "Sırayla Güneş, K (Ay) ve L (Dünya) aynı doğrultuda. K’nin gölgesi L’ye düşüyor."
+   }
+  },
+  {
+   "theme": "Güneş Sistemi ve Tutulmalar",
+   "outcome": "FB.6.1.4",
+   "prompt": "Şekildeki dizilişte Ay, Dünya’nın gölgesine giriyor. Bu sırada Ay hangi evrededir?",
+   "options": [
+    "Dolunay",
+    "Yeni ay",
+    "İlk dördün",
+    "Son dördün"
+   ],
+   "explanation": "Ay tutulması, Dünya ortadayken olur. Bu diziliş yalnızca dolunay evresinde gerçekleşebilir.",
+   "pic": {
+    "name": "6-fen-ay-tutulma",
+    "alt": "Sırayla Güneş, Dünya ve Ay aynı doğrultuda. Ay, Dünya’nın gölgesinin içinde."
+   }
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.1",
+   "prompt": "Kutuya etki eden bileşke kuvvet hangisidir?",
+   "options": [
+    "8 N, sağa",
+    "8 N, sola",
+    "17 N, sağa",
+    "26 N, sağa"
+   ],
+   "explanation": "Sağa toplam 12 + 5 = 17 N etki eder. Zıt yöndeki 9 N çıkarılır: 17 − 9 = 8 N.",
+   "pic": {
+    "name": "6-fen-bileske",
+    "alt": "Kutuya sağa doğru 12 N ve 5 N, sola doğru 9 N kuvvet etki ediyor."
+   }
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.2",
+   "prompt": "Duran kutulardan hangisi dengelenmiş kuvvetlerin etkisindedir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "K ve M"
+   ],
+   "explanation": "Eşit büyüklükte ve zıt yönlü kuvvetlerin bileşkesi sıfırdır.",
+   "pic": {
+    "name": "6-fen-denge",
+    "alt": "Üç kutu. K: sola 4 N, sağa 8 N. L: sola 6 N, sağa 6 N. M: sola 8 N, sağa 5 N."
+   }
+  },
+  {
+   "theme": "Kuvvetin Etkisinde Hareket",
+   "outcome": "FB.6.2.3",
+   "prompt": "Yol-zaman grafiği verilen bisikletlinin sürati kaç m/s’dir?",
+   "options": [
+    "10",
+    "40",
+    "4",
+    "20"
+   ],
+   "explanation": "Sürat, alınan yolun zamana bölümüdür: 40 : 4 = 10 m/s.",
+   "pic": {
+    "name": "6-fen-surat",
+    "alt": "Düz bir çizgi: 1. saniyede 10 m, 2. saniyede 20 m, 4. saniyede 40 m."
+   }
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.2",
+   "prompt": "Çiçekte polen üreten başçık hangi harfle gösterilmiştir?",
+   "options": [
+    "K",
+    "L",
+    "M",
+    "N"
+   ],
+   "explanation": "Başçık ve sapçık, çiçeğin erkek organını oluşturur. Ortadaki şişe biçimli yapı dişi organdır.",
+   "pic": {
+    "name": "6-fen-cicek",
+    "alt": "Çiçeğin kısımları. K: ince sapın ucundaki sarı kesecik. L: ortadaki şişe biçimli yapı. M: renkli büyük yaprak. N: alttaki yeşil yaprakçık."
+   }
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.3",
+   "prompt": "K ve L saksıları karşılaştırılırsa çimlenmenin neye bağlı olduğu anlaşılır?",
+   "options": [
+    "Suya",
+    "Sıcaklığa",
+    "Işığa",
+    "Saksının rengine"
+   ],
+   "explanation": "K ve L’nin sıcaklığı aynıdır, yalnızca suyu farklıdır. Deneyde tek bir etken değiştirilir.",
+   "pic": {
+    "name": "6-fen-cimlenme",
+    "alt": "Üç saksı. K: su var, 22 °C, filiz çıkmış. L: su yok, 22 °C, filiz yok. M: su var, 0 °C, filiz yok."
+   }
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.4",
+   "prompt": "Kurbağanın gelişiminde “?” yerine hangisi gelir?",
+   "options": [
+    "İribaş",
+    "Tırtıl",
+    "Koza",
+    "Pupa"
+   ],
+   "explanation": "Yumurtadan çıkan iribaş suda yaşar ve solungaçla solur. Zamanla bacakları ve akciğerleri gelişir.",
+   "pic": {
+    "name": "6-fen-kurbaga",
+    "alt": "Gelişim şeması: yumurta, soru işareti, genç kurbağa, ergin kurbağa."
+   }
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.6",
+   "prompt": "Vücudun dengesini sağlayan beyincik hangi harfle gösterilmiştir?",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "explanation": "Beyincik, beynin arka alt bölümündedir. Kasların uyumlu çalışmasını ve dengeyi sağlar.",
+   "pic": {
+    "name": "6-fen-beyin",
+    "alt": "Beynin yandan görünüşü. K: en büyük kıvrımlı bölüm. L: arkada, altta küçük bölüm. M: sapın üst bölümü. N: aşağı inen uzun bölüm."
+   }
+  },
+  {
+   "theme": "Canlılarda Sistemler",
+   "outcome": "FB.6.3.7",
+   "prompt": "Kan şekerini düzenleyen insülini salgılayan pankreas hangi harfle gösterilmiştir?",
+   "options": [
+    "N",
+    "K",
+    "L",
+    "M"
+   ],
+   "explanation": "Pankreas midenin arkasındadır. İnsülin ve glukagon hormonlarıyla kan şekerini dengeler.",
+   "pic": {
+    "name": "6-fen-bezler",
+    "alt": "Vücutta dört iç salgı bezi. K: başın içinde. L: boyunda. M: böbreklerin üstünde. N: karın bölgesinde, enine uzanıyor."
+   }
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.1",
+   "prompt": "L yüzeyinde gerçekleşen yansıma hangisidir?",
+   "options": [
+    "Dağınık yansıma",
+    "Düzgün yansıma",
+    "Tam gölge",
+    "Kırılma"
+   ],
+   "explanation": "Pürüzlü yüzeyde ışınlar farklı yönlere yansır. Ayna gibi pürüzsüz yüzeylerde ise birbirine paralel yansır.",
+   "pic": {
+    "name": "6-fen-yansima-1",
+    "alt": "K pürüzsüz bir yüzey, yansıyan ışınlar paralel. L pürüzlü bir yüzey, yansıyan ışınlar farklı yönlere gidiyor."
+   }
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.2",
+   "prompt": "Gelen ışın ile normal arasındaki açı 40°’dir. “?” ile gösterilen yansıma açısı kaç derecedir?",
+   "options": [
+    "40",
+    "50",
+    "80",
+    "90"
+   ],
+   "explanation": "Gelme açısı yansıma açısına eşittir. İki açı da normal ile ölçülür.",
+   "pic": {
+    "name": "6-fen-yansima-2",
+    "alt": "Düz aynaya gelen ışın ve yansıyan ışın. Gelen ışın ile normal arasındaki açı 40°."
+   }
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.3",
+   "prompt": "Paralel ışınları bir noktada toplayan K aynası nerede kullanılır?",
+   "options": [
+    "Makyaj aynasında",
+    "Dikiz aynasında",
+    "Kavşak aynasında",
+    "Boy aynasında"
+   ],
+   "explanation": "K bir çukur aynadır, yakındaki cismi büyük gösterir. Dikiz ve kavşak aynaları tümsektir.",
+   "pic": {
+    "name": "6-fen-ayna",
+    "alt": "K aynasının iç yüzeyine gelen paralel ışınlar yansıyınca bir noktada toplanıyor. L aynası dışa doğru şişkin."
+   }
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.4",
+   "prompt": "İki özdeş kutu güneşte bir saat bekliyor. Hangisi daha çok ısınır?",
+   "options": [
+    "Siyah kutu",
+    "Beyaz kutu",
+    "İkisi eşit ısınır",
+    "İkisi de soğur"
+   ],
+   "explanation": "Koyu renkler ışığı daha çok soğurur. Bu yüzden yazın açık renkli giysiler daha serin tutar.",
+   "pic": {
+    "name": "6-fen-isik-emme",
+    "alt": "Güneş altında duran siyah ve beyaz iki kutu."
+   }
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.5",
+   "prompt": "Şekildeki olay beyaz ışıkla ilgili neyi gösterir?",
+   "options": [
+    "Farklı renklerden oluştuğunu",
+    "Prizmanın ışık ürettiğini",
+    "Işığın eğri yolda yayıldığını",
+    "Tek bir renkten oluştuğunu"
+   ],
+   "explanation": "Prizma ışığa renk katmaz, içindeki renkleri birbirinden ayırır. Gökkuşağı da böyle oluşur.",
+   "pic": {
+    "name": "6-fen-prizma",
+    "alt": "Beyaz ışık bir prizmadan geçince kırmızıdan mora kadar renklere ayrılıyor."
+   }
+  },
+  {
+   "theme": "Işığın Yansıması ve Renkler",
+   "outcome": "FB.6.4.6",
+   "prompt": "Elmaya beyaz ışık geliyor. “?” ile gösterilen, elmadan göze ulaşan ışık hangi renktir?",
+   "options": [
+    "Kırmızı",
+    "Yeşil",
+    "Mavi",
+    "Beyaz"
+   ],
+   "explanation": "Elma öteki renkleri soğurur, kendi rengini yansıtır. Bütün renkleri yansıtan cisim beyaz görünür.",
+   "pic": {
+    "name": "6-fen-renk",
+    "alt": "Kırmızı bir elmaya kırmızı, yeşil ve mavi ışık geliyor. Elmadan çıkan tek okun rengi belirtilmemiş."
+   }
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.1",
+   "prompt": "Halkadan geçen metal top ısıtılınca geçmiyor. Bunun nedeni hangisidir?",
+   "options": [
+    "Topun genleşmesi",
+    "Topun büzülmesi",
+    "Halkanın erimesi",
+    "Topun kütlesinin artması"
+   ],
+   "explanation": "Isınan maddenin hacmi artar, kütlesi değişmez. Tren raylarında bu yüzden boşluk bırakılır.",
+   "pic": {
+    "name": "6-fen-genlesme",
+    "alt": "Isıtmadan önce top halkadan geçmiş. Isıtınca halkanın üstünde kalmış."
+   }
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.2",
+   "prompt": "Suyun ısınma grafiğinde L bölümünde hangi olay gerçekleşir?",
+   "options": [
+    "Kaynama",
+    "Erime",
+    "Donma",
+    "Yoğuşma"
+   ],
+   "explanation": "Saf su deniz seviyesinde 100 °C’de kaynar. Hâl değişimi sürerken sıcaklık değişmez.",
+   "pic": {
+    "name": "6-fen-kaynama",
+    "alt": "Sıcaklık-zaman grafiği −20 °C’den başlıyor. K bölümünde 0 °C’de, L bölümünde 100 °C’de düz gidiyor."
+   }
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.3",
+   "prompt": "K cisminin yoğunluğu kaç g/cm³’tür?",
+   "options": [
+    "3",
+    "320",
+    "160",
+    "30"
+   ],
+   "explanation": "240 : 80 = 3 g/cm³.",
+   "pic": {
+    "name": "6-fen-yogunluk",
+    "alt": "Kütlesi 240 g, hacmi 80 cm³ olan bir cisim. Yoğunluk = kütle bölü hacim."
+   }
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.4",
+   "prompt": "Birbirine karışmayan üç sıvı şekildeki gibi duruyor. Yoğunluğu en büyük olan hangisidir?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Hepsi eşittir"
+   ],
+   "explanation": "Yoğunluğu büyük olan sıvı alta çöker. Zeytinyağı bu yüzden suyun üstünde kalır.",
+   "pic": {
+    "name": "6-fen-sivilar",
+    "alt": "Bir kapta üst üste üç sıvı: K üstte, L ortada, M altta."
+   }
+  },
+  {
+   "theme": "Maddenin Ayırt Edici Özellikleri",
+   "outcome": "FB.6.5.5",
+   "prompt": "Göl donunca balıklar buzun altında yaşamaya devam eder. Bunu sağlayan özellik hangisidir?",
+   "options": [
+    "Buzun yoğunluğunun sudan küçük olması",
+    "Buzun yoğunluğunun sudan büyük olması",
+    "Buzun tuzlu olması",
+    "Suyun donunca küçülmesi"
+   ],
+   "explanation": "Buz suyun üstünde kalır ve alttaki suyun donmasını geciktirir.",
+   "pic": {
+    "name": "6-fen-buz",
+    "alt": "Üstü buz tutmuş göl. Buzun hemen altı 0 °C, dip 4 °C. Suyun içinde bir balık var."
+   }
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.1",
+   "prompt": "Devrelere göre hangi madde elektrik yalıtkanıdır?",
+   "options": [
+    "Tahta",
+    "Demir çivi",
+    "Bakır tel",
+    "Hepsi"
+   ],
+   "explanation": "Tahta, plastik ve cam elektriği iletmez. Metaller ise iletkendir.",
+   "pic": {
+    "name": "6-fen-iletken",
+    "alt": "Üç devre. Demir çivi ve bakır tel bağlıyken lamba yanıyor, tahta bağlıyken yanmıyor."
+   }
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.2",
+   "prompt": "Bakır tellerden hangisi devreye bağlanırsa ampul en parlak yanar?",
+   "options": [
+    "M",
+    "K",
+    "L",
+    "Hepsinde aynıdır"
+   ],
+   "explanation": "Kısa ve kalın telin direnci en küçüktür. Direnç azaldıkça ampul daha parlak yanar.",
+   "pic": {
+    "name": "6-fen-direnc",
+    "alt": "Üç bakır tel. K uzun ve ince, L kısa ve ince, M kısa ve kalın."
+   }
+  },
+  {
+   "theme": "Elektriğin İletimi ve Direnç",
+   "outcome": "FB.6.6.3",
+   "prompt": "Reosta ile devrenin direnci artırılırsa ampulün parlaklığı nasıl değişir?",
+   "options": [
+    "Azalır",
+    "Artar",
+    "Değişmez",
+    "Önce söner, sonra artar"
+   ],
+   "explanation": "Direnç artınca akım azalır. Işığı kısılabilen lambalar bu yolla çalışır.",
+   "pic": {
+    "name": "6-fen-reosta",
+    "alt": "Pil, ampul ve reosta bulunan bir devre."
+   }
   }
  ]
 }

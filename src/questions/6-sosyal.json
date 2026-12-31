@@ -893,6 +893,166 @@
    ],
    "correct": 0,
    "explanation": "Telif hakkı eserleri, patent ise buluşları korur. İzinsiz kopyalamak bu hakka zarar verir."
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.1",
+   "prompt": "Türkiye, Ekvator’un kuzeyinde ve başlangıç meridyeninin doğusundadır. Hangi bölümde yer alır?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "Haritada kuzey üstte, doğu sağdadır. Bu yüzden ülkemiz Kuzey ve Doğu Yarım Küre’dedir.",
+   "pic": {
+    "name": "6-sos-konum",
+    "alt": "Ekvator ile başlangıç meridyeni dünyayı dörde bölmüş: I sol üst, II sağ üst, III sol alt, IV sağ alt."
+   }
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.2",
+   "prompt": "Çay tarımı en çok hangi numaralı yerde yapılır?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Çay bol yağış ve ılıman kış ister. Doğu Karadeniz kıyısı her mevsim yağış alır.",
+   "pic": {
+    "name": "6-sos-harita-cay",
+    "alt": "Dört yer: I Doğu Karadeniz kıyısında, II Akdeniz’in doğusunda, III Ege kıyısında, IV İç Anadolu’da."
+   }
+  },
+  {
+   "theme": "Evimiz Dünya",
+   "outcome": "SB.6.2.2",
+   "prompt": "Grafikte yağışları verilen yer hangi iklimin etkisindedir?",
+   "options": [
+    "Akdeniz iklimi",
+    "Karadeniz iklimi",
+    "Karasal iklim",
+    "Çöl iklimi"
+   ],
+   "explanation": "Kışlar çok yağışlı, yazlar neredeyse yağışsızdır. Karadeniz kıyısı yazın da yağış alır.",
+   "pic": {
+    "name": "6-sos-iklim",
+    "alt": "Yağış grafiği: ocak 220, nisan 90, temmuz 5, ekim 80 mm."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.1",
+   "prompt": "Zaman çizelgesinde “?” yerine hangi Türk devleti gelir?",
+   "options": [
+    "I. Göktürk Devleti",
+    "Osmanlı Devleti",
+    "Türkiye Selçuklu Devleti",
+    "Karahanlı Devleti"
+   ],
+   "explanation": "Bumin Kağan 552’de Göktürk Devleti’ni kurmuştur. Türk adıyla kurulan ilk devlettir.",
+   "pic": {
+    "name": "6-sos-cizelge-1",
+    "alt": "Sırayla: MÖ 220 Asya Hun Devleti, 552 soru işareti, 744 Uygur Devleti."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.4",
+   "prompt": "1071’de yapılan Malazgirt Savaşı’nın yeri hangi numarayla gösterilmiştir?",
+   "options": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "explanation": "Malazgirt, Muş ilindedir. Bu zaferle Anadolu’nun kapıları Türklere açılmıştır.",
+   "pic": {
+    "name": "6-sos-harita-malazgirt",
+    "alt": "Dört yer: I İstanbul çevresinde, II İç Anadolu’da, III Van Gölü’nün kuzeyinde, IV Hatay’da."
+   }
+  },
+  {
+   "theme": "Ortak Mirasımız",
+   "outcome": "SB.6.3.4",
+   "prompt": "Zaman çizelgesinde 1176’nın karşısına hangi olay gelir?",
+   "options": [
+    "Miryokefalon Savaşı",
+    "Pasinler Savaşı",
+    "İstanbul’un Fethi",
+    "Dandanakan Savaşı"
+   ],
+   "explanation": "II. Kılıç Arslan’ın kazandığı bu savaşla Anadolu’nun Türk yurdu olduğu kesinleşmiştir.",
+   "pic": {
+    "name": "6-sos-cizelge-2",
+    "alt": "1071 Malazgirt Savaşı, 1075 Türkiye Selçuklu Devleti’nin kuruluşu, 1176 soru işareti, 1243 Kösedağ Savaşı."
+   }
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.1",
+   "prompt": "Ülkemizde taş kömürü en çok nereden çıkarılır?",
+   "options": [
+    "II",
+    "I",
+    "III",
+    "IV"
+   ],
+   "explanation": "Taş kömürü Zonguldak ve çevresinde çıkarılır. Demir çelik fabrikalarında kullanılır.",
+   "pic": {
+    "name": "6-sos-harita-komur",
+    "alt": "Dört yer: I Muğla çevresinde, II Batı Karadeniz kıyısında, III Kayseri çevresinde, IV Van Gölü’nün batısında."
+   }
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.1",
+   "prompt": "Batman, petrolüyle tanınan bir ilimizdir. Haritada hangi numarayla gösterilmiştir?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "explanation": "Batman, Güneydoğu Anadolu’dadır. Petrol rafinerisi bulunan illerimizden biridir.",
+   "pic": {
+    "name": "6-sos-harita-petrol",
+    "alt": "Dört yer: I Güneydoğu Anadolu’da, II Trakya’da, III Antalya çevresinde, IV Orta Karadeniz kıyısında."
+   }
+  },
+  {
+   "theme": "Hayatımızdaki Ekonomi",
+   "outcome": "SB.6.5.2",
+   "prompt": "Pamuğun kumaşa dönüşmesi hangi ekonomik faaliyettir?",
+   "options": [
+    "Sanayi",
+    "Turizm",
+    "Hayvancılık",
+    "Madencilik"
+   ],
+   "explanation": "Ham maddenin fabrikada işlenip ürüne dönüştürülmesi sanayi faaliyetidir.",
+   "pic": {
+    "name": "6-sos-uretim",
+    "alt": "Pamuk tarım, kumaş soru işareti, mağaza ticaret ile eşleştirilmiş."
+   }
+  },
+  {
+   "theme": "Teknoloji ve Sosyal Bilimler",
+   "outcome": "SB.6.6.1",
+   "prompt": "İletişim araçlarının gelişim sırasında “?” yerine hangisi gelir?",
+   "options": [
+    "Telgraf",
+    "Tablet",
+    "Akıllı saat",
+    "Sosyal medya"
+   ],
+   "explanation": "Telgraf 19. yüzyılda kullanılmaya başlandı ve haberleri dakikalar içinde uzaklara ulaştırdı.",
+   "pic": {
+    "name": "6-sos-iletisim",
+    "alt": "Sırayla: duman ve haberci, mektup, soru işareti, cep telefonu."
+   }
   }
  ]
 }

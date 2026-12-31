@@ -9,19 +9,19 @@
   "id": "5-matematik",
   "grade": "5",
   "subject": "Matematik",
-  "count": 92
+  "count": 117
  },
  {
   "id": "5-fen",
   "grade": "5",
   "subject": "Fen Bilimleri",
-  "count": 108
+  "count": 133
  },
  {
   "id": "5-sosyal",
   "grade": "5",
   "subject": "Sosyal Bilgiler",
-  "count": 76
+  "count": 86
  },
  {
   "id": "5-din",
@@ -45,19 +45,19 @@
   "id": "6-matematik",
   "grade": "6",
   "subject": "Matematik",
-  "count": 96
+  "count": 121
  },
  {
   "id": "6-fen",
   "grade": "6",
   "subject": "Fen Bilimleri",
-  "count": 144
+  "count": 169
  },
  {
   "id": "6-sosyal",
   "grade": "6",
   "subject": "Sosyal Bilgiler",
-  "count": 72
+  "count": 82
  },
  {
   "id": "6-din",
@@ -81,19 +81,19 @@
   "id": "7-matematik",
   "grade": "7",
   "subject": "Matematik",
-  "count": 120
+  "count": 145
  },
  {
   "id": "7-fen",
   "grade": "7",
   "subject": "Fen Bilimleri",
-  "count": 140
+  "count": 165
  },
  {
   "id": "7-sosyal",
   "grade": "7",
   "subject": "Sosyal Bilgiler",
-  "count": 68
+  "count": 78
  },
  {
   "id": "7-din",

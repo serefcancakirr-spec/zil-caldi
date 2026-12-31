@@ -226,3 +226,51 @@ T Aynı teknolojik ürünün hem yararlı hem zararlı etkileri olabilir.
 > Kişisel bilgiler tanımadığımız kişilerle paylaşılmaz.
 F Genel ağda okuduğumuz her bilgi doğrudur.
 > Bilgi, güvenilir birkaç kaynaktan karşılaştırılarak doğrulanmalıdır.
+# SB.5.2.1
+? Haritada I numaralı ile göre II numaralı il hangi yöndedir?
+= Doğu | Batı | Kuzey | Güney
+! 5-sos-harita-yon | I ülkenin ortasında, II onun sağında. Haritanın köşesinde kuzeyi gösteren bir ok var.
+> Haritada üst taraf kuzeydir. Kuzeye bakınca sağımız doğu, solumuz batıdır.
+# SB.5.2.3
+? Haritada K ile gösterilen, dik yamaçlı ve çok yağışlı yerde en sık hangi afet görülür?
+= Heyelan | Kuraklık | Çöl fırtınası | Volkan patlaması
+! 5-sos-harita-heyelan | Doğu Karadeniz kıyısı K ile işaretlenmiş.
+> Çok yağış alan dik yamaçlarda toprak suyla ağırlaşır ve kayar. Ağaçlar toprağı tutarak bu tehlikeyi azaltır.
+# SB.5.2.4
+? IV ile gösterilen komşumuz hangisidir?
+= Suriye | İran | Gürcistan | Irak
+! 5-sos-harita-komsu-1 | Türkiye haritasında dört komşu ülkenin yeri: I kuzeybatıda, II kuzeydoğuda, III doğuda, IV güneyde.
+> Ülkemizin en uzun kara sınırı güneydeki Suriye iledir.
+? Haritada kuzeydoğu komşumuz Gürcistan hangi harfle gösterilmiştir?
+= L | K | M | N
+! 5-sos-harita-komsu-2 | Sınır boyunda dört harf: K Trakya sınırında, L Karadeniz’in doğu ucunda, M doğuda, N güneydoğuda.
+> Gürcistan, Karadeniz’in doğu ucunda yer alır. Ülkemizden oraya Sarp Sınır Kapısı ile geçilir.
+# SB.5.3.1
+? Şanlıurfa’daki Göbeklitepe haritada hangi numarayla gösterilmiştir?
+= III | I | II | IV
+! 5-sos-harita-gobeklitepe | Dört yer: I Marmara’da, II İç Anadolu’da, III Güneydoğu Anadolu’da, IV Doğu Anadolu’da.
+> Şanlıurfa Güneydoğu Anadolu’dadır. Göbeklitepe UNESCO Dünya Mirası Listesi’ndedir.
+# SB.5.3.2
+? Konya’daki Çatalhöyük haritada hangi numarayla gösterilmiştir?
+= II | I | III | IV
+! 5-sos-harita-catalhoyuk | Dört yer: I Ege’de, II İç Anadolu’nun güneyinde, III Van Gölü çevresinde, IV Orta Karadeniz’de.
+> Çatalhöyük, insanların tarım yaparak yerleşik yaşadığı en eski yerlerden biridir.
+# SB.5.3.3
+? Mezopotamya, haritadaki K ve L ırmaklarının arasındaki bölgedir. Bu ırmaklar hangileridir?
+= Fırat ve Dicle | Kızılırmak ve Sakarya | Gediz ve Menderes | Seyhan ve Ceyhan
+! 5-sos-harita-irmak | Doğu Anadolu’dan doğup güneye akan ve sınırdan çıkan iki ırmak.
+> Mezopotamya “iki ırmak arası” demektir. Sümerler gibi uygarlıklar burada kurulmuştur.
+? Tabloda Lidyalıların karşısındaki “?” yerine hangisi gelir?
+= Para | Kâğıt | Barut | Pusula
+! 5-sos-miras | Uygarlıklar ve katkıları: Sümerler yazı, Lidyalılar soru işareti, Hititler anal (yıllık).
+> Lidyalılar madenî parayı kullanarak ticareti kolaylaştırmıştır.
+# SB.5.4.4
+? Resimdeki durumu gördüğünde hangi numarayı aramalısın?
+= 112 | 182 | 171 | 118
+! 5-sos-yangin | Pencerelerinden alevler çıkan bir ev.
+> 112 Acil Çağrı Merkezi; itfaiye, ambulans ve polis için aranır. Gereksiz yere aranmaz.
+# SB.5.5.2
+? Bütçeye göre bu hafta kaç TL birikir?
+= 50 | 100 | 150 | 450
+! 5-sos-butce | 500 TL harçlık. Giderler: yemek 200, ulaşım 150, kitap 100 TL.
+> Giderler 200 + 150 + 100 = 450 TL’dir. Harçlıktan 500 − 450 = 50 TL kalır.

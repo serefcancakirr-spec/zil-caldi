@@ -214,3 +214,50 @@ F Mektup, internetten daha hızlı bir iletişim aracıdır.
 > Eser sahibinin emeği izinsiz kullanılmamalıdır.
 T Bir şarkının ya da kitabın sahibinin hakkını telif hakkı korur.
 > Telif hakkı eserleri, patent ise buluşları korur. İzinsiz kopyalamak bu hakka zarar verir.
+# SB.6.2.1
+? Türkiye, Ekvator’un kuzeyinde ve başlangıç meridyeninin doğusundadır. Hangi bölümde yer alır?
+= II | I | III | IV
+! 6-sos-konum | Ekvator ile başlangıç meridyeni dünyayı dörde bölmüş: I sol üst, II sağ üst, III sol alt, IV sağ alt.
+> Haritada kuzey üstte, doğu sağdadır. Bu yüzden ülkemiz Kuzey ve Doğu Yarım Küre’dedir.
+# SB.6.2.2
+? Çay tarımı en çok hangi numaralı yerde yapılır?
+= I | II | III | IV
+! 6-sos-harita-cay | Dört yer: I Doğu Karadeniz kıyısında, II Akdeniz’in doğusunda, III Ege kıyısında, IV İç Anadolu’da.
+> Çay bol yağış ve ılıman kış ister. Doğu Karadeniz kıyısı her mevsim yağış alır.
+? Grafikte yağışları verilen yer hangi iklimin etkisindedir?
+= Akdeniz iklimi | Karadeniz iklimi | Karasal iklim | Çöl iklimi
+! 6-sos-iklim | Yağış grafiği: ocak 220, nisan 90, temmuz 5, ekim 80 mm.
+> Kışlar çok yağışlı, yazlar neredeyse yağışsızdır. Karadeniz kıyısı yazın da yağış alır.
+# SB.6.3.1
+? Zaman çizelgesinde “?” yerine hangi Türk devleti gelir?
+= I. Göktürk Devleti | Osmanlı Devleti | Türkiye Selçuklu Devleti | Karahanlı Devleti
+! 6-sos-cizelge-1 | Sırayla: MÖ 220 Asya Hun Devleti, 552 soru işareti, 744 Uygur Devleti.
+> Bumin Kağan 552’de Göktürk Devleti’ni kurmuştur. Türk adıyla kurulan ilk devlettir.
+# SB.6.3.4
+? 1071’de yapılan Malazgirt Savaşı’nın yeri hangi numarayla gösterilmiştir?
+= III | I | II | IV
+! 6-sos-harita-malazgirt | Dört yer: I İstanbul çevresinde, II İç Anadolu’da, III Van Gölü’nün kuzeyinde, IV Hatay’da.
+> Malazgirt, Muş ilindedir. Bu zaferle Anadolu’nun kapıları Türklere açılmıştır.
+? Zaman çizelgesinde 1176’nın karşısına hangi olay gelir?
+= Miryokefalon Savaşı | Pasinler Savaşı | İstanbul’un Fethi | Dandanakan Savaşı
+! 6-sos-cizelge-2 | 1071 Malazgirt Savaşı, 1075 Türkiye Selçuklu Devleti’nin kuruluşu, 1176 soru işareti, 1243 Kösedağ Savaşı.
+> II. Kılıç Arslan’ın kazandığı bu savaşla Anadolu’nun Türk yurdu olduğu kesinleşmiştir.
+# SB.6.5.1
+? Ülkemizde taş kömürü en çok nereden çıkarılır?
+= II | I | III | IV
+! 6-sos-harita-komur | Dört yer: I Muğla çevresinde, II Batı Karadeniz kıyısında, III Kayseri çevresinde, IV Van Gölü’nün batısında.
+> Taş kömürü Zonguldak ve çevresinde çıkarılır. Demir çelik fabrikalarında kullanılır.
+? Batman, petrolüyle tanınan bir ilimizdir. Haritada hangi numarayla gösterilmiştir?
+= I | II | III | IV
+! 6-sos-harita-petrol | Dört yer: I Güneydoğu Anadolu’da, II Trakya’da, III Antalya çevresinde, IV Orta Karadeniz kıyısında.
+> Batman, Güneydoğu Anadolu’dadır. Petrol rafinerisi bulunan illerimizden biridir.
+# SB.6.5.2
+? Pamuğun kumaşa dönüşmesi hangi ekonomik faaliyettir?
+= Sanayi | Turizm | Hayvancılık | Madencilik
+! 6-sos-uretim | Pamuk tarım, kumaş soru işareti, mağaza ticaret ile eşleştirilmiş.
+> Ham maddenin fabrikada işlenip ürüne dönüştürülmesi sanayi faaliyetidir.
+# SB.6.6.1
+? İletişim araçlarının gelişim sırasında “?” yerine hangisi gelir?
+= Telgraf | Tablet | Akıllı saat | Sosyal medya
+! 6-sos-iletisim | Sırayla: duman ve haberci, mektup, soru işareti, cep telefonu.
+> Telgraf 19. yüzyılda kullanılmaya başlandı ve haberleri dakikalar içinde uzaklara ulaştırdı.

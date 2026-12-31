@@ -358,3 +358,124 @@ F Bir torbada iki renk top varsa bu iki rengin çekilme olasılığı kesinlikle
 > 5’in katları 5 ve 10’dur. 1, 2, 3 ile ortak elemanı yoktur.
 F Ortak çıktısı olan iki olaya ayrık olay denir.
 > Ayrık olayların ortak çıktısı yoktur, aynı anda gerçekleşemezler.
+# MAT.7.1.1
+? Sayı doğrusunda K noktası hangi rasyonel sayıyı gösterir?
+= −3/4 | −1/4 | −1/3 | −4/3
+! 7-mat-rasyonel | −1 ile 0 arası 4 eş parçaya bölünmüş. K, −1’den sonraki ilk çizgide.
+> Her aralık 1/4’tür. K, 0’ın 3 aralık solundadır.
+# MAT.7.1.3
+? Sayı doğrusuna göre hangi sıralama doğrudur?
+= K < L < 0 < M | L < K < 0 < M | M < 0 < L < K | 0 < K < L < M
+! 7-mat-siralama | Sayı doğrusunda soldan sağa sırayla K, L, 0 ve M.
+> Sayı doğrusunda sağa gidildikçe sayılar büyür. Negatif sayılarda 0’a yakın olan daha büyüktür.
+# MAT.7.1.5
+? Mavi topların sayısının sarı topların sayısına oranı kaçtır?
+= 3/2 | 2/3 | 3/5 | 2/5
+! 7-mat-oran | Kutuda 6 mavi ve 4 sarı top var.
+> 6/4 oranı sadeleşince 3/2 olur. Sıralama önemlidir: önce mavi, sonra sarı yazılır.
+# MAT.7.1.6
+? Grafiklerden hangisi doğru orantılı iki niceliği gösterir?
+= K | L | M | L ve M
+! 7-mat-orantili | Üç grafik. K: sıfırdan başlayan düz çizgi. L: yukarıdan başlayan düz çizgi. M: aşağı inen eğri.
+> Doğru orantının grafiği başlangıç noktasından geçen bir doğrudur.
+# MAT.7.1.7
+? Fiyat, defter sayısıyla doğru orantılıdır. “?” yerine hangi sayı gelir?
+= 200 | 160 | 180 | 600
+! 7-mat-oranti | Solda 3 defter 120 TL, sağda 5 defter soru işareti.
+> Bir defter 120 : 3 = 40 TL’dir. 5 defter 5 × 40 = 200 TL eder.
+# MAT.7.2.1
+? Üçgenin çevresini veren cebirsel ifade hangisidir?
+= 4x + 4 | 4x + 3 | 2x + 4 | 8x
+! 7-mat-cevre | Kenarları 2x, x + 3 ve x + 1 olan bir üçgen.
+> Benzer terimler toplanır: 2x + x + x = 4x ve 3 + 1 = 4.
+# MAT.7.2.2
+? Terazi dengededir. x kaçtır?
+= 6 | 9 | 12 | 5
+! 7-mat-denklem | Sol kefede 2x ve 3, sağ kefede 15 var.
+> 2x + 3 = 15 denkleminde 2x = 12, x = 6 bulunur.
+? Sayı doğrusunda gösterilen eşitsizlik hangisidir?
+= x > 3 | x ≥ 3 | x < 3 | x ≤ 3
+! 7-mat-esitsizlik | 3’te içi boş bir yuvarlak ve sağa doğru giden kalın ok.
+> Yuvarlağın içi boş olduğu için 3 dâhil değildir. Ok 3’ten büyük sayıları gösterir.
+# MAT.7.2.4
+? Akış şemasına göre sayı 5 ise “?” yerine kaç gelir?
+= 16 | 15 | 20 | 18
+! 7-mat-algoritma | Şema: sayı çift mi? Evet ise 2’ye böl. Hayır ise 3 ile çarp, 1 ekle.
+> 5 tek sayıdır, “Hayır” yolu izlenir: 5 × 3 + 1 = 16.
+# MAT.7.3.1
+? A noktasının d doğrusuna göre yansıması hangi noktadır?
+= K | L | M | N
+! 7-mat-yansima | Kareli zeminde dikey d doğrusu. A, d’nin 3 birim solunda. K aynı hizada 3 birim, L aynı hizada 2 birim sağda. M ve N daha aşağıda.
+> Yansıyan nokta aynı hizadadır ve doğruya uzaklığı değişmez.
+? Şekildeki dikdörtgenin kaç simetri doğrusu vardır?
+= 2 | 4 | 1 | 0
+! 7-mat-simetri | Uzun ve kısa kenarları farklı bir dikdörtgen.
+> Simetri doğruları karşılıklı kenarların ortasından geçer. Köşegen boyunca katlanınca parçalar üst üste gelmez.
+# MAT.7.3.2
+? P noktası AB’nin orta dikmesi üzerindedir. PB kaç cm’dir?
+= 8 | 4 | 16 | 10
+! 7-mat-orta-dikme | AB doğru parçası ve onu ortadan dik kesen doğru. P bu doğrunun üstünde ve PA = 8 cm.
+> Orta dikme üzerindeki her nokta A ve B’ye eşit uzaklıktadır.
+# MAT.7.4.1
+? Yapı kaç eş küpten oluşmuştur? (Arkada gizli küp yok)
+= 7 | 6 | 8 | 5
+! 7-mat-kup-sayisi | Dört sütunlu yapı. Sütunlarda 3, 2, 1 ve 1 küp var.
+> Sütunlardaki küpler toplanır: 3 + 2 + 1 + 1 = 7.
+? Yapıya önden bakılınca kaç kare görülür?
+= 6 | 7 | 5 | 9
+! 7-mat-kup-gorunum | Yan yana üç sütunda 2, 1 ve 3 küp var. İlk sütunun önünde 1 küp daha duruyor. Ok ön yüzü gösteriyor.
+> Önden bakınca her sütunun yalnızca yüksekliği görülür: 2 + 1 + 3 = 6. Öndeki tek küp, arkasındaki küpü kapatır.
+# MAT.7.4.2
+? Şekildeki kutunun bütün yüzleri kaplanacak. En az kaç cm² kâğıt gerekir?
+= 62 | 30 | 31 | 50
+! 7-mat-yuzey | Ayrıtları 5 cm, 3 cm ve 2 cm olan bir dikdörtgenler prizması.
+> Eş yüzler ikişer tanedir: 2 × (5 × 3 + 5 × 2 + 3 × 2) = 2 × 31 = 62.
+# MAT.7.4.3
+? İçi dolu prizma kaç birim küpten oluşur?
+= 24 | 12 | 9 | 26
+! 7-mat-birim-kup | Birim küplerden yapılmış prizma. Uzunluğu 4, genişliği 2, yüksekliği 3 küp.
+> Bir katta 4 × 2 = 8 küp vardır. 3 katta 24 küp olur.
+# MAT.7.4.6
+? Akvaryum en çok kaç litre su alır? (1 litre = 1000 cm³)
+= 60 | 120 | 6 | 600
+! 7-mat-akvaryum | Ayrıtları 50 cm, 30 cm ve 40 cm olan bir akvaryum.
+> Hacim 50 × 30 × 40 = 60 000 cm³’tür. 1000’e bölünce 60 litre bulunur.
+# MAT.7.4.7
+? Dairenin alanı kaç cm²’dir? (π = 3)
+= 48 | 24 | 12 | 144
+! 7-mat-daire | Yarıçapı 4 cm olan bir daire.
+> Alan = π × r × r = 3 × 4 × 4 = 48. Çevre ise 2 × 3 × 4 = 24 cm’dir.
+# MAT.7.4.8
+? Boyalı daire diliminin alanı kaç cm²’dir? (π = 3)
+= 18 | 108 | 36 | 6
+! 7-mat-dilim | Yarıçapı 6 cm olan daire. Merkez açısı 60° olan dilim boyalı.
+> Dairenin alanı 3 × 6 × 6 = 108’dir. 60°, tam açının altıda biridir: 108 : 6 = 18.
+# MAT.7.4.9
+? Şekildeki eşkenar dörtgen biçimli uçurtmanın alanı kaç cm²’dir?
+= 48 | 96 | 20 | 40
+! 7-mat-eskenar | Köşegenleri 12 cm ve 8 cm olan, köşegenleri dik kesişen bir eşkenar dörtgen.
+> Alan, köşegenlerin çarpımının yarısıdır: 12 × 8 : 2 = 48.
+? Şekildeki yamuğun alanı kaç cm²’dir?
+= 36 | 72 | 48 | 24
+! 7-mat-yamuk | Tabanları 8 cm ve 4 cm, yüksekliği 6 cm olan bir yamuk.
+> Alan, tabanların toplamı ile yüksekliğin çarpımının yarısıdır: (8 + 4) × 6 : 2 = 36.
+# MAT.7.5.1
+? A açısını iki eş açıya ayıran AD doğru parçasına ne denir?
+= Açıortay | Kenarortay | Yükseklik | Orta dikme
+! 7-mat-aciortay | ABC üçgeni. AD, A açısını eş işaretli iki açıya ayırıyor ve BC kenarına ulaşıyor.
+> Kenarortay karşı kenarı iki eş parçaya ayırır, yükseklik ise karşı kenara diktir.
+# MAT.7.6.1
+? Histograma göre boyu 160 cm ve daha uzun olan kaç öğrenci vardır?
+= 9 | 7 | 2 | 16
+! 7-mat-histogram | Boy grupları: 140–150 arası 4, 150–160 arası 9, 160–170 arası 7, 170–180 arası 2 öğrenci.
+> 160–170 grubunda 7, 170–180 grubunda 2 öğrenci vardır: 7 + 2 = 9.
+# MAT.7.7.1
+? Çark bir kez çevriliyor. Sarı gelmeme olasılığı kaçtır?
+= 5/8 | 3/8 | 1/2 | 5/3
+! 7-mat-cark | 8 eş dilimli çark: 3 sarı, 3 mavi, 2 kırmızı.
+> Sarı gelme olasılığı 3/8’dir. Gelmeme olasılığı bunun tümleyenidir: 1 − 3/8 = 5/8.
+# MAT.7.7.3
+? Bir zar atılıyor. Hangi iki olay ayrık olaylardır?
+= Tek ile çift gelmesi | Tek ile 3’ten büyük gelmesi | Çift ile 2 gelmesi | 4’ten küçük ile tek gelmesi
+! 7-mat-zar | Zarın altı yüzü: 1, 2, 3, 4, 5, 6.
+> Ayrık olaylar aynı anda gerçekleşemez. Bir sayı hem tek hem çift olamaz.

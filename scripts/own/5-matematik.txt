@@ -274,3 +274,122 @@ T Yazı tura atışında yazı gelme olasılığı 1/2’dir.
 > Torbaların hepsinde 10 top vardır. En çok kırmızı olan torbada olasılık en büyüktür.
 F Az olasılıklı bir olay hiçbir zaman gerçekleşmez.
 > Az olasılıklı olay nadiren de olsa gerçekleşebilir. Hiç gerçekleşmeyecek olay imkânsızdır.
+# MAT.5.1.1
+? Bölük tablosundaki sayının okunuşu hangisidir?
+= Dört milyon elli bin üç yüz iki | Dört milyon beş bin üç yüz iki | Dört milyon beş yüz bin üç yüz iki | Kırk milyon elli bin üç yüz iki
+! 5-mat-basamak | Bölük tablosu: milyonlar bölüğünde 4, binler bölüğünde 050, birler bölüğünde 302.
+> Her bölük kendi içinde okunur: 4 milyon, 050 bin yani elli bin, 302 yani üç yüz iki.
+# MAT.5.1.3
+? Boyalı bölüm bütünün kaçta kaçıdır?
+= 3/8 | 3/5 | 5/8 | 8/3
+! 5-mat-kesir-1 | 8 eş parçaya bölünmüş bir şerit. Parçalardan 3’ü boyalı.
+> Bütün 8 eş parçaya bölünmüş, 3 parça boyanmıştır: 3/8.
+? Dairenin boyanmamış bölümü hangi kesirle gösterilir?
+= 1/3 | 2/3 | 1/2 | 2/4
+! 5-mat-kesir-2 | 6 eş dilime ayrılmış daire. Dilimlerden 4’ü boyalı.
+> 6 dilimin 2’si boyanmamıştır: 2/6. Sadeleşince 1/3 olur.
+? Boyalı dilimlerin hepsi hangi kesirle gösterilir?
+= 7/4 | 7/8 | 3/4 | 4/7
+! 5-mat-kesir-3 | Her biri 4 eş dilime ayrılmış iki daire. İlk dairenin tamamı, ikincinin 3 dilimi boyalı.
+> Bir bütün 4/4’tür. 4/4 ile 3/4 toplanınca 7/4, yani 1 tam 3/4 eder.
+? Sayı doğrusundaki K noktası hangi kesri gösterir?
+= 3/5 | 3/6 | 2/5 | 3/4
+! 5-mat-kesir-4 | 0 ile 1 arası 5 eş parçaya bölünmüş. K, 0’dan sonraki üçüncü çizgide.
+> 0 ile 1 arasında 5 eş aralık vardır. K, 0’dan 3 aralık ötededir.
+? 100 eş kareden boyalı olanlar hangi ondalık gösterimle yazılır?
+= 0,35 | 3,5 | 0,035 | 0,65
+! 5-mat-ondalik | 100 kareye bölünmüş büyük kare. Üstteki üç sıra ile dördüncü sıranın 5 karesi boyalı.
+> 35 kare boyalıdır: 35/100 = 0,35.
+# MAT.5.1.4
+? K ve L şeritleri eş uzunluktadır. Boyalı bölümler için hangisi doğrudur?
+= 1/2 = 2/4 | 1/2 < 2/4 | 1/2 > 2/4 | 1/4 = 2/2
+! 5-mat-kesir-5 | Eş uzunlukta iki şerit. K 2 eş parçaya bölünmüş, 1’i boyalı. L 4 eş parçaya bölünmüş, 2’si boyalı.
+> İki şeritte de aynı uzunluk boyalıdır. 1/2 kesri 2 ile genişletilince 2/4 olur.
+# MAT.5.2.1
+? Terazi dengededir. “?” yerine hangi sayı gelir?
+= 8 | 12 | 16 | 9
+! 5-mat-esitlik | Sol kefede 7 ve 5, sağ kefede “?” ve 4 var.
+> Sol kefede 7 + 5 = 12 vardır. Sağ kefenin de 12 olması için 12 − 4 = 8 gerekir.
+# MAT.5.2.2
+? Şekildeki elmaların toplam sayısını veren işlem hangisidir?
+= 3 × 4 + 2 | 3 × (4 + 2) | 3 + 4 + 2 | 3 + 4 × 2
+! 5-mat-islem | Her birinde 4 elma olan 3 kutu ve dışarıda 2 elma.
+> Kutularda 3 × 4 = 12 elma vardır. Dışarıdaki 2 elma eklenince 14 eder.
+# MAT.5.2.3
+? Kibrit çöpleriyle kurulan örüntünün 5. adımında kaç çöp kullanılır?
+= 16 | 15 | 20 | 13
+! 5-mat-oruntu | Yan yana kareler. 1. adımda 4, 2. adımda 7, 3. adımda 10 kibrit çöpü var.
+> Her adımda 3 çöp eklenir: 4, 7, 10, 13, 16.
+# MAT.5.2.4
+? Akış şemasına göre “?” yerine hangi sayı gelir?
+= 14 | 18 | 6 | 22
+! 5-mat-algoritma | Akış şeması: 6 ile başla, 3 ile çarp, 4 çıkar, sonucu yaz.
+> Adımlar sırayla yapılır: 6 × 3 = 18, sonra 18 − 4 = 14.
+# MAT.5.3.1
+? Şekildeki doğrulardan hangisi d doğrusuna paraleldir?
+= K | L | M | Hiçbiri
+! 5-mat-dogru | d doğrusu ile K, L ve M doğruları. L ve M, d’yi kesiyor; K kesmiyor.
+> Paralel doğrular arasındaki uzaklık hep aynıdır, bu doğrular hiç kesişmez.
+# MAT.5.3.3
+? İletkide gösterilen açı kaç derecedir?
+= 50 | 60 | 130 | 40
+! 5-mat-iletki | Bir kolu 0°’de olan açı. Öteki kolu 30 ile 60 arasında, 60’tan bir küçük çizgi önce.
+> Küçük çizgilerin arası 10 derecedir. İkinci kol 60’tan bir önceki çizgiden geçer.
+# MAT.5.3.4
+? İki doğru şekildeki gibi kesişiyor. x açısı kaç derecedir?
+= 140 | 40 | 50 | 150
+! 5-mat-kesisen | Kesişen iki doğru. Yan yana duran açılardan biri 40°, öteki x.
+> Bu iki açı bir doğru açıyı tamamlar: 180 − 40 = 140.
+? Şekildeki dik açı ikiye ayrılmıştır. x açısı kaç derecedir?
+= 55 | 65 | 45 | 145
+! 5-mat-tumler | Bir dik açının içinden ışın geçiyor. Oluşan iki açıdan biri 35°, öteki x.
+> Dik açı 90 derecedir: 90 − 35 = 55.
+# MAT.5.3.5
+? Şekillerden hangisi çokgen değildir?
+= M | K | L | N
+! 5-mat-cokgen | K üçgen, L altıgen, M yarım daire, N dörtgen.
+> Çokgenin bütün kenarları doğru parçasıdır. Yarım dairenin bir kenarı eğridir.
+# MAT.5.3.6
+? Şekildeki üçgen kenarlarına göre hangi türdendir?
+= İkizkenar | Eşkenar | Çeşitkenar | Dik
+! 5-mat-ucgen | Kenarları 6 cm, 6 cm ve 4 cm olan bir üçgen.
+> İki kenarı eşit olan üçgene ikizkenar üçgen denir.
+? Altıgenin A köşesinden toplam kaç köşegen çizilebilir?
+= 3 | 2 | 4 | 6
+! 5-mat-kosegen | Bir altıgen. A köşesinden bir köşegen kesikli çizgiyle çizilmiş.
+> A, kendisi ve iki komşu köşesi dışındaki köşelerle birleştirilir: 6 − 3 = 3 köşegen.
+# MAT.5.3.7
+? K ve L merkezli çemberlerin yarıçapları 5 cm’dir. KALB dörtgeninin çevresi kaç cm’dir?
+= 20 | 10 | 15 | 25
+! 5-mat-cember | A ve B noktalarında kesişen iki eş çember. K ve L merkezleri A ve B ile birleştirilmiş.
+> Dörtgenin dört kenarı da yarıçaptır: 4 × 5 = 20 cm. Bu yüzden KALB bir eşkenar dörtgendir.
+# MAT.5.4.1
+? Şekildeki dikdörtgenin çevresi kaç birimdir?
+= 20 | 24 | 10 | 12
+! 5-mat-cevre | Kareli dikdörtgen: uzun kenarı 6, kısa kenarı 4 birim.
+> Çevre, bütün kenarların toplamıdır: 6 + 4 + 6 + 4 = 20 birim.
+# MAT.5.4.2
+? Boyalı şeklin alanı kaç birimkaredir?
+= 16 | 20 | 18 | 14
+! 5-mat-alan | Her sırasında 5 kare olan 4 sıralı şeklin sağ üst köşesinden 4 kare eksik.
+> Tam dikdörtgende 5 × 4 = 20 kare olurdu. Eksik 4 kare çıkarılınca 16 kalır.
+# MAT.5.4.4
+? Bahçenin çevresine bir sıra tel çekilecek. Kaç metre tel gerekir?
+= 38 | 19 | 84 | 31
+! 5-mat-bahce | Kenarları 12 m ve 7 m olan dikdörtgen biçiminde bir bahçe.
+> Tel, bahçenin çevresi kadardır: 2 × (12 + 7) = 38 m.
+# MAT.5.5.1
+? Grafiğe göre en çok ve en az sevilen meyveleri seçen öğrenci sayılarının farkı kaçtır?
+= 7 | 6 | 4 | 10
+! 5-mat-sutun | Sütun grafiği: elma 6, muz 4, kiraz 3, çilek 10 öğrenci.
+> En çok çilek (10), en az kiraz (3) seçilmiştir: 10 − 3 = 7.
+# MAT.5.6.1
+? Torbadan bakmadan bir top çekiliyor. Topun kırmızı olması nasıl bir olaydır?
+= İmkânsız | Kesin | Çok olasılıklı | Az olasılıklı
+! 5-mat-torba-2 | İçinde 8 top olan torba. Topların hepsi yeşil.
+> Torbada hiç kırmızı top yoktur. Olasılığı 0 olan olaylara imkânsız olay denir.
+# MAT.5.6.2
+? Torbadan bakmadan bir top çekiliyor. Hangi rengin çıkma olasılığı en azdır?
+= Mavi | Kırmızı | Sarı | Hepsi eşittir
+! 5-mat-torba-1 | İçinde 8 kırmızı, 3 sarı ve 1 mavi top olan bir torba.
+> Sayısı en az olan rengin çıkma olasılığı da en azdır.

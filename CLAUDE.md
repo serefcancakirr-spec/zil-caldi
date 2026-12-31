@@ -127,7 +127,9 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - Grade 11 (the same samples and plan): 60 more, the same numbers per subject, drawn in `scripts/pictures/11.ts`. Total 6,411 questions, own 4,184, 180 drawings.
 - Grade 8 (samples and plan approved): 60 more (Matematik 25, Fen Bilimleri 25, İnkılap Tarihi 10), drawn in `scripts/pictures/8.ts`; Matematik has its own file now
   (`scripts/own/8-matematik.txt`, drawings only). Total 6,471 questions, own 4,244, 240 drawings.
-- Next (plan first): other grades.
+- Grades 5, 6 and 7 (12 samples and plan approved; all three together at the teacher's wish): 180 more, 60 per grade (Matematik 25, Fen Bilimleri 25,
+  Sosyal Bilgiler 10), drawn in `scripts/pictures/5.ts`, `6.ts`, `7.ts` with the shared shapes of `kit.ts`. Total 6,651 questions, own 4,424, 420 drawings.
+- Every grade 5-11 has 60 now.
 
 ## A photo in the teacher's own question (31 Dec 2026; "Parça 2", 5 sample screens approved)
 - `src/crop-photo.tsx`: camera or gallery → crop (corners, frame, keys), turn → small JPEG as text (at most 130,000 characters, long side 1000 px, a little

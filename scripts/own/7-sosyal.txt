@@ -202,3 +202,52 @@ F Coğrafya yalnızca geçmişteki olayları inceler.
 > Örneğin “Çöp kutusu artarsa yerdeki çöp azalır.” bir hipotezdir.
 F Araştırma sonucu tahminimize uymazsa verileri değiştirmemiz gerekir.
 > Veriler değiştirilmez, bu etik değildir. Tahmin gözden geçirilir ve yeniden araştırılır.
+# SB.7.1.1
+? İletişim şemasında alıcının kaynağa verdiği karşılığı gösteren “?” hangisidir?
+= Geri bildirim | Ortam | Gürültü | Ön yargı
+! 7-sos-iletisim | Kaynak, mesaj, alıcı sırası. Alıcıdan kaynağa dönen okun üstünde soru işareti var.
+> Baş sallamak ya da soru sormak bir geri bildirimdir. Böylece mesajın anlaşıldığı görülür.
+# SB.7.3.1
+? 1453’ten sonra Osmanlı Devleti’nin başkenti olan şehir hangi numarayla gösterilmiştir?
+= III | I | II | IV
+! 7-sos-harita-baskent | Dört yer: I Marmara Denizi’nin güneyinde, II Trakya’nın batısında, III boğazda, IV İç Anadolu’da.
+> Fatih Sultan Mehmet İstanbul’u fethedince başkent yapmıştır. Daha önce Bursa ve Edirne başkentti.
+? Osmanlı Devleti’nin zaman çizelgesinde 1453’te “?” yerine hangisi gelir?
+= İstanbul’un Fethi | Malazgirt Savaşı | Ankara Savaşı | Preveze Deniz Savaşı
+! 7-sos-cizelge-1 | 1299 kuruluş, 1326 Bursa’nın Fethi, 1453 soru işareti, 1517 Mısır’ın Fethi.
+> Bu fetihle Bizans İmparatorluğu sona ermiş, Boğazlar Osmanlı denetimine girmiştir.
+# SB.7.3.2
+? Yenilikler çizelgesinde 1876’da ilan edilen ilk Osmanlı anayasası hangisidir?
+= Kanunuesasi | Sened-i İttifak | Teşkilatıesasiye | Mecelle
+! 7-sos-cizelge-2 | 1839 Tanzimat Fermanı, 1856 Islahat Fermanı, 1876 soru işareti, 1908 II. Meşrutiyet.
+> Kanunuesasi ile I. Meşrutiyet dönemi başlamış ve ilk kez bir meclis açılmıştır.
+# SB.7.4.2
+? Şemadaki “?” yerine hangisi gelir?
+= Cumhurbaşkanı | Belediye | Anayasa | Sayıştay
+! 7-sos-guc | Devletin temel güçleri: yasama TBMM, yürütme soru işareti, yargı mahkemeler.
+> Yasama yetkisi TBMM’nin, yürütme yetkisi Cumhurbaşkanı’nın, yargı yetkisi bağımsız mahkemelerindir.
+# SB.7.4.3
+? Demokrasi çizelgesinde 1923’te “?” yerine hangisi gelir?
+= Cumhuriyet’in ilanı | Tanzimat Fermanı | Çok partili seçim | Kanunuesasi’nin ilanı
+! 7-sos-cizelge-3 | 1920 TBMM’nin açılması, 1923 soru işareti, 1934 kadınlara vekillik hakkı, 1950 seçimle iktidar değişimi.
+> 29 Ekim 1923’te yönetim biçimimizin cumhuriyet olduğu kabul edilmiştir.
+# SB.7.5.1
+? 1923’te millî ekonominin hedeflerini belirleyen İktisat Kongresi haritada hangi numaralı şehirde toplandı?
+= I | II | III | IV
+! 7-sos-harita-izmir | Dört yer: I Ege kıyısında, II İç Anadolu’da, III Orta Karadeniz kıyısında, IV Doğu Anadolu’da.
+> İzmir İktisat Kongresi’nde çiftçi, tüccar, sanayici ve işçi temsilcileri bir araya gelmiştir.
+# SB.7.5.2
+? Ekonomi döngüsünde ürünlerin fabrikadan mağazalara ulaştırıldığı “?” aşaması hangisidir?
+= Dağıtım | Tasarruf | Vergi | Reklam
+! 7-sos-dongu | Döngü: üretim, soru işareti, tüketim ve yeniden üretim.
+> Dağıtım, üretici ile tüketiciyi buluşturur. Ulaşım yolları geliştikçe kolaylaşır.
+# SB.7.6.2
+? İnsanın duygu ve davranışlarını inceleyen “?” hangi sosyal bilimdir?
+= Psikoloji | Coğrafya | Arkeoloji | Tarih
+! 7-sos-bilim | Eşleştirme: kazı ve buluntular arkeoloji, duygu ve davranışlar soru işareti, para ve üretim ekonomi.
+> Toplumu inceleyen bilim ise sosyolojidir.
+# SB.7.6.3
+? Bilimsel araştırmanın adımlarında “?” yerine hangisi gelir?
+= Veri toplama | Sonucu yayımlama | Konuyu değiştirme | Kopya çekme
+! 7-sos-arastirma | Adımlar: problemi belirleme, tahminde bulunma, soru işareti, sonuca varma.
+> Tahminin doğru olup olmadığı toplanan verilerle sınanır. Sonuca ancak bundan sonra varılır.
