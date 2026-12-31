@@ -2,8 +2,8 @@
 // After a refresh `resume` picks the same game up again from the database.
 import { get, onValue, ref, remove, serverTimestamp, set, update, type Unsubscribe } from 'firebase/database';
 import { db, serverNow } from './firebase.ts';
-import type { GameState, Result } from './game-data.ts';
-import { byTarget, cleanName, CLOSE_AFTER_MS, gradeAnswers, hardest, newCode, placeOf, prepare, standings, uniqueName, type Answer, type Graded, type Hard, type PlayQuestion, type QuestionSet, type TargetRow } from './game-model.ts';
+import type { GameState, OwnTarget, Result } from './game-data.ts';
+import { byTarget, cleanName, CLOSE_AFTER_MS, gradeAnswers, hardest, newCode, placeOf, ownTargets, prepare, standings, uniqueName, type Answer, type Graded, type Hard, type PlayQuestion, type QuestionSet, type TargetRow } from './game-model.ts';
 
 export type HostView = { code: string; state: GameState; names: Record<string, string>; answered: number; hard: Hard[]; targets: TargetRow[]; outcomes: Record<string, string>; poolId: string; correctText: string };
 
@@ -178,7 +178,9 @@ export class HostGame {
     const onward = state.phase === 'reveal' && state.fun && !last;
     if (state.phase === 'reveal' && !onward) {
       const top = standings(this.names, this.rounds).slice(0, last ? 3 : 5).map(({ name, total, rank }) => ({ name, total, rank }));
-      await update(this.at('state'), { phase: last ? 'end' : 'ranking', top, nextFun: Boolean(this.questions[state.index + 1]?.fun) });
+      const changes: Record<string, unknown> = { 'state/phase': last ? 'end' : 'ranking', 'state/top': top, 'state/nextFun': Boolean(this.questions[state.index + 1]?.fun) };
+      if (last) this.addOwnTargets(changes);
+      await update(this.at(''), changes);
       return;
     }
     if (state.phase !== 'lobby' && state.phase !== 'ranking' && !onward) return;
@@ -186,6 +188,20 @@ export class HostGame {
     const { type, prompt, options, theme, outcome } = this.questions[index];
     const nextState = { phase: 'question', index, ...placeOf(this.questions, index), count: state.count, title: state.title, durationMs: state.durationMs, question: { type, prompt, options, label: outcome ? `${theme} · ${outcome}` : theme }, startedAt: serverTimestamp() };
     await update(this.at(''), { state: nextState, 'live/answered': 0 });
+  }
+
+  /** The end: every student gets their own result per learning outcome, next to the class result without names. */
+  private addOwnTargets(changes: Record<string, unknown>) {
+    const all = new Map(byTarget(this.questions, this.rounds).map((row) => [row.target, row]));
+    for (const uid of Object.keys(this.names)) {
+      const targets: OwnTarget[] = ownTargets(this.questions, this.rounds, uid).map((mine) => {
+        const [theme, code] = mine.target.split('|');
+        const row = all.get(mine.target);
+        return { ...mine, name: code || theme, text: code ? this.outcomes[code] || theme : '', classRight: row?.right ?? 0, classAnswered: row?.answered ?? 0 };
+      });
+      changes[`results/${uid}/poolId`] = this.poolId;
+      changes[`results/${uid}/targets`] = targets;
+    }
   }
 
   /** Takes a student out of the game; the same browser cannot join this game again. */

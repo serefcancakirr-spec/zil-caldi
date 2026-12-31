@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Ask, goHome, useBack } from './back.tsx';
 import { mix, pickQuestions, prepare, targetOf, type PlayQuestion, type Pool, type SeedQuestion } from './game-model.ts';
+import { lastGame } from './last-game.ts';
 import { Bell, Brand, Message, Picks, Prompt, signOf, TimeBar } from './look.tsx';
 import { addPlayed, GRADES, loadPool, POOLS, readPlayed, SOLO } from './question-pools.ts';
 import { afterAnswer, mistakeGroups, parseMistakes, repeatRound, ROUND, stillAsked, type Mistake } from './solo-model.ts';
@@ -29,15 +30,16 @@ const poolName = (id: string): string => {
   return row ? `${row.grade}. sınıf ${row.subject}` : '';
 };
 
-type Round = { poolId: string; pool: Pool; theme: string; seeds: SeedQuestion[]; repeat: boolean };
+type Round = { poolId: string; pool: Pool; theme: string; /** Only this learning outcome (from the end of a game). */ target?: string; seeds: SeedQuestion[]; repeat: boolean };
 type Ended = Round & { rights: boolean[] };
 
-export function Solo() {
+export function Solo({ given }: { given?: { poolId: string; target: string } }) {
+  const [coming, setComing] = useState(given !== undefined);
   const [round, setRound] = useState<Round | null>(null);
   const [ended, setEnded] = useState<Ended | null>(null);
   const [showMistakes, setShowMistakes] = useState(false);
   const [mistakes, setMistakes] = useState(readMistakes);
-  const [choice, setChoice] = useState({ grade: '', poolId: '', theme: ALL });
+  const [choice, setChoice] = useState(() => (POOLS.some((p) => p.id === given?.poolId) ? { grade: given!.poolId.split('-')[0], poolId: given!.poolId, theme: ALL } : { grade: '', poolId: '', theme: ALL }));
   const [failed, setFailed] = useState(false);
   const [saves, setSaves] = useState(true);
   const [asking, setAsking] = useState(false);
@@ -51,11 +53,27 @@ export function Solo() {
     setEnded(null);
     setRound(next);
   };
-  const fresh = (poolId: string, pool: Pool, theme: string) => {
-    const targets = [...new Set(pool.questions.filter((q) => theme === ALL || q.theme === theme).map(targetOf))];
+  const fresh = (poolId: string, pool: Pool, theme: string, target?: string) => {
+    const targets = target ? [target] : [...new Set(pool.questions.filter((q) => theme === ALL || q.theme === theme).map(targetOf))];
     const seeds = pickQuestions(pool, targets, ROUND, readPlayed(SOLO));
-    begin({ poolId, pool, theme, seeds, repeat: false });
+    begin({ poolId, pool, theme, ...(target ? { target } : {}), seeds, repeat: false });
   };
+  // From the end of a game: the questions of one learning outcome start at once.
+  useEffect(() => {
+    if (!given || !POOLS.some((p) => p.id === given.poolId)) return setComing(false);
+    let gone = false;
+    loadPool(given.poolId).then(
+      (pool) => {
+        if (gone) return;
+        if (pool.questions.some((q) => targetOf(q) === given.target)) fresh(given.poolId, pool, given.target.split('|')[0], given.target);
+        setComing(false);
+      },
+      () => !gone && setComing(false), // the page to choose from says what is wrong
+    );
+    return () => {
+      gone = true;
+    };
+  }, []);
   const repeat = async (poolId: string) => {
     setFailed(false);
     try {
@@ -83,6 +101,7 @@ export function Solo() {
     return round !== null;
   });
 
+  if (coming) return <main className="page narrow center">Yükleniyor…</main>;
   if (round)
     return (
       <>
@@ -114,7 +133,7 @@ export function Solo() {
         ended={ended}
         waiting={mistakes.length}
         retry={(seeds) => begin({ ...ended, seeds: mix(seeds), repeat: true })}
-        more={() => fresh(ended.poolId, ended.pool, ended.theme)}
+        more={() => fresh(ended.poolId, ended.pool, ended.theme, ended.target)}
         back={home}
       />
     );
@@ -273,7 +292,14 @@ function Practice({ round, back, saves, answered, finish }: { round: Round; back
 }
 
 function End({ ended, waiting, retry, more, back }: { ended: Ended; waiting: number; retry: (seeds: SeedQuestion[]) => void; more: () => void; back: () => void }) {
-  const { pool, seeds, rights, repeat, theme } = ended;
+  const { pool, seeds, rights, repeat, theme, target } = ended;
+  const outcome = target?.split('|')[1];
+  const game = target ? lastGame() : null;
+  const toGame = game && (
+    <a className="quiet" href={`#/oyna/${game.code}`}>
+      Oyun sonucuma dön
+    </a>
+  );
   const done = seeds.slice(0, rights.length);
   const right = rights.filter(Boolean).length;
   const wrong = done.filter((_, i) => !rights[i]);
@@ -291,6 +317,7 @@ function End({ ended, waiting, retry, more, back }: { ended: Ended; waiting: num
           <button className="btn huge" onClick={more}>
             Yeni sorular
           </button>
+          {toGame}
           <button className="quiet" onClick={back}>
             Konu seçimine dön
           </button>
@@ -305,7 +332,7 @@ function End({ ended, waiting, retry, more, back }: { ended: Ended; waiting: num
       </h1>
       <p className="lead">
         {pool.grade}. sınıf {pool.subject}
-        {repeat ? ' · Yanlışlarım' : theme !== ALL ? ` · ${theme}` : ''}
+        {repeat ? ' · Yanlışlarım' : outcome ? ` · ${outcome}` : theme !== ALL ? ` · ${theme}` : ''}
       </p>
       {rows.length > 0 && (
         <section className="card block wide">
@@ -332,6 +359,7 @@ function End({ ended, waiting, retry, more, back }: { ended: Ended; waiting: num
       <button className={wrong.length > 0 ? 'btn light wide' : 'btn huge'} onClick={more}>
         Yeni sorular
       </button>
+      {toGame}
       <button className="quiet" onClick={back}>
         Konu seçimine dön
       </button>

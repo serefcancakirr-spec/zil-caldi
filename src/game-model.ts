@@ -150,6 +150,20 @@ export const byTarget = (questions: PlayQuestion[], rounds: Array<Record<string,
   return [...rows.values()].filter((r) => r.answered > 0).sort((a, b) => a.right / a.answered - b.right / b.answered);
 };
 
+/** One student's own result per learning outcome, the weakest first. A question without an answer counts as not right. */
+export const ownTargets = (questions: PlayQuestion[], rounds: Array<Record<string, Graded> | undefined>, uid: string): Array<{ target: string; right: number; of: number }> => {
+  const rows = new Map<string, { target: string; right: number; of: number }>();
+  questions.forEach((q, i) => {
+    if (q.fun || !rounds[i]) return;
+    const target = targetOf(q);
+    const row = rows.get(target) ?? { target, right: 0, of: 0 };
+    row.of++;
+    if (rounds[i]?.[uid]?.c === q.correct) row.right++;
+    rows.set(target, row);
+  });
+  return [...rows.values()].sort((a, b) => a.right / a.of - b.right / b.of || b.of - a.of);
+};
+
 export const LEVELS = ['Kolay', 'Orta', 'Zor'] as const;
 export type Level = (typeof LEVELS)[number];
 export type FunQuestion = SeedQuestion & { level: string };

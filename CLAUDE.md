@@ -19,6 +19,9 @@ beginner: explain simply, step by step, in the teacher's language (usually Turki
 - The teacher runs the game from the tablet; the board only shows it (`#/tahta`, opened with the code, no account).
 - Content: by grade and by MEB Maarif learning outcomes, all subjects, for the second written exams. Which outcomes are in the exam
   is chosen by the teacher (schools differ): the app never claims to know the exam's scope.
+- End of a game on the phone (teacher's wish, 31 Dec 2026): `results/<uid>/targets` = the student's own result per outcome (or theme), next to the class without names
+  (`ownTargets`, written once by the host at 'end'; no new database rules). "Bu çıktıyı çalış" opens `#/calis/<pool>/<theme|outcome>`: a round of only that outcome.
+  `src/last-game.ts` keeps the result in memory only, so it can be read after the teacher closes the game, until the page is refreshed.
 - True/false questions of İngilizce are shown as True / False, `T)` `F)` (teacher's wish; `prepare(seed, poolId)`). The files keep Doğru / Yanlış: saved mistakes are found by that text.
 - Questions (teacher's choice, 30 Dec 2026): `Prompt` in `src/look.tsx` writes the question itself (last sentence, `splitPrompt`) bold and the text before it
   normal, on every screen. Options are in thin frames, all the same green (never four colours). Off-white and pale yellow instead of bright white and yellow.

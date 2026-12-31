@@ -98,6 +98,7 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
 .tile.other { font-weight: 600; }
 .tile small { display: block; font-size: 16px; font-weight: 600; }
 .told { scroll-margin-bottom: 110px; } .told .added { margin-top: 6px; } .told h2, .told .added { color: var(--yellow); }
+.own-targets { text-align: left; } .own-target { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 2px solid var(--line); } .own-target .btn { align-self: flex-start; }
 .line { display: flex; justify-content: space-between; align-items: center; gap: 14px; text-align: left; }
 .line > :last-child { flex: none; white-space: nowrap; }
 .done { min-height: 100vh; min-height: 100dvh; }

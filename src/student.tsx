@@ -2,8 +2,9 @@ import { get, ref, serverTimestamp, set } from 'firebase/database';
 import { useEffect, useState } from 'react';
 import { Ask, Back, goHome, useBack } from './back.tsx';
 import { db } from './firebase.ts';
-import { numberText, type GameState, type Result } from './game-data.ts';
+import { numberText, type GameState, type OwnTarget, type Result } from './game-data.ts';
 import { cleanCode, cleanName, MAX_NAME, MIN_NAME, showCode, showPoints, type Answer } from './game-model.ts';
+import { keepGame, lastGame, practiceLink } from './last-game.ts';
 import { Bell, Brand, Message, Offline, Prompt, signOf, TimeBar, useTimeLeft, useUid, useValue } from './shared.tsx';
 
 export function Student({ code }: { code: string }) {
@@ -86,6 +87,12 @@ function InGame({ code, uid }: { code: string; uid: string }) {
     if (player) setWasIn(true);
   }, [player]);
 
+  // After the end the own result stays readable, also when the teacher closes the game.
+  useEffect(() => {
+    if (result?.targets) keepGame(code, result);
+  }, [code, result]);
+  const kept = lastGame()?.code === code ? lastGame()?.result : undefined;
+
   const [asking, setAsking] = useState(false);
   const playing = !!state && !!player && state.phase !== 'end';
   useBack(playing, () => {
@@ -110,6 +117,14 @@ function InGame({ code, uid }: { code: string; uid: string }) {
     </span>
   );
   if (state === undefined || player === undefined) return <Message title="Bağlanıyor…" />;
+  if (state === null && kept)
+    return (
+      <Message title="Oyun kapandı">
+        <Score result={kept} />
+        <Targets result={kept} />
+        {again}
+      </Message>
+    );
   if (state === null) return wasIn ? <Message title="Oyun kapandı">{again}</Message> : <Message title="Bu kodla açık oyun yok">{again}</Message>;
   if (player === null) return wasIn ? <Message title="Oyundan çıkarıldın">Öğretmenine sorabilirsin.</Message> : <Join uid={uid} code={code} />;
 
@@ -124,6 +139,7 @@ function InGame({ code, uid }: { code: string; uid: string }) {
         <h1>{result?.rank && result.rank <= 3 ? `Harika, ${result.rank}. oldun!` : 'Oyun bitti!'}</h1>
         <p className="lead">Emeğine sağlık, {name}.</p>
         <Score result={result} />
+        <Targets result={result} />
         {again}
         <Offline />
       </main>
@@ -175,6 +191,44 @@ const Score = ({ result }: { result: Result | null | undefined }) =>
       </div>
     </div>
   ) : null;
+
+const FIRST = 4;
+/** The student's own result per learning outcome, the weakest first, each with a way to practise it alone. */
+function Targets({ result }: { result: Result | null | undefined }) {
+  const [all, setAll] = useState(false);
+  const targets: OwnTarget[] = result?.targets ?? [];
+  if (!result?.poolId || targets.length === 0) return null;
+  const coded = targets.some((t) => t.text);
+  return (
+    <section className="card block wide own-targets" data-testid="own-targets">
+      <h2>{coded ? 'Öğrenme çıktılarına göre sonucun' : 'Konulara göre sonucun'}</h2>
+      {(all ? targets : targets.slice(0, FIRST)).map((t) => (
+        <div className="own-target" key={t.target}>
+          <p>
+            <strong>{t.name}</strong> {t.text}
+          </p>
+          <p>
+            <strong className={t.right / t.of < 0.6 ? 'weak' : 'strong-row'}>
+              Sen: {t.of} soruda {t.right} doğru
+            </strong>
+            <br />
+            <span className="small">
+              Sınıf: {t.classAnswered} cevaptan {t.classRight} doğru
+            </span>
+          </p>
+          <a className={`btn small-btn ${t.right < t.of ? '' : 'light'}`} href={practiceLink(result.poolId!, t.target)} aria-label={`${t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}: ${t.name}`}>
+            {t.text ? 'Bu çıktıyı çalış' : 'Bu konuyu çalış'}
+          </a>
+        </div>
+      ))}
+      {!all && targets.length > FIRST && (
+        <button className="quiet" onClick={() => setAll(true)}>
+          Hepsini göster ({targets.length})
+        </button>
+      )}
+    </section>
+  );
+}
 
 function Question({ back, code, uid, state, name, total }: { back: () => void; code: string; uid: string; state: GameState; name: string; total: number }) {
   const path = `games/${code}/answers/${state.index}/${uid}`;

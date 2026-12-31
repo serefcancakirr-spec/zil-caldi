@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { parseOwn } from '../scripts/own-questions.ts';
-import { byTarget, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
+import { byTarget, ownTargets, cleanCode, cleanName, gradeAnswers, hardest, LEVELS, levelFor, newCode, pickQuestions, placeOf, pointsFor, prepare, showPoints, standings, targetOf, uniqueName, withFun, type FunQuestion, type PlayQuestion, type Pool } from '../src/game-model.ts';
 
 const dir = new URL('../src/questions/', import.meta.url);
 const pools = readdirSync(dir).filter((f) => f !== 'index.json').map((f) => ({ id: f.replace('.json', ''), pool: JSON.parse(readFileSync(new URL(f, dir), 'utf8')) as Pool }));
@@ -52,6 +52,12 @@ test('results per learning outcome and hardest questions', () => {
   const rounds = [{ a: { c: 2, p: 1 }, b: { c: 2, p: 1 } }, { a: { c: 0, p: 0 }, b: { c: 2, p: 1 } }, { a: { c: 1, p: 0 } }];
   assert.deepEqual(byTarget(questions, rounds).map((r) => [r.outcome, r.right, r.answered]), [['X.9.1.2', 1, 2], ['X.9.1.1', 2, 3]]);
   assert.deepEqual(hardest(questions, rounds).map((h) => h.prompt), ['3', '2']);
+  // The student's own result: no answer is not right, a fun question and a question that was not asked are left out.
+  const asked = [q({}), q({ outcome: 'X.9.1.2' }), q({}), q({ fun: true, outcome: 'F' }), q({ outcome: 'X.9.1.3' })];
+  assert.deepEqual(ownTargets(asked, [{ a: { c: 2, p: 18 } }, { a: { c: 1, p: 0 } }, {}, { a: { c: 2, p: 0 } }], 'a'), [
+    { target: 'T|X.9.1.2', right: 0, of: 1 },
+    { target: 'T|X.9.1.1', right: 1, of: 2 },
+  ]);
 });
 
 test('names and codes', () => {

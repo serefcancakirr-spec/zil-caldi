@@ -5,6 +5,7 @@ import '@fontsource/baloo-2/latin-ext-800.css';
 import { lazy, StrictMode, Suspense, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { CONFIGURED } from './firebase-config.ts';
+import { readPractice } from './last-game.ts';
 import './style.css';
 
 const Student = lazy(() => import('./student.tsx').then((m) => ({ default: m.Student })));
@@ -31,7 +32,7 @@ function App() {
   const code = rest.replace(/\D/g, '').slice(0, 6);
   return (
     <Suspense fallback={<main className="page narrow center">Yükleniyor…</main>}>
-      {page === 'nasil' ? <Help /> : page === 'calis' ? <Solo /> : page === 'ogretmen' ? <Teacher /> : page === 'tahta' ? <Board key={code} code={code} /> : <Student code={page === 'oyna' ? code : ''} />}
+      {page === 'nasil' ? <Help /> : page === 'calis' ? <Solo key={hash} given={readPractice(hash)} /> : page === 'ogretmen' ? <Teacher /> : page === 'tahta' ? <Board key={code} code={code} /> : <Student code={page === 'oyna' ? code : ''} />}
     </Suspense>
   );
 }

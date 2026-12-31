@@ -1,5 +1,6 @@
 // A whole game: the teacher's tablet, the board and two phones in real browsers, plus 28 virtual students.
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { onValue, ref, serverTimestamp, set } from 'firebase/database';
 import { crowd, errors, open, scan, shot, type Page } from './browser.ts';
@@ -167,6 +168,12 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   assert.equal(await p1.locator('.score strong').first().innerText().then((t: string) => t.endsWith('/ 29')), true);
   await p1.getByRole('link', { name: 'Tek başına çalış' }).waitFor();
   await shot(p1, '12-ogrenci-son');
+  // Each phone shows its own result per outcome, next to the class.
+  const own = (await peek(`games/${code}/results`)) as Record<string, { poolId: string; targets: { target: string; name: string; right: number; of: number; classRight: number; classAnswered: number }[] }>;
+  for (const one of Object.values(own)) assert.equal(one.targets.reduce((n, t) => n + t.of, 0), 5);
+  await p1.getByText('Öğrenme çıktılarına göre sonucun').waitFor();
+  await p1.getByText(/^Sen: 1 soruda 0 doğru$|^Sen: 2 soruda 1 doğru$/).first().waitFor();
+  await p1.getByText(/^Sınıf: \d+ cevaptan \d+ doğru$/).first().waitFor();
   await teacher.getByText('Öğrenme çıktılarına göre sınıf').waitFor();
   assert.match(await teacher.locator('[data-testid=targets]').innerText(), /MAT\.9\.1\.\d/);
   assert.equal(await teacher.getByText(/^(Film ve Dizi|Müzik|Spor|Oyunlar|İlginç Bilgiler|Türk Sineması)/).count(), 0);
@@ -183,6 +190,24 @@ test('a game with 30 students', { timeout: 180000 }, async () => {
   await teacher.getByText('Yeni oyun').waitFor();
   await p1.getByText('Oyun kapandı').waitFor();
   await shot(p1, '14-ogrenci-kapandi');
+  // The closed game's result stays on the phone and leads to practising that outcome alone.
+  const code1 = (await p1.locator('.own-target strong').first().innerText()).trim();
+  assert.match(code1, /^MAT\.9\.1\.\d$/);
+  await p1.getByRole('link', { name: `Bu çıktıyı çalış: ${code1}` }).click();
+  await p1.getByText(/^Soru 1 \/ \d+$/).waitFor();
+  const maths = JSON.parse(readFileSync(new URL('../src/questions/9-matematik.json', import.meta.url), 'utf8')).questions as { prompt: string; outcome: string }[];
+  const rounds = Number((await p1.locator('.brand-right').innerText()).split('/')[1]);
+  for (let i = 0; i < rounds; i++) {
+    await p1.getByText(`Soru ${i + 1} / ${rounds}`).waitFor();
+    const prompt = await p1.locator('.prompt').evaluate((e: HTMLElement) => e.textContent);
+    assert.ok(maths.some((q) => q.prompt === prompt && q.outcome === code1), `${prompt} is not ${code1}`);
+    await p1.locator('.tile').first().click();
+    await p1.getByRole('button', { name: i === rounds - 1 ? 'Sonucumu göster' : 'Sıradaki soru' }).click();
+  }
+  await p1.getByText(`9. sınıf Matematik · ${code1}`).waitFor();
+  await shot(p1, '15-ogrenci-cikti-calisma');
+  await p1.getByRole('link', { name: 'Oyun sonucuma dön' }).click();
+  await p1.getByText('Öğrenme çıktılarına göre sonucun').waitFor();
   await p1.getByRole('link', { name: 'Başka oyuna katıl' }).waitFor();
   await p1.getByRole('link', { name: 'Tek başına çalış' }).click();
   await p1.getByRole('heading', { name: 'Tek başına çalış' }).waitFor();
